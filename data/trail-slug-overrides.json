@@ -14608,6 +14608,151 @@
       "name": "Les Romeyères plateau loop from Mison",
       "slug": "les-romeyeres-plateau-loop-from-mison",
       "gloss": "a loop from the Parking des Aires in Mison up onto the lavender-covered plateau des Romeyères, through the communal pine forest and back down into the old village"
+    },
+    "hautes-alpes-folampelle-refuge-des-fontainiers": {
+      "name": "Refuge des Fontainiers from Folampelle",
+      "slug": "refuge-des-fontainiers-from-folampelle",
+      "gloss": "the waymarked path from Folampelle up through the woods past Les Fontainiers to Refuge des Fontainiers, and back the same way"
+    },
+    "savoie-la-landeliere-garbet": {
+      "name": "Garbet from La Landelière",
+      "slug": "garbet-from-la-landeliere",
+      "gloss": "the waymarked path from La Landelière up through the woods to Garbet, and back the same way"
+    },
+    "haute-savoie-le-creux-du-verney-la-suandaz": {
+      "name": "La Suandaz from Le Creux du Verney",
+      "slug": "la-suandaz-from-le-creux-du-verney",
+      "gloss": "the waymarked path from Le Creux du Verney along across open slopes and pastures past La Ravine to La Suandaz, and back the same way"
+    },
+    "hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille": {
+      "name": "Boucle de Plat Aiguille",
+      "slug": "boucle-de-plat-aiguille",
+      "gloss": "a waymarked loop from Pied de Chanchore through the woods past Plat Oreille, Charamaille and L'abri partage, back to the start"
+    },
+    "savoie-le-grand-village-biorges": {
+      "name": "Biorges from Le Grand Village",
+      "slug": "biorges-from-le-grand-village",
+      "gloss": "the waymarked path from Le Grand Village up across open slopes and pastures to Biorges, and back the same way"
+    },
+    "savoie-au-lion-la-loza": {
+      "name": "La Loza from Au Lion",
+      "slug": "la-loza-from-au-lion",
+      "gloss": "the waymarked path from Au Lion up across open slopes and pastures past Au Planay to La Loza, and back the same way"
+    },
+    "savoie-les-bottieres-la-chavonnerie": {
+      "name": "La Chavonnerie from Les Bottieres",
+      "slug": "la-chavonnerie-from-les-bottieres",
+      "gloss": "the waymarked path from Les Bottieres up across open slopes and pastures to La Chavonnerie, and back the same way"
+    },
+    "haute-savoie-le-perret-balme-dessous": {
+      "name": "Balme Dessous from Le Perret",
+      "slug": "balme-dessous-from-le-perret",
+      "gloss": "the waymarked path from Le Perret along through the woods past Les Faix to Balme Dessous, and back the same way"
+    },
+    "savoie-la-fracette-la-tournette": {
+      "name": "La Tournette from La Fracette",
+      "slug": "la-tournette-from-la-fracette",
+      "gloss": "the waymarked path from La Fracette up across open slopes and pastures to La Tournette, and back the same way"
+    },
+    "isere-le-paris-chapelle-saint-michel": {
+      "name": "Chapelle Saint-Michel from Le Paris",
+      "slug": "chapelle-saint-michel-from-le-paris",
+      "gloss": "the waymarked path from Le Paris along through the woods to Chapelle Saint-Michel, and back the same way"
+    },
+    "hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille": {
+      "name": "Boucle de la Cabane de l'Aiguille",
+      "slug": "boucle-de-la-cabane-de-l-aiguille",
+      "gloss": "a waymarked loop from Folampelle through the woods past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos, back to the start"
+    },
+    "savoie-les-grandes-mortines-les-stallets": {
+      "name": "Les Stallets from Les Grandes Mortines",
+      "slug": "les-stallets-from-les-grandes-mortines",
+      "gloss": "the waymarked path from Les Grandes Mortines along across open slopes and pastures to Les Stallets, and back the same way"
+    },
+    "haute-savoie-le-mont-les-achenives": {
+      "name": "Les Achenives from Le Mont",
+      "slug": "les-achenives-from-le-mont",
+      "gloss": "the waymarked path from Le Mont up across open slopes and pastures past Le Cret, La Charrière, Lachat and Creux Mouraz to Les Achenives, and back the same way"
+    },
+    "savoie-val-thorens-lac-de-la-portette": {
+      "name": "Lac de la Portette",
+      "slug": "lac-de-la-portette",
+      "gloss": "waymarked path 19bis, a waymarked loop from Val Thorens across open slopes and pastures past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens, back to the start"
+    },
+    "savoie-flumet-d-aval-les-sierres": {
+      "name": "Les Sierres from Flumet d'Aval",
+      "slug": "les-sierres-from-flumet-d-aval",
+      "gloss": "the waymarked path from Flumet d'Aval up across open slopes and pastures past Le Coquet and Les Voueûlles to Les Sierres, and back the same way"
+    },
+    "haute-savoie-les-aires-places-chalet-de-roux": {
+      "name": "Chalet de Roux from Les Aires Places",
+      "slug": "chalet-de-roux-from-les-aires-places",
+      "gloss": "the waymarked path from Les Aires Places up through woods and clearings to Chalet de Roux, and back the same way"
+    },
+    "isere-l-arselle-lac-achard": {
+      "name": "Lac Achard from L'Arselle",
+      "slug": "lac-achard-from-l-arselle",
+      "gloss": "the waymarked path from L'Arselle up through the woods to Lac Achard, and back the same way"
+    },
+    "savoie-la-rochette-la-chavonnerie": {
+      "name": "La Chavonnerie from La Rochette",
+      "slug": "la-chavonnerie-from-la-rochette",
+      "gloss": "the waymarked path from La Rochette along across open slopes and pastures to La Chavonnerie, and back the same way"
+    },
+    "savoie-l-avalanche-les-bandets": {
+      "name": "Les Bandets from L'Avalanche",
+      "slug": "les-bandets-from-l-avalanche",
+      "gloss": "the waymarked path from L'Avalanche along through the woods to Les Bandets, and back the same way"
+    },
+    "savoie-le-passieu-les-sierres": {
+      "name": "Les Sierres from Le Passieu",
+      "slug": "les-sierres-from-le-passieu",
+      "gloss": "the waymarked path from Le Passieu up across open slopes and pastures past Chapelle du Passieu to Les Sierres, and back the same way"
+    },
+    "isere-roche-beranger-col-de-la-balme": {
+      "name": "Col de la Balme from Roche Béranger",
+      "slug": "col-de-la-balme-from-roche-beranger",
+      "gloss": "the waymarked path from Roche Béranger along across open slopes and pastures past Lac des Vallons to Col de la Balme, and back the same way"
+    },
+    "savoie-nanchard-les-glieres": {
+      "name": "Les Glières from Nanchard",
+      "slug": "les-glieres-from-nanchard",
+      "gloss": "the waymarked path from Nanchard along through woods and clearings past Sous les Frasses to Les Glières, and back the same way"
+    },
+    "haute-savoie-communal-du-col-chalets-de-mapellet": {
+      "name": "Chalets de Mapellet from Communal du Col",
+      "slug": "chalets-de-mapellet-from-communal-du-col",
+      "gloss": "the waymarked path from Communal du Col along across open slopes and pastures to Chalets de Mapellet, and back the same way"
+    },
+    "savoie-les-avenieres-les-sierres": {
+      "name": "Les Sierres from Les Avenières",
+      "slug": "les-sierres-from-les-avenieres",
+      "gloss": "the waymarked path from Les Avenières down across open slopes and pastures past Cretier, La Mouille (La Moille), L'Envers - L'Enviére and Le Zet to Les Sierres, and back the same way"
+    },
+    "haute-savoie-la-grangiat-chapelle-de-chantemerle": {
+      "name": "Chapelle de Chantemerle from La Grangiat",
+      "slug": "chapelle-de-chantemerle-from-la-grangiat",
+      "gloss": "the waymarked path from La Grangiat up through the woods to Chapelle de Chantemerle, and back the same way"
+    },
+    "haute-savoie-les-marllys-les-rutines": {
+      "name": "Les Rutines from Les Marllys",
+      "slug": "les-rutines-from-les-marllys",
+      "gloss": "the waymarked path from Les Marllys up across open slopes and pastures to Les Rutines, and back the same way"
+    },
+    "isere-les-seiglieres-chamrousse-1400": {
+      "name": "Chamrousse 1400 from Les Seiglières",
+      "slug": "chamrousse-1400-from-les-seiglieres",
+      "gloss": "the waymarked path from Les Seiglières up through the woods past Cabane A. Bonnet to Chamrousse 1400, and back the same way"
+    },
+    "isere-au-nan-les-reys": {
+      "name": "Les Reys from Au Nan",
+      "slug": "les-reys-from-au-nan",
+      "gloss": "the waymarked path from Au Nan up through the woods past Préversin to Les Reys, and back the same way"
+    },
+    "haute-savoie-lignieres-morat": {
+      "name": "Morat from Lignières",
+      "slug": "morat-from-lignieres",
+      "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
     }
   }
 }

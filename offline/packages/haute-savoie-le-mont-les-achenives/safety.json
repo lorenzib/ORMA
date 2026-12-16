@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-le-mont-les-achenives",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 256,
+    "highestPointM": 1260,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.061409,
+    "lng": 6.758977,
+    "label": "Le Mont, Sixt-Fer-à-Cheval, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0614032,
+      "lng": 6.7587352,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0661472,
+      "lng": 6.7632451,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Achenives from Le Mont": "Da Le Mont a Les Achenives",
+    "Le Mont, Sixt-Fer-à-Cheval, where the waymarked path starts": "Le Mont, Sixt-Fer-à-Cheval, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

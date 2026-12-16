@@ -944,8 +944,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3039 and 3037 with more walks in Provence & Côte d’Azur: the
     // routes of the Parc national des Calanques above Marseille and Cassis,
     // and the lavender plateau of Mison.
-    expect(catalogue).toHaveLength(3039);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3037);
+    // Then 3068 and 3066 with 29 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 6).
+    expect(catalogue).toHaveLength(3068);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3066);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -10281,6 +10281,32 @@
         "highPoint": 863
       }
     },
+    "haute-savoie-communal-du-col-chalets-de-mapellet": {
+      "highPoint": 1740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1740
+      }
+    },
+    "haute-savoie-la-grangiat-chapelle-de-chantemerle": {
+      "highPoint": 1127,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1127
+      }
+    },
     "haute-savoie-lac-d-armancette": {
       "highPoint": 1642,
       "snow": {
@@ -10305,6 +10331,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1554
+      }
+    },
+    "haute-savoie-le-creux-du-verney-la-suandaz": {
+      "highPoint": 1244,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1244
       }
     },
     "haute-savoie-le-fayet-le-croz-d-en-haut": {
@@ -10336,6 +10374,42 @@
         "highPoint": 1921
       }
     },
+    "haute-savoie-le-mont-les-achenives": {
+      "highPoint": 1260,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1260
+      }
+    },
+    "haute-savoie-le-perret-balme-dessous": {
+      "highPoint": 773,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 773
+      }
+    },
+    "haute-savoie-les-aires-places-chalet-de-roux": {
+      "highPoint": 1327,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1327
+      }
+    },
     "haute-savoie-les-esserts-les-rays-est": {
       "highPoint": 1266,
       "snow": {
@@ -10346,6 +10420,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1266
+      }
+    },
+    "haute-savoie-les-marllys-les-rutines": {
+      "highPoint": 1379,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1379
+      }
+    },
+    "haute-savoie-lignieres-morat": {
+      "highPoint": 848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 848
       }
     },
     "haute-savoie-pierre-fendue-from-lintre": {
@@ -10577,6 +10675,36 @@
         ],
         "likelihood": "likely",
         "highPoint": 2194
+      }
+    },
+    "hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille": {
+      "highPoint": 2010,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2010
+      }
+    },
+    "hautes-alpes-folampelle-refuge-des-fontainiers": {
+      "highPoint": 1726,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1726
       }
     },
     "hautes-alpes-folletiere-col-de-gleize": {
@@ -11161,6 +11289,18 @@
         "highPoint": 1163
       }
     },
+    "hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille": {
+      "highPoint": 1554,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1554
+      }
+    },
     "hautes-alpes-plan-du-vallon-pied-la-garduere": {
       "highPoint": 2018,
       "snow": {
@@ -11636,6 +11776,18 @@
         "highPoint": 1372
       }
     },
+    "isere-au-nan-les-reys": {
+      "highPoint": 938,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 938
+      }
+    },
     "isere-aux-bessards-baraque-forestiere-du-veymont": {
       "highPoint": 1543,
       "snow": {
@@ -11784,6 +11936,21 @@
         "highPoint": 1576
       }
     },
+    "isere-l-arselle-lac-achard": {
+      "highPoint": 1926,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1926
+      }
+    },
     "isere-la-prairie-croix-chabaud": {
       "highPoint": 1221,
       "snow": {
@@ -11904,6 +12071,18 @@
         "highPoint": 1087
       }
     },
+    "isere-le-paris-chapelle-saint-michel": {
+      "highPoint": 652,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 652
+      }
+    },
     "isere-le-plateau-de-la-moliere": {
       "highPoint": 1703,
       "snow": {
@@ -11978,6 +12157,18 @@
         "highPoint": 922
       }
     },
+    "isere-les-seiglieres-chamrousse-1400": {
+      "highPoint": 1404,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1404
+      }
+    },
     "isere-les-traverses-chapelle-saint-michel": {
       "highPoint": 782,
       "snow": {
@@ -12012,6 +12203,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1031
+      }
+    },
+    "isere-roche-beranger-col-de-la-balme": {
+      "highPoint": 1846,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1846
       }
     },
     "isere-saint-martin-de-clelles-les-beylloux": {
@@ -36296,6 +36502,22 @@
         "highPoint": 2066
       }
     },
+    "savoie-au-lion-la-loza": {
+      "highPoint": 2098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2098
+      }
+    },
     "savoie-boucle-de-la-fullie": {
       "highPoint": 1691,
       "snow": {
@@ -36403,6 +36625,18 @@
         "highPoint": 1542
       }
     },
+    "savoie-flumet-d-aval-les-sierres": {
+      "highPoint": 1196,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1196
+      }
+    },
     "savoie-gerbezet-cascade-de-la-pissoire": {
       "highPoint": 882,
       "snow": {
@@ -36484,6 +36718,18 @@
         "highPoint": 1517
       }
     },
+    "savoie-l-avalanche-les-bandets": {
+      "highPoint": 866,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 866
+      }
+    },
     "savoie-la-fornache-chateau-bernard": {
       "highPoint": 1769,
       "snow": {
@@ -36496,6 +36742,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1769
+      }
+    },
+    "savoie-la-fracette-la-tournette": {
+      "highPoint": 981,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 981
+      }
+    },
+    "savoie-la-landeliere-garbet": {
+      "highPoint": 1207,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1207
+      }
+    },
+    "savoie-la-rochette-la-chavonnerie": {
+      "highPoint": 1539,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1539
       }
     },
     "savoie-la-taillee-la-combette": {
@@ -36564,6 +36846,18 @@
         "highPoint": 1137
       }
     },
+    "savoie-le-grand-village-biorges": {
+      "highPoint": 665,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 665
+      }
+    },
     "savoie-le-grand-villard-eglise-saint-antoine": {
       "highPoint": 730,
       "snow": {
@@ -36586,6 +36880,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 660
+      }
+    },
+    "savoie-le-passieu-les-sierres": {
+      "highPoint": 1198,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1198
       }
     },
     "savoie-le-plan-dessert-lac-du-gui": {
@@ -36614,6 +36920,18 @@
         "highPoint": 778
       }
     },
+    "savoie-les-avenieres-les-sierres": {
+      "highPoint": 1536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1536
+      }
+    },
     "savoie-les-barnes-sur-pont-de-la-balme": {
       "highPoint": 1956,
       "snow": {
@@ -36627,6 +36945,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1956
+      }
+    },
+    "savoie-les-bottieres-la-chavonnerie": {
+      "highPoint": 1493,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1493
       }
     },
     "savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz": {
@@ -36658,6 +36988,20 @@
           "url": "https://www.explore-savoie.com/randonnees-et-balades/circuit-de-randonnee-les-drains-6367943/",
           "accessedAt": "2026-12-15"
         }
+      }
+    },
+    "savoie-les-grandes-mortines-les-stallets": {
+      "highPoint": 1724,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1724
       }
     },
     "savoie-les-grangettes-le-charbet": {
@@ -36786,6 +37130,18 @@
         "highPoint": 676
       }
     },
+    "savoie-nanchard-les-glieres": {
+      "highPoint": 1020,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1020
+      }
+    },
     "savoie-orellette-dessus-le-bannier": {
       "highPoint": 1209,
       "snow": {
@@ -36906,6 +37262,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 1046
+      }
+    },
+    "savoie-val-thorens-lac-de-la-portette": {
+      "highPoint": 2620,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2620
       }
     },
     "savoie-venthon-les-lanchets": {

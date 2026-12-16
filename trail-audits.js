@@ -249427,6 +249427,2013 @@
       ],
       startPoint: { lat: 44.264515, lng: 5.839219, label: "The Parking des Aires (Mison), the published start" },
       desc: "An easy family loop from Mison over the lavender plateau des Romeyères, with wide views of the Écrins and the Dévoluy, through a conifer forest and back through the old village: 5.1 km, 1 h 30 as the Communauté de communes du Sisteronais-Buëch lists."
+    },
+    'hautes-alpes-folampelle-refuge-des-fontainiers': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Fontainiers - Porte de la Forêt”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Embrun (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 19465154), 1.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,600–1,726 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Folampelle – Refuge des Fontainiers (Embrun)",
+      distance: 2.5,
+      elevation: 126,
+      hours: '1.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Folampelle to Refuge des Fontainiers (1.3 km). ORMA walks it there and back on the same path: 2.5 km with 126 m of climb, about 1 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Folampelle (Embrun), at about 1,600 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Les Fontainiers to Refuge des Fontainiers. Come back the same way.",
+        "switches": "The waymarked path signs at Folampelle; Les Fontainiers; Refuge des Fontainiers; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 19465154 (relation 19465154), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19465154",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from Folampelle, Embrun, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Folampelle to Refuge des Fontainiers, about 1.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.3 km from Folampelle (about 1,600 m) to Refuge des Fontainiers (about 1,723 m). There and back on the same path: 2.5 km with 126 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 19465154 (relation 19465154): OpenStreetMap hiking route 19465154 · name Les Fontainiers - Porte de la Forêt · to Porte de la Forêt · network lwn",
+          "Commune de Embrun: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Embrunais – Serre-Ponçon): from Folampelle (about 1,600 m) the waymarked path climbs through the woods past Les Fontainiers to Refuge des Fontainiers (about 1,723 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Folampelle: 1.3 km and about 126 m up to Refuge des Fontainiers, then the same way back, about 1 h in all, measured by ORMA. The top is at about 1,726 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 19465154: Les Fontainiers - Porte de la Forêt (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19465154" },
+        { label: "Commune de Embrun: published orders read for dogs", url: "https://www.ville-embrun.fr/sites/default/files/domaine/ville_embrun_fr/documents/arrete-municipal-divagation-chiens__64713.pdf" },
+        { label: "OpenStreetMap hiking route (relation 19465154), the waymarked line", url: "https://www.openstreetmap.org/relation/19465154" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.593527, lng: 6.475327, label: "Folampelle, Embrun, where the waymarked path starts" },
+      desc: "The waymarked path from Folampelle up through the woods past Les Fontainiers to Refuge des Fontainiers, and back the same way: 2.5 km there and back with 126 m of climb, about 1 h."
+    },
+    'savoie-la-landeliere-garbet': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Landelière – Garbet”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Nicolas-la-Chapelle (commune lead orders: Saint-Nicolas-la-Chapelle). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14988532), 2.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 893–1,208 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Landelière – Garbet (Saint-Nicolas-la-Chapelle)",
+      distance: 4.3,
+      elevation: 347,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Landelière to Garbet (2.2 km). ORMA walks it there and back on the same path: 4.3 km with 347 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Landelière (Saint-Nicolas-la-Chapelle), at about 893 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Garbet. The path climbs about 320 m to Garbet, at about 1,208 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Landelière; Garbet; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14988532 (relation 14988532), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14988532",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from La Landelière, Saint-Nicolas-la-Chapelle, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Landelière to Garbet, about 2.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.2 km from La Landelière (about 893 m) to Garbet (about 1,208 m). There and back on the same path: 4.3 km with 347 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14988532 (relation 14988532): OpenStreetMap hiking route 14988532 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Beaufortain): from La Landelière (about 893 m) the waymarked path climbs through the woods to Garbet (about 1,208 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at La Landelière: 2.2 km and about 331 m up to Garbet, then the same way back, about 2 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14988532: La Landelière – Garbet (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14988532" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "OpenStreetMap hiking route (relation 14988532), the waymarked line", url: "https://www.openstreetmap.org/relation/14988532" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.822607, lng: 6.50882, label: "La Landelière, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
+      desc: "The waymarked path from La Landelière up through the woods to Garbet, and back the same way: 4.3 km there and back with 347 m of climb, about 2 h 25."
+    },
+    'haute-savoie-le-creux-du-verney-la-suandaz': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Creux du Verney – La Suandaz”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Samoëns (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 19%; no T2. The line is OSM hiking route (relation 17406183), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,202–1,247 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Creux du Verney – La Suandaz (Samoëns)",
+      distance: 2.9,
+      elevation: 59,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Creux du Verney to La Suandaz (1.4 km). ORMA walks it there and back on the same path: 2.9 km with 59 m of climb, about 0 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Creux du Verney (Samoëns), at about 1,241 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past La Ravine to La Suandaz. Come back the same way.",
+        "switches": "The waymarked path signs at Le Creux du Verney; La Ravine; La Suandaz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17406183 (relation 17406183), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17406183",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Le Creux du Verney, Samoëns, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Creux du Verney to La Suandaz, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.4 km from Le Creux du Verney (about 1,241 m) to La Suandaz (about 1,247 m). There and back on the same path: 2.9 km with 59 m of climb in all, about 0 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17406183 (relation 17406183): OpenStreetMap hiking route 17406183 · network lwn",
+          "Commune de Samoëns: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Le Creux du Verney (about 1,241 m) the waymarked path runs across open slopes and pastures past La Ravine to La Suandaz (about 1,247 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Le Creux du Verney: 1.4 km and about 29 m up to La Suandaz, then the same way back, about 0 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 17406183: Le Creux du Verney – La Suandaz (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17406183" },
+        { label: "Commune de Samoëns: published orders read for dogs", url: "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17406183), the waymarked line", url: "https://www.openstreetmap.org/relation/17406183" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.111137, lng: 6.735336, label: "Le Creux du Verney, Samoëns, where the waymarked path starts" },
+      desc: "The waymarked path from Le Creux du Verney along across open slopes and pastures past La Ravine to La Suandaz, and back the same way: 2.9 km there and back with 59 m of climb, about 0 h 50."
+    },
+    'hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Boucle de Plat Aiguille”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Baratier (no commune dog order on the paths). No park or reserve on the line. Roads: 240 m on tertiary or bigger roads (under 300 m); lanes 12%; 3.2 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 18331087, operator Office de Tourisme de Serre-Ponçon), 12.0 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 850–1,557 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 74% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pied de Chanchore (Baratier)",
+      distance: 12,
+      elevation: 707,
+      hours: '5.25',
+      routeShape: 'loop',
+      routeShapeNote: "A waymarked loop of 12.0 km from Pied de Chanchore, with 707 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pied de Chanchore (Baratier), at about 850 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path through the woods, past Plat Oreille, Charamaille and L'abri partage, and round back to Pied de Chanchore.",
+        "switches": "The waymarked path signs at Pied de Chanchore; Plat Oreille; Charamaille; L'abri partage; back to Pied de Chanchore.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 18331087 (relation 18331087), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18331087",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12 km from Pied de Chanchore, Baratier, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it; the stored line is drawn on 33 OSM ways along the published line, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks of the loop from Pied de Chanchore, past Plat Oreille, Charamaille and L'abri partage, and back to Pied de Chanchore on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 12.0 km round from Pied de Chanchore, between about 850 m and 1,557 m, with 707 m of climb, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 18331087 (relation 18331087): OpenStreetMap hiking route 18331087 · name Boucle de Plat Aiguille · operator Office de Tourisme de Serre-Ponçon · network lcn",
+          "No municipal dog order found online for the Commune de Baratier (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 74,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 240 m in all: lead on there"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked loop (Embrunais – Serre-Ponçon): from Pied de Chanchore (about 850 m) the waymarked path goes through the woods past Plat Oreille, Charamaille and L'abri partage and back to the start, between about 850 m and 1,557 m.",
+      waterDescription: "OSM maps 3 fountains or springs on the way (Source de Charamaille); check they are running. Bring a bowl for your dog.",
+      dogNotes: "",
+      tips: "Start at Pied de Chanchore: 12.0 km round with about 707 m of climb, about 5 h 15, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 18331087: Boucle de Plat Aiguille (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18331087" },
+        { label: "Commune de Baratier: published orders read for dogs", url: "https://www.baratier.net/publications" },
+        { label: "OpenStreetMap hiking route (relation 18331087), the waymarked line", url: "https://www.openstreetmap.org/relation/18331087" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.538243, lng: 6.497315, label: "Pied de Chanchore, Baratier, where the waymarked path starts" },
+      desc: "A waymarked loop from Pied de Chanchore through the woods past Plat Oreille, Charamaille and L'abri partage, back to the start: 12.0 km round with 707 m of climb, about 5 h 15."
+    },
+    'savoie-le-grand-village-biorges': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Grand Village – Biorges”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Tours-en-Savoie and La Bâthie (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 37%; no T2. The line is OSM hiking route (relation 14286798), 2.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 420–661 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Grand Village – Biorges (Tours-en-Savoie)",
+      distance: 3.9,
+      elevation: 269,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Grand Village to Biorges (2.0 km). ORMA walks it there and back on the same path: 3.9 km with 269 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Grand Village (Tours-en-Savoie), at about 420 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Biorges. The path climbs about 200 m to Biorges, at about 622 m. Come back the same way.",
+        "switches": "The waymarked path signs at Le Grand Village; Biorges; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14286798 (relation 14286798), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14286798",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from Le Grand Village, Tours-en-Savoie, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Grand Village to Biorges, about 2.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 1.9 (OSM nodes 3470829967).",
+        elevation: "The waymarked path one way: 2.0 km from Le Grand Village (about 420 m) to Biorges (about 622 m). There and back on the same path: 3.9 km with 269 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14286798 (relation 14286798): OpenStreetMap hiking route 14286798 · network lwn",
+          "Commune de Tours-en-Savoie and Commune de La Bâthie: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Le Grand Village (about 420 m) the waymarked path climbs across open slopes and pastures to Biorges (about 622 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Le Grand Village: 2.0 km and about 240 m up to Biorges, then the same way back, about 1 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14286798: Le Grand Village – Biorges (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14286798" },
+        { label: "Commune de Tours-en-Savoie: published orders read for dogs", url: "https://www.toursensavoie.fr/wp-content/uploads/2022/09/ARRETE-PERMANENT-2022-038-INTERDISANT-LA-DIVAGATION-DES-CHIENS.pdf" },
+        { label: "Commune de La Bâthie: published orders read for dogs", url: "https://labathie.fr/site/wp-content/uploads/2025/08/Arrete-N%C2%B073_2025-Reglement-interieur-aire-de-jeux.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14286798), the waymarked line", url: "https://www.openstreetmap.org/relation/14286798" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.653511, lng: 6.446066, label: "Le Grand Village, Tours-en-Savoie, where the waymarked path starts" },
+      desc: "The waymarked path from Le Grand Village up across open slopes and pastures to Biorges, and back the same way: 3.9 km there and back with 269 m of climb, about 1 h 55."
+    },
+    'savoie-au-lion-la-loza': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Au Lion – La Loza”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Valmeinier (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; 3.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 12088779), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,776–2,098 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 11% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Au Lion – La Loza (Valmeinier)",
+      distance: 3.5,
+      elevation: 322,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Au Lion to La Loza (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 322 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Au Lion (Valmeinier), at about 1,776 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Au Planay to La Loza. Come back the same way.",
+        "switches": "The waymarked path signs at Au Lion; Au Planay; La Loza; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12088779 (relation 12088779), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12088779",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Au Lion, Valmeinier, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Au Lion to La Loza, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Au Lion (about 1,776 m) to La Loza (about 2,098 m). There and back on the same path: 3.5 km with 322 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12088779 (relation 12088779): OpenStreetMap hiking route 12088779 · network lwn",
+          "No municipal dog order found online for the Commune de Valmeinier (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Maurienne): from Au Lion (about 1,776 m) the waymarked path climbs across open slopes and pastures past Au Planay to La Loza (about 2,098 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Au Lion: 1.8 km and about 322 m up to La Loza, then the same way back, about 2 h 10 in all, measured by ORMA. The top is at about 2,098 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 12088779: Au Lion – La Loza (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12088779" },
+        { label: "Commune de Valmeinier: published orders read for dogs", url: "https://www.valmeinier.fr/bulletin-municipal/" },
+        { label: "OpenStreetMap hiking route (relation 12088779), the waymarked line", url: "https://www.openstreetmap.org/relation/12088779" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.159569, lng: 6.494306, label: "Au Lion, Valmeinier, where the waymarked path starts" },
+      desc: "The waymarked path from Au Lion up across open slopes and pastures past Au Planay to La Loza, and back the same way: 3.5 km there and back with 322 m of climb, about 2 h 10."
+    },
+    'savoie-les-bottieres-la-chavonnerie': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Bottieres – La Chavonnerie”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Pancrace (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 13%; no T2. The line is OSM hiking route (relation 13615002), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,271–1,493 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Bottieres – La Chavonnerie (Saint-Pancrace)",
+      distance: 2.8,
+      elevation: 222,
+      hours: '1.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Bottieres to La Chavonnerie (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 222 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Bottieres (Saint-Pancrace), at about 1,271 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to La Chavonnerie. The path climbs about 220 m to La Chavonnerie, at about 1,493 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Bottieres; La Chavonnerie; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13615002 (relation 13615002), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13615002",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Les Bottieres, Saint-Pancrace, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Bottieres to La Chavonnerie, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.4 km from Les Bottieres (about 1,271 m) to La Chavonnerie (about 1,493 m). There and back on the same path: 2.8 km with 222 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13615002 (relation 13615002): OpenStreetMap hiking route 13615002 · network lwn",
+          "No municipal dog order found online for the Commune de Saint-Pancrace (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Maurienne): from Les Bottieres (about 1,271 m) the waymarked path climbs across open slopes and pastures to La Chavonnerie (about 1,493 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Bottieres: 1.4 km and about 222 m up to La Chavonnerie, then the same way back, about 1 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 13615002: Les Bottieres – La Chavonnerie (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13615002" },
+        { label: "Commune de Saint-Pancrace: published orders read for dogs", url: "https://www.mairie-saint-pancrace73.fr/fr/il4-mairie,st,pancrace_p135-vivre-ensemble.aspx" },
+        { label: "OpenStreetMap hiking route (relation 13615002), the waymarked line", url: "https://www.openstreetmap.org/relation/13615002" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.26761, lng: 6.297691, label: "Les Bottieres, Saint-Pancrace, where the waymarked path starts" },
+      desc: "The waymarked path from Les Bottieres up across open slopes and pastures to La Chavonnerie, and back the same way: 2.8 km there and back with 222 m of climb, about 1 h 30."
+    },
+    'haute-savoie-le-perret-balme-dessous': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Perret – Balme Dessous”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sixt-Fer-à-Cheval (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 36%; 1.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17432146), 1.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 736–773 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 71% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Perret – Balme Dessous (Sixt-Fer-à-Cheval)",
+      distance: 2.7,
+      elevation: 73,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Perret to Balme Dessous (1.3 km). ORMA walks it there and back on the same path: 2.7 km with 73 m of climb, about 0 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Perret (Sixt-Fer-à-Cheval), at about 736 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Les Faix to Balme Dessous. Come back the same way.",
+        "switches": "The waymarked path signs at Le Perret; Les Faix; Balme Dessous; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17432146 (relation 17432146), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17432146",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Perret to Balme Dessous, about 1.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 3658923281, 3658924380).",
+        elevation: "The waymarked path one way: 1.3 km from Le Perret (about 736 m) to Balme Dessous (about 751 m). There and back on the same path: 2.7 km with 73 m of climb in all, about 0 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17432146 (relation 17432146): OpenStreetMap hiking route 17432146 · network lwn",
+          "No municipal dog order found online for the Commune de Sixt-Fer-à-Cheval (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Le Perret (about 736 m) the waymarked path runs through the woods past Les Faix to Balme Dessous (about 751 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "",
+      tips: "Start at Le Perret: 1.3 km and about 44 m up to Balme Dessous, then the same way back, about 0 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17432146: Le Perret – Balme Dessous (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17432146" },
+        { label: "Commune de Sixt-Fer-à-Cheval: published orders read for dogs", url: "https://www.mairie-sixtferacheval.fr/les-conseils-municipaux/" },
+        { label: "OpenStreetMap hiking route (relation 17432146), the waymarked line", url: "https://www.openstreetmap.org/relation/17432146" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.059262, lng: 6.745842, label: "Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts" },
+      desc: "The waymarked path from Le Perret along through the woods past Les Faix to Balme Dessous, and back the same way: 2.7 km there and back with 73 m of climb, about 0 h 50."
+    },
+    'savoie-la-fracette-la-tournette': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Fracette – La Tournette”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Pierre-d'Entremont (no commune dog order on the paths). Parks: Parc naturel régional de Chartreuse (no dog rule). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14755492), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 723–981 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Fracette – La Tournette (Saint-Pierre-d'Entremont)",
+      distance: 2.4,
+      elevation: 257,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Fracette to La Tournette (1.2 km). ORMA walks it there and back on the same path: 2.4 km with 257 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Fracette (Saint-Pierre-d'Entremont), at about 723 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to La Tournette. The path climbs about 260 m to La Tournette, at about 981 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Fracette; La Tournette; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14755492 (relation 14755492), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14755492",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from La Fracette, Saint-Pierre-d'Entremont, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Fracette to La Tournette, about 1.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.1 (OSM nodes 2908732528).",
+        elevation: "The waymarked path one way: 1.2 km from La Fracette (about 723 m) to La Tournette (about 981 m). There and back on the same path: 2.4 km with 257 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14755492 (relation 14755492): OpenStreetMap hiking route 14755492 · network lwn",
+          "No municipal dog order found online for the Commune de Saint-Pierre-d'Entremont (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional de Chartreuse; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chambéry – Bauges): from La Fracette (about 723 m) the waymarked path climbs across open slopes and pastures to La Tournette (about 981 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Fracette: 1.2 km and about 257 m up to La Tournette, then the same way back, about 1 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14755492: La Fracette – La Tournette (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14755492" },
+        { label: "Commune de Saint-Pierre-d'Entremont: published orders read for dogs", url: "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/" },
+        { label: "OpenStreetMap hiking route (relation 14755492), the waymarked line", url: "https://www.openstreetmap.org/relation/14755492" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.42718, lng: 5.864203, label: "La Fracette, Saint-Pierre-d'Entremont, where the waymarked path starts" },
+      desc: "The waymarked path from La Fracette up across open slopes and pastures to La Tournette, and back the same way: 2.4 km there and back with 257 m of climb, about 1 h 40."
+    },
+    'isere-le-paris-chapelle-saint-michel': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Paris – Chapelle Saint-Michel”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Étienne-de-Crossey (no commune dog order on the paths). Parks: Parc naturel régional de Chartreuse (no dog rule). Roads: none tertiary or bigger; lanes 1%; no T2. The line is OSM hiking route (relation 17569581), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 512–649 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 84% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Paris – Chapelle Saint-Michel (Saint-Étienne-de-Crossey)",
+      distance: 3.3,
+      elevation: 233,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Paris to Chapelle Saint-Michel (1.6 km). ORMA walks it there and back on the same path: 3.3 km with 233 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Paris (Saint-Étienne-de-Crossey), at about 512 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Chapelle Saint-Michel. The path climbs about 40 m to Chapelle Saint-Michel, at about 547 m. Come back the same way.",
+        "switches": "The waymarked path signs at Le Paris; Chapelle Saint-Michel; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17569581 (relation 17569581), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17569581",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Le Paris, Saint-Étienne-de-Crossey, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Paris to Chapelle Saint-Michel, about 1.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.6 km from Le Paris (about 512 m) to Chapelle Saint-Michel (about 547 m). There and back on the same path: 3.3 km with 233 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17569581 (relation 17569581): OpenStreetMap hiking route 17569581 · network lwn",
+          "Commune de Saint-Étienne-de-Crossey: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional de Chartreuse; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Chartreuse): from Le Paris (about 512 m) the waymarked path runs through the woods to Chapelle Saint-Michel (about 547 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Le Paris: 1.6 km and about 137 m up to Chapelle Saint-Michel, then the same way back, about 1 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17569581: Le Paris – Chapelle Saint-Michel (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17569581" },
+        { label: "Commune de Saint-Étienne-de-Crossey: published orders read for dogs", url: "https://www.st-etienne-de-crossey.fr/vie-pratique/bien-vivre-ensemble/" },
+        { label: "OpenStreetMap hiking route (relation 17569581), the waymarked line", url: "https://www.openstreetmap.org/relation/17569581" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.383174, lng: 5.614066, label: "Le Paris, Saint-Étienne-de-Crossey, where the waymarked path starts" },
+      desc: "The waymarked path from Le Paris along through the woods to Chapelle Saint-Michel, and back the same way: 3.3 km there and back with 233 m of climb, about 1 h 40."
+    },
+    'hautes-alpes-folampelle-boucle-de-la-cabane-de-l-aiguille': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Boucle de la Cabane de l'Aiguille”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Embrun (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; 1.0 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 18326348, operator Office de Tourisme de Serre-Ponçon), 5.6 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,613–2,009 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 91% on OSM woods.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Folampelle (Embrun)",
+      distance: 5.6,
+      elevation: 389,
+      hours: '2.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A waymarked loop of 5.6 km from Folampelle (a short stem out of the start is walked both ways), with 389 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Folampelle (Embrun), at about 1,613 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path through the woods, past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos, and round back to Folampelle.",
+        "switches": "The waymarked path signs at Folampelle; Refuge des Fontainiers; Les Fontainiers; Refuge de Pré Clos; back to Folampelle.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 18326348 (relation 18326348), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18326348",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.6 km from Folampelle, Embrun, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it; the stored line is drawn on 13 OSM ways along the published line, 5.6 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks of the loop from Folampelle, past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos, and back to Folampelle on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 5.6 km round from Folampelle, between about 1,613 m and 2,009 m, with 389 m of climb, about 2 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 18326348 (relation 18326348): OpenStreetMap hiking route 18326348 · name Boucle de la Cabane de l'Aiguille · operator Office de Tourisme de Serre-Ponçon · network lcn",
+          "Commune de Embrun: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked loop (Embrunais – Serre-Ponçon): from Folampelle (about 1,613 m) the waymarked path goes through the woods past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos and back to the start, between about 1,613 m and 2,009 m.",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "",
+      tips: "Start at Folampelle: 5.6 km round with about 389 m of climb, about 2 h 45, measured by ORMA. The top is at about 2,009 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 18326348: Boucle de la Cabane de l'Aiguille (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18326348" },
+        { label: "Commune de Embrun: published orders read for dogs", url: "https://www.ville-embrun.fr/sites/default/files/domaine/ville_embrun_fr/documents/arrete-municipal-divagation-chiens__64713.pdf" },
+        { label: "OpenStreetMap hiking route (relation 18326348), the waymarked line", url: "https://www.openstreetmap.org/relation/18326348" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.593214, lng: 6.474812, label: "Folampelle, Embrun, where the waymarked path starts" },
+      desc: "A waymarked loop from Folampelle through the woods past Refuge des Fontainiers, Les Fontainiers and Refuge de Pré Clos, back to the start: 5.6 km round with 389 m of climb, about 2 h 45."
+    },
+    'savoie-les-grandes-mortines-les-stallets': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Grandes Mortines – Les Stallets”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Ugine and Saint-Nicolas-la-Chapelle (commune lead orders: Saint-Nicolas-la-Chapelle; no path rule for Ugine). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14236439), 2.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,602–1,726 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Grandes Mortines – Les Stallets (Ugine)",
+      distance: 4,
+      elevation: 146,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Grandes Mortines to Les Stallets (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 146 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Grandes Mortines (Ugine), at about 1,602 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Stallets. The path climbs about 120 m to Les Stallets, at about 1,718 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Grandes Mortines; Les Stallets; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14236439 (relation 14236439), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14236439",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2 km from Les Grandes Mortines, Ugine, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Grandes Mortines to Les Stallets, about 2.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.0 km from Les Grandes Mortines (about 1,602 m) to Les Stallets (about 1,718 m). There and back on the same path: 4.0 km with 146 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14236439 (relation 14236439): OpenStreetMap hiking route 14236439 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "No municipal dog order found online for the Commune de Ugine (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Les Grandes Mortines (about 1,602 m) the waymarked path runs across open slopes and pastures to Les Stallets (about 1,718 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at Les Grandes Mortines: 2.0 km and about 135 m up to Les Stallets, then the same way back, about 1 h 25 in all, measured by ORMA. The top is at about 1,726 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 14236439: Les Grandes Mortines – Les Stallets (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14236439" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "Commune de Ugine: published orders read for dogs", url: "https://www.ugine.com/" },
+        { label: "OpenStreetMap hiking route (relation 14236439), the waymarked line", url: "https://www.openstreetmap.org/relation/14236439" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.818636, lng: 6.440004, label: "Les Grandes Mortines, Ugine, where the waymarked path starts" },
+      desc: "The waymarked path from Les Grandes Mortines along across open slopes and pastures to Les Stallets, and back the same way: 4.0 km there and back with 146 m of climb, about 1 h 25."
+    },
+    'haute-savoie-le-mont-les-achenives': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Mont – Les Achenives”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sixt-Fer-à-Cheval (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 17434105), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 978–1,241 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Mont – Les Achenives (Sixt-Fer-à-Cheval)",
+      distance: 3.5,
+      elevation: 256,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Mont to Les Achenives (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 256 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Mont (Sixt-Fer-à-Cheval), at about 978 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Le Cret, La Charrière, Lachat and Creux Mouraz to Les Achenives. Come back the same way.",
+        "switches": "The waymarked path signs at Le Mont; Le Cret; La Charrière; Lachat; Creux Mouraz; Les Achenives; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17434105 (relation 17434105), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17434105",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Le Mont, Sixt-Fer-à-Cheval, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Mont to Les Achenives, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, km 1.4 (OSM nodes 7746205895, 3707990028).",
+        elevation: "The waymarked path one way: 1.8 km from Le Mont (about 978 m) to Les Achenives (about 1,241 m). There and back on the same path: 3.5 km with 256 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17434105 (relation 17434105): OpenStreetMap hiking route 17434105 · network lwn",
+          "No municipal dog order found online for the Commune de Sixt-Fer-à-Cheval (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Le Mont (about 978 m) the waymarked path climbs across open slopes and pastures past Le Cret, La Charrière, Lachat and Creux Mouraz to Les Achenives (about 1,241 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "",
+      tips: "Start at Le Mont: 1.8 km and about 256 m up to Les Achenives, then the same way back, about 1 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 17434105: Le Mont – Les Achenives (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17434105" },
+        { label: "Commune de Sixt-Fer-à-Cheval: published orders read for dogs", url: "https://www.mairie-sixtferacheval.fr/les-conseils-municipaux/" },
+        { label: "OpenStreetMap hiking route (relation 17434105), the waymarked line", url: "https://www.openstreetmap.org/relation/17434105" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.061409, lng: 6.758977, label: "Le Mont, Sixt-Fer-à-Cheval, where the waymarked path starts" },
+      desc: "The waymarked path from Le Mont up across open slopes and pastures past Le Cret, La Charrière, Lachat and Creux Mouraz to Les Achenives, and back the same way: 3.5 km there and back with 256 m of climb, about 1 h 50."
+    },
+    'savoie-val-thorens-lac-de-la-portette': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Lac de la Portette”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Les Belleville (no commune dog order on the paths). Parks: Parc national de la Vanoise (aire d'adhésion) (no dog rule). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 19bis (relation 19541489), 7.5 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 2,315–2,620 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (15% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val Thorens (Les Belleville)",
+      distance: 7.5,
+      elevation: 302,
+      hours: '2.67',
+      routeShape: 'loop',
+      routeShapeNote: "Waymarked path 19bis is a waymarked loop of 7.5 km from Val Thorens, with 302 m of climb, about 2 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Val Thorens (Les Belleville), at about 2,323 m. The yellow waymarks for waymarked path 19bis start here.",
+        "sequence": "Follow the signs for waymarked path 19bis across open slopes and pastures, past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens, and round back to Val Thorens.",
+        "switches": "Waymarked path 19bis signs at Val Thorens; Lac des Grenouilles; Lac de la Portette; Lac de Thorens; La Combe de Thorens; back to Val Thorens.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 19bis (relation 19541489), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19541489",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from Val Thorens, Les Belleville, where waymarked path 19bis starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it; the stored line is drawn on 32 OSM ways along the published line, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks for waymarked path 19bis from Val Thorens, past Lac des Grenouilles, Lac de la Portette and Lac de Thorens, and back to Val Thorens, as the waymarks number it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 19bis: 7.5 km round from Val Thorens, between about 2,315 m and 2,620 m, with 302 m of climb, about 2 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 19bis (relation 19541489): OpenStreetMap hiking route 19541489 · name Lac de la Portette · ref 19bis · network lwn",
+          "No municipal dog order found online for the Commune de Les Belleville (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc national de la Vanoise (aire d'adhésion); none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (32 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked loop (Tarentaise – Vanoise): from Val Thorens (about 2,323 m) waymarked path 19bis goes across open slopes and pastures past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens and back to the start, between about 2,315 m and 2,620 m.",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Val Thorens: 7.5 km round with about 302 m of climb, about 2 h 40, measured by ORMA. The top is at about 2,620 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 19bis: Lac de la Portette (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19541489" },
+        { label: "Commune de Les Belleville: published orders read for dogs", url: "https://datahall.mydigilor.fr/web/#/documents/47" },
+        { label: "OpenStreetMap hiking route 19bis (relation 19541489), the waymarked line", url: "https://www.openstreetmap.org/relation/19541489" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.295153, lng: 6.585349, label: "Val Thorens, Les Belleville, where waymarked path 19bis starts" },
+      desc: "Waymarked path 19bis, a waymarked loop from Val Thorens across open slopes and pastures past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens, back to the start: 7.5 km round with 302 m of climb, about 2 h 40."
+    },
+    'savoie-flumet-d-aval-les-sierres': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Flumet d'Aval – Les Sierres”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Nicolas-la-Chapelle (commune lead orders: Saint-Nicolas-la-Chapelle). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14981538), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 943–1,190 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Flumet d'Aval – Les Sierres (Saint-Nicolas-la-Chapelle)",
+      distance: 4.6,
+      elevation: 297,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Flumet d'Aval to Les Sierres (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 297 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Flumet d'Aval (Saint-Nicolas-la-Chapelle), at about 943 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Le Coquet and Les Voueûlles to Les Sierres. Come back the same way.",
+        "switches": "The waymarked path signs at Flumet d'Aval; Le Coquet; Les Voueûlles; Les Sierres; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14981538 (relation 14981538), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14981538",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Flumet d'Aval, Saint-Nicolas-la-Chapelle, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Flumet d'Aval to Les Sierres, about 2.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.3 km from Flumet d'Aval (about 943 m) to Les Sierres (about 1,180 m). There and back on the same path: 4.6 km with 297 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14981538 (relation 14981538): OpenStreetMap hiking route 14981538 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Flumet d'Aval (about 943 m) the waymarked path climbs across open slopes and pastures past Le Coquet and Les Voueûlles to Les Sierres (about 1,180 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at Flumet d'Aval: 2.3 km and about 272 m up to Les Sierres, then the same way back, about 2 h 10 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14981538: Flumet d'Aval – Les Sierres (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14981538" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "OpenStreetMap hiking route (relation 14981538), the waymarked line", url: "https://www.openstreetmap.org/relation/14981538" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.799966, lng: 6.479883, label: "Flumet d'Aval, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
+      desc: "The waymarked path from Flumet d'Aval up across open slopes and pastures past Le Coquet and Les Voueûlles to Les Sierres, and back the same way: 4.6 km there and back with 297 m of climb, about 2 h 10."
+    },
+    'haute-savoie-les-aires-places-chalet-de-roux': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Aires Places – Chalet de Roux”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Samoëns (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; 3.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17431576), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 900–1,327 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (9% shared cells; ends checked against every catalogue walk). Shade 34% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Aires Places – Chalet de Roux (Samoëns)",
+      distance: 4.6,
+      elevation: 427,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Aires Places to Chalet de Roux (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 427 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Aires Places (Samoëns), at about 900 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Chalet de Roux. The path climbs about 430 m to Chalet de Roux, at about 1,327 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Aires Places; Chalet de Roux; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17431576 (relation 17431576), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17431576",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Les Aires Places, Samoëns, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Aires Places to Chalet de Roux, about 2.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 0.7 (OSM nodes 4922769019).",
+        elevation: "The waymarked path one way: 2.3 km from Les Aires Places (about 900 m) to Chalet de Roux (about 1,327 m). There and back on the same path: 4.6 km with 427 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17431576 (relation 17431576): OpenStreetMap hiking route 17431576 · network lwn",
+          "Commune de Samoëns: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Les Aires Places (about 900 m) the waymarked path climbs through woods and clearings to Chalet de Roux (about 1,327 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "",
+      tips: "Start at Les Aires Places: 2.3 km and about 427 m up to Chalet de Roux, then the same way back, about 2 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 17431576: Les Aires Places – Chalet de Roux (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17431576" },
+        { label: "Commune de Samoëns: published orders read for dogs", url: "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17431576), the waymarked line", url: "https://www.openstreetmap.org/relation/17431576" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.069694, lng: 6.726162, label: "Les Aires Places, Samoëns, where the waymarked path starts" },
+      desc: "The waymarked path from Les Aires Places up through woods and clearings to Chalet de Roux, and back the same way: 4.6 km there and back with 427 m of climb, about 2 h 50."
+    },
+    'isere-l-arselle-lac-achard': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “L'Arselle – Lac Achard”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Chamrousse (commune lead orders: Chamrousse). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; 4.0 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 18015728), 2.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,649–1,925 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 98% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "L'Arselle – Lac Achard (Chamrousse)",
+      distance: 4.2,
+      elevation: 266,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from L'Arselle to Lac Achard (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 266 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at L'Arselle (Chamrousse), at about 1,649 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Lac Achard. The path climbs about 270 m to Lac Achard, at about 1,919 m. Come back the same way.",
+        "switches": "The waymarked path signs at L'Arselle; Lac Achard; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 18015728 (relation 18015728), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18015728",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from L'Arselle, Chamrousse, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from L'Arselle to Lac Achard, about 2.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.1 km from L'Arselle (about 1,649 m) to Lac Achard (about 1,919 m). There and back on the same path: 4.2 km with 266 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 18015728 (relation 18015728): OpenStreetMap hiking route 18015728 · network lwn",
+          "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”).",
+          "Isère Département open data (ENS ouverts au public, Apidae) gives the dog condition for Tourbière de l'Arselle: \"Chiens en laisse uniquement\".",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Grenoble – Belledonne): from L'Arselle (about 1,649 m) the waymarked path climbs through the woods to Lac Achard (about 1,919 m).",
+      waterDescription: "OSM maps a fountain or spring on the way (Pont Astragale); check they are running. Bring a bowl for your dog.",
+      dogNotes: "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”). The walk crosses the Isère sensitive natural area (ENS) Tourbière de l'Arselle, where dogs must be kept on a lead.",
+      tips: "Start at L'Arselle: 2.1 km and about 266 m up to Lac Achard, then the same way back, about 1 h 55 in all, measured by ORMA. The top is at about 1,925 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 18015728: L'Arselle – Lac Achard (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18015728" },
+        { label: "Commune de Chamrousse: municipal order on dogs", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf" },
+        { label: "Département de l’Isère, open data: Espaces naturels sensibles ouverts au public (dog conditions per site)", url: "https://www.data.gouv.fr/datasets/62a289fa33fdc2bde0364d8a" },
+        { label: "OpenStreetMap hiking route (relation 18015728), the waymarked line", url: "https://www.openstreetmap.org/relation/18015728" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.101253, lng: 5.88441, label: "L'Arselle, Chamrousse, where the waymarked path starts" },
+      desc: "The waymarked path from L'Arselle up through the woods to Lac Achard, and back the same way: 4.2 km there and back with 266 m of climb, about 1 h 55."
+    },
+    'savoie-la-rochette-la-chavonnerie': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Rochette – La Chavonnerie”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Fontcouverte-la-Toussuire and Saint-Pancrace (no commune dog order on the paths). No park or reserve on the line. Roads: 270 m on tertiary or bigger roads (under 300 m); lanes 0%; no T2. The line is OSM hiking route (relation 13615046), 1.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,486–1,534 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Rochette – La Chavonnerie (Fontcouverte-la-Toussuire)",
+      distance: 2.9,
+      elevation: 94,
+      hours: '1.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Rochette to La Chavonnerie (1.5 km). ORMA walks it there and back on the same path: 2.9 km with 94 m of climb, about 1 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Rochette (Fontcouverte-la-Toussuire), at about 1,491 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to La Chavonnerie. The path keeps roughly level to La Chavonnerie, at about 1,497 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Rochette; La Chavonnerie; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13615046 (relation 13615046), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13615046",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from La Rochette, Fontcouverte-la-Toussuire, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Rochette to La Chavonnerie, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from La Rochette (about 1,491 m) to La Chavonnerie (about 1,497 m). There and back on the same path: 2.9 km with 94 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13615046 (relation 13615046): OpenStreetMap hiking route 13615046 · network lwn",
+          "No municipal dog order found online for the Commune de Fontcouverte-la-Toussuire and the Commune de Saint-Pancrace (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 270 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Maurienne): from La Rochette (about 1,491 m) the waymarked path runs across open slopes and pastures to La Chavonnerie (about 1,497 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Rochette: 1.5 km and about 54 m up to La Chavonnerie, then the same way back, about 1 h in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 13615046: La Rochette – La Chavonnerie (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13615046" },
+        { label: "Commune de Saint-Pancrace: published orders read for dogs", url: "https://www.mairie-saint-pancrace73.fr/fr/il4-mairie,st,pancrace_p135-vivre-ensemble.aspx" },
+        { label: "OpenStreetMap hiking route (relation 13615046), the waymarked line", url: "https://www.openstreetmap.org/relation/13615046" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.259715, lng: 6.287608, label: "La Rochette, Fontcouverte-la-Toussuire, where the waymarked path starts" },
+      desc: "The waymarked path from La Rochette along across open slopes and pastures to La Chavonnerie, and back the same way: 2.9 km there and back with 94 m of climb, about 1 h."
+    },
+    'savoie-l-avalanche-les-bandets': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “L'Avalanche – Les Bandets”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Pierre-d'Entremont (no commune dog order on the paths). Parks: Parc naturel régional de Chartreuse (no dog rule). Roads: none tertiary or bigger; lanes 24%; no T2. The line is OSM hiking route (relation 14755931), 1.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 788–866 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 60% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "L'Avalanche – Les Bandets (Saint-Pierre-d'Entremont)",
+      distance: 2.6,
+      elevation: 104,
+      hours: '0.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from L'Avalanche to Les Bandets (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 104 m of climb, about 0 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at L'Avalanche (Saint-Pierre-d'Entremont), at about 788 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Bandets. The path climbs about 80 m to Les Bandets, at about 864 m. Come back the same way.",
+        "switches": "The waymarked path signs at L'Avalanche; Les Bandets; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14755931 (relation 14755931), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14755931",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.3 km from L'Avalanche, Saint-Pierre-d'Entremont, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from L'Avalanche to Les Bandets, about 1.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.3 km from L'Avalanche (about 788 m) to Les Bandets (about 864 m). There and back on the same path: 2.6 km with 104 m of climb in all, about 0 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14755931 (relation 14755931): OpenStreetMap hiking route 14755931 · network lwn",
+          "No municipal dog order found online for the Commune de Saint-Pierre-d'Entremont (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional de Chartreuse; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Chartreuse): from L'Avalanche (about 788 m) the waymarked path runs through the woods to Les Bandets (about 864 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at L'Avalanche: 1.3 km and about 89 m up to Les Bandets, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14755931: L'Avalanche – Les Bandets (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14755931" },
+        { label: "Commune de Saint-Pierre-d'Entremont: published orders read for dogs", url: "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/" },
+        { label: "OpenStreetMap hiking route (relation 14755931), the waymarked line", url: "https://www.openstreetmap.org/relation/14755931" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.40808, lng: 5.878913, label: "L'Avalanche, Saint-Pierre-d'Entremont, where the waymarked path starts" },
+      desc: "The waymarked path from L'Avalanche along through the woods to Les Bandets, and back the same way: 2.6 km there and back with 104 m of climb, about 0 h 55."
+    },
+    'savoie-le-passieu-les-sierres': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Passieu – Les Sierres”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Nicolas-la-Chapelle (commune lead orders: Saint-Nicolas-la-Chapelle). No park or reserve on the line. Roads: none tertiary or bigger; lanes 18%; no T2. The line is OSM hiking route (relation 14981536), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,025–1,191 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Passieu – Les Sierres (Saint-Nicolas-la-Chapelle)",
+      distance: 2.8,
+      elevation: 244,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Passieu to Les Sierres (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 244 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Passieu (Saint-Nicolas-la-Chapelle), at about 1,025 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Chapelle du Passieu to Les Sierres. Come back the same way.",
+        "switches": "The waymarked path signs at Le Passieu; Chapelle du Passieu; Les Sierres; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14981536 (relation 14981536), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14981536",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Le Passieu, Saint-Nicolas-la-Chapelle, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Passieu to Les Sierres, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start (OSM nodes 7857837400, 7857837401).",
+        elevation: "The waymarked path one way: 1.4 km from Le Passieu (about 1,025 m) to Les Sierres (about 1,177 m). There and back on the same path: 2.8 km with 244 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14981536 (relation 14981536): OpenStreetMap hiking route 14981536 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Le Passieu (about 1,025 m) the waymarked path climbs across open slopes and pastures past Chapelle du Passieu to Les Sierres (about 1,177 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at Le Passieu: 1.4 km and about 203 m up to Les Sierres, then the same way back, about 1 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14981536: Le Passieu – Les Sierres (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14981536" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "OpenStreetMap hiking route (relation 14981536), the waymarked line", url: "https://www.openstreetmap.org/relation/14981536" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.802896, lng: 6.484029, label: "Le Passieu, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
+      desc: "The waymarked path from Le Passieu up across open slopes and pastures past Chapelle du Passieu to Les Sierres, and back the same way: 2.8 km there and back with 244 m of climb, about 1 h 40."
+    },
+    'isere-roche-beranger-col-de-la-balme': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Roche Béranger – Col de la Balme”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Chamrousse (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14512840), 2.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,778–1,845 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 6% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roche Béranger – Col de la Balme (Chamrousse)",
+      distance: 4.4,
+      elevation: 100,
+      hours: '1.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Roche Béranger to Col de la Balme (2.2 km). ORMA walks it there and back on the same path: 4.4 km with 100 m of climb, about 1 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Roche Béranger (Chamrousse), at about 1,780 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Lac des Vallons to Col de la Balme. Come back the same way.",
+        "switches": "The waymarked path signs at Roche Béranger; Lac des Vallons; Col de la Balme; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14512840 (relation 14512840), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14512840",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from Roche Béranger, Chamrousse, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Roche Béranger to Col de la Balme, about 2.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.2 km from Roche Béranger (about 1,780 m) to Col de la Balme (about 1,832 m). There and back on the same path: 4.4 km with 100 m of climb in all, about 1 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14512840 (relation 14512840): OpenStreetMap hiking route 14512840 · network lwn",
+          "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”). This walk stays clear of those places (named OSM features measured against the line, 15 Dec 2026), so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 6,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Grenoble – Belledonne): from Roche Béranger (about 1,780 m) the waymarked path runs across open slopes and pastures past Lac des Vallons to Col de la Balme (about 1,832 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Roche Béranger: 2.2 km and about 76 m up to Col de la Balme, then the same way back, about 1 h 20 in all, measured by ORMA. The top is at about 1,845 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 14512840: Roche Béranger – Col de la Balme (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14512840" },
+        { label: "Commune de Chamrousse: published orders read for dogs", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14512840), the waymarked line", url: "https://www.openstreetmap.org/relation/14512840" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.112258, lng: 5.879072, label: "Roche Béranger, Chamrousse, where the waymarked path starts" },
+      desc: "The waymarked path from Roche Béranger along across open slopes and pastures past Lac des Vallons to Col de la Balme, and back the same way: 4.4 km there and back with 100 m of climb, about 1 h 20."
+    },
+    'savoie-nanchard-les-glieres': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Nanchard – Les Glières”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Nicolas-la-Chapelle and La Giettaz (commune lead orders: Saint-Nicolas-la-Chapelle; no path rule for La Giettaz). No park or reserve on the line. Roads: none tertiary or bigger; lanes 3%; no T2. The line is OSM hiking route (relation 17380616), 1.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 981–1,020 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 45% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Nanchard – Les Glières (Saint-Nicolas-la-Chapelle)",
+      distance: 3,
+      elevation: 50,
+      hours: '0.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Nanchard to Les Glières (1.5 km). ORMA walks it there and back on the same path: 3.0 km with 50 m of climb, about 0 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Nanchard (Saint-Nicolas-la-Chapelle), at about 987 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Sous les Frasses to Les Glières. Come back the same way.",
+        "switches": "The waymarked path signs at Nanchard; Sous les Frasses; Les Glières; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17380616 (relation 17380616), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17380616",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from Nanchard, Saint-Nicolas-la-Chapelle, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Nanchard to Les Glières, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from Nanchard (about 987 m) to Les Glières (about 1,020 m). There and back on the same path: 3.0 km with 50 m of climb in all, about 0 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17380616 (relation 17380616): OpenStreetMap hiking route 17380616 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "No municipal dog order found online for the Commune de La Giettaz (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Beaufortain): from Nanchard (about 987 m) the waymarked path runs through woods and clearings past Sous les Frasses to Les Glières (about 1,020 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at Nanchard: 1.5 km and about 38 m up to Les Glières, then the same way back, about 0 h 55 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 17380616: Nanchard – Les Glières (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17380616" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "OpenStreetMap hiking route (relation 17380616), the waymarked line", url: "https://www.openstreetmap.org/relation/17380616" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.842958, lng: 6.504306, label: "Nanchard, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
+      desc: "The waymarked path from Nanchard along through woods and clearings past Sous les Frasses to Les Glières, and back the same way: 3.0 km there and back with 50 m of climb, about 0 h 55."
+    },
+    'haute-savoie-communal-du-col-chalets-de-mapellet': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Communal du Col – Chalets de Mapellet”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Verchaix and Samoëns (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 17408120), 1.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,690–1,740 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Communal du Col – Chalets de Mapellet (Verchaix)",
+      distance: 3.1,
+      elevation: 60,
+      hours: '0.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Communal du Col to Chalets de Mapellet (1.5 km). ORMA walks it there and back on the same path: 3.1 km with 60 m of climb, about 0 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Communal du Col (Verchaix), at about 1,703 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Chalets de Mapellet. The path climbs about 30 m to Chalets de Mapellet, at about 1,731 m. Come back the same way.",
+        "switches": "The waymarked path signs at Communal du Col; Chalets de Mapellet; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17408120 (relation 17408120), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17408120",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from Communal du Col, Verchaix, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Communal du Col to Chalets de Mapellet, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from Communal du Col (about 1,703 m) to Chalets de Mapellet (about 1,731 m). There and back on the same path: 3.1 km with 60 m of climb in all, about 0 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17408120 (relation 17408120): OpenStreetMap hiking route 17408120 · network lwn",
+          "No municipal dog order found online for the Commune de Verchaix (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Commune de Samoëns: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Communal du Col (about 1,703 m) the waymarked path runs across open slopes and pastures to Chalets de Mapellet (about 1,731 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Communal du Col: 1.5 km and about 47 m up to Chalets de Mapellet, then the same way back, about 0 h 55 in all, measured by ORMA. The top is at about 1,740 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 17408120: Communal du Col – Chalets de Mapellet (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17408120" },
+        { label: "Commune de Verchaix: published orders read for dogs", url: "https://mairie-verchaix.fr/verchaix-au-quotidien/informations-diverses-bruit-divagation-des-chiens-brulage/" },
+        { label: "Commune de Samoëns: published orders read for dogs", url: "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17408120), the waymarked line", url: "https://www.openstreetmap.org/relation/17408120" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.129615, lng: 6.714139, label: "Communal du Col, Verchaix, where the waymarked path starts" },
+      desc: "The waymarked path from Communal du Col along across open slopes and pastures to Chalets de Mapellet, and back the same way: 3.1 km there and back with 60 m of climb, about 0 h 55."
+    },
+    'savoie-les-avenieres-les-sierres': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Avenières – Les Sierres”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Nicolas-la-Chapelle (commune lead orders: Saint-Nicolas-la-Chapelle). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14981537), 2.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,184–1,536 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Avenières – Les Sierres (Saint-Nicolas-la-Chapelle)",
+      distance: 4.9,
+      elevation: 351,
+      hours: '2.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Avenières to Les Sierres (2.5 km). ORMA walks it there and back on the same path: 4.9 km with 351 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Avenières (Saint-Nicolas-la-Chapelle), at about 1,535 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Cretier, La Mouille (La Moille), L'Envers - L'Enviére and Le Zet to Les Sierres. Come back the same way.",
+        "switches": "The waymarked path signs at Les Avenières; Cretier; La Mouille (La Moille); L'Envers - L'Enviére; Le Zet; Les Sierres; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14981537 (relation 14981537), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14981537",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Les Avenières, Saint-Nicolas-la-Chapelle, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Avenières to Les Sierres, about 2.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.5 km from Les Avenières (about 1,535 m) to Les Sierres (about 1,184 m). There and back on the same path: 4.9 km with 351 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14981537 (relation 14981537): OpenStreetMap hiking route 14981537 · network lwn",
+          "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Les Avenières (about 1,535 m) the waymarked path drops across open slopes and pastures past Cretier, La Mouille (La Moille), L'Envers - L'Enviére and Le Zet to Les Sierres (about 1,184 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune de Saint-Nicolas-la-Chapelle, its newsletter (Lettre d'information communale n° 1, July 2026): dogs must be kept on a lead, after a note on public spaces and the commune's paths (“les chiens doivent être tenus en laisse”); no order cited.",
+      tips: "Start at Les Avenières: 2.5 km and about 0 m up to Les Sierres, then the same way back, about 2 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14981537: Les Avenières – Les Sierres (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14981537" },
+        { label: "Commune de Saint-Nicolas-la-Chapelle: municipal order on dogs", url: "https://www.mairie-saintnicolaslachapelle.fr/" },
+        { label: "OpenStreetMap hiking route (relation 14981537), the waymarked line", url: "https://www.openstreetmap.org/relation/14981537" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.813277, lng: 6.479718, label: "Les Avenières, Saint-Nicolas-la-Chapelle, where the waymarked path starts" },
+      desc: "The waymarked path from Les Avenières down across open slopes and pastures past Cretier, La Mouille (La Moille), L'Envers - L'Enviére and Le Zet to Les Sierres, and back the same way: 4.9 km there and back with 351 m of climb, about 2 h 30."
+    },
+    'haute-savoie-la-grangiat-chapelle-de-chantemerle': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Grangiat – Chapelle de Chantemerle”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Samoëns (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 17406173), 1.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 841–1,128 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Grangiat – Chapelle de Chantemerle (Samoëns)",
+      distance: 3.7,
+      elevation: 306,
+      hours: '2.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Grangiat to Chapelle de Chantemerle (1.9 km). ORMA walks it there and back on the same path: 3.7 km with 306 m of climb, about 2 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Grangiat (Samoëns), at about 841 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Chapelle de Chantemerle. The path climbs about 270 m to Chapelle de Chantemerle, at about 1,112 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Grangiat; Chapelle de Chantemerle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17406173 (relation 17406173), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17406173",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from La Grangiat, Samoëns, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Grangiat to Chapelle de Chantemerle, about 1.9 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.9 km from La Grangiat (about 841 m) to Chapelle de Chantemerle (about 1,112 m). There and back on the same path: 3.7 km with 306 m of climb in all, about 2 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17406173 (relation 17406173): OpenStreetMap hiking route 17406173 · network lwn",
+          "Commune de Samoëns: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from La Grangiat (about 841 m) the waymarked path climbs through the woods to Chapelle de Chantemerle (about 1,112 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Grangiat: 1.9 km and about 286 m up to Chapelle de Chantemerle, then the same way back, about 2 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17406173: La Grangiat – Chapelle de Chantemerle (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17406173" },
+        { label: "Commune de Samoëns: published orders read for dogs", url: "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17406173), the waymarked line", url: "https://www.openstreetmap.org/relation/17406173" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.087361, lng: 6.730631, label: "La Grangiat, Samoëns, where the waymarked path starts" },
+      desc: "The waymarked path from La Grangiat up through the woods to Chapelle de Chantemerle, and back the same way: 3.7 km there and back with 306 m of climb, about 2 h 05."
+    },
+    'haute-savoie-les-marllys-les-rutines': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Marllys – Les Rutines”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Samoëns (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 9%; no T2. The line is OSM hiking route (relation 17406181), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,179–1,379 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Marllys – Les Rutines (Samoëns)",
+      distance: 3.5,
+      elevation: 200,
+      hours: '1.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Marllys to Les Rutines (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 200 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Marllys (Samoëns), at about 1,179 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Rutines. The path climbs about 200 m to Les Rutines, at about 1,379 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Marllys; Les Rutines; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17406181 (relation 17406181), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17406181",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Les Marllys, Samoëns, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Marllys to Les Rutines, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from Les Marllys (about 1,179 m) to Les Rutines (about 1,379 m). There and back on the same path: 3.5 km with 200 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17406181 (relation 17406181): OpenStreetMap hiking route 17406181 · network lwn",
+          "Commune de Samoëns: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Chablais – Portes du Soleil): from Les Marllys (about 1,179 m) the waymarked path climbs across open slopes and pastures to Les Rutines (about 1,379 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Marllys: 1.8 km and about 200 m up to Les Rutines, then the same way back, about 1 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 17406181: Les Marllys – Les Rutines (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17406181" },
+        { label: "Commune de Samoëns: published orders read for dogs", url: "https://www.mairiedesamoens.fr/wp-content/uploads/2025/07/Arrete_n°253-2025-AW-Arrete-general-portant-nouvelle-reglementation-de-la-base-de-loisirs-du-Lac-aux-Dames-a-compter-du-15-juillet-2025-EXECUTOIRE.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17406181), the waymarked line", url: "https://www.openstreetmap.org/relation/17406181" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.101213, lng: 6.724368, label: "Les Marllys, Samoëns, where the waymarked path starts" },
+      desc: "The waymarked path from Les Marllys up across open slopes and pastures to Les Rutines, and back the same way: 3.5 km there and back with 200 m of climb, about 1 h 30."
+    },
+    'isere-les-seiglieres-chamrousse-1400': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Seiglières – Chamrousse 1400”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Martin-d'Uriage and Chamrousse (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 6%; no T2. The line is OSM hiking route (relation 14512581), 2.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,075–1,404 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 96% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Seiglières – Chamrousse 1400 (Saint-Martin-d'Uriage)",
+      distance: 5,
+      elevation: 320,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Seiglières to Chamrousse 1400 (2.5 km). ORMA walks it there and back on the same path: 5.0 km with 320 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Seiglières (Saint-Martin-d'Uriage), at about 1,075 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Cabane A. Bonnet to Chamrousse 1400. Come back the same way.",
+        "switches": "The waymarked path signs at Les Seiglières; Cabane A. Bonnet; Chamrousse 1400; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14512581 (relation 14512581), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14512581",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Les Seiglières, Saint-Martin-d'Uriage, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Seiglières to Chamrousse 1400, about 2.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.5 km from Les Seiglières (about 1,075 m) to Chamrousse 1400 (about 1,404 m). There and back on the same path: 5.0 km with 320 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14512581 (relation 14512581): OpenStreetMap hiking route 14512581 · network lwn",
+          "Commune de Chamrousse, arrêté du maire n° 23-069 (21 June 2023), art. 4: dogs on a lead on the Arselle bog and Lac Achard natural area and its paths, and no swimming for dogs in the lake (art. 9) (“les animaux domestiques doivent être tenus en laisse sur le site et les sentiers”). This walk stays clear of those places (named OSM features measured against the line, 15 Dec 2026), so it gives no line",
+          "No municipal dog order found online for the Commune de Saint-Martin-d'Uriage (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Grenoble – Belledonne): from Les Seiglières (about 1,075 m) the waymarked path climbs through the woods past Cabane A. Bonnet to Chamrousse 1400 (about 1,404 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Seiglières: 2.5 km and about 320 m up to Chamrousse 1400, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14512581: Les Seiglières – Chamrousse 1400 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14512581" },
+        { label: "Commune de Saint-Martin-d'Uriage: published orders read for dogs", url: "https://mairie.saintmartinduriage.fr/connaitre-ma-mairie/publications/actes-reglementaires-delib/" },
+        { label: "Commune de Chamrousse: published orders read for dogs", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/140/162/23700108/Arrt+N23-069+lac+achard.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14512581), the waymarked line", url: "https://www.openstreetmap.org/relation/14512581" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.154513, lng: 5.871069, label: "Les Seiglières, Saint-Martin-d'Uriage, where the waymarked path starts" },
+      desc: "The waymarked path from Les Seiglières up through the woods past Cabane A. Bonnet to Chamrousse 1400, and back the same way: 5.0 km there and back with 320 m of climb, about 2 h 20."
+    },
+    'isere-au-nan-les-reys': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Au Nan – Les Reys”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Pierre-d'Entremont (no commune dog order on the paths). Parks: Parc naturel régional de Chartreuse (no dog rule). Roads: none tertiary or bigger; lanes 11%; no T2. The line is OSM hiking route (relation 14758295), 3.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 682–938 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 58% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Au Nan – Les Reys (Saint-Pierre-d'Entremont)",
+      distance: 6.2,
+      elevation: 256,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Au Nan to Les Reys (3.1 km). ORMA walks it there and back on the same path: 6.2 km with 256 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Au Nan (Saint-Pierre-d'Entremont), at about 682 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Préversin to Les Reys. Come back the same way.",
+        "switches": "The waymarked path signs at Au Nan; Préversin; Les Reys; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14758295 (relation 14758295), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14758295",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Au Nan, Saint-Pierre-d'Entremont, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 27 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Au Nan to Les Reys, about 3.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.1 km from Au Nan (about 682 m) to Les Reys (about 938 m). There and back on the same path: 6.2 km with 256 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14758295 (relation 14758295): OpenStreetMap hiking route 14758295 · network lwn",
+          "No municipal dog order found online for the Commune de Saint-Pierre-d'Entremont (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional de Chartreuse; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Chambéry – Bauges): from Au Nan (about 682 m) the waymarked path climbs through the woods past Préversin to Les Reys (about 938 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Au Nan: 3.1 km and about 256 m up to Les Reys, then the same way back, about 2 h 15 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 14758295: Au Nan – Les Reys (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14758295" },
+        { label: "Commune de Saint-Pierre-d'Entremont: published orders read for dogs", url: "https://saintpierredentremont.org/savoie/les-arretes-communaux-et-prefectoraux/" },
+        { label: "OpenStreetMap hiking route (relation 14758295), the waymarked line", url: "https://www.openstreetmap.org/relation/14758295" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.410976, lng: 5.852356, label: "Au Nan, Saint-Pierre-d'Entremont, where the waymarked path starts" },
+      desc: "The waymarked path from Au Nan up through the woods past Préversin to Les Reys, and back the same way: 6.2 km there and back with 256 m of climb, about 2 h 15."
+    },
+    'haute-savoie-lignieres-morat': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Haute-Savoie, Savoie, Isère and Hautes-Alpes), waymarked OSM routes batch 6).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Lignières – Morat”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Glières-Val-de-Borne (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 36%; no T2. The line is OSM hiking route (relation 17878408), 2.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 737–837 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (4% shared cells; ends checked against every catalogue walk). Shade 1% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lignières – Morat (Glières-Val-de-Borne)",
+      distance: 4.3,
+      elevation: 218,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Lignières to Morat (2.1 km). ORMA walks it there and back on the same path: 4.3 km with 218 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lignières (Glières-Val-de-Borne), at about 755 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Morat. The path climbs about 50 m to Morat, at about 807 m. Come back the same way.",
+        "switches": "The waymarked path signs at Lignières; Morat; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17878408 (relation 17878408), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17878408",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Lignières, Glières-Val-de-Borne, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Lignières to Morat, about 2.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.1 km from Lignières (about 755 m) to Morat (about 807 m). There and back on the same path: 4.3 km with 218 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17878408 (relation 17878408): OpenStreetMap hiking route 17878408 · network lwn",
+          "Commune de Glières-Val-de-Borne, arrêté municipal permanent n° 2025-110 (12 June 2025), art. 1–2: dogs banned, even on a lead, on the whole Sosay alpine pasture (Plateau de Cenise sector) every year from 1 June to 30 September, except herd and rescue dogs (“La présence de chiens, même tenus en laisse, est strictement interdite sur l'ensemble de l'alpage de Sosay”). This walk stays clear of those places (named OSM features measured against the line, 15 Dec 2026), so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Aravis – Annecy): from Lignières (about 755 m) the waymarked path runs across open slopes and pastures to Morat (about 807 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Lignières: 2.1 km and about 138 m up to Morat, then the same way back, about 1 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 17878408: Lignières – Morat (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17878408" },
+        { label: "Commune de Glières-Val-de-Borne: published orders read for dogs", url: "https://www.mairie-glieresvaldeborne.fr/IMG/pdf/2025-110_arrete_perm_interdictions_chiens_sosay-2.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17878408), the waymarked line", url: "https://www.openstreetmap.org/relation/17878408" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
+      desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
     }
   };
 

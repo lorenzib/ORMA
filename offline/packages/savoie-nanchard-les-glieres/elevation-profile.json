@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-nanchard-les-glieres",
+  "distanceKm": 3.1,
+  "ascentM": 50,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 986
+    },
+    {
+      "km": 0.1,
+      "elev": 980
+    },
+    {
+      "km": 0.2,
+      "elev": 986
+    },
+    {
+      "km": 0.5,
+      "elev": 1003
+    },
+    {
+      "km": 0.7,
+      "elev": 1005
+    },
+    {
+      "km": 1,
+      "elev": 1011
+    },
+    {
+      "km": 1.2,
+      "elev": 1000
+    },
+    {
+      "km": 1.4,
+      "elev": 1012
+    },
+    {
+      "km": 1.5,
+      "elev": 1020
+    },
+    {
+      "km": 1.6,
+      "elev": 1012
+    },
+    {
+      "km": 1.8,
+      "elev": 1003
+    },
+    {
+      "km": 2.1,
+      "elev": 1013
+    },
+    {
+      "km": 2.3,
+      "elev": 1004
+    },
+    {
+      "km": 2.5,
+      "elev": 1000
+    },
+    {
+      "km": 2.8,
+      "elev": 992
+    },
+    {
+      "km": 3,
+      "elev": 981
+    },
+    {
+      "km": 3.1,
+      "elev": 986
+    }
+  ]
+}
