@@ -436,7 +436,6 @@ window.ORMA_TRAIL_NAMES_IT = {
   "cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia": "1° Belvedere del Campanile di Val Montanaia da Parcheggio Rifugio Pordenone",
   "cinque-torri-assisted": "Giro dei tre rifugi alle Cinque Torri, con la seggiovia",
   "cinte-tesino-baita-della-pace": "La Baita della Pace su Cima Presa sopra Cinte Tesino",
-  "cison-di-valmarino-cai-tv1031-passo-scaletta": "Passo Scaletta da Capitello Santa Ottilia",
   "civezzano-sat-e471-montepiano": "Montepiano da Civezzano",
   "claut-cai-901-ricovero-casera-feron": "Ricovero Casera Feron da Ponte Feron",
   "claut-cai-960a-rifugio-pradut": "Rifugio Pradut da Lesis",

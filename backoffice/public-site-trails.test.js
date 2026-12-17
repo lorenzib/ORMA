@@ -981,8 +981,12 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    expect(catalogue).toHaveLength(3377);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3375);
+    // Then 3380 and 3378 with 3 walks on the purple-and-white paths of the
+    // Attimis and Faedis path map, the communes’ own network (owner rule of
+    // 15 Dec: a commune page names the route), drawn from the OSM line with
+    // all figures measured by ORMA (OSM east lane)
+    expect(catalogue).toHaveLength(3380);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3378);
   });
 
   test('requires the artwork the public trail page needs',()=>{

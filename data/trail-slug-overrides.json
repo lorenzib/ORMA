@@ -16350,6 +16350,21 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "name": "Sentiero dei Folletti loop from Subit",
+      "slug": "sentiero-dei-folletti-subit",
+      "gloss": "Attimis–Faedis path A11, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "name": "Sentiero della Strega loop from Subit",
+      "slug": "sentiero-della-strega-subit",
+      "gloss": "Attimis–Faedis path A12, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "name": "Chiesa di Sant'Anna from Subit",
+      "slug": "chiesa-di-sant-anna-subit",
+      "gloss": "Attimis–Faedis path A13 from Subit in the Valli del Torre, along through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way"
     }
   }
 }

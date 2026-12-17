@@ -26825,6 +26825,30 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit",
+      "quote": "Comuni di Attimis e Faedis · sentiero A11 · Anello 1: Sentiero dei Folletti-Piante Medicinali",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit",
+      "quote": "Comuni di Attimis e Faedis · sentiero A12 · Anello 2: Sentiero della Strega - Piante Tossiche",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Subit – Chiesa di Sant'Anna",
+      "quote": "Comuni di Attimis e Faedis · sentiero A13 · Sentiero delle piante agane - Le piante alimentari",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T04:20:00.000Z"
     }
   }
 }

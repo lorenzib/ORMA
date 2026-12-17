@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:48:31.747Z",
+  "generatedAt": "2026-12-17T18:44:40.174Z",
   "regions": {
     "dolomites": {
       "trailCount": 749,
@@ -1719,8 +1719,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 67,
-      "trails": "data/regions/friuli-trails.js?v=8f7726638263",
+      "trailCount": 70,
+      "trails": "data/regions/friuli-trails.js?v=43c501120f2f",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -1788,7 +1788,10 @@
         "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": "data/trail-details/santo-stefano-di-cadore-osmcai-197-malga-chiastellin.js?v=6d28831261c5",
         "paularo-osmcai-454-passo-pecol-di-chiaula": "data/trail-details/paularo-osmcai-454-passo-pecol-di-chiaula.js?v=027fb2654f9d",
         "resia-osmcai-738-forcella-praduline": "data/trail-details/resia-osmcai-738-forcella-praduline.js?v=f760e0d5701b",
-        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6"
+        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6",
+        "attimis-path-a11-sentiero-dei-folletti": "data/trail-details/attimis-path-a11-sentiero-dei-folletti.js?v=73725485cfdf",
+        "attimis-path-a12-sentiero-della-strega": "data/trail-details/attimis-path-a12-sentiero-della-strega.js?v=9bc8c743a20c",
+        "attimis-path-a13-chiesa-di-sant-anna": "data/trail-details/attimis-path-a13-chiesa-di-sant-anna.js?v=c25defe29b6f"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -5264,6 +5267,9 @@
     "paularo-osmcai-454-passo-pecol-di-chiaula": "friuli",
     "resia-osmcai-738-forcella-praduline": "friuli",
     "resia-osmcai-739a-ricovero-casera-nischiuarch": "friuli",
+    "attimis-path-a11-sentiero-dei-folletti": "friuli",
+    "attimis-path-a12-sentiero-della-strega": "friuli",
+    "attimis-path-a13-chiesa-di-sant-anna": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -10276,6 +10282,9 @@
     "isere-les-seiglieres-chamrousse-1400": "chamrousse-1400-from-les-seiglieres",
     "isere-au-nan-les-reys": "les-reys-from-au-nan",
     "haute-savoie-lignieres-morat": "morat-from-lignieres",
+    "attimis-path-a11-sentiero-dei-folletti": "sentiero-dei-folletti-subit",
+    "attimis-path-a12-sentiero-della-strega": "sentiero-della-strega-subit",
+    "attimis-path-a13-chiesa-di-sant-anna": "chiesa-di-sant-anna-subit",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -13655,6 +13664,9 @@
     "chamrousse-1400-from-les-seiglieres": "isere-les-seiglieres-chamrousse-1400",
     "les-reys-from-au-nan": "isere-au-nan-les-reys",
     "morat-from-lignieres": "haute-savoie-lignieres-morat",
+    "sentiero-dei-folletti-subit": "attimis-path-a11-sentiero-dei-folletti",
+    "sentiero-della-strega-subit": "attimis-path-a12-sentiero-della-strega",
+    "chiesa-di-sant-anna-subit": "attimis-path-a13-chiesa-di-sant-anna",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

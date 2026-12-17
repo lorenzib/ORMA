@@ -55,7 +55,6 @@
     // Valbelluna (DMO Dolomiti Bellunesi batch 1, 8 Dec 2026): OSM place nodes.
     ['Nevegal', 46.0927, 12.2810, 'Valbelluna – Nevegal', 'dolomites', 'belluno'],
     ['Valmorel (Limana)', 46.0543, 12.2281, 'Valbelluna – Valmorel', 'dolomites', 'belluno'],
-    ['Cison di Valmarino / Vallata', 45.9690, 12.1440, 'Vallata – Prealpi Trevigiane', 'dolomites', 'treviso'],
     ['Pieve di Cadore', 46.4276, 12.3730, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Forno di Zoldo / Val di Zoldo', 46.3486, 12.1846, 'Val di Zoldo', 'dolomites', 'belluno'],
     // Bolzano sat in 'Val di Fiemme – Latemar' and Vipiteno in 'Val di Funes –
