@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-san-romolo-monte-bignone",
+  "distanceKm": 6.6,
+  "ascentM": 505,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 779
+    },
+    {
+      "km": 0.5,
+      "elev": 871
+    },
+    {
+      "km": 1,
+      "elev": 918
+    },
+    {
+      "km": 1.5,
+      "elev": 979
+    },
+    {
+      "km": 2,
+      "elev": 1089
+    },
+    {
+      "km": 2.5,
+      "elev": 1204
+    },
+    {
+      "km": 3,
+      "elev": 1237
+    },
+    {
+      "km": 3.3,
+      "elev": 1276
+    },
+    {
+      "km": 3.5,
+      "elev": 1237
+    },
+    {
+      "km": 4,
+      "elev": 1209
+    },
+    {
+      "km": 4.5,
+      "elev": 1102
+    },
+    {
+      "km": 5,
+      "elev": 987
+    },
+    {
+      "km": 5.5,
+      "elev": 922
+    },
+    {
+      "km": 6.1,
+      "elev": 879
+    },
+    {
+      "km": 6.5,
+      "elev": 786
+    },
+    {
+      "km": 6.6,
+      "elev": 779
+    }
+  ]
+}

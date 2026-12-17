@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hauteprovence-328614",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.77,
+    "ascentM": 74,
+    "highestPointM": 1344,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 44.180863,
+    "lng": 6.62723,
+    "label": "The tourist office in Colmars-les-Alpes, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start crosses the D908 and runs through the lanes of Colmars: keep your dog on a short lead until you are on the track.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cascade de la Lance from Colmars-les-Alpes": "La Cascade de la Lance da Colmars-les-Alpes",
+    "The tourist office in Colmars-les-Alpes, the published start": "L’ufficio turistico di Colmars-les-Alpes, la partenza ufficiale",
+    "The start crosses the D908 and runs through the lanes of Colmars: keep your dog on a short lead until you are on the track.": "La partenza attraversa la D908 e passa per le stradine di Colmars: tieni il cane al guinzaglio corto finché non sei sulla pista."
+  }
+}

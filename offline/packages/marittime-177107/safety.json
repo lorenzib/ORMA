@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-177107",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.26,
+    "ascentM": 447,
+    "highestPointM": 1719,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 44.117839,
+    "lng": 7.934665,
+    "label": "The Rifugio Pian dell’Arma above Caprauna (1,339 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6 km of the loop is a mountain path (T2); above the Colla Bassa the path fades to a track marked by cairns among grass and outcrops: follow the cairns, and turn back in fog.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Armetta loop from Rifugio Pian dell’Arma": "L’anello del Monte Armetta dal Rifugio Pian dell’Arma",
+    "The Rifugio Pian dell’Arma above Caprauna (1,339 m), the published start": "Il Rifugio Pian dell’Arma sopra Caprauna (1.339 m), la partenza ufficiale",
+    "About 6 km of the loop is a mountain path (T2); above the Colla Bassa the path fades to a track marked by cairns among grass and outcrops: follow the cairns, and turn back in fog.": "Circa 6 km dell’anello sono sentiero di montagna (T2); sopra la Colla Bassa il sentiero si riduce a una traccia segnata da ometti tra erba e roccette: segui gli ometti e torna indietro se c’è nebbia.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.": "D’estate sui pascoli ci sono mucche: tieni il cane al guinzaglio corto vicino alle mandrie, aggirale con calma e richiudi i cancelli."
+  }
+}

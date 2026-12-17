@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261216-1">
+<link rel="stylesheet" href="styles.css?v=20261217-1">
 <style>
   /* Title, one line, then the table. Facts sit on the cream page; white is
      kept for the two buttons in each column (7 Dec 2026). */
@@ -35,6 +35,7 @@
   .compare-cell--unknown{color:#7C8479;font-weight:400;}
   .compare-cell--caution{color:#7A4D11;font-weight:600;}
   .compare-cell--match{font-weight:700;}
+  .compare-swipe{display:none;margin:0 0 8px;color:var(--accent);font:600 13px/1.3 var(--font-sans);}
   .compare-add{margin-top:16px;background:#fff;border-color:var(--paper-line);color:var(--ink);}
   .compare-add:hover{border-color:var(--ink);}
   .compare-empty{padding:28px 0;max-width:520px;}
@@ -47,8 +48,12 @@
     .compare-cell{font-size:15px;}
     .compare-cell small{font-size:13px;}
     .compare-head h2{font-size:16px;}
-    .compare-actions{flex-direction:column;}
-    .compare-actions .btn{width:100%;}
+    /* One small Open button, Remove as a plain link under it: two full-width
+       buttons per trail pushed the scores off the first screen. */
+    .compare-actions{flex-direction:column;align-items:flex-start;gap:4px;margin-top:10px;}
+    .compare-actions .btn{width:auto;min-height:36px;height:36px;padding:0 16px;font-size:14px;}
+    .compare-actions .compare-remove{min-height:32px;height:32px;padding:0;border:0;background:none;box-shadow:none;color:var(--ink-soft);font-weight:500;font-size:13.5px;text-decoration:underline;}
+    .compare-swipe{display:block;}
   }
 </style>
 </head>
@@ -65,7 +70,7 @@
 </div>
 
 <header class="compare-hero section-page-head content-canvas browse-canvas-head">
-  <ol class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="page.compare.breadcrumb"><li><a id="compareBack" href="browse-trails.html" data-i18n="browse.h1">Trails</a></li><li aria-current="page" data-i18n="browse.compare.go">Compare trails</li></ol>
+  <ol class="crumbs" aria-label="Breadcrumb" data-i18n-aria-label="page.compare.breadcrumb"><li><a id="compareBack" href="./?view=explore" data-i18n="topbar.tab.explore">Explore</a></li><li aria-current="page" data-i18n="browse.compare.go">Compare trails</li></ol>
   <h1 data-i18n="browse.compare.go">Compare trails</h1>
   <p class="section-page-subtitle" data-i18n="page.compare.putTheFactsBesideEach">“Not listed” means ORMA does not have that fact yet, so don’t count on it.</p>
 </header>
@@ -159,6 +164,6 @@
 <script src="regional-trails-loader.js?v=20261104-1" data-default-region="all"></script>
 <script src="comparison-state.js?v=20260815-4" defer></script>
 <script src="comparison-model.js?v=20261207-1" defer></script>
-<script src="trail-weather-window.js?v=20261106-2" defer></script><script src="homepage-conditions.js?v=20260906-2" defer></script><script src="compare-page.js?v=20261208-1" defer></script>
+<script src="trail-weather-window.js?v=20261106-2" defer></script><script src="homepage-conditions.js?v=20260906-2" defer></script><script src="compare-page.js?v=20261217-1" defer></script>
 </body>
 </html>

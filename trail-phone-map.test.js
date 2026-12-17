@@ -172,7 +172,13 @@ describe('one column of icons on the map; map type on the full-screen map only',
 
   test('the photo tile takes the top-left corner', () => {
     expect(general).toContain('html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}');
-    expect(phoneCss).toContain('html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}');
+    // On a phone it sits right of the round back arrow (16 Dec 2026).
+    expect(phoneCss).toContain('html.tl-d .td2 .trail-map-box .tl-phototile{left:64px;}');
+    // The website's top bar stays on the trail page: no bottom tabs there (17 Dec 2026).
+    expect(read('trail-layout.css')).not.toContain('html.tl-d body:has(.td2) .topnav{display:none;}');
+    expect(read('trail-mobile.css')).toContain('html.orma-app body.mtrail-active .topnav{display:none;}');
+    expect(read('trail-layout.js')).toContain("back.className = 'tl-back';");
+    expect(read('trail-mobile.js')).not.toContain('mtrailTop');
   });
 
   test('water is only what lies within 150 m of the walk', () => {

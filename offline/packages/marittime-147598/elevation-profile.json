@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-147598",
+  "distanceKm": 3.8,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 986
+    },
+    {
+      "km": 0.3,
+      "elev": 1044
+    },
+    {
+      "km": 0.6,
+      "elev": 1092
+    },
+    {
+      "km": 0.9,
+      "elev": 1146
+    },
+    {
+      "km": 1.2,
+      "elev": 1127
+    },
+    {
+      "km": 1.5,
+      "elev": 1211
+    },
+    {
+      "km": 1.8,
+      "elev": 1246
+    },
+    {
+      "km": 2,
+      "elev": 1222
+    },
+    {
+      "km": 2.2,
+      "elev": 1284
+    },
+    {
+      "km": 2.3,
+      "elev": 1231
+    },
+    {
+      "km": 2.6,
+      "elev": 1185
+    },
+    {
+      "km": 2.9,
+      "elev": 1104
+    },
+    {
+      "km": 3.2,
+      "elev": 1055
+    },
+    {
+      "km": 3.5,
+      "elev": 981
+    },
+    {
+      "km": 3.7,
+      "elev": 976
+    },
+    {
+      "km": 3.8,
+      "elev": 986
+    }
+  ]
+}

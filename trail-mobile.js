@@ -2,10 +2,11 @@
    the Claude Design prototype "ORMA Trail Detail (Logged in) - Mobile".
 
    Same pattern as homepage-mobile.js: purely additive chrome on top of the
-   desktop .td2 layout. Injects a compact top bar (back · brand · dog
-   avatar) and a scroll progress bar. The complete set of
-   real trail actions stays in the hero, so mobile has the same capabilities
-   as desktop without mirrored handlers. All visual re-layout lives in
+   desktop .td2 layout. It used to add its own top bar (back · brand · dog
+   avatar); since 16 Dec 2026 guest and member share one top on a phone, the
+   round back arrow on the map (trail-layout.js), as in the app. The complete
+   set of real trail actions stays in the hero, so mobile has the same
+   capabilities as desktop without mirrored handlers. All visual re-layout lives in
    trail-mobile.css under
    body.mtrail-active. Activates only for signed-in visitors (the same
    dolopaws-profile-summary signal trail-detail-ui.js already uses); guests
@@ -97,61 +98,16 @@
     return !!(s && s.hasProfile);
   }
 
-  function dogAvatarHtml(){
-    var s = profileSummary();
-    var active = s && Array.isArray(s.dogs)
-      ? (s.dogs.find(function(dog){ return dog.id === s.activeDogId; }) || s.dogs[0])
-      : null;
-    var name = active && active.name ? String(active.name) : (s && s.name ? String(s.name) : '');
-    var photo = active && typeof active.photo === 'string' && active.photo.indexOf('data:image/') === 0
-      ? active.photo : null;
-    if(photo) return '<span class="av" style="background-image:url(' + photo + ')" aria-hidden="true"></span>';
-    return '<span class="av" aria-hidden="true">' + (name ? name.charAt(0).toUpperCase() : (window.ormaDogAvatarSvg || '')) + '</span>';
-  }
-
-  function ensureUi(){
-    if(!document.getElementById('mtrailTop')){
-      var top = document.createElement('div');
-      top.className = 'mtrail-top';
-      top.id = 'mtrailTop';
-      top.innerHTML =
-        '<a class="back" href="./?view=explore">← <span>' + tx('Explore') + '</span></a>' +
-        '<a class="brand" href="/"><img src="logo.svg" alt="">ORMA</a>' +
-        '<a class="avlink" href="account.html" aria-label="' + tx('Your account') + '">' + dogAvatarHtml() + '</a>' +
-        '<div class="mtrail-progress" aria-hidden="true"><span id="mtrailProgress"></span></div>';
-      document.body.insertBefore(top, document.body.firstChild);
-    }
-  }
-
-  function measure(){
-    var top = document.getElementById('mtrailTop');
-    if(top) document.body.style.setProperty('--mtrail-top', top.offsetHeight + 'px');
-  }
-
-  function onScroll(){
-    if(!active) return;
-    var fill = document.getElementById('mtrailProgress');
-    if(!fill) return;
-    var doc = document.documentElement;
-    var max = (doc.scrollHeight - window.innerHeight) || 1;
-    var pct = Math.max(0, Math.min(1, (window.scrollY || doc.scrollTop || 0) / max));
-    fill.style.width = (pct * 100).toFixed(1) + '%';
-  }
-
   function activate(){
     if(active) return;
     active = true;
-    ensureUi();
     document.body.classList.add('mtrail-active');
-    measure();
-    setTimeout(function(){ if(active){ measure(); onScroll(); } }, 120);
   }
 
   function deactivate(){
     if(!active) return;
     active = false;
     document.body.classList.remove('mtrail-active');
-    document.body.style.removeProperty('--mtrail-top');
   }
 
   function update(){
@@ -167,8 +123,7 @@
   if(mq.addEventListener) mq.addEventListener('change', update);
   else if(mq.addListener) mq.addListener(update);
   window.addEventListener('dolopaws-auth-changed', function(){ setTimeout(update, 0); });
-  window.addEventListener('resize', function(){ update(); if(active) measure(); });
-  window.addEventListener('scroll', onScroll, { passive: true });
+  window.addEventListener('resize', update);
 
   update();
 })();

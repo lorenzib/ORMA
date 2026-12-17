@@ -682,6 +682,22 @@
         "highPoint": 1806
       }
     },
+    "anniviers-chandolin-botanical-yellow": {
+      "highPoint": 2171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2171
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -696,6 +712,26 @@
         ],
         "likelihood": "likely",
         "highPoint": 2511
+      }
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "highPoint": 2009,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Anniviers Tourisme, Chandolin - Percorso ad anello dei Mayens n. 26 (Outdooractive, periodo consigliato April to November)",
+          "url": "https://www.outdooractive.com/it/r/800049278",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "anniviers-grimentz-giro-di-roua": {
@@ -4126,6 +4162,21 @@
         }
       }
     },
+    "bellinzona-selvasecca-lucomagno": {
+      "highPoint": 1941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1941
+      }
+    },
     "bellwald-egga-fieschertal-st-anna": {
       "highPoint": 1590,
       "snow": {
@@ -6043,6 +6094,184 @@
         }
       }
     },
+    "ch-oa-11807480": {
+      "highPoint": 2028,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2028
+      }
+    },
+    "ch-oa-15655904": {
+      "highPoint": 1387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1387
+      }
+    },
+    "ch-oa-19255897": {
+      "highPoint": 1212,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1212
+      }
+    },
+    "ch-oa-25084699": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "ch-oa-25219509": {
+      "highPoint": 859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 859
+      }
+    },
+    "ch-oa-256314233": {
+      "highPoint": 1219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1219
+      }
+    },
+    "ch-oa-256315297": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "ch-oa-45783155": {
+      "highPoint": 1340,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1340
+      }
+    },
+    "ch-oa-59558787": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
+      }
+    },
+    "ch-oa-65360968": {
+      "highPoint": 1515,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bellinzona e Valli Turismo, Sentiero Nante-Alpe Nuova (SvizzeraMobile 452): a prepared winter path with no months given, default November to April (owner, 4 Dec 2026)",
+          "url": "https://www.outdooractive.com/it/r/65360968",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "ch-oa-66883919": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
+    "ch-oa-67530344": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
+    "ch-oa-800134614": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
+      }
+    },
+    "ch-oa-802066398": {
+      "highPoint": 1356,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1356
+      }
+    },
     "chies-d-alpago-osmcai-934-dente-di-venal": {
       "highPoint": 1868,
       "snow": {
@@ -6212,21 +6441,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1410
-      }
-    },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "highPoint": 1857,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1857
       }
     },
     "comano-terme-sat-o410-ex-malga-lomasone": {
@@ -6548,6 +6762,59 @@
           "url": "https://www.outdooractive.com/it/r/59097614",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "highPoint": 1316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1316
+      }
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "highPoint": 1754,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Diemtigtal, Esperienza yodel GrimmiJutz (Outdooractive): the trail is open from the end of May to the end of October",
+          "url": "https://www.outdooractive.com/it/r/803163694",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
+      }
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "highPoint": 1395,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1395
       }
     },
     "dmo-belluno-anello-monte-pezza": {
@@ -12835,6 +13102,30 @@
         "highPoint": 1922
       }
     },
+    "heidiland-bad-ragaz-guschachopf": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
+      }
+    },
+    "heidiland-mels-chapfensee": {
+      "highPoint": 1128,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1128
+      }
+    },
     "heidiland-sargans-mels-wine-route": {
       "highPoint": 568,
       "recommended": {
@@ -13037,6 +13328,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "highPoint": 1848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1848
       }
     },
     "iseo-sarnico-croce-predore": {
@@ -17140,18 +17446,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1658
-      }
-    },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "highPoint": 1591,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1591
       }
     },
     "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
@@ -22788,6 +23082,18 @@
         "highPoint": 589
       }
     },
+    "lugano-montecenerino-strada-storica": {
+      "highPoint": 675,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 675
+      }
+    },
     "lugano-novaggio-sentiero-meraviglie": {
       "highPoint": 648,
       "snow": {
@@ -22810,6 +23116,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 747
+      }
+    },
+    "lugano-san-zeno-nature-trail": {
+      "highPoint": 560,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 560
       }
     },
     "lugano-sentiero-olivo": {
@@ -34600,22 +34918,6 @@
         "highPoint": 1501
       }
     },
-    "pinzolo-sat-o277-lago-ritort": {
-      "highPoint": 2060,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2060
-      }
-    },
     "pinzolo-sat-o355-malga-scale-ruderi": {
       "highPoint": 1668,
       "snow": {
@@ -35342,21 +35644,6 @@
         "highPoint": 1666
       }
     },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "highPoint": 1964,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1964
-      }
-    },
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
       "highPoint": 1301,
       "snow": {
@@ -35658,6 +35945,18 @@
         "highPoint": 166
       }
     },
+    "provence-beaumont-de-pertuis-collines": {
+      "highPoint": 525,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 525
+      }
+    },
     "provence-belvedere-de-treguier-moustiers-sainte-marie": {
       "highPoint": 738,
       "snow": {
@@ -35728,6 +36027,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 826
+      }
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "highPoint": 206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 206
       }
     },
     "provence-boucle-de-boumandariel": {
@@ -36326,6 +36637,18 @@
         "highPoint": 237
       }
     },
+    "provence-cucuron-vaugines-pelerinage": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
+      }
+    },
     "provence-dalle-a-empreintes-viens": {
       "highPoint": 671,
       "snow": {
@@ -36522,6 +36845,18 @@
         "highPoint": 702
       }
     },
+    "provence-forteresse-de-mornas": {
+      "highPoint": 183,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 183
+      }
+    },
     "provence-fregourieres-ponteves": {
       "highPoint": 485,
       "snow": {
@@ -36618,6 +36953,18 @@
         "highPoint": 1073
       }
     },
+    "provence-gypse-mormoiron": {
+      "highPoint": 338,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 338
+      }
+    },
     "provence-hameaux-de-sauze": {
       "highPoint": 1561,
       "snow": {
@@ -36678,6 +37025,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 759
+      }
+    },
+    "provence-la-parisienne-velleron": {
+      "highPoint": 166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 166
       }
     },
     "provence-la-rouerie-l-escale": {
@@ -37262,6 +37621,18 @@
         "highPoint": 961
       }
     },
+    "provence-plateau-des-courens-beaumes": {
+      "highPoint": 273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 273
+      }
+    },
     "provence-pointe-grenier-la-madrague": {
       "highPoint": 32,
       "snow": {
@@ -37661,6 +38032,18 @@
         "highPoint": 1629
       }
     },
+    "provence-sources-du-riou-aurel": {
+      "highPoint": 844,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 844
+      }
+    },
     "provence-sources-du-rouveiret-digne-les-bains": {
       "highPoint": 1104,
       "snow": {
@@ -37710,6 +38093,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1896
+      }
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "highPoint": 318,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 318
+      }
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "highPoint": 710,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 710
       }
     },
     "provence-tour-de-gauron-bergue": {
@@ -37772,6 +38179,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 906
+      }
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "highPoint": 253,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 253
       }
     },
     "provence-tour-de-praconteau-peyruis": {
@@ -41509,6 +41928,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 798
+      }
+    },
+    "ticino-melano-cascata-del-botto": {
+      "highPoint": 511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 511
       }
     },
     "tolmezzo-cai-459-tolmezzo": {

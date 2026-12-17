@@ -1152,6 +1152,7 @@
     ['Villes-sur-Auzon', 44.0658, 5.2572, 'Mont Ventoux', 'provence', 'vaucluse'],
     ['Mazan', 44.0528, 5.1333, 'Mont Ventoux', 'provence', 'vaucluse'],
     ['Aubignan', 44.0962, 5.0331, 'Mont Ventoux', 'provence', 'vaucluse'],
+    ['Mornas', 44.2026, 4.7279, 'Massif d’Uchaux', 'provence', 'vaucluse'],
     ['Brantes', 44.1861, 5.3315, 'Mont Ventoux', 'provence', 'vaucluse'],
     ['Savoillan', 44.1778, 5.3707, 'Mont Ventoux', 'provence', 'vaucluse'],
     ['Saint-Léger-du-Ventoux', 44.2027, 5.2749, 'Mont Ventoux', 'provence', 'vaucluse'],

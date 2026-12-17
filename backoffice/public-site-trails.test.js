@@ -981,10 +981,29 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    // Then 3378 and 3376 with 1 walk on a CAI waymarked path that no
+    // Then 3374 and 3372 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    // Then 3373 and 3371 without Santo Stefano d'Aveto to Passo della Roncalla,
+    // a duplicate of the Monte Maggiorasca walk (redirects there).
+    // Then 3384 and 3382 with more walks in Provence & Côte d’Azur: the
+    // hills of the Vaucluse, from the Luberon and the Monts de Vaucluse to
+    // the Dentelles and the foot of the Ventoux.
+    // Then 3398 and 3396 with fourteen photo-held Swiss walks built with
+    // their route map (holds-switzerland-1): Heiligenschwendi, Saanenmöser,
+    // Kandersteg, Trun, Vella, Surcuolm, Rueun, Schwanden, Oberhofen,
+    // Bönigen, Mathon, Malvaglia and Nante.
+    // Then 3411 and 3409 with thirteen Swiss walks held only for a photo,
+    // built with their route map: the Selvasecca reserve on the Lucomagno,
+    // four walks at Grimmialp and Riedli in the Diemtigtal, the
+    // Montecenerino, the Cascata del Botto and the San Zeno trail in
+    // Ticino, Wilerallmi – Oberbärgli above Lake Thun, the Guschachopf and
+    // the Chapfensee in Heidiland, and two loops at Chandolin.
+    // Then 3412 and 3410 with 1 walk on a CAI waymarked path that no
     // published register lists (OSM east lane)
-    expect(catalogue).toHaveLength(3378);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3376);
+    expect(catalogue).toHaveLength(3412);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3410);
   });
 
   test('requires the artwork the public trail page needs',()=>{
