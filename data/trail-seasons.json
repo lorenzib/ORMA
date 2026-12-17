@@ -35610,6 +35610,18 @@
         "highPoint": 1016
       }
     },
+    "provence-barrage-de-malpasset-frejus": {
+      "highPoint": 141,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 141
+      }
+    },
     "provence-barre-de-cuers": {
       "highPoint": 617,
       "snow": {
@@ -35836,6 +35848,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 461
+      }
+    },
+    "provence-cap-dramont-saint-raphael": {
+      "highPoint": 106,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 106
       }
     },
     "provence-caramantran-digne-les-bains": {
@@ -36090,6 +36114,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 989
+      }
+    },
+    "provence-circuit-des-3-lacs-puget-sur-argens": {
+      "highPoint": 137,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 137
       }
     },
     "provence-circuit-des-bruyeres-chateau-arnoux": {
@@ -36486,6 +36522,18 @@
         "highPoint": 1626
       }
     },
+    "provence-foret-du-defens-lieutenante-puget-sur-argens": {
+      "highPoint": 167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 167
+      }
+    },
     "provence-foret-du-pelenc": {
       "highPoint": 552,
       "snow": {
@@ -36508,6 +36556,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 702
+      }
+    },
+    "provence-foret-royale-saint-paul-en-foret": {
+      "highPoint": 323,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 323
       }
     },
     "provence-fregourieres-ponteves": {
@@ -36558,6 +36618,18 @@
         "highPoint": 775
       }
     },
+    "provence-grand-defens-dramont-saint-raphael": {
+      "highPoint": 156,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 156
+      }
+    },
     "provence-grand-palier-lieuche": {
       "highPoint": 1140,
       "snow": {
@@ -36568,6 +36640,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1140
+      }
+    },
+    "provence-grand-tour-de-lours-saint-raphael": {
+      "highPoint": 465,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 465
       }
     },
     "provence-grande-pinede-saint-etienne-du-gres": {
@@ -36692,6 +36776,18 @@
         "highPoint": 1373
       }
     },
+    "provence-lac-de-meaulx-saint-paul-en-foret": {
+      "highPoint": 219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 219
+      }
+    },
     "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie": {
       "highPoint": 771,
       "snow": {
@@ -36726,6 +36822,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1162
+      }
+    },
+    "provence-lac-du-rioutard-saint-paul-en-foret": {
+      "highPoint": 307,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 307
+      }
+    },
+    "provence-lac-perrin-roquebrune-sur-argens": {
+      "highPoint": 12,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 12
       }
     },
     "provence-lagnes-sentier-decouverte": {
@@ -36896,6 +37016,18 @@
         "highPoint": 707
       }
     },
+    "provence-mont-aigre-testanier-frejus": {
+      "highPoint": 441,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 441
+      }
+    },
     "provence-mont-chauve-aspremont": {
       "highPoint": 829,
       "snow": {
@@ -36980,6 +37112,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1531
+      }
+    },
+    "provence-mont-vinaigre-testanier-frejus": {
+      "highPoint": 575,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 575
       }
     },
     "provence-montagne-de-thiey": {
@@ -37202,6 +37346,18 @@
         "highPoint": 900
       }
     },
+    "provence-pierre-du-coucou-bagnols-en-foret": {
+      "highPoint": 413,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 413
+      }
+    },
     "provence-plateau-de-briasq-escragnolles": {
       "highPoint": 1042,
       "snow": {
@@ -37298,6 +37454,18 @@
         "highPoint": 102
       }
     },
+    "provence-pont-des-tuves-montauroux": {
+      "highPoint": 390,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 390
+      }
+    },
     "provence-pre-du-bois-verdaches": {
       "highPoint": 1521,
       "snow": {
@@ -37374,6 +37542,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 473
+      }
+    },
+    "provence-rastel-dagay-antheor-saint-raphael": {
+      "highPoint": 256,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 256
       }
     },
     "provence-ravin-de-la-piche-faucon-du-caire": {

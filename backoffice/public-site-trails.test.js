@@ -981,8 +981,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    expect(catalogue).toHaveLength(3377);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3375);
+    // Then 3392 and 3390 with more walks in Provence & Côte d’Azur: the red
+    // rocks of the Estérel above the sea, and the lakes and oak woods of
+    // the Pays de Fayence.
+    expect(catalogue).toHaveLength(3392);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3390);
   });
 
   test('requires the artwork the public trail page needs',()=>{

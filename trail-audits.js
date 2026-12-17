@@ -272454,6 +272454,1001 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'provence-foret-royale-saint-paul-en-foret': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Promenade : La Forêt Royale – Saint-Paul-en-Forêt”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop on forest tracks from the parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt; the stem out to the Fontcounille marker is walked both ways, as the page says. The page gives 8 km, 243 m and 2 h 30, Moyen; measured on the board’s GPX 7.97 km and 133 m: the climb is off by more than 40%, so the measured figures are used (8.0 km, 133 m, 2:15 DIN time; the page gives 8 km). Commune: Saint-Paul-en-Forêt (Var). Roads, as the page gives them: the D55 only to reach the start; the walk is on wide forest tracks (G521 “Forêt Royale” and the Fontcounille and Castel-Diaou tracks), passing a first house in the Fontcounille valley and a forest house. A walk in the pine and oak forest (high point 322 m) with a view down onto the Lac de Méaulx; not a village stroll. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "D55 – piste de la Forêt Royale – vallon de Fontcounille – Hubac de Castel-Diaou (Saint-Paul-en-Forêt)",
+      distance: 8,
+      elevation: 133,
+      hours: '2.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on forest tracks with a stem walked both ways, from the D55 through the Forêt Royale to the Fontcounille valley and over a col above the Lac de Méaulx, as the board publishes it (8 km; measured 133 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Saint-Paul-en-Forêt take the D55 towards Draguignan for about 3 km; just after the stone bridge turn left onto the dirt track “DFCI 535” and park there, the page’s start.",
+        "sequence": "From the parking, carry on along the “Forêt Royale” track G521 past the barrier as far as a junction of three tracks. There, leave the Lac de Méaulx track on your right and keep straight on across the ford of the Endre. At the SPF water tank, leave the Souliès track on the left and take the wide track on the right (arrow for the viewpoint). At the next junction ignore the “Ubac d’Agay” track on the left and keep straight on to the Fontcounille marker. Keep straight on along the track up the Fontcounille valley to a first house. There, turn right onto the wide track along the valley of the Hubac de Castel-Diaou to a junction with a water tank. Turn right on the track and over a col, leaving the forest house on your right; from here there is a view straight down onto the Lac de Méaulx. Follow the track down into the Fontcounille valley back to the marker you passed on the way out, then go back the same way to the parking.",
+        "switches": "Along track G521 past the barrier to the three-track junction; straight on (Méaulx track right) across the Endre ford; right at the SPF water tank (Souliès track left); straight past the Ubac d’Agay track to the Fontcounille marker; straight up the Fontcounille valley to the first house; right along the Hubac de Castel-Diaou valley to the water tank; right over the col past the forest house, view of the Lac de Méaulx; down to the Fontcounille marker; back the same way.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Promenade : La Forêt Royale – Saint-Paul-en-Forêt (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-foret-royale-saint-paul-en-foret/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the col by the forest house down onto the Lac de Méaulx among the pines and oaks): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8 km from The parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt, as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 19 OSM ways along the published line, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the parking off the D55, follow forest track G521 “Forêt Royale” past the barrier and across the Endre to the Fontcounille marker, then round by the Fontcounille and Castel-Diaou tracks over the col and back down the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8 km loop, 243 m of climb, 2 h 30, Moyen, between 194 m and 322 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 8.0 km and 133 m of climb, used here with the 2:15 h DIN time. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Promenade : La Forêt Royale – Saint-Paul-en-Forêt” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Promenade : La Forêt Royale – Saint-Paul-en-Forêt» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Wide forest tracks",
+      shadeDescription: "The page describes the whole walk as wooded with pines and oaks; the wide tracks leave some stretches in the sun.",
+      terrainDescription: "Wide forest tracks through a forest of pines and oaks, across the Endre and up the quiet Fontcounille valley. The loop crosses a col by a forest house with a view straight down onto the Lac de Méaulx, then drops back into the valley.",
+      waterDescription: "The walk crosses the Endre at a ford near the start; the page gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "The tracks are wide and easy for dogs; keep yours close where the walk passes the house in the Fontcounille valley and the forest house.",
+      tips: "Park on the DFCI 535 track just after the stone bridge on the D55, about 3 km from Saint-Paul-en-Forêt: 8 km with 133 m of climb measured, about 2:15 h (the page gives 243 m and 2 h 30), Moyen. Spring and autumn suit it best.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Promenade : La Forêt Royale – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-foret-royale-saint-paul-en-foret/" },
+        { label: "Estérel Côte d’Azur: Promenade : La Forêt Royale – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-foret-royale-saint-paul-en-foret/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.569894, lng: 6.661091, label: "The parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt, the published start" },
+      desc: "A loop on wide forest tracks from the D55 near Saint-Paul-en-Forêt through pine and oak woods and up the Fontcounille valley, over a col above the Lac de Méaulx: 8 km, 2:15 h measured on Estérel Côte d’Azur’s line."
+    },
+    'provence-pierre-du-coucou-bagnols-en-foret': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Promenade  La Pierre du Coucou – Bagnols-en-Forêt”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop from the cemetery car park of Bagnols-en-Forêt, with a short spur to the oppidum walked both ways as the page says. The page gives 6.5 km, 150 m and 2 h 30, Moyen; measured on the board’s GPX 6.34 km and 177 m, within the tolerances, so the page’s figures are used. The page gives no coordinates for the start: the start point is taken from the first point of the board’s GPX (43.5301, 6.6911). Commune: Bagnols-en-Forêt (Var). Roads, as the page gives them: the Petit Roc track, paths, then about 400 m on the tarmac Bayonne track before a gated path back to the car park; no D-road. A hill walk in the forest (high point 413 m) past a millstone quarry with unfinished millstones still in the rock to the remains of a Celtic fortified settlement, with views of the Mont Vinaigre, the Rocher de Roquebrune and Fréjus; not a village stroll. The page warns of a steep climb to the quarry and a few rocky passages. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du cimetière – piste du Petit Roc – Col de la Pierre du Coucou – meulière – Oppidum de la Forteresse (Bagnols-en-Forêt)",
+      distance: 6.5,
+      elevation: 150,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Bagnols-en-Forêt up to the Col de la Pierre du Coucou, the millstone quarry and the Oppidum de la Forteresse and back by the Bayonne track, as the board publishes it (6.5 km, 150 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the cemetery car park in Bagnols-en-Forêt, the page’s start.",
+        "sequence": "From the car park, turn left onto the Petit Roc track. At the fork with a signpost, bear right. At the Col de la Pierre du Coucou, take the path on the right and follow it up a steep climb to the old millstone quarry, where unfinished millstones are still attached to the rock. Carry on to the junction for the Oppidum de la Forteresse and turn right up to the oppidum, the remains of a fortified Celtic settlement with a wide view. Come back down the same way to the junction and turn right, following the path to the next junction, signposted “Retour Aire Parking”. Turn right there towards the car park on a path going down to the Bayonne track, which is tarmac, and follow it for about 400 m. Before the first house, turn right onto the path with a barrier, which leads you back to the car park.",
+        "switches": "Left on the Petit Roc track; right at the signposted fork; right at the Col de la Pierre du Coucou, steeply up to the millstone quarry; right at the junction up to the oppidum and back; right along the path to the “Retour Aire Parking” sign; right down to the Bayonne track, about 400 m on tarmac; right before the first house on the gated path to the car park.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Promenade  La Pierre du Coucou – Bagnols-en-Forêt (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-pierre-du-coucou-bagnols-en-foret/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the unfinished millstones still cut into the rock at the old quarry above Bagnols-en-Forêt): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.5 km from The cemetery car park of Bagnols-en-Forêt, as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 20 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the cemetery car park, follow the Petit Roc track to the Col de la Pierre du Coucou, then the path up past the millstone quarry to the Oppidum de la Forteresse and back down by the “Retour Aire Parking” signs and the Bayonne track, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.5 km loop, 150 m of climb, 2 h 30, Moyen, between 261 m and 413 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 6.3 km and 177 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Promenade  La Pierre du Coucou – Bagnols-en-Forêt” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Promenade  La Pierre du Coucou – Bagnols-en-Forêt» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The climb from the Col de la Pierre du Coucou to the millstone quarry is steep, and the page warns of a few rocky passages: take your time and help your dog where needed","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest tracks and rocky hill paths",
+      shadeDescription: "The page gives no detail on shade; the walk is in the forest, with open views at the oppidum.",
+      terrainDescription: "A forest track leads to the Col de la Pierre du Coucou, then a steep path climbs past an old millstone quarry, where unfinished millstones are still attached to the rock, to the remains of a Celtic hill fort. From the top there is a wide view over the Mont Vinaigre, the Rocher de Roquebrune, Bagnols-en-Forêt and Fréjus.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The last part follows the tarmac Bayonne track for about 400 m near houses: keep your dog on a lead there.",
+      tips: "Start at the cemetery car park in Bagnols-en-Forêt: 6.5 km with 150 m of climb, 2 h 30 as the tourist office lists, Moyen. The page reminds walkers to check whether the massifs are open before setting out.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Promenade  La Pierre du Coucou – Bagnols-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-pierre-du-coucou-bagnols-en-foret/" },
+        { label: "Estérel Côte d’Azur: Promenade  La Pierre du Coucou – Bagnols-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-pierre-du-coucou-bagnols-en-foret/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.82,"note":"the short there-and-back to the old millstone quarry below the Oppidum de la Forteresse"},{"km":2.11,"note":"the there-and-back up to the Oppidum de la Forteresse"}],
+      startPoint: { lat: 43.530024, lng: 6.6911, label: "The cemetery car park of Bagnols-en-Forêt, the published start" },
+      desc: "A loop from Bagnols-en-Forêt up through the forest past an old millstone quarry to a Celtic hill fort with views to Fréjus and the Rocher de Roquebrune: 6.5 km, 2 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-lac-de-meaulx-saint-paul-en-foret': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop from the parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt, round the Lac de Méaulx and back along the Endre; the first and last stretch of track is walked both ways. The page gives 7 km, 205 m and 2 h 30, Moyen; measured on the board’s GPX 7.25 km and 86 m: the climb is off by more than 40%, so the measured figures are used (7.3 km, 86 m, 2:00 DIN time; the page gives 7 km). Commune: Saint-Paul-en-Forêt (Var). Roads, as the page gives them: the D55 only to reach the start; the walk is on forest tracks (G521, G535), paths along the lake and the Endre, and across the dam. A lake and river walk in pine and oak woods (high point 219 m); not a village stroll. The page warns of a steep, slippery stony descent below the dam, fords, and advises not to walk it in rain; it says fishing is regulated and swimming is banned in the lake. The page’s optional side trips (picnic area past the dam, a 300 m viewpoint spur) are left out. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "D55 – piste G535 – Lac de Méaulx – barrage – Endre (Saint-Paul-en-Forêt)",
+      distance: 7.3,
+      elevation: 86,
+      hours: '2',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from the D55 round the Lac de Méaulx, over its dam and back up the Endre, with the first stretch of track walked both ways, as the board publishes it (7 km; measured 86 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Saint-Paul-en-Forêt take the D55 towards Draguignan for about 3 km; just after the stone bridge turn left onto the dirt track “DFCI 535” and park there, the page’s start.",
+        "sequence": "From the parking, carry on along the “Forêt Royale” track G521 past the barrier to a junction of three tracks, and turn right onto track G535 “Lac de Méaulx”. At the second junction keep straight on along the Lac de Méaulx track, leaving the shooting range on your left. At the fork in the Goure valley, ignore the dead end on the left and keep straight on; at the three-way split just after, take the track on the right, going up. Follow it for a while above the lake and through several fords to a big junction with a G535 sign. Turn left there and follow the west shore of the lake to a sharp hairpin bend going up to the right by the outlet tower. A few metres up the hairpin, take the path down on the left (yellow waymarks) to the outlet tower and its footbridge, and below it go onto the dam. Cross the dam and take the climb on the right (signpost). After a few metres you reach a fork: go right, down the stony path, which is steep and slippery, above the Endre into the valley opposite the ford. Cross the ford below the dam’s spillway, take the path opposite and go up the Endre to the right (signpost “Draille du Berger”) to a fork; keep straight on along the path up the Endre through the woods to a junction with a wooden information board by a ford on your right. Cross the stream and go straight on to a wide track. Turn left on it and keep straight on until you pass a water tank on your right. By the tank, take the path on the left, which crosses the stream again on a concrete footbridge. At the junction, keep straight on along the track you came out on, back to the parking.",
+        "switches": "Along G521 past the barrier to the three-track junction; right on G535 “Lac de Méaulx”; straight on past the shooting range; straight on in the Goure valley, then right and up at the split; above the lake through the fords to the G535 junction; left along the west shore to the hairpin by the outlet tower; left down (yellow) to the footbridge and the dam; across the dam, right up at the signpost; right down the steep stony path to the ford; across, up the Endre (“Draille du Berger”), straight on through the woods to the ford with the information board; across to the wide track, left past the water tank; left over the concrete footbridge; straight on along the outward track to the parking.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-de-meaulx-saint-paul-en-foret/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Lac de Méaulx among the pines and oaks, seen from the track above the west shore or from the dam): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.3 km from The parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt, as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 15 OSM ways along the published line, 7.4 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the parking off the D55, follow forest track G521 to the junction and then G535 “Lac de Méaulx” above the lake, left along the west shore to the dam (yellow waymarks down to the outlet tower), then back up the Endre by the “Draille du Berger” path to the outward track, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km loop, 205 m of climb, 2 h 30, Moyen, between 191 m and 219 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 7.3 km and 86 m of climb, used here with the 2:00 h DIN time. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Below the dam a stony path drops steeply and is slippery, and the walk crosses several fords: the page advises against it in rain","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest tracks, lakeside and riverside paths with fords",
+      shadeDescription: "The page describes the area as wooded with pines and oaks; the path along the Endre runs under the trees.",
+      terrainDescription: "Forest tracks lead through pine and oak woods to the Lac de Méaulx and along its west shore to the dam, which you cross by the outlet tower. A steep stony path then drops to a ford on the Endre, and a woodland path follows the river back up to the outward track.",
+      waterDescription: "The walk follows the lake and the Endre and crosses several fords; the page gives no drinking water point. Bring water and a bowl for your dog.",
+      dogNotes: "The page says swimming is banned in the lake: keep your dog out of the water there. Help your dog on the steep stony descent below the dam.",
+      tips: "Park on the DFCI 535 track just after the stone bridge on the D55, about 3 km from Saint-Paul-en-Forêt: 7.3 km with 86 m of climb measured, about 2 h (the page gives 7 km, 205 m and 2 h 30), Moyen. Don’t go after rain: the fords and the stony descents become difficult.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-de-meaulx-saint-paul-en-foret/" },
+        { label: "Estérel Côte d’Azur: Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-de-meaulx-saint-paul-en-foret/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.56987, lng: 6.661193, label: "The parking on the DFCI 535 track off the D55, about 3 km from Saint-Paul-en-Forêt, the published start" },
+      desc: "A loop on forest tracks and woodland paths from the D55 near Saint-Paul-en-Forêt round the Lac de Méaulx, over its dam and back up the Endre: 7.3 km, 2 h measured on Estérel Côte d’Azur’s line."
+    },
+    'provence-lac-du-rioutard-saint-paul-en-foret': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): from the dirt car park on the Chemin de la Tyre down a track to the Lac du Rioutard, round the lake on the arrowed botanical trail and back up the same way, as the page says. The page gives 3 km, 92 m and 1 h 30, no level; measured on the board’s GPX 2.78 km and 36 m: the climb is off by more than 40%, so the measured figures are used (2.8 km, 36 m, 0:45 DIN time; the page gives 3 km and 1 h 30). Commune: Saint-Paul-en-Forêt (Var). Roads, as the page gives them: the D4 and the Vigne de Maure road only to reach the start; the walk itself is on a track and the lakeside path. A short lake walk in pine and oak woods (high point 307 m) with a picnic table by the water; not a village stroll. The page says fishing is regulated and swimming is banned in the lake. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin de la Tyre – Lac du Rioutard – sentier botanique (Saint-Paul-en-Forêt)",
+      distance: 2.8,
+      elevation: 36,
+      hours: '0.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A short walk down to the Lac du Rioutard, round the lake and back up the same track, as the board publishes it (3 km on the page, 2.8 km measured; measured 36 m of climb, 0:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Saint-Paul-en-Forêt take the D4 towards Bagnols; at the edge of the village turn right down the “Vigne de Maure” road and follow it to the Chemin de la Tyre, where you turn right to the dirt car park, the page’s start.",
+        "sequence": "From the car park, go to the information panel at the start of the track and follow the track downhill to the lake, at the spillway. From the lakeside, cross the spillway and walk all the way round the lake on the arrowed botanical trail. Then go back up to the car park the way you came.",
+        "switches": "From the car park to the panel; down the track to the spillway; across it and round the lake on the botanical trail; back up the same track.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-du-rioutard-saint-paul-en-foret/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Lac du Rioutard among the pines and oaks, seen from the botanical trail by the spillway): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.8 km from The dirt car park on the Chemin de la Tyre (Saint-Paul-en-Forêt), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 9 OSM ways along the published line, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Chemin de la Tyre, follow the track down from the information panel to the spillway, then the arrowed botanical trail round the Lac du Rioutard and back up the same track, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3 km, 92 m of climb, 1 h 30, between 257 m and 307 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 2.8 km and 36 m of climb, used here with the 0:45 h DIN time. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest track and lakeside path",
+      shadeDescription: "The page describes the area as wooded with pines and oaks.",
+      terrainDescription: "A track goes down through pine and oak woods to the Lac du Rioutard. An arrowed botanical trail goes all the way round the lake, with a picnic table by the water.",
+      waterDescription: "The walk goes round a lake, but the page gives no drinking water point: bring water and a bowl for your dog.",
+      dogNotes: "The page says swimming is banned in the lake: keep your dog out of the water.",
+      tips: "Park on the Chemin de la Tyre below Saint-Paul-en-Forêt: 2.8 km with 36 m of climb measured, about 45 min walking (the page gives 3 km, 92 m and 1 h 30). There is a picnic table by the lake.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-du-rioutard-saint-paul-en-foret/" },
+        { label: "Estérel Côte d’Azur: Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-du-rioutard-saint-paul-en-foret/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.559885, lng: 6.689956, label: "The dirt car park on the Chemin de la Tyre (Saint-Paul-en-Forêt), the published start" },
+      desc: "A short walk from below Saint-Paul-en-Forêt down through the woods to the Lac du Rioutard and round it on a botanical trail: 2.8 km, 45 min measured on Estérel Côte d’Azur’s line."
+    },
+    'provence-pont-des-tuves-montauroux': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Promenade : Le pont des Tuves – Montauroux”, drawn on 28 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop from the car park of the Défens stadium in Montauroux down to the Pont des Tuves and back. The page gives 6 km, 250 m and 2 h 30, Moyen; measured on the board’s GPX 5.74 km and 225 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 6 km). Commune: Montauroux (Var). Roads, as the page gives them: the start is at the end of the stadium road (chemin du stade), from where a wide track continues; the end comes back by a track onto the stadium road; the rest is paths and wide tracks, no D-road. A valley walk in the woods (high point 391 m) down to an old bridge, a tufa waterfall and caves, with remains of old mills along the river; not a village stroll. The page warns of a steep, stony descent and climb and of slippery ground near the waterfall and the banks after rain. The page’s optional 750 m side trip from the water tank is left out. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stade du Défens – citerne – Pont des Tuves – cascade de tuf (Montauroux)",
+      distance: 5.7,
+      elevation: 250,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Montauroux stadium down to the Pont des Tuves and its waterfall and back up a wooded valley, as the board publishes it (6 km on the page, 5.7 km measured; 250 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the village of Montauroux follow the signs for the Défens municipal stadium along the chemin du stade and park by the stadium at the end of the road, the page’s start.",
+        "sequence": "From the stadium, head for the wide track that carries on from the road and follow it to the water tank. At the junction by the tank, take the path on the right and go down it through the woods; it is fairly steep and stony, and comes out on a wide track at a flat area. There, take the path going down on the left (signpost) and follow the signs to the Pont des Tuves. Cross the bridge to see the waterfall on the other bank. Cross back over the bridge and climb back to the flat area (200 m), then take the wide track straight on. Follow it straight on to a junction with a signpost “Parking Stade”: the sign is on the right of the track after the huts and hard to see. Turn right onto the path that climbs along a wooded valley. At the next signpost take the path on the right towards “Parking stade”. The path comes out on a track, which in turn comes out on the stadium road.",
+        "switches": "Along the wide track from the stadium road to the water tank; right on the steep stony path down through the woods to the flat area; left down (signpost) to the Pont des Tuves; across to the waterfall and back; up to the flat area, then straight on along the wide track; right at the “Parking Stade” sign after the huts, up the wooded valley; right at the next signpost; track back to the stadium road.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Promenade : Le pont des Tuves – Montauroux (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-pont-des-tuves-montauroux/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the old stone Pont des Tuves over the river with the tufa waterfall on the far bank): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.7 km from The car park of the Montauroux stadium (stade du Défens), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 28 OSM ways along the published line, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the stadium car park, follow the wide track to the water tank, then the path down to the signposted Pont des Tuves, and back up by the wide track and the “Parking Stade” signs through a wooded valley, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 250 m of climb, 2 h 30, Moyen, between 173 m and 391 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 5.7 km and 225 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Promenade : Le pont des Tuves – Montauroux” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Promenade : Le pont des Tuves – Montauroux» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (28 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The descent to the river and the climb back are steep and stony, and the ground near the waterfall and the banks is slippery after rain or a storm","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Woodland paths and wide tracks to a river gorge",
+      shadeDescription: "The page describes the paths as running through woods; the wide tracks are more open.",
+      terrainDescription: "A wide track and then a steep, stony path lead down through the woods to the river, where the old Pont des Tuves crosses to a waterfall of tufa and small caves. Along the river are remains of old mills. The way back follows a wide track and a path up a wooded valley.",
+      waterDescription: "The walk goes down to the river and the waterfall, but the page gives no drinking water point: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close on the bridge and near the waterfall, where the banks can be slippery.",
+      tips: "Start at the Défens stadium car park in Montauroux: 5.7 km (the page gives 6 km) with 250 m of climb, 2 h 30 as the tourist office lists, Moyen. Look out for the small “Parking Stade” sign on the right of the track after the huts on the way back.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Promenade : Le pont des Tuves – Montauroux", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-pont-des-tuves-montauroux/" },
+        { label: "Estérel Côte d’Azur: Promenade : Le pont des Tuves – Montauroux", url: "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-pont-des-tuves-montauroux/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.05,"note":"across the Pont des Tuves to the waterfall and back"}],
+      startPoint: { lat: 43.633363, lng: 6.782094, label: "The car park of the Montauroux stadium (stade du Défens), the published start" },
+      desc: "A loop from the Montauroux stadium down through the woods to the old Pont des Tuves and its tufa waterfall, and back up a wooded valley: 5.7 km, 2 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-lac-perrin-roquebrune-sur-argens': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Autour du Lac Perrin”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a there-and-back walk from the Lac Perrin car park along the lake to the far shore and a wooded area by the Argens, back the same way as the page says; the board’s GPX is drawn out and back. The page gives 5 km, 25 m and 1 h 15, no level; measured on the board’s GPX 5.40 km and 0 m (the walk is flat, between 8 m and 12 m): the km is within tolerance and the climb difference is only 25 m on a flat walk, so the page’s climb and time are used with the measured km (the page gives 5 km). Commune: Roquebrune-sur-Argens (Var). Roads, as the page gives them: the access road from the 4 Chemins roundabout to the car park; on the walk, the Chemin du Lac behind the lake restaurant, then the Palayson and Iscle du Content tracks along the lake. A flat lake and riverside walk with wooded banks and a view of the Rocher de Roquebrune; no hill. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking du Lac Perrin – piste de Palayson – piste Iscle du Content – berges de l’Argens (Roquebrune-sur-Argens)",
+      distance: 5.4,
+      elevation: 25,
+      hours: '1.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A flat walk along the Lac Perrin to the wooded banks of the Argens, with a short loop at the far end and the rest walked back the same way, as the board publishes it (5 km on the page, 5.4 km measured; 25 m of climb, 1:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the 4 Chemins roundabout, follow the signs for Roquebrune-sur-Argens and Les Issambres and carry straight on for 1.3 km to the Lac Perrin car park on your right, the page’s start.",
+        "sequence": "From the car park, turn right and go behind the lake restaurant along the Chemin du Lac. Keep straight on, bearing slightly left onto the Piste de Palayson along the lake shore; there are several benches at the start with views over the lake. Carry on along the Iscle du Content track to the end of the lake and on along the opposite shore. When you reach a wider wooded area by the Argens, have a look round, then go back the way you came to the car park.",
+        "switches": "Right behind the restaurant on the Chemin du Lac; slightly left on the Piste de Palayson along the shore; on along the Iscle du Content track to the end of the lake and the far shore; turn round in the wooded area by the Argens; back the same way.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Autour du Lac Perrin (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-autour-du-lac-perrin/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Lac Perrin from the benches near the start, with the red Rocher de Roquebrune behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.4 km from The Lac Perrin car park (Roquebrune-sur-Argens), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 8 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Lac Perrin car park, follow the Chemin du Lac and then the Palayson and Iscle du Content tracks along the lake to the wooded banks of the Argens, then back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5 km there and back, 25 m of climb, 1 h 15, between 8 m and 12 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 5.4 km, flat. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Autour du Lac Perrin” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Randonnée : Autour du Lac Perrin» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Flat lakeside tracks",
+      shadeDescription: "The page gives no detail on shade; the far end by the Argens is wooded.",
+      terrainDescription: "A flat walk on tracks along the shores of the Lac Perrin, with benches at the start looking across the water to the Rocher de Roquebrune. At the far end the path reaches the wooded banks of the Argens.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "The start is by the lake restaurant and its car park: keep your dog on a lead there.",
+      tips: "Start at the Lac Perrin car park, 1.3 km from the 4 Chemins roundabout: 5.4 km there and back (the page gives 5 km), flat, 1 h 15 as the tourist office lists. A good easy walk for older dogs; go early in summer.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Autour du Lac Perrin", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-autour-du-lac-perrin/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Autour du Lac Perrin", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-autour-du-lac-perrin/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.452045, lng: 6.632238, label: "The Lac Perrin car park (Roquebrune-sur-Argens), the published start" },
+      desc: "A flat walk from Roquebrune-sur-Argens along the shores of the Lac Perrin to the wooded banks of the Argens and back, with views of the Rocher de Roquebrune: 5.4 km, 1 h 15 as Estérel Côte d’Azur lists."
+    },
+    'provence-barrage-de-malpasset-frejus': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Boucle du Barrage de Malpasset”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop from the car park under the A8 at the end of the D37 above Fréjus, past the remains of the Malpasset dam, across the Reyran and back over the belvedere. The page gives 4.45 km, 140 m and 1 h 45, Moyen; measured on the board’s GPX 4.46 km and 160 m, within the tolerances, so the page’s figures are used. Commune: Fréjus (Var). Massif de l’Estérel (the dam site on the Reyran at its north-west edge). Roads, as the page gives them: the D37 only to reach the car park; on the walk, paths and the Route du Malpasset, which the page calls a track (piste) climbing in bends to the belvedere and back to the start. A walk in the garrigue of the Reyran valley (high point 142 m) past the huge concrete and iron blocks of the broken dam, with panels on the geology and on why the dam failed; the ruins are part of the landscape, not a village stroll. No flocks in the page text. Dog rule: Saint-Raphaël tourist office, dogs on a lead in the Estérel massif.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking sous l’A8 – barrage de Malpasset – Reyran – route du Malpasset – belvédère (Fréjus)",
+      distance: 4.5,
+      elevation: 140,
+      hours: '1.75',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem walked both ways, from the A8 car park past the ruins of the Malpasset dam, across the Reyran and back over the belvedere, as the board publishes it (4.45 km, 140 m of climb, 1:45 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From the motorway roundabout at Fréjus (exit 38), follow the signs for the “Barrage de Malpasset” along the D37 to the car park under the A8, the page’s start.",
+        "sequence": "From the car park under the A8, head for the barrier and the sign for the Malpasset site and follow that path. Take the first fork on the right: this path takes you to the foot of the dam, past many blocks of concrete and iron from the old structure. At the dam, follow the path on the right to cross over to the other side. Cross the Reyran stream and follow the path for about 320 m to the DFCI water tank at the junction with the Route du Malpasset. Turn left and follow the bends of the Route du Malpasset up to the promontory above the dam, with a striking view of what is left of it. Carry on along the same track back to the start.",
+        "switches": "Through the barrier at the Malpasset sign; first fork right to the foot of the dam, past the concrete blocks; right across the dam site; across the Reyran, about 320 m to the DFCI water tank; left up the bends of the Route du Malpasset to the belvedere; on along the same track back to the car park.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Boucle du Barrage de Malpasset (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-boucle-du-barrage-de-malpasset/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the broken arch of the Malpasset dam above the Reyran, seen from the belvedere on the Route du Malpasset): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The car park under the A8 at the end of the D37 (Fréjus), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 19 OSM ways along the published line, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park under the A8, follow the path through the barrier and right to the foot of the Malpasset dam, across the Reyran to the DFCI water tank, then left up the Route du Malpasset track to the belvedere and back to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4.45 km loop, 140 m of climb, 1 h 45, Moyen, between 40 m and 142 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 4.5 km and 160 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Boucle du Barrage de Malpasset” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Randonnée : Boucle du Barrage de Malpasset» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel» on saint-raphael.com: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse»",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Paths and a forest track in a rocky valley",
+      shadeDescription: "Mostly open garrigue in the Reyran valley, with little shade.",
+      terrainDescription: "Paths lead up the Reyran valley through the scattered concrete and iron blocks of the Malpasset dam, which broke, with panels on the rocks and on why it failed. After crossing the Reyran, a track climbs in bends to a belvedere with a striking view over the remains of the dam.",
+      waterDescription: "The walk crosses the Reyran stream, but the page gives no drinking water point: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). Mind your dog among the concrete blocks and iron of the old dam.",
+      tips: "Start at the car park under the A8 at the end of the D37 (from exit 38 at Fréjus): 4.45 km with 140 m of climb, 1 h 45 as the tourist office lists, Moyen. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Boucle du Barrage de Malpasset", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-boucle-du-barrage-de-malpasset/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Boucle du Barrage de Malpasset", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-boucle-du-barrage-de-malpasset/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.504434, lng: 6.757046, label: "The car park under the A8 at the end of the D37 (Fréjus), the published start" },
+      desc: "A loop above Fréjus past the ruins of the Malpasset dam, across the Reyran and up to a viewpoint over the broken wall: 4.5 km, 1 h 45 as Estérel Côte d’Azur lists."
+    },
+    'provence-cap-dramont-saint-raphael': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Cap Dramont”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop round Cap Dramont from Camp Long beach, up to the semaphore and back past the Port du Poussaï. The page gives 3.8 km, 151 m and 2 h, no level; measured on the board’s GPX 4.02 km and 185 m, within the tolerances, so the page’s figures are used. Commune: Saint-Raphaël (Var). Massif de l’Estérel (Cap Dramont, at the sea edge of the massif). Roads, as the page gives them: the coast road and the allée Robinson only to reach the car park; on the walk, the yellow-waymarked coast path, then a tarmac track up to the semaphore and along the south side of the cape (closed to traffic; by the GPX about 1.5 km of the 3.8 km, under half), then a path back to the start; no town streets or promenade. A coastal headland walk (high point 110 m) on red rock above the sea with views over the Var coast; not a village stroll. The clifftop path narrows on the climb. No flocks in the page text. Dog rule: Saint-Raphaël tourist office, dogs on a lead in the Estérel massif.
+      // The stored line follows the board’s own line, 99% and 100%.
+      area: "Plage du Camp Long – sentier du littoral – Sémaphore du Dramont – Port du Poussaï (Saint-Raphaël)",
+      distance: 3.8,
+      elevation: 151,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round Cap Dramont from Camp Long beach, up to the semaphore and back past the Port du Poussaï, as the board publishes it (3.8 km, 151 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Drive along the coast road towards Agay to Le Dramont; turn right at the “Tiki plage” sign and park at the end of the allée Robinson by Camp Long beach, the page’s start. By bus: line 21, stop Camp Long; by train: TER, stop “Le Dramont”.",
+        "sequence": "Take the small yellow-waymarked path along the shore. It follows the shape of the rock and comes out on a ledge above the sea. Carry on to the right, climbing the path as it narrows. At the top, bear left: the path now runs along the top of the cliff with wide views. At the next junction, take the path on the right that climbs to the tarmac track. Walk up to the semaphore and go round it on the right for the panorama. Come back down to the junction and carry on to the right along the tarmac track above the south side of Cap Dramont. At the end of the track, make the short detour to the left to the Port du Poussaï, a small colourful harbour, then come back and take the path on the right that leads you back to the start.",
+        "switches": "Yellow coast path from the beach along the rock to the ledge; right, up the narrowing path; left at the top along the clifftop; right up to the tarmac track; up to the semaphore, round it on the right; back down, right along the tarmac track on the south side; detour left to the Port du Poussaï; right on the path back to the start.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Cap Dramont (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-cap-dramont/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the red rocks of Cap Dramont above the sea from the clifftop path, with the Île d’Or offshore): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.8 km from Camp Long beach, car park at the end of the allée Robinson (Saint-Raphaël), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 25 OSM ways along the published line, 3.7 km, with 99% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Camp Long beach, follow the yellow waymarks along the coast path and the clifftop, then the tarmac track up to the Dramont semaphore and along the south side of the cape down to the Port du Poussaï and the path back, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.8 km loop, 151 m of climb, 2 h, between 5 m and 110 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 4.0 km and 185 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Cap Dramont” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Randonnée : Cap Dramont» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel» on saint-raphael.com: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse»",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The coast path narrows as it climbs and then runs along the top of the cliff: keep your dog close and on the path","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Coast path, clifftop path and a tarmac track",
+      shadeDescription: "Mostly open on the rocks above the sea, with little shade.",
+      terrainDescription: "A small path follows the red rock of the shore, then climbs and runs along the top of the cliff with wide views over the Var coast. A tarmac track leads up to the Dramont semaphore and back down along the south side of the cape, with a short detour to the little harbour of Le Poussaï among the mimosas.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). On the clifftop keep your dog right by you.",
+      tips: "Start at Camp Long beach, at the end of the allée Robinson (or bus 21, stop Camp Long, or the TER to Le Dramont): 3.8 km with 151 m of climb, 2 h as the tourist office lists. Best from autumn to spring, early in the day.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Cap Dramont", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-cap-dramont/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Cap Dramont", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-cap-dramont/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.18,"note":"the there-and-back up to the Sémaphore du Dramont"},{"km":2.43,"note":"the short detour to the Port du Poussaï"}],
+      startPoint: { lat: 43.419369, lng: 6.858108, label: "Camp Long beach, car park at the end of the allée Robinson (Saint-Raphaël), the published start" },
+      desc: "A loop round the red rocks of Cap Dramont from Camp Long beach, along the clifftop and up to the semaphore, back past the little port of Le Poussaï: 3.8 km, 2 h as Estérel Côte d’Azur lists."
+    },
+    'provence-circuit-des-3-lacs-puget-sur-argens': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Circuit des 3 lacs”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop on tracks from the Aire Guy Manganelli opposite the entrance of the Domaine de la Lieutenante, past three small lakes; the Piste des Lauriers is walked both ways, as the page says. The page gives 6 km, 77 m and 2 h 30, no level (it calls it easy); measured on the board’s GPX 6.12 km and 76 m, within the tolerances, so the page’s climb and time are used with the measured km (the page gives 6 km). Commune: Puget-sur-Argens (Var). Roads, as the page gives them: the Boulevard Général Leclerc only to reach the start; the walk is on tracks (Lauriers, La Griotte, Beaumeruine) and a short path. A low hill walk (between 70 m and 137 m) on tracks past three small lakes; not a village stroll. The page recommends it for families with a dog and calls it ideal in summer; there is a picnic area next to the car park. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire Guy Manganelli – piste des Lauriers – piste La Griotte – piste de la Beaumeruine (Puget-sur-Argens)",
+      distance: 6.1,
+      elevation: 77,
+      hours: '2.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on tracks past three small lakes, with the Piste des Lauriers walked both ways, as the board publishes it (6 km on the page, 6.1 km measured; 77 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From Puget-sur-Argens take the Boulevard Général Leclerc to the Domaine de la Lieutenante and park at the car park opposite its entrance, by the Aire Guy Manganelli picnic area, the page’s start.",
+        "sequence": "Start along the Piste des Lauriers. At the second junction turn left and carry on for about 1 km, then turn left and straight away right onto the La Griotte track. After about 500 m turn right and walk along the first small lake. At the next junction turn left, then 400 m further on turn right onto a small path. It brings you to the Beaumeruine track, which runs past the second and third small lakes. Back on the Piste des Lauriers, return the way you came to the car park.",
+        "switches": "Along the Piste des Lauriers; left at the second junction, about 1 km; left and at once right on the La Griotte track; right after about 500 m, along the first lake; left at the next junction; right after 400 m on a small path; along the Beaumeruine track past the second and third lakes; back along the Piste des Lauriers to the car park.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Circuit des 3 lacs (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-circuit-des-3-lacs/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (one of the three small lakes beside the Beaumeruine track, with the woods around it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from The Aire Guy Manganelli opposite the Domaine de la Lieutenante (Puget-sur-Argens), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 12 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aire Guy Manganelli, follow the Piste des Lauriers and the La Griotte track to the first lake, then a small path to the Beaumeruine track past the other two lakes and back along the Piste des Lauriers, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 77 m of climb, 2 h 30, between 70 m and 137 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 6.1 km and 76 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Circuit des 3 lacs” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Randonnée : Circuit des 3 lacs» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Easy tracks and a short path",
+      shadeDescription: "The page gives no detail on shade; it calls the walk ideal in summer.",
+      terrainDescription: "Easy tracks wind through the low hills above Puget-sur-Argens past three small lakes, with a short stretch on a narrow path between them. The page says the route has no particular difficulty.",
+      waterDescription: "The walk passes three small lakes, but the page gives no drinking water point: bring water and a bowl for your dog.",
+      dogNotes: "The tourist office recommends this walk for families with a dog. Keep yours close at the car park and picnic area at the start.",
+      tips: "Start at the Aire Guy Manganelli opposite the Domaine de la Lieutenante: 6.1 km (the page gives 6 km) with 77 m of climb, 2 h 30 as the tourist office lists, easy. There is a picnic area next to the car park.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Circuit des 3 lacs", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-circuit-des-3-lacs/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Circuit des 3 lacs", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-circuit-des-3-lacs/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.496703, lng: 6.695872, label: "The Aire Guy Manganelli opposite the Domaine de la Lieutenante (Puget-sur-Argens), the published start" },
+      desc: "An easy loop on tracks above Puget-sur-Argens past three small lakes, one the tourist office recommends for families with a dog: 6.1 km, 2 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-grand-defens-dramont-saint-raphael': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Du Grand Défens au Dramont”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae): a loop from the Grand Défens track in Saint-Raphaël over the ridge to the belvedere above the Dramont and back by the Crapa; the stretch from the Aiguebonne ford to the belvedere is walked both ways, as the page says. The page gives 8.7 km, 290 m and 2 h 30, Moyen; measured on the board’s GPX 8.64 km and 208 m, within the tolerances, so the page’s figures are used. Commune: Saint-Raphaël (Var). Massif de l’Estérel (the Grand Défens and Dramont hills). Roads, as the page gives them: the avenue Léo Lagrange to park; on the walk, forest tracks H465 “Grands Défens” and H462 “Petits Caous”, paths, two fords, and 700 m on a path alongside a small tarmac road (not on it); no D-road. A hill walk in the Estérel (high point 158 m) with views over the bay of Saint-Raphaël and Fréjus and the Dramont; not a village stroll. The page names a clear 300 m steep descent through heather and a path going down steeply from the DFCI lookout. The page’s note that you can follow the main track or the parallel path above it near the Crapa covers the same route. No flocks in the page text. Dog rule: Saint-Raphaël tourist office, dogs on a lead in the Estérel massif.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piste du Grand Défens – antenne TDF – poste DFCI – vallon d’Aiguebonne – belvédère du Dramont – Crapa (Saint-Raphaël)",
+      distance: 8.7,
+      elevation: 290,
+      hours: '2.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Grand Défens over the ridge and down to the Vallon d’Aiguebonne, out to the belvedere above the Dramont and back by the Crapa, as the board publishes it (8.7 km, 290 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park on the avenue Léo Lagrange in Saint-Raphaël (bus lines 10 or 12, stop “Athéna”) and walk to the start of the Piste du Grand Défens, the page’s start.",
+        "sequence": "Take track H465 “Grands Défens”, which climbs towards the TDF mast, reached after 600 m, then carry on for another 500 m to the next junction. Turn left to climb onto the ridge and reach the DFCI fire lookout post. After the post, carry on along a narrower path that drops clearly towards the edge of the quarry. You reach the main track (don’t take it): stay a few dozen metres to the left along the quarry, then take the clear path through the heather, first above the quarry and then down to the left, steeply, for 300 m. At the bottom turn left into the valley, cross the ford and you join the Vallon d’Aiguebonne track. Turn left on track H462 “Petits Caous”, which climbs gently to the next junction. Keep straight on for 600 m, then turn right to cross another ford. Follow the track as it climbs, bears right, then left by the overhang. At the next junction of tracks, take the one in front of you: it climbs for 500 m towards the water tower; carry on for a few hundred metres to the belvedere. Turn round and walk back to the ford in the Vallon d’Aiguebonne. Don’t take the path back up: carry on along the lower way until you come close to a small tarmac road. Take the small path on the right that runs alongside the road for 700 m. You reach the Crapa, an outdoor fitness and walking area; pass its little pond and stay on the main track. At the end, at the hairpin bend, take the short cut on the right back to the start.",
+        "switches": "Up track H465 past the TDF mast, 500 m on to the junction; left up the ridge to the DFCI lookout; down the narrower path to the quarry; a few dozen metres left along the quarry, then the heather path steeply down for 300 m; left in the valley, across the ford to the Vallon d’Aiguebonne track; left on H462 “Petits Caous”; straight on 600 m, right across the second ford; up the track, right, then left at the overhang; straight on at the junction, 500 m up towards the water tower and on to the belvedere; back to the Aiguebonne ford; the lower way to the small road; right on the path alongside it for 700 m; past the Crapa pond on the main track; right at the hairpin on the short cut to the start.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Du Grand Défens au Dramont (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-du-grand-defens-au-dramont/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the belvedere over the red rocks of the Dramont and the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.7 km from The start of the Piste du Grand Défens, parking on the avenue Léo Lagrange (Saint-Raphaël), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 27 OSM ways along the published line, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the avenue Léo Lagrange, follow track H465 “Grands Défens” up past the TDF mast to the DFCI lookout, then down by the quarry and the heather path to the Vallon d’Aiguebonne and along track H462 “Petits Caous” to the Dramont belvedere, and back by the ford and the Crapa, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.7 km loop, 290 m of climb, 2 h 30, Moyen, between 53 m and 158 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 8.6 km and 208 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Du Grand Défens au Dramont” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d'Azur tourism office, walk page «Randonnée : Du Grand Défens au Dramont» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel» on saint-raphael.com: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse»",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","After the DFCI lookout a narrower path drops clearly, and the heather path below the quarry goes steeply down for 300 m; the walk also crosses two fords","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","From September to March, driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest tracks and steeper heather paths",
+      shadeDescription: "Mostly open on the ridge and the heather slopes, with some shade in the valleys.",
+      terrainDescription: "Forest tracks climb from the edge of Saint-Raphaël past a TDF mast to a ridge with a DFCI fire lookout and views over the bay of Saint-Raphaël and Fréjus. Narrower paths drop past a quarry and through the heather into the Vallon d’Aiguebonne, and a track climbs to a belvedere looking out over the Dramont. The way back passes the small pond of the Crapa.",
+      waterDescription: "The walk crosses two fords and passes the Crapa pond, but the page gives no drinking water point: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). Near the start and the Crapa the walk is close to the town and a small road.",
+      tips: "Park on the avenue Léo Lagrange (bus 10 or 12, stop Athéna): 8.7 km with 290 m of climb, 2 h 30 as the tourist office lists, Moyen. The page warns that the massif can be closed on hot, windy summer days: check before you go.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Du Grand Défens au Dramont", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-du-grand-defens-au-dramont/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Du Grand Défens au Dramont", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-du-grand-defens-au-dramont/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":4.33,"note":"out to the belvedere above the Dramont and back to the ford in the Vallon d’Aiguebonne"}],
+      startPoint: { lat: 43.433577, lng: 6.809227, label: "The start of the Piste du Grand Défens, parking on the avenue Léo Lagrange (Saint-Raphaël), the published start" },
+      desc: "A loop from Saint-Raphaël up over the Grand Défens ridge and down through the heather to the Vallon d’Aiguebonne, out to a belvedere above the Dramont and back past the Crapa pond: 8.7 km, 2 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-grand-tour-de-lours-saint-raphael': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Grand Tour de l’Ours”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae GPX): a loop in the eastern Massif de l’Estérel; the page gives 8.5 km, 500 m and 4 h 30, Difficile; measured on the board’s GPX 8.33 km and 517 m, within the tolerances, so the page’s figures are used. Start: the page labels it “Parking du Col de Notre-Dame”, but its GPS point (43.474951, 6.924650), its access text (small car park by Le Trayas station) and the first steps all start at Le Trayas station; the Col Notre-Dame car park is reached after about 2 km, so the station car park is given as the start. Commune: Saint-Raphaël (Var). Waymarks: yellow, then blue up the Pic de l’Ours and round the antenna, then yellow again, as the page says. Roads, as the page gives them: the tarmac car park at the Col Notre-Dame; a short stretch on the summit road towards the antenna (no length given, the blue path leaves it round the antenna); the road crossed at the Col des Lentisques; the rest is track and path. A mountain walk (high point 463 m measured) through pines and maquis with sea views; the page calls the direct climb of the Pic de l’Ours steep. No flocks in the page text. Dog rule: in the Massif de l’Estérel, so the Saint-Raphaël tourist office’s lead line applies (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gare du Trayas – Col Notre-Dame – Pic de l’Ours – Dent de l’Ours – Col des Lentisques (Saint-Raphaël)",
+      distance: 8.5,
+      elevation: 500,
+      hours: '4.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem walked both ways, from Le Trayas up to the Pic de l’Ours, along a balcony path below the Dent de l’Ours and back down towards the sea, as the board publishes it (8.5 km, 500 m of climb, 4:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small car park by Le Trayas station, reached by the road that climbs from the Corniche d’Or at the hotel “Le Relais des Calanques”; the TER stops at Le Trayas too.",
+        "sequence": "From the station, take the track that runs beside the railway towards the Pic de l’Ours. After about 300 m, turn right onto a yellow-waymarked path. About 450 m further on, at a fork with a cairn, turn sharp right, still on the yellow waymarks (straight on is marked with a yellow cross). The path gains height with views to the mountains of the Mercantour in the distance and, after about 1.3 km, reaches the tarmac car park at the Col Notre-Dame, with a picnic table. At the information board, take the blue path towards the Pic de l’Ours and, 50 m on at the junction, turn left on “Pic de l’Ours direct”. The climb is steep, through pines on a clear path, up to the top and its wide view from the Îles de Lérins to the bay of Saint-Raphaël and Fréjus. Carry on along the road towards the antenna and take the blue path that goes round the antenna on the right; it leads you down to the foot of the huge rock of the Dent de l’Ours. Turn left onto the yellow waymarks and follow the balcony path, partly shaded, with views into the heart of the massif. After about 3 km you reach a road at the Col des Lentisques: cross it and take the track going down, still on yellow. It drops towards the sea and brings you back to the start.",
+        "switches": "Track beside the railway; right on yellow after 300 m; sharp right at the cairn after 450 m; up to the Col Notre-Dame car park; blue path, left on “Pic de l’Ours direct”; steep climb to the top; road towards the antenna, blue path round it on the right down to the Dent de l’Ours; left on the yellow balcony path; across the road at the Col des Lentisques; down the yellow track to the start.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Grand Tour de l’Ours (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-grand-tour-de-lours/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the red rock of the Dent de l’Ours above the balcony path, or the view from the Pic de l’Ours over the Îles de Lérins and the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.5 km from The small car park by Le Trayas station (Saint-Raphaël), the published start point, as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 25 OSM ways along the published line, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Le Trayas station, follow the yellow waymarks up to the Col Notre-Dame, then the blue “Pic de l’Ours direct” path up to the top and round the antenna down to the Dent de l’Ours, then the yellow waymarks along the balcony path past the Col des Lentisques and back down to the station, as the tourism office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.5 km loop, 500 m of climb, 4 h 30, Difficile, between 35 m and 463 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 8.3 km, 517 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Grand Tour de l’Ours” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d’Azur tourism office, walk page «Randonnée : Grand Tour de l’Ours» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel»: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse» (dogs on a lead in the Estérel massif)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The direct climb up the Pic de l’Ours is steep, the page warns: take it slowly with your dog and give it breaks in the shade of the pines","From September to March driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Mountain paths, tracks and a short summit road",
+      shadeDescription: "Pines give some shade on the climb and on parts of the balcony path; the rest is open maquis in full sun.",
+      terrainDescription: "Tracks and stony paths climb from the coast through pines and maquis of asphodel, cistus, juniper, daphne and tree heath to the top of the Pic de l’Ours, with views over the red peaks of the Estérel, the Mercantour, the sea and the bays of Cannes and Saint-Raphaël. A balcony path then runs below the huge rock of the Dent de l’Ours before a track drops back towards the sea.",
+      waterDescription: "No water point is given by the tourism office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). The steep climb and the stony descent are hard on paws in the heat: go in the cool part of the day.",
+      tips: "Start at the small car park by Le Trayas station (the TER stops there): 8.5 km with 500 m of climb, 4 h 30 as the tourism office lists, Difficile. Autumn, winter and spring suit it best.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Grand Tour de l’Ours", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-grand-tour-de-lours/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Grand Tour de l’Ours", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-grand-tour-de-lours/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel (dogs on a lead)", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":2.93,"note":"the short there-and-back to the summit of the Pic de l’Ours"}],
+      startPoint: { lat: 43.47484, lng: 6.924419, label: "The small car park by Le Trayas station (Saint-Raphaël), the published start point" },
+      desc: "A loop from Le Trayas up through the pines of the eastern Estérel to the Pic de l’Ours and its view over the sea, back along a balcony path below the Dent de l’Ours: 8.5 km, 4 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-mont-aigre-testanier-frejus': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Le Mont Aigre”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae GPX): a loop from the Col du Testanier car park off the DN7 in the western Massif de l’Estérel; the page gives 6.13 km, 185 m and 2 h 15, Moyen (its teaser calls it easy); measured on the board’s GPX 6.12 km and 222 m, within the tolerances, so the page’s figures are used. Commune: Fréjus (Var). Waymarks: the page names the Piste des Charbonniers, the Piste de l’Aigre, a blue-waymarked main track and the GR51 at the end. Roads, as the page gives them: two stretches on the Route d’Italie (up to the Maison Forestière des Cantonniers, and from the foot of the zigzag descent to the Maison Forestière du Malpey; no lengths given and the page does not say whether it is tarmac), then 100 m down the road from the Malpey to its car park; the last part follows the GR51 on a path below the road back to the start. A hill walk (high point 441 m measured) through forest to a summit with sea views. No flocks in the page text. Dog rule: in the Massif de l’Estérel, so the Saint-Raphaël tourist office’s lead line applies (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col du Testanier – Maison Forestière des Cantonniers – Pas d’Adam – Mont Aigre – Maison Forestière du Malpey (Fréjus)",
+      distance: 6.1,
+      elevation: 185,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Col du Testanier down a stream valley, up past two forest houses to the top of the Mont Aigre and back along the ridge, as the board publishes it (6.13 km, 185 m of climb, 2:15 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col du Testanier, reached from Fréjus by the DN7 towards Les Adrets-de-l’Estérel.",
+        "sequence": "From the car park, take the Piste des Charbonniers, which leaves on the right below the road to the Mont Vinaigre. At the first junction, turn right and go down to the bottom of the valley, level with the stream. The track then climbs again to a junction: turn left, and a few metres on, at a hairpin junction, turn right. Keep climbing to the Route d’Italie and follow it right to the Maison Forestière des Cantonniers. Leave the main way here for the Piste de l’Aigre, just right of the green water tank. About 400 m on, at the Pas d’Adam junction, keep left past the rocks on your left to a flat open area. Carry on along the main track, waymarked blue. At the next junction go left, then leave the track by the path on the right that climbs to the top of the Mont Aigre (450 m), with a bench, a cairn and a sign. Carry on the same way along the ridge, with a wide view over the Estérel and the bay of Fréjus and Saint-Raphaël, and take the path that zigzags down to the Route d’Italie. Turn right to the Maison Forestière du Malpey and walk 100 m down the road to the car park. Climb the steps to the left of the tourist board about the Estérel and follow the GR51 waymarks left, on a path below the road, back to your car park.",
+        "switches": "Piste des Charbonniers below the Mont Vinaigre road; right at the first junction, down to the stream; left, then right at the hairpin junction; up to the Route d’Italie, right to the Maison Forestière des Cantonniers; Piste de l’Aigre right of the green tank; left at the Pas d’Adam past the rocks; blue main track, left, then right up to the top of the Mont Aigre; along the ridge, zigzag path down to the Route d’Italie; right to the Malpey, 100 m down the road; steps left of the board, GR51 left below the road back to the start.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Le Mont Aigre (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-mont-aigre/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the bench on the top of the Mont Aigre with the bay of Fréjus and Saint-Raphaël and the Rocher de Roquebrune behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.1 km from The Col du Testanier car park (Fréjus), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 21 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col du Testanier, follow the Piste des Charbonniers down to the stream and up to the Route d’Italie, then the Piste de l’Aigre and the blue-waymarked track up to the Mont Aigre, then back down past the Malpey on the GR51 waymarks to the car park, as the tourism office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6.13 km loop, 185 m of climb, 2 h 15, Moyen, between 263 m and 441 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 6.1 km, 222 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Le Mont Aigre” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d’Azur tourism office, walk page «Randonnée : Le Mont Aigre» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel»: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse» (dogs on a lead in the Estérel massif)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","From September to March driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest tracks and paths to a small summit",
+      shadeDescription: "Part of the walk runs through forest; the summit and the ridge are open.",
+      terrainDescription: "Forest tracks drop to a small stream and climb past the old forest houses of the Cantonniers and the Malpey to the top of the Mont Aigre. From the summit and the ridge the view takes in the red Estérel, the bay of Fréjus and Saint-Raphaël and the Rocher de Roquebrune.",
+      waterDescription: "No water point is given by the tourism office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). Keep it close on the short stretch down the road at the Malpey.",
+      tips: "Start at the Col du Testanier car park (free) on the DN7 above Fréjus: 6.13 km with 185 m of climb, 2 h 15 as the tourism office lists, Moyen. The page suggests the summit at sunset; leave enough daylight for the way down.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Le Mont Aigre", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-mont-aigre/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Le Mont Aigre", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-mont-aigre/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel (dogs on a lead)", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.501408, lng: 6.794655, label: "The Col du Testanier car park (Fréjus), the published start" },
+      desc: "A loop from the Col du Testanier through the forest of the western Estérel to the top of the Mont Aigre, with a wide view over the bay of Fréjus: 6.13 km, 2 h 15 as Estérel Côte d’Azur lists."
+    },
+    'provence-rastel-dagay-antheor-saint-raphael': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae GPX): a there-and-back (“Retour par le même itinéraire”) from the small parking area at the start of the Rastel track (H323) on the H32 forest road near the Plateau d’Anthéor; the board’s GPX is drawn both ways. The page gives 5.4 km, 155 m and 2 h 30, no difficulty level (its highlights call it easy and ideal for families); measured on the GPX 5.40 km and 127 m, within the tolerances, so the page’s figures are used. Commune: Saint-Raphaël (Var). Roads, as the page gives them: the access drive on the H32 forest road; the walk itself is on the Rastel track and forest and ridge paths. The page names a steeper climb in zigzags and a small rocky path along the crest to the Drapeau; it names no exposed or hands-on passage. Hill walk, high point 256 m measured. No flocks in the page text. Dog rule: in the Massif de l’Estérel, so the Saint-Raphaël tourist office’s lead line applies (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piste du Rastel – oratoire Saint-Honorat – Rastel d’Agay – le Drapeau (Saint-Raphaël)",
+      distance: 5.4,
+      elevation: 155,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back from the Rastel track along a track above the sea and up a forest path to the Rastel d’Agay and the Drapeau, as the board publishes it (5.4 km, 155 m of climb, 2:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the small parking area on the right of the H32 forest road at the Rastel track (H323), 600 m before the Plateau d’Anthéor; you can also park at the Plateau d’Anthéor and walk back. Leave the barriers clear for the fire service.",
+        "sequence": "Go past the barrier and follow the track for 1.2 km. It runs high above the Estérel, the sea and the Anthéor viaduct, with the peaks of the Cap Roux behind you. At the junction of the oratory of Saint-Honorat, go right in front of the oratory and leave the track at once for a small path on your left. The path climbs steadily through the forest for 700 m, then more steeply in zigzags. At a small rocky flat, turn left: the path carries on up to the crest of the Rastel and the viewpoint table of the Rastel d’Agay. On your right, take the small rocky path (the right-hand one) that follows the crest in about 10 minutes to the Drapeau (500 m). Come back the same way.",
+        "switches": "Past the barrier, 1.2 km along the track; right at the oratory of Saint-Honorat, at once left on the small path; 700 m up through the forest, then zigzags; left at the rocky flat, up to the Rastel viewpoint table; right on the small rocky path along the crest to the Drapeau; back the same way.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-rastel-dagay-depuis-le-plateau-dantheor/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the viewpoint table of the Rastel d’Agay over the bay of Agay and the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.4 km from The small parking area at the Rastel track (H323) on the H32 near the Plateau d’Anthéor (Saint-Raphaël), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 13 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Rastel track barrier on the H32, walk along the H323 track to the oratory of Saint-Honorat, then up the small forest path to the Rastel d’Agay viewpoint and along the crest to the Drapeau, and back the same way, as the tourism office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.4 km there and back, 155 m of climb, 2 h 30, between 123 m and 256 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com; no difficulty level given); measured on the board’s GPX: 5.4 km, 127 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d’Azur tourism office, walk page «Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel»: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse» (dogs on a lead in the Estérel massif)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The last climb goes up in steeper zigzags and the path along the crest to the Drapeau is small and rocky: keep your dog close there","From September to March driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Forest track, forest path and a rocky crest path",
+      shadeDescription: "The track is open to the sun; the path up through the forest gives some shade; the crest is open.",
+      terrainDescription: "A wide track runs high above the red rocks of the Estérel, the sea and the Anthéor viaduct, with the peaks of the Cap Roux behind. A forest path then climbs to the crest of the Rastel d’Agay, with a viewpoint table over the bay of Agay, and a small rocky path follows the crest to the Drapeau.",
+      waterDescription: "No water point is given by the tourism office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). The rocky crest path is narrow: let your dog go ahead of you on a short lead.",
+      tips: "Start at the Rastel track on the H32, reached from the Agay roundabout via the Massif de l’Estérel road, the Gratadis forest house and the H32 “Cap Roux”: 5.4 km with 155 m of climb, 2 h 30 as the tourism office lists. The page says the massif can be closed on hot, windy summer days; autumn to spring suit it best.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-rastel-dagay-depuis-le-plateau-dantheor/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-rastel-dagay-depuis-le-plateau-dantheor/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel (dogs on a lead)", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.447985, lng: 6.884709, label: "The small parking area at the Rastel track (H323) on the H32 near the Plateau d’Anthéor (Saint-Raphaël), the published start" },
+      desc: "A there-and-back from the Plateau d’Anthéor along a track above the sea and up through the forest to the viewpoint of the Rastel d’Agay and the Drapeau, high over the bay of Agay: 5.4 km, 2 h 30 as Estérel Côte d’Azur lists."
+    },
+    'provence-mont-vinaigre-testanier-frejus': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Randonnée : Le tour du Mont Vinaigre”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae GPX): despite its title, a there-and-back (“Le retour se fait dans le sens opposé à l’identique”) from the Col du Testanier car park near the Maison Forestière du Malpey up to the Mont Vinaigre, the highest summit of the Estérel; the board’s GPX is drawn both ways. The page gives 7.25 km, 343 m and 2 h, Moyen; measured on the GPX 7.25 km and 258 m, within the tolerances, so the page’s figures are used. Commune: Fréjus (Var). Roads, as the page gives them: the access by the forest road off the Les Adrets road; on the walk “la route” is met twice: crossed at once (left, then the path on the right), then followed to the right up to the helicopter pad (no length given, and the page does not say whether it is tarmac); the rest is path. The page says the walk is mostly in the shade of trees. Mountain walk, high point 572 m measured. No flocks in the page text. Dog rule: in the Massif de l’Estérel, so the Saint-Raphaël tourist office’s lead line applies (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”).
+      // The stored line follows the board’s own line, 97% and 96%.
+      area: "Col du Testanier – tour de guet – Mont Vinaigre (Fréjus)",
+      distance: 7.3,
+      elevation: 343,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back from the Col du Testanier up through the woods to the summit platform of the Mont Vinaigre, as the board publishes it (7.25 km, 343 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col du Testanier: from the A8 exit 38 at Fréjus follow Cannes-Mandelieu and the Route du Gargalon to the Cocteau roundabout, turn left towards Les Adrets-de-l’Estérel for 6 km and turn right at the junction; park at once on the left, or carry on to the Maison Forestière du Malpey, turn left past a barrier and park 50 m on.",
+        "sequence": "Go back to the barrier you passed by car, take the path and, a few metres on, the path on the right; there are picnic tables near the start. Head left towards the Mont Vinaigre. About 400 m on, go through the barrier on your left and carry on along the path. At the fork, take the right-most path. When you reach the road, go left and take the path straight away on the right. Carry on to the road on the right and follow it to keep climbing. At the helicopter pad, go right to the fire lookout tower. Then go left and keep to the left-most path up to the platform of the Mont Vinaigre. Come back the same way.",
+        "switches": "Path from the barrier, then right; left towards the Mont Vinaigre; through the barrier on the left after 400 m; right-most path at the fork; left at the road, at once right on the path; right on the road, up to the helicopter pad; right to the lookout tower; left, left-most path to the Mont Vinaigre platform; back the same way.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Randonnée : Le tour du Mont Vinaigre (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-tour-du-mont-vinaigre/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the 360° view from the platform of the Mont Vinaigre over the red Estérel towards the bay of Cannes): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.3 km from The Col du Testanier car park (Fréjus), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 25 OSM ways along the published line, 7.9 km, with 97% of the published line within 25 m of it and 96% of it within 25 m of the published line.",
+        routeNumbers: "From the Col du Testanier, follow the path through the barrier towards the Mont Vinaigre, then up the road to the helicopter pad and the lookout tower and on to the summit platform, and back the same way, as the tourism office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.25 km there and back, 343 m of climb, 2 h, Moyen, between 309 m and 572 m (Estérel Côte d’Azur tourism office, walk page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 7.25 km, 258 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Randonnée : Le tour du Mont Vinaigre” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d’Azur tourism office, walk page «Randonnée : Le tour du Mont Vinaigre» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "Saint-Raphaël tourist office, page «Massif de l’Estérel»: «Nos amis les chiens sont autorisés dans le Massif, tenus en laisse» (dogs on a lead in the Estérel massif)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are hot here: walk early in the morning and carry plenty of water for your dog","From September to March driven hunts may be held in the massifs; they are signposted"],
+      terrainType: "Woodland paths and a forest road to the summit",
+      shadeDescription: "The page says the walk is mostly in the shade of the trees; the summit platform is open.",
+      terrainDescription: "Paths and a forest road climb through the woods of the western Estérel to the fire lookout tower and the platform of the Mont Vinaigre, the highest point of the massif. The view goes all round: the Estérel, the Pre-Alps, the gulf of Saint-Tropez and the bay of Cannes.",
+      waterDescription: "No water point is given by the tourism office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Saint-Raphaël’s tourist office says dogs are welcome in the Estérel massif on a lead (“Nos amis les chiens sont autorisés dans le Massif, tenus en laisse”). Keep it close where the walk follows the road up to the helicopter pad.",
+      tips: "Start at the Col du Testanier car park near the Maison Forestière du Malpey, with picnic tables: 7.25 km with 343 m of climb, 2 h as the tourism office lists, Moyen. Clear winter days give the longest views.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Randonnée : Le tour du Mont Vinaigre", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-tour-du-mont-vinaigre/" },
+        { label: "Estérel Côte d’Azur: Randonnée : Le tour du Mont Vinaigre", url: "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-tour-du-mont-vinaigre/" },
+        { label: "Saint-Raphaël tourist office: Massif de l’Estérel (dogs on a lead)", url: "https://www.saint-raphael.com/fr/saint-raphael/nature/massif-de-l-esterel" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.81,"note":"the short there-and-back to the fire lookout tower by the helicopter pad"}],
+      startPoint: { lat: 43.501219, lng: 6.794991, label: "The Col du Testanier car park (Fréjus), the published start" },
+      desc: "A there-and-back from the Col du Testanier up through the woods to the Mont Vinaigre, the highest summit of the Estérel, with a view all round from the Alps to the sea: 7.25 km, 2 h as Estérel Côte d’Azur lists."
+    },
+    'provence-foret-du-defens-lieutenante-puget-sur-argens': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Provence batch 12, Estérel and Pays de Fayence, Provence & Côte d’Azur).
+      // Estérel Côte d’Azur, circuits et itinéraires: “Trail : Trail des Mange Lamberts”, drawn on 26 OSM ways along its published line (data/board-line-routes.geojson).
+      // Estérel Côte d’Azur tourism office walk page on circuits.esterel-cotedazur.com (Apidae GPX): the tourism office publishes it as a trail-running course (“Trail des Mange Lamberts”, itinerary 4, sky-blue “Trail” signs; 1 h running time, Difficile as a run); ORMA walks it at walking pace and names it by the place. The page gives 7.5 km and 130 m; measured on the board’s GPX 7.69 km and 151 m, within the tolerances, so the page’s km and climb are used with the measured DIN walking time of 2 h 15. Commune: Puget-sur-Argens (Var), on the boundary with Bagnols-en-Forêt; the communal forest of the Défens below the Colle du Rouet, not the Estérel massif proper. Roads, as the page gives them: none; the course alternates forest tracks (Piste des Lauriers, de Beaumeruine, de la Griotte) and narrow paths. Low hill walk (high point 166 m measured) through forest over rhyolite. The page warns of a slippery, technical descent near the commune boundary. No flocks in the page text. Dog rule: none on the page.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire Guy Manganelli – Piste des Lauriers – forêt du Défens – Colle du Rouet – petits lacs (Puget-sur-Argens)",
+      distance: 7.5,
+      elevation: 130,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from La Lieutenante through the forest of the Défens below the Colle du Rouet and back past two small lakes; the board publishes it as a trail-running course (7.5 km, 130 m of climb), walked here in about 2:15 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Aire Guy Manganelli, the car park opposite the entrance to the Domaine de la Lieutenante, reached from Puget-sur-Argens by the Boulevard Général Leclerc.",
+        "sequence": "After reading the information board at the end of the car park, take the Piste des Lauriers for 200 m to the first marker post, then follow the sky-blue “Trail” direction signs, route 4, all the way round. The Piste des Lauriers is an easy start. At marker 13, which points left, leave the track for the narrow, winding paths of the forest of the Défens. A rocky path climbs, with stretches over bare rhyolite, to the top of the first hill. Cross the Piste de Beaumeruine at marker 10 and carry on along a path to the foot of the slopes of the Colle du Rouet. At marker 15, turn left and head west through the woods along the foot of the massif. Pass marker 6 and follow the Piste de la Griotte, still westwards, but leave it soon at marker 5 for a small path along the commune boundary, marked by stones in the ground between Puget-sur-Argens and Bagnols-en-Forêt. Take care: a slippery, technical descent brings you to a small lake, then back to the track at marker 4. Head back towards the start past another small lake, on tracks and narrow paths in turn, and finish on the last 400 m of the Piste des Lauriers you took at the start.",
+        "switches": "Piste des Lauriers 200 m to the first marker, then sky-blue “Trail” signs, route 4; left at marker 13 onto narrow forest paths; rocky climb over rhyolite to the first hilltop; across the Piste de Beaumeruine at marker 10; left at marker 15, west along the foot of the Colle du Rouet; past marker 6 on the Piste de la Griotte; marker 5, small path along the commune boundary; slippery descent to a small lake, track at marker 4; past a small lake back to the last 400 m of the Piste des Lauriers.",
+        "sources": [
+          {
+            "label": "Estérel Côte d’Azur, Trail : Trail des Mange Lamberts (GPX from the walk page)",
+            "url": "https://circuits.esterel-cotedazur.com/itineraire/trail-trail-des-mange-lamberts/",
+            "authority": "Estérel Côte d’Azur",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (a narrow path over red rhyolite in the forest of the Défens, with the valley of the Argens and the Rocher de Roquebrune in the distance): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from The Aire Guy Manganelli opposite the entrance to the Domaine de la Lieutenante (Puget-sur-Argens), as Estérel Côte d’Azur, circuits et itinéraires publishes it; the stored line is drawn on 26 OSM ways along the published line, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Aire Guy Manganelli, follow the sky-blue “Trail” signs of route 4 along the Piste des Lauriers, then up the forest paths of the Défens past markers 13, 10, 15, 6, 5 and 4 and back down the Piste des Lauriers to the car park, as the tourism office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.5 km loop, 130 m of climb, 1 h running time, Difficile as a trail run, between 71 m and 166 m (Estérel Côte d’Azur tourism office, trail page on circuits.esterel-cotedazur.com); measured on the board’s GPX: 7.7 km, 151 m, about 2 h 15 at walking pace. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Estérel Côte d’Azur, “Trail : Trail des Mange Lamberts” (walk page on circuits.esterel-cotedazur.com)",
+          "Estérel Côte d’Azur tourism office, walk page «Trail : Trail des Mange Lamberts» on circuits.esterel-cotedazur.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (26 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Near the commune boundary the page warns of a slippery, technical descent: take it slowly and keep your dog on a short lead","The climb to the first hilltop is on a rocky path over bare rhyolite, rough on paws in the heat"],
+      terrainType: "Forest tracks and narrow rocky paths",
+      shadeDescription: "Some stretches run through woodland at the foot of the Colle du Rouet; the tracks and the rocky hilltop are in the sun.",
+      terrainDescription: "Wide forest tracks alternate with narrow, winding paths through the communal forest of the Défens, climbing over bare red rhyolite to a hilltop with views over the valley of the Argens and the Rocher de Roquebrune. The way back passes two small lakes in the woods.",
+      waterDescription: "No water point is given by the tourism office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Trail runners use these narrow paths: keep your dog close and step aside to let them pass. The small lakes are on the way back, but bring water all the same.",
+      tips: "Start at the Aire Guy Manganelli opposite the Domaine de la Lieutenante, with a picnic area: 7.5 km with 130 m of climb, about 2 h 15 at walking pace (the tourism office lists it as a 1 h trail run). Autumn to spring suits it best.",
+      sourceLinks: [
+        { label: "Estérel Côte d’Azur: Trail : Trail des Mange Lamberts", url: "https://circuits.esterel-cotedazur.com/itineraire/trail-trail-des-mange-lamberts/" },
+        { label: "Estérel Côte d’Azur: Trail : Trail des Mange Lamberts", url: "https://circuits.esterel-cotedazur.com/itineraire/trail-trail-des-mange-lamberts/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.497076, lng: 6.696091, label: "The Aire Guy Manganelli opposite the entrance to the Domaine de la Lieutenante (Puget-sur-Argens), the published start" },
+      desc: "A loop from La Lieutenante near Puget-sur-Argens on forest tracks and narrow rocky paths through the forest of the Défens, with views over the Argens valley: 7.5 km, about 2 h 15 at walking pace on the Estérel Côte d’Azur trail course."
     }
   };
 

@@ -16350,6 +16350,81 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "provence-foret-royale-saint-paul-en-foret": {
+      "name": "Forêt Royale and the Fontcounille valley from the D55 near Saint-Paul-en-Forêt",
+      "slug": "foret-royale-and-the-fontcounille-valley-from-the-d55-near-saint-paul-en-foret",
+      "gloss": "a loop on forest tracks from the D55 near Saint-Paul-en-Forêt through the Forêt Royale, up the Fontcounille valley and over a col above the Lac de Méaulx"
+    },
+    "provence-pierre-du-coucou-bagnols-en-foret": {
+      "name": "Pierre du Coucou and the Oppidum de la Forteresse loop from Bagnols-en-Forêt",
+      "slug": "pierre-du-coucou-and-the-oppidum-de-la-forteresse-loop-from-bagnols-en-foret",
+      "gloss": "a loop from the cemetery of Bagnols-en-Forêt up to the Col de la Pierre du Coucou, past an old millstone quarry to the Celtic hill fort of the Forteresse and back"
+    },
+    "provence-lac-de-meaulx-saint-paul-en-foret": {
+      "name": "Lac de Méaulx loop from the D55 near Saint-Paul-en-Forêt",
+      "slug": "lac-de-meaulx-loop-from-the-d55-near-saint-paul-en-foret",
+      "gloss": "a loop from the D55 near Saint-Paul-en-Forêt round the Lac de Méaulx, over its dam and back up the Endre through the woods"
+    },
+    "provence-lac-du-rioutard-saint-paul-en-foret": {
+      "name": "Lac du Rioutard from the Chemin de la Tyre, Saint-Paul-en-Forêt",
+      "slug": "lac-du-rioutard-from-the-chemin-de-la-tyre-saint-paul-en-foret",
+      "gloss": "a short walk from the Chemin de la Tyre below Saint-Paul-en-Forêt down to the Lac du Rioutard and round it on a botanical trail"
+    },
+    "provence-pont-des-tuves-montauroux": {
+      "name": "Pont des Tuves loop from the Montauroux stadium",
+      "slug": "pont-des-tuves-loop-from-the-montauroux-stadium",
+      "gloss": "a loop from the stadium of Montauroux down through the woods to the Pont des Tuves and its tufa waterfall and back up a wooded valley"
+    },
+    "provence-lac-perrin-roquebrune-sur-argens": {
+      "name": "Lac Perrin and the banks of the Argens from Roquebrune-sur-Argens",
+      "slug": "lac-perrin-and-the-banks-of-the-argens-from-roquebrune-sur-argens",
+      "gloss": "a flat there-and-back walk from the Lac Perrin car park along both shores of the lake to the wooded banks of the Argens"
+    },
+    "provence-barrage-de-malpasset-frejus": {
+      "name": "Barrage de Malpasset loop from the A8 car park, Fréjus",
+      "slug": "barrage-de-malpasset-loop-from-the-a8-car-park-frejus",
+      "gloss": "a loop from the car park under the A8 above Fréjus past the blocks of the broken Malpasset dam, across the Reyran and up to the viewpoint over the dam"
+    },
+    "provence-cap-dramont-saint-raphael": {
+      "name": "Cap Dramont loop from Camp Long beach, Saint-Raphaël",
+      "slug": "cap-dramont-loop-from-camp-long-beach-saint-raphael",
+      "gloss": "a loop from Camp Long beach round Cap Dramont on the clifftop path, up to the semaphore and back past the little port of Le Poussaï"
+    },
+    "provence-circuit-des-3-lacs-puget-sur-argens": {
+      "name": "Three lakes loop from the Aire Guy Manganelli, Puget-sur-Argens",
+      "slug": "three-lakes-loop-from-the-aire-guy-manganelli-puget-sur-argens",
+      "gloss": "a loop on tracks from the picnic area opposite the Domaine de la Lieutenante above Puget-sur-Argens past three small lakes"
+    },
+    "provence-grand-defens-dramont-saint-raphael": {
+      "name": "Grand Défens and the Dramont belvedere loop from Saint-Raphaël",
+      "slug": "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael",
+      "gloss": "a loop from the Grand Défens track in Saint-Raphaël over the ridge by the DFCI lookout, down through the heather and the Vallon d’Aiguebonne to the belvedere above the Dramont, and back by the Crapa pond"
+    },
+    "provence-grand-tour-de-lours-saint-raphael": {
+      "name": "Pic de l’Ours and Dent de l’Ours loop from Le Trayas",
+      "slug": "pic-de-lours-and-dent-de-lours-loop-from-le-trayas",
+      "gloss": "a loop from Le Trayas station up through the pines of the eastern Estérel to the Col Notre-Dame and the top of the Pic de l’Ours, along a balcony path below the Dent de l’Ours to the Col des Lentisques and back down towards the sea"
+    },
+    "provence-mont-aigre-testanier-frejus": {
+      "name": "Mont Aigre loop from the Col du Testanier",
+      "slug": "mont-aigre-loop-from-the-col-du-testanier",
+      "gloss": "a loop from the Col du Testanier in the western Estérel down a stream valley and up to the Maison Forestière des Cantonniers, the Pas d’Adam and the top of the Mont Aigre, back along the ridge past the Maison Forestière du Malpey"
+    },
+    "provence-rastel-dagay-antheor-saint-raphael": {
+      "name": "Rastel d’Agay from the Plateau d’Anthéor",
+      "slug": "rastel-dagay-from-the-plateau-dantheor",
+      "gloss": "a there-and-back from the Rastel track near the Plateau d’Anthéor along a track above the sea to the oratory of Saint-Honorat, up a forest path to the viewpoint of the Rastel d’Agay and along the ridge to the Drapeau"
+    },
+    "provence-mont-vinaigre-testanier-frejus": {
+      "name": "Mont Vinaigre from the Col du Testanier",
+      "slug": "mont-vinaigre-from-the-col-du-testanier",
+      "gloss": "a there-and-back from the Col du Testanier up through the woods of the western Estérel past a helicopter pad and the fire lookout tower to the platform of the Mont Vinaigre"
+    },
+    "provence-foret-du-defens-lieutenante-puget-sur-argens": {
+      "name": "Forêt du Défens loop from La Lieutenante",
+      "slug": "foret-du-defens-loop-from-la-lieutenante",
+      "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
     }
   }
 }

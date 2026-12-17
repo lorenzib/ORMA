@@ -26825,6 +26825,126 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "provence-foret-royale-saint-paul-en-foret": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-foret-royale-saint-paul-en-foret/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Promenade : La Forêt Royale – Saint-Paul-en-Forêt",
+      "quote": "Départ : D55, à 3 km de Saint-Paul-en-Forêt · Boucle · Distance : 8 km · Dénivelé : +243 m · Durée : 02h30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-pierre-du-coucou-bagnols-en-foret": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-la-pierre-du-coucou-bagnols-en-foret/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Promenade  La Pierre du Coucou – Bagnols-en-Forêt",
+      "quote": "Départ : Parking du cimetière de Bagnols-en-Forêt · Boucle · Distance : 6,5 km · Dénivelé : +150 m · Durée : 02h30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-lac-de-meaulx-saint-paul-en-foret": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-de-meaulx-saint-paul-en-foret/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Promenade : Le lac de Méaulx – Saint-Paul-en-Forêt",
+      "quote": "Départ : D55, à 3 km de Saint-Paul-en-Forêt · Boucle · Distance : 7 km · Dénivelé : +205 m · Durée : 02h30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-lac-du-rioutard-saint-paul-en-foret": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-lac-du-rioutard-saint-paul-en-foret/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Promenade : Le Lac du Rioutard – Saint-Paul-en-Forêt",
+      "quote": "Départ : Parking en terre, chemin de la Tyre · Boucle · Distance : 3 km · Dénivelé : +92 m · Durée : 01h30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-pont-des-tuves-montauroux": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/promenade-le-pont-des-tuves-montauroux/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Promenade : Le pont des Tuves – Montauroux",
+      "quote": "Départ : Parking du stade de Montauroux · Boucle · Distance : 6 km · Dénivelé : +250 m · Durée : 02h30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-lac-perrin-roquebrune-sur-argens": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-autour-du-lac-perrin/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Autour du Lac Perrin",
+      "quote": "Départ : Parking du Lac Perrin · Aller-retour · Distance : 5 km · Dénivelé : +25 m · Durée : 01h15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-barrage-de-malpasset-frejus": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-boucle-du-barrage-de-malpasset/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Boucle du Barrage de Malpasset",
+      "quote": "Départ : Parking sous l’A8 · Boucle · Distance : 4,45 km · Dénivelé : +140 m · Durée : 01h45 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-cap-dramont-saint-raphael": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-cap-dramont/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Cap Dramont",
+      "quote": "Départ : Plage du Camp Long · Boucle · Distance : 3,8 km · Dénivelé : +151 m · Durée : 02h00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-circuit-des-3-lacs-puget-sur-argens": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-circuit-des-3-lacs/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Circuit des 3 lacs",
+      "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 6 km · Dénivelé : +77 m · Durée : 02h30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-grand-defens-dramont-saint-raphael": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-du-grand-defens-au-dramont/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Du Grand Défens au Dramont",
+      "quote": "Départ : Piste du Grand Défens · Boucle · Distance : 8,7 km · Dénivelé : +290 m · Durée : 02h30 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-grand-tour-de-lours-saint-raphael": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-grand-tour-de-lours/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Grand Tour de l’Ours",
+      "quote": "Départ : Parking du Col de Notre-Dame · Boucle · Distance : 8,5 km · Dénivelé : +500 m · Durée : 4h30 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-mont-aigre-testanier-frejus": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-mont-aigre/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Le Mont Aigre",
+      "quote": "Départ : Parking du Col du Testanier · Boucle · Distance : 6,13 km · Dénivelé : +185 m · Durée : 2h15 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-rastel-dagay-antheor-saint-raphael": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-rastel-dagay-depuis-le-plateau-dantheor/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Le Rastel d’Agay depuis le Plateau d’Anthéor",
+      "quote": "Départ : Piste du Rastel · Aller-retour · Distance : 5,4 km · Dénivelé : +155 m · Durée : 2h30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-mont-vinaigre-testanier-frejus": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/randonnee-le-tour-du-mont-vinaigre/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Randonnée : Le tour du Mont Vinaigre",
+      "quote": "Départ : Parking du col du Testanier · Aller-retour · Distance : 7,25 km · Dénivelé : +343 m · Durée : 2h00 · Difficulté : Moyen",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-foret-du-defens-lieutenante-puget-sur-argens": {
+      "url": "https://circuits.esterel-cotedazur.com/itineraire/trail-trail-des-mange-lamberts/",
+      "publisher": "Estérel Côte d’Azur",
+      "name": "Trail : Trail des Mange Lamberts",
+      "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T23:00:00.000Z"
     }
   }
 }

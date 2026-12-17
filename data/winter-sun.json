@@ -12901,6 +12901,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "provence-barrage-de-malpasset-frejus": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-barre-de-cuers": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -12995,6 +13000,11 @@
       "hours": 8.4,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-cap-dramont-saint-raphael": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 16
     },
     "provence-caramantran-digne-les-bains": {
       "hours": 6,
@@ -13098,6 +13108,11 @@
     },
     "provence-circuit-de-vincel-moustiers-sainte-marie": {
       "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-des-3-lacs-puget-sur-argens": {
+      "hours": 8.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -13261,6 +13276,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-foret-du-defens-lieutenante-puget-sur-argens": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-foret-du-pelenc": {
       "hours": 8.5,
       "noSunShare": 0,
@@ -13268,6 +13288,11 @@
     },
     "provence-foret-du-prieure-ganagobie": {
       "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-foret-royale-saint-paul-en-foret": {
+      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -13291,8 +13316,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-grand-defens-dramont-saint-raphael": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-grand-palier-lieuche": {
       "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-grand-tour-de-lours-saint-raphael": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -13346,6 +13381,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "provence-lac-de-meaulx-saint-paul-en-foret": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-lac-de-sainte-croix-chaudon-moustiers-sainte-marie": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -13360,6 +13400,16 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 19
+    },
+    "provence-lac-du-rioutard-saint-paul-en-foret": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "provence-lac-perrin-roquebrune-sur-argens": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-lagnes-sentier-decouverte": {
       "hours": 7.6,
@@ -13431,6 +13481,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-mont-aigre-testanier-frejus": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-mont-chauve-aspremont": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -13463,6 +13518,11 @@
     },
     "provence-mont-vial": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-mont-vinaigre-testanier-frejus": {
+      "hours": 8,
       "noSunShare": 0,
       "points": 20
     },
@@ -13556,6 +13616,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-pierre-du-coucou-bagnols-en-foret": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-plateau-de-briasq-escragnolles": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -13596,6 +13661,11 @@
       "noSunShare": 0,
       "points": 9
     },
+    "provence-pont-des-tuves-montauroux": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pre-du-bois-verdaches": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -13622,6 +13692,11 @@
       "points": 8
     },
     "provence-quatre-freres-le-beausset": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-rastel-dagay-antheor-saint-raphael": {
       "hours": 8.2,
       "noSunShare": 0,
       "points": 20

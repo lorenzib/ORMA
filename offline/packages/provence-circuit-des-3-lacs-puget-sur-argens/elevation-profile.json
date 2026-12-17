@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-des-3-lacs-puget-sur-argens",
+  "distanceKm": 6.2,
+  "ascentM": 77,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 70
+    },
+    {
+      "km": 0.5,
+      "elev": 77
+    },
+    {
+      "km": 0.9,
+      "elev": 89
+    },
+    {
+      "km": 1.4,
+      "elev": 93
+    },
+    {
+      "km": 1.9,
+      "elev": 114
+    },
+    {
+      "km": 2.3,
+      "elev": 125
+    },
+    {
+      "km": 2.8,
+      "elev": 134
+    },
+    {
+      "km": 3,
+      "elev": 137
+    },
+    {
+      "km": 3.2,
+      "elev": 137
+    },
+    {
+      "km": 3.7,
+      "elev": 125
+    },
+    {
+      "km": 4.1,
+      "elev": 131
+    },
+    {
+      "km": 4.6,
+      "elev": 120
+    },
+    {
+      "km": 5.1,
+      "elev": 100
+    },
+    {
+      "km": 5.6,
+      "elev": 77
+    },
+    {
+      "km": 6,
+      "elev": 74
+    },
+    {
+      "km": 6.2,
+      "elev": 70
+    }
+  ]
+}
