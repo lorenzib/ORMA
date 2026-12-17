@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-17T05:16:10.670Z",
+  "generatedAt": "2026-12-17T08:19:58.859Z",
   "hazards": [
     {
       "id": "avalanche-euregio:avalanche-3:at-07-26-01",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -88,7 +88,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -120,7 +120,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -152,7 +152,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -186,7 +186,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -218,7 +218,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -248,11 +248,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "5b1e6a24-1ad8-45c6-8d8a-49ac1a364ee3",
-      "effectiveAt": "2026-12-16T16:00:00Z",
+      "identifier": "0d56474e-906f-4010-8295-73f35bce52c1",
+      "effectiveAt": "2026-12-17T07:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-scuol-ftan",
@@ -284,11 +284,11 @@
       "sourceKey": "avalanche-switzerland",
       "sourceLabel": "SLF — WSL Institute for Snow and Avalanche Research",
       "sourceUrl": "https://www.slf.ch/en/avalanche-bulletin-and-snow-situation/",
-      "identifier": "e011af73-6e96-4c07-8e9f-997bda28d860",
-      "effectiveAt": "2026-12-16T16:00:00Z",
+      "identifier": "dc1c4d76-59c3-4e61-8515-d48d01762f31",
+      "effectiveAt": "2026-12-17T07:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-14T17:19:28.409Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-vna-ramosch-via-veglia",
@@ -324,7 +324,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "krimml-finkau-leitenkammerklamm-plattenkogel"
@@ -356,7 +356,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -388,7 +388,7 @@
       "effectiveAt": "2026-12-16T16:00:00Z",
       "expiresAt": "2026-12-17T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -413,7 +413,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -594,7 +594,8 @@
         "Lac de Costebelle from Pra Loup 1600",
         "Sentier de Guillem Maurin from Faucon-de-Barcelonnette",
         "La tournée des Chênes loop from Thèze"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:alpes-maritimes",
@@ -611,7 +612,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -704,7 +705,8 @@
         "Aqueduc de Clausonnes loop from Clausonnes",
         "Crêtes du Carton and Piste des Maures from Peyniblou",
         "Hamlet of La Colle from the Col de l’Espaul, Valberg"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:haute-savoie",
@@ -721,7 +723,7 @@
       "effectiveAt": "2026-12-16T15:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -832,7 +834,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -1145,7 +1147,8 @@
         "Refuge des Fontainiers from Folampelle",
         "Boucle de Plat Aiguille",
         "Boucle de la Cabane de l'Aiguille"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:avalanches:is-re",
@@ -1162,7 +1165,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -1323,7 +1326,8 @@
         "Les Bandets from L'Avalanche",
         "Col de la Balme from Roche Béranger",
         "Chamrousse 1400 from Les Seiglières"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:rain-flood:alpes-maritimes",
@@ -1340,7 +1344,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -1433,7 +1437,8 @@
         "Aqueduc de Clausonnes loop from Clausonnes",
         "Crêtes du Carton and Piste des Maures from Peyniblou",
         "Hamlet of La Colle from the Col de l’Espaul, Valberg"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:rain-flood:var",
@@ -1450,7 +1455,7 @@
       "effectiveAt": "2026-12-17T05:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -1577,7 +1582,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -1758,7 +1763,8 @@
         "Lac de Costebelle from Pra Loup 1600",
         "Sentier de Guillem Maurin from Faucon-de-Barcelonnette",
         "La tournée des Chênes loop from Thèze"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:snow-ice:alpes-maritimes",
@@ -1775,7 +1781,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -1868,7 +1874,8 @@
         "Aqueduc de Clausonnes loop from Clausonnes",
         "Crêtes du Carton and Piste des Maures from Peyniblou",
         "Hamlet of La Colle from the Col de l’Espaul, Valberg"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-italy:snow-ice:friuli-venezia-giulia",
@@ -1885,7 +1892,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-18T18:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fvg-laghi-di-fusine",
@@ -1972,7 +1979,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -2285,7 +2292,8 @@
         "Refuge des Fontainiers from Folampelle",
         "Boucle de Plat Aiguille",
         "Boucle de la Cabane de l'Aiguille"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-italy:snow-ice:lombardia",
@@ -2302,7 +2310,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-18T22:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lario-brunate-e-le-sue-chiese",
@@ -3263,7 +3271,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-18T18:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valsesia-gta-tappa-21-campello-monti-rimella",
@@ -4524,7 +4532,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-18T18:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpe-siusi",
@@ -5865,7 +5873,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-18T18:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "tre-cime",
@@ -6162,7 +6170,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -6255,7 +6263,8 @@
         "Aqueduc de Clausonnes loop from Clausonnes",
         "Crêtes du Carton and Piste des Maures from Peyniblou",
         "Hamlet of La Colle from the Col de l’Espaul, Valberg"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-france:thunderstorm:bouches-du-rh-ne",
@@ -6272,7 +6281,7 @@
       "effectiveAt": "2026-12-17T05:00:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-valmouriane-saint-remy",
@@ -6333,7 +6342,7 @@
       "effectiveAt": "2026-12-17T05:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T05:16:10.670Z",
+      "lastSeenAt": "2026-12-17T08:19:58.859Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
