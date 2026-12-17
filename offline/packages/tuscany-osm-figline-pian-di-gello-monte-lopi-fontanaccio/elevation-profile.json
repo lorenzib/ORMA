@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio",
+  "distanceKm": 6.7,
+  "ascentM": 258,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 126
+    },
+    {
+      "km": 0.5,
+      "elev": 162
+    },
+    {
+      "km": 1.1,
+      "elev": 224
+    },
+    {
+      "km": 1.5,
+      "elev": 243
+    },
+    {
+      "km": 2,
+      "elev": 294
+    },
+    {
+      "km": 2.5,
+      "elev": 356
+    },
+    {
+      "km": 3,
+      "elev": 353
+    },
+    {
+      "km": 3.5,
+      "elev": 383
+    },
+    {
+      "km": 4,
+      "elev": 349
+    },
+    {
+      "km": 4.5,
+      "elev": 320
+    },
+    {
+      "km": 5,
+      "elev": 254
+    },
+    {
+      "km": 5.6,
+      "elev": 219
+    },
+    {
+      "km": 6,
+      "elev": 180
+    },
+    {
+      "km": 6.5,
+      "elev": 134
+    },
+    {
+      "km": 6.7,
+      "elev": 126
+    }
+  ]
+}

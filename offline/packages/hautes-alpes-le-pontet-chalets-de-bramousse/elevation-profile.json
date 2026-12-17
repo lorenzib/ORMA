@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-pontet-chalets-de-bramousse",
+  "distanceKm": 4.5,
+  "ascentM": 435,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1427
+    },
+    {
+      "km": 0.3,
+      "elev": 1493
+    },
+    {
+      "km": 0.7,
+      "elev": 1543
+    },
+    {
+      "km": 1,
+      "elev": 1615
+    },
+    {
+      "km": 1.4,
+      "elev": 1648
+    },
+    {
+      "km": 1.7,
+      "elev": 1748
+    },
+    {
+      "km": 2.1,
+      "elev": 1816
+    },
+    {
+      "km": 2.3,
+      "elev": 1846
+    },
+    {
+      "km": 2.4,
+      "elev": 1833
+    },
+    {
+      "km": 2.7,
+      "elev": 1771
+    },
+    {
+      "km": 3,
+      "elev": 1677
+    },
+    {
+      "km": 3.4,
+      "elev": 1625
+    },
+    {
+      "km": 3.8,
+      "elev": 1543
+    },
+    {
+      "km": 4.1,
+      "elev": 1507
+    },
+    {
+      "km": 4.4,
+      "elev": 1439
+    },
+    {
+      "km": 4.5,
+      "elev": 1427
+    }
+  ]
+}

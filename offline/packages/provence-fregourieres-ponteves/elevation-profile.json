@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-fregourieres-ponteves",
+  "distanceKm": 3,
+  "ascentM": 115,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 392
+    },
+    {
+      "km": 0.2,
+      "elev": 385
+    },
+    {
+      "km": 0.5,
+      "elev": 389
+    },
+    {
+      "km": 0.7,
+      "elev": 403
+    },
+    {
+      "km": 0.9,
+      "elev": 419
+    },
+    {
+      "km": 1.2,
+      "elev": 437
+    },
+    {
+      "km": 1.4,
+      "elev": 464
+    },
+    {
+      "km": 1.5,
+      "elev": 485
+    },
+    {
+      "km": 1.6,
+      "elev": 480
+    },
+    {
+      "km": 1.8,
+      "elev": 461
+    },
+    {
+      "km": 2,
+      "elev": 422
+    },
+    {
+      "km": 2.3,
+      "elev": 401
+    },
+    {
+      "km": 2.5,
+      "elev": 387
+    },
+    {
+      "km": 2.7,
+      "elev": 381
+    },
+    {
+      "km": 2.9,
+      "elev": 390
+    },
+    {
+      "km": 3,
+      "elev": 392
+    }
+  ]
+}

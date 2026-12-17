@@ -48,6 +48,7 @@
     'mobile.savedFor': 'Saved for {name}',
     'mobile.downloads': 'Offline maps',
     'mobile.offlineMaps': 'Offline maps',
+    'mobile.recordInApp': 'Record a walk: get the app',
     'mobile.recentlyViewed': 'Recently viewed',
     'mobile.settings': 'Account settings',
     'mobile.logout': 'Log out',
@@ -252,6 +253,7 @@
     'account.signedOutHint': 'Log in or create a free account to add your dog and keep your saved trails and walks.',
     'account.addDog': 'Add another dog',
     'account.newDogProfile': 'New dog profile',
+    'acct.backToAccount': '← Account',
     'account.back': '← Back',
     'account.yourDog': 'Your dog',
     'account.thisDog': 'this dog',
@@ -1664,7 +1666,7 @@
     'downloads.loading': 'Checking this device for downloaded trails…',
     'downloads.empty.title': 'No downloaded trails on this device',
     'downloads.empty.copy': 'Open a supported trail while online and choose its offline download option.',
-    'downloads.empty.action': 'Browse all trails',
+    'downloads.empty.action': 'Explore trails',
     'downloads.error.title': 'Offline maps could not be checked',
     'downloads.error.copy': 'Nothing has been removed. Try checking this device again.',
     'downloads.error.action': 'Try again',
@@ -2207,6 +2209,7 @@
     'page.trail.tab.reviews': 'Reviews',
     'page.trail.descMore': 'More',
     'page.trail.descLess': 'Less',
+    'page.trail.backToExplore': 'Back to Explore',
     'page.trail.tile.photos': 'Photos of this walk',
     'page.trail.menu.people': 'Photos and reviews',
     'page.trail.rateQuestion': 'How was this walk with your dog?',
@@ -2377,6 +2380,7 @@
     'mobile.savedFor': 'Salvati per {name}',
     'mobile.downloads': 'Mappe offline',
     'mobile.offlineMaps': 'Mappe offline',
+    'mobile.recordInApp': 'Registra una passeggiata: scarica l’app',
     'mobile.recentlyViewed': 'Visti di recente',
     'mobile.settings': 'Impostazioni account',
     'mobile.logout': 'Esci',
@@ -2581,6 +2585,7 @@
     'account.signedOutHint': 'Accedi o crea un account gratuito per aggiungere il tuo cane e conservare sentieri salvati e passeggiate.',
     'account.addDog': 'Aggiungi un altro cane',
     'account.newDogProfile': 'Nuovo profilo cane',
+    'acct.backToAccount': '← Account',
     'account.back': '← Indietro',
     'account.yourDog': 'Il tuo cane',
     'account.thisDog': 'questo cane',
@@ -4536,6 +4541,7 @@
     'page.trail.tab.reviews': 'Recensioni',
     'page.trail.descMore': 'Altro',
     'page.trail.descLess': 'Meno',
+    'page.trail.backToExplore': 'Torna a Esplora',
     'page.trail.tile.photos': 'Foto di questo percorso',
     'page.trail.menu.people': 'Foto e recensioni',
     'page.trail.rateQuestion': 'Com’è andata questa passeggiata con il tuo cane?',
@@ -4713,7 +4719,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261214-3"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261217-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

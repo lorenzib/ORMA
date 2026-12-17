@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-l-avalanche-les-bandets",
+  "distanceKm": 2.6,
+  "ascentM": 104,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 788
+    },
+    {
+      "km": 0.2,
+      "elev": 837
+    },
+    {
+      "km": 0.4,
+      "elev": 863
+    },
+    {
+      "km": 0.6,
+      "elev": 866
+    },
+    {
+      "km": 0.8,
+      "elev": 857
+    },
+    {
+      "km": 1,
+      "elev": 856
+    },
+    {
+      "km": 1.2,
+      "elev": 862
+    },
+    {
+      "km": 1.4,
+      "elev": 862
+    },
+    {
+      "km": 1.6,
+      "elev": 856
+    },
+    {
+      "km": 1.8,
+      "elev": 857
+    },
+    {
+      "km": 2,
+      "elev": 862
+    },
+    {
+      "km": 2.2,
+      "elev": 864
+    },
+    {
+      "km": 2.4,
+      "elev": 837
+    },
+    {
+      "km": 2.6,
+      "elev": 795
+    }
+  ]
+}

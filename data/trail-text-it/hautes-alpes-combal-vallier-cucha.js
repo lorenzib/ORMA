@@ -1,0 +1,15 @@
+// hautes-alpes-combal-vallier-cucha in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Combal Vallier along through woods and clearings past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha, and back the same way": "il sentiero segnato da Combal Vallier tra boschi e radure passando per La Sagne, Refuge des Fonts de Cervières e Les Fonts fino a Cucha, e ritorno per la stessa via",
+  "The waymarked path from Combal Vallier along through woods and clearings past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha, and back the same way: 4.1 km there and back with 81 m of climb, about 1 h 15.": "Il sentiero segnato da Combal Vallier tra boschi e radure passando per La Sagne, Refuge des Fonts de Cervières e Les Fonts fino a Cucha, e ritorno per la stessa via: 4,1 km andata e ritorno con 81 m di dislivello, circa 1 h 15.",
+  "Start at Combal Vallier: 2.1 km and about 81 m up to Cucha, then the same way back, about 1 h 15 in all, measured by ORMA. The top is at about 2,050 m, where snow lies late: a walk for summer and early autumn.": "Parti da Combal Vallier: 2,1 km e circa 81 m di salita fino a Cucha, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 2.050 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Combal Vallier, Cervières, where the waymarked path starts": "Combal Vallier, Cervières, dove parte il sentiero segnato",
+  "Route map of Cucha from Combal Vallier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Combal Vallier a Cucha: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Combal Vallier (Cervières), at about 1,960 m. The yellow waymarks for the waymarked path start here.": "Parti da Combal Vallier (Cervières), a circa 1.960 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha. Come back the same way.": "Segui i segnavia del sentiero segnato passando per La Sagne, Refuge des Fonts de Cervières e Les Fonts fino a Cucha. Torna per la stessa via.",
+  "The waymarked path signs at Combal Vallier; La Sagne; Refuge des Fonts de Cervières; Les Fonts; Cucha; back the same way.": "Segnavia del sentiero segnato a Combal Vallier; La Sagne; Refuge des Fonts de Cervières; Les Fonts; Cucha; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

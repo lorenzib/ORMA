@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-hameau-du-git-les-maitres",
+  "distanceKm": 3.5,
+  "ascentM": 207,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 453
+    },
+    {
+      "km": 0.3,
+      "elev": 501
+    },
+    {
+      "km": 0.6,
+      "elev": 543
+    },
+    {
+      "km": 0.8,
+      "elev": 570
+    },
+    {
+      "km": 1.1,
+      "elev": 587
+    },
+    {
+      "km": 1.3,
+      "elev": 611
+    },
+    {
+      "km": 1.6,
+      "elev": 657
+    },
+    {
+      "km": 1.8,
+      "elev": 670
+    },
+    {
+      "km": 2.1,
+      "elev": 611
+    },
+    {
+      "km": 2.4,
+      "elev": 587
+    },
+    {
+      "km": 2.6,
+      "elev": 572
+    },
+    {
+      "km": 2.9,
+      "elev": 536
+    },
+    {
+      "km": 3.3,
+      "elev": 468
+    },
+    {
+      "km": 3.5,
+      "elev": 453
+    }
+  ]
+}

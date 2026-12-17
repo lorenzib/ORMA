@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-calceranica-100-scalini",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.7,
+    "ascentM": 119,
+    "highestPointM": 595,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.002795,
+    "lng": 11.240885,
+    "label": "Piazza Municipio in Calceranica al Lago, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0034903,
+      "lng": 11.238327,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0035694,
+      "lng": 11.2383571,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.004268,
+      "lng": 11.2391326,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0048839,
+      "lng": 11.2392068,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The start and the end are on the lanes of Calceranica: keep your dog on a short lead there.",
+    "The stone steps can be slippery when wet or covered in leaves: take them slowly.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The path of the 100 steps above Calceranica al Lago": "Il sentiero dei 100 scalini sopra Calceranica al Lago",
+    "Piazza Municipio in Calceranica al Lago, the published start": "Piazza Municipio a Calceranica al Lago, la partenza indicata",
+    "The start and the end are on the lanes of Calceranica: keep your dog on a short lead there.": "La partenza e l’arrivo sono sulle stradine di Calceranica: lì tieni il cane al guinzaglio corto.",
+    "The stone steps can be slippery when wet or covered in leaves: take them slowly.": "I gradini in pietra possono essere scivolosi quando sono bagnati o coperti di foglie: scendili con calma."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-acqua-zolfina-balze",
+  "distanceKm": 6.2,
+  "ascentM": 179,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 177
+    },
+    {
+      "km": 0.5,
+      "elev": 207
+    },
+    {
+      "km": 1,
+      "elev": 257
+    },
+    {
+      "km": 1.5,
+      "elev": 288
+    },
+    {
+      "km": 1.9,
+      "elev": 281
+    },
+    {
+      "km": 2.4,
+      "elev": 232
+    },
+    {
+      "km": 2.8,
+      "elev": 203
+    },
+    {
+      "km": 3.4,
+      "elev": 180
+    },
+    {
+      "km": 3.8,
+      "elev": 167
+    },
+    {
+      "km": 4.2,
+      "elev": 160
+    },
+    {
+      "km": 4.3,
+      "elev": 161
+    },
+    {
+      "km": 4.7,
+      "elev": 168
+    },
+    {
+      "km": 5.2,
+      "elev": 174
+    },
+    {
+      "km": 5.7,
+      "elev": 194
+    },
+    {
+      "km": 6.1,
+      "elev": 251
+    },
+    {
+      "km": 6.2,
+      "elev": 254
+    }
+  ]
+}

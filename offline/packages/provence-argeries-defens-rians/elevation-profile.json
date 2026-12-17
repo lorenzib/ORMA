@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-argeries-defens-rians",
+  "distanceKm": 9.3,
+  "ascentM": 210,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 370
+    },
+    {
+      "km": 0.7,
+      "elev": 381
+    },
+    {
+      "km": 1.5,
+      "elev": 399
+    },
+    {
+      "km": 2.1,
+      "elev": 435
+    },
+    {
+      "km": 2.8,
+      "elev": 406
+    },
+    {
+      "km": 3.6,
+      "elev": 399
+    },
+    {
+      "km": 4.3,
+      "elev": 472
+    },
+    {
+      "km": 4.8,
+      "elev": 489
+    },
+    {
+      "km": 5.3,
+      "elev": 509
+    },
+    {
+      "km": 5.5,
+      "elev": 497
+    },
+    {
+      "km": 6.2,
+      "elev": 447
+    },
+    {
+      "km": 7,
+      "elev": 439
+    },
+    {
+      "km": 7.6,
+      "elev": 399
+    },
+    {
+      "km": 8.4,
+      "elev": 385
+    },
+    {
+      "km": 9.1,
+      "elev": 371
+    },
+    {
+      "km": 9.3,
+      "elev": 370
+    }
+  ]
+}

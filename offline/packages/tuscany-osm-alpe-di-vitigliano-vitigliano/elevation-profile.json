@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-alpe-di-vitigliano-vitigliano",
+  "distanceKm": 12.1,
+  "ascentM": 684,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 466
+    },
+    {
+      "km": 0.9,
+      "elev": 549
+    },
+    {
+      "km": 1.8,
+      "elev": 650
+    },
+    {
+      "km": 2.8,
+      "elev": 770
+    },
+    {
+      "km": 3.7,
+      "elev": 876
+    },
+    {
+      "km": 4.6,
+      "elev": 937
+    },
+    {
+      "km": 5.5,
+      "elev": 982
+    },
+    {
+      "km": 6,
+      "elev": 1057
+    },
+    {
+      "km": 6.3,
+      "elev": 1039
+    },
+    {
+      "km": 7.2,
+      "elev": 972
+    },
+    {
+      "km": 8.1,
+      "elev": 895
+    },
+    {
+      "km": 9,
+      "elev": 797
+    },
+    {
+      "km": 10,
+      "elev": 683
+    },
+    {
+      "km": 10.9,
+      "elev": 572
+    },
+    {
+      "km": 11.8,
+      "elev": 511
+    },
+    {
+      "km": 12.1,
+      "elev": 466
+    }
+  ]
+}

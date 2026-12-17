@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-biforco-ponte-di-camurano",
+  "distanceKm": 2.5,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 344
+    },
+    {
+      "km": 0.3,
+      "elev": 349
+    },
+    {
+      "km": 0.4,
+      "elev": 353
+    },
+    {
+      "km": 0.6,
+      "elev": 391
+    },
+    {
+      "km": 0.8,
+      "elev": 389
+    },
+    {
+      "km": 1,
+      "elev": 439
+    },
+    {
+      "km": 1.2,
+      "elev": 471
+    },
+    {
+      "km": 1.4,
+      "elev": 492
+    },
+    {
+      "km": 1.5,
+      "elev": 511
+    },
+    {
+      "km": 1.7,
+      "elev": 497
+    },
+    {
+      "km": 1.9,
+      "elev": 463
+    },
+    {
+      "km": 2.1,
+      "elev": 415
+    },
+    {
+      "km": 2.3,
+      "elev": 394
+    },
+    {
+      "km": 2.5,
+      "elev": 358
+    }
+  ]
+}

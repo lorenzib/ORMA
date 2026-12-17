@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-la-cassiana-collina",
+  "distanceKm": 3.9,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 156
+    },
+    {
+      "km": 0.3,
+      "elev": 166
+    },
+    {
+      "km": 0.6,
+      "elev": 183
+    },
+    {
+      "km": 0.9,
+      "elev": 221
+    },
+    {
+      "km": 1.2,
+      "elev": 247
+    },
+    {
+      "km": 1.5,
+      "elev": 274
+    },
+    {
+      "km": 1.6,
+      "elev": 286
+    },
+    {
+      "km": 1.8,
+      "elev": 278
+    },
+    {
+      "km": 2.1,
+      "elev": 278
+    },
+    {
+      "km": 2.4,
+      "elev": 276
+    },
+    {
+      "km": 2.7,
+      "elev": 249
+    },
+    {
+      "km": 3,
+      "elev": 222
+    },
+    {
+      "km": 3.3,
+      "elev": 183
+    },
+    {
+      "km": 3.6,
+      "elev": 164
+    },
+    {
+      "km": 3.9,
+      "elev": 158
+    }
+  ]
+}
