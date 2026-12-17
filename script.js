@@ -1059,13 +1059,11 @@ function liRenderRecentTrails(){
   if(!host) return;
   host.replaceChildren();
   const recent = liRecentTrails();
-  if(!recent.length){
-    const note = document.createElement('span');
-    note.className = 'li-menu-note';
-    note.textContent = tx('Trails you open will appear here.');
-    host.append(note);
-    return;
-  }
+  // Nothing opened yet: no heading over an empty box (owner, 16 Dec 2026).
+  const kick = document.getElementById('liRecentKick');
+  host.hidden = !recent.length;
+  if(kick) kick.hidden = !recent.length;
+  if(!recent.length) return;
   // One row per trail: a small photo, then the name on one line with the
   // area under it. Name and area used to sit side by side, each wrapping in
   // its own narrow column.

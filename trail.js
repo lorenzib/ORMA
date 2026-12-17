@@ -837,7 +837,7 @@ function addAlongTheWayMarks(map, t, beforeId){
       const frame = rectOf(box);
       if(!frame.width || !frame.height) return;
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
-      const taken = Array.from(box.querySelectorAll('.tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+      const taken = Array.from(box.querySelectorAll('.tl-back, .tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
       // Where each dot is drawn, read from the dot itself: the map's own
       // arithmetic can differ from where the marker sits by tens of pixels.
@@ -1659,7 +1659,7 @@ function init(){
           <h1>${window.t('trail.notFound')}</h1>
           <p style="margin:14px 0 24px;color:var(--ink-soft);">${window.t('trail.notFoundSub')}</p>
           <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap;">
-            <a class="auth-submit" href="browse-trails.html" style="display:inline-block;width:auto;padding:11px 22px;text-decoration:none;">${tx('Browse all trails')}</a>
+            <a class="auth-submit" href="browse-trails.html" style="display:inline-block;width:auto;padding:11px 22px;text-decoration:none;">${tx('Explore trails')}</a>
             <a class="fav-btn" href="/" style="display:inline-block;padding:11px 22px;text-decoration:none;">${tx('Go to homepage')}</a>
           </div>
         </div>`;

@@ -294,9 +294,12 @@ describe('multi-dog account experience', () => {
     const nav = source('mobile-nav.js');
     const homepage = source('index.html');
     const accountMenu = homepage.slice(homepage.indexOf('id="liAccountMenu"'), homepage.indexOf('id="liGreetSwitchWrap"'));
-    expect(nav).toContain('menu.appendChild(savedItem)');
-    expect(accountMenu).toContain('href="saved.html"');
-    expect(accountMenu).toContain('href="downloads.html"');
+    // Owner, 16 Dec 2026: Saved is in the top bar and holds the offline
+    // maps, so neither menu repeats them; the last trails opened stay.
+    expect(nav).not.toContain('menu.appendChild(savedItem)');
+    expect(accountMenu).not.toContain('href="saved.html"');
+    expect(accountMenu).not.toContain('href="downloads.html"');
+    expect(accountMenu).toContain('id="liRecentList" hidden');
     expect(accountMenu).not.toContain('journal.html');
   });
 

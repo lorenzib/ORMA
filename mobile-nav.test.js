@@ -346,8 +346,11 @@ describe('shared navigation hardening', () => {
     // Saved, Downloaded and Recently viewed are this dog's things, under the
     // dog pill. Saved was built but never appended for a fortnight.
     const menu = isolated.document.querySelector('.nav-dogmenu');
-    expect([...menu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(expect.arrayContaining(['saved.html', 'downloads.html']));
+    // Since 16 Dec 2026 Saved and Offline maps are not repeated here: Saved
+    // is in the top bar and holds the offline maps.
+    const menuLinks = [...menu.querySelectorAll('a')].map(a => a.getAttribute('href'));
+    expect(menuLinks).not.toContain('saved.html');
+    expect(menuLinks).not.toContain('downloads.html');
     const kicks = [...menu.querySelectorAll('.nav-dogmenu-kick')].map(kick => kick.textContent);
     expect(kicks).toContain('Recently viewed');
     const recent = [...menu.querySelectorAll('a')]
