@@ -272454,6 +272454,78 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'telve-sat-e374-malga-d-ezze': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Trentino, OSM east lane SAT batch 4).
+      // the SAT path register (Catasto dei sentieri SAT): “Malga Valtrighetta – Malga d'Ezze”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the register gives no climb or time, so the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Telve, Telve di Sopra. Dog rules: Telve: no walk dog rule (primary); Telve di Sopra: no walk dog rule (none); Oasi WWF Valtrigona: no walk dog rule (none); N2000 IT3120160: Trentino measures, no dog rule. Protected areas on the line (OSM): Oasi WWF Valtrigona. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 7.7 km OSM sac_scale mountain_hiking (T2): caution line. Register: E374 MALGA VALTRIGHETTA MALGA D'EZZE, grade E, 4850 m, no equipped stretch. Line: OSM hiking relation 7081803 (reg_ref E374), chained 4731 m. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 660 m up and 97 m down one way, high point 2100 m. Start access: car park within 200 m (OSM). Shade 46% from OSM forest polygons. Largest overlap with a live walk 19%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Malga Valtrighetta – Malga d'Ezze (Telve, Telve di Sopra, Valsugana)",
+      distance: 9.5,
+      elevation: 757,
+      hours: '5.22',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The SAT register lists this path one way, between Malga Valtrighetta and Malga d'Ezze (4.8 km, grade E), with no climb or time. ORMA walks it there and back on the same path: 9.5 km with 757 m of climb, about 5 h 15, the climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Malga Valtrighetta (about 1,440 m), where SAT path 374 begins.",
+        "sequence": "Follow the red and white signs for SAT path 374 towards Malga d'Ezze. On the way the path passes Orto Botanico after about 2.2 km and Baito Agnelezza after about 3.1 km. It reaches Malga d'Ezze (about 1,996 m) after 4.7 km. Come back the same way.",
+        "switches": "SAT 374 signs from Malga Valtrighetta; past Orto Botanico; past Baito Agnelezza; on to Malga d'Ezze; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 374 (relation 7081803, reg_ref E374), the SAT path’s waymarked line",
+            "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
+            "authority": "Società degli Alpinisti Tridentini (SAT), on behalf of the Provincia autonoma di Trento",
+            "tag": "SAT path register",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from The car park at Malga Valtrighetta, as the SAT path register (Catasto dei sentieri SAT) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for SAT path 374 and Malga d'Ezze from Malga Valtrighetta, as the SAT path register numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at km 2.1 (OSM nodes 453560763).",
+        elevation: "Official one way: 4.8 km, grade E, between Malga Valtrighetta and Malga d'Ezze (SAT, Catasto dei sentieri al 30.11.2025, path E374). There and back on the same path: 9.5 km with 757 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Società degli Alpinisti Tridentini, Catasto dei sentieri SAT al 30.11.2025 (the Trentino path register, PDF), path E374 “Malga Valtrighetta – Malga d'Ezze”",
+          "Comune di Telve, Regolamento per l’utilizzo dei parchi pubblici (DCC 39 of 26 August 2015), Art. 3: access to the public parks is forbidden to dogs and other animals even on a lead or muzzled. No police or animal regulation with a lead rule was found, so the national rule applies elsewhere (as in earlier batches).",
+          "Comune di Telve di Sopra: no police, rural-police or animal regulation with a dog rule was found online (its published regulations list has no police or animal regulation), so the national rule applies (Ministero della Salute dog ordinance, extended 16 July 2026, trovanorme id=114315).",
+          "Oasi WWF Valtrigona (Telve, Lagorai): the WWF oasis page states no dog rule; it says the oasis is open all year only along SAT path 374, ski touring is banned in winter to protect wildlife, and visitors are advised not to go past Malga Valtrigona in winter. No published visitor regulation with a dog rule was found; Trentino’s Natura 2000 measures for the Lagorai ZPS set none (as in earlier batches), and the commune (Telve) has no lead rule, so the national rule applies. Walkers should keep to path 374 inside the oasis.",
+          "Natura 2000: the line crosses IT3120160 Lagorai; Trentino’s conservation measures for its Natura 2000 sites (DGP 2378/2010 and 632/2013) set no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 7.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Cows may graze around Malga d'Ezze in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet SAT path in the Valsugana: from Malga Valtrighetta (about 1,440 m) through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze (about 1,996 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Telve and Telve di Sopra the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Keep it on a short lead near grazing cows.",
+      tips: "Start at Malga Valtrighetta: 4.7 km and about 660 m of climbing to Malga d'Ezze, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Catasto dei sentieri SAT: E374 Malga Valtrighetta – Malga d'Ezze", url: "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf" },
+        { label: "Comune di Telve, Regolamento per l’utilizzo dei parchi pubblici (PDF), Art. 3", url: "https://www.comune.telve.tn.it/ocmultibinary/download/672/11617/1/b63a04d289f1572a2311080c372027f4.PDF/file/doc5608ea6d0d5d6.PDF" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "WWF Italia, Oasi WWF di Valtrigona (visit information)", url: "https://www.wwf.it/dove-interveniamo/il-nostro-lavoro-in-italia/oasi/valtrigona/" },
+        { label: "Ministero dell’Ambiente, Geoportale Nazionale: Natura 2000 SIC, ZSC and ZPS layer and EUAP protected areas (WMS)", url: "http://wms.pcn.minambiente.it/ogc?map=/ms_ogc/WMS_v1.3/Vettoriali/SIC_ZSC_ZPS.map&service=WMS&request=GetCapabilities&version=1.3.0" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.153628, lng: 11.43948, label: "The car park at Malga Valtrighetta" },
+      desc: "SAT path 374 from Malga Valtrighetta through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze at about 1,996 m: 9.5 km there and back with 757 m of climb, about 5 h 15."
     }
   };
 
