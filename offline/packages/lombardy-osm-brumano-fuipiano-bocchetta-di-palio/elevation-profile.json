@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",
+  "distanceKm": 5.2,
+  "ascentM": 347,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1140
+    },
+    {
+      "km": 0.3,
+      "elev": 1134
+    },
+    {
+      "km": 0.4,
+      "elev": 1149
+    },
+    {
+      "km": 0.8,
+      "elev": 1197
+    },
+    {
+      "km": 1.2,
+      "elev": 1205
+    },
+    {
+      "km": 1.6,
+      "elev": 1249
+    },
+    {
+      "km": 2,
+      "elev": 1304
+    },
+    {
+      "km": 2.4,
+      "elev": 1351
+    },
+    {
+      "km": 2.6,
+      "elev": 1380
+    },
+    {
+      "km": 2.7,
+      "elev": 1369
+    },
+    {
+      "km": 3.1,
+      "elev": 1314
+    },
+    {
+      "km": 3.5,
+      "elev": 1266
+    },
+    {
+      "km": 3.9,
+      "elev": 1204
+    },
+    {
+      "km": 4.3,
+      "elev": 1184
+    },
+    {
+      "km": 4.7,
+      "elev": 1151
+    },
+    {
+      "km": 5.1,
+      "elev": 1136
+    },
+    {
+      "km": 5.2,
+      "elev": 1140
+    }
+  ]
+}

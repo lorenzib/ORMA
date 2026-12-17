@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-bregazzana-monte-martica",
+  "distanceKm": 14,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 491
+    },
+    {
+      "km": 1.1,
+      "elev": 581
+    },
+    {
+      "km": 2.1,
+      "elev": 677
+    },
+    {
+      "km": 3.2,
+      "elev": 754
+    },
+    {
+      "km": 4.3,
+      "elev": 829
+    },
+    {
+      "km": 5.3,
+      "elev": 895
+    },
+    {
+      "km": 6.4,
+      "elev": 1012
+    },
+    {
+      "km": 7.1,
+      "elev": 1018
+    },
+    {
+      "km": 7.3,
+      "elev": 992
+    },
+    {
+      "km": 8.3,
+      "elev": 950
+    },
+    {
+      "km": 9.4,
+      "elev": 869
+    },
+    {
+      "km": 10.5,
+      "elev": 778
+    },
+    {
+      "km": 11.5,
+      "elev": 691
+    },
+    {
+      "km": 12.6,
+      "elev": 618
+    },
+    {
+      "km": 13.6,
+      "elev": 521
+    },
+    {
+      "km": 14,
+      "elev": 491
+    }
+  ]
+}
