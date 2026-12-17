@@ -25640,7 +25640,7 @@
       "name": "257A: Macchino – Vellano",
       "quote": "257A · Macchino – Vellano · difficoltà E · codice LPTN257A",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-16T09:00:00.000Z"
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
       "url": "https://www.openstreetmap.org/relation/5321502",
@@ -25928,7 +25928,7 @@
       "name": "254A: Sorana – Ponte alla Torbola",
       "quote": "254A · Sorana – Ponte alla Torbola · difficoltà E · codice LPTN254A",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-16T09:00:00.000Z"
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
     },
     "tuscany-osm-san-quirico-mulino-del-monti": {
       "url": "https://www.openstreetmap.org/relation/14678066",
@@ -25936,7 +25936,7 @@
       "name": "263: San Quirico – Mulino del Monti",
       "quote": "263 · San Quirico – Mulino del Monti · difficoltà E · 1.75 km · codice LPTN2630",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-16T09:00:00.000Z"
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
     },
     "tuscany-osm-molino-di-corezzo-biforco": {
       "url": "https://www.openstreetmap.org/relation/15060327",
@@ -26793,6 +26793,190 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "tuscany-osm-calci-campo-di-croce": {
+      "url": "https://www.openstreetmap.org/relation/4179694",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "131: Calci – Campo di Croce",
+      "quote": "131 · Calci – Campo di Croce · difficoltà E · 4.7 km · salita 690 m · codice LPIO1310",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-castelmaggiore-monte-cascetto": {
+      "url": "https://www.openstreetmap.org/relation/4200445",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "135: Castelmaggiore – Monte Cascetto",
+      "quote": "135 · Castelmaggiore – Monte Cascetto · difficoltà E · 3.4 km · salita 665 m · codice LPIO1350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-certosa-di-calci-prato-a-giovo": {
+      "url": "https://www.openstreetmap.org/relation/4482502",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "141: Certosa di Calci – Prato a Giovo",
+      "quote": "141 · Certosa di Calci – Prato a Giovo · difficoltà E · 4.0 km · salita 590 m · codice LPIO1410",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-noce-prato-a-ceccottino": {
+      "url": "https://www.openstreetmap.org/relation/4482504",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "145: Noce – Prato a Ceccottino",
+      "quote": "145 · Noce – Prato a Ceccottino · difficoltà E · 3.6 km · salita 390 m · codice LPIO1450",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-buti-prato-a-giovo": {
+      "url": "https://www.openstreetmap.org/relation/4482505",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "146: Buti – Prato a Giovo",
+      "quote": "146 · Buti – Prato a Giovo · difficoltà E · 5.1 km · salita 580 m · codice LPIO1460",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-panicale-col-di-cincia": {
+      "url": "https://www.openstreetmap.org/relation/4482507",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "148A: Panicale – Col di Cincia",
+      "quote": "148A · Panicale – Col di Cincia · difficoltà E · 3.4 km · salita 365 m · codice LPIO148A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
+      "url": "https://www.openstreetmap.org/relation/4482517",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "133: Castelmaggiore – Campo di Croce",
+      "quote": "133 · Castelmaggiore – Campo di Croce · difficoltà E · 4.4 km · salita 600 m · codice LPIO1330",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-ripafratta-sacrario-della-romagna": {
+      "url": "https://www.openstreetmap.org/relation/4483127",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "105: Ripafratta – Sacrario della Romagna",
+      "quote": "105 · Ripafratta – Sacrario della Romagna · difficoltà E · 2.8 km · salita 485 m · codice LPIO1050",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-meati-sacrario-della-romagna": {
+      "url": "https://www.openstreetmap.org/relation/4483128",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "106: Meati – Sacrario della Romagna",
+      "quote": "106 · Meati – Sacrario della Romagna · difficoltà E · 4.9 km · salita 580 m · codice LLUO1060",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-pugnano-lecciaia": {
+      "url": "https://www.openstreetmap.org/relation/4483129",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "107: Pugnano – Lecciaia",
+      "quote": "107 · Pugnano – Lecciaia · difficoltà E · 1.7 km · salita 355 m · codice LPIO1070",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna": {
+      "url": "https://www.openstreetmap.org/relation/4483130",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "108: Gattaiola – Quattro Venti",
+      "quote": "108 · Gattaiola – Quattro Venti · difficoltà E · 4.0 km · salita 440 m · codice LLUO1080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-massa-pisana-pozzuolo": {
+      "url": "https://www.openstreetmap.org/relation/4483132",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "112: Massa Pisana – Pozzuolo",
+      "quote": "112 · Massa Pisana – Pozzuolo · difficoltà E · 6.5 km · salita 380 m · codice LLUO1120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-asciano-scarpa-d-orlando": {
+      "url": "https://www.openstreetmap.org/relation/4486120",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "119: Asciano – Scarpa d’Orlando",
+      "quote": "119 · Asciano – Scarpa d’Orlando · difficoltà E · 1.8 km · salita 365 m · codice LPIO1190",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-agnano-foce-di-calci": {
+      "url": "https://www.openstreetmap.org/relation/4486211",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "125: Agnano – Foce di Calci",
+      "quote": "125 · Agnano – Foce di Calci · difficoltà T · 4.0 km · salita 680 m · codice LPIO1250",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-san-giusto-spuntone-di-santallago": {
+      "url": "https://www.openstreetmap.org/relation/4486279",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "130: San Giusto – Santallago - Spuntone di Santallago",
+      "quote": "130 · San Giusto – Santallago - Spuntone di Santallago · difficoltà E · 7.0 km · salita 920 m · codice LLUO1300",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-vorno-monte-zano": {
+      "url": "https://www.openstreetmap.org/relation/4486729",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "126: Vorno – Monte Zano",
+      "quote": "126 · Vorno – Monte Zano · difficoltà E · 2.6 km · salita 260 m · codice LLUO1260",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": {
+      "url": "https://www.openstreetmap.org/relation/5645083",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "116: Santa Maria al Giudice – Croce a Vaccoli",
+      "quote": "116 · Santa Maria al Giudice – Croce a Vaccoli · difficoltà E · 3.0 km · salita 425 m · codice LLUO1160",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-matraia-marlia": {
+      "url": "https://www.openstreetmap.org/relation/5923620",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "11: Matraia – Marlia",
+      "quote": "11 · Matraia – Marlia · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-cerasomma-torre-niccolai": {
+      "url": "https://www.openstreetmap.org/relation/6311833",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "104: Cerasomma – Percorso 100 (Torre Niccolai)",
+      "quote": "104 · Cerasomma – Percorso 100 (Torre Niccolai) · difficoltà E · 2.07 km · salita 240 m · codice LPIO1040",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-buti-piavola": {
+      "url": "https://www.openstreetmap.org/relation/6847945",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "144: Buti – Piavola",
+      "quote": "144 · Buti – Piavola · difficoltà E · 2.7 km · salita 345 m · codice LPIO1440",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-vorno-campo-di-croce": {
+      "url": "https://www.openstreetmap.org/relation/7562173",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "124: Vorno – Campo di Croce",
+      "quote": "124 · Vorno – Campo di Croce · difficoltà E · 2.5 km · salita 405 m · codice LLUO1240",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-sant-andrea-di-compito-castagnone": {
+      "url": "https://www.openstreetmap.org/relation/8122180",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "132: Sant’Andrea di Compito – Castagnone",
+      "quote": "132 · Sant’Andrea di Compito – Castagnone · difficoltà E · 4.0 km · salita 410 m · codice LLUO1320",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
+    },
+    "tuscany-osm-cucigliana-campo-dei-lupi": {
+      "url": "https://www.openstreetmap.org/relation/22075028",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "147A: Cucigliana – Campo dei Lupi",
+      "quote": "147A · Cucigliana – Campo dei Lupi · difficoltà E · codice LPIO147A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T22:00:00.000Z"
     }
   }
 }

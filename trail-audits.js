@@ -262351,7 +262351,7 @@
       desc: "Path 321A from Fattoria to Monte Senario, through the woods and open slopes of the Mugello: 2.2 km there and back with 179 m of climb, about 1 h 15."
     },
     'tuscany-osm-macchino-vellano': {
-      // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “257A: Macchino – Vellano”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
       // Communes: Pescia, Massa e Cozzile (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 170 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.3 km of quiet lanes (5%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 257A (relation 4260538, register code LPTN257A, kept by the Club Alpino Italiano (CAI)), 5.0 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 470 to 750 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
@@ -262372,13 +262372,13 @@
             "url": "https://www.openstreetmap.org/relation/4260538",
             "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
             "tag": "waymarked path",
-            "reviewedAt": "2026-12-16"
+            "reviewedAt": "2026-12-17"
           }
         ]
       },
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-16',
+      reviewedAt: '2026-12-17',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
@@ -262396,7 +262396,7 @@
           "Comune di Pescia: Regolamento di Polizia Urbana, DCC n. 38 del 27/06/2002, last listed amendment DCC n. 126 del 12/11/2019 (2025 consolidated PDF), Art. 38 Conduzione dei cani, c.1: “nelle aree pubbliche ed in quelle private soggette ad uso pubblico, i cani debbono sempre essere condotti al guinzaglio”",
           "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
         ],
-        date: '2026-12-16'
+        date: '2026-12-17'
       },
       shadeCoverage: 50,
       heatRisk: 'moderate',
@@ -262417,7 +262417,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.939268, lng: 10.744664, label: "Macchino, where path 257A starts" },
-      desc: "A loop on path 257A from Macchino, through the woods and open slopes of the Svizzera Pesciatina: 5.0 km with 84 m of climb, about 1 h 45."
+      desc: "A loop on path 257A from Macchino, through the woods and open slopes of the Valdinievole hills: 5.0 km with 84 m of climb, about 1 h 45."
     },
     'tuscany-osm-campigno-percorso-cai-555-taglio-della-regina': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
@@ -264779,7 +264779,7 @@
       desc: "Path 015 from Ponte a Gaio to Rifugiani, through the woods and open slopes of the Val di Lima and the Serchio valley: 3.0 km there and back with 358 m of climb, about 2 h 15."
     },
     'tuscany-osm-sorana-ponte-alla-torbola': {
-      // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “254A: Sorana – Ponte alla Torbola”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
       // Communes: Pescia, San Marcello Piteglio (commune lead rule in the village only; national rule on the paths). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.5 km of quiet lanes (22%); the rest path and track. OSM sac_scale: 0.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 254A (relation 14668835, register code LPTN254A, kept by the Club Alpino Italiano (CAI)), 7.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 400 to 880 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
@@ -264801,13 +264801,13 @@
             "url": "https://www.openstreetmap.org/relation/14668835",
             "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
             "tag": "waymarked path",
-            "reviewedAt": "2026-12-16"
+            "reviewedAt": "2026-12-17"
           }
         ]
       },
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-16',
+      reviewedAt: '2026-12-17',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
@@ -264825,7 +264825,7 @@
           "No commune dog rule found online for San Marcello Piteglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
         ],
-        date: '2026-12-16'
+        date: '2026-12-17'
       },
       shadeCoverage: 50,
       heatRisk: 'moderate',
@@ -264845,10 +264845,10 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.962898, lng: 10.709121, label: "Sorana, where path 254A starts" },
-      desc: "Path 254A from Sorana to Ponte alla Torbola, through the woods and open slopes of the Svizzera Pesciatina: 14.1 km there and back with 745 m of climb, about 5 h 45."
+      desc: "Path 254A from Sorana to Ponte alla Torbola, through the woods and open slopes of the Valdinievole hills: 14.1 km there and back with 745 m of climb, about 5 h 45."
     },
     'tuscany-osm-san-quirico-mulino-del-monti': {
-      // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “263: San Quirico – Mulino del Monti”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
       // Communes: Pescia (commune lead rule in the village only; national rule on the paths). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 263 (relation 14678066, register code LPTN2630, kept by the Club Alpino Italiano (CAI)), 1.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 260 to 540 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
@@ -264870,13 +264870,13 @@
             "url": "https://www.openstreetmap.org/relation/14678066",
             "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
             "tag": "waymarked path",
-            "reviewedAt": "2026-12-16"
+            "reviewedAt": "2026-12-17"
           }
         ]
       },
       curated: true,
       tier: 'route-audited',
-      reviewedAt: '2026-12-16',
+      reviewedAt: '2026-12-17',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
@@ -264893,7 +264893,7 @@
           "Comune di Pescia: Regolamento di Polizia Urbana, DCC n. 38 del 27/06/2002, last listed amendment DCC n. 126 del 12/11/2019 (2025 consolidated PDF), Art. 38 Conduzione dei cani, c.1: “nelle aree pubbliche ed in quelle private soggette ad uso pubblico, i cani debbono sempre essere condotti al guinzaglio”",
           "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
         ],
-        date: '2026-12-16'
+        date: '2026-12-17'
       },
       shadeCoverage: 50,
       heatRisk: 'moderate',
@@ -264913,7 +264913,7 @@
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 43.969435, lng: 10.691263, label: "San Quirico, where path 263 starts" },
-      desc: "Path 263 from San Quirico to Mulino del Monti, through the woods and open slopes of the Svizzera Pesciatina: 3.4 km there and back with 274 m of climb, about 1 h 55."
+      desc: "Path 263 from San Quirico to Mulino del Monti, through the woods and open slopes of the Valdinievole hills: 3.4 km there and back with 274 m of climb, about 1 h 55."
     },
     'tuscany-osm-molino-di-corezzo-biforco': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
@@ -272246,6 +272246,1565 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'tuscany-osm-calci-campo-di-croce': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “131: Calci – Campo di Croce”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Calci, San Giuliano Terme, Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 131 (relation 4179694, register code LPIO1310, kept by the Comune di Calci / San Giuliano Terme / ST Montepisano), 4.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 50 to 610 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Calci – Campo di Croce (Calci, San Giuliano Terme, Capannori)",
+      distance: 9.34,
+      elevation: 592,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 131 runs one way, from Calci to Campo di Croce (4.7 km). ORMA walks it there and back on the same path: 9.3 km with 592 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Calci. Path 131 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 131 to Campo di Croce. Come back the same way.",
+        "switches": "Path 131 waymarks from Calci; Campo di Croce; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 131 (relation 4179694), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4179694",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.7 km from Calci, where path 131 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 131 from Calci to Campo di Croce, as the Comune di Calci / San Giuliano Terme / ST Montepisano numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 131 one way: 4.7 km from Calci (about 50 m) to Campo di Croce (about 610 m), grade E. There and back on the same path: 9.3 km with 592 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.7 km, 690 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 131 (relation 4179694), 131: Calci – Campo di Croce",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "No commune dog rule found online for San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 131, waymarked by the Comune di Calci / San Giuliano Terme / ST Montepisano, grade E: from Calci (about 50 m) to Campo di Croce (about 610 m), between 50 m and 610 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Calci’s Regolamento di Polizia Locale requires a lead in every public place, paths included.",
+      tips: "Start at Calci: 4.7 km and about 580 m up to Campo di Croce, then the same way back, about 4 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 131: 131: Calci – Campo di Croce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4179694" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 131 (relation 4179694), the waymarked line", url: "https://www.openstreetmap.org/relation/4179694" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.727439, lng: 10.50963, label: "Calci, where path 131 starts" },
+      desc: "Path 131 from Calci to Campo di Croce, through the woods and open slopes of Monte Pisano: 9.3 km there and back with 592 m of climb, about 4 h 20."
+    },
+    'tuscany-osm-castelmaggiore-monte-cascetto': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “135: Castelmaggiore – Monte Cascetto”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Calci, Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 135 (relation 4200445, register code LPIO1350, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 190 to 870 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castelmaggiore – Monte Cascetto (Calci, Capannori)",
+      distance: 6.77,
+      elevation: 705,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 135 runs one way, from Castelmaggiore to Monte Cascetto (3.4 km). ORMA walks it there and back on the same path: 6.8 km with 705 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Castelmaggiore. Path 135 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 135 to Monte Cascetto. Come back the same way.",
+        "switches": "Path 135 waymarks from Castelmaggiore; Monte Cascetto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 135 (relation 4200445), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4200445",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Castelmaggiore, where path 135 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 135 from Castelmaggiore to Monte Cascetto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 135 one way: 3.4 km from Castelmaggiore (about 190 m) to Monte Cascetto (about 870 m), grade E. There and back on the same path: 6.8 km with 705 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 665 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 135 (relation 4200445), 135: Castelmaggiore – Monte Cascetto",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of path 135 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 135, waymarked by the Club Alpino Italiano (CAI), grade E: from Castelmaggiore (about 190 m) to Monte Cascetto (about 870 m), between 190 m and 870 m, past Tre Colli and Bisantola.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Calci’s Regolamento di Polizia Locale requires a lead in every public place, paths included.",
+      tips: "Start at Castelmaggiore: 3.4 km and about 690 m up to Monte Cascetto, then the same way back, about 4 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 135: 135: Castelmaggiore – Monte Cascetto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4200445" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 135 (relation 4200445), the waymarked line", url: "https://www.openstreetmap.org/relation/4200445" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.742746, lng: 10.527924, label: "Castelmaggiore, where path 135 starts" },
+      desc: "Path 135 from Castelmaggiore to Monte Cascetto, through the woods and open slopes of Monte Pisano: 6.8 km there and back with 705 m of climb, about 4 h 35."
+    },
+    'tuscany-osm-certosa-di-calci-prato-a-giovo': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “141: Certosa di Calci – Prato a Giovo”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Calci, Buti (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.3 km of quiet lanes (33%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 141 (relation 4482502, register code LPIO1410, kept by the Club Alpino Italiano (CAI)), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 40 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Certosa di Calci – Prato a Giovo (Calci, Buti)",
+      distance: 7.91,
+      elevation: 582,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 141 runs one way, from Certosa di Calci to Prato a Giovo (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 582 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Certosa di Calci. Path 141 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 141 to Prato a Giovo. Come back the same way.",
+        "switches": "Path 141 waymarks from Certosa di Calci; Prato a Giovo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 141 (relation 4482502), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4482502",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Certosa di Calci, where path 141 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 57 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 141 from Certosa di Calci to Prato a Giovo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 141 one way: 4.0 km from Certosa di Calci (about 40 m) to Prato a Giovo (about 620 m), grade E. There and back on the same path: 7.9 km with 582 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.0 km, 590 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 141 (relation 4482502), 141: Certosa di Calci – Prato a Giovo",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "No commune dog rule found online for Buti, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 141, waymarked by the Club Alpino Italiano (CAI), grade E: from Certosa di Calci (about 40 m) to Prato a Giovo (about 620 m), between 40 m and 620 m, past Montemagno.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Calci’s Regolamento di Polizia Locale requires a lead in every public place, paths included.",
+      tips: "Start at Certosa di Calci: 4.0 km and about 580 m up to Prato a Giovo, then the same way back, about 4 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 141: 141: Certosa di Calci – Prato a Giovo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4482502" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 141 (relation 4482502), the waymarked line", url: "https://www.openstreetmap.org/relation/4482502" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.720795, lng: 10.522983, label: "Certosa di Calci, where path 141 starts" },
+      desc: "Path 141 from Certosa di Calci to Prato a Giovo, through the woods and open slopes of Monte Pisano: 7.9 km there and back with 582 m of climb, about 4 h 05."
+    },
+    'tuscany-osm-noce-prato-a-ceccottino': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “145: Noce – Prato a Ceccottino”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vicopisano, Calci (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 145 (relation 4482504, register code LPIO1450, kept by the Club Alpino Italiano (CAI)), 3.6 km one way, chained with no gaps and drawn from the other end, so it starts at Noce; figures measured by ORMA (EU-DEM 25 m: 20 to 440 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Noce – Prato a Ceccottino (Vicopisano, Calci)",
+      distance: 7.21,
+      elevation: 411,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 145 runs one way, from Noce to Prato a Ceccottino (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 411 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Noce. Path 145 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 145 to Prato a Ceccottino. Come back the same way.",
+        "switches": "Path 145 waymarks from Noce; Prato a Ceccottino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 145 (relation 4482504), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4482504",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Noce, where path 145 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 145 from Noce to Prato a Ceccottino, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 145 one way: 3.6 km from Noce (about 20 m) to Prato a Ceccottino (about 430 m), grade E. There and back on the same path: 7.2 km with 411 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.6 km, 390 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 145 (relation 4482504), 145: Noce – Prato a Ceccottino",
+          "Comune di Vicopisano: Regolamento di Polizia Urbana, Comune di Vicopisano, DCC n. 6 del 1/2/2018 (in force 9/3/2018), Art. 31 c.1-2 (Norme sulla custodia e conduzione dei cani): “Nelle aree pubbliche o comunque di uso pubblico i proprietari di cani ... sono tenuti a condurli sempre con apposito guinzaglio”",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 145, waymarked by the Club Alpino Italiano (CAI), grade E: from Noce (about 20 m) to Prato a Ceccottino (about 430 m), between 20 m and 440 m, past Col Focetta.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Vicopisano’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Noce: 3.6 km and about 410 m up to Prato a Ceccottino, then the same way back, about 3 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 145: 145: Noce – Prato a Ceccottino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4482504" },
+        { label: "Comune di Vicopisano: Regolamento di Polizia Urbana (Art. 31)", url: "https://www.comune.vicopisano.pi.it/content/download/4683/112860/file/regolamento_polizia_urbana.pdf" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "OpenStreetMap hiking route 145 (relation 4482504), the waymarked line", url: "https://www.openstreetmap.org/relation/4482504" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.689974, lng: 10.530609, label: "Noce, where path 145 starts" },
+      desc: "Path 145 from Noce to Prato a Ceccottino, through the woods and open slopes of Monte Pisano: 7.2 km there and back with 411 m of climb, about 3 h 05."
+    },
+    'tuscany-osm-buti-prato-a-giovo': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “146: Buti – Prato a Giovo”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Buti (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 146 (relation 4482505, register code LPIO1460, kept by the Comune di Buti), 5.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 100 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Buti – Prato a Giovo (Buti)",
+      distance: 10.1,
+      elevation: 548,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 146 runs one way, from Buti to Prato a Giovo (5.1 km). ORMA walks it there and back on the same path: 10.1 km with 548 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Buti. Path 146 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 146 to Prato a Giovo. Come back the same way.",
+        "switches": "Path 146 waymarks from Buti; Prato a Giovo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 146 (relation 4482505), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4482505",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.1 km from Buti, where path 146 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 146 from Buti to Prato a Giovo, as the Comune di Buti numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 146 one way: 5.1 km from Buti (about 100 m) to Prato a Giovo (about 620 m), grade E. There and back on the same path: 10.1 km with 548 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.1 km, 580 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 146 (relation 4482505), 146: Buti – Prato a Giovo",
+          "No commune dog rule found online for Buti, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 146, waymarked by the Comune di Buti, grade E: from Buti (about 100 m) to Prato a Giovo (about 620 m), between 100 m and 620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Buti publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Buti: 5.1 km and about 540 m up to Prato a Giovo, then the same way back, about 4 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 146: 146: Buti – Prato a Giovo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4482505" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 146 (relation 4482505), the waymarked line", url: "https://www.openstreetmap.org/relation/4482505" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.726867, lng: 10.586112, label: "Buti, where path 146 starts" },
+      desc: "Path 146 from Buti to Prato a Giovo, through the woods and open slopes of Monte Pisano: 10.1 km there and back with 548 m of climb, about 4 h 10."
+    },
+    'tuscany-osm-panicale-col-di-cincia': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “148A: Panicale – Col di Cincia”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Buti (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (14%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 148A (relation 4482507, register code LPIO148A, kept by the Comune di Buti), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 220 to 380 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Panicale – Col di Cincia (Buti)",
+      distance: 6.83,
+      elevation: 247,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 148A runs one way, from Panicale to Col di Cincia (3.4 km). ORMA walks it there and back on the same path: 6.8 km with 247 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Panicale. Path 148A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 148A to Col di Cincia. Come back the same way.",
+        "switches": "Path 148A waymarks from Panicale; Col di Cincia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 148A (relation 4482507), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4482507",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Panicale, where path 148A starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 148A from Panicale to Col di Cincia, as the Comune di Buti numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 148A one way: 3.4 km from Panicale (about 220 m) to Col di Cincia (about 350 m), grade E. There and back on the same path: 6.8 km with 247 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 365 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 148A (relation 4482507), 148A: Panicale – Col di Cincia",
+          "No commune dog rule found online for Buti, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 148A, waymarked by the Comune di Buti, grade E: from Panicale (about 220 m) to Col di Cincia (about 350 m), between 220 m and 380 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Buti publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Panicale: 3.4 km and about 190 m up to Col di Cincia, then the same way back, about 2 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 148A: 148A: Panicale – Col di Cincia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4482507" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 148A (relation 4482507), the waymarked line", url: "https://www.openstreetmap.org/relation/4482507" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.732384, lng: 10.574582, label: "Panicale, where path 148A starts" },
+      desc: "Path 148A from Panicale to Col di Cincia, through the woods and open slopes of Monte Pisano: 6.8 km there and back with 247 m of climb, about 2 h 20."
+    },
+    'tuscany-osm-castelmaggiore-campo-di-croce-cai-133': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “133: Castelmaggiore – Campo di Croce”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Calci, Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.0 km of quiet lanes (22%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 133 (relation 4482517, register code LPIO1330, kept by the Comune di Calci / ST Montepisano), 4.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 130 to 610 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castelmaggiore – Campo di Croce (Calci, Capannori)",
+      distance: 8.79,
+      elevation: 483,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 133 runs one way, from Castelmaggiore to Campo di Croce (4.4 km). ORMA walks it there and back on the same path: 8.8 km with 483 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Castelmaggiore. Path 133 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 133 to Campo di Croce. Come back the same way.",
+        "switches": "Path 133 waymarks from Castelmaggiore; Campo di Croce; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 133 (relation 4482517), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4482517",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from Castelmaggiore, where path 133 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 133 from Castelmaggiore to Campo di Croce, as the Comune di Calci / ST Montepisano numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 133 one way: 4.4 km from Castelmaggiore (about 130 m) to Campo di Croce (about 610 m), grade E. There and back on the same path: 8.8 km with 483 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.4 km, 600 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 133 (relation 4482517), 133: Castelmaggiore – Campo di Croce",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 133, waymarked by the Comune di Calci / ST Montepisano, grade E: from Castelmaggiore (about 130 m) to Campo di Croce (about 610 m), between 130 m and 610 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Calci’s Regolamento di Polizia Locale requires a lead in every public place, paths included.",
+      tips: "Start at Castelmaggiore: 4.4 km and about 480 m up to Campo di Croce, then the same way back, about 3 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 133: 133: Castelmaggiore – Campo di Croce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4482517" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 133 (relation 4482517), the waymarked line", url: "https://www.openstreetmap.org/relation/4482517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.738719, lng: 10.5233, label: "Castelmaggiore, where path 133 starts" },
+      desc: "Path 133 from Castelmaggiore to Campo di Croce, through the woods and open slopes of Monte Pisano: 8.8 km there and back with 483 m of climb, about 3 h 40."
+    },
+    'tuscany-osm-ripafratta-sacrario-della-romagna': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “105: Ripafratta – Sacrario della Romagna”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (8%); the rest path and track. OSM sac_scale: 0.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 105 (relation 4483127, register code LPIO1050, kept by the Comune di San Giuliano Terme), 2.8 km one way, chained with no gaps and drawn from the other end, so it starts at Ripafratta; figures measured by ORMA (EU-DEM 25 m: 20 to 370 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ripafratta – Sacrario della Romagna (San Giuliano Terme)",
+      distance: 5.65,
+      elevation: 375,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 105 runs one way, from Ripafratta to Sacrario della Romagna (2.8 km). ORMA walks it there and back on the same path: 5.7 km with 375 m of climb, about 2 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ripafratta. Path 105 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 105 to Sacrario della Romagna. Come back the same way.",
+        "switches": "Path 105 waymarks from Ripafratta; Sacrario della Romagna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 105 (relation 4483127), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4483127",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Ripafratta, where path 105 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 105 from Ripafratta to Sacrario della Romagna, as the Comune di San Giuliano Terme numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 105 one way: 2.8 km from Ripafratta (about 20 m) to Sacrario della Romagna (about 370 m), grade E. There and back on the same path: 5.7 km with 375 m of climb in all, about 2 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.8 km, 485 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 105 (relation 4483127), 105: Ripafratta – Sacrario della Romagna",
+          "No commune dog rule found online for San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km of path 105 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 105, waymarked by the Comune di San Giuliano Terme, grade E: from Ripafratta (about 20 m) to Sacrario della Romagna (about 370 m), between 20 m and 370 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "San Giuliano Terme publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ripafratta: 2.8 km and about 360 m up to Sacrario della Romagna, then the same way back, about 2 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 105: 105: Ripafratta – Sacrario della Romagna (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4483127" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 105 (relation 4483127), the waymarked line", url: "https://www.openstreetmap.org/relation/4483127" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.817008, lng: 10.414814, label: "Ripafratta, where path 105 starts" },
+      desc: "Path 105 from Ripafratta to Sacrario della Romagna, through the woods and open slopes of Monte Pisano: 5.7 km there and back with 375 m of climb, about 2 h 40."
+    },
+    'tuscany-osm-meati-sacrario-della-romagna': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “106: Meati – Sacrario della Romagna”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Lucca, San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.5 km of quiet lanes (29%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 106 (relation 4483128, register code LLUO1060, kept by the Comune di Lucca), 5.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 10 to 360 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Meati – Sacrario della Romagna (Lucca, San Giuliano Terme)",
+      distance: 9.9,
+      elevation: 375,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 106 runs one way, from Meati to Sacrario della Romagna (5.0 km). ORMA walks it there and back on the same path: 9.9 km with 375 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Meati. Path 106 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 106 to Sacrario della Romagna. Come back the same way.",
+        "switches": "Path 106 waymarks from Meati; Sacrario della Romagna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 106 (relation 4483128), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4483128",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from Meati, where path 106 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 106 from Meati to Sacrario della Romagna, as the Comune di Lucca numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 106 one way: 5.0 km from Meati (about 10 m) to Sacrario della Romagna (about 360 m), grade E. There and back on the same path: 9.9 km with 375 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.9 km, 580 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 106 (relation 4483128), 106: Meati – Sacrario della Romagna",
+          "No commune dog rule found online for Lucca and San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 106, waymarked by the Comune di Lucca, grade E: from Meati (about 10 m) to Sacrario della Romagna (about 360 m), between 10 m and 360 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Lucca and San Giuliano Terme publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Meati: 5.0 km and about 360 m up to Sacrario della Romagna, then the same way back, about 3 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 106: 106: Meati – Sacrario della Romagna (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4483128" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 106 (relation 4483128), the waymarked line", url: "https://www.openstreetmap.org/relation/4483128" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.832034, lng: 10.456469, label: "Meati, where path 106 starts" },
+      desc: "Path 106 from Meati to Sacrario della Romagna, through the woods and open slopes of Monte Pisano: 9.9 km there and back with 375 m of climb, about 3 h 30."
+    },
+    'tuscany-osm-pugnano-lecciaia': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “107: Pugnano – Lecciaia”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (26%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 107 (relation 4483129, register code LPIO1070, kept by the Comune di San Giuliano Terme), 1.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 20 to 320 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pugnano – Lecciaia (San Giuliano Terme)",
+      distance: 3.38,
+      elevation: 302,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 107 runs one way, from Pugnano to Lecciaia (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 302 m of climb, about 2 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pugnano. Path 107 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 107 to Lecciaia. Come back the same way.",
+        "switches": "Path 107 waymarks from Pugnano; Lecciaia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 107 (relation 4483129), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4483129",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from Pugnano, where path 107 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 107 from Pugnano to Lecciaia, as the Comune di San Giuliano Terme numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 107 one way: 1.7 km from Pugnano (about 20 m) to Lecciaia (about 320 m), grade E. There and back on the same path: 3.4 km with 302 m of climb in all, about 2 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.7 km, 355 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 107 (relation 4483129), 107: Pugnano – Lecciaia",
+          "No commune dog rule found online for San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 107, waymarked by the Comune di San Giuliano Terme, grade E: from Pugnano (about 20 m) to Lecciaia (about 320 m), between 20 m and 320 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "San Giuliano Terme publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pugnano: 1.7 km and about 300 m up to Lecciaia, then the same way back, about 2 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 107: 107: Pugnano – Lecciaia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4483129" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 107 (relation 4483129), the waymarked line", url: "https://www.openstreetmap.org/relation/4483129" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.804896, lng: 10.419622, label: "Pugnano, where path 107 starts" },
+      desc: "Path 107 from Pugnano to Lecciaia, through the woods and open slopes of Monte Pisano: 3.4 km there and back with 302 m of climb, about 2 h."
+    },
+    'tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “108: Gattaiola – Quattro Venti”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Lucca, San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (11%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 108 (relation 4483130, register code LLUO1080, kept by the Comune di Lucca), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 50 to 500 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Gattaiola – Quattro Venti (Lucca, San Giuliano Terme)",
+      distance: 7.94,
+      elevation: 527,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 108 runs one way, from Gattaiola to Quattro Venti (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 527 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gattaiola. Path 108 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 108 to Quattro Venti. Come back the same way.",
+        "switches": "Path 108 waymarks from Gattaiola; Quattro Venti; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 108 (relation 4483130), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4483130",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Gattaiola, where path 108 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 108 from Gattaiola to Quattro Venti, as the Comune di Lucca numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 108 one way: 4.0 km from Gattaiola (about 50 m) to Quattro Venti (about 420 m), grade E. There and back on the same path: 7.9 km with 527 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.0 km, 440 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 108 (relation 4483130), 108: Gattaiola – Quattro Venti",
+          "No commune dog rule found online for Lucca and San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 108, waymarked by the Comune di Lucca, grade E: from Gattaiola (about 50 m) to Quattro Venti (about 420 m), between 50 m and 500 m, past Casa Martello.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Lucca and San Giuliano Terme publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Gattaiola: 4.0 km and about 450 m up to Quattro Venti, then the same way back, about 3 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 108: 108: Gattaiola – Quattro Venti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4483130" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 108 (relation 4483130), the waymarked line", url: "https://www.openstreetmap.org/relation/4483130" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.826234, lng: 10.466533, label: "Gattaiola, where path 108 starts" },
+      desc: "Path 108 from Gattaiola to Quattro Venti, through the woods and open slopes of Monte Pisano: 7.9 km there and back with 527 m of climb, about 3 h 50."
+    },
+    'tuscany-osm-massa-pisana-pozzuolo': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “112: Massa Pisana – Pozzuolo”, drawn there and back on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Lucca (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.1 km of quiet lanes (17%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 112 (relation 4483132, register code LLUO1120, kept by the Comune di Lucca), 6.5 km one way, chained with no gaps and drawn from the other end, so it starts at Massa Pisana; figures measured by ORMA (EU-DEM 25 m: 20 to 220 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Massa Pisana – Pozzuolo (Lucca)",
+      distance: 12.98,
+      elevation: 618,
+      hours: '4.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 112 runs one way, from Massa Pisana to Pozzuolo (6.5 km). ORMA walks it there and back on the same path: 13.0 km with 618 m of climb, about 4 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Massa Pisana. Path 112 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 112 to Pozzuolo. Come back the same way.",
+        "switches": "Path 112 waymarks from Massa Pisana; Pozzuolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 112 (relation 4483132), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4483132",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.5 km from Massa Pisana, where path 112 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 41 OSM ways along the published line out and back, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 112 from Massa Pisana to Pozzuolo, as the Comune di Lucca numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 112 one way: 6.5 km from Massa Pisana (about 20 m) to Pozzuolo (about 30 m), grade E. There and back on the same path: 13.0 km with 618 m of climb in all, about 4 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.5 km, 380 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 112 (relation 4483132), 112: Massa Pisana – Pozzuolo",
+          "No commune dog rule found online for Lucca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 112, waymarked by the Comune di Lucca, grade E: from Massa Pisana (about 20 m) to Pozzuolo (about 30 m), between 20 m and 220 m, past San Cerbone.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Lucca publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Massa Pisana: 6.5 km and about 310 m up to Pozzuolo, then the same way back, about 4 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 112: 112: Massa Pisana – Pozzuolo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4483132" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 112 (relation 4483132), the waymarked line", url: "https://www.openstreetmap.org/relation/4483132" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.806646, lng: 10.484636, label: "Massa Pisana, where path 112 starts" },
+      desc: "Path 112 from Massa Pisana to Pozzuolo, through the woods and open slopes of Monte Pisano: 13.0 km there and back with 618 m of climb, about 4 h 55."
+    },
+    'tuscany-osm-asciano-scarpa-d-orlando': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “119: Asciano – Scarpa d’Orlando”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (42%); the rest path and track. OSM sac_scale: 0.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 119 (relation 4486120, register code LPIO1190, kept by the Club Alpino Italiano (CAI)), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 20 to 340 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Asciano – Scarpa d’Orlando (San Giuliano Terme)",
+      distance: 3.57,
+      elevation: 316,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 119 runs one way, from Asciano to Scarpa d’Orlando (1.8 km). ORMA walks it there and back on the same path: 3.6 km with 316 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Asciano. Path 119 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 119 to Scarpa d’Orlando. Come back the same way.",
+        "switches": "Path 119 waymarks from Asciano; Scarpa d’Orlando; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 119 (relation 4486120), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4486120",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Asciano, where path 119 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 119 from Asciano to Scarpa d’Orlando, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 119 one way: 1.8 km from Asciano (about 20 m) to Scarpa d’Orlando (about 340 m), grade E. There and back on the same path: 3.6 km with 316 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.8 km, 365 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 119 (relation 4486120), 119: Asciano – Scarpa d’Orlando",
+          "No commune dog rule found online for San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km of path 119 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 119, waymarked by the Club Alpino Italiano (CAI), grade E: from Asciano (about 20 m) to Scarpa d’Orlando (about 340 m), between 20 m and 340 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "San Giuliano Terme publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Asciano: 1.8 km and about 320 m up to Scarpa d’Orlando, then the same way back, about 2 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 119: 119: Asciano – Scarpa d’Orlando (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4486120" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 119 (relation 4486120), the waymarked line", url: "https://www.openstreetmap.org/relation/4486120" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.749506, lng: 10.468565, label: "Asciano, where path 119 starts" },
+      desc: "Path 119 from Asciano to Scarpa d’Orlando, through the woods and open slopes of Monte Pisano: 3.6 km there and back with 316 m of climb, about 2 h 10."
+    },
+    'tuscany-osm-agnano-foce-di-calci': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “125: Agnano – Foce di Calci”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Giuliano Terme, Calci (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (14%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 125 (relation 4486211, register code LPIO1250, kept by the Comune di San Giuliano Terme), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 50 to 490 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Agnano – Foce di Calci (San Giuliano Terme, Calci)",
+      distance: 7.97,
+      elevation: 483,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 125 runs one way, from Agnano to Foce di Calci (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 483 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Agnano. Path 125 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 125 to Foce di Calci. Come back the same way.",
+        "switches": "Path 125 waymarks from Agnano; Foce di Calci; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 125 (relation 4486211), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4486211",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Agnano, where path 125 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 125 from Agnano to Foce di Calci, as the Comune di San Giuliano Terme numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 125 one way: 4.0 km from Agnano (about 50 m) to Foce di Calci (about 490 m), grade T. There and back on the same path: 8.0 km with 483 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.0 km, 680 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 125 (relation 4486211), 125: Agnano – Foce di Calci",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "No commune dog rule found online for San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 125, waymarked by the Comune di San Giuliano Terme, grade T: from Agnano (about 50 m) to Foce di Calci (about 490 m), between 50 m and 490 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Calci’s Regolamento di Polizia Locale requires a lead in every public place, paths included.",
+      tips: "Start at Agnano: 4.0 km and about 460 m up to Foce di Calci, then the same way back, about 3 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 125: 125: Agnano – Foce di Calci (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4486211" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 125 (relation 4486211), the waymarked line", url: "https://www.openstreetmap.org/relation/4486211" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.736532, lng: 10.484327, label: "Agnano, where path 125 starts" },
+      desc: "Path 125 from Agnano to Foce di Calci, through the woods and open slopes of Monte Pisano: 8.0 km there and back with 483 m of climb, about 3 h 35."
+    },
+    'tuscany-osm-san-giusto-spuntone-di-santallago': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “130: San Giusto – Santallago - Spuntone di Santallago”, drawn there and back on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori, Calci (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 3.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 130 (relation 4486279, register code LLUO1300, kept by the Comune di Capannori), 7.0 km one way, chained with no gaps and drawn from the other end, so it starts at San Giusto; figures measured by ORMA (EU-DEM 25 m: 80 to 850 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Giusto – Spuntone di Santallago (Capannori, Calci)",
+      distance: 13.96,
+      elevation: 764,
+      hours: '5.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 130 runs one way, from San Giusto to Spuntone di Santallago (7.0 km). ORMA walks it there and back on the same path: 14.0 km with 764 m of climb, about 5 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Giusto. Path 130 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 130 to Spuntone di Santallago. Come back the same way.",
+        "switches": "Path 130 waymarks from San Giusto; Spuntone di Santallago; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 130 (relation 4486279), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4486279",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7 km from San Giusto, where path 130 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 43 OSM ways along the published line out and back, 13.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 130 from San Giusto to Spuntone di Santallago, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 130 one way: 7.0 km from San Giusto (about 80 m) to Spuntone di Santallago (about 850 m), grade E. There and back on the same path: 14.0 km with 764 m of climb in all, about 5 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 7.0 km, 920 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 130 (relation 4486279), 130: San Giusto – Santallago - Spuntone di Santallago",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "Comune di Calci: Regolamento di Polizia Locale, Comune di Calci (scanned; approval date blank on cover); see also Regolamento di Polizia Rurale agg. 29.06.2017 Art. 32 c.3, Art. 53 c.2 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.6 km of path 130 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 130, waymarked by the Comune di Capannori, grade E: from San Giusto (about 80 m) to Spuntone di Santallago (about 850 m), between 80 m and 850 m, past Santallago.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at San Giusto: 7.0 km and about 760 m up to Spuntone di Santallago, then the same way back, about 5 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 130: 130: San Giusto – Santallago - Spuntone di Santallago (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4486279" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "Comune di Calci: Regolamento di Polizia Locale (Art. 53)", url: "https://www.comune.calci.pi.it/ocmultibinary/download/933/19347/1/219bb113e629e64ec31539cb8f572790.pdf/file/Regolamento+di+Polizia+locale.pdf" },
+        { label: "OpenStreetMap hiking route 130 (relation 4486279), the waymarked line", url: "https://www.openstreetmap.org/relation/4486279" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.794555, lng: 10.549637, label: "San Giusto, where path 130 starts" },
+      desc: "Path 130 from San Giusto to Spuntone di Santallago, through the woods and open slopes of Monte Pisano: 14.0 km there and back with 764 m of climb, about 5 h 50."
+    },
+    'tuscany-osm-vorno-monte-zano': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “126: Vorno – Monte Zano”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 126 (relation 4486729, register code LLUO1260, kept by the Comune di Capannori), 2.6 km one way, chained with no gaps and drawn from the other end, so it starts at Vorno; figures measured by ORMA (EU-DEM 25 m: 90 to 430 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vorno – Monte Zano (Capannori)",
+      distance: 5.13,
+      elevation: 330,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 126 runs one way, from Vorno to Monte Zano (2.6 km). ORMA walks it there and back on the same path: 5.1 km with 330 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vorno. Path 126 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 126 to Monte Zano. Come back the same way.",
+        "switches": "Path 126 waymarks from Vorno; Monte Zano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 126 (relation 4486729), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/4486729",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Vorno, where path 126 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 126 from Vorno to Monte Zano, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 126 one way: 2.6 km from Vorno (about 90 m) to Monte Zano (about 430 m), grade E. There and back on the same path: 5.1 km with 330 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.6 km, 260 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 126 (relation 4486729), 126: Vorno – Monte Zano",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of path 126 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 126, waymarked by the Comune di Capannori, grade E: from Vorno (about 90 m) to Monte Zano (about 430 m), between 90 m and 430 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Vorno: 2.6 km and about 330 m up to Monte Zano, then the same way back, about 2 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 126: 126: Vorno – Monte Zano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4486729" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 126 (relation 4486729), the waymarked line", url: "https://www.openstreetmap.org/relation/4486729" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.788961, lng: 10.515826, label: "Vorno, where path 126 starts" },
+      desc: "Path 126 from Vorno to Monte Zano, through the woods and open slopes of Monte Pisano: 5.1 km there and back with 330 m of climb, about 2 h 25."
+    },
+    'tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “116: Santa Maria al Giudice – Croce a Vaccoli”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Lucca, San Giuliano Terme (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (7%); the rest path and track. OSM sac_scale: 1.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 116 (relation 5645083, register code LLUO1160, kept by the Comune di Lucca), 3.0 km one way, chained with no gaps and drawn from the other end, so it starts at Santa Maria al Giudice; figures measured by ORMA (EU-DEM 25 m: 90 to 520 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Maria al Giudice – Croce a Vaccoli (Lucca, San Giuliano Terme)",
+      distance: 6,
+      elevation: 587,
+      hours: '3.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 116 runs one way, from Santa Maria al Giudice to Croce a Vaccoli (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 587 m of climb, about 3 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Santa Maria al Giudice. Path 116 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 116 to Croce a Vaccoli. Come back the same way.",
+        "switches": "Path 116 waymarks from Santa Maria al Giudice; Croce a Vaccoli; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 116 (relation 5645083), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5645083",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Santa Maria al Giudice, where path 116 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 116 from Santa Maria al Giudice to Croce a Vaccoli, as the Comune di Lucca numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 116 one way: 3.0 km from Santa Maria al Giudice (about 90 m) to Croce a Vaccoli (about 360 m), grade E. There and back on the same path: 6.0 km with 587 m of climb in all, about 3 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.0 km, 425 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 116 (relation 5645083), 116: Santa Maria al Giudice – Croce a Vaccoli",
+          "No commune dog rule found online for Lucca and San Giuliano Terme, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of path 116 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 116, waymarked by the Comune di Lucca, grade E: from Santa Maria al Giudice (about 90 m) to Croce a Vaccoli (about 360 m), between 90 m and 520 m, past Moriglion di Penna.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Lucca and San Giuliano Terme publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Santa Maria al Giudice: 3.0 km and about 430 m up to Croce a Vaccoli, then the same way back, about 3 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 116: 116: Santa Maria al Giudice – Croce a Vaccoli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5645083" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 116 (relation 5645083), the waymarked line", url: "https://www.openstreetmap.org/relation/5645083" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.78302, lng: 10.459217, label: "Santa Maria al Giudice, where path 116 starts" },
+      desc: "Path 116 from Santa Maria al Giudice to Croce a Vaccoli, through the woods and open slopes of Monte Pisano: 6.0 km there and back with 587 m of climb, about 3 h 55."
+    },
+    'tuscany-osm-matraia-marlia': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “11: Matraia – Marlia”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori, Lucca (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.1 km of quiet lanes (30%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 11 (relation 5923620, kept by the Comune di Capannori), 3.8 km one way, chained with no gaps and drawn from the other end, so it starts at Matraia; figures measured by ORMA (EU-DEM 25 m: 50 to 290 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Matraia – Marlia (Capannori, Lucca)",
+      distance: 7.56,
+      elevation: 265,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 11 runs one way, from Matraia to Marlia (3.8 km). ORMA walks it there and back on the same path: 7.6 km with 265 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Matraia. Path 11 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 11 to Marlia. Come back the same way.",
+        "switches": "Path 11 waymarks from Matraia; Marlia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11 (relation 5923620), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5923620",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from Matraia, where path 11 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 57 OSM ways along the published line out and back, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 11 from Matraia to Marlia, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 11 one way: 3.8 km from Matraia (about 290 m) to Marlia (about 50 m), grade E. There and back on the same path: 7.6 km with 265 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 11 (relation 5923620), 11: Matraia – Marlia",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "No commune dog rule found online for Lucca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 11, waymarked by the Comune di Capannori, grade E: from Matraia (about 290 m) to Marlia (about 50 m), between 50 m and 290 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Matraia: 3.8 km and about 20 m down to Marlia, then the same way back, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 11: 11: Matraia – Marlia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5923620" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 11 (relation 5923620), the waymarked line", url: "https://www.openstreetmap.org/relation/5923620" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.912741, lng: 10.572541, label: "Matraia, where path 11 starts" },
+      desc: "Path 11 from Matraia to Marlia, through the woods and open slopes of Monte Pisano: 7.6 km there and back with 265 m of climb, about 2 h 35."
+    },
+    'tuscany-osm-cerasomma-torre-niccolai': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “104: Cerasomma – Percorso 100 (Torre Niccolai)”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Giuliano Terme, Lucca (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (15%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 104 (relation 6311833, register code LPIO1040, kept by the Comune di Lucca / San Giuliano Terme), 2.1 km one way, chained with no gaps and drawn from the other end, so it starts at Cerasomma; figures measured by ORMA (EU-DEM 25 m: 20 to 160 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cerasomma – Torre Niccolai (San Giuliano Terme, Lucca)",
+      distance: 4.15,
+      elevation: 134,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 104 runs one way, from Cerasomma to Torre Niccolai (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 134 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cerasomma. Path 104 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 104 to Torre Niccolai. Come back the same way.",
+        "switches": "Path 104 waymarks from Cerasomma; Torre Niccolai; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 104 (relation 6311833), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6311833",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Cerasomma, where path 104 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 104 from Cerasomma to Torre Niccolai, as the Comune di Lucca / San Giuliano Terme numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 104 one way: 2.1 km from Cerasomma (about 20 m) to Torre Niccolai (about 160 m), grade E. There and back on the same path: 4.2 km with 134 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.07 km, 240 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 104 (relation 6311833), 104: Cerasomma – Percorso 100 (Torre Niccolai)",
+          "No commune dog rule found online for San Giuliano Terme and Lucca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 104, waymarked by the Comune di Lucca / San Giuliano Terme, grade E: from Cerasomma (about 20 m) to Torre Niccolai (about 160 m), between 20 m and 160 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "San Giuliano Terme and Lucca publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cerasomma: 2.1 km and about 130 m up to Torre Niccolai, then the same way back, about 1 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 104: 104: Cerasomma – Percorso 100 (Torre Niccolai) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6311833" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 104 (relation 6311833), the waymarked line", url: "https://www.openstreetmap.org/relation/6311833" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.828353, lng: 10.433286, label: "Cerasomma, where path 104 starts" },
+      desc: "Path 104 from Cerasomma to Torre Niccolai, through the woods and open slopes of Monte Pisano: 4.2 km there and back with 134 m of climb, about 1 h 25."
+    },
+    'tuscany-osm-buti-piavola': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “144: Buti – Piavola”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Buti (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (5%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 144 (relation 6847945, register code LPIO1440, kept by the Club Alpino Italiano (CAI)), 2.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 140 to 480 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Buti – Piavola (Buti)",
+      distance: 5.48,
+      elevation: 342,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 144 runs one way, from Buti to Piavola (2.7 km). ORMA walks it there and back on the same path: 5.5 km with 342 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Buti. Path 144 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 144 to Piavola. Come back the same way.",
+        "switches": "Path 144 waymarks from Buti; Piavola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 144 (relation 6847945), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6847945",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Buti, where path 144 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 144 from Buti to Piavola, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 144 one way: 2.7 km from Buti (about 140 m) to Piavola (about 480 m), grade E. There and back on the same path: 5.5 km with 342 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.7 km, 345 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 144 (relation 6847945), 144: Buti – Piavola",
+          "No commune dog rule found online for Buti, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 144, waymarked by the Club Alpino Italiano (CAI), grade E: from Buti (about 140 m) to Piavola (about 480 m), between 140 m and 480 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Buti publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Buti: 2.7 km and about 340 m up to Piavola, then the same way back, about 2 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 144: 144: Buti – Piavola (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6847945" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 144 (relation 6847945), the waymarked line", url: "https://www.openstreetmap.org/relation/6847945" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.730474, lng: 10.590545, label: "Buti, where path 144 starts" },
+      desc: "Path 144 from Buti to Piavola, through the woods and open slopes of Monte Pisano: 5.5 km there and back with 342 m of climb, about 2 h 30."
+    },
+    'tuscany-osm-vorno-campo-di-croce': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “124: Vorno – Campo di Croce”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 124 (relation 7562173, register code LLUO1240, kept by the Comune di Capannori), 2.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 190 to 610 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vorno – Campo di Croce (Capannori)",
+      distance: 5.06,
+      elevation: 426,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 124 runs one way, from Vorno to Campo di Croce (2.5 km). ORMA walks it there and back on the same path: 5.1 km with 426 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vorno. Path 124 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 124 to Campo di Croce. Come back the same way.",
+        "switches": "Path 124 waymarks from Vorno; Campo di Croce; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 124 (relation 7562173), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7562173",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Vorno, where path 124 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 124 from Vorno to Campo di Croce, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 124 one way: 2.5 km from Vorno (about 190 m) to Campo di Croce (about 610 m), grade E. There and back on the same path: 5.1 km with 426 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.5 km, 405 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 124 (relation 7562173), 124: Vorno – Campo di Croce",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of path 124 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 124, waymarked by the Comune di Capannori, grade E: from Vorno (about 190 m) to Campo di Croce (about 610 m), between 190 m and 610 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Vorno: 2.5 km and about 430 m up to Campo di Croce, then the same way back, about 2 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 124: 124: Vorno – Campo di Croce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7562173" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 124 (relation 7562173), the waymarked line", url: "https://www.openstreetmap.org/relation/7562173" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.777112, lng: 10.509236, label: "Vorno, where path 124 starts" },
+      desc: "Path 124 from Vorno to Campo di Croce, through the woods and open slopes of Monte Pisano: 5.1 km there and back with 426 m of climb, about 2 h 55."
+    },
+    'tuscany-osm-sant-andrea-di-compito-castagnone': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “132: Sant’Andrea di Compito – Castagnone”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 270 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.5 km of quiet lanes (12%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 132 (relation 8122180, register code LLUO1320, kept by the Comune di Capannori), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 140 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sant’Andrea di Compito – Castagnone (Capannori)",
+      distance: 7.9,
+      elevation: 523,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 132 runs one way, from Sant’Andrea di Compito to Castagnone (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 523 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sant’Andrea di Compito. Path 132 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 132 to Castagnone. Come back the same way.",
+        "switches": "Path 132 waymarks from Sant’Andrea di Compito; Castagnone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 132 (relation 8122180), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8122180",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Sant’Andrea di Compito, where path 132 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 132 from Sant’Andrea di Compito to Castagnone, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 132 one way: 4.0 km from Sant’Andrea di Compito (about 140 m) to Castagnone (about 620 m), grade E. There and back on the same path: 7.9 km with 523 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.0 km, 410 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 132 (relation 8122180), 132: Sant’Andrea di Compito – Castagnone",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 270 m): keep your dog on a short lead there"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 132, waymarked by the Comune di Capannori, grade E: from Sant’Andrea di Compito (about 140 m) to Castagnone (about 620 m), between 140 m and 620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Sant’Andrea di Compito: 4.0 km and about 500 m up to Castagnone, then the same way back, about 3 h 45 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 132: 132: Sant’Andrea di Compito – Castagnone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8122180" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 132 (relation 8122180), the waymarked line", url: "https://www.openstreetmap.org/relation/8122180" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.7814, lng: 10.560046, label: "Sant’Andrea di Compito, where path 132 starts" },
+      desc: "Path 132 from Sant’Andrea di Compito to Castagnone, through the woods and open slopes of Monte Pisano: 7.9 km there and back with 523 m of climb, about 3 h 45."
+    },
+    'tuscany-osm-cucigliana-campo-dei-lupi': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “147A: Cucigliana – Campo dei Lupi”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vicopisano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (16%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 147A (relation 22075028, register code LPIO147A, kept by the Club Alpino Italiano (CAI)), 1.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 20 to 180 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cucigliana – Campo dei Lupi (Vicopisano)",
+      distance: 2.14,
+      elevation: 165,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 147A runs one way, from Cucigliana to Campo dei Lupi (1.1 km). ORMA walks it there and back on the same path: 2.1 km with 165 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cucigliana. Path 147A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 147A to Campo dei Lupi. Come back the same way.",
+        "switches": "Path 147A waymarks from Cucigliana; Campo dei Lupi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 147A (relation 22075028), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/22075028",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.1 km from Cucigliana, where path 147A starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 147A from Cucigliana to Campo dei Lupi, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 147A one way: 1.1 km from Cucigliana (about 20 m) to Campo dei Lupi (about 180 m), grade E. There and back on the same path: 2.1 km with 165 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 147A (relation 22075028), 147A: Cucigliana – Campo dei Lupi",
+          "Comune di Vicopisano: Regolamento di Polizia Urbana, Comune di Vicopisano, DCC n. 6 del 1/2/2018 (in force 9/3/2018), Art. 31 c.1-2 (Norme sulla custodia e conduzione dei cani): “Nelle aree pubbliche o comunque di uso pubblico i proprietari di cani ... sono tenuti a condurli sempre con apposito guinzaglio”",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 147A, waymarked by the Club Alpino Italiano (CAI), grade E: from Cucigliana (about 20 m) to Campo dei Lupi (about 180 m), between 20 m and 180 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Vicopisano’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Cucigliana: 1.1 km and about 170 m up to Campo dei Lupi, then the same way back, about 1 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 147A: 147A: Cucigliana – Campo dei Lupi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/22075028" },
+        { label: "Comune di Vicopisano: Regolamento di Polizia Urbana (Art. 31)", url: "https://www.comune.vicopisano.pi.it/content/download/4683/112860/file/regolamento_polizia_urbana.pdf" },
+        { label: "OpenStreetMap hiking route 147A (relation 22075028), the waymarked line", url: "https://www.openstreetmap.org/relation/22075028" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.684974, lng: 10.552875, label: "Cucigliana, where path 147A starts" },
+      desc: "Path 147A from Cucigliana to Campo dei Lupi, through the woods and open slopes of Monte Pisano: 2.1 km there and back with 165 m of climb, about 1 h 10."
     }
   };
 

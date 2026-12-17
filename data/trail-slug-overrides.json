@@ -15621,7 +15621,7 @@
     "tuscany-osm-macchino-vellano": {
       "name": "Macchino loop",
       "slug": "macchino-loop",
-      "gloss": "a loop on path 257A from Macchino, past Cava Regoleta, through the woods and open slopes of the Svizzera Pesciatina"
+      "gloss": "a loop on path 257A from Macchino, past Cava Regoleta, through the woods and open slopes of the Valdinievole hills"
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
       "name": "Campigno loop",
@@ -15801,12 +15801,12 @@
     "tuscany-osm-sorana-ponte-alla-torbola": {
       "name": "Sorana to Ponte alla Torbola",
       "slug": "sorana-to-ponte-alla-torbola",
-      "gloss": "path 254A from Sorana up through the woods and open slopes of the Svizzera Pesciatina to Ponte alla Torbola, past Montaione - Lignana - Monte Perdoni, and back the same way"
+      "gloss": "path 254A from Sorana up through the woods and open slopes of the Valdinievole hills to Ponte alla Torbola, past Montaione - Lignana - Monte Perdoni, and back the same way"
     },
     "tuscany-osm-san-quirico-mulino-del-monti": {
       "name": "San Quirico to Mulino del Monti",
       "slug": "san-quirico-to-mulino-del-monti",
-      "gloss": "path 263 from San Quirico down through the woods and open slopes of the Svizzera Pesciatina to Mulino del Monti, past Pontaccio, and back the same way"
+      "gloss": "path 263 from San Quirico down through the woods and open slopes of the Valdinievole hills to Mulino del Monti, past Pontaccio, and back the same way"
     },
     "tuscany-osm-molino-di-corezzo-biforco": {
       "name": "Molino di Corezzo to Biforco",
@@ -16342,6 +16342,121 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "tuscany-osm-calci-campo-di-croce": {
+      "name": "Calci to Campo di Croce",
+      "slug": "calci-to-campo-di-croce",
+      "gloss": "path 131 from Calci up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-castelmaggiore-monte-cascetto": {
+      "name": "Castelmaggiore to Monte Cascetto",
+      "slug": "castelmaggiore-to-monte-cascetto",
+      "gloss": "path 135 from Castelmaggiore up through the woods and open slopes of Monte Pisano to Monte Cascetto, past Tre Colli and Bisantola, and back the same way"
+    },
+    "tuscany-osm-certosa-di-calci-prato-a-giovo": {
+      "name": "Certosa di Calci to Prato a Giovo",
+      "slug": "certosa-di-calci-to-prato-a-giovo",
+      "gloss": "path 141 from Certosa di Calci up through the woods and open slopes of Monte Pisano to Prato a Giovo, past Montemagno, and back the same way"
+    },
+    "tuscany-osm-noce-prato-a-ceccottino": {
+      "name": "Noce to Prato a Ceccottino",
+      "slug": "noce-to-prato-a-ceccottino",
+      "gloss": "path 145 from Noce up through the woods and open slopes of Monte Pisano to Prato a Ceccottino, past Col Focetta, and back the same way"
+    },
+    "tuscany-osm-buti-prato-a-giovo": {
+      "name": "Buti to Prato a Giovo",
+      "slug": "buti-to-prato-a-giovo",
+      "gloss": "path 146 from Buti up through the woods and open slopes of Monte Pisano to Prato a Giovo, and back the same way"
+    },
+    "tuscany-osm-panicale-col-di-cincia": {
+      "name": "Panicale to Col di Cincia",
+      "slug": "panicale-to-col-di-cincia",
+      "gloss": "path 148A from Panicale up through the woods and open slopes of Monte Pisano to Col di Cincia, and back the same way"
+    },
+    "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
+      "name": "Castelmaggiore to Campo di Croce",
+      "slug": "castelmaggiore-to-campo-di-croce",
+      "gloss": "path 133 from Castelmaggiore up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-ripafratta-sacrario-della-romagna": {
+      "name": "Ripafratta to Sacrario della Romagna",
+      "slug": "ripafratta-to-sacrario-della-romagna",
+      "gloss": "path 105 from Ripafratta up through the woods and open slopes of Monte Pisano to Sacrario della Romagna, and back the same way"
+    },
+    "tuscany-osm-meati-sacrario-della-romagna": {
+      "name": "Meati to Sacrario della Romagna",
+      "slug": "meati-to-sacrario-della-romagna",
+      "gloss": "path 106 from Meati up through the woods and open slopes of Monte Pisano to Sacrario della Romagna, and back the same way"
+    },
+    "tuscany-osm-pugnano-lecciaia": {
+      "name": "Pugnano to Lecciaia",
+      "slug": "pugnano-to-lecciaia",
+      "gloss": "path 107 from Pugnano up through the woods and open slopes of Monte Pisano to Lecciaia, and back the same way"
+    },
+    "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna": {
+      "name": "Gattaiola to Quattro Venti",
+      "slug": "gattaiola-to-quattro-venti",
+      "gloss": "path 108 from Gattaiola up through the woods and open slopes of Monte Pisano to Quattro Venti, past Casa Martello, and back the same way"
+    },
+    "tuscany-osm-massa-pisana-pozzuolo": {
+      "name": "Massa Pisana to Pozzuolo",
+      "slug": "massa-pisana-to-pozzuolo",
+      "gloss": "path 112 from Massa Pisana across through the woods and open slopes of Monte Pisano to Pozzuolo, past San Cerbone, and back the same way"
+    },
+    "tuscany-osm-asciano-scarpa-d-orlando": {
+      "name": "Asciano to Scarpa d’Orlando",
+      "slug": "asciano-to-scarpa-d-orlando",
+      "gloss": "path 119 from Asciano up through the woods and open slopes of Monte Pisano to Scarpa d’Orlando, and back the same way"
+    },
+    "tuscany-osm-agnano-foce-di-calci": {
+      "name": "Agnano to Foce di Calci",
+      "slug": "agnano-to-foce-di-calci",
+      "gloss": "path 125 from Agnano up through the woods and open slopes of Monte Pisano to Foce di Calci, and back the same way"
+    },
+    "tuscany-osm-san-giusto-spuntone-di-santallago": {
+      "name": "San Giusto to Spuntone di Santallago",
+      "slug": "san-giusto-to-spuntone-di-santallago",
+      "gloss": "path 130 from San Giusto up through the woods and open slopes of Monte Pisano to Spuntone di Santallago, past Santallago, and back the same way"
+    },
+    "tuscany-osm-vorno-monte-zano": {
+      "name": "Vorno to Monte Zano",
+      "slug": "vorno-to-monte-zano",
+      "gloss": "path 126 from Vorno up through the woods and open slopes of Monte Pisano to Monte Zano, and back the same way"
+    },
+    "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": {
+      "name": "Santa Maria al Giudice to Croce a Vaccoli",
+      "slug": "santa-maria-al-giudice-to-croce-a-vaccoli",
+      "gloss": "path 116 from Santa Maria al Giudice up through the woods and open slopes of Monte Pisano to Croce a Vaccoli, past Moriglion di Penna, and back the same way"
+    },
+    "tuscany-osm-matraia-marlia": {
+      "name": "Matraia to Marlia",
+      "slug": "matraia-to-marlia",
+      "gloss": "path 11 from Matraia down through the woods and open slopes of Monte Pisano to Marlia, and back the same way"
+    },
+    "tuscany-osm-cerasomma-torre-niccolai": {
+      "name": "Cerasomma to Torre Niccolai",
+      "slug": "cerasomma-to-torre-niccolai",
+      "gloss": "path 104 from Cerasomma up through the woods and open slopes of Monte Pisano to Torre Niccolai, and back the same way"
+    },
+    "tuscany-osm-buti-piavola": {
+      "name": "Buti to Piavola",
+      "slug": "buti-to-piavola",
+      "gloss": "path 144 from Buti up through the woods and open slopes of Monte Pisano to Piavola, and back the same way"
+    },
+    "tuscany-osm-vorno-campo-di-croce": {
+      "name": "Vorno to Campo di Croce",
+      "slug": "vorno-to-campo-di-croce",
+      "gloss": "path 124 from Vorno up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-sant-andrea-di-compito-castagnone": {
+      "name": "Sant’Andrea di Compito to Castagnone",
+      "slug": "sant-andrea-di-compito-to-castagnone",
+      "gloss": "path 132 from Sant’Andrea di Compito up through the woods and open slopes of Monte Pisano to Castagnone, and back the same way"
+    },
+    "tuscany-osm-cucigliana-campo-dei-lupi": {
+      "name": "Cucigliana to Campo dei Lupi",
+      "slug": "cucigliana-to-campo-dei-lupi",
+      "gloss": "path 147A from Cucigliana up through the woods and open slopes of Monte Pisano to Campo dei Lupi, and back the same way"
     }
   }
 }

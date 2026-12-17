@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna",
+  "distanceKm": 7.9,
+  "ascentM": 527,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 54
+    },
+    {
+      "km": 0.6,
+      "elev": 121
+    },
+    {
+      "km": 1.2,
+      "elev": 229
+    },
+    {
+      "km": 1.8,
+      "elev": 326
+    },
+    {
+      "km": 2.4,
+      "elev": 462
+    },
+    {
+      "km": 3,
+      "elev": 487
+    },
+    {
+      "km": 3.7,
+      "elev": 472
+    },
+    {
+      "km": 4.1,
+      "elev": 458
+    },
+    {
+      "km": 4.7,
+      "elev": 501
+    },
+    {
+      "km": 5.3,
+      "elev": 469
+    },
+    {
+      "km": 5.9,
+      "elev": 366
+    },
+    {
+      "km": 6.5,
+      "elev": 256
+    },
+    {
+      "km": 7.1,
+      "elev": 162
+    },
+    {
+      "km": 7.8,
+      "elev": 69
+    },
+    {
+      "km": 7.9,
+      "elev": 54
+    }
+  ]
+}

@@ -42429,6 +42429,18 @@
         "highPoint": 288
       }
     },
+    "tuscany-osm-agnano-foce-di-calci": {
+      "highPoint": 489,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 489
+      }
+    },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "highPoint": 1057,
       "snow": {
@@ -42439,6 +42451,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1057
+      }
+    },
+    "tuscany-osm-asciano-scarpa-d-orlando": {
+      "highPoint": 328,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 328
       }
     },
     "tuscany-osm-badia-della-valle-passo-della-cavallara": {
@@ -42487,6 +42511,42 @@
         ],
         "likelihood": "occasional",
         "highPoint": 511
+      }
+    },
+    "tuscany-osm-buti-piavola": {
+      "highPoint": 474,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 474
+      }
+    },
+    "tuscany-osm-buti-prato-a-giovo": {
+      "highPoint": 625,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 625
+      }
+    },
+    "tuscany-osm-calci-campo-di-croce": {
+      "highPoint": 614,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 614
       }
     },
     "tuscany-osm-campaldaio-di-treppio-monte-felicione": {
@@ -42585,6 +42645,42 @@
         "highPoint": 744
       }
     },
+    "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
+      "highPoint": 614,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 614
+      }
+    },
+    "tuscany-osm-castelmaggiore-monte-cascetto": {
+      "highPoint": 853,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 853
+      }
+    },
+    "tuscany-osm-cerasomma-torre-niccolai": {
+      "highPoint": 147,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 147
+      }
+    },
     "tuscany-osm-cerreta-monte-coloreta": {
       "highPoint": 920,
       "snow": {
@@ -42607,6 +42703,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 676
+      }
+    },
+    "tuscany-osm-certosa-di-calci-prato-a-giovo": {
+      "highPoint": 616,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 616
       }
     },
     "tuscany-osm-colonnata-carmignanello": {
@@ -42655,6 +42763,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1211
+      }
+    },
+    "tuscany-osm-cucigliana-campo-dei-lupi": {
+      "highPoint": 183,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 183
       }
     },
     "tuscany-osm-faggiotto-sasso-di-castro": {
@@ -42739,6 +42859,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 890
+      }
+    },
+    "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna": {
+      "highPoint": 501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 501
       }
     },
     "tuscany-osm-gavigno-fonte-del-prete-all-alpe": {
@@ -42899,6 +43031,42 @@
         "highPoint": 798
       }
     },
+    "tuscany-osm-massa-pisana-pozzuolo": {
+      "highPoint": 227,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 227
+      }
+    },
+    "tuscany-osm-matraia-marlia": {
+      "highPoint": 287,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 287
+      }
+    },
+    "tuscany-osm-meati-sacrario-della-romagna": {
+      "highPoint": 358,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 358
+      }
+    },
     "tuscany-osm-migliana-campi-bassi-vespaio": {
       "highPoint": 746,
       "snow": {
@@ -42983,6 +43151,18 @@
         "highPoint": 919
       }
     },
+    "tuscany-osm-noce-prato-a-ceccottino": {
+      "highPoint": 436,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 436
+      }
+    },
     "tuscany-osm-ontignano-san-clemente": {
       "highPoint": 558,
       "snow": {
@@ -43007,6 +43187,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1666
+      }
+    },
+    "tuscany-osm-panicale-col-di-cincia": {
+      "highPoint": 383,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 383
       }
     },
     "tuscany-osm-pianacci-fossato": {
@@ -43153,6 +43345,18 @@
         "highPoint": 386
       }
     },
+    "tuscany-osm-pugnano-lecciaia": {
+      "highPoint": 318,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 318
+      }
+    },
     "tuscany-osm-quercia-mencola-poggio-leccio": {
       "highPoint": 570,
       "snow": {
@@ -43175,6 +43379,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1299
+      }
+    },
+    "tuscany-osm-ripafratta-sacrario-della-romagna": {
+      "highPoint": 364,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 364
       }
     },
     "tuscany-osm-roti-poggio-cattarelle": {
@@ -43211,6 +43427,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 812
+      }
+    },
+    "tuscany-osm-san-giusto-spuntone-di-santallago": {
+      "highPoint": 850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 850
       }
     },
     "tuscany-osm-san-leonardo-fosso-della-valluccia": {
@@ -43259,6 +43487,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 535
+      }
+    },
+    "tuscany-osm-sant-andrea-di-compito-castagnone": {
+      "highPoint": 612,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 612
+      }
+    },
+    "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": {
+      "highPoint": 520,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 520
       }
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {
@@ -43418,6 +43670,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1856
+      }
+    },
+    "tuscany-osm-vorno-campo-di-croce": {
+      "highPoint": 612,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 612
+      }
+    },
+    "tuscany-osm-vorno-monte-zano": {
+      "highPoint": 433,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 433
       }
     },
     "unterengadin-guarda-ardez-hike-between-two-engadin-villages": {

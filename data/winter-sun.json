@@ -15356,10 +15356,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-agnano-foce-di-calci": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "tuscany-osm-asciano-scarpa-d-orlando": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 16
     },
     "tuscany-osm-badia-della-valle-passo-della-cavallara": {
       "hours": 6.4,
@@ -15380,6 +15390,21 @@
       "hours": 6.5,
       "noSunShare": 0,
       "points": 12
+    },
+    "tuscany-osm-buti-piavola": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-buti-prato-a-giovo": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-calci-campo-di-croce": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-campaldaio-di-treppio-monte-felicione": {
       "hours": 5.2,
@@ -15421,6 +15446,21 @@
       "noSunShare": 0,
       "points": 19
     },
+    "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-castelmaggiore-monte-cascetto": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-cerasomma-torre-niccolai": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 18
+    },
     "tuscany-osm-cerreta-monte-coloreta": {
       "hours": 4.2,
       "noSunShare": 0.2,
@@ -15429,6 +15469,11 @@
     "tuscany-osm-cerreto-maggio-sella-delle-colline": {
       "hours": 6.2,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "tuscany-osm-certosa-di-calci-prato-a-giovo": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-colonnata-carmignanello": {
@@ -15450,6 +15495,11 @@
       "hours": 5.9,
       "noSunShare": 0,
       "points": 20
+    },
+    "tuscany-osm-cucigliana-campo-dei-lupi": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 10
     },
     "tuscany-osm-faggiotto-sasso-di-castro": {
       "hours": 7.9,
@@ -15483,6 +15533,11 @@
     },
     "tuscany-osm-gattaia-giogana": {
       "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna": {
+      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -15551,6 +15606,21 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-massa-pisana-pozzuolo": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-matraia-marlia": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-meati-sacrario-della-romagna": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-migliana-campi-bassi-vespaio": {
       "hours": 5.2,
       "noSunShare": 0.1,
@@ -15586,6 +15656,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-noce-prato-a-ceccottino": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-ontignano-san-clemente": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -15595,6 +15670,11 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 12
+    },
+    "tuscany-osm-panicale-col-di-cincia": {
+      "hours": 5.7,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "tuscany-osm-pianacci-fossato": {
       "hours": 5.7,
@@ -15656,6 +15736,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-pugnano-lecciaia": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 15
+    },
     "tuscany-osm-quercia-mencola-poggio-leccio": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -15665,6 +15750,11 @@
       "hours": 6.3,
       "noSunShare": 0.06,
       "points": 18
+    },
+    "tuscany-osm-ripafratta-sacrario-della-romagna": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-roti-poggio-cattarelle": {
       "hours": 7.8,
@@ -15678,6 +15768,11 @@
     },
     "tuscany-osm-san-cresci-in-valcava-monte-giovi": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-san-giusto-spuntone-di-santallago": {
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -15700,6 +15795,16 @@
       "hours": 7.4,
       "noSunShare": 0,
       "points": 15
+    },
+    "tuscany-osm-sant-andrea-di-compito-castagnone": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {
       "hours": 7.9,
@@ -15763,6 +15868,16 @@
     },
     "tuscany-osm-vetricia-monte-altaretto": {
       "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-vorno-campo-di-croce": {
+      "hours": 3.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-vorno-monte-zano": {
+      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
