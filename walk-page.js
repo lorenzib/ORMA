@@ -126,7 +126,9 @@
       if(tab[0] === 'saved') savedTab = link;
       bar.appendChild(link);
     });
-    document.body.appendChild(bar);
+    // The tabs are the app's alone (17 Dec 2026): the website keeps its
+    // top bar and menu.
+    if(inApp) document.body.appendChild(bar);
   })();
 
   // Visitors without an account have no Saved (owner, 10 Dec 2026): the tab
@@ -896,7 +898,7 @@
       '<a class="account-btn" href="./?view=login&amp;next=walk.html" data-i18n="nav.login">Log in</a></div>';
     document.body.insertBefore(siteTop, document.body.firstChild);
     document.body.setAttribute('data-dog-banner', 'off');
-    document.body.classList.add('wr-site-top', 'has-site-tabbar');
+    document.body.classList.add('wr-site-top');
     var siteNav = document.createElement('script');
     siteNav.src = 'mobile-nav.js?v=20261214-2';
     document.body.appendChild(siteNav);

@@ -143,7 +143,9 @@ describe('navigation: Record top bar, Account list, Explore names', () => {
   test('the website Record screen adds the site top bar; the app and a live recording do not', () => {
     const js = file('walk-page.js');
     expect(js).toContain("if(appOnly && !document.querySelector('.topnav')){");
-    expect(js).toContain("document.body.classList.add('wr-site-top', 'has-site-tabbar');");
+    expect(js).toContain("document.body.classList.add('wr-site-top');");
+    // The tabs under the Record screen are the app's alone (17 Dec 2026).
+    expect(js).toContain('if(inApp) document.body.appendChild(bar);');
     const html = file('walk.html');
     expect(html).toContain('body.wr-site-top .wr-apponly{top:var(--topnav-sticky-offset,64px);}');
     // The coming-soon line is plain text, not a pill.

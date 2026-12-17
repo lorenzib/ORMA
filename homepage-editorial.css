@@ -636,20 +636,20 @@ html.orma-app #liMoveSearch{display:none !important;}
    never loads, said again for a phone browser. Change one, change the other.
    app-screens.js and app-explore.js run here too (index.html). */
 @media (max-width:700px){
-  html:not(.orma-app) body.mhome-active.has-site-tabbar{--app-tab:calc(62px + env(safe-area-inset-bottom,0px));}
-  /* Pinned to the bottom of the screen: stop at the tab bar. */
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-filters-menu,
-  html:not(.orma-app) body.mhome-active.has-site-tabbar #returningCustomerHomepage #liToolbar #liFiltersWrap .li-filters-menu{bottom:calc(var(--app-tab) + 8px);max-height:calc(100dvh - var(--app-tab) - 120px);}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-map{bottom:var(--app-tab);}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-list{bottom:var(--app-tab);padding-bottom:0;}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .li-rows{padding-bottom:14px;}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar #trailMap .td-layer-switch{bottom:calc(var(--mhome-sheet,35dvh) + 12px);}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .maplibregl-ctrl-bottom-left,
-  html:not(.orma-app) body.mhome-active.has-site-tabbar .maplibregl-ctrl-bottom-right{bottom:calc(var(--mhome-sheet,35dvh) + 6px);}
-  html:not(.orma-app) body.mhome-active.has-site-tabbar > .map-callout{bottom:calc(var(--mhome-sheet,35dvh) + var(--app-tab) + 10px);}
-  html:not(.orma-app) body.mhome-active:has(.li-map.map-fs) .site-tabbar{display:none;}
+  /* No tab bar on the website (17 Dec 2026): the screen runs to the bottom. */
+  html:not(.orma-app) body.mhome-active{--app-tab:0px;}
+  /* Pinned to the bottom of the screen. */
+  html:not(.orma-app) body.mhome-active .li-filters-menu,
+  html:not(.orma-app) body.mhome-active #returningCustomerHomepage #liToolbar #liFiltersWrap .li-filters-menu{bottom:calc(var(--app-tab) + 8px);max-height:calc(100dvh - var(--app-tab) - 120px);}
+  html:not(.orma-app) body.mhome-active .li-map{bottom:var(--app-tab);}
+  html:not(.orma-app) body.mhome-active .li-list{bottom:var(--app-tab);padding-bottom:0;}
+  html:not(.orma-app) body.mhome-active .li-rows{padding-bottom:14px;}
+  html:not(.orma-app) body.mhome-active #trailMap .td-layer-switch{bottom:calc(var(--mhome-sheet,35dvh) + 12px);}
+  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-left,
+  html:not(.orma-app) body.mhome-active .maplibregl-ctrl-bottom-right{bottom:calc(var(--mhome-sheet,35dvh) + 6px);}
+  html:not(.orma-app) body.mhome-active > .map-callout{bottom:calc(var(--mhome-sheet,35dvh) + var(--app-tab) + 10px);}
 
-  /* The tab bar's Record replaces the heading's own buttons; the dog banner
+  /* Record is in the menu, not the heading; the dog banner
      and the page's search (moved into the header) are not on this screen. */
   html:not(.orma-app) body.mhome-active #liNewWrap,
   html:not(.orma-app) body.mhome-active .dog-profile-banner,
