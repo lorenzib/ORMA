@@ -15376,6 +15376,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-acquadalto-loop": {
+      "hours": 5.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -15421,6 +15426,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-casa-magona-casa-giuncaine": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 14
+    },
     "tuscany-osm-casa-rossa-case-castiglione": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -15431,13 +15441,28 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "tuscany-osm-cascina-di-spedaletto-culipiana": {
+      "hours": 6,
+      "noSunShare": 0.12,
+      "points": 17
+    },
     "tuscany-osm-case-lavacchini-rombiciaio": {
       "hours": 6.1,
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-casoli-lucchio": {
+      "hours": 1.8,
+      "noSunShare": 0.39,
+      "points": 18
+    },
     "tuscany-osm-castagno-d-andrea-il-casone": {
       "hours": 4.7,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "tuscany-osm-castello-di-valenzano-il-casotto": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 19
     },
@@ -15449,6 +15474,11 @@
     "tuscany-osm-cerreto-maggio-sella-delle-colline": {
       "hours": 6.2,
       "noSunShare": 0.05,
+      "points": 20
+    },
+    "tuscany-osm-chitignano-sgolo-del-rogai": {
+      "hours": 7.3,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-colonnata-carmignanello": {
@@ -15486,8 +15516,18 @@
       "noSunShare": 0,
       "points": 10
     },
+    "tuscany-osm-figline-bagnolo-di-sopra": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-figline-pian-di-gello-monte-lopi-fontanaccio": {
       "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-fonte-del-baregno-l-imposto": {
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -15518,6 +15558,11 @@
     },
     "tuscany-osm-giogo-di-corella-corella": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-giuliano-casa-taverni": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -15636,6 +15681,11 @@
       "noSunShare": 0,
       "points": 11
     },
+    "tuscany-osm-pietrabuona-sant-anna": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -15659,6 +15709,11 @@
     "tuscany-osm-ponte-sul-chiosina-poggio-leccio": {
       "hours": 7.1,
       "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-pontenano-abetina-dei-bardi": {
+      "hours": 6.8,
+      "noSunShare": 0.1,
       "points": 20
     },
     "tuscany-osm-pontepetri-poggio-del-ronco": {
@@ -15720,6 +15775,11 @@
       "hours": 7.4,
       "noSunShare": 0,
       "points": 15
+    },
+    "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 17
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {
       "hours": 7.9,

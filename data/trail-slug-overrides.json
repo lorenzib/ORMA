@@ -16350,6 +16350,66 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "tuscany-osm-figline-bagnolo-di-sopra": {
+      "name": "Figline to Bagnolo di Sopra",
+      "slug": "figline-to-bagnolo-di-sopra",
+      "gloss": "path 412B from Figline across through the woods and open slopes of the hills to Bagnolo di Sopra, and back the same way"
+    },
+    "tuscany-osm-cascina-di-spedaletto-culipiana": {
+      "name": "Cascina di Spedaletto to Culipiana",
+      "slug": "cascina-di-spedaletto-to-culipiana",
+      "gloss": "path 413 from Cascina di Spedaletto up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Culipiana, and back the same way"
+    },
+    "tuscany-osm-pietrabuona-sant-anna": {
+      "name": "Pietrabuona to Sant’Anna",
+      "slug": "pietrabuona-to-sant-anna",
+      "gloss": "path 255 from Pietrabuona up through the woods and open slopes of the Svizzera Pesciatina to Sant’Anna, past Medicina, and back the same way"
+    },
+    "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
+      "name": "Sasso di Bibbio to Faggio di San Giuseppe",
+      "slug": "sasso-di-bibbio-to-faggio-di-san-giuseppe",
+      "gloss": "path 427A from Sasso di Bibbio up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Faggio di San Giuseppe, and back the same way"
+    },
+    "tuscany-osm-acquadalto-loop": {
+      "name": "Acquadalto loop",
+      "slug": "acquadalto-loop",
+      "gloss": "a loop on path 40 from Acquadalto, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-casoli-lucchio": {
+      "name": "Casoli loop",
+      "slug": "casoli-loop",
+      "gloss": "a loop on path 386 from Casoli, past Via della Sambuca, through the woods and open slopes of the Val di Lima and the Serchio valley"
+    },
+    "tuscany-osm-pontenano-abetina-dei-bardi": {
+      "name": "Pontenano to Abetina dei Bardi",
+      "slug": "pontenano-to-abetina-dei-bardi",
+      "gloss": "path 946 from Pontenano up through the woods and open slopes of the Pratomagno to Abetina dei Bardi, and back the same way"
+    },
+    "tuscany-osm-castello-di-valenzano-il-casotto": {
+      "name": "Castello di Valenzano loop",
+      "slug": "castello-di-valenzano-loop",
+      "gloss": "a loop on path 016 from Castello di Valenzano, through the woods and open slopes of the Casentino"
+    },
+    "tuscany-osm-chitignano-sgolo-del-rogai": {
+      "name": "Chitignano to Sgolo del Rogai",
+      "slug": "chitignano-to-sgolo-del-rogai",
+      "gloss": "path 028 from Chitignano up through the woods and open slopes of the Casentino to Sgolo del Rogai, and back the same way"
+    },
+    "tuscany-osm-fonte-del-baregno-l-imposto": {
+      "name": "Fonte del Baregno to L’Imposto",
+      "slug": "fonte-del-baregno-to-l-imposto",
+      "gloss": "path 013 from Fonte del Baregno up through the woods and open slopes of the Casentino to L’Imposto, and back the same way"
+    },
+    "tuscany-osm-giuliano-casa-taverni": {
+      "name": "Giuliano to Casa Taverni",
+      "slug": "giuliano-to-casa-taverni",
+      "gloss": "path 011 from Giuliano up through the woods and open slopes of the Casentino to Casa Taverni, and back the same way"
+    },
+    "tuscany-osm-casa-magona-casa-giuncaine": {
+      "name": "Casa Magona to Casa Giuncaine",
+      "slug": "casa-magona-to-casa-giuncaine",
+      "gloss": "path 931A from Casa Magona across through the woods and open slopes of the Casentino to Casa Giuncaine, and back the same way"
     }
   }
 }
