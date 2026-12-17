@@ -1021,6 +1021,9 @@ function liRenderLocationNudge(){
   nudge.hidden = !show;
   if(!show) return;
   const nearest = liOutOfRange && Number.isFinite(liOutOfRange.nearestKm) ? liOutOfRange.nearestKm : null;
+  // On a phone the notice is one line: the title has to carry the way out,
+  // because the second line is hidden there (homepage-mobile.css).
+  const onPhone = !!(window.matchMedia && window.matchMedia('(max-width:700px)').matches);
   const copy = outOfRange
     ? { title:tx('ORMA isn’t in your area yet'),
         detail:nearest !== null
@@ -1030,9 +1033,9 @@ function liRenderLocationNudge(){
     : liLocationRequestPending
     ? { title:tx('Finding you…'), detail:tx('Your position stays in this browser session and is not added to your profile.'), button:tx('Finding you…'), disabled:true }
     : liLocationPermission === 'denied'
-      ? { title:tx('Location is off for ORMA in this browser'), detail:tx('Turn it on in your browser’s site settings, or search for a town or valley.'), button:null }
+      ? { title:onPhone ? tx('Location is off. Search a town or valley.') : tx('Location is off for ORMA in this browser'), detail:tx('Turn it on in your browser’s site settings, or search for a town or valley.'), button:null }
       : liLocationPermission === 'unavailable'
-        ? { title:tx('Location is not available in this browser'), detail:tx('Search for a town or valley to look somewhere specific.'), button:null }
+        ? { title:onPhone ? tx('No location here. Search a town or valley.') : tx('Location is not available in this browser'), detail:tx('Search for a town or valley to look somewhere specific.'), button:null }
         : liLocationPermission === 'error'
           ? { title:tx('We could not find your location'), detail:tx('Try again, or search for a town or valley.'), button:tx('Try again') }
           : { title:tx('See trails near you'), detail:tx('Your position stays in this browser session and is not added to your profile.'), button:tx('Turn on location') };
@@ -1729,7 +1732,10 @@ function initTrailMap(){
     });
   }
 
+  const mapFrame = document.querySelector('.li-map');
+  if(mapFrame) mapFrame.dataset.loading = tx('Loading map…');
   trailMapInstance.on('load', async () => {
+    if(mapFrame) mapFrame.dataset.mapReady = '1';
     const beforeIds = await exploreMap.setupBase(trailMapInstance);
     // The six decision candidates stand out, coloured and numbered like the
     // list; the rest of the catalogue stays as quiet grey context.

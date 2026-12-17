@@ -151,7 +151,8 @@ html.tl-d .tl-tabs .tl-tab-short{display:none;}
    map leads back; the tab bar underneath still reaches every section. */
 html.tl-d .tl-back{display:none;}
 @media (max-width:700px){
-  html.tl-d body:has(.td2) .topnav{display:none;}
+  /* The top bar is back on a phone (17 Dec 2026): with the website's bottom
+     tabs gone, its menu is the way to every section. The arrow stays. */
   html.tl-d .tl-back{position:absolute;z-index:6;left:12px;top:12px;display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;border-radius:12px;background:rgba(61,84,69,.92);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);text-decoration:none;}
   html.tl-d .tl-back:focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
   html.tl-d .trail-map-box.map-fs .tl-back{display:none;}
