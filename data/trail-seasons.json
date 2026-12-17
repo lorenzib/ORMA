@@ -6214,21 +6214,6 @@
         "highPoint": 1410
       }
     },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "highPoint": 1857,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1857
-      }
-    },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "highPoint": 982,
       "snow": {
@@ -34576,22 +34561,6 @@
         "highPoint": 1501
       }
     },
-    "pinzolo-sat-o277-lago-ritort": {
-      "highPoint": 2060,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2060
-      }
-    },
     "pinzolo-sat-o355-malga-scale-ruderi": {
       "highPoint": 1668,
       "snow": {
@@ -35316,21 +35285,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1666
-      }
-    },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "highPoint": 1964,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1964
       }
     },
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
