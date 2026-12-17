@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "interlaken-wilerallmi-oberbaergli",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 700,
+    "highestPointM": 1848,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 21
+  },
+  "trailhead": {
+    "lat": 46.724573,
+    "lng": 7.738635,
+    "label": "Wilerallmi, the car park of the ski lift above Sigriswil, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "OSM rates about 3.8 km of the climb and the karst plateau T2, a mountain path: steep in the forest, with limestone and holes in the grass up top; good boots and a steady pace.",
+    "Part of the loop runs through the Justistal wildlife reserve, where dogs must be on a lead; from 1 September to 30 November stay on the signed paths.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Wilerallmi – Oberbärgli loop above Sigriswil": "L’anello Wilerallmi – Oberbärgli sopra Sigriswil",
+    "Wilerallmi, the car park of the ski lift above Sigriswil, the published start": "Wilerallmi, il parcheggio dello skilift sopra Sigriswil, la partenza ufficiale",
+    "OSM rates about 3.8 km of the climb and the karst plateau T2, a mountain path: steep in the forest, with limestone and holes in the grass up top; good boots and a steady pace.": "OSM classifica circa 3,8 km della salita e dell’altopiano carsico T2, sentiero di montagna: ripido nel bosco, con calcare e buche nell’erba in alto; servono buoni scarponi e passo regolare.",
+    "Part of the loop runs through the Justistal wildlife reserve, where dogs must be on a lead; from 1 September to 30 November stay on the signed paths.": "Una parte dell’anello attraversa la riserva faunistica del Justistal, dove i cani vanno tenuti al guinzaglio; dal 1° settembre al 30 novembre resta sui sentieri segnalati.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}

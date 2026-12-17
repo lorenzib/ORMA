@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-metteglia-marsaglia-137",
+  "distanceKm": 5.9,
+  "ascentM": 228,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1061
+    },
+    {
+      "km": 0.4,
+      "elev": 1079
+    },
+    {
+      "km": 0.9,
+      "elev": 1129
+    },
+    {
+      "km": 1.4,
+      "elev": 1148
+    },
+    {
+      "km": 1.8,
+      "elev": 1217
+    },
+    {
+      "km": 2.1,
+      "elev": 1242
+    },
+    {
+      "km": 2.3,
+      "elev": 1227
+    },
+    {
+      "km": 2.7,
+      "elev": 1198
+    },
+    {
+      "km": 3.1,
+      "elev": 1184
+    },
+    {
+      "km": 3.5,
+      "elev": 1214
+    },
+    {
+      "km": 4,
+      "elev": 1221
+    },
+    {
+      "km": 4.4,
+      "elev": 1167
+    },
+    {
+      "km": 4.9,
+      "elev": 1122
+    },
+    {
+      "km": 5.3,
+      "elev": 1084
+    },
+    {
+      "km": 5.8,
+      "elev": 1073
+    },
+    {
+      "km": 5.9,
+      "elev": 1061
+    }
+  ]
+}

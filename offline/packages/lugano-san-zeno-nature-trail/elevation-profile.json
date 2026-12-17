@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-san-zeno-nature-trail",
+  "distanceKm": 9.7,
+  "ascentM": 414,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 317
+    },
+    {
+      "km": 0.7,
+      "elev": 332
+    },
+    {
+      "km": 1.5,
+      "elev": 440
+    },
+    {
+      "km": 2.1,
+      "elev": 560
+    },
+    {
+      "km": 2.2,
+      "elev": 541
+    },
+    {
+      "km": 3,
+      "elev": 470
+    },
+    {
+      "km": 3.7,
+      "elev": 435
+    },
+    {
+      "km": 4.3,
+      "elev": 368
+    },
+    {
+      "km": 5,
+      "elev": 336
+    },
+    {
+      "km": 5.8,
+      "elev": 403
+    },
+    {
+      "km": 6.5,
+      "elev": 480
+    },
+    {
+      "km": 7.3,
+      "elev": 546
+    },
+    {
+      "km": 8,
+      "elev": 487
+    },
+    {
+      "km": 8.7,
+      "elev": 354
+    },
+    {
+      "km": 9.5,
+      "elev": 316
+    },
+    {
+      "km": 9.7,
+      "elev": 317
+    }
+  ]
+}
