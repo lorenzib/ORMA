@@ -3395,4 +3395,5 @@ window.ORMA_TRAIL_NAMES_IT = {
   "zoldo-rifugio-bosconero": "Da Pontesei al Rifugio Bosconero",
   "zuglio-cai-157a-chiesa-filiale-di-san-rocco": "Chiesa filiale di San Rocco da San Pietro in Carnia",
   "folgaria-salt-dela-volp": "Salita al Salt dela volp da Folgaria",
+  "lusevera-osmcai-730-sella-foredor": "Sella Foredor da Pers",
 };

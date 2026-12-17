@@ -1652,6 +1652,7 @@
     'lugano-sentiero-olivo': "Olive path from Castagnola to Gandria",
     'lugano-vico-morcote-sentiero-sensi': "Path of the senses at Vico Morcote",
     'lugnacco-antica-val-di-chy': "Old Val di Chy, Lugnacco",
+    'lusevera-osmcai-730-sella-foredor': "Sella Foredor from Pers",
     'madruzzo-roggia-di-calavino': "The Roggia di Calavino gorge",
     'majella-a3-bolognano-musellaro': "From Bolognano to Musellaro on Majella park path A3",
     'majella-c2-macchia-metola-majelletta': "From Macchia Metola up Majella park path C2 past the stone huts to the Majelletta",

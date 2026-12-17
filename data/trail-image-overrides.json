@@ -25679,6 +25679,21 @@
       }
     },
     {
+      "id": "lusevera-osmcai-730-sella-foredor",
+      "approvedReviewId": "orma-route-map-lusevera-osmcai-730-sella-foredor",
+      "approvedAt": "2026-12-15T09:54:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lusevera-osmcai-730-sella-foredor-route-map.jpg",
+        "heroImage": "images/trails/lusevera-osmcai-730-sella-foredor-route-map.jpg",
+        "imageAlt": "Route map of Sella Foredor from Pers: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "madruzzo-roggia-di-calavino",
       "approvedReviewId": "mapillary-madruzzo-roggia-di-calavino-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",

@@ -272454,6 +272454,74 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'lusevera-osmcai-730-sella-foredor': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail Friuli, OSM east lane CAI batch 2).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Pers – Sella Foredor”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Lusevera, Gemona del Friuli. Dog rules: Lusevera: no walk dog rule (none); Gemona del Friuli: lead (primary). No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 8.7 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 730 (Club Alpino Italiano), in no published register: OSM hiking relation 1994196 (ref 730, operator Club Alpino Italiano, sac_scale -), chained 4346 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 584 m up and 108 m down one way, high point 1079 m. Start access: public road within 200 m (OSM). Shade 64% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pers – Sella Foredor (Lusevera, Gemona del Friuli, Gemonese – Prealpi Giulie)",
+      distance: 8.7,
+      elevation: 692,
+      hours: '4.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 730 is a waymarked path kept by the Club Alpino Italiano (CAI), between Pers and Sella Foredor; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.7 km with 692 m of climb, about 4 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pers (about 600 m), where CAI path 730 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 730 towards Sella Foredor. On the way the path passes Têse Armelin after about 3.9 km. It reaches Sella Foredor (about 1,079 m) after 4.3 km. Come back the same way.",
+        "switches": "CAI 730 signs from Pers; past Têse Armelin; on to Sella Foredor; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 730 (relation 1994196), the path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1994196",
+            "authority": "Club Alpino Italiano (CAI) / Società degli Alpinisti Tridentini (SAT)",
+            "tag": "CAI/SAT waymarked paths (OSM)",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Pers, where CAI path 730 begins, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 730 and Sella Foredor from Pers, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 730 (relation 1994196), between Pers and Sella Foredor, there and back on the same path: 8.7 km with 692 m of climb in all, about 4 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1994196: path 730 “Pers – Sella Foredor”",
+          "No commune regulation with a dog article found. The commune site (comune.lusevera.ud.it) did not answer from this network. The Wayback Machine copies of Amministrazione trasparente > Atti generali > Regolamenti (Halley list 2020–21, 24 items) and the 2023 site's documento_pubblico regolamenti contain only tax, waste, accounting, contracts, staff, council, school bus and use-of-communal-property regolamenti: no polizia urbana/rurale or animal regulation. The 'polizia' and 'animale-domestico' topic pages list nothing relevant. Web searches also returned nothing.",
+          "Comune di Gemona del Friuli, Regolamento di Polizia Urbana (DCC 53 of 12 December 2011; Art. 30 rewritten by DCC 34 of 7 November 2019), Art. 30 c.2: “Nei luoghi pubblici o comunque aperti al pubblico, è vietato far circolare cani … se non assicurati al guinzaglio”; a muzzle carried and put on in case of risk. Exempt: hunting dogs in open country, shepherd, police, rescue and guide dogs.",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Gemona del Friuli asks for dogs on a lead in places open to the public","About 8.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Gemonese – Prealpi Giulie: from Pers (about 600 m) through woods and clearings, past Têse Armelin, to Sella Foredor (about 1,079 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Gemona del Friuli requires one in places open to the public.",
+      tips: "Start at Pers: 4.3 km and about 584 m of climbing to Sella Foredor, then the same way back, about 4 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Path 730: Pers – Sella Foredor", url: "https://www.openstreetmap.org/relation/1994196" },
+        { label: "Comune di Lusevera – Regolamenti (Amministrazione trasparente)", url: "https://www.comune.lusevera.ud.it/documento_pubblico/regolamenti/" },
+        { label: "Comune di Gemona del Friuli, Regolamento di Polizia Urbana (PDF), Art. 30", url: "https://www.comune.gemona-del-friuli.ud.it/media/files/030043/attachment/Regolamento_polizia_urbana_CBuQvGb.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.281719, lng: 13.222237, label: "Pers, where CAI path 730 begins" },
+      desc: "CAI path 730 from Pers through woods and clearings, past Têse Armelin, to Sella Foredor at about 1,079 m: 8.7 km there and back with 692 m of climb, about 4 h 45."
     }
   };
 

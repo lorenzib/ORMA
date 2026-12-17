@@ -26825,6 +26825,14 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "url": "https://www.openstreetmap.org/relation/1994196",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pers – Sella Foredor",
+      "quote": "Club Alpino Italiano · sentiero 730 · Troi da Vedronge",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T09:54:00.000Z"
     }
   }
 }

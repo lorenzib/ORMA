@@ -22860,6 +22860,18 @@
         }
       }
     },
+    "lusevera-osmcai-730-sella-foredor": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
+      }
+    },
     "madruzzo-roggia-di-calavino": {
       "highPoint": 397,
       "snow": {

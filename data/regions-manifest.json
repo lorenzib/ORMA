@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T19:48:31.747Z",
+  "generatedAt": "2026-12-17T09:51:05.842Z",
   "regions": {
     "dolomites": {
       "trailCount": 749,
@@ -1719,8 +1719,8 @@
       "optional": []
     },
     "friuli": {
-      "trailCount": 67,
-      "trails": "data/regions/friuli-trails.js?v=8f7726638263",
+      "trailCount": 68,
+      "trails": "data/regions/friuli-trails.js?v=111d3e7e68dc",
       "details": {
         "fvg-laghi-di-fusine": "data/trail-details/fvg-laghi-di-fusine.js?v=34ae32fe91c2",
         "fvg-ta-lipa-pot-corto": "data/trail-details/fvg-ta-lipa-pot-corto.js?v=f9628943db95",
@@ -1788,7 +1788,8 @@
         "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": "data/trail-details/santo-stefano-di-cadore-osmcai-197-malga-chiastellin.js?v=6d28831261c5",
         "paularo-osmcai-454-passo-pecol-di-chiaula": "data/trail-details/paularo-osmcai-454-passo-pecol-di-chiaula.js?v=027fb2654f9d",
         "resia-osmcai-738-forcella-praduline": "data/trail-details/resia-osmcai-738-forcella-praduline.js?v=f760e0d5701b",
-        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6"
+        "resia-osmcai-739a-ricovero-casera-nischiuarch": "data/trail-details/resia-osmcai-739a-ricovero-casera-nischiuarch.js?v=e9dfba1298e6",
+        "lusevera-osmcai-730-sella-foredor": "data/trail-details/lusevera-osmcai-730-sella-foredor.js?v=40006b220337"
       },
       "water": "data/regions/friuli-water.geojson",
       "hutsBars": "data/regions/friuli-huts-bars.geojson",
@@ -5264,6 +5265,7 @@
     "paularo-osmcai-454-passo-pecol-di-chiaula": "friuli",
     "resia-osmcai-738-forcella-praduline": "friuli",
     "resia-osmcai-739a-ricovero-casera-nischiuarch": "friuli",
+    "lusevera-osmcai-730-sella-foredor": "friuli",
     "aosta-ru-courtaud": "aosta",
     "aosta-champoluc-cascata-mascognaz": "aosta",
     "aosta-periasc-antagnod": "aosta",
@@ -10276,6 +10278,7 @@
     "isere-les-seiglieres-chamrousse-1400": "chamrousse-1400-from-les-seiglieres",
     "isere-au-nan-les-reys": "les-reys-from-au-nan",
     "haute-savoie-lignieres-morat": "morat-from-lignieres",
+    "lusevera-osmcai-730-sella-foredor": "sella-foredor-pers",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -13655,6 +13658,7 @@
     "chamrousse-1400-from-les-seiglieres": "isere-les-seiglieres-chamrousse-1400",
     "les-reys-from-au-nan": "isere-au-nan-les-reys",
     "morat-from-lignieres": "haute-savoie-lignieres-morat",
+    "sella-foredor-pers": "lusevera-osmcai-730-sella-foredor",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",
