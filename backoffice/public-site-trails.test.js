@@ -987,8 +987,10 @@ describe('the existing-site verification boundary',()=>{
     // figures measured by ORMA (OSM east lane).
     // Then 3373 and 3371 without Santo Stefano d'Aveto to Passo della Roncalla,
     // a duplicate of the Monte Maggiorasca walk (redirects there).
-    expect(catalogue).toHaveLength(3373);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3371);
+    // Then 3378 and 3376 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    expect(catalogue).toHaveLength(3378);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3376);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -15496,6 +15496,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "tuscany-osm-germagnano-loop": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 14
+    },
     "tuscany-osm-giogo-di-corella-corella": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -15596,6 +15601,11 @@
       "noSunShare": 0,
       "points": 12
     },
+    "tuscany-osm-palazzo-del-pero-crocina": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-pianacci-fossato": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -15615,6 +15625,11 @@
       "hours": 8.7,
       "noSunShare": 0,
       "points": 11
+    },
+    "tuscany-osm-pomaio-alpe-di-poti": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "hours": 6.2,
@@ -15665,6 +15680,11 @@
       "hours": 6.3,
       "noSunShare": 0.06,
       "points": 18
+    },
+    "tuscany-osm-rigutino-monte-lignano": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-roti-poggio-cattarelle": {
       "hours": 7.8,
@@ -15723,6 +15743,11 @@
     },
     "tuscany-osm-talla-spedale": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-tifi-croce-coperta": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
