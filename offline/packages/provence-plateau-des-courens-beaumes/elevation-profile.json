@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plateau-des-courens-beaumes",
+  "distanceKm": 5.2,
+  "ascentM": 249,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 95
+    },
+    {
+      "km": 0.5,
+      "elev": 90
+    },
+    {
+      "km": 0.8,
+      "elev": 84
+    },
+    {
+      "km": 0.9,
+      "elev": 82
+    },
+    {
+      "km": 1.2,
+      "elev": 97
+    },
+    {
+      "km": 1.6,
+      "elev": 124
+    },
+    {
+      "km": 1.9,
+      "elev": 201
+    },
+    {
+      "km": 2.3,
+      "elev": 215
+    },
+    {
+      "km": 2.8,
+      "elev": 251
+    },
+    {
+      "km": 3.1,
+      "elev": 273
+    },
+    {
+      "km": 3.5,
+      "elev": 255
+    },
+    {
+      "km": 3.9,
+      "elev": 232
+    },
+    {
+      "km": 4.3,
+      "elev": 142
+    },
+    {
+      "km": 4.7,
+      "elev": 119
+    },
+    {
+      "km": 5.1,
+      "elev": 108
+    },
+    {
+      "km": 5.2,
+      "elev": 95
+    }
+  ]
+}

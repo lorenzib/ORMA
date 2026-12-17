@@ -6041,11 +6041,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -15366,11 +15361,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "tuscany-osm-badia-della-valle-passo-della-cavallara": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -15394,11 +15384,6 @@
     "tuscany-osm-campaldaio-di-treppio-monte-felicione": {
       "hours": 5.2,
       "noSunShare": 0,
-      "points": 20
-    },
-    "tuscany-osm-campigno-crespino-del-lamone": {
-      "hours": 3.7,
-      "noSunShare": 0.1,
       "points": 20
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
@@ -15428,11 +15413,6 @@
     },
     "tuscany-osm-case-lavacchini-rombiciaio": {
       "hours": 6.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "tuscany-osm-case-monte-tavianella-quattro-strade": {
-      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -15531,11 +15511,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "tuscany-osm-il-giogo-santa-brigida": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "tuscany-osm-la-cassiana-collina": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -15551,18 +15526,8 @@
       "noSunShare": 0,
       "points": 20
     },
-    "tuscany-osm-le-falle-poggio-pratone": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "tuscany-osm-le-mulina-sella-degli-scollini": {
       "hours": 5.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "tuscany-osm-londa-pieve-vecchia": {
-      "hours": 5.7,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -15575,16 +15540,6 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 20
-    },
-    "tuscany-osm-madonna-del-sasso-il-giogo": {
-      "hours": 8,
-      "noSunShare": 0,
-      "points": 16
-    },
-    "tuscany-osm-madonna-del-sasso-pratellino": {
-      "hours": 8.5,
-      "noSunShare": 0,
-      "points": 18
     },
     "tuscany-osm-maresca-maceglia": {
       "hours": 6.9,
@@ -15661,11 +15616,6 @@
       "noSunShare": 0,
       "points": 11
     },
-    "tuscany-osm-polcanto-monte-rotondo": {
-      "hours": 4.2,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -15711,11 +15661,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "tuscany-osm-querciola-poggio-pratone": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
       "hours": 6.3,
       "noSunShare": 0.06,
@@ -15746,16 +15691,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "tuscany-osm-san-martino-a-scopeto-tamburino": {
-      "hours": 6.2,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 20
-    },
     "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana": {
       "hours": 7,
       "noSunShare": 0,
@@ -15765,26 +15700,6 @@
       "hours": 7.4,
       "noSunShare": 0,
       "points": 15
-    },
-    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "tuscany-osm-santa-brigida-valico-di-aceraia": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "tuscany-osm-scopeti-monte-di-pomino": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "tuscany-osm-secchieta-vallombrosa": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {
       "hours": 7.9,

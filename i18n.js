@@ -48,6 +48,7 @@
     'mobile.savedFor': 'Saved for {name}',
     'mobile.downloads': 'Offline maps',
     'mobile.offlineMaps': 'Offline maps',
+    'mobile.recordInApp': 'Record a walk: get the app',
     'mobile.recentlyViewed': 'Recently viewed',
     'mobile.settings': 'Account settings',
     'mobile.logout': 'Log out',
@@ -2379,6 +2380,7 @@
     'mobile.savedFor': 'Salvati per {name}',
     'mobile.downloads': 'Mappe offline',
     'mobile.offlineMaps': 'Mappe offline',
+    'mobile.recordInApp': 'Registra una passeggiata: scarica l’app',
     'mobile.recentlyViewed': 'Visti di recente',
     'mobile.settings': 'Impostazioni account',
     'mobile.logout': 'Esci',
@@ -4717,7 +4719,7 @@
     const base = (here ? here.replace(/[^/]*$/, '') : '')
       .replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/'/g, '&#39;')
       .replace(/</g, '&lt;').replace(/>/g, '&gt;');
-    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261214-3"><\/script>');
+    document.write('<script src="' + base + 'i18n-phrases-it.js?v=20261217-1"><\/script>');
     document.write('<script src="' + base + 'i18n-trail-names-it.js?v=20261125-4"><\/script>');
   }
 

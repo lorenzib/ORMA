@@ -1,0 +1,3419 @@
+[
+ {
+  "rel": 10043295,
+  "ref": "801C",
+  "osmName": null,
+  "from_": "Lago di Faggio",
+  "to": "Panigaro",
+  "op": "Comune di Bardi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Panigaro",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago di Faggio",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 94,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Bardi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 6.62,
+  "km1": 3.31,
+  "up": 388,
+  "up1": 246,
+  "timeMin": 174,
+  "emin": 776,
+  "emax": 934,
+  "e0": 783,
+  "e1": 889,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-panigaro-lago-di-faggio-801c",
+  "slug": "lago-di-faggio-from-panigaro",
+  "area": "Panigaro – Lago di Faggio (Bardi)"
+ },
+ {
+  "rel": 10043313,
+  "ref": "807",
+  "osmName": null,
+  "from_": "Caberra",
+  "to": "Caberra",
+  "op": "CAI Parma, sottosezione di Fidenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Caberra",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 87,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 40,
+  "communes": [
+   "Bardi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.77,
+  "km1": 5.77,
+  "up": 137,
+  "up1": 137,
+  "timeMin": 108,
+  "emin": 617,
+  "emax": 749,
+  "e0": 680,
+  "e1": 680,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-caberra-round-807",
+  "slug": "caberra-round",
+  "area": "Caberra (Bardi)"
+ },
+ {
+  "rel": 10043358,
+  "ref": "053",
+  "osmName": null,
+  "from_": "Ferriere",
+  "to": "Perotti",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Giovanni Battista",
+   "parking": false
+  },
+  "dest": {
+   "name": "Perotti",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 12,
+  "t2m": 2425,
+  "t3m": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 46,
+  "communes": [
+   "Ferriere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 5.84,
+  "km1": 2.92,
+  "up": 47,
+  "up1": 0,
+  "timeMin": 95,
+  "emin": 571,
+  "emax": 627,
+  "e0": 627,
+  "e1": 574,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-giovanni-battista-perotti-053",
+  "slug": "perotti-from-san-giovanni-battista",
+  "area": "San Giovanni Battista – Perotti (Ferriere)"
+ },
+ {
+  "rel": 10047358,
+  "ref": "163A",
+  "osmName": null,
+  "from_": "Camminata Boselli",
+  "to": "Gavi",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Caminata Boselli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gavi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 18,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 23,
+  "mainm": 0,
+  "trackPct": 77,
+  "communes": [
+   "Coli"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.73,
+  "km1": 2.37,
+  "up": 284,
+  "up1": 272,
+  "timeMin": 126,
+  "emin": 614,
+  "emax": 887,
+  "e0": 614,
+  "e1": 873,
+  "n2k": [
+   {
+    "code": "IT4010004",
+    "name": "MONTE CAPRA, MONTE TRE ABATI, MONTE ARMELIO, SANT'AGOSTINO, LAGO DI AVERALDI",
+    "m": 2575,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-caminata-boselli-gavi-163a",
+  "slug": "gavi-from-caminata-boselli",
+  "area": "Caminata Boselli – Gavi (Coli)"
+ },
+ {
+  "rel": 10047533,
+  "ref": "207",
+  "osmName": null,
+  "from_": "Cicogni",
+  "to": "Praticchia",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cicogni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Praticchia",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 58,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 14,
+  "mainm": 0,
+  "trackPct": 82,
+  "communes": [
+   "Alta Val Tidone"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 5.67,
+  "km1": 2.83,
+  "up": 218,
+  "up1": 186,
+  "timeMin": 120,
+  "emin": 672,
+  "emax": 843,
+  "e0": 683,
+  "e1": 843,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cicogni-praticchia-207",
+  "slug": "praticchia-from-cicogni",
+  "area": "Cicogni – Praticchia (Alta Val Tidone)"
+ },
+ {
+  "rel": 10057311,
+  "ref": "029",
+  "osmName": null,
+  "from_": "Rigolo Chiesa",
+  "to": "Costa",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rigolo Chiesa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Costa",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 73,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 97,
+  "communes": [
+   "Bettola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.12,
+  "km1": 2.56,
+  "up": 213,
+  "up1": 195,
+  "timeMin": 111,
+  "emin": 682,
+  "emax": 879,
+  "e0": 701,
+  "e1": 879,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rigolo-chiesa-costa-029",
+  "slug": "costa-from-rigolo-chiesa",
+  "area": "Rigolo Chiesa – Costa (Bettola)"
+ },
+ {
+  "rel": 10057397,
+  "ref": "041",
+  "osmName": null,
+  "from_": "Fontanavento",
+  "to": "Montelana",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fontanavento",
+   "parking": false
+  },
+  "dest": {
+   "name": "Montelana",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 36,
+  "communes": [
+   "Bettola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.77,
+  "km1": 5.38,
+  "up": 507,
+  "up1": 507,
+  "timeMin": 243,
+  "emin": 509,
+  "emax": 1016,
+  "e0": 509,
+  "e1": 1016,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fontanavento-montelana-041",
+  "slug": "montelana-from-fontanavento",
+  "area": "Fontanavento – Montelana (Bettola)"
+ },
+ {
+  "rel": 10057404,
+  "ref": "155",
+  "osmName": null,
+  "from_": "Colla",
+  "to": "Chiesa di Calenzano",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Verano",
+   "parking": false
+  },
+  "dest": {
+   "name": "San Lorenzo",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 24,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 20,
+  "mainm": 100,
+  "trackPct": 23,
+  "communes": [
+   "Farini",
+   "Bettola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 6.21,
+  "km1": 3.11,
+  "up": 276,
+  "up1": 77,
+  "timeMin": 137,
+  "emin": 601,
+  "emax": 808,
+  "e0": 808,
+  "e1": 692,
+  "n2k": [
+   {
+    "code": "IT4010004",
+    "name": "MONTE CAPRA, MONTE TRE ABATI, MONTE ARMELIO, SANT'AGOSTINO, LAGO DI AVERALDI",
+    "m": 5375,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-verano-san-lorenzo-155",
+  "slug": "san-lorenzo-from-verano",
+  "area": "Verano – San Lorenzo (Farini)"
+ },
+ {
+  "rel": 10066115,
+  "ref": "923",
+  "osmName": null,
+  "from_": "Vezzolacca",
+  "to": "Bore",
+  "op": "CAI PIACENZA",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vezzolacca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Lorenzo Martire",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Lucchi",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3730
+   },
+   {
+    "name": "Monte Mu",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 4820
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 86,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 14,
+  "mainm": 0,
+  "trackPct": 10,
+  "communes": [
+   "Vernasca",
+   "Bore"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 12.98,
+  "km1": 6.49,
+  "up": 549,
+  "up1": 401,
+  "timeMin": 283,
+  "emin": 593,
+  "emax": 951,
+  "e0": 596,
+  "e1": 839,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923",
+  "slug": "chiesa-di-san-lorenzo-martire-from-vezzolacca",
+  "area": "Vezzolacca – Chiesa di San Lorenzo Martire (Vernasca)"
+ },
+ {
+  "rel": 10066250,
+  "ref": "921",
+  "osmName": null,
+  "from_": "Vezzolacca",
+  "to": "Dadomo",
+  "op": "CAI PIACENZA",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mutti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Dadomo",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 97,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 31,
+  "communes": [
+   "Vernasca"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 7.11,
+  "km1": 3.56,
+  "up": 261,
+  "up1": 137,
+  "timeMin": 148,
+  "emin": 512,
+  "emax": 633,
+  "e0": 614,
+  "e1": 633,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-mutti-dadomo-921",
+  "slug": "dadomo-from-mutti",
+  "area": "Mutti – Dadomo (Vernasca)"
+ },
+ {
+  "rel": 10066614,
+  "ref": "945",
+  "osmName": null,
+  "from_": "SP21",
+  "to": "Percorso 917",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ca' Il Groppo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Caselle",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Abbazia di Val Tolla",
+    "it": null,
+    "kind": "historic=archaeological_site",
+    "at": 4390
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 7,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Morfasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 10.6,
+  "km1": 5.3,
+  "up": 562,
+  "up1": 39,
+  "timeMin": 259,
+  "emin": 358,
+  "emax": 842,
+  "e0": 842,
+  "e1": 358,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-ca-il-groppo-caselle-945",
+  "slug": "caselle-from-ca-il-groppo",
+  "area": "Ca' Il Groppo – Caselle (Morfasso)"
+ },
+ {
+  "rel": 10072006,
+  "ref": "830A",
+  "osmName": null,
+  "from_": "Riola (Percorso 833A)",
+  "to": "Gorro sud",
+  "op": "Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cappellazzi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gorro Sud",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Groppo di Gorro",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2250
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 54,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 38,
+  "communes": [
+   "Borgo Val di Taro"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 7.97,
+  "km1": 3.98,
+  "up": 389,
+  "up1": 341,
+  "timeMin": 184,
+  "emin": 546,
+  "emax": 842,
+  "e0": 548,
+  "e1": 841,
+  "n2k": [
+   {
+    "code": "IT4020011",
+    "name": "GROPPO DI GORRO",
+    "m": 2075,
+    "dog": null
+   },
+   {
+    "code": "IT4020013",
+    "name": "BELFORTE, CORCHIA, ALTA VAL MANUBIOLA",
+    "m": 750,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cappellazzi-gorro-sud-830a",
+  "slug": "gorro-sud-from-cappellazzi",
+  "area": "Cappellazzi – Gorro Sud (Borgo Val di Taro)"
+ },
+ {
+  "rel": 10072159,
+  "ref": "833E",
+  "osmName": "Pian della Stella - Casoni Ovest",
+  "from_": "Pian della Stella",
+  "to": "Casoni Ovest",
+  "op": "Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bisar",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casoni Ovest",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 26,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 39,
+  "mainm": 0,
+  "trackPct": 27,
+  "communes": [
+   "Borgo Val di Taro"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.71,
+  "km1": 2.36,
+  "up": 213,
+  "up1": 213,
+  "timeMin": 105,
+  "emin": 413,
+  "emax": 628,
+  "e0": 413,
+  "e1": 628,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-bisar-casoni-ovest-833e",
+  "slug": "casoni-ovest-from-bisar",
+  "area": "Bisar – Casoni Ovest (Borgo Val di Taro)"
+ },
+ {
+  "rel": 11039147,
+  "ref": "806A",
+  "osmName": null,
+  "from_": "Monte Pietra Nera",
+  "to": "Valico di Sant'Antonio",
+  "op": "Club Alpino Italiano - sezione di Parma (sottosezione di Fidenza)",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Bianca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Pietranera",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 52,
+  "t2m": 75,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 34,
+  "communes": [
+   "Pellegrino Parmense"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.43,
+  "km1": 3.72,
+  "up": 481,
+  "up1": 240,
+  "timeMin": 210,
+  "emin": 403,
+  "emax": 636,
+  "e0": 633,
+  "e1": 635,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casa-bianca-monte-pietranera-806a",
+  "slug": "monte-pietranera-from-casa-bianca",
+  "area": "Casa Bianca – Monte Pietranera (Pellegrino Parmense)"
+ },
+ {
+  "rel": 11064355,
+  "ref": "AM",
+  "osmName": "Anello del Molinatico",
+  "from_": "Chalet del Molinatico",
+  "to": "Chalet del Molinatico",
+  "op": "Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Chalet Molinatico",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Lago Martino",
+    "it": null,
+    "kind": "natural=water",
+    "at": 1590
+   },
+   {
+    "name": "al Mazzapello",
+    "it": null,
+    "kind": "historic=boundary_stone",
+    "at": 2500
+   },
+   {
+    "name": "Monte Molinatico",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3610
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 30,
+  "t2m": 3725,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 9,
+  "communes": [
+   "Borgo Val di Taro"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 14,
+  "km": 5.64,
+  "km1": 5.64,
+  "up": 316,
+  "up1": 316,
+  "timeMin": 143,
+  "emin": 1237,
+  "emax": 1533,
+  "e0": 1237,
+  "e1": 1237,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chalet-molinatico-round-am",
+  "slug": "chalet-molinatico-round",
+  "area": "Chalet Molinatico (Borgo Val di Taro)"
+ },
+ {
+  "rel": 11204152,
+  "ref": "135",
+  "osmName": null,
+  "from_": "Casale",
+  "to": "Cariseto",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cariseto",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casale",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 100,
+  "trackPct": 40,
+  "communes": [
+   "Cerignale"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.24,
+  "km1": 4.12,
+  "up": 506,
+  "up1": 87,
+  "timeMin": 224,
+  "emin": 641,
+  "emax": 980,
+  "e0": 980,
+  "e1": 646,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cariseto-casale-135",
+  "slug": "casale-from-cariseto",
+  "area": "Cariseto – Casale (Cerignale)"
+ },
+ {
+  "rel": 12684454,
+  "ref": "853A",
+  "osmName": "Marzuola Tarsogno (Località La Breva)",
+  "from_": "Marzuola",
+  "to": "Tarsogno (Località La Breva)",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Levaglie",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tarsogno (Località La Breva)",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 29,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 69,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 11.23,
+  "km1": 5.61,
+  "up": 368,
+  "up1": 253,
+  "timeMin": 227,
+  "emin": 632,
+  "emax": 852,
+  "e0": 713,
+  "e1": 852,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-levaglie-tarsogno-localita-la-breva-853a",
+  "slug": "tarsogno-localita-la-breva-from-levaglie",
+  "area": "Levaglie – Tarsogno (Località La Breva) (Tornolo)"
+ },
+ {
+  "rel": 13740816,
+  "ref": null,
+  "osmName": null,
+  "from_": "Santa Maria del Taro Monumento",
+  "to": "Pianlavagnolo",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Santuario della Natività di Maria Vergine",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pianlavagnolo",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 59,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 3,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 7,
+  "km": 5.09,
+  "km1": 2.54,
+  "up": 187,
+  "up1": 176,
+  "timeMin": 106,
+  "emin": 719,
+  "emax": 895,
+  "e0": 727,
+  "e1": 895,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816",
+  "slug": "pianlavagnolo-from-santuario-della-nativita-di-maria-vergine",
+  "area": "Santuario della Natività di Maria Vergine – Pianlavagnolo (Tornolo)"
+ },
+ {
+  "rel": 13804019,
+  "ref": "869A",
+  "osmName": null,
+  "from_": "Sbarbori",
+  "to": "Pianlavagnolo",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cisterna Storica",
+   "parking": false
+  },
+  "dest": {
+   "name": "Antico Lavatoio",
+   "kind": "historic=monument",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 86,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 13,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 10.58,
+  "km1": 5.29,
+  "up": 394,
+  "up1": 135,
+  "timeMin": 222,
+  "emin": 740,
+  "emax": 904,
+  "e0": 895,
+  "e1": 767,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cisterna-storica-antico-lavatoio-869a",
+  "slug": "antico-lavatoio-from-cisterna-storica",
+  "area": "Cisterna Storica – Antico Lavatoio (Tornolo)"
+ },
+ {
+  "rel": 13806446,
+  "ref": "825C",
+  "osmName": "Bedonia - Forana",
+  "from_": "Bedonia",
+  "to": "Follo",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Moiazze",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa Arcipretale di Sant'Antonio Martire",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monumento Alpini",
+    "it": null,
+    "kind": "historic=monument",
+    "at": 1920
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 49,
+  "mainm": 25,
+  "trackPct": 34,
+  "communes": [
+   "Bedonia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.93,
+  "km1": 2.46,
+  "up": 90,
+  "up1": 54,
+  "timeMin": 88,
+  "emin": 488,
+  "emax": 543,
+  "e0": 488,
+  "e1": 503,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-moiazze-chiesa-arcipretale-di-sant-antonio-martire-825c",
+  "slug": "chiesa-arcipretale-di-sant-antonio-martire-from-moiazze",
+  "area": "Moiazze – Chiesa Arcipretale di Sant'Antonio Martire (Bedonia)"
+ },
+ {
+  "rel": 14778412,
+  "ref": "865D",
+  "osmName": "Case Mazzi - Beo del Morgallo",
+  "from_": "Case Mazzi",
+  "to": "Beo del Morgallo",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mazzi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Beo del Morgallo",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 73,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 32,
+  "communes": [
+   "Tornolo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.04,
+  "km1": 2.02,
+  "up": 232,
+  "up1": 107,
+  "timeMin": 104,
+  "emin": 803,
+  "emax": 928,
+  "e0": 928,
+  "e1": 916,
+  "n2k": [
+   {
+    "code": "IT4020007",
+    "name": "MONTE PENNA, MONTE TREVINE, GROPPO, GROPPETTO",
+    "m": 3475,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-mazzi-beo-del-morgallo-865d",
+  "slug": "beo-del-morgallo-from-mazzi",
+  "area": "Mazzi – Beo del Morgallo (Tornolo)"
+ },
+ {
+  "rel": 15868944,
+  "ref": "846",
+  "osmName": "Anello dei Castagni di Albareto - da Albareto alla strada del Passo dei 2 Santi",
+  "from_": "Albareto",
+  "to": "Strada del Passo dei 2 Santi",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casone Vaserdi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Albareto",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 85,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 62,
+  "communes": [
+   "Albareto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.32,
+  "km1": 5.66,
+  "up": 591,
+  "up1": 53,
+  "timeMin": 274,
+  "emin": 518,
+  "emax": 1069,
+  "e0": 1010,
+  "e1": 518,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casone-vaserdi-albareto-846",
+  "slug": "albareto-from-casone-vaserdi",
+  "area": "Casone Vaserdi – Albareto (Albareto)"
+ },
+ {
+  "rel": 16115660,
+  "ref": "137",
+  "osmName": null,
+  "from_": "Percorso 001",
+  "to": "Marsaglia",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Metteglia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Marsaglia",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fontana Marenga",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 99,
+  "communes": [
+   "Corte Brugnatella",
+   "Ferriere"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.9,
+  "km1": 2.95,
+  "up": 228,
+  "up1": 177,
+  "timeMin": 125,
+  "emin": 1054,
+  "emax": 1234,
+  "e0": 1054,
+  "e1": 1181,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-metteglia-marsaglia-137",
+  "slug": "marsaglia-from-metteglia",
+  "area": "Metteglia – Marsaglia (Corte Brugnatella)"
+ },
+ {
+  "rel": 16127478,
+  "ref": "171",
+  "osmName": null,
+  "from_": "Due Bandiere",
+  "to": "Passo Pia",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Due Bandiere",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo Pia",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Martini",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3020
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 17,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 34,
+  "mainm": 0,
+  "trackPct": 61,
+  "communes": [
+   "Travo"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.51,
+  "km1": 5.75,
+  "up": 536,
+  "up1": 517,
+  "timeMin": 258,
+  "emin": 213,
+  "emax": 716,
+  "e0": 213,
+  "e1": 716,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-due-bandiere-passo-pia-171",
+  "slug": "passo-pia-from-due-bandiere",
+  "area": "Due Bandiere – Passo Pia (Travo)"
+ },
+ {
+  "rel": 17544511,
+  "ref": "A11",
+  "osmName": "Anello dei laghi naturali del Rudo e del Gallo",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Albergo del Bosco",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Lago del Gallo",
+    "it": null,
+    "kind": "natural=water",
+    "at": 730
+   },
+   {
+    "name": "Laghett D'la Jesa",
+    "it": null,
+    "kind": "natural=water",
+    "at": 3000
+   }
+  ],
+  "water": [
+   {
+    "name": "funtana d'la jiesa",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 17,
+  "mainm": 275,
+  "trackPct": 8,
+  "communes": [
+   "Morfasso"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.06,
+  "km1": 4.06,
+  "up": 159,
+  "up1": 159,
+  "timeMin": 87,
+  "emin": 757,
+  "emax": 927,
+  "e0": 808,
+  "e1": 808,
+  "n2k": [
+   {
+    "code": "IT4010002",
+    "name": "MONTE MENEGOSA, MONTE LAMA, GROPPO DI GORA",
+    "m": 5450,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-albergo-del-bosco-round-a11",
+  "slug": "albergo-del-bosco-round",
+  "area": "Albergo del Bosco (Morfasso)"
+ },
+ {
+  "rel": 18778621,
+  "ref": "841B",
+  "osmName": null,
+  "from_": "Roncole",
+  "to": "Frassineto",
+  "op": "Comune di Bardi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fontana di Roncole",
+   "parking": false
+  },
+  "dest": {
+   "name": "Frassineto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 95,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 43,
+  "communes": [
+   "Bardi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.61,
+  "km1": 2.81,
+  "up": 153,
+  "up1": 115,
+  "timeMin": 109,
+  "emin": 738,
+  "emax": 839,
+  "e0": 743,
+  "e1": 821,
+  "n2k": [
+   {
+    "code": "IT4020008",
+    "name": "MONTE RAGOLA, LAGO MOO', LAGO BINO",
+    "m": 25,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fontana-della-piazza-di-roncole-frassineto-841b",
+  "slug": "frassineto-from-fontana-della-piazza-di-roncole",
+  "area": "FONTANA DELLA PIAZZA DI RONCOLE – Frassineto (Bardi)"
+ },
+ {
+  "rel": 19018353,
+  "ref": "708A",
+  "osmName": null,
+  "from_": "Cattaia",
+  "to": "Bergotto",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casa Zucchelli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bergotto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 69,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 19,
+  "mainm": 0,
+  "trackPct": 52,
+  "communes": [
+   "Berceto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.37,
+  "km1": 2.19,
+  "up": 156,
+  "up1": 33,
+  "timeMin": 91,
+  "emin": 465,
+  "emax": 594,
+  "e0": 594,
+  "e1": 511,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casa-zucchelli-bergotto-708a",
+  "slug": "bergotto-from-casa-zucchelli",
+  "area": "Casa Zucchelli – Bergotto (Berceto)"
+ },
+ {
+  "rel": 19715635,
+  "ref": "817",
+  "osmName": null,
+  "from_": "Noveglia",
+  "to": "Bergazzi",
+  "op": "Gruppo Sentieri Comune di Bardi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Noveglia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bergazzi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 30,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 41,
+  "mainm": 0,
+  "trackPct": 59,
+  "communes": [
+   "Bardi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.83,
+  "km1": 2.42,
+  "up": 251,
+  "up1": 251,
+  "timeMin": 116,
+  "emin": 479,
+  "emax": 735,
+  "e0": 479,
+  "e1": 735,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-noveglia-bergazzi-817",
+  "slug": "bergazzi-from-noveglia",
+  "area": "Noveglia – Bergazzi (Bardi)"
+ },
+ {
+  "rel": 20462424,
+  "ref": "825F",
+  "osmName": "Casaleto-Fontanachiosa",
+  "from_": "Casaleto",
+  "to": "Fontanachiosa",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fontanachiosa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casaleto",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 96,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Bedonia"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.19,
+  "km1": 3.09,
+  "up": 360,
+  "up1": 128,
+  "timeMin": 162,
+  "emin": 773,
+  "emax": 967,
+  "e0": 877,
+  "e1": 773,
+  "n2k": null,
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fontanachiosa-casaleto-825f",
+  "slug": "casaleto-from-fontanachiosa",
+  "area": "Fontanachiosa – Casaleto (Bedonia)"
+ },
+ {
+  "rel": 21374453,
+  "ref": "813",
+  "osmName": "Sentiero Piastra di Varsi-Rocca-Tosca-Città d'Umbrìa",
+  "from_": "Piastra di Varsi",
+  "to": "Rocca di Varsi",
+  "op": "Club Alpino Italiano - Sezione di Parma",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Piastra di Varsi",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 34,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 29,
+  "mainm": 200,
+  "trackPct": 64,
+  "communes": [
+   "Varsi"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.69,
+  "km1": 7.69,
+  "up": 347,
+  "up1": 347,
+  "timeMin": 197,
+  "emin": 368,
+  "emax": 951,
+  "e0": 951,
+  "e1": 715,
+  "n2k": [
+   {
+    "code": "IT4020012",
+    "name": "MONTE BARIGAZZO, PIZZO D'OCA",
+    "m": 3250,
+    "dog": null
+   }
+  ],
+  "pool": "emiliawest",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-piastra-di-varsi-round-813",
+  "slug": "piastra-di-varsi-round",
+  "area": "Piastra di Varsi (Varsi)"
+ },
+ {
+  "rel": 2317494,
+  "ref": "141",
+  "osmName": null,
+  "from_": "Casa Pacchioni",
+  "to": "Rifugio Monte Cavallo (Percorso 153)",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Tre Croci",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 15,
+  "communes": [
+   "Alto Reno Terme"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.8,
+  "km1": 4.8,
+  "up": 172,
+  "up1": 172,
+  "timeMin": 112,
+  "emin": 1059,
+  "emax": 1277,
+  "e0": 1234,
+  "e1": 1059,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-tre-croci-round-141",
+  "slug": "tre-croci-round",
+  "area": "Tre Croci (Alto Reno Terme)"
+ },
+ {
+  "rel": 3594385,
+  "ref": "422C",
+  "osmName": null,
+  "from_": "Dragodena",
+  "to": "Vedettola",
+  "op": "Comunità Montana Appennino Modena Est",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Dragodena",
+   "parking": false
+  },
+  "dest": {
+   "name": "Vedettola",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 46,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 25,
+  "trackPct": 64,
+  "communes": [
+   "Zocca",
+   "Castel d'Aiano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.59,
+  "km1": 2.3,
+  "up": 203,
+  "up1": 142,
+  "timeMin": 101,
+  "emin": 650,
+  "emax": 793,
+  "e0": 710,
+  "e1": 793,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-dragodena-vedettola-422c",
+  "slug": "vedettola-from-dragodena",
+  "area": "Dragodena – Vedettola (Zocca)"
+ },
+ {
+  "rel": 4030048,
+  "ref": "563",
+  "osmName": null,
+  "from_": "Isola",
+  "to": "Lago di Ponte",
+  "op": "CAI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Isola",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lago di Ponte",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 2950,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 2,
+  "communes": [
+   "Tredozio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Foreste Casentinesi, Monte Falterona e Campigna"
+  ],
+  "parkLead": true,
+  "overlap": 13,
+  "km": 7.11,
+  "km1": 3.55,
+  "up": 186,
+  "up1": 186,
+  "timeMin": 136,
+  "emin": 452,
+  "emax": 645,
+  "e0": 452,
+  "e1": 640,
+  "n2k": [
+   {
+    "code": "IT4080002",
+    "name": "ACQUACHETA",
+    "m": 5700,
+    "dog": [
+     "Obbligo di conduzione dei cani al guinzaglio"
+    ]
+   }
+  ],
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-isola-lago-di-ponte-563",
+  "slug": "lago-di-ponte-from-isola",
+  "area": "Isola – Lago di Ponte (Tredozio)"
+ },
+ {
+  "rel": 4863178,
+  "ref": "567",
+  "osmName": null,
+  "from_": "Isola",
+  "to": "Percorso CAI 553 (Villaggio Monte Freddo)",
+  "op": "CAI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Isola",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tesa",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 23,
+  "mainm": 0,
+  "trackPct": 22,
+  "communes": [
+   "Tredozio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 2,
+  "km": 9.22,
+  "km1": 4.61,
+  "up": 520,
+  "up1": 415,
+  "timeMin": 236,
+  "emin": 452,
+  "emax": 762,
+  "e0": 452,
+  "e1": 758,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-isola-tesa-567",
+  "slug": "tesa-from-isola",
+  "area": "Isola – Tesa (Tredozio)"
+ },
+ {
+  "rel": 4863561,
+  "ref": "569",
+  "osmName": null,
+  "from_": "Tredozio",
+  "to": "Percorso CAI 553 (Villaggio Monte Freddo)",
+  "op": "CAI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di San Michele",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tesa",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 77,
+  "t2m": 1650,
+  "t3m": 0,
+  "lanePct": 21,
+  "mainm": 25,
+  "trackPct": 23,
+  "communes": [
+   "Tredozio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.7,
+  "km1": 5.85,
+  "up": 473,
+  "up1": 440,
+  "timeMin": 251,
+  "emin": 344,
+  "emax": 755,
+  "e0": 344,
+  "e1": 755,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-san-michele-tesa-569",
+  "slug": "tesa-from-chiesa-di-san-michele",
+  "area": "Chiesa di San Michele – Tesa (Tredozio)"
+ },
+ {
+  "rel": 4863727,
+  "ref": "575",
+  "osmName": null,
+  "from_": "Tredozio",
+  "to": "S. P. 20 (Il Convento)",
+  "op": "CAI Faenza",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Buggiano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Il Convento",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 39,
+  "t2m": 400,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 93,
+  "communes": [
+   "Tredozio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.51,
+  "km1": 5.76,
+  "up": 500,
+  "up1": 340,
+  "timeMin": 253,
+  "emin": 317,
+  "emax": 605,
+  "e0": 317,
+  "e1": 501,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-buggiano-s-p-20-il-convento-575",
+  "slug": "s-p-20-il-convento-from-buggiano",
+  "area": "Buggiano – S. P. 20 (Il Convento) (Tredozio)"
+ },
+ {
+  "rel": 6336520,
+  "ref": "131",
+  "osmName": null,
+  "from_": "Ponte della Venturina",
+  "to": "Tre Casoni (percorso 101)",
+  "op": "CAI Porretta Terme",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa di Santa Maria Assunta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tre Casoni",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Oratorio del Casone",
+    "it": null,
+    "kind": "historic=church",
+    "at": 840
+   },
+   {
+    "name": "Pieve di Borgo Capanne",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 990
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 59,
+  "t2m": 125,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 100,
+  "trackPct": 13,
+  "communes": [
+   "Alto Reno Terme"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.49,
+  "km1": 3.74,
+  "up": 346,
+  "up1": 308,
+  "timeMin": 168,
+  "emin": 403,
+  "emax": 711,
+  "e0": 403,
+  "e1": 673,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131",
+  "slug": "tre-casoni-from-chiesa-di-santa-maria-assunta",
+  "area": "Chiesa di Santa Maria Assunta – Tre Casoni (Alto Reno Terme)"
+ },
+ {
+  "rel": 7752632,
+  "ref": "623",
+  "osmName": null,
+  "from_": "Baffadi",
+  "to": "Monte Battaglia",
+  "op": "CAI Imola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rocca di Monte Battaglia",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di Santa Maria Assunta in Baffadi",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Scappa",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3730
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 94,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 77,
+  "communes": [
+   "Casola Valsenio"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.64,
+  "km1": 4.82,
+  "up": 565,
+  "up1": 68,
+  "timeMin": 253,
+  "emin": 262,
+  "emax": 691,
+  "e0": 691,
+  "e1": 263,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623",
+  "slug": "chiesa-di-santa-maria-assunta-in-baffadi-from-rocca-di-monte-battaglia",
+  "area": "Rocca di Monte Battaglia – Chiesa di Santa Maria Assunta in Baffadi (Casola Valsenio)"
+ },
+ {
+  "rel": 9224458,
+  "ref": "516",
+  "osmName": "Anello Pavullo",
+  "from_": "Pavullo del Frignano",
+  "to": "Pavullo del Frignano",
+  "op": "CAI Pavullo",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "La Villa",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Castello di Monteobizzo",
+    "it": null,
+    "kind": "historic=castle",
+    "at": 910
+   },
+   {
+    "name": "Monte della Campana",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 950
+   },
+   {
+    "name": "Poggio Castro",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 5910
+   }
+  ],
+  "water": [
+   {
+    "name": "Fontana del Canone",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 55,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 24,
+  "mainm": 150,
+  "trackPct": 16,
+  "communes": [
+   "Pavullo nel Frignano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.22,
+  "km1": 8.22,
+  "up": 280,
+  "up1": 280,
+  "timeMin": 168,
+  "emin": 696,
+  "emax": 870,
+  "e0": 778,
+  "e1": 778,
+  "n2k": null,
+  "pool": "emiliaeast",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-villa-round-516",
+  "slug": "la-villa-round",
+  "area": "La Villa (Pavullo nel Frignano)"
+ },
+ {
+  "rel": 9741075,
+  "ref": "169",
+  "osmName": "Sentiero Diego Brighi",
+  "from_": "Lago Pontini",
+  "to": "Verghereto",
+  "op": "CAI Cesena;Fumaiolo Sentieri",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Lago Pontini",
+   "parking": false
+  },
+  "dest": {
+   "name": "Verghereto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte Santa",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 66,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 48,
+  "communes": [
+   "Bagno di Romagna",
+   "Verghereto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 15.32,
+  "km1": 7.66,
+  "up": 718,
+  "up1": 398,
+  "timeMin": 345,
+  "emin": 748,
+  "emax": 1117,
+  "e0": 755,
+  "e1": 830,
+  "n2k": null,
+  "pool": "casentino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-lago-pontini-verghereto-169",
+  "slug": "verghereto-from-lago-pontini",
+  "area": "Lago Pontini – Verghereto (Bagno di Romagna)"
+ },
+ {
+  "rel": 1114107,
+  "ref": "703",
+  "osmName": null,
+  "from_": "Rigoso",
+  "to": "Prato Spilla",
+  "op": "Club Alpino Italiano - sezione di Parma",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rigoso",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rifugio Albergo Prato Spilla",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Passo Sasseda",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 3000
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 33,
+  "t2m": 825,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 24,
+  "communes": [
+   "Monchio delle Corti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Appennino Tosco-Emiliano",
+   "Valli del Cedra e del Parma"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.64,
+  "km1": 5.32,
+  "up": 575,
+  "up1": 401,
+  "timeMin": 264,
+  "emin": 1129,
+  "emax": 1463,
+  "e0": 1129,
+  "e1": 1354,
+  "n2k": [
+   {
+    "code": "IT4020020",
+    "name": "CRINALE DELL'APPENNINO PARMENSE",
+    "m": 8350,
+    "dog": [
+     "L’accesso al sito dei cani è consentito solo se condotti al guinzaglio, qualora si ricada anche in Aree Protette (Parchi,"
+    ]
+   }
+  ],
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rigoso-rifugio-albergo-prato-spilla-703",
+  "slug": "rifugio-albergo-prato-spilla-from-rigoso",
+  "area": "Rigoso – Rifugio Albergo Prato Spilla (Monchio delle Corti)"
+ },
+ {
+  "rel": 3997119,
+  "ref": "451",
+  "osmName": null,
+  "from_": "Sestola",
+  "to": "Passo Serre",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Passo Serre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cà D'Albino",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Rasola",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2500
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 93,
+  "t2m": 825,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Sestola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.39,
+  "km1": 3.7,
+  "up": 591,
+  "up1": 67,
+  "timeMin": 245,
+  "emin": 1017,
+  "emax": 1487,
+  "e0": 1474,
+  "e1": 1017,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-passo-serre-ca-d-albino-451",
+  "slug": "ca-d-albino-from-passo-serre",
+  "area": "Passo Serre – Cà D'Albino (Sestola)"
+ },
+ {
+  "rel": 3997120,
+  "ref": "453",
+  "osmName": null,
+  "from_": "La Rasola",
+  "to": "Passo Serre",
+  "op": "CAI Modena",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Passo Serre",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Rasola",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 91,
+  "t2m": 1875,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 8,
+  "communes": [
+   "Sestola"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 10,
+  "km": 6.83,
+  "km1": 3.41,
+  "up": 469,
+  "up1": 12,
+  "timeMin": 201,
+  "emin": 1022,
+  "emax": 1496,
+  "e0": 1474,
+  "e1": 1022,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-passo-serre-la-rasola-453",
+  "slug": "la-rasola-from-passo-serre",
+  "area": "Passo Serre – La Rasola (Sestola)"
+ },
+ {
+  "rel": 3997121,
+  "ref": "455",
+  "osmName": null,
+  "from_": "Montecreto",
+  "to": "La Rasola",
+  "op": "CAI Modena",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Rasola",
+   "parking": false
+  },
+  "dest": {
+   "name": "Montecreto",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "San Giovanni Battista",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2400
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 62,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 28,
+  "mainm": 50,
+  "trackPct": 39,
+  "communes": [
+   "Sestola",
+   "Montecreto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 16,
+  "km": 12.29,
+  "km1": 6.15,
+  "up": 386,
+  "up1": 113,
+  "timeMin": 246,
+  "emin": 857,
+  "emax": 1045,
+  "e0": 1022,
+  "e1": 857,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-rasola-montecreto-455",
+  "slug": "montecreto-from-la-rasola",
+  "area": "La Rasola – Montecreto (Sestola)"
+ },
+ {
+  "rel": 7875372,
+  "ref": "480",
+  "osmName": null,
+  "from_": "Granarolo",
+  "to": "Casa Alfieri",
+  "op": "C.A.I.",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sant'Urbano I",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casa Alfieri",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cascate del Bucamante",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 1060
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 61,
+  "t2m": 50,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 32,
+  "communes": [
+   "Serramazzoni"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.21,
+  "km1": 2.1,
+  "up": 226,
+  "up1": 213,
+  "timeMin": 104,
+  "emin": 497,
+  "emax": 702,
+  "e0": 497,
+  "e1": 702,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-sant-urbano-i-casa-alfieri-480",
+  "slug": "casa-alfieri-from-sant-urbano-i",
+  "area": "Sant'Urbano I – Casa Alfieri (Serramazzoni)"
+ },
+ {
+  "rel": 10101007,
+  "ref": "PFV",
+  "osmName": "Percorso Verde delle Frazioni",
+  "from_": "Valditacca",
+  "to": "Torrente Cedra di Trefiumi",
+  "op": "Parchi del Ducato",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valditacca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torrente Cedra di Trefiumi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Lorenzo Leni",
+    "it": null,
+    "kind": "historic=monument",
+    "at": 1790
+   },
+   {
+    "name": "Chiesa di San Lorenzo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2640
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 49,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 15,
+  "mainm": 0,
+  "trackPct": 4,
+  "communes": [
+   "Monchio delle Corti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Valli del Cedra e del Parma"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.12,
+  "km1": 4.06,
+  "up": 112,
+  "up1": 52,
+  "timeMin": 140,
+  "emin": 946,
+  "emax": 992,
+  "e0": 992,
+  "e1": 989,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-valditacca-torrente-cedra-di-trefiumi-pfv",
+  "slug": "torrente-cedra-di-trefiumi-from-valditacca",
+  "area": "Valditacca – Torrente Cedra di Trefiumi (Monchio delle Corti)"
+ },
+ {
+  "rel": 10130881,
+  "ref": "670A",
+  "osmName": null,
+  "from_": "inrocio 670",
+  "to": "Pineto",
+  "op": "CAI Reggio Emilia",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mulino della Piagna",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pineto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 83,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 93,
+  "communes": [
+   "Vetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.69,
+  "km1": 2.35,
+  "up": 243,
+  "up1": 232,
+  "timeMin": 113,
+  "emin": 453,
+  "emax": 679,
+  "e0": 458,
+  "e1": 679,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-mulino-della-piagna-pineto-670a",
+  "slug": "pineto-from-mulino-della-piagna",
+  "area": "Mulino della Piagna – Pineto (Vetto)"
+ },
+ {
+  "rel": 10156887,
+  "ref": "624A",
+  "osmName": null,
+  "from_": "Lago dei Pini",
+  "to": "Croce di Petrella",
+  "op": "CAI Reggio Emilia",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Croce di Petrella",
+   "parking": false
+  },
+  "dest": {
+   "name": "Poncema",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa Parr. di San Martino Vescovo in Pantano",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 810
+   },
+   {
+    "name": "Oratorio di Monteferrara",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2530
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 19,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 43,
+  "mainm": 0,
+  "trackPct": 49,
+  "communes": [
+   "Carpineti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.4,
+  "km1": 4.2,
+  "up": 234,
+  "up1": 120,
+  "timeMin": 163,
+  "emin": 594,
+  "emax": 704,
+  "e0": 594,
+  "e1": 603,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-croce-di-petrella-poncema-624a",
+  "slug": "poncema-from-croce-di-petrella",
+  "area": "Croce di Petrella – Poncema (Carpineti)"
+ },
+ {
+  "rel": 10183571,
+  "ref": "618A",
+  "osmName": null,
+  "from_": "Valestra",
+  "to": "Passo della Regina",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valestra",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo della Regina",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 64,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 25,
+  "trackPct": 86,
+  "communes": [
+   "Carpineti"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.3,
+  "km1": 2.15,
+  "up": 122,
+  "up1": 97,
+  "timeMin": 84,
+  "emin": 680,
+  "emax": 761,
+  "e0": 684,
+  "e1": 761,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a",
+  "slug": "passo-della-regina-from-chiesa-parr-s-pietro-in-valestra",
+  "area": "Chiesa Parr. S. Pietro in Valestra – Passo della Regina (Carpineti)"
+ },
+ {
+  "rel": 10188505,
+  "ref": "586",
+  "osmName": null,
+  "from_": "Percorso 590",
+  "to": "Torrente Dragone",
+  "op": "Comunità Montana Modena Ovest",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cà De' Bocchi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torrente Dragone",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 7,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 27,
+  "mainm": 0,
+  "trackPct": 6,
+  "communes": [
+   "Montefiorino"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.2,
+  "km1": 2.6,
+  "up": 340,
+  "up1": 0,
+  "timeMin": 148,
+  "emin": 594,
+  "emax": 934,
+  "e0": 934,
+  "e1": 594,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-ca-de-bocchi-torrente-dragone-586",
+  "slug": "torrente-dragone-from-ca-de-bocchi",
+  "area": "Cà De' Bocchi – Torrente Dragone (Montefiorino)"
+ },
+ {
+  "rel": 10394887,
+  "ref": "526",
+  "osmName": null,
+  "from_": "Pavullo",
+  "to": "Pavullo",
+  "op": "CAI Pavullo",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Cà di Paullo",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Monte della Croce",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 5980
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 100,
+  "t3m": 0,
+  "lanePct": 16,
+  "mainm": 0,
+  "trackPct": 10,
+  "communes": [
+   "Pavullo nel Frignano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.52,
+  "km1": 8.52,
+  "up": 279,
+  "up1": 279,
+  "timeMin": 172,
+  "emin": 679,
+  "emax": 869,
+  "e0": 694,
+  "e1": 694,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-ca-di-paullo-round-526",
+  "slug": "ca-di-paullo-round",
+  "area": "Cà di Paullo (Pavullo nel Frignano)"
+ },
+ {
+  "rel": 11822687,
+  "ref": "528",
+  "osmName": null,
+  "from_": "Olina",
+  "to": "Olina",
+  "op": "CAI Pavullo nel Frignano",
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Olina",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 18,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 37,
+  "mainm": 225,
+  "trackPct": 27,
+  "communes": [
+   "Pavullo nel Frignano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.22,
+  "km1": 4.22,
+  "up": 203,
+  "up1": 203,
+  "timeMin": 96,
+  "emin": 404,
+  "emax": 610,
+  "e0": 609,
+  "e1": 609,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-olina-round-528",
+  "slug": "olina-round",
+  "area": "Olina (Pavullo nel Frignano)"
+ },
+ {
+  "rel": 11987210,
+  "ref": "660D",
+  "osmName": null,
+  "from_": "Legoreccio",
+  "to": "Percorso 660B",
+  "op": "CAI Reggio Emilia",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Martiri di Legoreccio",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casalecchio",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 72,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 22,
+  "mainm": 0,
+  "trackPct": 78,
+  "communes": [
+   "Vetto"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.75,
+  "km1": 2.38,
+  "up": 261,
+  "up1": 36,
+  "timeMin": 119,
+  "emin": 346,
+  "emax": 543,
+  "e0": 543,
+  "e1": 346,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-martiri-di-legoreccio-casalecchio-660d",
+  "slug": "casalecchio-from-martiri-di-legoreccio",
+  "area": "Martiri di Legoreccio – Casalecchio (Vetto)"
+ },
+ {
+  "rel": 14127213,
+  "ref": "762A",
+  "osmName": "La Caserma (Centro Parco) - Pineta di Scurano",
+  "from_": "La Caserma (Centro Parco)",
+  "to": "Pineta di Scurano",
+  "op": "Parchi del Ducato",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Caserma",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pineta di Scurano",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 1,
+  "communes": [
+   "Neviano degli Arduini"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [
+   "Valli del Cedra e del Parma"
+  ],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.55,
+  "km1": 3.27,
+  "up": 281,
+  "up1": 105,
+  "timeMin": 143,
+  "emin": 763,
+  "emax": 873,
+  "e0": 867,
+  "e1": 786,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-caserma-pineta-di-scurano-762a",
+  "slug": "pineta-di-scurano-from-la-caserma",
+  "area": "La Caserma – Pineta di Scurano (Neviano degli Arduini)"
+ },
+ {
+  "rel": 17499077,
+  "ref": "9",
+  "osmName": "percorso comunale 9",
+  "from_": "Sestola piazza della torre",
+  "to": "Fanano piazza Corsini",
+  "op": "comune di Sestola",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Nicolò",
+   "parking": false
+  },
+  "dest": {
+   "name": "Beata Vergine del Rosario",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Sorgente Solforosa",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 57,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 43,
+  "mainm": 75,
+  "trackPct": 1,
+  "communes": [
+   "Sestola",
+   "Fanano"
+  ],
+  "region": "Emilia-Romagna",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.3,
+  "km1": 4.15,
+  "up": 409,
+  "up1": 12,
+  "timeMin": 193,
+  "emin": 631,
+  "emax": 1022,
+  "e0": 1021,
+  "e1": 631,
+  "n2k": null,
+  "pool": "toscoemil",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-nicolo-beata-vergine-del-rosario-9",
+  "slug": "beata-vergine-del-rosario-from-san-nicolo",
+  "area": "San Nicolò – Beata Vergine del Rosario (Sestola)"
+ }
+]

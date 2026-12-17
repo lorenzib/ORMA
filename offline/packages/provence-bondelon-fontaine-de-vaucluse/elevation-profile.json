@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bondelon-fontaine-de-vaucluse",
+  "distanceKm": 7.6,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 85
+    },
+    {
+      "km": 0.6,
+      "elev": 102
+    },
+    {
+      "km": 1.2,
+      "elev": 130
+    },
+    {
+      "km": 1.8,
+      "elev": 181
+    },
+    {
+      "km": 2.2,
+      "elev": 206
+    },
+    {
+      "km": 2.4,
+      "elev": 202
+    },
+    {
+      "km": 3,
+      "elev": 167
+    },
+    {
+      "km": 3.5,
+      "elev": 130
+    },
+    {
+      "km": 4.1,
+      "elev": 101
+    },
+    {
+      "km": 4.5,
+      "elev": 73
+    },
+    {
+      "km": 4.6,
+      "elev": 73
+    },
+    {
+      "km": 5.1,
+      "elev": 133
+    },
+    {
+      "km": 5.7,
+      "elev": 189
+    },
+    {
+      "km": 6.3,
+      "elev": 200
+    },
+    {
+      "km": 6.9,
+      "elev": 112
+    },
+    {
+      "km": 7.5,
+      "elev": 92
+    },
+    {
+      "km": 7.6,
+      "elev": 85
+    }
+  ]
+}
