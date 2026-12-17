@@ -1,0 +1,15 @@
+// apennines-valditacca-torrente-cedra-di-trefiumi-pfv in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path PFV from Valditacca along through woods and clearings past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi, and back the same way": "il sentiero PFV da Valditacca tra boschi e radure passando per Lorenzo Leni e Chiesa di San Lorenzo fino al Torrente Cedra di Trefiumi, e ritorno per la stessa via",
+  "Waymarked path PFV from Valditacca along through woods and clearings past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi, and back the same way: 8.1 km there and back with 112 m of climb, about 2 h 20.": "Il sentiero PFV da Valditacca tra boschi e radure passando per Lorenzo Leni e Chiesa di San Lorenzo fino al Torrente Cedra di Trefiumi, e ritorno per la stessa via: 8,1 km andata e ritorno con 112 m di dislivello, circa 2 h 20.",
+  "Start at Valditacca: 4.1 km and about 52 m up to Torrente Cedra di Trefiumi, then the same way back, about 2 h 20 in all, measured by ORMA. Part shaded, part open.": "Parti da Valditacca: 4,1 km e circa 52 m di salita fino al Torrente Cedra di Trefiumi, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Valditacca, Monchio delle Corti, where waymarked path PFV starts": "Valditacca, Monchio delle Corti, dove parte il sentiero PFV",
+  "Route map of Torrente Cedra di Trefiumi from Valditacca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valditacca al Torrente Cedra di Trefiumi: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Valditacca (Monchio delle Corti), at about 992 m. The red and white signs for waymarked path PFV start here.": "Parti da Valditacca (Monchio delle Corti), a circa 992 m. Qui partono i segnavia bianco-rossi del sentiero PFV.",
+  "Follow the signs for waymarked path PFV past Lorenzo Leni and Chiesa di San Lorenzo to Torrente Cedra di Trefiumi. Come back the same way.": "Segui i segnavia del sentiero PFV passando per Lorenzo Leni e Chiesa di San Lorenzo fino al Torrente Cedra di Trefiumi. Torna per la stessa via.",
+  "Waymarked path PFV signs at Valditacca; Lorenzo Leni; Chiesa di San Lorenzo; Torrente Cedra di Trefiumi; back the same way.": "Segnavia del sentiero PFV a Valditacca; Lorenzo Leni; Chiesa di San Lorenzo; Torrente Cedra di Trefiumi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
