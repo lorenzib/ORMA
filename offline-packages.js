@@ -432,6 +432,7 @@
     'cimirlo-chegul': "Chegul loop from the Passo Cimirlo",
     'cimolais-cai-352-1-belvedere-del-campanile-di-val-montanaia': "1° Belvedere del Campanile di Val Montanaia from Parcheggio Rifugio Pordenone",
     'cinte-tesino-baita-della-pace': "Baita della Pace on Cima Presa above Cinte Tesino",
+    'cison-di-valmarino-cai-tv1031-passo-scaletta': "Passo Scaletta from Capitello Santa Ottilia",
     'civezzano-sat-e471-montepiano': "Montepiano from Civezzano",
     'claut-cai-901-ricovero-casera-feron': "Ricovero Casera Feron from Ponte Feron",
     'claut-cai-960a-rifugio-pradut': "Rifugio Pradut from Lesis",

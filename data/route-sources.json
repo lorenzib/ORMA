@@ -26801,6 +26801,14 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+      "publisher": "Regione del Veneto, Elenco regionale dei sentieri alpini (DGR 952/2016, Allegato A; LR 11/2013, art. 48 bis)",
+      "name": "Capitello Santa Ottilia – Passo Scaletta",
+      "quote": "Elenco regionale dei sentieri alpini (DGR 952/2016) · TV · 1031 · Dorsale Visentin - Cesen Cison di Valmarino Capitello Santa Ottilia - da S.P. 635 Passo Scaletta - inn. sent. 991 · T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T05:06:00.000Z"
     }
   }
 }

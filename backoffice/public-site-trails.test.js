@@ -985,8 +985,11 @@ describe('the existing-site verification boundary',()=>{
     // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
     // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
     // figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(3374);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3372);
+    // Then 3375 and 3373 with 1 walk on a path of the Veneto list of alpine
+    // paths (DGR 952/2016), drawn from the OSM line with all figures
+    // measured by ORMA (OSM east lane)
+    expect(catalogue).toHaveLength(3375);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3373);
   });
 
   test('requires the artwork the public trail page needs',()=>{

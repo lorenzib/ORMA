@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:18:37.409Z",
+  "generatedAt": "2026-12-17T18:23:07.110Z",
   "regions": {
     "dolomites": {
-      "trailCount": 746,
-      "trails": "data/regions/dolomites-trails.js?v=62674290864a",
+      "trailCount": 747,
+      "trails": "data/regions/dolomites-trails.js?v=03978c13859d",
       "details": {
         "alpe-siusi": "data/trail-details/alpe-siusi.js?v=e6121568e714",
         "seceda": "data/trail-details/seceda.js?v=37d0d38f2aec",
@@ -669,7 +669,7 @@
         "trento-osmsat-401-monte-calisio": "data/trail-details/trento-osmsat-401-monte-calisio.js?v=29b89eb27652",
         "sarmede-osmcai-982b-pian-della-loc": "data/trail-details/sarmede-osmcai-982b-pian-della-loc.js?v=2fa97c885239",
         "fregona-osmcai-982a-passo-crosetta": "data/trail-details/fregona-osmcai-982a-passo-crosetta.js?v=fac2e79c4039",
-        "valdobbiadene-osmcai-1011-malga-mariech": "data/trail-details/valdobbiadene-osmcai-1011-malga-mariech.js?v=e22203aabb2d",
+        "valdobbiadene-osmcai-1011-malga-mariech": "data/trail-details/valdobbiadene-osmcai-1011-malga-mariech.js?v=6a8274444b59",
         "barcis-osmcai-980-bivacco-val-di-zea": "data/trail-details/barcis-osmcai-980-bivacco-val-di-zea.js?v=f66157fb6894",
         "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": "data/trail-details/tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine.js?v=585e1a053795",
         "canazei-osmsat-627-rifugio-boe": "data/trail-details/canazei-osmsat-627-rifugio-boe.js?v=deac1692235c",
@@ -751,6 +751,7 @@
         "valsugana-calceranica-100-scalini": "data/trail-details/valsugana-calceranica-100-scalini.js?v=942fa39e73f2",
         "valsugana-laghetto-delle-prese": "data/trail-details/valsugana-laghetto-delle-prese.js?v=19a60b72df64",
         "fassa-sat-e579-paradores": "data/trail-details/fassa-sat-e579-paradores.js?v=a66a624e58d6",
+        "cison-di-valmarino-cai-tv1031-passo-scaletta": "data/trail-details/cison-di-valmarino-cai-tv1031-passo-scaletta.js?v=b91e7693347b",
         "cinque-torri-assisted": "data/trail-details/cinque-torri-assisted.js?v=f90e8e1ff354"
       },
       "water": "data/regions/dolomites-water.geojson",
@@ -4263,6 +4264,7 @@
     "valsugana-calceranica-100-scalini": "dolomites",
     "valsugana-laghetto-delle-prese": "dolomites",
     "fassa-sat-e579-paradores": "dolomites",
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": "dolomites",
     "cinque-torri-assisted": "dolomites",
     "osm-3982382": "savoy",
     "osm-6250300": "savoy",
@@ -10267,6 +10269,7 @@
     "isere-les-seiglieres-chamrousse-1400": "chamrousse-1400-from-les-seiglieres",
     "isere-au-nan-les-reys": "les-reys-from-au-nan",
     "haute-savoie-lignieres-morat": "morat-from-lignieres",
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": "passo-scaletta-capitello-santa-ottilia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -13643,6 +13646,7 @@
     "chamrousse-1400-from-les-seiglieres": "isere-les-seiglieres-chamrousse-1400",
     "les-reys-from-au-nan": "isere-au-nan-les-reys",
     "morat-from-lignieres": "haute-savoie-lignieres-morat",
+    "passo-scaletta-capitello-santa-ottilia": "cison-di-valmarino-cai-tv1031-passo-scaletta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

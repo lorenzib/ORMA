@@ -272246,6 +272246,74 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'cison-di-valmarino-cai-tv1031-passo-scaletta': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Veneto, OSM east lane: Veneto list path on the Visentin–Cesen ridge).
+      // Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini): “Capitello Santa Ottilia – Passo Scaletta”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the list gives no length, climb or time, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cison di Valmarino. Dog rules: Cison di Valmarino: no commune rule found, national rule; N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. Regional list (DGR 952/2016 Allegato A, row 562): TV 1031 “Dorsale Visentin - Cesen Cison di Valmarino Capitello Santa Ottilia - da S.P. 635 Passo Scaletta - inn. sent. 991”, grade T. OSM tags: cai_scale -, operator -. Line: OSM hiking relation 6870055 (ref 1031), chained 2747 m, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 621 m up and 22 m down one way, high point 895 m. Start access: public road within 200 m (OSM). Shade 87% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Capitello Santa Ottilia – Passo Scaletta (Cison di Valmarino, Vallata – Prealpi Trevigiane)",
+      distance: 5.5,
+      elevation: 643,
+      hours: '4.12',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Veneto’s regional list of alpine paths (DGR 952/2016) lists CAI path 1031 one way, between Capitello Santa Ottilia and Passo Scaletta (grade T), with no length, climb or time. ORMA walks it there and back on the same path: 5.5 km with 643 m of climb, about 4 h 05, all measured by ORMA on the line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Capitello Santa Ottilia (about 292 m), where CAI path 1031 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 1031 towards Passo Scaletta. It reaches Passo Scaletta (about 895 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 1031 signs from Capitello Santa Ottilia; on to Passo Scaletta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 1031 (relation 6870055), the CAI path’s waymarked line",
+            "url": "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download",
+            "authority": "Regione del Veneto",
+            "tag": "Veneto alpine path list",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Capitello Santa Ottilia, where CAI path 1031 begins, as Veneto’s regional list of alpine paths (Elenco regionale dei sentieri alpini) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 1031 and Passo Scaletta from Capitello Santa Ottilia, as the Veneto list of alpine paths numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start (OSM nodes 304000549).",
+        elevation: "Official one way: grade T, between Capitello Santa Ottilia and Passo Scaletta (Regione del Veneto, Elenco regionale dei sentieri alpini, DGR 952/2016, path 1031, province TV). There and back on the same path: 5.5 km with 643 m of climb in all, about 4 h 05, measured by ORMA (OSM line, EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Regione del Veneto, DGR 952/2016, Allegato A: Elenco regionale dei sentieri alpini (PDF), path 1031 (province TV) “Capitello Santa Ottilia – Passo Scaletta”",
+          "Comune di Cison di Valmarino: no police or animal regulation with a dog rule was found online (no dog regulation online), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT3240024 Dorsale prealpina tra Valdobbiadene e Serravalle; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Vallata – Prealpi Trevigiane: from Capitello Santa Ottilia (about 292 m) through the woods to Passo Scaletta (about 895 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Cison di Valmarino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Capitello Santa Ottilia: 2.7 km and about 621 m of climbing to Passo Scaletta, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "Elenco regionale dei sentieri alpini: TV 1031 Capitello Santa Ottilia – Passo Scaletta", url: "https://sharing.regione.veneto.it/index.php/s/rTRDfRyoGc7ggzz/download" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.985443, lng: 12.172674, label: "Capitello Santa Ottilia, where CAI path 1031 begins" },
+      desc: "CAI path 1031 from Capitello Santa Ottilia through the woods to Passo Scaletta at about 895 m: 5.5 km there and back with 643 m of climb, about 4 h 05."
     }
   };
 
