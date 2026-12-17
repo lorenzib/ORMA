@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vetto-brusada",
   "name": "Brusada from Vetto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:45.049Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:52:18.695Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 303208,
+  "packageBytes": 300875,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.26666,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Brusada from Vetto OSM offline map",
       "url": "map.svg",
-      "bytes": 103604,
-      "sha256": "4d07b5891eba83cec75777f4735fc9c05db034f99d7de34a239e6e8949cacdc3"
+      "bytes": 101271,
+      "sha256": "555590f8dd3904ef70f9f77fe017eeacd0e4b13f7525754b202225a8211adee3"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Brusada from Vetto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49741,
-      "sha256": "429c3f77a3c1f7147fc441698445c98168725326962ca41d98fb028c561a4bad"
+      "sha256": "1f34e54b603fb85be525ed913bab61c6b61a1b02290d38d5398a1d18998ec2cb"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Brusada from Vetto safety information",
       "url": "safety.json",
       "bytes": 1998,
-      "sha256": "7a31518bc00150a626532df90f389426afb6bd6d6c20eba087d5150042b7c0f3"
+      "sha256": "8672bc1861c9b503d058b4945143cfae0a35c642547017f86f3984df6133eb69"
     }
   ]
 }

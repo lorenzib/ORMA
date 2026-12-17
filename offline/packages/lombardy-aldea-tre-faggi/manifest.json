@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-aldea-tre-faggi",
   "name": "Tre Faggi from Aldea",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:12.993Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:52:17.335Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 649571,
+  "packageBytes": 527333,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.85153,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2561,
-    "edgeCount": 2589,
-    "trailNodeCount": 218,
+    "nodeCount": 2538,
+    "edgeCount": 2564,
+    "trailNodeCount": 216,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Tre Faggi from Aldea OSM offline map",
       "url": "map.svg",
-      "bytes": 380362,
-      "sha256": "eddb42376344f518528072d6896b02e19030e04da8dc0b97c6da5b2bd6859394"
+      "bytes": 259258,
+      "sha256": "e7b3243b1f2b081015b34abb71ec46d926ec6ce9fccdbba33646dc7d212f5dd8"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Tre Faggi from Aldea routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 120231,
-      "sha256": "86140200267e2d3aab529691b7f86ef2407edec56dc43d42d837a75ba28d15f6"
+      "bytes": 119097,
+      "sha256": "9d98ab6329ec74e22a6ea085dc2a23412a7aedd6098f35497a94e438bcf96a3c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Tre Faggi from Aldea safety information",
       "url": "safety.json",
       "bytes": 2039,
-      "sha256": "820dfc73bd4380fd0f7b0011ec57c1945dc39fbefb52ec7dee83bdaca8d599f4"
+      "sha256": "a250ba9d3b33f834333168654884c44a0d3503736f1ad73b87d023c54db06b44"
     }
   ]
 }

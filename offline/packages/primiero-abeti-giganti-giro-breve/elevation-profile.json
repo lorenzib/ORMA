@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-abeti-giganti-giro-breve",
+  "distanceKm": 2.8,
+  "ascentM": 65,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1132
+    },
+    {
+      "km": 0.2,
+      "elev": 1131
+    },
+    {
+      "km": 0.4,
+      "elev": 1148
+    },
+    {
+      "km": 0.6,
+      "elev": 1146
+    },
+    {
+      "km": 0.9,
+      "elev": 1140
+    },
+    {
+      "km": 1,
+      "elev": 1146
+    },
+    {
+      "km": 1.2,
+      "elev": 1177
+    },
+    {
+      "km": 1.5,
+      "elev": 1138
+    },
+    {
+      "km": 1.7,
+      "elev": 1144
+    },
+    {
+      "km": 1.9,
+      "elev": 1108
+    },
+    {
+      "km": 2.1,
+      "elev": 1101
+    },
+    {
+      "km": 2.3,
+      "elev": 1103
+    },
+    {
+      "km": 2.5,
+      "elev": 1114
+    },
+    {
+      "km": 2.7,
+      "elev": 1132
+    },
+    {
+      "km": 2.8,
+      "elev": 1132
+    }
+  ]
+}

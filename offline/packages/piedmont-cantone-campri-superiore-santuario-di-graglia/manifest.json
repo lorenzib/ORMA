@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-cantone-campri-superiore-santuario-di-graglia",
   "name": "Santuario di Graglia from Cantone Campri Superiore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:10.572Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:11:00.041Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 643993,
+  "packageBytes": 644086,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.55424,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Santuario di Graglia from Cantone Campri Superiore OSM offline map",
       "url": "map.svg",
-      "bytes": 356828,
-      "sha256": "ff1522fba7b3a392afd91d0f3995f651c98f74340ce20de3a30ab7fa5f0c5dbb"
+      "bytes": 356921,
+      "sha256": "d9c67ba8be46859fb33eee10e8043662cc6c937d062dcc5d0da74adcffd995a4"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Santuario di Graglia from Cantone Campri Superiore routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 124097,
-      "sha256": "d445c78bf8686e9d0bb5f9c171a328024108d83f44653e3af103dc217cc53cda"
+      "sha256": "22fc68efafca1e1e900dddf4abd10c2be06ebc7312b043f616f989390e903ea2"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Santuario di Graglia from Cantone Campri Superiore safety information",
       "url": "safety.json",
       "bytes": 1766,
-      "sha256": "f086c4ef03fd4428317f96c9b7dccd16834e1a32a0f968929c0760dc6c3560c1"
+      "sha256": "67f9842e2dab42f3410a67ab9fa3ffc54eec9f8a84a0677931dc38854eed02bc"
     }
   ]
 }

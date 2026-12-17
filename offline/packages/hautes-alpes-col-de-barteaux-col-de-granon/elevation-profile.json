@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-col-de-barteaux-col-de-granon",
+  "distanceKm": 3,
+  "ascentM": 76,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2404
+    },
+    {
+      "km": 0.3,
+      "elev": 2400
+    },
+    {
+      "km": 0.5,
+      "elev": 2415
+    },
+    {
+      "km": 0.7,
+      "elev": 2396
+    },
+    {
+      "km": 0.9,
+      "elev": 2390
+    },
+    {
+      "km": 1.2,
+      "elev": 2390
+    },
+    {
+      "km": 1.4,
+      "elev": 2394
+    },
+    {
+      "km": 1.5,
+      "elev": 2383
+    },
+    {
+      "km": 1.6,
+      "elev": 2392
+    },
+    {
+      "km": 1.9,
+      "elev": 2391
+    },
+    {
+      "km": 2.1,
+      "elev": 2391
+    },
+    {
+      "km": 2.3,
+      "elev": 2393
+    },
+    {
+      "km": 2.5,
+      "elev": 2423
+    },
+    {
+      "km": 2.8,
+      "elev": 2400
+    },
+    {
+      "km": 3,
+      "elev": 2408
+    }
+  ]
+}

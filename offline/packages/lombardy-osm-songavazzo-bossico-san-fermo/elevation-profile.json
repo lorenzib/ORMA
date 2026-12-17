@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-songavazzo-bossico-san-fermo",
+  "distanceKm": 13.9,
+  "ascentM": 680,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 1.1,
+      "elev": 867
+    },
+    {
+      "km": 2.1,
+      "elev": 897
+    },
+    {
+      "km": 3.2,
+      "elev": 1060
+    },
+    {
+      "km": 4.2,
+      "elev": 1125
+    },
+    {
+      "km": 5.3,
+      "elev": 1230
+    },
+    {
+      "km": 6.3,
+      "elev": 1214
+    },
+    {
+      "km": 7.2,
+      "elev": 1231
+    },
+    {
+      "km": 8.1,
+      "elev": 1278
+    },
+    {
+      "km": 8.3,
+      "elev": 1274
+    },
+    {
+      "km": 9.3,
+      "elev": 1127
+    },
+    {
+      "km": 10.4,
+      "elev": 1077
+    },
+    {
+      "km": 11.4,
+      "elev": 929
+    },
+    {
+      "km": 12.5,
+      "elev": 863
+    },
+    {
+      "km": 13.5,
+      "elev": 801
+    },
+    {
+      "km": 13.9,
+      "elev": 694
+    }
+  ]
+}

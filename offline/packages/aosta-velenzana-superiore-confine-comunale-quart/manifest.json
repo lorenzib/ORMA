@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-velenzana-superiore-confine-comunale-quart",
   "name": "Confine comunale Quart from Velenzana Superiore",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:49.862Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:54:50.187Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 793136,
@@ -217,7 +217,7 @@
       "label": "Confine comunale Quart from Velenzana Superiore routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 270063,
-      "sha256": "67ff70c8d4534db10b322873e7746f998a3b6478ae776ed84e83b558cecf8ccb"
+      "sha256": "48667e32d68b1996a786ada2b9eccfceceae6416d7665e830bf375437e821f61"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Confine comunale Quart from Velenzana Superiore safety information",
       "url": "safety.json",
       "bytes": 1929,
-      "sha256": "f9c152db856cba54958e1f6899ef1f771be3b1711f47a73a84c9f8921e39bfba"
+      "sha256": "b28a5a18bb9c444fd9386295b0cfad4cd88e3f6d2c6e0b5840dcbd13efc92fc6"
     }
   ]
 }

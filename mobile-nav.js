@@ -357,6 +357,10 @@
       const syncFold = () => {
         const on = !!(phone && phone.matches);
         footer.classList.toggle('hp-footer--fold', on);
+        // Short utility pages end in a strip, not a full-height footer: on
+        // Saved or Journal the footer was taller than the page above it.
+        const file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        footer.classList.toggle('hp-footer--short', on && /^(saved|journal|downloads|notifications|account)\.html$/.test(file));
         folds.forEach(({ group, heading, links }) => {
           if(on){
             heading.setAttribute('role', 'button');
@@ -875,17 +879,8 @@
       const phoneNews = menuItem(copy('mobile.notifications', 'Notifications'), 'account.html#notifications', 'mobile.notifications');
       phoneNews.classList.add('nav-phone-only');
       menu.appendChild(phoneNews);
-      const savedLabel = activeName && activeName !== 'Your dog'
-        ? copy('mobile.savedFor', 'Saved for {name}', { name:activeName.replace(/[&<>"]/g, '') })
-        : copy('mobile.savedTrails', 'Saved trails');
-      const savedItem = menuItem(
-        '<span class="nav-dogmenu-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 11.5 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 6.5-9 11.5Z"/></svg></span>' + savedLabel +
-        (Number.isFinite(summary.saved) ? '<span class="nav-dogmenu-count">' + summary.saved + '</span>' : ''),
-        'saved.html');
-      // Built since 2026-09-01 and never appended: a one-line deletion in an
-      // unrelated commit took Saved trails off the phone menu entirely.
-      menu.appendChild(savedItem);
-      menu.appendChild(menuItem(copy('mobile.downloads', 'Offline maps'), 'downloads.html', 'mobile.downloads'));
+      // Saved and Offline maps are not repeated here (owner, 16 Dec 2026):
+      // Saved is in the top bar, and it holds the offline maps.
       menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
       menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
@@ -997,6 +992,12 @@
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved' && pageFile.toLowerCase() !== 'downloads.html');
       item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog');
       item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
+      // The website has no Record tab (17 Dec 2026): recording is in the
+      // app, and this line says so before the tap.
+      if(!inApp){
+        rule();
+        item('mobile.recordInApp', 'Record a walk: get the app', 'walk.html', pageFile.toLowerCase() === 'walk.html');
+      }
       // The app has no footer: its menu ends with what the website keeps
       // there (they were rows on the app's You screen until 14 Dec 2026).
       const aboutRows = () => {
@@ -1197,8 +1198,12 @@
     // walk keeps the whole screen for its own controls.
     function installTabbar(){
       if(document.querySelector('.site-tabbar')) return;
-      tabbarMode = true;
+      // The bar is the app's alone (owner, 17 Dec 2026). A phone browser has
+      // its own toolbar at the bottom, and no trail website stacks a second
+      // bar on it: there the menu button holds the same places.
       const inApp = document.documentElement.classList.contains('orma-app');
+      if(!inApp) return;
+      tabbarMode = true;
       const file = pageFile.toLowerCase();
       if(inApp && file === 'walk.html') return;
       const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
@@ -1316,3 +1321,42 @@
   });
 })();
 
+
+// Bottom panels on a phone show a small handle bar. Pulling the top of the
+// panel down by more than 70 px closes it; a shorter pull springs back.
+// Only below 700 px, where the panels rise from the bottom.
+(function () {
+  'use strict';
+  window.OrmaSheetPull = function (panel, close) {
+    if (!panel || typeof close !== 'function' || panel.dataset.sheetPull === 'on') return;
+    panel.dataset.sheetPull = 'on';
+    var startY = null, dy = 0;
+    var phone = function () { return !window.matchMedia || window.matchMedia('(max-width:700px)').matches; };
+    var reset = function (animate) {
+      panel.style.transition = animate ? 'transform .18s ease' : '';
+      panel.style.transform = '';
+      if (animate) setTimeout(function () { panel.style.transition = ''; }, 200);
+    };
+    panel.addEventListener('touchstart', function (e) {
+      startY = null; dy = 0;
+      if (!phone() || !e.touches || e.touches.length !== 1) return;
+      var y = e.touches[0].clientY;
+      if (y - panel.getBoundingClientRect().top > 56 || panel.scrollTop > 0) return;
+      startY = y;
+    }, { passive: true });
+    panel.addEventListener('touchmove', function (e) {
+      if (startY === null) return;
+      dy = Math.max(0, e.touches[0].clientY - startY);
+      panel.style.transition = 'none';
+      panel.style.transform = dy ? 'translateY(' + dy + 'px)' : '';
+    }, { passive: true });
+    var end = function () {
+      if (startY === null) return;
+      var far = dy > 70;
+      startY = null; dy = 0;
+      if (far) { reset(false); close(); } else reset(true);
+    };
+    panel.addEventListener('touchend', end);
+    panel.addEventListener('touchcancel', function () { if (startY !== null) { startY = null; dy = 0; reset(true); } });
+  };
+})();

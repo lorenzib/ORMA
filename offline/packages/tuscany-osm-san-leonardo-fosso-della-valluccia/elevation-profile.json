@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-leonardo-fosso-della-valluccia",
+  "distanceKm": 12.9,
+  "ascentM": 469,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 301
+    },
+    {
+      "km": 1,
+      "elev": 397
+    },
+    {
+      "km": 2,
+      "elev": 502
+    },
+    {
+      "km": 3,
+      "elev": 475
+    },
+    {
+      "km": 3.9,
+      "elev": 397
+    },
+    {
+      "km": 4.9,
+      "elev": 347
+    },
+    {
+      "km": 5.9,
+      "elev": 370
+    },
+    {
+      "km": 6.7,
+      "elev": 388
+    },
+    {
+      "km": 7.7,
+      "elev": 354
+    },
+    {
+      "km": 8.7,
+      "elev": 392
+    },
+    {
+      "km": 9.6,
+      "elev": 428
+    },
+    {
+      "km": 10.5,
+      "elev": 527
+    },
+    {
+      "km": 10.6,
+      "elev": 521
+    },
+    {
+      "km": 11.6,
+      "elev": 442
+    },
+    {
+      "km": 12.6,
+      "elev": 318
+    },
+    {
+      "km": 12.9,
+      "elev": 301
+    }
+  ]
+}

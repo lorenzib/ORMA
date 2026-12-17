@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-araches-la-frasse-boucle-des-alpages",
+  "distanceKm": 6.4,
+  "ascentM": 157,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 959
+    },
+    {
+      "km": 0.5,
+      "elev": 987
+    },
+    {
+      "km": 1,
+      "elev": 1034
+    },
+    {
+      "km": 1.5,
+      "elev": 1053
+    },
+    {
+      "km": 2,
+      "elev": 1066
+    },
+    {
+      "km": 2.5,
+      "elev": 1062
+    },
+    {
+      "km": 2.9,
+      "elev": 1083
+    },
+    {
+      "km": 3.3,
+      "elev": 1104
+    },
+    {
+      "km": 3.4,
+      "elev": 1104
+    },
+    {
+      "km": 3.8,
+      "elev": 1096
+    },
+    {
+      "km": 4.3,
+      "elev": 1092
+    },
+    {
+      "km": 4.8,
+      "elev": 1076
+    },
+    {
+      "km": 5.3,
+      "elev": 1035
+    },
+    {
+      "km": 5.7,
+      "elev": 976
+    },
+    {
+      "km": 6.2,
+      "elev": 964
+    },
+    {
+      "km": 6.4,
+      "elev": 959
+    }
+  ]
+}

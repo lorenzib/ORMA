@@ -222,6 +222,7 @@
     ['Tignes', 45.4685, 6.9060, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Courchevel', 45.4154, 6.6340, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['La Plagne', 45.5073, 6.6765, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
+    ['Saint-Marcel', 45.5125, 6.5674, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Méribel', 45.3966, 6.5654, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Pralognan-la-Vanoise', 45.3810, 6.7220, 'Tarentaise – Vanoise', 'savoy', 'savoie'],
     ['Modane / Maurienne', 45.2016, 6.6580, 'Maurienne', 'savoy', 'savoie'],
@@ -619,6 +620,38 @@
     ['Equi Terme (Fivizzano)', 44.1665, 10.1561, 'Lunigiana', 'apennines', 'massa-carrara'],
     ['Fivizzano', 44.2380, 10.1250, 'Lunigiana', 'apennines', 'massa-carrara'],
     ['Fosdinovo', 44.1336, 10.0180, 'Lunigiana', 'apennines', 'massa-carrara'],
+    // Tuscan Apennines and foothills outside the national parks (coast + pre-Alps lane, 16 Dec 2026): Pistoia
+    // mountains, Val di Lima, Calvana and Val di Bisenzio, Monte Morello, Mugello, Alto Mugello, Pratomagno.
+    ['Cutigliano', 44.1001, 10.7557, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['San Marcello Pistoiese', 44.0556, 10.7911, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['Taviano (Sambuca Pistoiese)', 44.1038, 10.9997, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['Pistoia', 43.9336, 10.9174, 'Montagna Pistoiese', 'apennines', 'pistoia'],
+    ['Pescia', 43.9017, 10.6898, 'Valdinievole – Svizzera Pesciatina', 'apennines', 'pistoia'],
+    ['Bagni di Lucca', 44.0100, 10.5906, 'Val di Lima – Media Valle del Serchio', 'apennines', 'lucca'],
+    ['Barga', 44.0739, 10.4843, 'Val di Lima – Media Valle del Serchio', 'apennines', 'lucca'],
+    ['Coreglia Antelminelli', 44.0637, 10.5255, 'Val di Lima – Media Valle del Serchio', 'apennines', 'lucca'],
+    ['Prato', 43.8806, 11.0969, 'Calvana – Val di Bisenzio', 'apennines', 'prato'],
+    ['Montemurlo', 43.9269, 11.0367, 'Calvana – Val di Bisenzio', 'apennines', 'prato'],
+    ['Vaiano', 43.9690, 11.1241, 'Calvana – Val di Bisenzio', 'apennines', 'prato'],
+    ['Cantagallo', 44.0222, 11.0798, 'Calvana – Val di Bisenzio', 'apennines', 'prato'],
+    ['Vernio', 44.0441, 11.1499, 'Calvana – Val di Bisenzio', 'apennines', 'prato'],
+    ['Calenzano', 43.8652, 11.1674, 'Monte Morello – Florentine hills', 'apennines', 'firenze'],
+    ['Sesto Fiorentino', 43.8317, 11.1992, 'Monte Morello – Florentine hills', 'apennines', 'firenze'],
+    ['Vaglia', 43.9071, 11.2818, 'Monte Morello – Florentine hills', 'apennines', 'firenze'],
+    ['Fiesole', 43.8067, 11.2931, 'Monte Morello – Florentine hills', 'apennines', 'firenze'],
+    ['Borgo San Lorenzo', 43.9542, 11.3865, 'Mugello', 'apennines', 'firenze'],
+    ['Vicchio', 43.9333, 11.4654, 'Mugello', 'apennines', 'firenze'],
+    ['Scarperia', 43.9961, 11.3551, 'Mugello', 'apennines', 'firenze'],
+    ['Dicomano', 43.8913, 11.5237, 'Mugello', 'apennines', 'firenze'],
+    ['San Godenzo', 43.9261, 11.6180, 'Mugello', 'apennines', 'firenze'],
+    ['Firenzuola', 44.1191, 11.3792, 'Alto Mugello', 'apennines', 'firenze'],
+    ['Marradi', 44.0757, 11.6129, 'Alto Mugello', 'apennines', 'firenze'],
+    ['Palazzuolo sul Senio', 44.1125, 11.5477, 'Alto Mugello', 'apennines', 'firenze'],
+    ['Rufina', 43.8267, 11.4901, 'Pratomagno – Vallombrosa', 'apennines', 'firenze'],
+    ['Reggello', 43.6831, 11.5369, 'Pratomagno – Vallombrosa', 'apennines', 'firenze'],
+    ['Loro Ciuffenna', 43.5923, 11.6330, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
+    ['Castelfranco di Sopra', 43.6213, 11.5544, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
+    ['Talla', 43.6015, 11.7880, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune
@@ -845,6 +878,7 @@
     ['Vinadio', 44.3070, 7.1760, 'Valle Stura', 'piedmont', 'cuneo'],
     ['Terme di Valdieri', 44.2080, 7.2700, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Valdieri', 44.2780, 7.3910, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
+    ['Sant\'Anna di Valdieri', 44.2442, 7.3219, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     ['Entracque', 44.2400, 7.3980, 'Valle Gesso – Marittime', 'piedmont', 'cuneo'],
     // Valle Vermenagna (Limone, Vernante, Roccavione) and Valle Pesio, east of
     // the Gesso; Garessio in the Val Tanaro (Monte Galero).
@@ -854,6 +888,7 @@
     ['Chiusa di Pesio', 44.3230, 7.6730, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Certosa di Pesio', 44.2730, 7.6750, 'Valle Pesio', 'piedmont', 'cuneo'],
     ['Garessio', 44.2040, 8.0150, 'Val Tanaro', 'piedmont', 'cuneo'],
+    ['Caprauna', 44.1189, 7.9503, 'Val Tanaro', 'piedmont', 'cuneo'],
     ['Santo Stefano Roero', 44.7901, 7.9388, 'Roero', 'piedmont', 'cuneo'],
     // Veneto outside the Belluno Dolomites: the Vicenza prealps (Pasubio,
     // Piccole Dolomiti, Val Leogra, Val Posina, Novegno). Belluno stays in the
@@ -918,9 +953,21 @@
     ['Colle di Velva', 44.2840, 9.5578, 'Val Petronio – Val di Vara', 'liguria', 'genova'],
     ['Casa del Romano (Antola)', 44.5911, 9.2038, 'Antola – Val Trebbia', 'liguria', 'genova'],
     ['Varigotti (Finale Ligure)', 44.1822, 8.4000, 'Finalese', 'liguria', 'savona'],
+    // Photo-held walks batch holds-liguria-1 (16 Dec 2026): the walks' published
+    // starts (OSM, on each walk's line).
+    ['Giogo di Toirano', 44.1690, 8.1600, 'Alta Via – Monte Carmo', 'liguria', 'savona'],
+    ['Colla di Prà (Genova)', 44.4563, 8.7785, 'Genova hills – Ponente', 'liguria', 'genova'],
+    ['Albisola Superiore', 44.3390, 8.5100, 'Savona hills', 'liguria', 'savona'],
+    ['Creto (Genova)', 44.4720, 9.0086, 'Genova hills – Val Bisagno', 'liguria', 'genova'],
+    ['Passo della Cappelletta (Varese Ligure)', 44.4001, 9.6630, 'Val Petronio – Val di Vara', 'liguria', 'la-spezia'],
+    ['Passo del Termine (Vernazza)', 44.1536, 9.6719, 'Cinque Terre', 'liguria', 'la-spezia'],
+    ['San Romolo (Sanremo)', 43.8577, 7.7270, 'Sanremo hinterland', 'liguria', 'imperia'],
     // The Monferrato Astigiano: the village of Rocchetta Tanaro, beside its
     // natural park (Nominatim, 2 Dec 2026).
     ['Rocchetta Tanaro', 44.8587, 8.3457, 'Monferrato Astigiano', 'piedmont', 'asti'],
+    // The hills of the Monferrato Astigiano north of Asti: Albugnano, above the
+    // Dal Po al Monferrato trail (Nominatim, 16 Dec 2026).
+    ['Albugnano', 45.0780, 7.9712, 'Monferrato Astigiano', 'piedmont', 'asti'],
     // The Piedmont side of the Ligurian Apennines: Volpara at the head of Val
     // Borbera, below Monte Giarolo (Albera Ligure, province of Alessandria).
     ['Volpara (Albera Ligure)', 44.7140, 9.1226, 'Val Borbera – Monte Giarolo', 'piedmont', 'alessandria'],
@@ -951,6 +998,9 @@
     ['La Bérarde', 44.9327, 6.2921, 'Oisans', 'frenchalps', 'isere'],
     ['Vaujany', 45.1576, 6.0784, 'Oisans', 'frenchalps', 'isere'],
     ['La Chapelle-en-Vercors', 44.9682, 5.4161, 'Vercors', 'frenchalps', 'drome'],
+    // holds-mixed-1 (Nominatim, 16 Dec 2026): Crest, below the Vercors on the Drôme, 40 km from La Chapelle.
+    ['Crest', 44.7283, 5.0237, 'Vallée de la Drôme', 'frenchalps', 'drome'],
+    ['Saint-Julien-en-Vercors', 45.0502, 5.4494, 'Vercors', 'frenchalps', 'drome'],
     ['La Grave', 45.0455, 6.3067, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Le Monêtier-les-Bains', 44.9761, 6.5099, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Briançon', 44.8984, 6.6436, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
@@ -970,6 +1020,8 @@
     ['Le Sauze-du-Lac', 44.4783, 6.3147, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crots', 44.5329, 6.4710, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     ['Crévoux', 44.5302, 6.6289, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
+    // holds-mixed-1 (Nominatim, 16 Dec 2026): Réallon for the Pissarotte walk (it fell through to Orcières, over the ridge).
+    ['Réallon', 44.6162, 6.3564, 'Embrunais – Serre-Ponçon', 'frenchalps', 'hautes-alpes'],
     // Communes of the second Hautes-Alpes batch (Nominatim, 28 Nov 2026); Vallouise-Pelvoux is the village, not the commune centroid.
     ['Rambaud', 44.5455, 6.1330, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
     ['La Bâtie-Vieille', 44.5541, 6.1621, 'Champsaur – Valgaudemar', 'frenchalps', 'hautes-alpes'],
@@ -988,6 +1040,7 @@
     ['Pra-Loup / Uvernet-Fours', 44.3607, 6.6250, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Larche', 44.4512, 6.8463, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Allos', 44.2409, 6.6289, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
+    ['Colmars-les-Alpes', 44.1814, 6.6270, 'Ubaye – Haut-Verdon', 'frenchalps', 'alpes-de-haute-provence'],
     ['Saint-Étienne-de-Tinée', 44.2564, 6.9249, 'Tinée', 'frenchalps', 'alpes-maritimes'],
     ['Isola', 44.1861, 7.0520, 'Tinée', 'frenchalps', 'alpes-maritimes'],
     ['Saint-Sauveur-sur-Tinée', 44.0833, 7.1047, 'Tinée', 'frenchalps', 'alpes-maritimes'],

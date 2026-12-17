@@ -57,8 +57,10 @@ describe('phone layouts', () => {
     const phone = css.slice(css.indexOf("Phone website: the app's Explore"), css.indexOf('/* Where, the season'));
     expect(phone).toMatch(/^@media \(max-width:700px\)\{$/m);
     for(const rule of [
-      'html:not(.orma-app) body.mhome-active.has-site-tabbar .li-map{bottom:var(--app-tab);}',
-      'html:not(.orma-app) body.mhome-active.has-site-tabbar .li-list{bottom:var(--app-tab);padding-bottom:0;}',
+      // No tab bar on the website (17 Dec 2026): the screen runs to the bottom.
+      'html:not(.orma-app) body.mhome-active{--app-tab:0px;}',
+      'html:not(.orma-app) body.mhome-active .li-map{bottom:var(--app-tab);}',
+      'html:not(.orma-app) body.mhome-active .li-list{bottom:var(--app-tab);padding-bottom:0;}',
       'html:not(.orma-app) body.mhome-active #liNewWrap,',
       'html:not(.orma-app) body.mhome-active .li-row .li-why-toggle,',
       'html:not(.orma-app) #trailMap .app-map-tools{position:absolute;top:10px;left:10px;',

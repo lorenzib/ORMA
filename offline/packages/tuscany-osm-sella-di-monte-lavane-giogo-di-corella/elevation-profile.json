@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-sella-di-monte-lavane-giogo-di-corella",
+  "distanceKm": 7.2,
+  "ascentM": 441,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1201
+    },
+    {
+      "km": 0.6,
+      "elev": 1108
+    },
+    {
+      "km": 1.1,
+      "elev": 1024
+    },
+    {
+      "km": 1.7,
+      "elev": 969
+    },
+    {
+      "km": 2.1,
+      "elev": 941
+    },
+    {
+      "km": 2.2,
+      "elev": 948
+    },
+    {
+      "km": 2.7,
+      "elev": 995
+    },
+    {
+      "km": 3.3,
+      "elev": 1070
+    },
+    {
+      "km": 3.8,
+      "elev": 1106
+    },
+    {
+      "km": 4.3,
+      "elev": 1011
+    },
+    {
+      "km": 4.9,
+      "elev": 967
+    },
+    {
+      "km": 5.4,
+      "elev": 954
+    },
+    {
+      "km": 6,
+      "elev": 997
+    },
+    {
+      "km": 6.5,
+      "elev": 1098
+    },
+    {
+      "km": 7.1,
+      "elev": 1159
+    },
+    {
+      "km": 7.2,
+      "elev": 1201
+    }
+  ]
+}

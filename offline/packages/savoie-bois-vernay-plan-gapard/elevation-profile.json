@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-bois-vernay-plan-gapard",
+  "distanceKm": 2.7,
+  "ascentM": 102,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1465
+    },
+    {
+      "km": 0.2,
+      "elev": 1492
+    },
+    {
+      "km": 0.4,
+      "elev": 1503
+    },
+    {
+      "km": 0.6,
+      "elev": 1494
+    },
+    {
+      "km": 0.8,
+      "elev": 1500
+    },
+    {
+      "km": 1.1,
+      "elev": 1509
+    },
+    {
+      "km": 1.3,
+      "elev": 1521
+    },
+    {
+      "km": 1.4,
+      "elev": 1522
+    },
+    {
+      "km": 1.6,
+      "elev": 1509
+    },
+    {
+      "km": 1.8,
+      "elev": 1502
+    },
+    {
+      "km": 2,
+      "elev": 1486
+    },
+    {
+      "km": 2.2,
+      "elev": 1495
+    },
+    {
+      "km": 2.5,
+      "elev": 1493
+    },
+    {
+      "km": 2.7,
+      "elev": 1478
+    }
+  ]
+}

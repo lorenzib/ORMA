@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-charaville-a-la-decouverte-de-mercury",
+  "distanceKm": 8,
+  "ascentM": 468,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 420
+    },
+    {
+      "km": 0.7,
+      "elev": 462
+    },
+    {
+      "km": 1.2,
+      "elev": 540
+    },
+    {
+      "km": 1.9,
+      "elev": 652
+    },
+    {
+      "km": 2.4,
+      "elev": 708
+    },
+    {
+      "km": 3,
+      "elev": 801
+    },
+    {
+      "km": 3.4,
+      "elev": 828
+    },
+    {
+      "km": 3.7,
+      "elev": 819
+    },
+    {
+      "km": 4.3,
+      "elev": 695
+    },
+    {
+      "km": 4.9,
+      "elev": 580
+    },
+    {
+      "km": 5.4,
+      "elev": 514
+    },
+    {
+      "km": 6,
+      "elev": 547
+    },
+    {
+      "km": 6.7,
+      "elev": 530
+    },
+    {
+      "km": 7.2,
+      "elev": 467
+    },
+    {
+      "km": 7.8,
+      "elev": 423
+    },
+    {
+      "km": 8,
+      "elev": 419
+    }
+  ]
+}

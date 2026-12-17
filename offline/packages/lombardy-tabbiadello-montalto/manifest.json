@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tabbiadello-montalto",
   "name": "Montalto from Tabbiadello",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:45.110Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:14:53.042Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1044762,
@@ -217,7 +217,7 @@
       "label": "Montalto from Tabbiadello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 96027,
-      "sha256": "82d474157a01c54b1c09323bd791f914f0168df027956621fcdba3e659acc90d"
+      "sha256": "e4429d85386dd90279e8494b030b87da29329b53ccd8a1c1e8a3977626751019"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Montalto from Tabbiadello safety information",
       "url": "safety.json",
       "bytes": 1664,
-      "sha256": "6244b57c76fbee9292ba4df8450c8c34b8fc25c18717d8dcd67352b9d23e91e5"
+      "sha256": "1d02e5de39c7d5761afefc41f510cef185420cee9260c06fa42f42f4969fb80d"
     }
   ]
 }

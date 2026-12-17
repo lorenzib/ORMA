@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hauteprovence-328424",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.41,
+    "ascentM": 131,
+    "highestPointM": 1337,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 44.403427,
+    "lng": 6.701777,
+    "label": "The start of the DFCI fire track at Plan la Croix, between Faucon-de-Barcelonnette and Jausiers, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The last 300 m run on a path right beside the busy D900: keep your dog on a short lead there.",
+    "Quiet lanes by Les Sanières and L’Argile: keep your dog close where cars can pass.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentier de Guillem Maurin from Faucon-de-Barcelonnette": "Il Sentier de Guillem Maurin da Faucon-de-Barcelonnette",
+    "The start of the DFCI fire track at Plan la Croix, between Faucon-de-Barcelonnette and Jausiers, the published start": "L’inizio della pista antincendio (DFCI) a Plan la Croix, tra Faucon-de-Barcelonnette e Jausiers, la partenza ufficiale",
+    "The last 300 m run on a path right beside the busy D900: keep your dog on a short lead there.": "Gli ultimi 300 m sono su un sentiero proprio accanto alla trafficata D900: lì tieni il cane al guinzaglio corto.",
+    "Quiet lanes by Les Sanières and L’Argile: keep your dog close where cars can pass.": "Stradine tranquille verso Les Sanières e L’Argile: tieni il cane vicino dove possono passare auto.",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.": "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou): tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti."
+  }
+}

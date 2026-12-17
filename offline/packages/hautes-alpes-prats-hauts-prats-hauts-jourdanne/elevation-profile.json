@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-prats-hauts-prats-hauts-jourdanne",
+  "distanceKm": 5.7,
+  "ascentM": 168,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1786
+    },
+    {
+      "km": 0.2,
+      "elev": 1780
+    },
+    {
+      "km": 0.4,
+      "elev": 1796
+    },
+    {
+      "km": 0.9,
+      "elev": 1808
+    },
+    {
+      "km": 1.3,
+      "elev": 1829
+    },
+    {
+      "km": 1.8,
+      "elev": 1846
+    },
+    {
+      "km": 2,
+      "elev": 1859
+    },
+    {
+      "km": 2.2,
+      "elev": 1845
+    },
+    {
+      "km": 2.6,
+      "elev": 1816
+    },
+    {
+      "km": 3,
+      "elev": 1811
+    },
+    {
+      "km": 3.4,
+      "elev": 1824
+    },
+    {
+      "km": 3.8,
+      "elev": 1844
+    },
+    {
+      "km": 4.2,
+      "elev": 1821
+    },
+    {
+      "km": 4.7,
+      "elev": 1825
+    },
+    {
+      "km": 5.1,
+      "elev": 1808
+    },
+    {
+      "km": 5.5,
+      "elev": 1788
+    },
+    {
+      "km": 5.7,
+      "elev": 1786
+    }
+  ]
+}

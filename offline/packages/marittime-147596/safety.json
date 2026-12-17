@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-147596",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.45,
+    "ascentM": 667,
+    "highestPointM": 1727,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.265852,
+    "lng": 7.346591,
+    "label": "The Piazza San Bernardo in Desertetto, Valdieri, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path through the wood is steep in places and the last slope below the col is steep: take it slowly with older dogs.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.",
+    "The board advises walking it in the cool of the morning in high summer: the upper valley and the col are open.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle dell’Arpione from Desertetto": "Il Colle dell’Arpione da Desertetto",
+    "The Piazza San Bernardo in Desertetto, Valdieri, the published start": "La piazza San Bernardo a Desertetto, Valdieri, la partenza ufficiale",
+    "The path through the wood is steep in places and the last slope below the col is steep: take it slowly with older dogs.": "Il sentiero nel bosco è a tratti ripido e l’ultimo pendio sotto il colle è ripido: affrontalo con calma con cani anziani.",
+    "Cows graze the pastures in summer: keep your dog on a short lead near the herds, walk round them calmly and close any gates.": "D’estate sui pascoli ci sono mucche: tieni il cane al guinzaglio corto vicino alle mandrie, aggirale con calma e richiudi i cancelli.",
+    "The board advises walking it in the cool of the morning in high summer: the upper valley and the col are open.": "La scheda consiglia di percorrerlo nelle ore fresche del mattino in piena estate: il vallone alto e il colle sono aperti."
+  }
+}

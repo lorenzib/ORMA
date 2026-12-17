@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-avenieres-les-sierres",
+  "distanceKm": 4.9,
+  "ascentM": 351,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1534
+    },
+    {
+      "km": 0.2,
+      "elev": 1536
+    },
+    {
+      "km": 0.4,
+      "elev": 1510
+    },
+    {
+      "km": 0.8,
+      "elev": 1451
+    },
+    {
+      "km": 1.1,
+      "elev": 1379
+    },
+    {
+      "km": 1.5,
+      "elev": 1331
+    },
+    {
+      "km": 1.9,
+      "elev": 1279
+    },
+    {
+      "km": 2.3,
+      "elev": 1217
+    },
+    {
+      "km": 2.5,
+      "elev": 1183
+    },
+    {
+      "km": 2.6,
+      "elev": 1200
+    },
+    {
+      "km": 2.9,
+      "elev": 1277
+    },
+    {
+      "km": 3.3,
+      "elev": 1319
+    },
+    {
+      "km": 3.7,
+      "elev": 1362
+    },
+    {
+      "km": 4.1,
+      "elev": 1445
+    },
+    {
+      "km": 4.5,
+      "elev": 1496
+    },
+    {
+      "km": 4.8,
+      "elev": 1536
+    },
+    {
+      "km": 4.9,
+      "elev": 1534
+    }
+  ]
+}

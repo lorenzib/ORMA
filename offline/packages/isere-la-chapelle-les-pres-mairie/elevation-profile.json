@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-chapelle-les-pres-mairie",
+  "distanceKm": 2.5,
+  "ascentM": 51,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 887
+    },
+    {
+      "km": 0.2,
+      "elev": 916
+    },
+    {
+      "km": 0.4,
+      "elev": 920
+    },
+    {
+      "km": 0.6,
+      "elev": 924
+    },
+    {
+      "km": 0.8,
+      "elev": 930
+    },
+    {
+      "km": 1,
+      "elev": 929
+    },
+    {
+      "km": 1.2,
+      "elev": 935
+    },
+    {
+      "km": 1.4,
+      "elev": 929
+    },
+    {
+      "km": 1.5,
+      "elev": 929
+    },
+    {
+      "km": 1.7,
+      "elev": 930
+    },
+    {
+      "km": 1.9,
+      "elev": 923
+    },
+    {
+      "km": 2.1,
+      "elev": 920
+    },
+    {
+      "km": 2.3,
+      "elev": 916
+    },
+    {
+      "km": 2.5,
+      "elev": 891
+    }
+  ]
+}

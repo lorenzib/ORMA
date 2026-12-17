@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "aosta-valtournenche-lago-di-loz",
   "name": "Lago di Loz from Valtournenche",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:39.388Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:36:49.292Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 565307,
+  "packageBytes": 568185,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87536,
@@ -28,8 +28,8 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3050,
-    "edgeCount": 3065,
+    "nodeCount": 3053,
+    "edgeCount": 3067,
     "trailNodeCount": 281,
     "maxRejoinRouteM": 1500
   },
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Lago di Loz from Valtournenche OSM offline map",
       "url": "map.svg",
-      "bytes": 262608,
-      "sha256": "e6162ebfaf9dde6ebc0773f083a3d0f31b786df0586fe061b3f92d57e6bcd4c5"
+      "bytes": 265085,
+      "sha256": "89b4d9244bbfd0ff708e8d19694ae13d13a975aa9825f97472f7355a8f210fa8"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Lago di Loz from Valtournenche routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 147090,
-      "sha256": "977feeb10ae5ea7245d83982337e32e3c7d04197ed5d457818f1a2d46b34167a"
+      "bytes": 147491,
+      "sha256": "4edd4eb23db850be86690f1d80dde2ae9c83149c51c75b5e740ca19040b8c22f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Lago di Loz from Valtournenche safety information",
       "url": "safety.json",
       "bytes": 2336,
-      "sha256": "9fc1459cdb14ee2eb8c9c297d04814f11b72a13f8728105ba77198ed3c0e40da"
+      "sha256": "f834d253086235f2ccde35669555284e14fab6412f712a420d7b9b3bc6bbeafe"
     }
   ]
 }

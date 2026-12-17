@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-a-l-ombre-des-bois-seillons",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 100,
+    "highestPointM": 404,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.50371,
+    "lng": 5.887121,
+    "label": "The car park next to the recycling centre on the Chemin des Carmes (Seillons-Source-d’Argens), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "Summer days are hot here: walk early in the morning and carry plenty of water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Suei Rouvelong and Stèle de la Résistance woodland loop from Seillons-Source-d’Argens": "Anello nel bosco del Suei Rouvelong e della Stèle de la Résistance da Seillons-Source-d’Argens",
+    "The car park next to the recycling centre on the Chemin des Carmes (Seillons-Source-d’Argens), the published start": "Il parcheggio accanto alla discarica sul Chemin des Carmes (Seillons-Source-d’Argens), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "Summer days are hot here: walk early in the morning and carry plenty of water for your dog.": "D’estate qui fa caldo: cammina la mattina presto e porta molta acqua per il cane."
+  }
+}

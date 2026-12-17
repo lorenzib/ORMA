@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-couvat-mas-vannier",
+  "distanceKm": 8,
+  "ascentM": 355,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 584
+    },
+    {
+      "km": 0.7,
+      "elev": 524
+    },
+    {
+      "km": 1.2,
+      "elev": 499
+    },
+    {
+      "km": 1.8,
+      "elev": 454
+    },
+    {
+      "km": 2.4,
+      "elev": 477
+    },
+    {
+      "km": 2.9,
+      "elev": 565
+    },
+    {
+      "km": 3.5,
+      "elev": 635
+    },
+    {
+      "km": 4,
+      "elev": 665
+    },
+    {
+      "km": 4.1,
+      "elev": 659
+    },
+    {
+      "km": 4.8,
+      "elev": 617
+    },
+    {
+      "km": 5.4,
+      "elev": 506
+    },
+    {
+      "km": 6,
+      "elev": 461
+    },
+    {
+      "km": 6.3,
+      "elev": 444
+    },
+    {
+      "km": 6.6,
+      "elev": 513
+    },
+    {
+      "km": 7.2,
+      "elev": 514
+    },
+    {
+      "km": 7.8,
+      "elev": 574
+    },
+    {
+      "km": 8,
+      "elev": 584
+    }
+  ]
+}

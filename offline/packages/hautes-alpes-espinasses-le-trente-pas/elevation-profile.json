@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-espinasses-le-trente-pas",
+  "distanceKm": 15.2,
+  "ascentM": 727,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 670
+    },
+    {
+      "km": 1.2,
+      "elev": 788
+    },
+    {
+      "km": 2.3,
+      "elev": 889
+    },
+    {
+      "km": 3.5,
+      "elev": 944
+    },
+    {
+      "km": 4.6,
+      "elev": 1050
+    },
+    {
+      "km": 5.8,
+      "elev": 1173
+    },
+    {
+      "km": 6.9,
+      "elev": 1269
+    },
+    {
+      "km": 7.1,
+      "elev": 1275
+    },
+    {
+      "km": 7.9,
+      "elev": 1211
+    },
+    {
+      "km": 9.1,
+      "elev": 1207
+    },
+    {
+      "km": 10.2,
+      "elev": 1175
+    },
+    {
+      "km": 11.4,
+      "elev": 1070
+    },
+    {
+      "km": 12.5,
+      "elev": 931
+    },
+    {
+      "km": 13.7,
+      "elev": 770
+    },
+    {
+      "km": 14.9,
+      "elev": 693
+    },
+    {
+      "km": 15.2,
+      "elev": 670
+    }
+  ]
+}
