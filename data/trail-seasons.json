@@ -41391,6 +41391,22 @@
         "highPoint": 1958
       }
     },
+    "telve-sat-e374-malga-d-ezze": {
+      "highPoint": 2098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2098
+      }
+    },
     "tenna-anello-del-colle": {
       "highPoint": 596,
       "snow": {

@@ -46468,6 +46468,21 @@
       }
     },
     {
+      "id": "telve-sat-e374-malga-d-ezze",
+      "approvedReviewId": "orma-route-map-telve-sat-e374-malga-d-ezze",
+      "approvedAt": "2026-12-15T09:54:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/telve-sat-e374-malga-d-ezze-route-map.jpg",
+        "heroImage": "images/trails/telve-sat-e374-malga-d-ezze-route-map.jpg",
+        "imageAlt": "Route map of Malga d'Ezze from Malga Valtrighetta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tenna-anello-del-colle",
       "approvedReviewId": "commons-tenna-anello-del-colle-on-route",
       "approvedAt": "2026-11-30T14:00:00.000Z",

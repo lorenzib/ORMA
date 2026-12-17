@@ -2982,6 +2982,7 @@
     'tegernsee-baumgartenschneid': "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein",
     'tegernsee-riederstein': "Riederstein chapel and the Galaun from Tegernsee",
     'telve-sat-e310a-malga-cadinello-alta': "Malga Cadinello Alta from Malga Valsolero di Sopra",
+    'telve-sat-e374-malga-d-ezze': "Malga d'Ezze from Malga Valtrighetta",
     'tenna-anello-del-colle': "The Colle di Tenna loop",
     'tenno-lago-di-tenno-canale': "Lago di Tenno to Canale",
     'tenno-sat-o412-malga-di-tenno': "Malga di Tenno from Sella Monte Calino",

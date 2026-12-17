@@ -981,8 +981,9 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    expect(catalogue).toHaveLength(3377);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3375);
+    // Then 3378 and 3376 with 1 walk on SAT register paths (OSM east lane)
+    expect(catalogue).toHaveLength(3378);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3376);
   });
 
   test('requires the artwork the public trail page needs',()=>{
