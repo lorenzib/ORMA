@@ -1,0 +1,4361 @@
+[
+ {
+  "rel": 18822937,
+  "ref": null,
+  "osmName": "Clôt Napoléon et Clôt Mélèze - Belvédère du Colombier",
+  "from_": "Clôt Napoléon et Clôt Mélèze",
+  "to": "Belvédère du Colombier",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "L’Ambourcette",
+   "parking": false
+  },
+  "dest": {
+   "name": "Belvédère du Colombier",
+   "kind": "tourism=viewpoint",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 10,
+  "t2m": 1215,
+  "t3m": 0,
+  "communes": [
+   "Crots"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.69,
+  "km1": 1.34,
+  "up": 213,
+  "up1": 185,
+  "timeMin": 88,
+  "emin": 1262,
+  "emax": 1447,
+  "e0": 1262,
+  "e1": 1418,
+  "id": "hautes-alpes-lambourcette-belvedere-du-colombier",
+  "slug": "belvedere-du-colombier-from-lambourcette",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "L’Ambourcette – Belvédère du Colombier (Crots)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Crots": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19112524,
+  "ref": null,
+  "osmName": "L'Esquillière - Lousselar",
+  "from_": "L'Esquillière",
+  "to": "Lousselar",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Montbardon",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lousselar",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "captage",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 342
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 77,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 28,
+  "t2m": 4355,
+  "t3m": 0,
+  "communes": [
+   "Château-Ville-Vieille"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 9.05,
+  "km1": 4.53,
+  "up": 658,
+  "up1": 636,
+  "timeMin": 278,
+  "emin": 1515,
+  "emax": 2130,
+  "e0": 1515,
+  "e1": 2127,
+  "id": "hautes-alpes-montbardon-lousselar",
+  "slug": "lousselar-from-montbardon",
+  "valley": "Queyras – Guillestrois",
+  "area": "Montbardon – Lousselar (Château-Ville-Vieille)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Château-Ville-Vieille": {
+    "verdict": "lead",
+    "en": "Commune de Château-Ville-Vieille, arrêté municipal n° 2023-38 of 4 August 2023, art. 1: dogs on a lead on the commune's alpine pastures whenever near a sheep or cattle herd; free running tolerated inside hamlets (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "it": "Comune di Château-Ville-Vieille, arrêté municipal n° 2023-38 del 4 agosto 2023, art. 1: cani al guinzaglio sugli alpeggi del comune ogni volta che si è vicino a un gregge di pecore o a una mandria; libertà tollerata dentro le frazioni (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/2023-38-Reglementation-de-la-circulation-des-animaux-domestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18822921,
+  "ref": null,
+  "osmName": "Fontaine de l'Ours - Plat d'Amiens et Lot des Ayourriers",
+  "from_": "Fontaine de l'Ours",
+  "to": "Plat d'Amiens et Lot des Ayourriers",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fontaine de l'Ours",
+   "parking": false
+  },
+  "dest": {
+   "name": "Plat d'Amiens et Lot des Ayourriers",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Abri de l'Ours",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 21
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 1140,
+  "t3m": 0,
+  "communes": [
+   "Crots"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 8.12,
+  "km1": 4.06,
+  "up": 509,
+  "up1": 498,
+  "timeMin": 224,
+  "emin": 1578,
+  "emax": 2078,
+  "e0": 1578,
+  "e1": 2064,
+  "id": "hautes-alpes-fontaine-de-l-ours-plat-d-amiens-et-lot-des-ayourriers",
+  "slug": "plat-d-amiens-et-lot-des-ayourriers-from-fontaine-de-l-ours",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Fontaine de l'Ours – Plat d'Amiens et Lot des Ayourriers (Crots)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Crots": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 22771736,
+  "ref": null,
+  "osmName": "Le Peyssier - Serre la Gerle",
+  "from_": "Serre la Gerle",
+  "to": "Le Peyssier",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Baux",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Peyssier",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Roche-des-Arnauds"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.55,
+  "km1": 1.27,
+  "up": 66,
+  "up1": 0,
+  "timeMin": 49,
+  "emin": 1092,
+  "emax": 1159,
+  "e0": 1158,
+  "e1": 1092,
+  "id": "hautes-alpes-les-baux-le-peyssier",
+  "slug": "le-peyssier-from-les-baux",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Les Baux – Le Peyssier (La Roche-des-Arnauds)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "La Roche-des-Arnauds": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 21162030,
+  "ref": null,
+  "osmName": "Dessus Ville-Vieille - Prise d'eau",
+  "from_": "Prise d'eau",
+  "to": "Dessus Ville-Vieille",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Serre des Chabrands",
+   "parking": false
+  },
+  "dest": {
+   "name": "Dessus Ville-Vieille",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Château-Ville-Vieille"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.09,
+  "km1": 2.54,
+  "up": 283,
+  "up1": 111,
+  "timeMin": 129,
+  "emin": 1561,
+  "emax": 1633,
+  "e0": 1633,
+  "e1": 1573,
+  "id": "hautes-alpes-le-serre-des-chabrands-dessus-ville-vieille",
+  "slug": "dessus-ville-vieille-from-le-serre-des-chabrands",
+  "valley": "Queyras – Guillestrois",
+  "area": "Le Serre des Chabrands – Dessus Ville-Vieille (Château-Ville-Vieille)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Château-Ville-Vieille": {
+    "verdict": "lead",
+    "en": "Commune de Château-Ville-Vieille, arrêté municipal n° 2023-38 of 4 August 2023, art. 1: dogs on a lead on the commune's alpine pastures whenever near a sheep or cattle herd; free running tolerated inside hamlets (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "it": "Comune di Château-Ville-Vieille, arrêté municipal n° 2023-38 del 4 agosto 2023, art. 1: cani al guinzaglio sugli alpeggi del comune ogni volta che si è vicino a un gregge di pecore o a una mandria; libertà tollerata dentro le frazioni (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/2023-38-Reglementation-de-la-circulation-des-animaux-domestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19428816,
+  "ref": null,
+  "osmName": "Torrent des Eyssirolles - Les Gérards",
+  "from_": "Les Gérards",
+  "to": "Torrent des Eyssirolles",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Gérards",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torrent des Eyssirolles",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Albrands",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 44
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 14,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 87,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Châteauroux-les-Alpes"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.82,
+  "km1": 3.41,
+  "up": 269,
+  "up1": 219,
+  "timeMin": 145,
+  "emin": 1169,
+  "emax": 1399,
+  "e0": 1178,
+  "e1": 1344,
+  "id": "hautes-alpes-les-gerards-torrent-des-eyssirolles",
+  "slug": "torrent-des-eyssirolles-from-les-gerards",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Les Gérards – Torrent des Eyssirolles (Châteauroux-les-Alpes)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Châteauroux-les-Alpes": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.chateauroux-les-alpes.com/guide-pratique/parc-national-ecrins"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14513582,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Freydières",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Pliou - Pré Raymond",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Lac de Freydières",
+    "it": null,
+    "kind": "natural=water",
+    "at": 2
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 88,
+  "lanePct": 24,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Revel"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.92,
+  "km1": 1.46,
+  "up": 216,
+  "up1": 216,
+  "timeMin": 91,
+  "emin": 1148,
+  "emax": 1369,
+  "e0": 1148,
+  "e1": 1369,
+  "id": "isere-freydieres-la-pliou-pre-raymond",
+  "slug": "la-pliou-pre-raymond-from-freydieres",
+  "valley": "Grenoble – Belledonne",
+  "area": "Freydières – La Pliou - Pré Raymond (Revel)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Revel": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.revel-belledonne.com/2314-regles-pour-bien-vivre-ensemble.htm"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13497896,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Taillée",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Combette",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Sainte-Marie-de-Cuines"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.61,
+  "km1": 1.8,
+  "up": 292,
+  "up1": 261,
+  "timeMin": 120,
+  "emin": 841,
+  "emax": 1092,
+  "e0": 841,
+  "e1": 1071,
+  "id": "savoie-la-taillee-la-combette",
+  "slug": "la-combette-from-la-taillee",
+  "valley": "Maurienne",
+  "area": "La Taillée – La Combette (Sainte-Marie-de-Cuines)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Sainte-Marie-de-Cuines": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.stemariedecuines.fr/fr/index.aspx"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18910163,
+  "ref": null,
+  "osmName": "Le Touret - Sous les Estronques",
+  "from_": "Sous les Estronques",
+  "to": "Le Touret",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Serre-Piston",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Touret",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Pied du Touret",
+    "it": null,
+    "kind": "place=locality",
+    "at": 7
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 22,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2645,
+  "t3m": 0,
+  "communes": [
+   "Ceillac"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.28,
+  "km1": 2.64,
+  "up": 543,
+  "up1": 543,
+  "timeMin": 213,
+  "emin": 1952,
+  "emax": 2504,
+  "e0": 1952,
+  "e1": 2504,
+  "id": "hautes-alpes-serre-piston-le-touret",
+  "slug": "le-touret-from-serre-piston",
+  "valley": "Queyras – Guillestrois",
+  "area": "Serre-Piston – Le Touret (Ceillac)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ceillac": {
+    "verdict": "lead",
+    "en": "Commune de Ceillac, arrêté du maire n° 2023-32 of 2 August 2023, art. 1: dogs on a lead on the whole territory of the commune, tolerated off-lead only inside hamlets or within 200 m of houses (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "it": "Comune di Ceillac, arrêté du maire n° 2023-32 del 2 agosto 2023, art. 1: cani al guinzaglio su tutto il territorio comunale, liberi tollerati solo dentro le frazioni o entro 200 m dalle case (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Ceillac_2023-32-Arrete-circulation-animaux-domestiques-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17613235,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Combe Rouge",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de l'Allimas",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 89,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Gresse-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.4,
+  "km1": 1.2,
+  "up": 90,
+  "up1": 79,
+  "timeMin": 51,
+  "emin": 1298,
+  "emax": 1367,
+  "e0": 1298,
+  "e1": 1367,
+  "id": "isere-combe-rouge-col-de-l-allimas",
+  "slug": "col-de-l-allimas-from-combe-rouge",
+  "valley": "Vercors",
+  "area": "Combe Rouge – Col de l'Allimas (Gresse-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Gresse-en-Vercors": {
+    "verdict": "village-only",
+    "en": "Commune de Gresse-en-Vercors, arrêté municipal of 25 July 1997, art. 1: no straying of dogs on the public road (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "it": "Comune di Gresse-en-Vercors, arrêté municipal del 25 luglio 1997, art. 1: vietato lasciare vagare i cani sulla via pubblica (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "url": "https://gresse-en-vercors.fr/wp-content/uploads/Mairie/Arretes/Reglementation_divagation_animaux1997.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18768872,
+  "ref": null,
+  "osmName": "Prévaliere - Serre du Villard",
+  "from_": "Serre du Villard",
+  "to": "Prévaliere",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Villard",
+   "parking": false
+  },
+  "dest": {
+   "name": "Prévaliere",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 21,
+  "mainm": 0,
+  "trackPct": 79,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Chorges"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.72,
+  "km1": 1.86,
+  "up": 40,
+  "up1": 26,
+  "timeMin": 62,
+  "emin": 833,
+  "emax": 851,
+  "e0": 833,
+  "e1": 848,
+  "id": "hautes-alpes-le-villard-prevaliere",
+  "slug": "prevaliere-from-le-villard",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Le Villard – Prévaliere (Chorges)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Chorges": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19253513,
+  "ref": null,
+  "osmName": "Passerelle de l'Écuelle - Col de Vars",
+  "from_": "Col de Vars",
+  "to": "Passerelle de l'Écuelle",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiquette",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passerelle de l'Écuelle",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vars"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.71,
+  "km1": 1.35,
+  "up": 116,
+  "up1": 116,
+  "timeMin": 59,
+  "emin": 2105,
+  "emax": 2221,
+  "e0": 2105,
+  "e1": 2217,
+  "id": "hautes-alpes-chiquette-passerelle-de-l-ecuelle",
+  "slug": "passerelle-de-l-ecuelle-from-chiquette",
+  "valley": "Embrunais – Serre-Ponçon",
+  "area": "Chiquette – Passerelle de l'Écuelle (Vars)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Vars": {
+    "verdict": "lead",
+    "en": "Commune de Vars, arrêté municipal “Réglementation des animaux” of 22 July 2011, art. 5–6: dogs on a lead on public ways and on the commune's public and private land (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "it": "Comune di Vars, arrêté municipal “Réglementation des animaux” del 22 luglio 2011, art. 5–6: cani al guinzaglio sulle vie pubbliche e sui terreni pubblici e privati del comune (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Vars_reglementation-des-animaux-vars.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13871090,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Pointières",
+   "parking": true
+  },
+  "dest": {
+   "name": "Les Cruets",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 39,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Queige"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.4,
+  "km1": 1.2,
+  "up": 151,
+  "up1": 120,
+  "timeMin": 66,
+  "emin": 944,
+  "emax": 1052,
+  "e0": 944,
+  "e1": 1033,
+  "id": "savoie-les-pointieres-les-cruets",
+  "slug": "les-cruets-from-les-pointieres",
+  "valley": "Beaufortain",
+  "area": "Les Pointières – Les Cruets (Queige)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Queige": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.queige.fr/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18795151,
+  "ref": null,
+  "osmName": "Le Crausas - Les Preynasses",
+  "from_": "Les Preynasses",
+  "to": "Le Crausas",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Chargeoir",
+   "parking": false
+  },
+  "dest": {
+   "name": "Pres-Girardenc",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ceillac"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.36,
+  "km1": 1.68,
+  "up": 236,
+  "up1": 236,
+  "timeMin": 101,
+  "emin": 1909,
+  "emax": 2145,
+  "e0": 1909,
+  "e1": 2145,
+  "id": "hautes-alpes-le-chargeoir-pres-girardenc",
+  "slug": "pres-girardenc-from-le-chargeoir",
+  "valley": "Queyras – Guillestrois",
+  "area": "Le Chargeoir – Pres-Girardenc (Ceillac)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ceillac": {
+    "verdict": "lead",
+    "en": "Commune de Ceillac, arrêté du maire n° 2023-32 of 2 August 2023, art. 1: dogs on a lead on the whole territory of the commune, tolerated off-lead only inside hamlets or within 200 m of houses (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "it": "Comune di Ceillac, arrêté du maire n° 2023-32 del 2 agosto 2023, art. 1: cani al guinzaglio su tutto il territorio comunale, liberi tollerati solo dentro le frazioni o entro 200 m dalle case (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Ceillac_2023-32-Arrete-circulation-animaux-domestiques-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14386819,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Héry-sur-Ugine",
+   "parking": true
+  },
+  "dest": {
+   "name": "La Penne",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Église Saint-Sauveur",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3
+   },
+   {
+    "name": "Le Loisard",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 54
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 25,
+  "lanePct": 18,
+  "mainm": 45,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.75,
+  "km1": 1.38,
+  "up": 245,
+  "up1": 245,
+  "timeMin": 99,
+  "emin": 940,
+  "emax": 1185,
+  "e0": 940,
+  "e1": 1185,
+  "id": "savoie-hery-sur-ugine-la-penne",
+  "slug": "la-penne-from-hery-sur-ugine",
+  "valley": "Beaufortain",
+  "area": "Héry-sur-Ugine – La Penne (Ugine)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18768425,
+  "ref": null,
+  "osmName": "Jardins des Gardes - Les Gontards",
+  "from_": "Les Gontards",
+  "to": "Jardins des Gardes",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Gontards",
+   "parking": true
+  },
+  "dest": {
+   "name": "Jardins des Gardes",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 98,
+  "t2m": 25,
+  "t3m": 0,
+  "communes": [
+   "Chorges"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.43,
+  "km1": 1.22,
+  "up": 167,
+  "up1": 0,
+  "timeMin": 72,
+  "emin": 1523,
+  "emax": 1694,
+  "e0": 1694,
+  "e1": 1523,
+  "id": "hautes-alpes-les-gontards-jardins-des-gardes",
+  "slug": "jardins-des-gardes-from-les-gontards",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Les Gontards – Jardins des Gardes (Chorges)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Chorges": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 20974005,
+  "ref": null,
+  "osmName": "Haute Rua - Cabane des Chalances",
+  "from_": "Cabane des Chalances",
+  "to": "Haute Rua",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Haute Rua ruines",
+   "parking": true
+  },
+  "dest": {
+   "name": "Cabane des Chalances",
+   "kind": "amenity=shelter",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vars"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.36,
+  "km1": 1.68,
+  "up": 97,
+  "up1": 97,
+  "timeMin": 66,
+  "emin": 1793,
+  "emax": 1892,
+  "e0": 1793,
+  "e1": 1892,
+  "id": "hautes-alpes-haute-rua-ruines-cabane-des-chalances",
+  "slug": "cabane-des-chalances-from-haute-rua-ruines",
+  "valley": "Queyras – Guillestrois",
+  "area": "Haute Rua ruines – Cabane des Chalances (Vars)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Vars": {
+    "verdict": "lead",
+    "en": "Commune de Vars, arrêté municipal “Réglementation des animaux” of 22 July 2011, art. 5–6: dogs on a lead on public ways and on the commune's public and private land (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "it": "Comune di Vars, arrêté municipal “Réglementation des animaux” del 22 luglio 2011, art. 5–6: cani al guinzaglio sulle vie pubbliche e sui terreni pubblici e privati del comune (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Vars_reglementation-des-animaux-vars.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18895533,
+  "ref": null,
+  "osmName": "Bois du Planet - Col du Cros",
+  "from_": "Bois du Planet",
+  "to": "Col du Cros",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Bois du Planet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col du Cros",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 64,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 2105,
+  "t3m": 0,
+  "communes": [
+   "Arvieux"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.52,
+  "km1": 2.26,
+  "up": 445,
+  "up1": 445,
+  "timeMin": 176,
+  "emin": 1849,
+  "emax": 2301,
+  "e0": 1849,
+  "e1": 2301,
+  "id": "hautes-alpes-bois-du-planet-col-du-cros",
+  "slug": "col-du-cros-from-bois-du-planet",
+  "valley": "Queyras – Guillestrois",
+  "area": "Bois du Planet – Col du Cros (Arvieux)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Arvieux": {
+    "verdict": "lead",
+    "en": "Commune d'Arvieux, arrêté n° 2023-24 of 14 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Arvieux, arrêté n° 2023-24 del 14 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Arvieux_2023-24-Reglementat°-circulat°-des-animaux-domestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17503939,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Saint-Martin-de-Clelles",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Beylloux",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 78,
+  "t2m": 205,
+  "t3m": 0,
+  "communes": [
+   "Saint-Martin-de-Clelles"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.58,
+  "km1": 1.29,
+  "up": 78,
+  "up1": 49,
+  "timeMin": 51,
+  "emin": 708,
+  "emax": 757,
+  "e0": 708,
+  "e1": 736,
+  "id": "isere-saint-martin-de-clelles-les-beylloux",
+  "slug": "les-beylloux-from-saint-martin-de-clelles",
+  "valley": "Vercors",
+  "area": "Saint-Martin-de-Clelles – Les Beylloux (Saint-Martin-de-Clelles)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Saint-Martin-de-Clelles": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17241833,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Plan Dessert",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lac du Guï",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Lac du Plan Dessert",
+    "it": null,
+    "kind": "natural=water",
+    "at": 0
+   },
+   {
+    "name": "La ferme de Tournevent",
+    "it": null,
+    "kind": "building",
+    "at": 16
+   }
+  ],
+  "water": [],
+  "lakeEnd": true,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Notre-Dame-de-Bellecombe"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.16,
+  "km1": 1.58,
+  "up": 221,
+  "up1": 221,
+  "timeMin": 94,
+  "emin": 1496,
+  "emax": 1727,
+  "e0": 1497,
+  "e1": 1727,
+  "id": "savoie-le-plan-dessert-lac-du-gui",
+  "slug": "lac-du-gui-from-le-plan-dessert",
+  "valley": "Beaufortain",
+  "area": "Le Plan Dessert – Lac du Guï (Notre-Dame-de-Bellecombe)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Notre-Dame-de-Bellecombe": {
+    "verdict": "village-only",
+    "en": "Commune de Notre-Dame-de-Bellecombe, arrêté municipal of 1 August 1985 on dogs straying, art. 4: dogs may never roam free in the commune (“la divagation des chiens est interdite en permanence”).",
+    "it": "Comune di Notre-Dame-de-Bellecombe, ordinanza municipale del 1° agosto 1985 sul vagabondaggio dei cani, art. 4: i cani non possono mai vagare liberi nel comune (“la divagation des chiens est interdite en permanence”).",
+    "url": "https://static.neopse.com/medias/p/1335/site/09/66/b2/0966b22adc2b6bef7b43502406157597b92d45e8.PDF?v=v1"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 21419479,
+  "ref": null,
+  "osmName": "Combe Chauvet - La Barge",
+  "from_": "La Barge",
+  "to": "Combe Chauvet",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rebrun",
+   "parking": false
+  },
+  "dest": {
+   "name": "Combe Chauvet",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 6,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vars"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.04,
+  "km1": 1.52,
+  "up": 88,
+  "up1": 88,
+  "timeMin": 60,
+  "emin": 1950,
+  "emax": 2039,
+  "e0": 1950,
+  "e1": 2039,
+  "id": "hautes-alpes-rebrun-combe-chauvet",
+  "slug": "combe-chauvet-from-rebrun",
+  "valley": "Queyras – Guillestrois",
+  "area": "Rebrun – Combe Chauvet (Vars)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Vars": {
+    "verdict": "lead",
+    "en": "Commune de Vars, arrêté municipal “Réglementation des animaux” of 22 July 2011, art. 5–6: dogs on a lead on public ways and on the commune's public and private land (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "it": "Comune di Vars, arrêté municipal “Réglementation des animaux” del 22 luglio 2011, art. 5–6: cani al guinzaglio sulle vie pubbliche e sui terreni pubblici e privati del comune (“Sur les voies ouvertes à la circulation publique et sur les domaines publics ou privés de la commune […] Sur ces mêmes voies, et ces mêmes lieux les chiens et autres animaux devront être tenus impérativement en laisse”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Vars_reglementation-des-animaux-vars.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17450868,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Chapelles",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Bouchet",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 44,
+  "mainm": 10,
+  "trackPct": 50,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Autrans-Méaudre en Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.65,
+  "km1": 2.83,
+  "up": 95,
+  "up1": 95,
+  "timeMin": 100,
+  "emin": 1014,
+  "emax": 1117,
+  "e0": 1014,
+  "e1": 1117,
+  "id": "isere-les-chapelles-le-bouchet",
+  "slug": "le-bouchet-from-les-chapelles",
+  "valley": "Vercors",
+  "area": "Les Chapelles – Le Bouchet (Autrans-Méaudre en Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Autrans-Méaudre en Vercors": {
+    "verdict": "village-only",
+    "en": "Commune d'Autrans, arrêté n° 12/143 (2012), art. 1: dogs banned even on a lead in the Parc de la Magdeleine and near the tennis courts and skate park (“Les chiens sont formellement interdits, même tenus en laisse, dans le parc de la Magdeleine, ainsi qu'aux abords des tennis et du skate park”).",
+    "it": "Comune di Autrans, arrêté n° 12/143 (2012), art. 1: cani vietati anche al guinzaglio nel Parc de la Magdeleine e vicino ai campi da tennis e allo skate park (“Les chiens sont formellement interdits, même tenus en laisse, dans le parc de la Magdeleine, ainsi qu'aux abords des tennis et du skate park”).",
+    "url": "https://www.autrans-meaudre.fr/fr/mon-village/publications/arretes-municipaux/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19420529,
+  "ref": null,
+  "osmName": "L'Ubac - L'Ubac des Reynauds",
+  "from_": "L'Ubac",
+  "to": "L'Ubac des Reynauds",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Moulin de Galvan",
+   "parking": false
+  },
+  "dest": {
+   "name": "L'Ubac des Reynauds",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 41,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 55,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ceillac"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.68,
+  "km1": 1.34,
+  "up": 22,
+  "up1": 22,
+  "timeMin": 44,
+  "emin": 1638,
+  "emax": 1663,
+  "e0": 1638,
+  "e1": 1663,
+  "id": "hautes-alpes-moulin-de-galvan-l-ubac-des-reynauds",
+  "slug": "l-ubac-des-reynauds-from-moulin-de-galvan",
+  "valley": "Queyras – Guillestrois",
+  "area": "Moulin de Galvan – L'Ubac des Reynauds (Ceillac)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ceillac": {
+    "verdict": "lead",
+    "en": "Commune de Ceillac, arrêté du maire n° 2023-32 of 2 August 2023, art. 1: dogs on a lead on the whole territory of the commune, tolerated off-lead only inside hamlets or within 200 m of houses (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "it": "Comune di Ceillac, arrêté du maire n° 2023-32 del 2 agosto 2023, art. 1: cani al guinzaglio su tutto il territorio comunale, liberi tollerati solo dentro le frazioni o entro 200 m dalle case (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Ceillac_2023-32-Arrete-circulation-animaux-domestiques-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17613405,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Gresse-en-Vercors",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pas du Serpaton",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 41,
+  "lanePct": 47,
+  "mainm": 0,
+  "trackPct": 2,
+  "t2m": 1260,
+  "t3m": 0,
+  "communes": [
+   "Gresse-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.0,
+  "km1": 2.5,
+  "up": 383,
+  "up1": 383,
+  "timeMin": 160,
+  "emin": 1189,
+  "emax": 1576,
+  "e0": 1189,
+  "e1": 1576,
+  "id": "isere-gresse-en-vercors-pas-du-serpaton",
+  "slug": "pas-du-serpaton-from-gresse-en-vercors",
+  "valley": "Vercors",
+  "area": "Gresse-en-Vercors – Pas du Serpaton (Gresse-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Gresse-en-Vercors": {
+    "verdict": "village-only",
+    "en": "Commune de Gresse-en-Vercors, arrêté municipal of 25 July 1997, art. 1: no straying of dogs on the public road (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "it": "Comune di Gresse-en-Vercors, arrêté municipal del 25 luglio 1997, art. 1: vietato lasciare vagare i cani sulla via pubblica (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "url": "https://gresse-en-vercors.fr/wp-content/uploads/Mairie/Arretes/Reglementation_divagation_animaux1997.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 12436502,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pré des Fauges",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Bonnets",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 92,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Lans-en-Vercors",
+   "Villard-de-Lans"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.83,
+  "km1": 1.42,
+  "up": 41,
+  "up1": 41,
+  "timeMin": 49,
+  "emin": 980,
+  "emax": 1030,
+  "e0": 980,
+  "e1": 1030,
+  "id": "isere-pre-des-fauges-les-bonnets",
+  "slug": "les-bonnets-from-pre-des-fauges",
+  "valley": "Vercors",
+  "area": "Pré des Fauges – Les Bonnets (Lans-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Lans-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-lansenvercors.fr/fr/mon-quotidien/cadre-de-vie/"
+   },
+   "Villard-de-Lans": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.villard-de-lans.fr/fr/mon-quotidien/securite/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18768311,
+  "ref": null,
+  "osmName": "Baillenq - Torrent du Sapet",
+  "from_": "Baillenq",
+  "to": "Torrent du Sapet",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Baillenq",
+   "parking": false
+  },
+  "dest": {
+   "name": "Torrent du Sapet",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 89,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ancelle"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.59,
+  "km1": 1.79,
+  "up": 159,
+  "up1": 159,
+  "timeMin": 79,
+  "emin": 1487,
+  "emax": 1655,
+  "e0": 1487,
+  "e1": 1647,
+  "id": "hautes-alpes-baillenq-torrent-du-sapet",
+  "slug": "torrent-du-sapet-from-baillenq",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Baillenq – Torrent du Sapet (Ancelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ancelle": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairieancelle.fr/mairie-dancelle-arretes-municipaux/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19169322,
+  "ref": null,
+  "osmName": "Bois des Amoureux - Pra-Mian",
+  "from_": "Pra-Mian",
+  "to": "Bois des Amoureux",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pra-Mian",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bois des Amoureux",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 23,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Molines-en-Queyras",
+   "Saint-Véran"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.76,
+  "km1": 1.38,
+  "up": 120,
+  "up1": 120,
+  "timeMin": 61,
+  "emin": 1970,
+  "emax": 2094,
+  "e0": 1970,
+  "e1": 2092,
+  "id": "hautes-alpes-pra-mian-bois-des-amoureux",
+  "slug": "bois-des-amoureux-from-pra-mian",
+  "valley": "Queyras – Guillestrois",
+  "area": "Pra-Mian – Bois des Amoureux (Molines-en-Queyras)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   },
+   "Saint-Véran": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Véran, arrêté municipal n° 18-2023 of 12 July 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Saint-Véran, arrêté municipal n° 18-2023 del 12 luglio 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/18-2023-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19099214,
+  "ref": null,
+  "osmName": "Meyriès - Rouet",
+  "from_": "Rouet",
+  "to": "Meyriès",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Meyries",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rouet",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Château-Ville-Vieille"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.43,
+  "km1": 1.22,
+  "up": 92,
+  "up1": 92,
+  "timeMin": 51,
+  "emin": 1712,
+  "emax": 1811,
+  "e0": 1712,
+  "e1": 1811,
+  "id": "hautes-alpes-les-meyries-rouet",
+  "slug": "rouet-from-les-meyries",
+  "valley": "Queyras – Guillestrois",
+  "area": "Les Meyries – Rouet (Château-Ville-Vieille)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Château-Ville-Vieille": {
+    "verdict": "lead",
+    "en": "Commune de Château-Ville-Vieille, arrêté municipal n° 2023-38 of 4 August 2023, art. 1: dogs on a lead on the commune's alpine pastures whenever near a sheep or cattle herd; free running tolerated inside hamlets (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "it": "Comune di Château-Ville-Vieille, arrêté municipal n° 2023-38 del 4 agosto 2023, art. 1: cani al guinzaglio sugli alpeggi del comune ogni volta che si è vicino a un gregge di pecore o a una mandria; libertà tollerata dentro le frazioni (art. 2) (“tenir leur animal en laisse sur les alpages du territoire communal, dès qu’il se trouve à proximité d’un troupeau ovin ou bovin”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/2023-38-Reglementation-de-la-circulation-des-animaux-domestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19553631,
+  "ref": null,
+  "osmName": "Pont de Chanterane - Clot Gauthier",
+  "from_": "Pont de Chanterane",
+  "to": "Clot Gauthier",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Chalp",
+   "parking": false
+  },
+  "dest": {
+   "name": "Clot Gauthier",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 19,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Molines-en-Queyras"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.73,
+  "km1": 1.86,
+  "up": 97,
+  "up1": 79,
+  "timeMin": 71,
+  "emin": 1828,
+  "emax": 1911,
+  "e0": 1845,
+  "e1": 1909,
+  "id": "hautes-alpes-la-chalp-clot-gauthier",
+  "slug": "clot-gauthier-from-la-chalp",
+  "valley": "Queyras – Guillestrois",
+  "area": "La Chalp – Clot Gauthier (Molines-en-Queyras)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 12234973,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Barnes",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sur-Pont de la Balme",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Raverotte",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 27
+   },
+   {
+    "name": "Pont de la Balme",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 54
+   },
+   {
+    "name": "La Reveretta",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 102
+   }
+  ],
+  "water": [
+   {
+    "name": "Captage du pont de la Balme",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 43,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 3,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Orelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.58,
+  "km1": 1.29,
+  "up": 337,
+  "up1": 337,
+  "timeMin": 127,
+  "emin": 1620,
+  "emax": 1957,
+  "e0": 1620,
+  "e1": 1957,
+  "id": "savoie-les-barnes-sur-pont-de-la-balme",
+  "slug": "sur-pont-de-la-balme-from-les-barnes",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Les Barnes – Sur-Pont de la Balme (Orelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Orelle": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-orelle.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17462260,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Prairie",
+   "parking": false
+  },
+  "dest": {
+   "name": "Croix Chabaud",
+   "kind": "historic=wayside_cross",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Billars",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 14
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 69,
+  "lanePct": 12,
+  "mainm": 0,
+  "trackPct": 88,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Autrans-Méaudre en Vercors",
+   "Lans-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.92,
+  "km1": 1.96,
+  "up": 248,
+  "up1": 248,
+  "timeMin": 109,
+  "emin": 971,
+  "emax": 1220,
+  "e0": 971,
+  "e1": 1219,
+  "id": "isere-la-prairie-croix-chabaud",
+  "slug": "croix-chabaud-from-la-prairie",
+  "valley": "Vercors",
+  "area": "La Prairie – Croix Chabaud (Autrans-Méaudre en Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Autrans-Méaudre en Vercors": {
+    "verdict": "village-only",
+    "en": "Commune d'Autrans, arrêté n° 12/143 (2012), art. 1: dogs banned even on a lead in the Parc de la Magdeleine and near the tennis courts and skate park (“Les chiens sont formellement interdits, même tenus en laisse, dans le parc de la Magdeleine, ainsi qu'aux abords des tennis et du skate park”).",
+    "it": "Comune di Autrans, arrêté n° 12/143 (2012), art. 1: cani vietati anche al guinzaglio nel Parc de la Magdeleine e vicino ai campi da tennis e allo skate park (“Les chiens sont formellement interdits, même tenus en laisse, dans le parc de la Magdeleine, ainsi qu'aux abords des tennis et du skate park”).",
+    "url": "https://www.autrans-meaudre.fr/fr/mon-village/publications/arretes-municipaux/"
+   },
+   "Lans-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-lansenvercors.fr/fr/mon-quotidien/cadre-de-vie/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17812719,
+  "ref": null,
+  "osmName": "Chemin de Pierre Grosse",
+  "from_": null,
+  "to": null,
+  "op": "Communauté de Communes Maurienne Galibier",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Verneys",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pratier",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chapelle Saint-Claude",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "La Rivine",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 61
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 93,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Valloire"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.79,
+  "km1": 1.9,
+  "up": 28,
+  "up1": 28,
+  "timeMin": 61,
+  "emin": 1566,
+  "emax": 1602,
+  "e0": 1566,
+  "e1": 1596,
+  "id": "savoie-les-verneys-pratier",
+  "slug": "pratier-from-les-verneys",
+  "valley": "Maurienne",
+  "area": "Les Verneys – Pratier (Valloire)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "operator",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Valloire": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-valloire.fr/fr/index.aspx"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17280101,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Cudray",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monslacon",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 90,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 20,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Paul-sur-Isère"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.08,
+  "km1": 1.54,
+  "up": 358,
+  "up1": 358,
+  "timeMin": 138,
+  "emin": 774,
+  "emax": 1138,
+  "e0": 774,
+  "e1": 1138,
+  "id": "savoie-le-cudray-monslacon",
+  "slug": "monslacon-from-le-cudray",
+  "valley": "Beaufortain",
+  "area": "Le Cudray – Monslacon (Saint-Paul-sur-Isère)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Saint-Paul-sur-Isère": {
+    "verdict": "village-only",
+    "en": "Commune de Saint-Paul-sur-Isère, arrêté municipal permanent n° 2026/010 of 19 May 2026, art. 4: dogs on a lead on public roads, squares, public parks and gardens (“Les chiens doivent être tenus en laisse sur les voies publiques, les places, les parcs et jardins publics, les abords de l'école”).",
+    "it": "Comune di Saint-Paul-sur-Isère, ordinanza municipale permanente n. 2026/010 del 19 maggio 2026, art. 4: cani al guinzaglio su strade pubbliche, piazze, parchi e giardini pubblici (“Les chiens doivent être tenus en laisse sur les voies publiques, les places, les parcs et jardins publics, les abords de l'école”).",
+    "url": "https://www.mairie-saint-paul-sur-isere.fr/wp-content/uploads/2026/12/ARR-PER-2026-010-RESPONS-PROPRIOS-CHATS-ET-CHIENS.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14510862,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Gerbezet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cascade de la Pissoire",
+   "kind": "waterway=waterfall",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 83,
+  "lanePct": 21,
+  "mainm": 0,
+  "trackPct": 36,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Attignat-Oncin"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.02,
+  "km1": 1.51,
+  "up": 244,
+  "up1": 244,
+  "timeMin": 101,
+  "emin": 636,
+  "emax": 882,
+  "e0": 636,
+  "e1": 882,
+  "id": "savoie-gerbezet-cascade-de-la-pissoire",
+  "slug": "cascade-de-la-pissoire-from-gerbezet",
+  "valley": "Chambéry – Bauges",
+  "area": "Gerbezet – Cascade de la Pissoire (Attignat-Oncin)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Attignat-Oncin": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13593997,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Rieux",
+   "parking": false
+  },
+  "dest": {
+   "name": "Église Saint-Nicolas",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 95,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Albiez-Montrond"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.1,
+  "km1": 1.55,
+  "up": 142,
+  "up1": 73,
+  "timeMin": 69,
+  "emin": 1367,
+  "emax": 1436,
+  "e0": 1414,
+  "e1": 1423,
+  "id": "savoie-les-rieux-eglise-saint-nicolas",
+  "slug": "eglise-saint-nicolas-from-les-rieux",
+  "valley": "Maurienne",
+  "area": "Les Rieux – Église Saint-Nicolas (Albiez-Montrond)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Albiez-Montrond": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.albiez-montrond.fr/index.php/notre-commune-mairie-albiez-montrond-savoie/publications-de-la-commune-d-albier-montrond/28-arrete-conseils-municipaux/arretes-municipaux/145-arretes-municipaux.html"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 12261601,
+  "ref": null,
+  "osmName": "Boucle du Cavard",
+  "from_": "Plagne Bellecote",
+  "to": "Plagne 1800",
+  "op": "Office de Tourisme de la Plagne",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Plagne 1800",
+   "parking": false
+  },
+  "dest": {
+   "name": "Plagne Bellecôte",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 46,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Plagne-Tarentaise"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 6.06,
+  "km1": 3.03,
+  "up": 293,
+  "up1": 186,
+  "timeMin": 139,
+  "emin": 1712,
+  "emax": 1894,
+  "e0": 1809,
+  "e1": 1894,
+  "id": "savoie-plagne-1800-plagne-bellecote",
+  "slug": "plagne-bellecote-from-plagne-1800",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Plagne 1800 – Plagne Bellecôte (La Plagne-Tarentaise)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "operator",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "La Plagne-Tarentaise": {
+    "verdict": "village-only",
+    "en": "Commune de La Plagne-Tarentaise, arrêté du maire n° 2025-037 of 23 January 2025, art. 1–2: dog mess banned and must be picked up on public roads, pavements, public green spaces, playgrounds and gardens, and anyone walking a dog there must carry a bag (“Les déjections canines sont interdites sur les voies publiques, les trottoirs, les espaces verts publics, les aires de jeux publiques, jardins publics et voies privées ouvertes à la circulation publique”).",
+    "it": "Comune di La Plagne-Tarentaise, arrêté du maire n° 2025-037 del 23 gennaio 2025, art. 1–2: deiezioni canine vietate e da raccogliere su strade pubbliche, marciapiedi, aree verdi pubbliche, parchi giochi e giardini, e chi porta un cane deve avere un sacchetto (“Les déjections canines sont interdites sur les voies publiques, les trottoirs, les espaces verts publics, les aires de jeux publiques, jardins publics et voies privées ouvertes à la circulation publique”).",
+    "url": "https://www.laplagne-tarentaise.fr/wp-content/uploads/2025/02/arrete-2025_0371.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14513167,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Jaillets",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col du Rousset",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Genevray",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 36
+   },
+   {
+    "name": "Le Soubon",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 66
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 9,
+  "lanePct": 35,
+  "mainm": 80,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Revel"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.39,
+  "km1": 1.7,
+  "up": 237,
+  "up1": 237,
+  "timeMin": 101,
+  "emin": 677,
+  "emax": 922,
+  "e0": 677,
+  "e1": 922,
+  "id": "isere-les-jaillets-col-du-rousset",
+  "slug": "col-du-rousset-from-les-jaillets",
+  "valley": "Grenoble – Belledonne",
+  "area": "Les Jaillets – Col du Rousset (Revel)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Revel": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.revel-belledonne.com/2314-regles-pour-bien-vivre-ensemble.htm"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14095056,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Cohard",
+   "parking": false
+  },
+  "dest": {
+   "name": "L'Aup Bernard",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 4,
+  "t2m": 1650,
+  "t3m": 0,
+  "communes": [
+   "Le Haut-Bréda"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.87,
+  "km1": 1.94,
+  "up": 366,
+  "up1": 366,
+  "timeMin": 146,
+  "emin": 1202,
+  "emax": 1573,
+  "e0": 1202,
+  "e1": 1573,
+  "id": "isere-le-cohard-l-aup-bernard",
+  "slug": "l-aup-bernard-from-le-cohard",
+  "valley": "Grenoble – Belledonne",
+  "area": "Le Cohard – L'Aup Bernard (Le Haut-Bréda)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Le Haut-Bréda": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.lehautbreda.fr/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 13513212,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fond de France",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Pleynet",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Le Haut-Bréda"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.07,
+  "km1": 1.53,
+  "up": 285,
+  "up1": 285,
+  "timeMin": 114,
+  "emin": 1148,
+  "emax": 1438,
+  "e0": 1148,
+  "e1": 1438,
+  "id": "isere-fond-de-france-le-pleynet",
+  "slug": "le-pleynet-from-fond-de-france",
+  "valley": "Grenoble – Belledonne",
+  "area": "Fond de France – Le Pleynet (Le Haut-Bréda)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Le Haut-Bréda": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.lehautbreda.fr/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14522051,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Combe Grasse",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chalet du Bout",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 37,
+  "t2m": 1145,
+  "t3m": 0,
+  "communes": [
+   "Le Haut-Bréda"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.93,
+  "km1": 1.47,
+  "up": 303,
+  "up1": 303,
+  "timeMin": 119,
+  "emin": 1094,
+  "emax": 1398,
+  "e0": 1095,
+  "e1": 1398,
+  "id": "isere-combe-grasse-chalet-du-bout",
+  "slug": "chalet-du-bout-from-combe-grasse",
+  "valley": "Grenoble – Belledonne",
+  "area": "Combe Grasse – Chalet du Bout (Le Haut-Bréda)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Le Haut-Bréda": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.lehautbreda.fr/"
+   }
+  },
+  "ens": [
+   {
+    "name": "Zone humide de la forêt du Bout",
+    "en": "Isère Département open data (ENS ouverts au public, Apidae) gives the dog condition for Zone humide de la forêt du Bout: \"Chiens tenus en laisse uniquement\".",
+    "it": "Gli open data del Dipartimento dell'Isère (ENS ouverts au public, Apidae) indicano per Zone humide de la forêt du Bout la condizione per i cani: \"Chiens tenus en laisse uniquement\".",
+    "url": "https://www.data.gouv.fr/datasets/62a289fa33fdc2bde0364d8a"
+   }
+  ],
+  "ensNames": [
+   "Zone humide de la forêt du Bout"
+  ],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18765430,
+  "ref": null,
+  "osmName": "Chaume Froide - Le Collet d'Ancelle",
+  "from_": "Chaume Froide",
+  "to": "Le Collet d'Ancelle",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chaume Froide",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Collet d'Ancelle",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 97,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ancelle"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.91,
+  "km1": 1.46,
+  "up": 64,
+  "up1": 40,
+  "timeMin": 54,
+  "emin": 1410,
+  "emax": 1454,
+  "e0": 1410,
+  "e1": 1424,
+  "id": "hautes-alpes-chaume-froide-le-collet-d-ancelle",
+  "slug": "le-collet-d-ancelle-from-chaume-froide",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Chaume Froide – Le Collet d'Ancelle (Ancelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ancelle": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairieancelle.fr/mairie-dancelle-arretes-municipaux/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14315417,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les 3 Maisons",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mont Melon",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Montaz",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 44
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.52,
+  "km1": 1.76,
+  "up": 298,
+  "up1": 298,
+  "timeMin": 122,
+  "emin": 477,
+  "emax": 778,
+  "e0": 477,
+  "e1": 778,
+  "id": "savoie-les-3-maisons-mont-melon",
+  "slug": "mont-melon-from-les-3-maisons",
+  "valley": "Chambéry – Bauges",
+  "area": "Les 3 Maisons – Mont Melon (Ugine)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 21853895,
+  "ref": null,
+  "osmName": "Prapic - ?",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Prapic",
+   "parking": false
+  },
+  "dest": {
+   "name": "Tombeau du Poète",
+   "kind": "historic=tomb",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 27,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 87,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Orcières"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.54,
+  "km1": 1.27,
+  "up": 55,
+  "up1": 55,
+  "timeMin": 47,
+  "emin": 1554,
+  "emax": 1622,
+  "e0": 1558,
+  "e1": 1622,
+  "id": "hautes-alpes-prapic-tombeau-du-poete",
+  "slug": "tombeau-du-poete-from-prapic",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Prapic – Tombeau du Poète (Orcières)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Orcières": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.orcieres-mairie.fr/vivre-commune/agriculture-environnement"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 15067742,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Crozat",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Biollay",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 71,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Léchère"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.38,
+  "km1": 1.19,
+  "up": 283,
+  "up1": 283,
+  "timeMin": 109,
+  "emin": 1026,
+  "emax": 1309,
+  "e0": 1026,
+  "e1": 1309,
+  "id": "savoie-le-crozat-le-biollay",
+  "slug": "le-biollay-from-le-crozat",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Le Crozat – Le Biollay (La Léchère)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "La Léchère": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 12334450,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Orellette-Dessus",
+   "parking": true
+  },
+  "dest": {
+   "name": "Le Bannier",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chapelle de l'Annonciation",
+    "it": null,
+    "kind": "building=chapel",
+    "at": 0
+   },
+   {
+    "name": "Grand-Combet",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 75
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Orelle"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.53,
+  "km1": 1.26,
+  "up": 50,
+  "up1": 14,
+  "timeMin": 46,
+  "emin": 1181,
+  "emax": 1207,
+  "e0": 1205,
+  "e1": 1181,
+  "id": "savoie-orellette-dessus-le-bannier",
+  "slug": "le-bannier-from-orellette-dessus",
+  "valley": "Maurienne",
+  "area": "Orellette-Dessus – Le Bannier (Orelle)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Orelle": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-orelle.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19346106,
+  "ref": null,
+  "osmName": "Bois de l'Eyssard - Pizan",
+  "from_": "Pizan",
+  "to": "Bois de l'Eyssard",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Molines-en-Queyras",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bois de l'Eyssard",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 1460,
+  "t3m": 0,
+  "communes": [
+   "Molines-en-Queyras"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.27,
+  "km1": 2.13,
+  "up": 323,
+  "up1": 310,
+  "timeMin": 136,
+  "emin": 1728,
+  "emax": 2029,
+  "e0": 1728,
+  "e1": 2029,
+  "id": "hautes-alpes-molines-en-queyras-bois-de-l-eyssard",
+  "slug": "bois-de-l-eyssard-from-molines-en-queyras",
+  "valley": "Queyras – Guillestrois",
+  "area": "Molines-en-Queyras – Bois de l'Eyssard (Molines-en-Queyras)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 18795074,
+  "ref": null,
+  "osmName": "Parking de Chaurionde - Prés Ronds",
+  "from_": "Prés Ronds",
+  "to": "Parking de Chaurionde",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pres Ronds",
+   "parking": false
+  },
+  "dest": {
+   "name": "Fond de Chaurionde",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 85,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 5,
+  "t3m": 0,
+  "communes": [
+   "Ceillac"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.88,
+  "km1": 1.44,
+  "up": 85,
+  "up1": 72,
+  "timeMin": 57,
+  "emin": 1905,
+  "emax": 1977,
+  "e0": 1905,
+  "e1": 1964,
+  "id": "hautes-alpes-pres-ronds-fond-de-chaurionde",
+  "slug": "fond-de-chaurionde-from-pres-ronds",
+  "valley": "Queyras – Guillestrois",
+  "area": "Pres Ronds – Fond de Chaurionde (Ceillac)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Ceillac": {
+    "verdict": "lead",
+    "en": "Commune de Ceillac, arrêté du maire n° 2023-32 of 2 August 2023, art. 1: dogs on a lead on the whole territory of the commune, tolerated off-lead only inside hamlets or within 200 m of houses (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "it": "Comune di Ceillac, arrêté du maire n° 2023-32 del 2 agosto 2023, art. 1: cani al guinzaglio su tutto il territorio comunale, liberi tollerati solo dentro le frazioni o entro 200 m dalle case (art. 2) (“tenir leur animal en laisse sur l'ensemble du territoire communal”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Ceillac_2023-32-Arrete-circulation-animaux-domestiques-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 15667036,
+  "ref": null,
+  "osmName": "Tour de l'Arbaron",
+  "from_": null,
+  "to": null,
+  "op": "CC Cluses-Arve et Montagnes",
+  "off": "operator",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Le Hameau de Flaine",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Cabane de la FMG",
+    "it": null,
+    "kind": "tourism=alpine_hut",
+    "at": 36
+   },
+   {
+    "name": "Col de Pierre Carrée",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 99
+   },
+   {
+    "name": "Les Gérats",
+    "it": null,
+    "kind": "place=locality",
+    "at": 513
+   },
+   {
+    "name": "Chapelle de Flaine",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 540
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 12,
+  "mainm": 220,
+  "trackPct": 73,
+  "t2m": 360,
+  "t3m": 0,
+  "communes": [
+   "Arâches-la-Frasse"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.72,
+  "km1": 4.72,
+  "up": 171,
+  "up1": 171,
+  "timeMin": 98,
+  "emin": 1783,
+  "emax": 1912,
+  "e0": 1788,
+  "e1": 1788,
+  "id": "haute-savoie-le-hameau-de-flaine-tour-de-l-arbaron",
+  "slug": "tour-de-l-arbaron",
+  "valley": "Chablais – Portes du Soleil",
+  "area": "Le Hameau de Flaine (Arâches-la-Frasse)",
+  "loopName": "Tour de l'Arbaron",
+  "checked": "15 Dec 2026",
+  "official": "operator",
+  "net": "lwn",
+  "dept": "Haute-Savoie",
+  "communeRules": {
+   "Arâches-la-Frasse": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "nameEn": "Tour de l'Arbaron",
+  "nameIt": "Tour de l'Arbaron"
+ },
+ {
+  "rel": 14407381,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pierre Coquin",
+   "parking": true
+  },
+  "dest": {
+   "name": "Église Saint-Sauveur",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Balme",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 80
+   },
+   {
+    "name": "Les Abonnets",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 98
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 66,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 25,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 7.66,
+  "km1": 3.83,
+  "up": 319,
+  "up1": 245,
+  "timeMin": 166,
+  "emin": 785,
+  "emax": 995,
+  "e0": 785,
+  "e1": 956,
+  "id": "savoie-pierre-coquin-eglise-saint-sauveur",
+  "slug": "eglise-saint-sauveur-from-pierre-coquin",
+  "valley": "Beaufortain",
+  "area": "Pierre Coquin – Église Saint-Sauveur (Ugine)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17497391,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Aux Bessards",
+   "parking": true
+  },
+  "dest": {
+   "name": "Baraque forestière du Veymont",
+   "kind": "amenity=shelter",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 78,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 77,
+  "t2m": 1430,
+  "t3m": 0,
+  "communes": [
+   "Gresse-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.96,
+  "km1": 2.48,
+  "up": 270,
+  "up1": 270,
+  "timeMin": 123,
+  "emin": 1269,
+  "emax": 1543,
+  "e0": 1269,
+  "e1": 1543,
+  "id": "isere-aux-bessards-baraque-forestiere-du-veymont",
+  "slug": "baraque-forestiere-du-veymont-from-aux-bessards",
+  "valley": "Vercors",
+  "area": "Aux Bessards – Baraque forestière du Veymont (Gresse-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Gresse-en-Vercors": {
+    "verdict": "village-only",
+    "en": "Commune de Gresse-en-Vercors, arrêté municipal of 25 July 1997, art. 1: no straying of dogs on the public road (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "it": "Comune di Gresse-en-Vercors, arrêté municipal del 25 luglio 1997, art. 1: vietato lasciare vagare i cani sulla via pubblica (“Il est expressément défendu de laisser les chiens ou animaux domestiques divaguer sur la voie publique et sans maître ou gardien”).",
+    "url": "https://gresse-en-vercors.fr/wp-content/uploads/Mairie/Arretes/Reglementation_divagation_animaux1997.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 21212219,
+  "ref": null,
+  "osmName": "Panoramique de Chasse",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "board page",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Chasse",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Chapelle Saint-Raphaël",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 7
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 24,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 12,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Villars-Colmars"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 10.09,
+  "km1": 10.09,
+  "up": 563,
+  "up1": 563,
+  "timeMin": 252,
+  "emin": 1393,
+  "emax": 1659,
+  "e0": 1418,
+  "e1": 1457,
+  "id": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
+  "slug": "panoramique-de-chasse",
+  "valley": "Ubaye – Haut-Verdon",
+  "area": "Chasse (Villars-Colmars)",
+  "loopName": "Panoramique de Chasse",
+  "checked": "15 Dec 2026",
+  "official": "board page",
+  "net": "lwn",
+  "dept": "Alpes-de-Haute-Provence",
+  "communeRules": {
+   "Villars-Colmars": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
+  "nameEn": "Panoramique de Chasse",
+  "nameIt": "Panoramique de Chasse"
+ },
+ {
+  "rel": 15067774,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Pierres",
+   "parking": false
+  },
+  "dest": {
+   "name": "Bonneval",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 65,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 60,
+  "t2m": 1030,
+  "t3m": 0,
+  "communes": [
+   "La Léchère"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 5.9,
+  "km1": 2.95,
+  "up": 388,
+  "up1": 321,
+  "timeMin": 168,
+  "emin": 797,
+  "emax": 1089,
+  "e0": 797,
+  "e1": 1046,
+  "id": "savoie-les-pierres-bonneval",
+  "slug": "bonneval-from-les-pierres",
+  "valley": "Tarentaise – Vanoise",
+  "area": "Les Pierres – Bonneval (La Léchère)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "La Léchère": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19530492,
+  "ref": null,
+  "osmName": "Pont de l'Alpe - ?",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pont de l'Alp",
+   "parking": false
+  },
+  "dest": {
+   "name": "L'Alpe du Lauzet",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chapelle Notre-Dame du Mont-Carmel",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 186
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 37,
+  "t2m": 810,
+  "t3m": 0,
+  "communes": [
+   "Le Monêtier-les-Bains"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.79,
+  "km1": 1.4,
+  "up": 222,
+  "up1": 222,
+  "timeMin": 92,
+  "emin": 1712,
+  "emax": 1944,
+  "e0": 1712,
+  "e1": 1944,
+  "id": "hautes-alpes-pont-de-l-alp-l-alpe-du-lauzet",
+  "slug": "l-alpe-du-lauzet-from-pont-de-l-alp",
+  "valley": "Briançonnais – Guisane",
+  "area": "Pont de l'Alp – L'Alpe du Lauzet (Le Monêtier-les-Bains)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Le Monêtier-les-Bains": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14749448,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Lard",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Fougère",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 46,
+  "lanePct": 41,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Vimines"
+  ],
+  "region": "savoy",
+  "parks": [
+   "Parc naturel régional de Chartreuse"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.22,
+  "km1": 2.11,
+  "up": 203,
+  "up1": 140,
+  "timeMin": 97,
+  "emin": 517,
+  "emax": 657,
+  "e0": 517,
+  "e1": 598,
+  "id": "savoie-le-lard-la-fougere",
+  "slug": "la-fougere-from-le-lard",
+  "valley": "Chambéry – Bauges",
+  "area": "Le Lard – La Fougère (Vimines)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Vimines": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://vimines.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19394829,
+  "ref": null,
+  "osmName": "Malaure - Valpréveyre",
+  "from_": "Valpréveyre",
+  "to": "Malaure",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valpréveyre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Malaure",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Valpreveyre",
+    "it": null,
+    "kind": "building",
+    "at": 0
+   },
+   {
+    "name": "Chapelle Saint-Roch",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 10
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 24,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 16,
+  "t2m": 1220,
+  "t3m": 0,
+  "communes": [
+   "Abriès-Ristolas"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 6.65,
+  "km1": 3.33,
+  "up": 356,
+  "up1": 356,
+  "timeMin": 164,
+  "emin": 1862,
+  "emax": 2223,
+  "e0": 1864,
+  "e1": 2223,
+  "id": "hautes-alpes-valpreveyre-malaure",
+  "slug": "malaure-from-valpreveyre",
+  "valley": "Queyras – Guillestrois",
+  "area": "Valpréveyre – Malaure (Abriès-Ristolas)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Abriès-Ristolas": {
+    "verdict": "lead",
+    "en": "Commune d'Abriès-Ristolas, arrêté du maire n° 20230627-02 of 27 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Abriès-Ristolas, arrêté du maire n° 20230627-02 del 27 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Abries-Ristolas_20230627-02-ARRETE-REGL-CIRCULATION-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 14315460,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Teppes",
+   "parking": false
+  },
+  "dest": {
+   "name": "Mont-Dessus",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 3,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ugine"
+  ],
+  "region": "savoy",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.75,
+  "km1": 1.38,
+  "up": 254,
+  "up1": 163,
+  "timeMin": 102,
+  "emin": 643,
+  "emax": 806,
+  "e0": 643,
+  "e1": 714,
+  "id": "savoie-les-teppes-mont-dessus",
+  "slug": "mont-dessus-from-les-teppes",
+  "valley": "Beaufortain",
+  "area": "Les Teppes – Mont-Dessus (Ugine)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Savoie",
+  "communeRules": {
+   "Ugine": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.ugine.com/"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 19478634,
+  "ref": null,
+  "osmName": "Col de Gleize - Folletière",
+  "from_": "Folletière",
+  "to": "Col de Gleize",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Folletière",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Gleize",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 38,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Gap"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.76,
+  "km1": 1.38,
+  "up": 55,
+  "up1": 0,
+  "timeMin": 50,
+  "emin": 1640,
+  "emax": 1695,
+  "e0": 1695,
+  "e1": 1640,
+  "id": "hautes-alpes-folletiere-col-de-gleize",
+  "slug": "col-de-gleize-from-folletiere",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Folletière – Col de Gleize (Gap)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Gap": {
+    "verdict": "village-only",
+    "en": "Ville de Gap, arrêté n° 2015_11_401 of 23 November 2015, art. 3: dogs on a lead on public roads (“Tout chien circulant sur la voie publique doit être tenu en laisse”); art. 4: on a lead and on the paths in public parks and gardens.",
+    "it": "Città di Gap, arrêté n° 2015_11_401 del 23 novembre 2015, art. 3: cani al guinzaglio sulle vie pubbliche (“Tout chien circulant sur la voie publique doit être tenu en laisse”); art. 4: al guinzaglio e sui vialetti nei parchi e giardini pubblici.",
+    "url": "https://www.ville-gap.fr/wp-content/uploads/2016/05/DIVAGATION.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 17467686,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Ailes",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le four",
+   "kind": "building",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Rieux",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 64
+   }
+  ],
+  "water": [
+   {
+    "name": "Fontaine La grand Font",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 61,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 23,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Rencurel"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.76,
+  "km1": 1.88,
+  "up": 116,
+  "up1": 101,
+  "timeMin": 75,
+  "emin": 1034,
+  "emax": 1140,
+  "e0": 1034,
+  "e1": 1118,
+  "id": "isere-les-ailes-le-four",
+  "slug": "le-four-from-les-ailes",
+  "valley": "Vercors",
+  "area": "Les Ailes – Le four (Rencurel)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Isère",
+  "communeRules": {
+   "Rencurel": {
+    "verdict": "village-only",
+    "en": "Commune de Rencurel, Vivre ensemble page: dogs to be kept on a lead in the La Balme playground (“il est demandé de les tenir en laisse”); no municipal order cited.",
+    "it": "Comune di Rencurel, pagina Vivre ensemble: cani al guinzaglio nell'area giochi della Balme (“il est demandé de les tenir en laisse”); nessuna ordinanza municipale citata.",
+    "url": "https://rencurel-vercors.fr/vivreensemble.html"
+   }
+  },
+  "ens": [
+   {
+    "name": "Vallée fossile des Rimets",
+    "en": "Isère Département open data (ENS ouverts au public, Apidae) gives the dog condition for Vallée fossile des Rimets: \"Chiens en laisse uniquement\".",
+    "it": "Gli open data del Dipartimento dell'Isère (ENS ouverts au public, Apidae) indicano per Vallée fossile des Rimets la condizione per i cani: \"Chiens en laisse uniquement\".",
+    "url": "https://www.data.gouv.fr/datasets/62a289fa33fdc2bde0364d8a"
+   }
+  ],
+  "ensNames": [
+   "Vallée fossile des Rimets"
+  ],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ },
+ {
+  "rel": 21161099,
+  "ref": null,
+  "osmName": "Clot La Chalp - La Chalp de Saint-Véran",
+  "from_": "La Chalp de Saint-Véran",
+  "to": "Clot La Chalp",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Clôt la Chalpe",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chapelle Sainte-Agathe",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 78,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Molines-en-Queyras",
+   "Saint-Véran"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Queyras"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.46,
+  "km1": 1.23,
+  "up": 26,
+  "up1": 26,
+  "timeMin": 41,
+  "emin": 1736,
+  "emax": 1763,
+  "e0": 1736,
+  "e1": 1761,
+  "id": "hautes-alpes-clot-la-chalpe-chapelle-sainte-agathe",
+  "slug": "chapelle-sainte-agathe-from-clot-la-chalpe",
+  "valley": "Queyras – Guillestrois",
+  "area": "Clôt la Chalpe – Chapelle Sainte-Agathe (Molines-en-Queyras)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Molines-en-Queyras": {
+    "verdict": "lead",
+    "en": "Commune de Molines-en-Queyras, arrêté du maire n° 32/2023 of 22 June 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Molines-en-Queyras, arrêté du maire n° 32/2023 del 22 giugno 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://www.pnr-queyras.fr/ecmedias/2023/08/Molines_arrete32_AnimauxDomestiques.pdf"
+   },
+   "Saint-Véran": {
+    "verdict": "lead",
+    "en": "Commune de Saint-Véran, arrêté municipal n° 18-2023 of 12 July 2023, art. 1: dogs on a lead on all the commune's alpine pastures and state-managed (régime forestier) forests and near herds; free running tolerated only inside hamlets (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "it": "Comune di Saint-Véran, arrêté municipal n° 18-2023 del 12 luglio 2023, art. 1: cani al guinzaglio su tutti gli alpeggi del comune, nelle foreste soggette a regime forestale e vicino alle greggi; libertà tollerata solo dentro le frazioni (art. 2) (“tenir leur animal en laisse sur l'ensemble des alpages et des forêts soumises au régime forestier du territoire communal ainsi qu’à proximité des troupeaux”).",
+    "url": "https://lequeyras.com/app/uploads/guillestrois-queyras/2023/09/18-2023-ANIMAUX-DOMESTIQUES-tampon.pdf"
+   }
+  },
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)"
+ }
+]

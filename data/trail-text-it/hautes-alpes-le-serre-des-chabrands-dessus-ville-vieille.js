@@ -1,0 +1,15 @@
+// hautes-alpes-le-serre-des-chabrands-dessus-ville-vieille in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Le Serre des Chabrands along across open slopes and pastures to Dessus Ville-Vieille, and back the same way": "il sentiero segnato da Le Serre des Chabrands su pendii aperti e pascoli fino a Dessus Ville-Vieille, e ritorno per la stessa via",
+  "The waymarked path from Le Serre des Chabrands along across open slopes and pastures to Dessus Ville-Vieille, and back the same way: 5.1 km there and back with 283 m of climb, about 2 h 10.": "Il sentiero segnato da Le Serre des Chabrands su pendii aperti e pascoli fino a Dessus Ville-Vieille, e ritorno per la stessa via: 5,1 km andata e ritorno con 283 m di dislivello, circa 2 h 10.",
+  "Start at Le Serre des Chabrands: 2.5 km and about 111 m up to Dessus Ville-Vieille, then the same way back, about 2 h 10 in all, measured by ORMA. The top is at about 1,633 m, where snow lies late: a walk for summer and early autumn.": "Parti da Le Serre des Chabrands: 2,5 km e circa 111 m di salita fino a Dessus Ville-Vieille, poi ritorno per la stessa via, circa 2 h 10 in tutto, misurati da ORMA. Il punto più alto è a circa 1.633 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Le Serre des Chabrands, Château-Ville-Vieille, where the waymarked path starts": "Le Serre des Chabrands, Château-Ville-Vieille, dove parte il sentiero segnato",
+  "Route map of Dessus Ville-Vieille from Le Serre des Chabrands: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Serre des Chabrands a Dessus Ville-Vieille: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Le Serre des Chabrands (Château-Ville-Vieille), at about 1,633 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Serre des Chabrands (Château-Ville-Vieille), a circa 1.633 m. Qui partono i segnavia gialli del sentiero segnato.",
+  "Follow the signs for the waymarked path to Dessus Ville-Vieille. The path drops about 60 m to Dessus Ville-Vieille, at about 1,573 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Dessus Ville-Vieille. Si scende di circa 60 m fino a Dessus Ville-Vieille, a circa 1.573 m. Torna per la stessa via.",
+  "The waymarked path signs at Le Serre des Chabrands; Dessus Ville-Vieille; back the same way.": "Segnavia del sentiero segnato a Le Serre des Chabrands; Dessus Ville-Vieille; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

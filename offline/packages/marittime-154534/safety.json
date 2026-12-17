@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-154534",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.05,
+    "ascentM": 569,
+    "highestPointM": 1434,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 44.214619,
+    "lng": 7.660881,
+    "label": "Pian delle Gorre, by the Pian delle Gorre hut, Chiusa di Pesio, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.75 km of the loop is a mountain path (T2): the board warns the paths are narrow in places, with steep pitches in the beech wood; take them slowly.",
+    "The paths by the waterfalls can be wet and slippery: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pis del Pesio loop from Pian delle Gorre": "L’anello del Pis del Pesio da Pian delle Gorre",
+    "Pian delle Gorre, by the Pian delle Gorre hut, Chiusa di Pesio, the published start": "Pian delle Gorre, presso il rifugio Pian delle Gorre, Chiusa di Pesio, la partenza ufficiale",
+    "About 2.75 km of the loop is a mountain path (T2): the board warns the paths are narrow in places, with steep pitches in the beech wood; take them slowly.": "Circa 2,75 km dell’anello sono sentiero di montagna (T2): la scheda avverte che i sentieri sono a tratti stretti, con strappi ripidi nella faggeta; affrontali con calma.",
+    "The paths by the waterfalls can be wet and slippery: keep your dog close there.": "I sentieri vicino alle cascate possono essere bagnati e scivolosi: lì tieni il cane vicino."
+  }
+}

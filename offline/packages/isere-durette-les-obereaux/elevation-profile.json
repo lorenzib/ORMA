@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-durette-les-obereaux",
+  "distanceKm": 4.4,
+  "ascentM": 339,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1184
+    },
+    {
+      "km": 0.3,
+      "elev": 1248
+    },
+    {
+      "km": 0.7,
+      "elev": 1292
+    },
+    {
+      "km": 1,
+      "elev": 1338
+    },
+    {
+      "km": 1.4,
+      "elev": 1391
+    },
+    {
+      "km": 1.7,
+      "elev": 1444
+    },
+    {
+      "km": 2,
+      "elev": 1490
+    },
+    {
+      "km": 2.2,
+      "elev": 1524
+    },
+    {
+      "km": 2.3,
+      "elev": 1512
+    },
+    {
+      "km": 2.6,
+      "elev": 1440
+    },
+    {
+      "km": 2.9,
+      "elev": 1411
+    },
+    {
+      "km": 3.3,
+      "elev": 1360
+    },
+    {
+      "km": 3.6,
+      "elev": 1304
+    },
+    {
+      "km": 4,
+      "elev": 1250
+    },
+    {
+      "km": 4.3,
+      "elev": 1196
+    },
+    {
+      "km": 4.4,
+      "elev": 1184
+    }
+  ]
+}

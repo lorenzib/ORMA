@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-rochette-la-chavonnerie",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.9,
+    "ascentM": 94,
+    "highestPointM": 1539,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.259715,
+    "lng": 6.287608,
+    "label": "La Rochette, Fontcouverte-la-Toussuire, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "The path crosses or follows a road for about 270 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Chavonnerie from La Rochette": "Da La Rochette a La Chavonnerie",
+    "La Rochette, Fontcouverte-la-Toussuire, where the waymarked path starts": "La Rochette, Fontcouverte-la-Toussuire, dove parte il sentiero segnato",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
+    "The path crosses or follows a road for about 270 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 270 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

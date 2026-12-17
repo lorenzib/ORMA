@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesavoie-1196",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 202,
+    "highestPointM": 1368,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 45.824466,
+    "lng": 6.562097,
+    "label": "The Les Grabilles car park on the chemin des Evettes, Praz-sur-Arly, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The lake is a fishing reserve and swimming is banned, as the board says: keep your dog out of the water.",
+    "The forest track back is also used by forestry and farm vehicles: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lac des Evettes from Les Grabilles, Praz-sur-Arly": "Il Lac des Evettes da Les Grabilles, Praz-sur-Arly",
+    "The Les Grabilles car park on the chemin des Evettes, Praz-sur-Arly, the published start": "Il parcheggio di Les Grabilles sul chemin des Evettes, Praz-sur-Arly, la partenza ufficiale",
+    "The lake is a fishing reserve and swimming is banned, as the board says: keep your dog out of the water.": "Il lago è una riserva di pesca ed è vietato fare il bagno, come dice la scheda: tieni il cane fuori dall’acqua.",
+    "The forest track back is also used by forestry and farm vehicles: keep your dog close on it.": "La pista forestale del ritorno è usata anche da mezzi forestali e agricoli: lì tieni il cane vicino."
+  }
+}

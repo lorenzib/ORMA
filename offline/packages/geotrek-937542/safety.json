@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-937542",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 398,
+    "highestPointM": 1929,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 45.031113,
+    "lng": 6.019155,
+    "label": "The car park just before the entrance to the village of Villard-Reymond, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the walk is a mountain path (T2), about 6 km out and back, with a slight descent to cross the Grand Riou torrent above its potholes: keep your dog on a lead at the crossing.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "About 120 m at the start, walked out and back, is on the D210: keep your dog on a short lead on the road.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Tête de Louis XVI by the Col de Corbière from Villard-Reymond": "Tête de Louis XVI per il Col de Corbière da Villard-Reymond",
+    "The car park just before the entrance to the village of Villard-Reymond, the published start": "Il parcheggio subito prima dell’ingresso del paese di Villard-Reymond, la partenza ufficiale",
+    "Most of the walk is a mountain path (T2), about 6 km out and back, with a slight descent to cross the Grand Riou torrent above its potholes: keep your dog on a lead at the crossing.": "Gran parte del percorso è un sentiero di montagna (T2), circa 6 km tra andata e ritorno, con una breve discesa per attraversare il torrente Grand Riou sopra le sue marmitte: all’attraversamento tieni il cane al guinzaglio.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare.",
+    "About 120 m at the start, walked out and back, is on the D210: keep your dog on a short lead on the road.": "Circa 120 m all’inizio, all’andata e al ritorno, sono sulla D210: sulla strada tieni il cane al guinzaglio corto."
+  }
+}

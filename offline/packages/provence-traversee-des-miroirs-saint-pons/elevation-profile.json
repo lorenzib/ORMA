@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-traversee-des-miroirs-saint-pons",
+  "distanceKm": 13.2,
+  "ascentM": 780,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 772
+    },
+    {
+      "km": 1,
+      "elev": 943
+    },
+    {
+      "km": 2,
+      "elev": 1092
+    },
+    {
+      "km": 3,
+      "elev": 1139
+    },
+    {
+      "km": 4,
+      "elev": 1151
+    },
+    {
+      "km": 5,
+      "elev": 1145
+    },
+    {
+      "km": 6,
+      "elev": 963
+    },
+    {
+      "km": 7,
+      "elev": 930
+    },
+    {
+      "km": 8,
+      "elev": 1126
+    },
+    {
+      "km": 9,
+      "elev": 1132
+    },
+    {
+      "km": 9.5,
+      "elev": 1171
+    },
+    {
+      "km": 10,
+      "elev": 1151
+    },
+    {
+      "km": 11,
+      "elev": 1098
+    },
+    {
+      "km": 12,
+      "elev": 974
+    },
+    {
+      "km": 13,
+      "elev": 799
+    },
+    {
+      "km": 13.2,
+      "elev": 772
+    }
+  ]
+}

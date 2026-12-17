@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-case-comba-madonna-dei-campi",
   "name": "Madonna dei Campi from Case Comba",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:06.850Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:50:12.403Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282247,
+  "packageBytes": 284650,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.1538,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Madonna dei Campi from Case Comba OSM offline map",
       "url": "map.svg",
-      "bytes": 79339,
-      "sha256": "21e21c17008156e60aa024d5e6667edcc3ab6ab46da75d4f6124940b7e3f06b2"
+      "bytes": 81742,
+      "sha256": "8ffd1b9786fd0e47d299a58b49959a55eaf094f9426d18bb60ebfa6ee259be4d"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Madonna dei Campi from Case Comba routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 55399,
-      "sha256": "98b108853e75b565bbeb0e2b73ab2baf0c7f7eeb3c19d386cb991ee6fa5c2a10"
+      "sha256": "3eb5602bc3e6d5c15e61299d21364ce1e8dd104a41138098d97b03c3e646f969"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Madonna dei Campi from Case Comba safety information",
       "url": "safety.json",
       "bytes": 1698,
-      "sha256": "b0f5dc81b41ded9b288dcf67ce0d809fc602f2a30c5060b5f24359eeefa555f2"
+      "sha256": "8e3f51a39302c4f6416d9eb5bc36d1f2fca79799671fcf1dad3d6200fac58c25"
     }
   ]
 }

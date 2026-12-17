@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-citadelle-de-vauvenargues",
+  "distanceKm": 10.1,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 585
+    },
+    {
+      "km": 0.8,
+      "elev": 610
+    },
+    {
+      "km": 1.5,
+      "elev": 660
+    },
+    {
+      "km": 2.3,
+      "elev": 696
+    },
+    {
+      "km": 2.9,
+      "elev": 656
+    },
+    {
+      "km": 3.8,
+      "elev": 620
+    },
+    {
+      "km": 4.5,
+      "elev": 588
+    },
+    {
+      "km": 5.3,
+      "elev": 591
+    },
+    {
+      "km": 6,
+      "elev": 600
+    },
+    {
+      "km": 6.8,
+      "elev": 647
+    },
+    {
+      "km": 7.6,
+      "elev": 692
+    },
+    {
+      "km": 7.7,
+      "elev": 699
+    },
+    {
+      "km": 8.3,
+      "elev": 669
+    },
+    {
+      "km": 9.1,
+      "elev": 628
+    },
+    {
+      "km": 9.9,
+      "elev": 593
+    },
+    {
+      "km": 10.1,
+      "elev": 585
+    }
+  ]
+}

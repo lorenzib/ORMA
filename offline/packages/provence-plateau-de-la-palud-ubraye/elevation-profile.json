@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plateau-de-la-palud-ubraye",
+  "distanceKm": 9.1,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 985
+    },
+    {
+      "km": 0.7,
+      "elev": 1143
+    },
+    {
+      "km": 1.4,
+      "elev": 1210
+    },
+    {
+      "km": 2.1,
+      "elev": 1218
+    },
+    {
+      "km": 2.8,
+      "elev": 1263
+    },
+    {
+      "km": 3.4,
+      "elev": 1248
+    },
+    {
+      "km": 4.1,
+      "elev": 1225
+    },
+    {
+      "km": 4.8,
+      "elev": 1242
+    },
+    {
+      "km": 5.4,
+      "elev": 1271
+    },
+    {
+      "km": 5.8,
+      "elev": 1294
+    },
+    {
+      "km": 6.1,
+      "elev": 1283
+    },
+    {
+      "km": 6.8,
+      "elev": 1250
+    },
+    {
+      "km": 7.5,
+      "elev": 1229
+    },
+    {
+      "km": 8.2,
+      "elev": 1074
+    },
+    {
+      "km": 8.9,
+      "elev": 967
+    },
+    {
+      "km": 9,
+      "elev": 967
+    },
+    {
+      "km": 9.1,
+      "elev": 982
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "giudicarie-val-benolina-bocca",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.8,
+    "ascentM": 442,
+    "highestPointM": 1916,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.008191,
+    "lng": 10.653235,
+    "label": "The parking space at Coradure, just past the huts, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board grades the walk T2: early in summer the path in the middle of the valley can be hard to see in the tall grass for short stretches, and the last climb to the Bocca is up open meadow. Follow the red and white waymarks and keep your dog close.",
+    "Cows graze in the valley in summer: keep your dog on a short lead near them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Val Benolina to the Bocca di Benolina": "La Val Benolina fino alla Bocca di Benolina",
+    "The parking space at Coradure, just past the huts, the published start": "Lo spazio per parcheggiare a Coradure, subito dopo le baite, la partenza indicata",
+    "The board grades the walk T2: early in summer the path in the middle of the valley can be hard to see in the tall grass for short stretches, and the last climb to the Bocca is up open meadow. Follow the red and white waymarks and keep your dog close.": "L’ente classifica il percorso T2: a inizio estate il sentiero a metà valle può essere poco visibile nell’erba alta per brevi tratti, e l’ultima salita alla Bocca è su prato aperto. Segui i segnavia bianchi e rossi e tieni il cane vicino.",
+    "Cows graze in the valley in summer: keep your dog on a short lead near them.": "D’estate le vacche pascolano nella valle: vicino a loro tieni il cane al guinzaglio corto."
+  }
+}

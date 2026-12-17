@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mm-91036",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.31,
+    "ascentM": 252,
+    "highestPointM": 1974,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 44.110661,
+    "lng": 6.957875,
+    "label": "The Col de l’Espaul car park above Valberg (1,748 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.",
+    "Marmots live on the terraces: keep your dog on a lead so it doesn’t chase them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hamlet of La Colle from the Col de l’Espaul, Valberg": "La frazione di La Colle dal Col de l’Espaul, Valberg",
+    "The Col de l’Espaul car park above Valberg (1,748 m), the published start": "Il parcheggio del Col de l’Espaul sopra Valberg (1.748 m), la partenza ufficiale",
+    "Guard dogs (patous) protect the sheep on the summer pastures: keep your dog on a lead, walk round the flock and stop calmly if a patou comes to check you.": "Sui pascoli estivi le greggi sono protette da cani da guardiania (patou): tieni il cane al guinzaglio, aggira il gregge e fermati con calma se un patou si avvicina a controllarti.",
+    "Marmots live on the terraces: keep your dog on a lead so it doesn’t chase them.": "Sui terrazzamenti vivono le marmotte: tieni il cane al guinzaglio perché non le insegua."
+  }
+}

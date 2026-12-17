@@ -29,9 +29,9 @@ if(location.protocol !== 'file:' && location.pathname === '/index.html'){
    Firebase resolves. The homepage controller clears the class once real
    auth answers. */
 try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement.classList.add('early-member');}catch(e){}</script>
-<link rel="stylesheet" href="/styles.css?v=20261214-1">
+<link rel="stylesheet" href="/styles.css?v=20261216-1">
 <link rel="stylesheet" href="/homepage-mobile.css?v=20260916-1">
-  <link rel="stylesheet" href="/homepage-editorial.css?v=20261214-2">
+  <link rel="stylesheet" href="/homepage-editorial.css?v=20261216-2">
 <link rel="stylesheet" href="/geo-filters.css?v=20260904-1">
 <link rel="stylesheet" href="/discovery-filters.css">
 </head>
@@ -108,6 +108,20 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
               <label><input type="radio" name="hpDfAge" value="senior"><span><b data-i18n="hp.df.senior">Anziano</b><small data-i18n="hp.df.seniorSub">9 anni e più</small></span></label>
             </div>
           </fieldset>
+          <!-- One optional health line (owner, 16 Dec 2026): a guest's dog with bad
+               joints or a flat nose must not get a healthy dog's scores. -->
+          <details class="hp-df-health" id="hpDfHealth">
+            <summary><span><b data-i18n="hp.df.healthQ">C’è qualcosa a cui fare attenzione?</b><small class="hp-df-health-closed" data-i18n="hp.df.healthSub">Facoltativo: articolazioni, cuore, caldo…</small><small class="hp-df-health-open" data-i18n="hp.df.healthOpenSub">Spunta ciò che vale. Ogni voce cambia i punteggi.</small></span></summary>
+            <div class="hp-df-conds">
+              <label><input type="checkbox" name="hpDfCond" value="joints"><span data-i18n="hp.df.cond.joints">Articolazioni o schiena</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="recovering"><span data-i18n="hp.df.cond.recovering">In recupero da un infortunio</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="cardiac"><span data-i18n="hp.df.cond.cardiac">Problemi di cuore</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="overweight"><span data-i18n="hp.df.cond.overweight">Sovrappeso</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="heat"><span data-i18n="hp.df.cond.heat">Soffre il caldo, muso schiacciato</span></label>
+              <label><input type="checkbox" name="hpDfCond" value="vision"><span data-i18n="hp.df.cond.vision">Vista o udito deboli</span></label>
+            </div>
+            <p class="hp-df-effect" id="hpDfEffect" aria-live="polite" hidden></p>
+          </details>
           <button type="submit" class="hp-df-go hp-df-go--wide" id="hpDfShow">Mostra le passeggiate del tuo cane</button>
           <p class="hp-df-later" id="hpDfLater">Potrai aggiungere altro sul tuo cane quando vuoi.</p>
         </form>
@@ -237,13 +251,11 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <div id="liDogList"></div>
           <button type="button" class="li-menu-item" id="liAddDogBtn" data-i18n="mobile.addDog">＋ Aggiungi un altro cane</button>
           <a class="li-menu-item" id="liManageLink" href="/account.html?next=%2F" hidden data-i18n="page.index.setUpYourDogsProfile">Configura il profilo del tuo cane</a>
-          <div class="li-menu-div" role="separator"></div>
-          <a class="li-menu-item" href="/saved.html" data-i18n="mobile.savedTrails">Sentieri salvati</a>
-          <a class="li-menu-item" href="/downloads.html" data-i18n="mobile.downloads">Mappe offline</a>
-          <!-- The last trails opened, where the rest of this dog's things are.
-               Empty until one is, and it says so rather than showing nothing. -->
-          <div class="li-menu-kick" data-i18n="mobile.recentlyViewed">Visti di recente</div>
-          <div id="liRecentList"><span class="li-menu-note" data-i18n="page.index.trailsYouOpenWillAppear">I sentieri che apri appariranno qui.</span></div>
+          <!-- Saved and Offline maps are not repeated here (owner, 16 Dec
+               2026): Saved is in the top bar and holds the offline maps.
+               The last trails opened show only once there is one. -->
+          <div class="li-menu-kick" id="liRecentKick" data-i18n="mobile.recentlyViewed" hidden>Visti di recente</div>
+          <div id="liRecentList" hidden></div>
           <div class="li-menu-div" role="separator"></div>
           <a class="li-menu-item" href="/settings.html" data-i18n="mobile.settings">Impostazioni account</a>
           <div class="li-menu-div" role="separator"></div>
@@ -387,6 +399,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
         <div class="li-fhead">
           <span data-i18n="browse.filters.title">Filtra sentieri</span>
           <button type="button" id="liFiltersReset" data-i18n="browse.filters.resetAll">Azzera tutto</button>
+          <button type="button" id="liFiltersClose" class="li-fclose" aria-label="Chiudi" data-i18n-aria-label="hp.wizard.close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
         </div>
         <div class="li-fsec" data-i18n="browse.filters.quick">Filtri rapidi</div>
         <div class="li-quick-filters" aria-label="Filtri rapidi per il cane" data-i18n-aria-label="browse.quick.aria">
@@ -547,9 +560,9 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
   <div class="hp-wiz-modal">
     <div class="hp-wiz-head">
       <button type="button" id="hpWizClose" class="hp-wiz-close" aria-label="Chiudi" data-i18n-aria-label="hp.wizard.close">&times;</button>
-      <div class="hp-wiz-step" id="hpWizStepLabel" role="status" aria-live="polite" data-i18n="page.index.step1Of3">Passo 1 di 3</div>
+      <div class="hp-wiz-step" id="hpWizStepLabel" role="status" aria-live="polite">Step 1 of 2</div>
       <h2 id="hpWizTitle" data-i18n="hp.wizard.title">Parlaci del tuo cane</h2>
-      <div class="hp-wiz-bars"><span id="hpWizBar1"></span><span id="hpWizBar2"></span><span id="hpWizBar3"></span></div>
+      <div class="hp-wiz-bars"><span id="hpWizBar1"></span><span id="hpWizBar2"></span></div>
     </div>
     <div class="hp-wiz-body" id="hpWizBody"></div>
     <div class="hp-wiz-foot">
@@ -624,7 +637,7 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 
 <script src="/mobile-nav.js?v=20261214-2"></script>
 <script src="/accessibility-runtime.js?v=20260815-4" defer></script>
-<script src="/i18n.js?v=20261214-3"></script>
+<script src="/i18n.js?v=20261216-1"></script>
 <script type="module" src="/firebase-init.js?v=20261209-1"></script>
 <script src="/icon-system.js?v=20260901-1" defer></script>
 <script src="/orma-icons.js?v=20261204-1" defer></script>
@@ -661,15 +674,20 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
 <script src="/map-style.js?v=20261120-3" defer></script>
 <script src="/basemap-poi-click.js" defer></script>
 <script src="/dog-routes-layer.js?v=20260826-1" defer></script>
-<script src="/explore-map.js?v=20261207-1" defer></script>
+<script src="/explore-map.js?v=20261216-1" defer></script>
 <script src="/browse-map.js?v=20261120-1" defer></script>
 <script src="/trail-access-directions.js?v=20260815-4" defer></script>
 <script src="/trail-route-refs.js?v=20261119-5" defer></script>
 <script src="/area-dropdown.js" defer></script>
-<script src="/script.js?v=20261214-2" defer></script>
+<script src="/script.js?v=20261216-2" defer></script>
+<!-- The phone website has the app's Explore (owner, 16 Dec 2026): the Where
+     sheet, the search in the header, and Layers and Terrain on the map. Both
+     scripts do nothing on a wider screen. -->
+<script src="/app-screens.js?v=20261216-1" defer></script>
+<script src="/app-explore.js?v=20261216-1" defer></script>
 <script src="/dog-wizard.js?v=20260917-1" defer></script>
 <script src="/collections-data.js?v=20261210-1" defer></script>
-<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261214-1" defer></script><script src="/homepage-dog-first.js?v=20261211-1" defer></script>
-<script src="/homepage-mobile.js?v=20261120-om1" defer></script>
+<script src="/trail-weather-window.js?v=20261106-2"></script><script src="/homepage-conditions.js?v=20260908-2"></script><script src="/homepage-search.js?v=20261216-1" defer></script><script src="/homepage-dog-first.js?v=20261211-1" defer></script>
+<script src="/homepage-mobile.js?v=20261216-1" defer></script>
 </body>
 </html>

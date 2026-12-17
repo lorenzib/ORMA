@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-molines-en-queyras-bois-de-l-eyssard",
+  "distanceKm": 4.3,
+  "ascentM": 323,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1730
+    },
+    {
+      "km": 0.3,
+      "elev": 1776
+    },
+    {
+      "km": 0.6,
+      "elev": 1873
+    },
+    {
+      "km": 1,
+      "elev": 1910
+    },
+    {
+      "km": 1.3,
+      "elev": 1926
+    },
+    {
+      "km": 1.6,
+      "elev": 1948
+    },
+    {
+      "km": 2,
+      "elev": 2002
+    },
+    {
+      "km": 2.1,
+      "elev": 2029
+    },
+    {
+      "km": 2.2,
+      "elev": 2016
+    },
+    {
+      "km": 2.6,
+      "elev": 1951
+    },
+    {
+      "km": 2.9,
+      "elev": 1957
+    },
+    {
+      "km": 3.2,
+      "elev": 1915
+    },
+    {
+      "km": 3.5,
+      "elev": 1878
+    },
+    {
+      "km": 3.8,
+      "elev": 1795
+    },
+    {
+      "km": 4.2,
+      "elev": 1738
+    },
+    {
+      "km": 4.3,
+      "elev": 1730
+    }
+  ]
+}

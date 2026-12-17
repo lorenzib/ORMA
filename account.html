@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261214-1">
+<link rel="stylesheet" href="styles.css?v=20261216-1">
 <style>
   /* Account area, 3 Dec redesign: one page, a side menu, one section at a time. */
   .acct-wrap{max-width:1160px;margin:0 auto;padding:28px 32px 96px;}
@@ -184,15 +184,23 @@
   .btn-g{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:var(--btn-h);box-sizing:border-box;padding:0 20px;border-radius:var(--btn-radius);border:1.5px solid var(--paper-line);background:#fff;color:var(--ink);font:600 15px 'Inter',sans-serif;cursor:pointer;}
   .btn-g:hover{border-color:var(--accent);}
 
-  /* Phones and narrow windows: the menu becomes a row you can swipe. */
+  .aa-up{display:none;}
+  /* Phones and narrow windows (owner, 16 Dec 2026): Account opens as a plain
+     list, and each line opens its page with "← Account" above it. It was a
+     row to swipe sideways, which hid most of the settings off-screen.
+     account-area.js sets body.aa-list while the list is showing. */
   @media (max-width:900px){
     .acct-wrap{padding:20px 16px 72px;}
     .aa-frame{grid-template-columns:minmax(0,1fr);gap:16px;}
-    .aa-side{position:sticky;top:var(--topnav-sticky-offset,64px);z-index:20;display:flex;align-items:center;gap:4px;margin:0 -16px;padding:8px 12px;border-radius:0;border-left:0;border-right:0;overflow-x:auto;-webkit-overflow-scrolling:touch;}
-    .aa-side__hd,.aa-side hr{display:none;}
-    .aa-doglist{display:flex;gap:4px;flex:none;}
-    .aa-item{width:auto;flex:none;white-space:nowrap;}
-    .aa-item small{display:none;}
+    .aa-side{position:static;padding:6px;}
+    body:not(.aa-list) .aa-side{display:none;}
+    body.aa-list .aa-main{display:none;}
+    body:not(.aa-list) #accountH1{display:none;}
+    .aa-up{display:inline-flex;align-items:center;min-height:44px;margin:-8px 0 4px;padding:0;border:0;background:none;color:#3E6E85;font:700 15px/1.2 'Inter',sans-serif;cursor:pointer;}
+    body.aa-list .aa-up{display:none;}
+    .aa-item{min-height:48px;}
+    .aa-item[aria-current="true"]{background:none;font-weight:500;}
+    .aa-item[data-acct-go]::after,.aa-doglist .aa-item::after{content:"\203A";margin-left:auto;padding-left:8px;color:var(--ink-soft);font:600 20px/1 'Inter',sans-serif;}
     .aa-grid,.aa-checks{grid-template-columns:1fr;}
     .aa-tiles,.aa-means{grid-template-columns:1fr;}
     .aa-means>div{border-left:0;border-top:1px solid var(--paper-line);}
@@ -252,6 +260,7 @@
     </nav>
 
     <div class="aa-main">
+      <button type="button" class="aa-up" id="acctUp" data-i18n="acct.backToAccount">← Account</button>
 
       <!-- ============ A DOG ============ -->
       <section id="profileDesign" data-acct-panel="dog">
@@ -291,8 +300,8 @@
               <label class="aa-f"><span data-i18n="account.profile.name">Name</span><input id="profileName" placeholder="Your dog's name" data-i18n-ph="account.profile.namePlaceholder" autocomplete="off"></label>
               <label class="aa-f"><span data-i18n="account.profile.breed">Breed</span><span id="profileBreedChips" class="breed-selection"></span><input id="profileBreed" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="profileBreedList" autocomplete="off" placeholder="Start typing a breed…" data-i18n-ph="account.profile.breedPlaceholder"><span id="profileBreedList" class="breed-suggestions" role="listbox" hidden></span><small class="aa-note" data-i18n="acct.breedHelp">Pick more than one for a mix. Breed changes the score only through build, never temperament.</small></label>
               <div class="aa-f"><label for="dogDob" data-i18n="account.birthday">Birthday</label><input type="date" id="dogDob"><p class="aa-note" id="ageHint" data-i18n="account.age.addBirthday">Add a birthday to estimate age</p></div>
-              <label class="aa-f" id="acctAgeBandField"><span data-i18n="acct.ageRange">Age range</span><select id="profileAge"><option value="u1" data-i18n="account.profile.underOne">Under 1</option><option value="1-2">1–2</option><option value="3-4" selected>3–4</option><option value="5-6">5–6</option><option value="7-8">7–8</option><option value="9-10">9–10</option><option value="11-12">11–12</option><option value="13plus">13+</option></select><small class="aa-note" data-i18n="acct.ageRangeHint">Used when there is no birthday.</small></label>
-              <label class="aa-f"><span data-i18n="account.weight">Weight</span><select id="profileWeight"><option value="u5" data-i18n="account.profile.under5kg">Under 5 kg</option><option value="5-10">5–10 kg</option><option value="10-15">10–15 kg</option><option value="15-20">15–20 kg</option><option value="20-30" selected>20–30 kg</option><option value="30-40">30–40 kg</option><option value="40-55">40–55 kg</option><option value="55plus">55 kg+</option></select></label>
+              <label class="aa-f" id="acctAgeBandField"><span data-i18n="acct.ageRange">Age range</span><select id="profileAge"><option value="" selected data-i18n="acct.choose">Choose…</option><option value="u1" data-i18n="account.profile.underOne">Under 1</option><option value="1-2">1–2</option><option value="3-4">3–4</option><option value="5-6">5–6</option><option value="7-8">7–8</option><option value="9-10">9–10</option><option value="11-12">11–12</option><option value="13plus">13+</option></select><small class="aa-note" data-i18n="acct.ageRangeHint">Used when there is no birthday.</small></label>
+              <label class="aa-f"><span data-i18n="account.weight">Weight</span><select id="profileWeight"><option value="" selected data-i18n="acct.choose">Choose…</option><option value="u5" data-i18n="account.profile.under5kg">Under 5 kg</option><option value="5-10">5–10 kg</option><option value="10-15">10–15 kg</option><option value="15-20">15–20 kg</option><option value="20-30">20–30 kg</option><option value="30-40">30–40 kg</option><option value="40-55">40–55 kg</option><option value="55plus">55 kg+</option></select></label>
               <div class="aa-f aa-wide"><span class="aa-lab" data-i18n="acct.photos">Photos</span>
                 <div id="dogPhotoGallery" class="aa-photos" aria-label="Photos for this dog" data-i18n-aria-label="page.account.photosForThisDog">
                   <button type="button" id="dogPhotoAddBtn" class="btn btn--secondary btn--sm" data-i18n="page.account.addPhotos">＋ Add photos</button>
@@ -313,7 +322,7 @@
           <div class="aa-card">
             <h3 data-i18n="account.profile.fitness">Fitness</h3>
             <p class="aa-hint" data-i18n="acct.fitnessHelp">Sets how far and how steep a walk can be before the score drops.</p>
-            <div id="profileFitness" class="aa-tiles"><button type="button" class="aa-tile" data-fitness="low"><b data-i18n="account.fitness.low">Low</b><small data-i18n="account.profile.fitnessLow">Short flat walks, cap 5 km</small></button><button type="button" class="aa-tile on" data-fitness="moderate"><b data-i18n="account.fitness.moderate">Moderate</b><small data-i18n="account.profile.fitnessModerate">A couple of hours, some climbing, cap 10 km</small></button><button type="button" class="aa-tile" data-fitness="high"><b data-i18n="account.fitness.high">High</b><small data-i18n="account.profile.fitnessHigh">All-day routes, happy on rock, no cap</small></button></div>
+            <div id="profileFitness" class="aa-tiles"><button type="button" class="aa-tile" data-fitness="low"><b data-i18n="account.fitness.low">Low</b><small data-i18n="account.profile.fitnessLow">Short flat walks, cap 5 km</small></button><button type="button" class="aa-tile on" data-fitness="moderate"><b data-i18n="account.fitness.moderate">Moderate</b><small data-i18n="account.profile.fitnessModerate">A couple of hours, some climbing, cap 10 km</small></button><button type="button" class="aa-tile" data-fitness="high"><b data-i18n="account.fitness.high">High</b><small data-i18n="account.profile.fitnessHigh">All-day routes, happy on rock, cap 18 km</small></button></div>
           </div>
           <div class="aa-card">
             <h3 data-i18n="account.profile.health">Health conditions</h3>
@@ -461,7 +470,7 @@
         <div id="downloadsEmpty" class="empty-state" hidden>
           <p class="empty-state__title" data-i18n="downloads.empty.title">No downloaded trails on this device</p>
           <p class="empty-state__copy" data-i18n="downloads.empty.copy">Open a supported trail while online and choose its offline download option.</p>
-          <div class="empty-state__actions"><a href="browse-trails.html" class="btn btn--primary" data-i18n="downloads.empty.action">Browse all trails</a></div>
+          <div class="empty-state__actions"><a href="browse-trails.html" class="btn btn--primary" data-i18n="downloads.empty.action">Explore trails</a></div>
         </div>
         <div id="downloadsError" class="empty-state" hidden>
           <p class="empty-state__title" data-i18n="downloads.error.title">Offline maps could not be checked</p>
@@ -615,7 +624,7 @@
 </footer>
 
 <script src="orma-icons.js?v=20261204-1"></script>
-<script src="i18n.js?v=20261214-3"></script>
+<script src="i18n.js?v=20261216-1"></script>
 <script src="auth-watchdog.js?v=20261119-1"></script>
 <script src="offline-packages.js"></script>
 <script src="local-data.js?v=20260815-4"></script>

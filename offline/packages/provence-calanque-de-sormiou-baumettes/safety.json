@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-calanque-de-sormiou-baumettes",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 227,
+    "highestPointM": 177,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.22515,
+    "lng": 5.416919,
+    "label": "The terminus of bus 22 at Les Baumettes (Marseille), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.",
+    "The path is in full sun all the way: the park says to carry at least 2 litres of water and cover up; walk early in summer, carry plenty of water for your dog and keep away from hot rock.",
+    "About 2.4 km of the walk there and back is mapped as a mountain path (T2), and the park says the climb back from Sormiou is tiring: keep your dog close and take it slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Calanque de Sormiou over the Col des Baumettes from Les Baumettes": "Calanque de Sormiou per il Col des Baumettes da Les Baumettes",
+    "The terminus of bus 22 at Les Baumettes (Marseille), the published start": "Il capolinea del bus 22 a Les Baumettes (Marsiglia), la partenza ufficiale",
+    "From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go.": "Dal 1° giugno al 30 settembre la prefettura delle Bouches-du-Rhône chiude i massicci nei giorni di forte rischio incendi (rosso): controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/bouches-du-rhone prima di partire.",
+    "The path is in full sun all the way: the park says to carry at least 2 litres of water and cover up; walk early in summer, carry plenty of water for your dog and keep away from hot rock.": "Il sentiero è al sole per tutto il percorso: il parco dice di portare almeno 2 litri d’acqua e di coprirsi; d’estate cammina presto, porta molta acqua per il cane e tienilo lontano dalle rocce roventi.",
+    "About 2.4 km of the walk there and back is mapped as a mountain path (T2), and the park says the climb back from Sormiou is tiring: keep your dog close and take it slowly.": "Circa 2,4 km dell’andata e ritorno sono segnati come sentiero di montagna (T2), e il parco dice che la risalita da Sormiou è faticosa: tieni il cane vicino e vai con calma."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-san-romolo-monte-bignone",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 505,
+    "highestPointM": 1276,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 43.857741,
+    "lng": 7.726985,
+    "label": "The square of San Romolo above Sanremo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "The first and last 300 m or so are on the village road of San Romolo, and the path crosses a road once: keep your dog close.",
+    "The woods round San Romolo are popular with mountain bikers: keep your dog close and give way.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Romolo to Monte Bignone above Sanremo": "Da San Romolo al Monte Bignone sopra Sanremo",
+    "The square of San Romolo above Sanremo, the published start": "La piazza di San Romolo sopra Sanremo, la partenza indicata",
+    "About 4 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 4 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The first and last 300 m or so are on the village road of San Romolo, and the path crosses a road once: keep your dog close.": "I primi e gli ultimi 300 m circa sono sulla strada del paese di San Romolo, e il sentiero attraversa una volta una strada: tieni il cane vicino.",
+    "The woods round San Romolo are popular with mountain bikers: keep your dog close and give way.": "I boschi intorno a San Romolo sono frequentati dalle mountain bike: tieni il cane vicino e dai la precedenza."
+  }
+}

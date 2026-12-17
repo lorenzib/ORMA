@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casciantanee-bocchetta-di-vallunga",
   "name": "Bocchetta di Vallunga from Casciantanée",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:30.406Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:46:34.758Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 294139,
+  "packageBytes": 323129,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84373,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1639,
-    "edgeCount": 1649,
-    "trailNodeCount": 176,
+    "nodeCount": 1558,
+    "edgeCount": 1564,
+    "trailNodeCount": 173,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Bocchetta di Vallunga from Casciantanée OSM offline map",
       "url": "map.svg",
-      "bytes": 71519,
-      "sha256": "b9b2e4f1f591a778ffdabcdcec8edc09a00c052376689c017775fad2cd2faf87"
+      "bytes": 104356,
+      "sha256": "ae6551662f5b2295cffb70056548cfcfbf9be8e38541d7c5e3767118b375e02a"
     },
     {
       "role": "route",
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Bocchetta di Vallunga from Casciantanée routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 75588,
-      "sha256": "c49ed1c95141ffe53c28988785f92867ebca8c9b463ca8227ae66de04ecd1a0d"
+      "bytes": 71741,
+      "sha256": "3aadd4a40f078275213fb62dd997251228d4a011e7469c8f48d11b352a19e934"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Bocchetta di Vallunga from Casciantanée safety information",
       "url": "safety.json",
       "bytes": 1712,
-      "sha256": "c008e9942596ea5d3b8026e42ff5788011e071daa5cad5e64f4dc82d489e24c9"
+      "sha256": "8987436f763771e9b73a6f82711b9d3b3742f441ca1bb1dddd9af66fd830fb5a"
     }
   ]
 }

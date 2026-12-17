@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-alpe-di-colonno-alpe-di-sala",
   "name": "Alpe di Sala from Alpe di Colonno",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:47.605Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:53:15.332Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 386186,
@@ -217,7 +217,7 @@
       "label": "Alpe di Sala from Alpe di Colonno routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 16564,
-      "sha256": "71f770467e1a46784c5a5c564cdbedb4444a37c90f77472bde57cb0fa7a3947d"
+      "sha256": "3498b94fda5d27eb3651952865c0ef411743444b99657061054cf3b35a45f2bd"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Alpe di Sala from Alpe di Colonno safety information",
       "url": "safety.json",
       "bytes": 1740,
-      "sha256": "4afd5b8bfc3408ca13d1ce1a582d216f19bb96c9cb7f70a15ee160baf91d0e31"
+      "sha256": "a585a37ed2b0bb89b0217b8f2b61b768c8bebb44d1352b5f7055aa51bb75bd5b"
     }
   ]
 }

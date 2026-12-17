@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bergia-meira-cucet",
   "name": "Meira Cucet from Bergia",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:01.441Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:06:44.572Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 440988,
@@ -217,7 +217,7 @@
       "label": "Meira Cucet from Bergia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 51657,
-      "sha256": "5816f6f4b7fedf06eb0c4d33670add08b11c0c992025e854c16c94201aa0f2ef"
+      "sha256": "ac552bfd7845d18f754d0229ff89ca248ab0641797922c1cce69b9d832836c3a"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Meira Cucet from Bergia safety information",
       "url": "safety.json",
       "bytes": 2327,
-      "sha256": "94ee210bcc2e67edc695c70540234ae90cb88b1b7f4c805b6896b94c04112add"
+      "sha256": "e9e438f4b4c6f4ad6e447e42a1063a6d92869c309a6e65f1c994900bd4110251"
     }
   ]
 }

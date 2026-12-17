@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-ramaz-vallon-de-tamie",
+  "distanceKm": 7.8,
+  "ascentM": 439,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1090
+    },
+    {
+      "km": 0.6,
+      "elev": 1133
+    },
+    {
+      "km": 1.1,
+      "elev": 1200
+    },
+    {
+      "km": 1.2,
+      "elev": 1179
+    },
+    {
+      "km": 1.8,
+      "elev": 1075
+    },
+    {
+      "km": 2.4,
+      "elev": 965
+    },
+    {
+      "km": 3,
+      "elev": 835
+    },
+    {
+      "km": 3.3,
+      "elev": 816
+    },
+    {
+      "km": 3.5,
+      "elev": 831
+    },
+    {
+      "km": 4.1,
+      "elev": 900
+    },
+    {
+      "km": 4.7,
+      "elev": 910
+    },
+    {
+      "km": 5.3,
+      "elev": 847
+    },
+    {
+      "km": 5.9,
+      "elev": 874
+    },
+    {
+      "km": 6.4,
+      "elev": 906
+    },
+    {
+      "km": 7.1,
+      "elev": 984
+    },
+    {
+      "km": 7.6,
+      "elev": 1070
+    },
+    {
+      "km": 7.8,
+      "elev": 1090
+    }
+  ]
+}

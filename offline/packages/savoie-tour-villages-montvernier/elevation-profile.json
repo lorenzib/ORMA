@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-tour-villages-montvernier",
+  "distanceKm": 4.5,
+  "ascentM": 260,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 797
+    },
+    {
+      "km": 0.3,
+      "elev": 811
+    },
+    {
+      "km": 0.7,
+      "elev": 875
+    },
+    {
+      "km": 1,
+      "elev": 910
+    },
+    {
+      "km": 1.4,
+      "elev": 951
+    },
+    {
+      "km": 1.6,
+      "elev": 985
+    },
+    {
+      "km": 2,
+      "elev": 1007
+    },
+    {
+      "km": 2.3,
+      "elev": 1007
+    },
+    {
+      "km": 2.7,
+      "elev": 1030
+    },
+    {
+      "km": 2.9,
+      "elev": 1046
+    },
+    {
+      "km": 3,
+      "elev": 998
+    },
+    {
+      "km": 3.3,
+      "elev": 960
+    },
+    {
+      "km": 3.7,
+      "elev": 916
+    },
+    {
+      "km": 4,
+      "elev": 838
+    },
+    {
+      "km": 4.4,
+      "elev": 797
+    },
+    {
+      "km": 4.5,
+      "elev": 797
+    }
+  ]
+}

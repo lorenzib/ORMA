@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-grand-clot-les-portes-de-morgon",
+  "distanceKm": 4.2,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1663
+    },
+    {
+      "km": 0.3,
+      "elev": 1698
+    },
+    {
+      "km": 0.6,
+      "elev": 1726
+    },
+    {
+      "km": 1,
+      "elev": 1781
+    },
+    {
+      "km": 1.3,
+      "elev": 1866
+    },
+    {
+      "km": 1.6,
+      "elev": 1919
+    },
+    {
+      "km": 1.7,
+      "elev": 1951
+    },
+    {
+      "km": 2,
+      "elev": 1914
+    },
+    {
+      "km": 2.2,
+      "elev": 1907
+    },
+    {
+      "km": 2.5,
+      "elev": 1950
+    },
+    {
+      "km": 2.8,
+      "elev": 1890
+    },
+    {
+      "km": 3.2,
+      "elev": 1799
+    },
+    {
+      "km": 3.5,
+      "elev": 1733
+    },
+    {
+      "km": 3.8,
+      "elev": 1696
+    },
+    {
+      "km": 4.1,
+      "elev": 1671
+    },
+    {
+      "km": 4.2,
+      "elev": 1663
+    }
+  ]
+}

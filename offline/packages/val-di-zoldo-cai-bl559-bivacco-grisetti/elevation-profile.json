@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "val-di-zoldo-cai-bl559-bivacco-grisetti",
+  "distanceKm": 6.4,
+  "ascentM": 735,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1254
+    },
+    {
+      "km": 0.5,
+      "elev": 1285
+    },
+    {
+      "km": 1,
+      "elev": 1374
+    },
+    {
+      "km": 1.5,
+      "elev": 1507
+    },
+    {
+      "km": 1.9,
+      "elev": 1630
+    },
+    {
+      "km": 2.4,
+      "elev": 1752
+    },
+    {
+      "km": 2.9,
+      "elev": 1920
+    },
+    {
+      "km": 3.2,
+      "elev": 1985
+    },
+    {
+      "km": 3.3,
+      "elev": 1964
+    },
+    {
+      "km": 3.8,
+      "elev": 1816
+    },
+    {
+      "km": 4.3,
+      "elev": 1699
+    },
+    {
+      "km": 4.8,
+      "elev": 1553
+    },
+    {
+      "km": 5.2,
+      "elev": 1410
+    },
+    {
+      "km": 5.7,
+      "elev": 1289
+    },
+    {
+      "km": 6.2,
+      "elev": 1269
+    },
+    {
+      "km": 6.4,
+      "elev": 1254
+    }
+  ]
+}

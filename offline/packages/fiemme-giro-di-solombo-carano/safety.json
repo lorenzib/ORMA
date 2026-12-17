@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-giro-di-solombo-carano",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.7,
+    "ascentM": 200,
+    "highestPointM": 1351,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.294966,
+    "lng": 11.428732,
+    "label": "The car park just past the Maso Bortolotti at Calvello, above Carano, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.3090087,
+      "lng": 11.4281916,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3078372,
+      "lng": 11.4325365,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.3035214,
+      "lng": 11.4417469,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather.",
+    "About 2 km of the loop runs on the asphalt lanes of Via Prabocolo and Pozze di Sopra, where farm vehicles and residents drive: keep your dog on a short lead there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Solombo loop through the woods above Carano": "Il giro di Solombo nei boschi sopra Carano",
+    "The car park just past the Maso Bortolotti at Calvello, above Carano, the published start": "Il parcheggio subito dopo il Maso Bortolotti a Calvello, sopra Carano, la partenza indicata",
+    "The board warns that the way may not be trodden or cleared of snow; after fresh snow it suggests microspikes, and watch for icy patches in frosty weather.": "L’ente avverte che il percorso potrebbe non essere battuto o sgombero dalla neve; con neve fresca consiglia i ramponcini da ghiaccio, e fai attenzione ai tratti ghiacciati in condizioni di gelo.",
+    "About 2 km of the loop runs on the asphalt lanes of Via Prabocolo and Pozze di Sopra, where farm vehicles and residents drive: keep your dog on a short lead there.": "Circa 2 km del giro seguono le stradine asfaltate di via Prabocolo e Pozze di Sopra, dove passano mezzi agricoli e residenti: lì tieni il cane al guinzaglio corto."
+  }
+}

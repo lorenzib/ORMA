@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-escoubaye-la-breole",
+  "distanceKm": 4.6,
+  "ascentM": 212,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 931
+    },
+    {
+      "km": 0.4,
+      "elev": 933
+    },
+    {
+      "km": 0.7,
+      "elev": 963
+    },
+    {
+      "km": 1.1,
+      "elev": 984
+    },
+    {
+      "km": 1.4,
+      "elev": 953
+    },
+    {
+      "km": 1.8,
+      "elev": 988
+    },
+    {
+      "km": 2.1,
+      "elev": 918
+    },
+    {
+      "km": 2.4,
+      "elev": 858
+    },
+    {
+      "km": 2.8,
+      "elev": 901
+    },
+    {
+      "km": 3.1,
+      "elev": 863
+    },
+    {
+      "km": 3.4,
+      "elev": 854
+    },
+    {
+      "km": 3.5,
+      "elev": 857
+    },
+    {
+      "km": 3.8,
+      "elev": 874
+    },
+    {
+      "km": 4.1,
+      "elev": 893
+    },
+    {
+      "km": 4.5,
+      "elev": 937
+    },
+    {
+      "km": 4.6,
+      "elev": 931
+    }
+  ]
+}

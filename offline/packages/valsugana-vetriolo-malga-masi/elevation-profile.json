@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "valsugana-vetriolo-malga-masi",
+  "distanceKm": 7.2,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1519
+    },
+    {
+      "km": 0.6,
+      "elev": 1591
+    },
+    {
+      "km": 1.1,
+      "elev": 1655
+    },
+    {
+      "km": 1.7,
+      "elev": 1726
+    },
+    {
+      "km": 2.2,
+      "elev": 1748
+    },
+    {
+      "km": 2.7,
+      "elev": 1786
+    },
+    {
+      "km": 3.3,
+      "elev": 1724
+    },
+    {
+      "km": 3.8,
+      "elev": 1724
+    },
+    {
+      "km": 4.4,
+      "elev": 1757
+    },
+    {
+      "km": 4.9,
+      "elev": 1748
+    },
+    {
+      "km": 5.5,
+      "elev": 1726
+    },
+    {
+      "km": 6,
+      "elev": 1655
+    },
+    {
+      "km": 6.6,
+      "elev": 1591
+    },
+    {
+      "km": 7.1,
+      "elev": 1515
+    },
+    {
+      "km": 7.2,
+      "elev": 1506
+    }
+  ]
+}

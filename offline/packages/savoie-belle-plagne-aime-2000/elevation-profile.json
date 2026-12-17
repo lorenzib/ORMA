@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-belle-plagne-aime-2000",
+  "distanceKm": 14.8,
+  "ascentM": 289,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2065
+    },
+    {
+      "km": 0.4,
+      "elev": 2054
+    },
+    {
+      "km": 1.1,
+      "elev": 2104
+    },
+    {
+      "km": 2.2,
+      "elev": 2121
+    },
+    {
+      "km": 3.4,
+      "elev": 2118
+    },
+    {
+      "km": 4.5,
+      "elev": 2084
+    },
+    {
+      "km": 5.6,
+      "elev": 2110
+    },
+    {
+      "km": 6.7,
+      "elev": 2114
+    },
+    {
+      "km": 7.7,
+      "elev": 2093
+    },
+    {
+      "km": 8.8,
+      "elev": 2124
+    },
+    {
+      "km": 9.9,
+      "elev": 2106
+    },
+    {
+      "km": 11,
+      "elev": 2142
+    },
+    {
+      "km": 12.2,
+      "elev": 2125
+    },
+    {
+      "km": 13.3,
+      "elev": 2116
+    },
+    {
+      "km": 14.4,
+      "elev": 2057
+    },
+    {
+      "km": 14.8,
+      "elev": 2065
+    }
+  ]
+}

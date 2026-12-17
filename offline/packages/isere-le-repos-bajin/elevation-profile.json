@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-repos-bajin",
+  "distanceKm": 2.9,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 616
+    },
+    {
+      "km": 0.2,
+      "elev": 635
+    },
+    {
+      "km": 0.5,
+      "elev": 684
+    },
+    {
+      "km": 0.7,
+      "elev": 739
+    },
+    {
+      "km": 0.9,
+      "elev": 789
+    },
+    {
+      "km": 1.1,
+      "elev": 851
+    },
+    {
+      "km": 1.4,
+      "elev": 911
+    },
+    {
+      "km": 1.5,
+      "elev": 934
+    },
+    {
+      "km": 1.6,
+      "elev": 911
+    },
+    {
+      "km": 1.8,
+      "elev": 856
+    },
+    {
+      "km": 2,
+      "elev": 796
+    },
+    {
+      "km": 2.2,
+      "elev": 749
+    },
+    {
+      "km": 2.5,
+      "elev": 684
+    },
+    {
+      "km": 2.7,
+      "elev": 633
+    },
+    {
+      "km": 2.8,
+      "elev": 609
+    },
+    {
+      "km": 2.9,
+      "elev": 619
+    }
+  ]
+}

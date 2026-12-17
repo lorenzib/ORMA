@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-les-aires-places-chalet-de-roux",
+  "distanceKm": 4.6,
+  "ascentM": 427,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 904
+    },
+    {
+      "km": 0.1,
+      "elev": 902
+    },
+    {
+      "km": 0.4,
+      "elev": 945
+    },
+    {
+      "km": 0.7,
+      "elev": 987
+    },
+    {
+      "km": 1.1,
+      "elev": 1017
+    },
+    {
+      "km": 1.4,
+      "elev": 1105
+    },
+    {
+      "km": 1.7,
+      "elev": 1188
+    },
+    {
+      "km": 2.1,
+      "elev": 1278
+    },
+    {
+      "km": 2.3,
+      "elev": 1327
+    },
+    {
+      "km": 2.4,
+      "elev": 1310
+    },
+    {
+      "km": 2.8,
+      "elev": 1223
+    },
+    {
+      "km": 3.1,
+      "elev": 1140
+    },
+    {
+      "km": 3.4,
+      "elev": 1035
+    },
+    {
+      "km": 3.8,
+      "elev": 993
+    },
+    {
+      "km": 4.1,
+      "elev": 948
+    },
+    {
+      "km": 4.5,
+      "elev": 903
+    },
+    {
+      "km": 4.6,
+      "elev": 904
+    }
+  ]
+}

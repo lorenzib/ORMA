@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monferrato-dal-po-tappa-1b",
+  "distanceKm": 9.5,
+  "ascentM": 220,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 361
+    },
+    {
+      "km": 0.8,
+      "elev": 414
+    },
+    {
+      "km": 1.5,
+      "elev": 383
+    },
+    {
+      "km": 2.2,
+      "elev": 359
+    },
+    {
+      "km": 2.9,
+      "elev": 298
+    },
+    {
+      "km": 3.6,
+      "elev": 286
+    },
+    {
+      "km": 4,
+      "elev": 274
+    },
+    {
+      "km": 4.3,
+      "elev": 280
+    },
+    {
+      "km": 4.9,
+      "elev": 296
+    },
+    {
+      "km": 5.7,
+      "elev": 283
+    },
+    {
+      "km": 6.4,
+      "elev": 287
+    },
+    {
+      "km": 7.1,
+      "elev": 326
+    },
+    {
+      "km": 7.8,
+      "elev": 377
+    },
+    {
+      "km": 8.6,
+      "elev": 405
+    },
+    {
+      "km": 8.8,
+      "elev": 426
+    },
+    {
+      "km": 9.3,
+      "elev": 371
+    },
+    {
+      "km": 9.5,
+      "elev": 361
+    }
+  ]
+}

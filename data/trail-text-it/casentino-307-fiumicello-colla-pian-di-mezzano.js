@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at the Fiumicello car park: 3.9 km and about 430 m up to the Colla di Pian di Mezzano, then the same way back, about 3 h 25 in all, measured by ORMA. The mill is a nice short outing on its own.": "Parti dal parcheggio di Fiumicello: 3,9 km e circa 430 m di salita fino alla Colla di Pian di Mezzano, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurate da ORMA. Il mulino da solo è una bella breve uscita.",
   "Wolves, red deer, fallow deer, roe deer and wild boar live in these forests: keep your dog on a short lead and never let it chase wildlife": "In queste foreste vivono lupi, cervi, daini, caprioli e cinghiali: tieni il cane al guinzaglio corto e non lasciarlo mai inseguire gli animali selvatici",
   "Keep your dog away from the mill race and the rocks at the waterfall": "Tieni il cane lontano dal canale del mulino e dalle rocce della cascata",
-  "Track and mountain path": "Carrareccia e sentiero di montagna",
+  "Track and mountain path": "Pista e sentiero di montagna",
   "The car park in Fiumicello in the upper Rabbi valley, where park path 307 starts": "Il parcheggio di Fiumicello in alta valle del Rabbi, dove parte il sentiero 307 del Parco",
   "Route map of From Fiumicello up park path 307 past the Mengozzi mill to the Pian di Mezzano pass: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fiumicello al Mulino Mengozzi e alla Colla di Pian di Mezzano, sentiero 307: il tracciato e la salita, disegnati da ORMA",
   "Partly in the woods; open in places.": "In parte nel bosco; scoperto in alcuni tratti.",

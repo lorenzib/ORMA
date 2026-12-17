@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hauteprovence-240749",
+  "distanceKm": 6.4,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1290
+    },
+    {
+      "km": 0.5,
+      "elev": 1356
+    },
+    {
+      "km": 1,
+      "elev": 1329
+    },
+    {
+      "km": 1.5,
+      "elev": 1417
+    },
+    {
+      "km": 2,
+      "elev": 1509
+    },
+    {
+      "km": 2.4,
+      "elev": 1605
+    },
+    {
+      "km": 2.9,
+      "elev": 1678
+    },
+    {
+      "km": 3.4,
+      "elev": 1715
+    },
+    {
+      "km": 3.9,
+      "elev": 1645
+    },
+    {
+      "km": 4.3,
+      "elev": 1551
+    },
+    {
+      "km": 4.8,
+      "elev": 1471
+    },
+    {
+      "km": 5.3,
+      "elev": 1421
+    },
+    {
+      "km": 5.8,
+      "elev": 1339
+    },
+    {
+      "km": 6.2,
+      "elev": 1303
+    },
+    {
+      "km": 6.4,
+      "elev": 1290
+    }
+  ]
+}

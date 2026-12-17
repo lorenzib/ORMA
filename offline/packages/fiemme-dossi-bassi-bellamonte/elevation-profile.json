@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-dossi-bassi-bellamonte",
+  "distanceKm": 2.3,
+  "ascentM": 30,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1356
+    },
+    {
+      "km": 0.1,
+      "elev": 1359
+    },
+    {
+      "km": 0.4,
+      "elev": 1369
+    },
+    {
+      "km": 0.5,
+      "elev": 1381
+    },
+    {
+      "km": 0.6,
+      "elev": 1383
+    },
+    {
+      "km": 0.7,
+      "elev": 1383
+    },
+    {
+      "km": 0.9,
+      "elev": 1379
+    },
+    {
+      "km": 1.1,
+      "elev": 1378
+    },
+    {
+      "km": 1.2,
+      "elev": 1378
+    },
+    {
+      "km": 1.4,
+      "elev": 1380
+    },
+    {
+      "km": 1.5,
+      "elev": 1380
+    },
+    {
+      "km": 1.7,
+      "elev": 1379
+    },
+    {
+      "km": 1.8,
+      "elev": 1369
+    },
+    {
+      "km": 2.1,
+      "elev": 1360
+    },
+    {
+      "km": 2.2,
+      "elev": 1356
+    },
+    {
+      "km": 2.3,
+      "elev": 1356
+    }
+  ]
+}

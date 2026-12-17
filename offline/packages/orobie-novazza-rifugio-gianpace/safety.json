@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orobie-novazza-rifugio-gianpace",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 485,
+    "highestPointM": 1344,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 45.965541,
+    "lng": 9.917054,
+    "label": "The car park at the mines above Novazza (Valgoglio), on Via Miniera, as the register suggests"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Most of the path, about 2.9 km each way, is mountain path (T2 on OSM), steep on the climb to the hut: keep your dog close on the way down.",
+    "Near the hut the path runs above the fast Sanguigno stream: keep your dog away from the water.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Novazza to the Rifugio Gianpace (CAI 232A)": "Da Novazza al Rifugio Gianpace (CAI 232A)",
+    "The car park at the mines above Novazza (Valgoglio), on Via Miniera, as the register suggests": "Il parcheggio alle miniere sopra Novazza (Valgoglio), in via Miniera, come suggerisce il catasto",
+    "Most of the path, about 2.9 km each way, is mountain path (T2 on OSM), steep on the climb to the hut: keep your dog close on the way down.": "Gran parte del percorso, circa 2,9 km per senso, è sentiero di montagna (T2 su OSM), ripido nella salita al rifugio: tieni il cane vicino in discesa.",
+    "Near the hut the path runs above the fast Sanguigno stream: keep your dog away from the water.": "Vicino al rifugio il sentiero corre sopra l’impetuoso torrente Sanguigno: tieni il cane lontano dall’acqua."
+  }
+}

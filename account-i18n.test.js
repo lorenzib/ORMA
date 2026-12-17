@@ -49,8 +49,8 @@ describe('account-management translation boundary', () => {
 
   test('live profile impact and save states use stable translation keys', () => {
     [
-      'account.impact.noCap',
-      'account.impact.distanceJoint',
+      'account.impact.upTo',
+      'account.impact.distanceWhy',
       'account.impact.steepModerateReason',
       'account.impact.heatDeclared',
       'account.dogAddedSuccess',

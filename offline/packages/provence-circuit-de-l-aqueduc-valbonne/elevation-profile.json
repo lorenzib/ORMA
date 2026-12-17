@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-de-l-aqueduc-valbonne",
+  "distanceKm": 6.3,
+  "ascentM": 83,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 129
+    },
+    {
+      "km": 0.5,
+      "elev": 117
+    },
+    {
+      "km": 1,
+      "elev": 135
+    },
+    {
+      "km": 1.2,
+      "elev": 143
+    },
+    {
+      "km": 1.4,
+      "elev": 133
+    },
+    {
+      "km": 1.9,
+      "elev": 107
+    },
+    {
+      "km": 2.4,
+      "elev": 91
+    },
+    {
+      "km": 2.9,
+      "elev": 97
+    },
+    {
+      "km": 3.3,
+      "elev": 98
+    },
+    {
+      "km": 3.8,
+      "elev": 75
+    },
+    {
+      "km": 4.1,
+      "elev": 74
+    },
+    {
+      "km": 4.2,
+      "elev": 85
+    },
+    {
+      "km": 4.7,
+      "elev": 90
+    },
+    {
+      "km": 5.2,
+      "elev": 108
+    },
+    {
+      "km": 5.6,
+      "elev": 114
+    },
+    {
+      "km": 6.1,
+      "elev": 125
+    },
+    {
+      "km": 6.3,
+      "elev": 129
+    }
+  ]
+}

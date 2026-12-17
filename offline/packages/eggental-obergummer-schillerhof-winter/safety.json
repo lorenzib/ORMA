@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-obergummer-schillerhof-winter",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.9,
+    "ascentM": 360,
+    "highestPointM": 1599,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.451652,
+    "lng": 11.486093,
+    "label": "The public car park by the Lärchenwald inn at San Valentino di Sopra (Obergummer), the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.4438429,
+      "lng": 11.5331227,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The board warns that some stretches can be very icy in winter: wear good winter boots, take spikes and keep your dog close on the icy parts.",
+    "The Schillerhof at the far end is closed for good: carry food and water for you and your dog for the whole 11.9 km.",
+    "A long walk for a short winter day: start early and be back before dark.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Path 1 from San Valentino di Sopra towards the Schillerhof in winter": "Il sentiero 1 da San Valentino di Sopra verso lo Schillerhof d’inverno",
+    "The public car park by the Lärchenwald inn at San Valentino di Sopra (Obergummer), the published start": "Il parcheggio pubblico accanto all’albergo Lärchenwald a San Valentino di Sopra, la partenza indicata",
+    "The board warns that some stretches can be very icy in winter: wear good winter boots, take spikes and keep your dog close on the icy parts.": "L’ente avverte che d’inverno alcuni tratti possono essere molto ghiacciati: indossa buoni scarponi invernali, porta i ramponcini e tieni il cane vicino nei tratti ghiacciati.",
+    "The Schillerhof at the far end is closed for good: carry food and water for you and your dog for the whole 11.9 km.": "Lo Schillerhof alla meta è chiuso per sempre: porta cibo e acqua per te e per il cane per tutti gli 11,9 km.",
+    "A long walk for a short winter day: start early and be back before dark.": "Una camminata lunga per una breve giornata invernale: parti presto e rientra prima del buio."
+  }
+}

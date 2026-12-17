@@ -1,0 +1,16 @@
+// tuscany-osm-molinaccio-loop in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "a loop on path 713 from Molinaccio, through the woods and open slopes of the Alto Mugello": "un anello sul sentiero 713 da Molinaccio, tra i boschi e i pendii aperti dell’Alto Mugello",
+  "A loop on path 713 from Molinaccio, through the woods and open slopes of the Alto Mugello: 11.9 km with 671 m of climb, about 5 h 05.": "Un anello sul sentiero 713 da Molinaccio, tra i boschi e i pendii aperti dell’Alto Mugello: 11,9 km con 671 m di dislivello, circa 5 h 05.",
+  "Start at Molinaccio: the loop is 11.9 km with about 670 m of climb, about 5 h 05 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.": "Parti da Molinaccio: l’anello è di 11,9 km con circa 670 m di dislivello, circa 5 h 05 in tutto, misurate da ORMA. Di solito percorribile anche d’inverno, salvo dopo una nevicata; d’estate parti presto.",
+  "About 9.7 km of path 713 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 9,7 km del sentiero 713 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
+  "About 0.3 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
+  "Path and forest track": "Sentiero e strada forestale",
+  "Molinaccio, where path 713 starts": "Molinaccio, dove parte il sentiero 713",
+  "Route map of Molinaccio loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Molinaccio: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Start at Molinaccio. Path 713 starts here: follow its red and white waymarks.": "Parti da Molinaccio. Il sentiero 713 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 713 round the loop and back to Molinaccio.": "Segui i segnavia del sentiero 713 lungo tutto l’anello fino a tornare a Molinaccio.",
+  "Path 713 waymarks from Molinaccio; back to Molinaccio.": "Segnavia del sentiero 713 da Molinaccio; ritorno a Molinaccio.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

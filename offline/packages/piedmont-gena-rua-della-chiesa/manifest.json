@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-gena-rua-della-chiesa",
   "name": "Ruà della Chiesa from Gena",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:36:15.118Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:17:49.482Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 226618,
+  "packageBytes": 226997,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.29181,
@@ -200,8 +200,8 @@
       "required": true,
       "label": "Ruà della Chiesa from Gena OSM offline map",
       "url": "map.svg",
-      "bytes": 79255,
-      "sha256": "cb78028e179a30ae676b788b30eca40ab9e08c23315ab0e8f410325d98eebc38"
+      "bytes": 79634,
+      "sha256": "0e7c633309c715888913849ca5817d257685729c7c5114ea1b907d9b15ed74b4"
     },
     {
       "role": "route",
@@ -217,7 +217,7 @@
       "label": "Ruà della Chiesa from Gena routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 16536,
-      "sha256": "05a9fb477c6367228c6c0ddb6fd13628d1af17e8ee9feaf38eb405e7575979bd"
+      "sha256": "7e7ae95a395eb5aee257ed0cbc3f6fa46b5c2df545e4cb04009dc839f5bc442c"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Ruà della Chiesa from Gena safety information",
       "url": "safety.json",
       "bytes": 1562,
-      "sha256": "26113a01a8e0a5290b81813fda1e6e52129a5119fa292475b7e230d9cda0d53b"
+      "sha256": "d90a9623fd2cdb92df06509a07100a3f164518bb3441108f653a3ac74028ed79"
     }
   ]
 }
