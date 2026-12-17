@@ -1299,20 +1299,21 @@
     return name ? t(key, fallback, { name: name }) : t(key + '.anon', anonFallback);
   }
   // The optional health line, as on the homepage photo (owner, 16 Dec 2026):
-  // the same six boxes, codes and words as homepage-dog-first.js.
+  // the same seven boxes, codes and words as homepage-dog-first.js, the full
+  // form and Account (one list, owner 17 Dec 2026).
   var WIZ_CONDITIONS = [
-    ['joints', 'Joints or back'], ['recovering', 'Recovering from injury'], ['cardiac', 'Heart condition'],
+    ['joints', 'Joints or hips'], ['back', 'Back or discs'], ['recovering', 'Recovering from injury or surgery'], ['cardiac', 'Heart condition'],
     ['overweight', 'Overweight'], ['heat', 'Struggles in heat, flat-nosed'], ['vision', 'Poor sight or hearing'],
   ];
   function wizConditions(w) {
     if (Array.isArray(w.conditions)) return w.conditions;
     var saved = state.custom && state.custom.profile && Array.isArray(state.custom.profile.conditions) ? state.custom.profile.conditions : [];
-    return saved.map(function (c) { return c === 'back' ? 'joints' : c; });
+    return saved.slice();
   }
   function wizEffectLines(codes) {
     var has = function (c) { return codes.indexOf(c) !== -1; };
     var out = [];
-    if (has('joints') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    if (has('joints') || has('back') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
     if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
     if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
@@ -1467,11 +1468,9 @@
     try { base = JSON.parse(localStorage.getItem('dolopaws-pending-dog-profile') || 'null'); } catch (e) {}
     if (!base || typeof base !== 'object' || (name && base.name !== name)) base = {};
     // The health boxes are the dog's conditions; untouched, the dog keeps
-    // what it had. "Joints or back" is one box: a "back" from the fuller
-    // profile stays while the box is ticked.
+    // what it had. Joints and back are each their own box.
     var had = Array.isArray(base.conditions) ? base.conditions : [];
     var conditions = Array.isArray(w.conditions) ? w.conditions.slice() : had.slice();
-    if (Array.isArray(w.conditions) && conditions.indexOf('joints') !== -1 && had.indexOf('back') !== -1) conditions.push('back');
     var profile = {
       name: name || base.name || yourDog(),
       breed: base.breed || '',
