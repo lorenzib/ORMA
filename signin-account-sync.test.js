@@ -58,7 +58,8 @@ describe('the shared header after signing in', () => {
     window.dispatchEvent(new CustomEvent('dolopaws-profile-summary-changed', { detail:{ summary:TWO_DOGS } }));
     expect(dogRows()).toEqual(['Rufus', 'Juno']);
     expect(document.querySelector('.nav-user-name').textContent).toBe('Juno');
-    expect(document.querySelector('.nav-dogmenu-count').textContent).toBe('1');
+    // Saved is in the top bar; the menu no longer repeats it (16 Dec 2026).
+    expect(document.querySelector('.nav-dogmenu-count')).toBeNull();
   });
 
   test('uses the in-memory summary when localStorage holds the guest copy', () => {

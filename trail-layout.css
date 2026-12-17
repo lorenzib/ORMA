@@ -145,3 +145,19 @@ html.tl-d .tl-tabs .tl-tab-short{display:none;}
   html.tl-d .tl-tabs .tl-tab-full{display:none;}
   html.tl-d .tl-tabs .tl-tab-short{display:inline;}
 }
+
+/* Phones (owner, 16 Dec 2026): one top for guest and member, as in the app.
+   The website's top bar is hidden on the trail page and a round arrow on the
+   map leads back; the tab bar underneath still reaches every section. */
+html.tl-d .tl-back{display:none;}
+@media (max-width:700px){
+  html.tl-d body:has(.td2) .topnav{display:none;}
+  html.tl-d .tl-back{position:absolute;z-index:6;left:12px;top:12px;display:grid;place-items:center;width:40px;height:40px;box-sizing:border-box;border-radius:12px;background:rgba(61,84,69,.92);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.25);text-decoration:none;}
+  html.tl-d .tl-back:focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
+  html.tl-d .trail-map-box.map-fs .tl-back{display:none;}
+  /* One save control on a phone: the heart by the name. The out-of-season
+     Save button repeated it, so Directions takes the room. */
+  html.tl-d .td2 .td2-hero .td2-actrow>#tdSaveForSeason{display:none;}
+  html.tl-d.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn{flex:1 1 auto;}
+  html.tl-d.td-out-of-season .td2-hero .td2-actrow>#getDirectionsBtn svg{display:inline;}
+}

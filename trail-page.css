@@ -1799,7 +1799,8 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   /* The elevation strip on the full-screen map is the chart alone. */
   .td2 .trail-map-box.map-fs>.td2-elev>.td2-mobile-card-toggle{display:none;}
   .td2 .trail-map-box.map-fs>.td2-elev .td2-mobile-card-body{display:block;}
-  html.tl-d .td2 .trail-map-box .tl-phototile{left:12px;}
+  /* Right of the round back arrow (trail-layout.css). */
+  html.tl-d .td2 .trail-map-box .tl-phototile{left:64px;}
   /* The Record button, bottom right, clears the open elevation strip. */
   .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .mobile-map-hike-slot{bottom:132px;}
   .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:116px!important;}

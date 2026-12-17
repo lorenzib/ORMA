@@ -59,7 +59,12 @@
      hidden here and there is no swipe-back, so "Not now" is the only exit. */
   .wr-gate-actions{display:flex;flex-direction:column;align-items:center;gap:10px;}
   .wr-apponly-kick{margin:0 0 8px!important;color:#B9C4B6;font:800 11px/1.2 'Inter',sans-serif!important;letter-spacing:.12em;text-transform:uppercase;}
-  .wr-gate-card .wr-apponly-soon{display:inline-block;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff;font-weight:700;}
+  /* A plain line: as a pill it looked like a button that did nothing. */
+  .wr-gate-card .wr-apponly-soon{color:#DDE5D8;font-weight:600;}
+  /* On the website the message sits under the site's top bar, which
+     walk-page.js adds (the recorder itself has none). */
+  body.wr-site-top .topnav{position:fixed;top:0;left:0;right:0;z-index:30;}
+  body.wr-site-top .wr-apponly{top:var(--topnav-sticky-offset,64px);}
   .wr-gate-card .wr-apponly-soon[hidden],.wr-gate-card a[hidden]{display:none;}
   .wr-gate-card .wr-gate-later{background:none;color:#DDE5D8;min-height:44px;box-sizing:border-box;padding:13px 18px;font-weight:700;}
   /* Until a recording starts, a phone keeps the four tabs under the Record
@@ -148,5 +153,5 @@
 <script src="map-style.js?v=20261120-3"></script>
 <script src="https://unpkg.com/maplibre-gl@5.24.1/dist/maplibre-gl.js" integrity="sha384-nXMl9YiLoSG5KBPTFgvxVuIqQQcqIvo0bFrvoEaGJC6r7IibIzF1S36Zbf/sKBtL" crossorigin="anonymous"></script>
 <script src="regions-config.js?v=20261125-4"></script>
-<script src="walk-page.js?v=20261214-2"></script>
+<script src="walk-page.js?v=20261217-1"></script>
 </body></html>
