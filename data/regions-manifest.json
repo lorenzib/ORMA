@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:18:37.409Z",
+  "generatedAt": "2026-12-17T18:43:47.191Z",
   "regions": {
     "dolomites": {
       "trailCount": 746,
@@ -2952,8 +2952,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 247,
-      "trails": "data/regions/apennines-trails.js?v=11fbf48839f9",
+      "trailCount": 254,
+      "trails": "data/regions/apennines-trails.js?v=7c6a7ba71281",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3201,7 +3201,14 @@
         "tuscany-osm-la-cassiana-collina": "data/trail-details/tuscany-osm-la-cassiana-collina.js?v=b7421ebec935",
         "tuscany-osm-badia-della-valle-passo-della-cavallara": "data/trail-details/tuscany-osm-badia-della-valle-passo-della-cavallara.js?v=1a90c89b14df",
         "tuscany-osm-la-vetricia-basserella": "data/trail-details/tuscany-osm-la-vetricia-basserella.js?v=597be4c320ef",
-        "tuscany-osm-rufina-mulino-dei-pesci": "data/trail-details/tuscany-osm-rufina-mulino-dei-pesci.js?v=ac14db41df02"
+        "tuscany-osm-rufina-mulino-dei-pesci": "data/trail-details/tuscany-osm-rufina-mulino-dei-pesci.js?v=ac14db41df02",
+        "tuscany-osm-palazzo-del-pero-crocina": "data/trail-details/tuscany-osm-palazzo-del-pero-crocina.js?v=91c4e1e600b0",
+        "tuscany-osm-rigutino-monte-lignano": "data/trail-details/tuscany-osm-rigutino-monte-lignano.js?v=27c41a2d4b1b",
+        "tuscany-osm-toppole-anghiari": "data/trail-details/tuscany-osm-toppole-anghiari.js?v=028b0316145b",
+        "tuscany-osm-quarantola-monte-castellaccio": "data/trail-details/tuscany-osm-quarantola-monte-castellaccio.js?v=03025cc22859",
+        "tuscany-osm-pomaio-alpe-di-poti": "data/trail-details/tuscany-osm-pomaio-alpe-di-poti.js?v=5af6bb7a6bc7",
+        "tuscany-osm-germagnano-loop": "data/trail-details/tuscany-osm-germagnano-loop.js?v=5e047dbbe8e6",
+        "tuscany-osm-tifi-croce-coperta": "data/trail-details/tuscany-osm-tifi-croce-coperta.js?v=7826e94c1a00"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -6604,6 +6611,13 @@
     "tuscany-osm-badia-della-valle-passo-della-cavallara": "apennines",
     "tuscany-osm-la-vetricia-basserella": "apennines",
     "tuscany-osm-rufina-mulino-dei-pesci": "apennines",
+    "tuscany-osm-palazzo-del-pero-crocina": "apennines",
+    "tuscany-osm-rigutino-monte-lignano": "apennines",
+    "tuscany-osm-toppole-anghiari": "apennines",
+    "tuscany-osm-quarantola-monte-castellaccio": "apennines",
+    "tuscany-osm-pomaio-alpe-di-poti": "apennines",
+    "tuscany-osm-germagnano-loop": "apennines",
+    "tuscany-osm-tifi-croce-coperta": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -10267,6 +10281,13 @@
     "isere-les-seiglieres-chamrousse-1400": "chamrousse-1400-from-les-seiglieres",
     "isere-au-nan-les-reys": "les-reys-from-au-nan",
     "haute-savoie-lignieres-morat": "morat-from-lignieres",
+    "tuscany-osm-palazzo-del-pero-crocina": "palazzo-del-pero-to-crocina",
+    "tuscany-osm-rigutino-monte-lignano": "rigutino-to-monte-lignano",
+    "tuscany-osm-toppole-anghiari": "toppole-to-anghiari",
+    "tuscany-osm-quarantola-monte-castellaccio": "quarantola-to-monte-castellaccio",
+    "tuscany-osm-pomaio-alpe-di-poti": "pomaio-to-alpe-di-poti",
+    "tuscany-osm-germagnano-loop": "germagnano-loop",
+    "tuscany-osm-tifi-croce-coperta": "tifi-to-croce-coperta",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -13643,6 +13664,13 @@
     "chamrousse-1400-from-les-seiglieres": "isere-les-seiglieres-chamrousse-1400",
     "les-reys-from-au-nan": "isere-au-nan-les-reys",
     "morat-from-lignieres": "haute-savoie-lignieres-morat",
+    "palazzo-del-pero-to-crocina": "tuscany-osm-palazzo-del-pero-crocina",
+    "rigutino-to-monte-lignano": "tuscany-osm-rigutino-monte-lignano",
+    "toppole-to-anghiari": "tuscany-osm-toppole-anghiari",
+    "quarantola-to-monte-castellaccio": "tuscany-osm-quarantola-monte-castellaccio",
+    "pomaio-to-alpe-di-poti": "tuscany-osm-pomaio-alpe-di-poti",
+    "germagnano-loop": "tuscany-osm-germagnano-loop",
+    "tifi-to-croce-coperta": "tuscany-osm-tifi-croce-coperta",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

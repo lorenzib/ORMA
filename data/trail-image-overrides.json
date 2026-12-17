@@ -47853,6 +47853,21 @@
       }
     },
     {
+      "id": "tuscany-osm-germagnano-loop",
+      "approvedReviewId": "orma-route-map-tuscany-osm-germagnano-loop",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-germagnano-loop-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-germagnano-loop-route-map.jpg",
+        "imageAlt": "Route map of Germagnano loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-giogo-di-corella-corella",
       "approvedReviewId": "orma-route-map-tuscany-osm-giogo-di-corella-corella",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -48153,6 +48168,21 @@
       }
     },
     {
+      "id": "tuscany-osm-palazzo-del-pero-crocina",
+      "approvedReviewId": "orma-route-map-tuscany-osm-palazzo-del-pero-crocina",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-palazzo-del-pero-crocina-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-palazzo-del-pero-crocina-route-map.jpg",
+        "imageAlt": "Route map of Palazzo del Pero to Crocina: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-pianacci-fossato",
       "approvedReviewId": "orma-route-map-tuscany-osm-pianacci-fossato",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -48205,6 +48235,21 @@
         "imageIcon": "images/trails/tuscany-osm-piazzale-leonardo-da-vinci-poggio-al-giro-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-piazzale-leonardo-da-vinci-poggio-al-giro-route-map.jpg",
         "imageAlt": "Route map of Piazzale Leonardo da Vinci to Poggio al Giro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-pomaio-alpe-di-poti",
+      "approvedReviewId": "orma-route-map-tuscany-osm-pomaio-alpe-di-poti",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-pomaio-alpe-di-poti-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-pomaio-alpe-di-poti-route-map.jpg",
+        "imageAlt": "Route map of Pomaio to Alpe di Poti: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -48333,6 +48378,21 @@
       }
     },
     {
+      "id": "tuscany-osm-quarantola-monte-castellaccio",
+      "approvedReviewId": "orma-route-map-tuscany-osm-quarantola-monte-castellaccio",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-quarantola-monte-castellaccio-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-quarantola-monte-castellaccio-route-map.jpg",
+        "imageAlt": "Route map of Quarantola to Monte Castellaccio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-quercia-mencola-poggio-leccio",
       "approvedReviewId": "orma-route-map-tuscany-osm-quercia-mencola-poggio-leccio",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -48355,6 +48415,21 @@
         "imageIcon": "images/trails/tuscany-osm-rifugio-casentini-fontana-a-troghi-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-rifugio-casentini-fontana-a-troghi-route-map.jpg",
         "imageAlt": "Route map of Rifugio Casentini loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-rigutino-monte-lignano",
+      "approvedReviewId": "orma-route-map-tuscany-osm-rigutino-monte-lignano",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-rigutino-monte-lignano-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-rigutino-monte-lignano-route-map.jpg",
+        "imageAlt": "Route map of Rigutino to Monte Lignano: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -48535,6 +48610,36 @@
         "imageIcon": "images/trails/tuscany-osm-talla-spedale-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-talla-spedale-route-map.jpg",
         "imageAlt": "Route map of Talla to Spedale: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-tifi-croce-coperta",
+      "approvedReviewId": "orma-route-map-tuscany-osm-tifi-croce-coperta",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-tifi-croce-coperta-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-tifi-croce-coperta-route-map.jpg",
+        "imageAlt": "Route map of Tifi to Croce Coperta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-toppole-anghiari",
+      "approvedReviewId": "orma-route-map-tuscany-osm-toppole-anghiari",
+      "approvedAt": "2026-12-17T21:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-toppole-anghiari-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-toppole-anghiari-route-map.jpg",
+        "imageAlt": "Route map of Toppole to Anghiari: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

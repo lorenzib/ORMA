@@ -272246,6 +272246,474 @@
       ],
       startPoint: { lat: 45.998134, lng: 6.388981, label: "Lignières, Glières-Val-de-Borne, where the waymarked path starts" },
       desc: "The waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way: 4.3 km there and back with 218 m of climb, about 1 h 40."
+    },
+    'tuscany-osm-palazzo-del-pero-crocina': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “156: Palazzo del Pero – Sentiero 50 località Crocina”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Arezzo (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 60 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 156 (relation 3077456, register code LARE1560, kept by the Club Alpino Italiano (CAI)), 5.4 km one way, chained with no gaps and drawn from the other end, so it starts at Palazzo del Pero; figures measured by ORMA (EU-DEM 25 m: 410 to 700 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Palazzo del Pero – Crocina (Arezzo)",
+      distance: 10.87,
+      elevation: 411,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 156 runs one way, from Palazzo del Pero to Crocina (5.4 km). ORMA walks it there and back on the same path: 10.9 km with 411 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Palazzo del Pero. Path 156 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 156 to Crocina. Come back the same way.",
+        "switches": "Path 156 waymarks from Palazzo del Pero; Crocina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 156 (relation 3077456), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3077456",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Palazzo del Pero, where path 156 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 156 from Palazzo del Pero to Crocina, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 156 one way: 5.4 km from Palazzo del Pero (about 410 m) to Crocina (about 690 m), grade E. There and back on the same path: 10.9 km with 411 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.5 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 156 (relation 3077456), 156: Palazzo del Pero – Sentiero 50 località Crocina",
+          "Comune di Arezzo: Regolamento di Polizia Urbana, Comune di Arezzo, approvato con deliberazione del Consiglio comunale n. 22 del 23.02.2018, Art. 21 c.1 (Conduzione sicura e custodia di cani e altri animali): “in luogo pubblico o aperto al pubblico o di pubblico uso o passaggio condominiale è fatto obbligo ai detentori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 156, waymarked by the Club Alpino Italiano (CAI), grade E: from Palazzo del Pero (about 410 m) to Crocina (about 690 m), between 410 m and 700 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Arezzo’s Regolamento di Polizia Urbana requires a lead in every public place across the commune, paths included.",
+      tips: "Start at Palazzo del Pero: 5.4 km and about 350 m up to Crocina, then the same way back, about 3 h 50 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 156: 156: Palazzo del Pero – Sentiero 50 località Crocina (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3077456" },
+        { label: "Comune di Arezzo: Regolamento di Polizia Urbana (Art. 21)", url: "https://comune.arezzo.it/sites/default/files/statuti_regolamenti/files/pdf/fileinnercontentproxy.2018-03-08.1806276014.pdf" },
+        { label: "OpenStreetMap hiking route 156 (relation 3077456), the waymarked line", url: "https://www.openstreetmap.org/relation/3077456" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.421658, lng: 11.974069, label: "Palazzo del Pero, where path 156 starts" },
+      desc: "Path 156 from Palazzo del Pero to Crocina, through the woods and open slopes of the Valtiberina and the Arezzo hills: 10.9 km there and back with 411 m of climb, about 3 h 50."
+    },
+    'tuscany-osm-rigutino-monte-lignano': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “145: Rigutino – Monte Lignano”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Arezzo (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (18%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 145 (relation 14941652, register code LARE1450, kept by the Club Alpino Italiano (CAI)), 4.2 km one way, chained with no gaps and drawn from the other end, so it starts at Rigutino; figures measured by ORMA (EU-DEM 25 m: 290 to 810 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rigutino – Monte Lignano (Arezzo)",
+      distance: 8.49,
+      elevation: 517,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 145 runs one way, from Rigutino to Monte Lignano (4.2 km). ORMA walks it there and back on the same path: 8.5 km with 517 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rigutino. Path 145 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 145 to Monte Lignano. Come back the same way.",
+        "switches": "Path 145 waymarks from Rigutino; Monte Lignano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 145 (relation 14941652), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14941652",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from Rigutino, where path 145 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 145 from Rigutino to Monte Lignano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 145 one way: 4.2 km from Rigutino (about 290 m) to Monte Lignano (about 810 m), grade E. There and back on the same path: 8.5 km with 517 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.5 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 145 (relation 14941652), 145: Rigutino – Monte Lignano",
+          "Comune di Arezzo: Regolamento di Polizia Urbana, Comune di Arezzo, approvato con deliberazione del Consiglio comunale n. 22 del 23.02.2018, Art. 21 c.1 (Conduzione sicura e custodia di cani e altri animali): “in luogo pubblico o aperto al pubblico o di pubblico uso o passaggio condominiale è fatto obbligo ai detentori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 145, waymarked by the Club Alpino Italiano (CAI), grade E: from Rigutino (about 290 m) to Monte Lignano (about 810 m), between 290 m and 810 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Arezzo’s Regolamento di Polizia Urbana requires a lead in every public place across the commune, paths included.",
+      tips: "Start at Rigutino: 4.2 km and about 520 m up to Monte Lignano, then the same way back, about 3 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 145: 145: Rigutino – Monte Lignano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14941652" },
+        { label: "Comune di Arezzo: Regolamento di Polizia Urbana (Art. 21)", url: "https://comune.arezzo.it/sites/default/files/statuti_regolamenti/files/pdf/fileinnercontentproxy.2018-03-08.1806276014.pdf" },
+        { label: "OpenStreetMap hiking route 145 (relation 14941652), the waymarked line", url: "https://www.openstreetmap.org/relation/14941652" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.381792, lng: 11.861281, label: "Rigutino, where path 145 starts" },
+      desc: "Path 145 from Rigutino to Monte Lignano, through the woods and open slopes of the Valtiberina and the Arezzo hills: 8.5 km there and back with 517 m of climb, about 3 h 50."
+    },
+    'tuscany-osm-toppole-anghiari': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “106: Toppole – Anghiari”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Anghiari (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 280 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 2.9 km of quiet lanes (42%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 106 (relation 14995517, register code LARE1060, kept by the Club Alpino Italiano (CAI)), 7.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 320 to 480 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Toppole – Anghiari (Anghiari)",
+      distance: 14.02,
+      elevation: 317,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 106 runs one way, from Toppole to Anghiari (7.0 km). ORMA walks it there and back on the same path: 14.0 km with 317 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Toppole. Path 106 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 106 to Anghiari. Come back the same way.",
+        "switches": "Path 106 waymarks from Toppole; Anghiari; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 106 (relation 14995517), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14995517",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7 km from Toppole, where path 106 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 14 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 106 from Toppole to Anghiari, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 106 one way: 7.0 km from Toppole (about 440 m) to Anghiari (about 350 m), grade E. There and back on the same path: 14.0 km with 317 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 106 (relation 14995517), 106: Toppole – Anghiari",
+          "No commune dog rule found online for Anghiari, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.9 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 280 m): keep your dog on a short lead there"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 106, waymarked by the Club Alpino Italiano (CAI), grade E: from Toppole (about 440 m) to Anghiari (about 350 m), between 320 m and 480 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Anghiari publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Toppole: 7.0 km and about 120 m down to Anghiari, then the same way back, about 4 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 106: 106: Toppole – Anghiari (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14995517" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 106 (relation 14995517), the waymarked line", url: "https://www.openstreetmap.org/relation/14995517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.49581, lng: 12.024086, label: "Toppole, where path 106 starts" },
+      desc: "Path 106 from Toppole to Anghiari, through the woods and open slopes of the Valtiberina and the Arezzo hills: 14.0 km there and back with 317 m of climb, about 4 h 20."
+    },
+    'tuscany-osm-quarantola-monte-castellaccio': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “131A: Sentiero 131 loc Quarantola – Sentiero 102 Monte Castellaccio”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Arezzo (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (5%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 131A (relation 3688964, register code LARE131A, kept by the Club Alpino Italiano (CAI)), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 590 to 660 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Quarantola – Monte Castellaccio (Arezzo)",
+      distance: 3.51,
+      elevation: 69,
+      hours: '1.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 131A runs one way, from Quarantola to Monte Castellaccio (1.8 km). ORMA walks it there and back on the same path: 3.5 km with 69 m of climb, about 1 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Quarantola. Path 131A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 131A to Monte Castellaccio. Come back the same way.",
+        "switches": "Path 131A waymarks from Quarantola; Monte Castellaccio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 131A (relation 3688964), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3688964",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Quarantola, where path 131A starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 131A from Quarantola to Monte Castellaccio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 131A one way: 1.8 km from Quarantola (about 600 m) to Monte Castellaccio (about 640 m), grade E. There and back on the same path: 3.5 km with 69 m of climb in all, about 1 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 131A (relation 3688964), 131A: Sentiero 131 loc Quarantola – Sentiero 102 Monte Castellaccio",
+          "Comune di Arezzo: Regolamento di Polizia Urbana, Comune di Arezzo, approvato con deliberazione del Consiglio comunale n. 22 del 23.02.2018, Art. 21 c.1 (Conduzione sicura e custodia di cani e altri animali): “in luogo pubblico o aperto al pubblico o di pubblico uso o passaggio condominiale è fatto obbligo ai detentori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 131A, waymarked by the Club Alpino Italiano (CAI), grade E: from Quarantola (about 600 m) to Monte Castellaccio (about 640 m), between 590 m and 660 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Arezzo’s Regolamento di Polizia Urbana requires a lead in every public place across the commune, paths included.",
+      tips: "Start at Quarantola: 1.8 km and about 60 m up to Monte Castellaccio, then the same way back, about 1 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 131A: 131A: Sentiero 131 loc Quarantola – Sentiero 102 Monte Castellaccio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3688964" },
+        { label: "Comune di Arezzo: Regolamento di Polizia Urbana (Art. 21)", url: "https://comune.arezzo.it/sites/default/files/statuti_regolamenti/files/pdf/fileinnercontentproxy.2018-03-08.1806276014.pdf" },
+        { label: "OpenStreetMap hiking route 131A (relation 3688964), the waymarked line", url: "https://www.openstreetmap.org/relation/3688964" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.483648, lng: 11.934503, label: "Quarantola, where path 131A starts" },
+      desc: "Path 131A from Quarantola to Monte Castellaccio, through the woods and open slopes of the Valtiberina and the Arezzo hills: 3.5 km there and back with 69 m of climb, about 1 h 05."
+    },
+    'tuscany-osm-pomaio-alpe-di-poti': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “133: Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Arezzo (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.9 km of quiet lanes (48%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 133 (relation 14965402, register code LARE1330, kept by the Club Alpino Italiano (CAI)), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 600 to 920 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pomaio – Alpe di Poti (Arezzo)",
+      distance: 7.99,
+      elevation: 345,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 133 runs one way, from Pomaio to Alpe di Poti (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 345 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pomaio. Path 133 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 133 to Alpe di Poti. Come back the same way.",
+        "switches": "Path 133 waymarks from Pomaio; Alpe di Poti; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 133 (relation 14965402), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14965402",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Pomaio, where path 133 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 133 from Pomaio to Alpe di Poti, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 133 one way: 4.0 km from Pomaio (about 600 m) to Alpe di Poti (about 920 m), grade E. There and back on the same path: 8.0 km with 345 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.1 km."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 133 (relation 14965402), 133: Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti",
+          "Comune di Arezzo: Regolamento di Polizia Urbana, Comune di Arezzo, approvato con deliberazione del Consiglio comunale n. 22 del 23.02.2018, Art. 21 c.1 (Conduzione sicura e custodia di cani e altri animali): “in luogo pubblico o aperto al pubblico o di pubblico uso o passaggio condominiale è fatto obbligo ai detentori di cani di utilizzare il guinzaglio”",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 133, waymarked by the Club Alpino Italiano (CAI), grade E: from Pomaio (about 600 m) to Alpe di Poti (about 920 m), between 600 m and 920 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Arezzo’s Regolamento di Polizia Urbana requires a lead in every public place across the commune, paths included.",
+      tips: "Start at Pomaio: 4.0 km and about 330 m up to Alpe di Poti, then the same way back, about 2 h 55 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 133: 133: Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14965402" },
+        { label: "Comune di Arezzo: Regolamento di Polizia Urbana (Art. 21)", url: "https://comune.arezzo.it/sites/default/files/statuti_regolamenti/files/pdf/fileinnercontentproxy.2018-03-08.1806276014.pdf" },
+        { label: "OpenStreetMap hiking route 133 (relation 14965402), the waymarked line", url: "https://www.openstreetmap.org/relation/14965402" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.478172, lng: 11.942133, label: "Pomaio, where path 133 starts" },
+      desc: "Path 133 from Pomaio to Alpe di Poti, through the woods and open slopes of the Valtiberina and the Arezzo hills: 8.0 km there and back with 345 m of climb, about 2 h 55."
+    },
+    'tuscany-osm-germagnano-loop': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “806B: Germagnano – La Spinella”, drawn on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Sansepolcro (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 806B (relation 14990469, register code LARE806B, kept by the Club Alpino Italiano (CAI)), 3.0 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 760 to 1020 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Germagnano – Germagnano (Sansepolcro)",
+      distance: 3,
+      elevation: 296,
+      hours: '1.58',
+      routeShape: 'loop',
+      routeShapeNote: "Path 806B is a loop from Germagnano: 3.0 km with 296 m of climb, about 1 h 35, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Germagnano. Path 806B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 806B round the loop and back to Germagnano.",
+        "switches": "Path 806B waymarks from Germagnano; back to Germagnano.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 806B (relation 14990469), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14990469",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3 km from Germagnano, where path 806B starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 1 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 806B round the loop from Germagnano and back to the start, as the Club Alpino Italiano (CAI) numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 806B, a loop from Germagnano: 3.0 km with 296 m of climb, between about 760 m and 1020 m, grade E, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 806B (relation 14990469), 806B: Germagnano – La Spinella",
+          "No commune dog rule found online for Sansepolcro, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 806B, waymarked by the Club Alpino Italiano (CAI), grade E: a loop from Germagnano (about 760 m), between 760 m and 1020 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Sansepolcro publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Germagnano: the loop is 3.0 km with about 300 m of climb, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 806B: 806B: Germagnano – La Spinella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14990469" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 806B (relation 14990469), the waymarked line", url: "https://www.openstreetmap.org/relation/14990469" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.614939, lng: 12.171543, label: "Germagnano, where path 806B starts" },
+      desc: "A loop on path 806B from Germagnano, through the woods and open slopes of the Valtiberina and the Arezzo hills: 3.0 km with 296 m of climb, about 1 h 35."
+    },
+    'tuscany-osm-tifi-croce-coperta': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “088: Tifi – Sentiero 78 presso Croce Coperta”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Caprese Michelangelo (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (9%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 088 (relation 15002250, register code LARE0880, kept by the Club Alpino Italiano (CAI)), 3.5 km one way, chained with no gaps and drawn from the other end, so it starts at Tifi; figures measured by ORMA (EU-DEM 25 m: 580 to 830 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tifi – Croce Coperta (Caprese Michelangelo)",
+      distance: 7.02,
+      elevation: 325,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 088 runs one way, from Tifi to Croce Coperta (3.5 km). ORMA walks it there and back on the same path: 7.0 km with 325 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Tifi. Path 088 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 088 to Croce Coperta. Come back the same way.",
+        "switches": "Path 088 waymarks from Tifi; Croce Coperta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 088 (relation 15002250), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15002250",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Tifi, where path 088 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 088 from Tifi to Croce Coperta, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 088 one way: 3.5 km from Tifi (about 580 m) to Croce Coperta (about 820 m), grade E. There and back on the same path: 7.0 km with 325 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 088 (relation 15002250), 088: Tifi – Sentiero 78 presso Croce Coperta",
+          "No commune dog rule found online for Caprese Michelangelo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 088, waymarked by the Club Alpino Italiano (CAI), grade E: from Tifi (about 580 m) to Croce Coperta (about 820 m), between 580 m and 830 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Caprese Michelangelo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Tifi: 3.5 km and about 280 m up to Croce Coperta, then the same way back, about 2 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 088: 088: Tifi – Sentiero 78 presso Croce Coperta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15002250" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 088 (relation 15002250), the waymarked line", url: "https://www.openstreetmap.org/relation/15002250" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.652965, lng: 11.991981, label: "Tifi, where path 088 starts" },
+      desc: "Path 088 from Tifi to Croce Coperta, through the woods and open slopes of the Valtiberina and the Arezzo hills: 7.0 km there and back with 325 m of climb, about 2 h 35."
     }
   };
 

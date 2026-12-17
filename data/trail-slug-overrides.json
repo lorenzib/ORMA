@@ -16344,6 +16344,41 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "tuscany-osm-palazzo-del-pero-crocina": {
+      "name": "Palazzo del Pero to Crocina",
+      "slug": "palazzo-del-pero-to-crocina",
+      "gloss": "path 156 from Palazzo del Pero up through the woods and open slopes of the Valtiberina and the Arezzo hills to Crocina, and back the same way"
+    },
+    "tuscany-osm-rigutino-monte-lignano": {
+      "name": "Rigutino to Monte Lignano",
+      "slug": "rigutino-to-monte-lignano",
+      "gloss": "path 145 from Rigutino up through the woods and open slopes of the Valtiberina and the Arezzo hills to Monte Lignano, and back the same way"
+    },
+    "tuscany-osm-toppole-anghiari": {
+      "name": "Toppole to Anghiari",
+      "slug": "toppole-to-anghiari",
+      "gloss": "path 106 from Toppole down through the woods and open slopes of the Valtiberina and the Arezzo hills to Anghiari, and back the same way"
+    },
+    "tuscany-osm-quarantola-monte-castellaccio": {
+      "name": "Quarantola to Monte Castellaccio",
+      "slug": "quarantola-to-monte-castellaccio",
+      "gloss": "path 131A from Quarantola across through the woods and open slopes of the Valtiberina and the Arezzo hills to Monte Castellaccio, and back the same way"
+    },
+    "tuscany-osm-pomaio-alpe-di-poti": {
+      "name": "Pomaio to Alpe di Poti",
+      "slug": "pomaio-to-alpe-di-poti",
+      "gloss": "path 133 from Pomaio up through the woods and open slopes of the Valtiberina and the Arezzo hills to Alpe di Poti, and back the same way"
+    },
+    "tuscany-osm-germagnano-loop": {
+      "name": "Germagnano loop",
+      "slug": "germagnano-loop",
+      "gloss": "a loop on path 806B from Germagnano, through the woods and open slopes of the Valtiberina and the Arezzo hills"
+    },
+    "tuscany-osm-tifi-croce-coperta": {
+      "name": "Tifi to Croce Coperta",
+      "slug": "tifi-to-croce-coperta",
+      "gloss": "path 088 from Tifi up through the woods and open slopes of the Valtiberina and the Arezzo hills to Croce Coperta, and back the same way"
     }
   }
 }

@@ -652,6 +652,11 @@
     ['Loro Ciuffenna', 43.5923, 11.6330, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
     ['Castelfranco di Sopra', 43.6213, 11.5544, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
     ['Talla', 43.6015, 11.7880, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
+    ['Arezzo', 43.4633, 11.8797, 'Alpe di Poti – Arezzo', 'apennines', 'arezzo'],
+    ['Rigutino', 43.4116, 11.8395, 'Alpe di Poti – Arezzo', 'apennines', 'arezzo'],
+    ['Anghiari', 43.5409, 12.0574, 'Valtiberina', 'apennines', 'arezzo'],
+    ['Sansepolcro', 43.5726, 12.1405, 'Valtiberina', 'apennines', 'arezzo'],
+    ['Caprese Michelangelo', 43.6403, 11.9853, 'Valtiberina', 'apennines', 'arezzo'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

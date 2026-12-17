@@ -985,8 +985,10 @@ describe('the existing-site verification boundary',()=>{
     // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
     // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
     // figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(3374);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3372);
+    // Then 3381 and 3379 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    expect(catalogue).toHaveLength(3381);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3379);
   });
 
   test('requires the artwork the public trail page needs',()=>{

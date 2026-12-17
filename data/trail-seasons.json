@@ -42777,6 +42777,18 @@
         "highPoint": 1182
       }
     },
+    "tuscany-osm-germagnano-loop": {
+      "highPoint": 1020,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1020
+      }
+    },
     "tuscany-osm-giogo-di-corella-corella": {
       "highPoint": 1093,
       "snow": {
@@ -43021,6 +43033,18 @@
         "highPoint": 1666
       }
     },
+    "tuscany-osm-palazzo-del-pero-crocina": {
+      "highPoint": 696,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 696
+      }
+    },
     "tuscany-osm-pianacci-fossato": {
       "highPoint": 851,
       "snow": {
@@ -43067,6 +43091,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 746
+      }
+    },
+    "tuscany-osm-pomaio-alpe-di-poti": {
+      "highPoint": 922,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 922
       }
     },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
@@ -43165,6 +43201,18 @@
         "highPoint": 386
       }
     },
+    "tuscany-osm-quarantola-monte-castellaccio": {
+      "highPoint": 655,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 655
+      }
+    },
     "tuscany-osm-quercia-mencola-poggio-leccio": {
       "highPoint": 570,
       "snow": {
@@ -43187,6 +43235,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1299
+      }
+    },
+    "tuscany-osm-rigutino-monte-lignano": {
+      "highPoint": 810,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 810
       }
     },
     "tuscany-osm-roti-poggio-cattarelle": {
@@ -43331,6 +43391,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 666
+      }
+    },
+    "tuscany-osm-tifi-croce-coperta": {
+      "highPoint": 833,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 833
+      }
+    },
+    "tuscany-osm-toppole-anghiari": {
+      "highPoint": 474,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 474
       }
     },
     "tuscany-osm-trappola-cima-bottigliana": {
