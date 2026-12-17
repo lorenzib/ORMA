@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-sottochiesa-fraggio",
+  "distanceKm": 6.8,
+  "ascentM": 283,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 790
+    },
+    {
+      "km": 0.5,
+      "elev": 822
+    },
+    {
+      "km": 1,
+      "elev": 872
+    },
+    {
+      "km": 1.5,
+      "elev": 943
+    },
+    {
+      "km": 2.1,
+      "elev": 1008
+    },
+    {
+      "km": 2.6,
+      "elev": 1039
+    },
+    {
+      "km": 2.7,
+      "elev": 1046
+    },
+    {
+      "km": 3,
+      "elev": 1017
+    },
+    {
+      "km": 3.5,
+      "elev": 1014
+    },
+    {
+      "km": 4,
+      "elev": 1045
+    },
+    {
+      "km": 4.5,
+      "elev": 1003
+    },
+    {
+      "km": 5.1,
+      "elev": 962
+    },
+    {
+      "km": 5.6,
+      "elev": 890
+    },
+    {
+      "km": 6.1,
+      "elev": 853
+    },
+    {
+      "km": 6.6,
+      "elev": 808
+    },
+    {
+      "km": 6.8,
+      "elev": 790
+    }
+  ]
+}
