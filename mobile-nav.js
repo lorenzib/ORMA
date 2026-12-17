@@ -992,6 +992,12 @@
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved' && pageFile.toLowerCase() !== 'downloads.html');
       item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog');
       item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
+      // The website has no Record tab (17 Dec 2026): recording is in the
+      // app, and this line says so before the tap.
+      if(!inApp){
+        rule();
+        item('mobile.recordInApp', 'Record a walk: get the app', 'walk.html', pageFile.toLowerCase() === 'walk.html');
+      }
       // The app has no footer: its menu ends with what the website keeps
       // there (they were rows on the app's You screen until 14 Dec 2026).
       const aboutRows = () => {
@@ -1192,8 +1198,12 @@
     // walk keeps the whole screen for its own controls.
     function installTabbar(){
       if(document.querySelector('.site-tabbar')) return;
-      tabbarMode = true;
+      // The bar is the app's alone (owner, 17 Dec 2026). A phone browser has
+      // its own toolbar at the bottom, and no trail website stacks a second
+      // bar on it: there the menu button holds the same places.
       const inApp = document.documentElement.classList.contains('orma-app');
+      if(!inApp) return;
+      tabbarMode = true;
       const file = pageFile.toLowerCase();
       if(inApp && file === 'walk.html') return;
       const current = (file === 'walk.html' || file === 'route-planner.html') ? 'record'
