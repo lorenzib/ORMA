@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beigua-maddalena-passo-fruia",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 435,
+    "highestPointM": 844,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 44.518314,
+    "lng": 8.699626,
+    "label": "The hamlet of Santa Maria Maddalena above Campo Ligure, by the bus stop on Via Isola Giugno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 7.6 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "The first kilometre out of Santa Maria Maddalena is on a quiet lane open to cars: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Maria Maddalena to the Passo Fruia": "Da Santa Maria Maddalena al Passo Fruia",
+    "The hamlet of Santa Maria Maddalena above Campo Ligure, by the bus stop on Via Isola Giugno, the published start": "Il borgo di Santa Maria Maddalena sopra Campo Ligure, alla fermata dell’autobus di via Isola Giugno, la partenza indicata",
+    "About 7.6 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 7,6 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The first kilometre out of Santa Maria Maddalena is on a quiet lane open to cars: keep your dog close.": "Il primo chilometro fuori da Santa Maria Maddalena è su una stradina tranquilla aperta alle auto: tieni il cane vicino."
+  }
+}

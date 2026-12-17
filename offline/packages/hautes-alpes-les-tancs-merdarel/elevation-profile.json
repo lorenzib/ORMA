@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-tancs-merdarel",
+  "distanceKm": 5.6,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 697
+    },
+    {
+      "km": 0.4,
+      "elev": 729
+    },
+    {
+      "km": 0.9,
+      "elev": 777
+    },
+    {
+      "km": 1.3,
+      "elev": 808
+    },
+    {
+      "km": 1.7,
+      "elev": 846
+    },
+    {
+      "km": 2.1,
+      "elev": 893
+    },
+    {
+      "km": 2.2,
+      "elev": 901
+    },
+    {
+      "km": 2.6,
+      "elev": 879
+    },
+    {
+      "km": 3,
+      "elev": 896
+    },
+    {
+      "km": 3.3,
+      "elev": 853
+    },
+    {
+      "km": 3.7,
+      "elev": 846
+    },
+    {
+      "km": 4.2,
+      "elev": 839
+    },
+    {
+      "km": 4.6,
+      "elev": 797
+    },
+    {
+      "km": 5,
+      "elev": 741
+    },
+    {
+      "km": 5.4,
+      "elev": 699
+    },
+    {
+      "km": 5.5,
+      "elev": 696
+    },
+    {
+      "km": 5.6,
+      "elev": 697
+    }
+  ]
+}

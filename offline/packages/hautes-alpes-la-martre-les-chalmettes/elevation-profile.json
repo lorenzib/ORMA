@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-la-martre-les-chalmettes",
+  "distanceKm": 3,
+  "ascentM": 96,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1845
+    },
+    {
+      "km": 0.2,
+      "elev": 1846
+    },
+    {
+      "km": 0.5,
+      "elev": 1848
+    },
+    {
+      "km": 0.7,
+      "elev": 1858
+    },
+    {
+      "km": 0.9,
+      "elev": 1863
+    },
+    {
+      "km": 1.1,
+      "elev": 1896
+    },
+    {
+      "km": 1.4,
+      "elev": 1927
+    },
+    {
+      "km": 1.5,
+      "elev": 1940
+    },
+    {
+      "km": 1.6,
+      "elev": 1927
+    },
+    {
+      "km": 1.8,
+      "elev": 1897
+    },
+    {
+      "km": 2,
+      "elev": 1863
+    },
+    {
+      "km": 2.2,
+      "elev": 1861
+    },
+    {
+      "km": 2.5,
+      "elev": 1850
+    },
+    {
+      "km": 2.7,
+      "elev": 1846
+    },
+    {
+      "km": 2.9,
+      "elev": 1837
+    },
+    {
+      "km": 3,
+      "elev": 1845
+    }
+  ]
+}

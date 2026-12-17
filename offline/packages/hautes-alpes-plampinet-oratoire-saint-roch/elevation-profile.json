@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-plampinet-oratoire-saint-roch",
+  "distanceKm": 6.7,
+  "ascentM": 398,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1487
+    },
+    {
+      "km": 0.5,
+      "elev": 1545
+    },
+    {
+      "km": 1,
+      "elev": 1604
+    },
+    {
+      "km": 1.5,
+      "elev": 1653
+    },
+    {
+      "km": 2,
+      "elev": 1737
+    },
+    {
+      "km": 2.6,
+      "elev": 1805
+    },
+    {
+      "km": 3.1,
+      "elev": 1857
+    },
+    {
+      "km": 3.3,
+      "elev": 1860
+    },
+    {
+      "km": 3.5,
+      "elev": 1849
+    },
+    {
+      "km": 4,
+      "elev": 1812
+    },
+    {
+      "km": 4.5,
+      "elev": 1763
+    },
+    {
+      "km": 5,
+      "elev": 1672
+    },
+    {
+      "km": 5.5,
+      "elev": 1617
+    },
+    {
+      "km": 6,
+      "elev": 1559
+    },
+    {
+      "km": 6.6,
+      "elev": 1499
+    },
+    {
+      "km": 6.7,
+      "elev": 1487
+    }
+  ]
+}

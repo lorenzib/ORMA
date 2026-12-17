@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-trescore-balneario-pizzo-casgnola",
+  "distanceKm": 9.1,
+  "ascentM": 535,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 275
+    },
+    {
+      "km": 0.7,
+      "elev": 332
+    },
+    {
+      "km": 1.4,
+      "elev": 368
+    },
+    {
+      "km": 2.1,
+      "elev": 342
+    },
+    {
+      "km": 2.8,
+      "elev": 432
+    },
+    {
+      "km": 3.5,
+      "elev": 536
+    },
+    {
+      "km": 4.2,
+      "elev": 692
+    },
+    {
+      "km": 4.6,
+      "elev": 749
+    },
+    {
+      "km": 4.7,
+      "elev": 736
+    },
+    {
+      "km": 5.4,
+      "elev": 577
+    },
+    {
+      "km": 6.1,
+      "elev": 443
+    },
+    {
+      "km": 6.8,
+      "elev": 404
+    },
+    {
+      "km": 7.5,
+      "elev": 354
+    },
+    {
+      "km": 8.2,
+      "elev": 360
+    },
+    {
+      "km": 8.9,
+      "elev": 280
+    },
+    {
+      "km": 9.1,
+      "elev": 275
+    }
+  ]
+}

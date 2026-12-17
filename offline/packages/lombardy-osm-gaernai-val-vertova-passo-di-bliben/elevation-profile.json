@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-gaernai-val-vertova-passo-di-bliben",
+  "distanceKm": 7.8,
+  "ascentM": 743,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 551
+    },
+    {
+      "km": 0.6,
+      "elev": 640
+    },
+    {
+      "km": 1.2,
+      "elev": 829
+    },
+    {
+      "km": 1.8,
+      "elev": 845
+    },
+    {
+      "km": 2.4,
+      "elev": 971
+    },
+    {
+      "km": 2.9,
+      "elev": 1123
+    },
+    {
+      "km": 3.5,
+      "elev": 1243
+    },
+    {
+      "km": 3.9,
+      "elev": 1276
+    },
+    {
+      "km": 4,
+      "elev": 1269
+    },
+    {
+      "km": 4.6,
+      "elev": 1159
+    },
+    {
+      "km": 5.2,
+      "elev": 993
+    },
+    {
+      "km": 5.8,
+      "elev": 854
+    },
+    {
+      "km": 6.4,
+      "elev": 853
+    },
+    {
+      "km": 7,
+      "elev": 711
+    },
+    {
+      "km": 7.6,
+      "elev": 571
+    },
+    {
+      "km": 7.8,
+      "elev": 551
+    }
+  ]
+}

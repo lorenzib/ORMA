@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-croix-blanche-montouvrard",
+  "distanceKm": 3.8,
+  "ascentM": 363,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.3,
+      "elev": 560
+    },
+    {
+      "km": 0.6,
+      "elev": 647
+    },
+    {
+      "km": 0.9,
+      "elev": 704
+    },
+    {
+      "km": 1.2,
+      "elev": 766
+    },
+    {
+      "km": 1.5,
+      "elev": 841
+    },
+    {
+      "km": 1.8,
+      "elev": 872
+    },
+    {
+      "km": 1.9,
+      "elev": 878
+    },
+    {
+      "km": 2.1,
+      "elev": 869
+    },
+    {
+      "km": 2.4,
+      "elev": 814
+    },
+    {
+      "km": 2.6,
+      "elev": 766
+    },
+    {
+      "km": 2.9,
+      "elev": 712
+    },
+    {
+      "km": 3.1,
+      "elev": 657
+    },
+    {
+      "km": 3.4,
+      "elev": 566
+    },
+    {
+      "km": 3.7,
+      "elev": 514
+    },
+    {
+      "km": 3.8,
+      "elev": 510
+    }
+  ]
+}

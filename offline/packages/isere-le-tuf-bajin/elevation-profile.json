@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-tuf-bajin",
+  "distanceKm": 2.5,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 687
+    },
+    {
+      "km": 0.2,
+      "elev": 738
+    },
+    {
+      "km": 0.4,
+      "elev": 804
+    },
+    {
+      "km": 0.6,
+      "elev": 864
+    },
+    {
+      "km": 0.8,
+      "elev": 893
+    },
+    {
+      "km": 1,
+      "elev": 918
+    },
+    {
+      "km": 1.1,
+      "elev": 935
+    },
+    {
+      "km": 1.3,
+      "elev": 934
+    },
+    {
+      "km": 1.5,
+      "elev": 922
+    },
+    {
+      "km": 1.7,
+      "elev": 901
+    },
+    {
+      "km": 1.9,
+      "elev": 884
+    },
+    {
+      "km": 2.1,
+      "elev": 829
+    },
+    {
+      "km": 2.2,
+      "elev": 749
+    },
+    {
+      "km": 2.4,
+      "elev": 688
+    },
+    {
+      "km": 2.5,
+      "elev": 687
+    }
+  ]
+}

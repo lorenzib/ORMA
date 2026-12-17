@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-ristolas-etang-du-moussou",
+  "distanceKm": 3.1,
+  "ascentM": 298,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1608
+    },
+    {
+      "km": 0.2,
+      "elev": 1626
+    },
+    {
+      "km": 0.5,
+      "elev": 1686
+    },
+    {
+      "km": 0.7,
+      "elev": 1747
+    },
+    {
+      "km": 1,
+      "elev": 1799
+    },
+    {
+      "km": 1.2,
+      "elev": 1851
+    },
+    {
+      "km": 1.4,
+      "elev": 1894
+    },
+    {
+      "km": 1.6,
+      "elev": 1913
+    },
+    {
+      "km": 1.9,
+      "elev": 1869
+    },
+    {
+      "km": 2.1,
+      "elev": 1816
+    },
+    {
+      "km": 2.3,
+      "elev": 1758
+    },
+    {
+      "km": 2.6,
+      "elev": 1709
+    },
+    {
+      "km": 2.8,
+      "elev": 1634
+    },
+    {
+      "km": 3.1,
+      "elev": 1612
+    }
+  ]
+}

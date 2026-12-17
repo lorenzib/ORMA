@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-ambria-pizzo-di-spino",
+  "distanceKm": 7.6,
+  "ascentM": 631,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 333
+    },
+    {
+      "km": 0.6,
+      "elev": 450
+    },
+    {
+      "km": 1.2,
+      "elev": 501
+    },
+    {
+      "km": 1.7,
+      "elev": 632
+    },
+    {
+      "km": 2.3,
+      "elev": 698
+    },
+    {
+      "km": 2.9,
+      "elev": 678
+    },
+    {
+      "km": 3.4,
+      "elev": 834
+    },
+    {
+      "km": 3.9,
+      "elev": 905
+    },
+    {
+      "km": 4,
+      "elev": 901
+    },
+    {
+      "km": 4.5,
+      "elev": 743
+    },
+    {
+      "km": 5.1,
+      "elev": 698
+    },
+    {
+      "km": 5.7,
+      "elev": 666
+    },
+    {
+      "km": 6.3,
+      "elev": 529
+    },
+    {
+      "km": 6.8,
+      "elev": 472
+    },
+    {
+      "km": 7.4,
+      "elev": 354
+    },
+    {
+      "km": 7.6,
+      "elev": 333
+    }
+  ]
+}

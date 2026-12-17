@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-nevache-pont-du-rately",
+  "distanceKm": 4.2,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1632
+    },
+    {
+      "km": 0.3,
+      "elev": 1631
+    },
+    {
+      "km": 0.6,
+      "elev": 1638
+    },
+    {
+      "km": 1,
+      "elev": 1647
+    },
+    {
+      "km": 1.3,
+      "elev": 1702
+    },
+    {
+      "km": 1.6,
+      "elev": 1737
+    },
+    {
+      "km": 1.9,
+      "elev": 1745
+    },
+    {
+      "km": 2.1,
+      "elev": 1752
+    },
+    {
+      "km": 2.2,
+      "elev": 1746
+    },
+    {
+      "km": 2.5,
+      "elev": 1739
+    },
+    {
+      "km": 2.9,
+      "elev": 1689
+    },
+    {
+      "km": 3.2,
+      "elev": 1652
+    },
+    {
+      "km": 3.5,
+      "elev": 1640
+    },
+    {
+      "km": 3.8,
+      "elev": 1626
+    },
+    {
+      "km": 4.1,
+      "elev": 1631
+    },
+    {
+      "km": 4.2,
+      "elev": 1632
+    }
+  ]
+}

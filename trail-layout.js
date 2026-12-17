@@ -48,6 +48,24 @@
     heroPhoto.addEventListener('load', syncTile);
     syncTile();
   }
+  // Phones (owner, 16 Dec 2026): the map is the top of the page for guest and
+  // member alike, as in the app, so the way back is a round arrow on it and
+  // the website's top bar is hidden there (trail-layout.css). It goes where
+  // the page's own back link goes: Explore, or the list the visitor came from.
+  var back = document.createElement('a');
+  back.className = 'tl-back';
+  back.id = 'tlBack';
+  back.href = './?view=explore';
+  back.setAttribute('data-i18n-aria-label', 'page.trail.backToExplore');
+  back.setAttribute('aria-label', tr('page.trail.backToExplore', 'Back to Explore'));
+  back.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>';
+  ($('trailMapBox') || mapCard || band).appendChild(back);
+  back.addEventListener('click', function () {
+    var crumb = $('tdBreadcrumb');
+    var href = crumb && crumb.getAttribute('href');
+    if (href && !/^browse-trails\.html(?:[?#]|$)/.test(href)) back.setAttribute('href', href);
+  });
+
   tile.addEventListener('click', function () {
     // The walkers' photos open in the page's own viewer; with none yet, the
     // main photo opens on its own.

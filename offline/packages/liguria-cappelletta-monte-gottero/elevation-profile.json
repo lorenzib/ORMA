@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cappelletta-monte-gottero",
+  "distanceKm": 11,
+  "ascentM": 574,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1090
+    },
+    {
+      "km": 0.8,
+      "elev": 1157
+    },
+    {
+      "km": 1.7,
+      "elev": 1196
+    },
+    {
+      "km": 2.5,
+      "elev": 1353
+    },
+    {
+      "km": 3.4,
+      "elev": 1360
+    },
+    {
+      "km": 4.2,
+      "elev": 1415
+    },
+    {
+      "km": 5,
+      "elev": 1415
+    },
+    {
+      "km": 5.8,
+      "elev": 1532
+    },
+    {
+      "km": 6.3,
+      "elev": 1625
+    },
+    {
+      "km": 6.5,
+      "elev": 1601
+    },
+    {
+      "km": 7.4,
+      "elev": 1528
+    },
+    {
+      "km": 8.2,
+      "elev": 1418
+    },
+    {
+      "km": 9,
+      "elev": 1276
+    },
+    {
+      "km": 9.9,
+      "elev": 1165
+    },
+    {
+      "km": 10.7,
+      "elev": 1102
+    },
+    {
+      "km": 11,
+      "elev": 1090
+    }
+  ]
+}

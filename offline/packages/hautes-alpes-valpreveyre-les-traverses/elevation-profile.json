@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-valpreveyre-les-traverses",
+  "distanceKm": 3,
+  "ascentM": 35,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1864
+    },
+    {
+      "km": 0.2,
+      "elev": 1866
+    },
+    {
+      "km": 0.5,
+      "elev": 1886
+    },
+    {
+      "km": 0.7,
+      "elev": 1886
+    },
+    {
+      "km": 0.9,
+      "elev": 1874
+    },
+    {
+      "km": 1.2,
+      "elev": 1869
+    },
+    {
+      "km": 1.4,
+      "elev": 1880
+    },
+    {
+      "km": 1.6,
+      "elev": 1872
+    },
+    {
+      "km": 1.8,
+      "elev": 1875
+    },
+    {
+      "km": 2,
+      "elev": 1874
+    },
+    {
+      "km": 2.3,
+      "elev": 1874
+    },
+    {
+      "km": 2.5,
+      "elev": 1878
+    },
+    {
+      "km": 2.7,
+      "elev": 1869
+    },
+    {
+      "km": 2.9,
+      "elev": 1866
+    },
+    {
+      "km": 3,
+      "elev": 1864
+    }
+  ]
+}

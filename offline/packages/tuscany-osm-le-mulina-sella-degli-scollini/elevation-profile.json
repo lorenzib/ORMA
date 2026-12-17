@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-le-mulina-sella-degli-scollini",
+  "distanceKm": 10.1,
+  "ascentM": 488,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 147
+    },
+    {
+      "km": 0.8,
+      "elev": 211
+    },
+    {
+      "km": 1.6,
+      "elev": 303
+    },
+    {
+      "km": 2.3,
+      "elev": 387
+    },
+    {
+      "km": 3.1,
+      "elev": 454
+    },
+    {
+      "km": 3.9,
+      "elev": 486
+    },
+    {
+      "km": 4.6,
+      "elev": 606
+    },
+    {
+      "km": 5.1,
+      "elev": 641
+    },
+    {
+      "km": 5.4,
+      "elev": 615
+    },
+    {
+      "km": 6.2,
+      "elev": 488
+    },
+    {
+      "km": 6.9,
+      "elev": 465
+    },
+    {
+      "km": 7.7,
+      "elev": 392
+    },
+    {
+      "km": 8.5,
+      "elev": 321
+    },
+    {
+      "km": 9.2,
+      "elev": 219
+    },
+    {
+      "km": 10,
+      "elev": 162
+    },
+    {
+      "km": 10.1,
+      "elev": 147
+    }
+  ]
+}

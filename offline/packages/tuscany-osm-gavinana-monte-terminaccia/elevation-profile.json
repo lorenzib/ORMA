@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-gavinana-monte-terminaccia",
+  "distanceKm": 3.6,
+  "ascentM": 365,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 816
+    },
+    {
+      "km": 0.3,
+      "elev": 846
+    },
+    {
+      "km": 0.6,
+      "elev": 888
+    },
+    {
+      "km": 0.8,
+      "elev": 941
+    },
+    {
+      "km": 1.1,
+      "elev": 1006
+    },
+    {
+      "km": 1.4,
+      "elev": 1090
+    },
+    {
+      "km": 1.6,
+      "elev": 1146
+    },
+    {
+      "km": 1.8,
+      "elev": 1182
+    },
+    {
+      "km": 1.9,
+      "elev": 1161
+    },
+    {
+      "km": 2.1,
+      "elev": 1108
+    },
+    {
+      "km": 2.4,
+      "elev": 1035
+    },
+    {
+      "km": 2.7,
+      "elev": 965
+    },
+    {
+      "km": 2.9,
+      "elev": 907
+    },
+    {
+      "km": 3.2,
+      "elev": 851
+    },
+    {
+      "km": 3.5,
+      "elev": 832
+    },
+    {
+      "km": 3.6,
+      "elev": 816
+    }
+  ]
+}

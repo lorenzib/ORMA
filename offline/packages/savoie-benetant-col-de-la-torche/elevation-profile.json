@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-benetant-col-de-la-torche",
+  "distanceKm": 4.9,
+  "ascentM": 664,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1267
+    },
+    {
+      "km": 0.4,
+      "elev": 1371
+    },
+    {
+      "km": 0.8,
+      "elev": 1496
+    },
+    {
+      "km": 1.1,
+      "elev": 1614
+    },
+    {
+      "km": 1.5,
+      "elev": 1686
+    },
+    {
+      "km": 1.9,
+      "elev": 1791
+    },
+    {
+      "km": 2.2,
+      "elev": 1879
+    },
+    {
+      "km": 2.5,
+      "elev": 1931
+    },
+    {
+      "km": 2.6,
+      "elev": 1893
+    },
+    {
+      "km": 3,
+      "elev": 1816
+    },
+    {
+      "km": 3.4,
+      "elev": 1704
+    },
+    {
+      "km": 3.7,
+      "elev": 1635
+    },
+    {
+      "km": 4.1,
+      "elev": 1509
+    },
+    {
+      "km": 4.5,
+      "elev": 1386
+    },
+    {
+      "km": 4.9,
+      "elev": 1280
+    }
+  ]
+}

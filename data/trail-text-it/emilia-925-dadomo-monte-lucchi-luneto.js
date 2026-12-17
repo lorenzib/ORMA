@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Dadomo: 3.6 km and about 300 m up over Monte Lucchi to Case Luneto, then the same way back, about 2 h 15 by the register’s times. Almost all in the shade.": "Parti da Dadomo: 3,6 km e circa 300 m di salita oltre il Monte Lucchi fino a Case Luneto, poi ritorno per la stessa via, circa 2 h 15 secondo i tempi del catasto. Quasi tutto all’ombra.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "About 200 m is on a minor road near Luneto: keep your dog close there": "Circa 200 m sono su una strada secondaria vicino a Luneto: lì tieni il cane vicino",
-  "Woodland path and track": "Sentiero nel bosco e carrareccia",
+  "Woodland path and track": "Sentiero nel bosco e pista",
   "The hamlet of Dadomo in the Piacenza Apennines, where CAI path 925 starts": "La frazione di Dadomo nell’Appennino piacentino, dove parte il sentiero CAI 925",
   "Route map of From Dadomo up CAI path 925 through the woods over Monte Lucchi to Case Luneto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dadomo a Case Luneto per il Monte Lucchi, sentiero CAI 925: il tracciato e la salita, disegnati da ORMA",
   "Shaded almost all the way in the woods.": "All’ombra del bosco quasi per tutto il percorso.",

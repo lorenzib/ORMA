@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-avml-giogo-toirano-monte-carmo",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 795,
+    "highestPointM": 1375,
+    "expectedDuration": "5 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 44.168977,
+    "lng": 8.15991,
+    "label": "The Giogo di Toirano pass on the Toirano – Bardineto road, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 9.2 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "The path is not always obvious on the ridge, as the page warns: follow the Alta Via waymarks carefully and turn back in mist.",
+    "The ridge and the top of Monte Carmo are open and exposed to wind and sun: turn back in thunderstorms, and carry water, as there is none on the way.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Giogo di Toirano over Monte Carmo to the Giogo di Giustenice (Alta Via stage 13)": "Dal Giogo di Toirano per il Monte Carmo al Giogo di Giustenice (tappa 13 dell’Alta Via)",
+    "The Giogo di Toirano pass on the Toirano – Bardineto road, the published start": "Il Giogo di Toirano sulla strada Toirano – Bardineto, la partenza indicata",
+    "About 9.2 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 9,2 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "The path is not always obvious on the ridge, as the page warns: follow the Alta Via waymarks carefully and turn back in mist.": "Sul crinale il sentiero non è sempre evidente, come avverte la pagina: segui con attenzione i segnavia dell’Alta Via e torna indietro con la nebbia.",
+    "The ridge and the top of Monte Carmo are open and exposed to wind and sun: turn back in thunderstorms, and carry water, as there is none on the way.": "Il crinale e la vetta del Monte Carmo sono aperti ed esposti al vento e al sole: torna indietro con i temporali e porta acqua, perché lungo il percorso non ce n’è."
+  }
+}

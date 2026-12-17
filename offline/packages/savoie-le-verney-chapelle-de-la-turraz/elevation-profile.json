@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-verney-chapelle-de-la-turraz",
+  "distanceKm": 2.9,
+  "ascentM": 369,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1257
+    },
+    {
+      "km": 0.2,
+      "elev": 1306
+    },
+    {
+      "km": 0.5,
+      "elev": 1376
+    },
+    {
+      "km": 0.7,
+      "elev": 1429
+    },
+    {
+      "km": 0.9,
+      "elev": 1528
+    },
+    {
+      "km": 1.1,
+      "elev": 1585
+    },
+    {
+      "km": 1.4,
+      "elev": 1612
+    },
+    {
+      "km": 1.5,
+      "elev": 1625
+    },
+    {
+      "km": 1.7,
+      "elev": 1599
+    },
+    {
+      "km": 2,
+      "elev": 1549
+    },
+    {
+      "km": 2.2,
+      "elev": 1452
+    },
+    {
+      "km": 2.4,
+      "elev": 1388
+    },
+    {
+      "km": 2.6,
+      "elev": 1330
+    },
+    {
+      "km": 2.8,
+      "elev": 1267
+    },
+    {
+      "km": 2.9,
+      "elev": 1257
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-mas-lary-col-de-la-cochette",
+  "distanceKm": 5.9,
+  "ascentM": 342,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 738
+    },
+    {
+      "km": 0.5,
+      "elev": 768
+    },
+    {
+      "km": 0.9,
+      "elev": 765
+    },
+    {
+      "km": 1.4,
+      "elev": 812
+    },
+    {
+      "km": 1.9,
+      "elev": 919
+    },
+    {
+      "km": 2.3,
+      "elev": 993
+    },
+    {
+      "km": 2.7,
+      "elev": 1032
+    },
+    {
+      "km": 3,
+      "elev": 1058
+    },
+    {
+      "km": 3.2,
+      "elev": 1027
+    },
+    {
+      "km": 3.7,
+      "elev": 994
+    },
+    {
+      "km": 4.1,
+      "elev": 923
+    },
+    {
+      "km": 4.5,
+      "elev": 821
+    },
+    {
+      "km": 5,
+      "elev": 768
+    },
+    {
+      "km": 5.5,
+      "elev": 762
+    },
+    {
+      "km": 5.9,
+      "elev": 744
+    }
+  ]
+}
