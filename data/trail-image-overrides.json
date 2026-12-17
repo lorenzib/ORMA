@@ -6710,21 +6710,6 @@
       }
     },
     {
-      "id": "comano-terme-sat-o333-passo-del-gotro",
-      "approvedReviewId": "orma-route-map-comano-terme-sat-o333-passo-del-gotro",
-      "approvedAt": "2026-12-10T18:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/comano-terme-sat-o333-passo-del-gotro-route-map.jpg",
-        "heroImage": "images/trails/comano-terme-sat-o333-passo-del-gotro-route-map.jpg",
-        "imageAlt": "Route map of Passo del Gotro from Rifugio Ghedina: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "comano-terme-sat-o410-ex-malga-lomasone",
       "approvedReviewId": "orma-route-map-comano-terme-sat-o410-ex-malga-lomasone",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -38812,21 +38797,6 @@
       }
     },
     {
-      "id": "pinzolo-sat-o277-lago-ritort",
-      "approvedReviewId": "orma-route-map-pinzolo-sat-o277-lago-ritort",
-      "approvedAt": "2026-12-10T21:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/pinzolo-sat-o277-lago-ritort-route-map.jpg",
-        "heroImage": "images/trails/pinzolo-sat-o277-lago-ritort-route-map.jpg",
-        "imageAlt": "Route map of Lago Ritort from Madonna di Campiglio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "pinzolo-sat-o355-malga-scale-ruderi",
       "approvedReviewId": "orma-route-map-pinzolo-sat-o355-malga-scale-ruderi",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -39573,21 +39543,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Rifugio_Treviso,_1630_m.jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "primiero-san-martino-di-castrozza-sat-e348-malga-rolle",
-      "approvedReviewId": "orma-route-map-primiero-san-martino-di-castrozza-sat-e348-malga-rolle",
-      "approvedAt": "2026-12-10T21:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/primiero-san-martino-di-castrozza-sat-e348-malga-rolle-route-map.jpg",
-        "heroImage": "images/trails/primiero-san-martino-di-castrozza-sat-e348-malga-rolle-route-map.jpg",
-        "imageAlt": "Route map of Malga Rolle from Ristorante Malga Ces: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
       }
     },
     {
