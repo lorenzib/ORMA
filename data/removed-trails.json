@@ -400,6 +400,16 @@
       "note": "A second live walk built on OSM relation 12498413, the same waymarked route as lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro (Scala della Forcella to Rifugio Monte Vaccaro), which was on ORMA first: 100% of each line runs within 110 m of the other. Its address now opens that walk. The relation is not listed here because the walk kept is built on it. Duplicate scan of 16 December 2026; owner's decision to remove the duplicates, 14 December 2026.",
       "removedAt": "2026-12-16",
       "redirectsTo": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro"
+    },
+    {
+      "id": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+      "name": "Santo Stefano d’Aveto to Passo della Roncalla",
+      "slug": "santo-stefano-d-aveto-to-passo-della-roncalla",
+      "area": "Santo Stefano d’Aveto – Val d’Aveto",
+      "reason": "duplicate",
+      "note": "Built by the coast and pre-Alps OSM lane on path 309, which shares 92% of its line with liguria-osm-santo-stefano-d-aveto-monte-maggiorasca (Santo Stefano d’Aveto to Monte Maggiorasca, path 308), published in an earlier Liguria batch: the Roncalla walk is the lower part of the Maggiorasca walk. Its address now opens that walk. Duplicate check of 15 December 2026; owner's decision to remove the live duplicates, 14 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca"
     }
   ]
 }

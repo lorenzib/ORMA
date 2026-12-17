@@ -981,8 +981,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    expect(catalogue).toHaveLength(3377);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3375);
+    // Then 3376 and 3374 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    expect(catalogue).toHaveLength(3376);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3374);
   });
 
   test('requires the artwork the public trail page needs',()=>{
