@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-madonna-del-sasso-pratellino",
+  "distanceKm": 4,
+  "ascentM": 100,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 566
+    },
+    {
+      "km": 0.3,
+      "elev": 619
+    },
+    {
+      "km": 0.6,
+      "elev": 631
+    },
+    {
+      "km": 0.9,
+      "elev": 635
+    },
+    {
+      "km": 1.2,
+      "elev": 640
+    },
+    {
+      "km": 1.5,
+      "elev": 643
+    },
+    {
+      "km": 1.7,
+      "elev": 653
+    },
+    {
+      "km": 1.8,
+      "elev": 649
+    },
+    {
+      "km": 2.1,
+      "elev": 642
+    },
+    {
+      "km": 2.4,
+      "elev": 636
+    },
+    {
+      "km": 2.7,
+      "elev": 633
+    },
+    {
+      "km": 3,
+      "elev": 642
+    },
+    {
+      "km": 3.3,
+      "elev": 633
+    },
+    {
+      "km": 3.6,
+      "elev": 622
+    },
+    {
+      "km": 3.9,
+      "elev": 576
+    },
+    {
+      "km": 4,
+      "elev": 566
+    }
+  ]
+}

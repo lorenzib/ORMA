@@ -42453,6 +42453,18 @@
         "highPoint": 1057
       }
     },
+    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
+      "highPoint": 1186,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1186
+      }
+    },
     "tuscany-osm-badia-della-valle-passo-della-cavallara": {
       "highPoint": 652,
       "snow": {
@@ -42511,6 +42523,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1108
+      }
+    },
+    "tuscany-osm-campigno-crespino-del-lamone": {
+      "highPoint": 932,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 932
       }
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
@@ -42583,6 +42607,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1363
+      }
+    },
+    "tuscany-osm-case-monte-tavianella-quattro-strade": {
+      "highPoint": 1046,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1046
       }
     },
     "tuscany-osm-castagno-d-andrea-il-casone": {
@@ -42813,6 +42849,18 @@
         "highPoint": 1017
       }
     },
+    "tuscany-osm-il-giogo-santa-brigida": {
+      "highPoint": 835,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 835
+      }
+    },
     "tuscany-osm-la-cassiana-collina": {
       "highPoint": 286,
       "snow": {
@@ -42851,6 +42899,18 @@
         "highPoint": 1616
       }
     },
+    "tuscany-osm-le-falle-poggio-pratone": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "tuscany-osm-le-mulina-sella-degli-scollini": {
       "highPoint": 641,
       "snow": {
@@ -42861,6 +42921,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 641
+      }
+    },
+    "tuscany-osm-londa-pieve-vecchia": {
+      "highPoint": 722,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 722
       }
     },
     "tuscany-osm-lucciana-passo-delle-pescine": {
@@ -42885,6 +42957,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 752
+      }
+    },
+    "tuscany-osm-madonna-del-sasso-il-giogo": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
+    "tuscany-osm-madonna-del-sasso-pratellino": {
+      "highPoint": 653,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 653
       }
     },
     "tuscany-osm-maresca-maceglia": {
@@ -43069,6 +43165,18 @@
         "highPoint": 746
       }
     },
+    "tuscany-osm-polcanto-monte-rotondo": {
+      "highPoint": 769,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 769
+      }
+    },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "highPoint": 1302,
       "snow": {
@@ -43177,6 +43285,18 @@
         "highPoint": 570
       }
     },
+    "tuscany-osm-querciola-poggio-pratone": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
       "highPoint": 1299,
       "snow": {
@@ -43249,6 +43369,30 @@
         "highPoint": 1435
       }
     },
+    "tuscany-osm-san-martino-a-scopeto-tamburino": {
+      "highPoint": 786,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 786
+      }
+    },
+    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
+      "highPoint": 1027,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1027
+      }
+    },
     "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana": {
       "highPoint": 872,
       "snow": {
@@ -43271,6 +43415,54 @@
         ],
         "likelihood": "occasional",
         "highPoint": 535
+      }
+    },
+    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
+    "tuscany-osm-santa-brigida-valico-di-aceraia": {
+      "highPoint": 709,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 709
+      }
+    },
+    "tuscany-osm-scopeti-monte-di-pomino": {
+      "highPoint": 865,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 865
+      }
+    },
+    "tuscany-osm-secchieta-vallombrosa": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
       }
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {

@@ -16344,6 +16344,86 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "tuscany-osm-le-falle-poggio-pratone": {
+      "name": "Le Falle to Poggio Pratone",
+      "slug": "le-falle-to-poggio-pratone",
+      "gloss": "path 703 from Le Falle up through the woods and open slopes of Monte Morello and the hills above Florence to Poggio Pratone, and back the same way"
+    },
+    "tuscany-osm-querciola-poggio-pratone": {
+      "name": "Querciola to Poggio Pratone",
+      "slug": "querciola-to-poggio-pratone",
+      "gloss": "path 709 from Querciola up through the woods and open slopes of Monte Morello and the hills above Florence to Poggio Pratone, and back the same way"
+    },
+    "tuscany-osm-polcanto-monte-rotondo": {
+      "name": "Polcanto to Monte Rotondo",
+      "slug": "polcanto-to-monte-rotondo",
+      "gloss": "path 303 from Polcanto up through the woods and open slopes of the Mugello to Monte Rotondo, and back the same way"
+    },
+    "tuscany-osm-san-martino-a-scopeto-tamburino": {
+      "name": "San Martino a Scopeto to Tamburino",
+      "slug": "san-martino-a-scopeto-to-tamburino",
+      "gloss": "path 312 from San Martino a Scopeto up through the woods and open slopes of the Mugello to Tamburino, and back the same way"
+    },
+    "tuscany-osm-madonna-del-sasso-pratellino": {
+      "name": "Madonna del Sasso to Pratellino",
+      "slug": "madonna-del-sasso-to-pratellino",
+      "gloss": "path 201 from Madonna del Sasso up through the woods and open slopes of the hills to Pratellino, and back the same way"
+    },
+    "tuscany-osm-madonna-del-sasso-il-giogo": {
+      "name": "Madonna del Sasso to Il Giogo",
+      "slug": "madonna-del-sasso-to-il-giogo",
+      "gloss": "path 202 from Madonna del Sasso up through the woods and open slopes of the hills to Il Giogo, and back the same way"
+    },
+    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
+      "name": "Santa Brigida to Cascina di Monterotondo",
+      "slug": "santa-brigida-to-cascina-di-monterotondo",
+      "gloss": "path 209 from Santa Brigida up through the woods and open slopes of the hills to Cascina di Monterotondo, and back the same way"
+    },
+    "tuscany-osm-il-giogo-santa-brigida": {
+      "name": "Il Giogo to Santa Brigida",
+      "slug": "il-giogo-to-santa-brigida",
+      "gloss": "path 205 from Il Giogo up through the woods and open slopes of the hills to Santa Brigida, and back the same way"
+    },
+    "tuscany-osm-santa-brigida-valico-di-aceraia": {
+      "name": "Santa Brigida to Valico di Aceraia",
+      "slug": "santa-brigida-to-valico-di-aceraia",
+      "gloss": "path 206 from Santa Brigida up through the woods and open slopes of the hills to Valico di Aceraia, and back the same way"
+    },
+    "tuscany-osm-scopeti-monte-di-pomino": {
+      "name": "Scopeti to Monte di Pomino",
+      "slug": "scopeti-to-monte-di-pomino",
+      "gloss": "path 265A from Scopeti up through the woods and open slopes of the Pratomagno to Monte di Pomino, and back the same way"
+    },
+    "tuscany-osm-londa-pieve-vecchia": {
+      "name": "Londa to Pieve Vecchia",
+      "slug": "londa-to-pieve-vecchia",
+      "gloss": "path 205B from Londa up through the woods and open slopes of the hills to Pieve Vecchia, and back the same way"
+    },
+    "tuscany-osm-case-monte-tavianella-quattro-strade": {
+      "name": "Case Monte Tavianella to Quattro Strade",
+      "slug": "case-monte-tavianella-to-quattro-strade",
+      "gloss": "path 429 from Case Monte Tavianella down through the woods and open slopes of the Prato hills and the Val di Bisenzio to Quattro Strade, and back the same way"
+    },
+    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
+      "name": "San Piero a Sieve to Monte di Fò",
+      "slug": "san-piero-a-sieve-to-monte-di-fo",
+      "gloss": "path VD alt from San Piero a Sieve up through the woods and open slopes of the Alto Mugello to Monte di Fò, and back the same way"
+    },
+    "tuscany-osm-secchieta-vallombrosa": {
+      "name": "Secchieta to Vallombrosa",
+      "slug": "secchieta-to-vallombrosa",
+      "gloss": "path 912 from Secchieta down through the woods and open slopes of the Pratomagno to Vallombrosa, and back the same way"
+    },
+    "tuscany-osm-campigno-crespino-del-lamone": {
+      "name": "Campigno to Crespino del Lamone",
+      "slug": "campigno-to-crespino-del-lamone",
+      "gloss": "path 539 from Campigno down through the woods and open slopes of the Alto Mugello to Crespino del Lamone, and back the same way"
+    },
+    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
+      "name": "Badia a Taona to Santo Stefano a Monachino",
+      "slug": "badia-a-taona-to-santo-stefano-a-monachino",
+      "gloss": "path 117 from Badia a Taona down through the woods and open slopes of the Pistoia mountains to Santo Stefano a Monachino, and back the same way"
     }
   }
 }

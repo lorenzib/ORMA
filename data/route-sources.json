@@ -26801,6 +26801,134 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "tuscany-osm-le-falle-poggio-pratone": {
+      "url": "https://www.openstreetmap.org/relation/2524566",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "703: Le Falle – Poggio Pratone",
+      "quote": "703 · Le Falle – Poggio Pratone · difficoltà E · codice LFIC7030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-querciola-poggio-pratone": {
+      "url": "https://www.openstreetmap.org/relation/2524567",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "709: Querciola – Poggio Pratone",
+      "quote": "709 · Querciola – Poggio Pratone · difficoltà E · codice LFIC7090",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-polcanto-monte-rotondo": {
+      "url": "https://www.openstreetmap.org/relation/7738668",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "303: Polcanto – Monte Rotondo",
+      "quote": "303 · Polcanto – Monte Rotondo · difficoltà E · 5.3 km · salita 650 m · codice LFIE3030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-san-martino-a-scopeto-tamburino": {
+      "url": "https://www.openstreetmap.org/relation/7738716",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "312: San Martino a Scopeto – Tamburino",
+      "quote": "312 · San Martino a Scopeto – Tamburino · difficoltà T · 4.2 km · salita 600 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-madonna-del-sasso-pratellino": {
+      "url": "https://www.openstreetmap.org/relation/7743940",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "201: Madonna del Sasso – Sentiero 204, nei pressi di Pratellino",
+      "quote": "201 · Madonna del Sasso – Sentiero 204, nei pressi di Pratellino · difficoltà E · 2.0 km · codice LFIE2010",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-madonna-del-sasso-il-giogo": {
+      "url": "https://www.openstreetmap.org/relation/7743941",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "202: Madonna del Sasso – sentiero 00 (il Giogo)",
+      "quote": "202 · Madonna del Sasso – sentiero 00 (il Giogo) · difficoltà E · 1.9 km · codice LFIE2020",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
+      "url": "https://www.openstreetmap.org/relation/7744038",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "209: Santa Brigida – Cascina di Monterotondo (Percorso 00)",
+      "quote": "209 · Santa Brigida – Cascina di Monterotondo (Percorso 00) · difficoltà E · codice LFIE2090",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-il-giogo-santa-brigida": {
+      "url": "https://www.openstreetmap.org/relation/7743944",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "205: Il Giogo (Percorso 00) – Santa Brigida",
+      "quote": "205 · Il Giogo (Percorso 00) – Santa Brigida · difficoltà E · 3.0 km · codice LFIE2050",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-santa-brigida-valico-di-aceraia": {
+      "url": "https://www.openstreetmap.org/relation/7743965",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "206: sentiero 00 (pressi valico di Aceraia) – Santa Brigida",
+      "quote": "206 · sentiero 00 (pressi valico di Aceraia) – Santa Brigida · difficoltà T · 3.4 km · codice LFIE2060",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-scopeti-monte-di-pomino": {
+      "url": "https://www.openstreetmap.org/relation/3829685",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "265A: Scopeti – Monte di Pomino sent. 215",
+      "quote": "265A · Scopeti – Monte di Pomino sent. 215 · difficoltà T · 6.0 km · codice LFIE265A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-londa-pieve-vecchia": {
+      "url": "https://www.openstreetmap.org/relation/3829927",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "205B: Londa – Pieve Vecchia sent. 5",
+      "quote": "205B · Londa – Pieve Vecchia sent. 5 · difficoltà E · 4.5 km · salita 680 m · codice LFIE205B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-case-monte-tavianella-quattro-strade": {
+      "url": "https://www.openstreetmap.org/relation/7766634",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "429: Case Monte Tavianella – Quattro strade",
+      "quote": "429 · Case Monte Tavianella – Quattro strade · difficoltà E · codice LPON4290",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
+      "url": "https://www.openstreetmap.org/relation/21522127",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "VD alt: San Piero a Sieve – Monte di Fò",
+      "quote": "VD alt · San Piero a Sieve – Monte di Fò",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-secchieta-vallombrosa": {
+      "url": "https://www.openstreetmap.org/relation/318511",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "912: Secchieta – Vallombrosa",
+      "quote": "912 · Secchieta – Vallombrosa · difficoltà T · codice LFIC9120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-campigno-crespino-del-lamone": {
+      "url": "https://www.openstreetmap.org/relation/7820388",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "539: Campigno – Crespino del Lamone",
+      "quote": "539 · Campigno – Crespino del Lamone · difficoltà E · 6.5 km · tempo 2:45 · codice LFIE5390",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
+      "url": "https://www.openstreetmap.org/relation/13216523",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "117: Badia a Taona – Santo Stefano a Monachino",
+      "quote": "117 · Badia a Taona – Santo Stefano a Monachino · difficoltà E · codice LPTN1170",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
     }
   }
 }
