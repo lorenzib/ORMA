@@ -88,7 +88,7 @@ const walks = [
    "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
    "terrainDesc": "Un tranquillo sentiero SAT in Valsugana: dalla Malga Valtrighetta (circa 1.440 m) tra boschi e prati aperti, oltre Orto Botanico e oltre il Baito Agnelezza, fino alla Malga d'Ezze (circa 1.996 m).",
    "waterDesc": "OpenStreetMap indica una fontana a circa 2,2 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane vicino nei tratti stretti. Tienilo al guinzaglio corto vicino alle mucche al pascolo.",
+   "dogNotes": "A Telve e Telve di Sopra vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito. Tienilo al guinzaglio corto vicino alle mucche al pascolo.",
    "startLabel": "Il parcheggio della Malga Valtrighetta",
    "start": "Parti dal parcheggio della Malga Valtrighetta (circa 1.440 m), dove inizia il sentiero SAT 374.",
    "sequence": "Segui i segnavia bianco-rossi del sentiero SAT 374 in direzione della Malga d'Ezze. Lungo il percorso il sentiero passa per Orto Botanico dopo circa 2,2 km e per il Baito Agnelezza dopo circa 3,1 km. Arriva alla Malga d'Ezze (circa 1.996 m) dopo 4,7 km. Torna per la stessa via.",
