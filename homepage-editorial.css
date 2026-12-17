@@ -959,6 +959,16 @@ html.orma-app #liMoveSearch{display:none !important;}
 /* How a walk fits the dog, on its own route. */
 .hp-route .hp-coll-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap;}
 .hp-route-lede{margin:4px 0 14px;color:var(--ink-soft);font-size:17px;}
+@media (max-width:700px){
+  /* On a phone the link wrapped between the heading and the text it belongs
+     to. Heading, text, then the link. */
+  #hpRoute{display:flex;flex-direction:column;}
+  #hpRoute > *{order:3;}
+  #hpRoute > .hp-coll-head{display:contents;}
+  #hpRoute > .hp-coll-head > h2{order:0;margin-bottom:0;}
+  #hpRoute > .hp-route-lede{order:1;margin-bottom:8px;}
+  #hpRoute > .hp-coll-head > .hp-how-link{order:2;align-self:flex-start;margin:0 0 14px;}
+}
 .hp-route-dogs{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 16px;}
 .hp-route-dogs > span{margin-right:4px;color:var(--ink-soft);font-size:15px;font-weight:600;}
 .hp-route-dog{display:inline-flex;flex-direction:column;align-items:flex-start;justify-content:center;min-height:48px;padding:6px 16px;border-radius:14px;

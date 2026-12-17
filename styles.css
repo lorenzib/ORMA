@@ -395,6 +395,9 @@ img,svg{max-width:100%;height:auto;}
   .safety-photo-header__image{object-position:var(--safety-photo-position-mobile,var(--safety-photo-position));}
   .safety-back-link{min-height:40px;margin-bottom:14px;padding:8px 13px;font-size:11px;}
 }
+/* A heading that only takes focus so a screen reader announces the new step
+   is not a control: it gets no ring. */
+#hpDfHello:focus,#hpDfHello:focus-visible{outline:none !important;}
 :where(a,button,input,select,textarea,summary,[tabindex]):focus-visible{
   outline:3px solid var(--accent) !important;
   outline-offset:3px;
@@ -3683,6 +3686,8 @@ body[data-explore-guest] #returningCustomerHomepage .li-top{display:none;}
 
 .li-map{position:relative;overflow:hidden;background:var(--sage-dim);}
 .li-map #trailMap{position:absolute;inset:0;width:100%;height:100%;}
+/* Until the map has drawn, say so: a blank band reads as broken. */
+.li-map[data-loading]:not([data-map-ready])::before{content:attr(data-loading);position:absolute;inset:0;z-index:0;display:grid;place-items:center;background:linear-gradient(135deg,#E9EEE5,#DDE6DD);color:var(--ink-soft);font:600 13px/1.3 Inter,system-ui,sans-serif;pointer-events:none;}
 
 /* conditions card — top-left map overlay */
 .li-cond{
@@ -4728,6 +4733,10 @@ h1.page-title--banner,.page-title--banner{font-size:var(--text-title-banner);lin
   .hp-footer--fold .hp-footer-base{margin-top:0;padding-top:12px;gap:4px 18px;align-items:center;}
   .hp-footer--fold .hp-footer-legal{justify-content:flex-start;gap:0 18px;}
   .hp-footer--fold .hp-footer-legal>span{flex:1 1 100%;}
+  .hp-footer--short{padding-top:12px;margin-top:28px;}
+  .hp-footer--short .hp-footer-grid{display:none;}
+  .hp-footer--short .hp-footer-base{border-top:0;padding-top:0;flex-wrap:nowrap;justify-content:space-between;}
+  .hp-footer--short .hp-footer-social-row{order:2;margin:0;}
   .hp-footer--fold .hp-footer-legal a{display:inline-flex;align-items:center;min-height:44px;font-size:13px;}
 }
 
