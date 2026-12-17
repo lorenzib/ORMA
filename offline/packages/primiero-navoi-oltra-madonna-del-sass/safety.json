@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "trailId": "primiero-navoi-oltra-madonna-del-sass",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 380,
+    "highestPointM": 993,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.167724,
+    "lng": 11.826845,
+    "label": "Via Navoi below the El Mondin restaurant in Transacqua, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1676592,
+      "lng": 11.8263064,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.172313,
+      "lng": 11.8337975,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first stretch climbs on the lanes of Transacqua, Mason and Via Boiola: keep your dog on a short lead there.",
+    "The board warns that in winter the path can be very icy in the shady, damp parts of the wood, and that roots, stones and mud are common.",
+    "The way back runs beside the cycle path: keep your dog close where bikes pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Pinedi and Madonna del Sass loop from Transacqua": "Il giro dei Pinedi e della Madonna del Sass da Transacqua",
+    "Via Navoi below the El Mondin restaurant in Transacqua, the published start": "Via Navoi sotto il ristorante El Mondin a Transacqua, la partenza indicata",
+    "The first stretch climbs on the lanes of Transacqua, Mason and Via Boiola: keep your dog on a short lead there.": "Il primo tratto sale sulle stradine di Transacqua, Mason e via Boiola: lì tieni il cane al guinzaglio corto.",
+    "The board warns that in winter the path can be very icy in the shady, damp parts of the wood, and that roots, stones and mud are common.": "L’ente avverte che d’inverno il percorso può essere molto ghiacciato nei tratti poco soleggiati e umidi del bosco, e che radici, sassi e fango sono frequenti.",
+    "The way back runs beside the cycle path: keep your dog close where bikes pass.": "Il ritorno corre accanto alla pista ciclabile: dove passano le bici tieni il cane vicino."
+  }
+}

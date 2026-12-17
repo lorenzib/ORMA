@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-clot-napoleon-et-clot-meleze-abri-de-l-ours",
+  "distanceKm": 2.9,
+  "ascentM": 192,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1420
+    },
+    {
+      "km": 0.2,
+      "elev": 1465
+    },
+    {
+      "km": 0.5,
+      "elev": 1504
+    },
+    {
+      "km": 0.7,
+      "elev": 1515
+    },
+    {
+      "km": 0.9,
+      "elev": 1546
+    },
+    {
+      "km": 1.1,
+      "elev": 1573
+    },
+    {
+      "km": 1.3,
+      "elev": 1571
+    },
+    {
+      "km": 1.4,
+      "elev": 1594
+    },
+    {
+      "km": 1.5,
+      "elev": 1582
+    },
+    {
+      "km": 1.7,
+      "elev": 1571
+    },
+    {
+      "km": 1.9,
+      "elev": 1560
+    },
+    {
+      "km": 2.2,
+      "elev": 1513
+    },
+    {
+      "km": 2.4,
+      "elev": 1510
+    },
+    {
+      "km": 2.6,
+      "elev": 1473
+    },
+    {
+      "km": 2.8,
+      "elev": 1430
+    },
+    {
+      "km": 2.9,
+      "elev": 1420
+    }
+  ]
+}

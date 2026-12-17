@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-granges-du-galibier-colomban-noir",
+  "distanceKm": 2.5,
+  "ascentM": 106,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2296
+    },
+    {
+      "km": 0.2,
+      "elev": 2301
+    },
+    {
+      "km": 0.4,
+      "elev": 2309
+    },
+    {
+      "km": 0.6,
+      "elev": 2340
+    },
+    {
+      "km": 0.8,
+      "elev": 2360
+    },
+    {
+      "km": 0.9,
+      "elev": 2378
+    },
+    {
+      "km": 1.1,
+      "elev": 2397
+    },
+    {
+      "km": 1.3,
+      "elev": 2402
+    },
+    {
+      "km": 1.5,
+      "elev": 2382
+    },
+    {
+      "km": 1.7,
+      "elev": 2360
+    },
+    {
+      "km": 1.9,
+      "elev": 2344
+    },
+    {
+      "km": 2.1,
+      "elev": 2312
+    },
+    {
+      "km": 2.3,
+      "elev": 2301
+    },
+    {
+      "km": 2.4,
+      "elev": 2297
+    },
+    {
+      "km": 2.5,
+      "elev": 2296
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-combal-vallier-cucha",
+  "distanceKm": 4.1,
+  "ascentM": 81,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1960
+    },
+    {
+      "km": 0.3,
+      "elev": 1977
+    },
+    {
+      "km": 0.6,
+      "elev": 2004
+    },
+    {
+      "km": 1,
+      "elev": 2026
+    },
+    {
+      "km": 1.3,
+      "elev": 2040
+    },
+    {
+      "km": 1.6,
+      "elev": 2044
+    },
+    {
+      "km": 1.9,
+      "elev": 2045
+    },
+    {
+      "km": 2.1,
+      "elev": 2050
+    },
+    {
+      "km": 2.5,
+      "elev": 2043
+    },
+    {
+      "km": 2.8,
+      "elev": 2042
+    },
+    {
+      "km": 3.1,
+      "elev": 2031
+    },
+    {
+      "km": 3.4,
+      "elev": 2009
+    },
+    {
+      "km": 3.7,
+      "elev": 1989
+    },
+    {
+      "km": 4,
+      "elev": 1958
+    },
+    {
+      "km": 4.1,
+      "elev": 1960
+    }
+  ]
+}

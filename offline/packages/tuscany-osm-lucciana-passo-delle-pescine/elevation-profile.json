@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-lucciana-passo-delle-pescine",
+  "distanceKm": 8.8,
+  "ascentM": 578,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 396
+    },
+    {
+      "km": 0.7,
+      "elev": 503
+    },
+    {
+      "km": 1.4,
+      "elev": 577
+    },
+    {
+      "km": 2,
+      "elev": 710
+    },
+    {
+      "km": 2.7,
+      "elev": 749
+    },
+    {
+      "km": 3.3,
+      "elev": 831
+    },
+    {
+      "km": 4,
+      "elev": 912
+    },
+    {
+      "km": 4.4,
+      "elev": 955
+    },
+    {
+      "km": 4.6,
+      "elev": 942
+    },
+    {
+      "km": 5.2,
+      "elev": 843
+    },
+    {
+      "km": 5.9,
+      "elev": 759
+    },
+    {
+      "km": 6.6,
+      "elev": 721
+    },
+    {
+      "km": 7.2,
+      "elev": 600
+    },
+    {
+      "km": 7.9,
+      "elev": 519
+    },
+    {
+      "km": 8.6,
+      "elev": 423
+    },
+    {
+      "km": 8.8,
+      "elev": 396
+    }
+  ]
+}

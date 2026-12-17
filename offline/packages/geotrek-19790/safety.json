@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-19790",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.29,
+    "ascentM": 445,
+    "highestPointM": 1839,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 44.915765,
+    "lng": 6.676791,
+    "label": "The car park beside the N94 at La Vachette, by the old refreshment stand, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The car park is right beside the busy N94: keep your dog on a short lead getting in and out of the car.",
+    "The path climbs in tight zigzags above the Vallon ravine: stay on it, as the board strongly advises against going off the path.",
+    "The path crosses forest and military tracks several times: keep your dog close at each crossing.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chalets du Vallon loop from La Vachette": "Anello degli Chalets du Vallon da La Vachette",
+    "The car park beside the N94 at La Vachette, by the old refreshment stand, the published start": "Il parcheggio accanto alla N94 a La Vachette, vicino al vecchio chiosco, la partenza ufficiale",
+    "The car park is right beside the busy N94: keep your dog on a short lead getting in and out of the car.": "Il parcheggio è proprio accanto alla trafficata N94: tieni il cane al guinzaglio corto scendendo e salendo in auto.",
+    "The path climbs in tight zigzags above the Vallon ravine: stay on it, as the board strongly advises against going off the path.": "Il sentiero sale a tornanti stretti sopra il burrone del Vallon: restaci, perché la scheda sconsiglia vivamente di uscire dal sentiero.",
+    "The path crosses forest and military tracks several times: keep your dog close at each crossing.": "Il sentiero incrocia più volte piste forestali e militari: a ogni incrocio tieni il cane vicino."
+  }
+}

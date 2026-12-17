@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-20063",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.88,
+    "ascentM": 619,
+    "highestPointM": 1989,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 44.708141,
+    "lng": 6.746106,
+    "label": "The parking area at the start of the forest track, hamlet of Le Serre, Bramousse (Guillestre), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A steady climb of 619 m: carry water and give your dog breaks.",
+    "A short stretch near the chalets is a mountain path (T2, about 170 m): watch your footing.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Remarkable larch of Bramousse from the hamlet of Bramousse": "Il larice monumentale di Bramousse dalla frazione di Bramousse",
+    "The parking area at the start of the forest track, hamlet of Le Serre, Bramousse (Guillestre), the published start": "L’area di sosta all’inizio della pista forestale, frazione di Le Serre, Bramousse (Guillestre), la partenza ufficiale",
+    "A steady climb of 619 m: carry water and give your dog breaks.": "Una salita costante di 619 m: porta acqua e fai riposare il cane.",
+    "A short stretch near the chalets is a mountain path (T2, about 170 m): watch your footing.": "Un breve tratto vicino agli alpeggi è un sentiero di montagna (T2, circa 170 m): fai attenzione a dove metti i piedi.",
+    "Sheep or cattle graze here in summer and herds can be guarded by large patou dogs: keep your dog on a short lead, walk round the herd calmly and don’t stop to look.": "D’estate qui pascolano pecore o bovini e le mandrie possono essere sorvegliate da grandi cani patou: tieni il cane al guinzaglio corto, aggira la mandria con calma e non fermarti a guardare."
+  }
+}

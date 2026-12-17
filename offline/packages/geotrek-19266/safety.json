@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "geotrek-19266",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.99,
+    "ascentM": 99,
+    "highestPointM": 1580,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.614935,
+    "lng": 6.334806,
+    "label": "The car park of the hamlet of Les Gourniers, Réallon, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk ends on an overhanging platform above the waterfall: the board warns of the risk of falls, so keep your dog on a short lead there.",
+    "About 850 m of the walk is a mountain path (T2): watch your footing on the way up to the platform.",
+    "The start crosses the hamlet lane and a few metres of the D241: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pissarotte waterfall from Les Gourniers": "La cascata della Pissarotte da Les Gourniers",
+    "The car park of the hamlet of Les Gourniers, Réallon, the published start": "Il parcheggio della frazione di Les Gourniers, Réallon, la partenza ufficiale",
+    "The walk ends on an overhanging platform above the waterfall: the board warns of the risk of falls, so keep your dog on a short lead there.": "Il percorso finisce su una piattaforma a sbalzo sopra la cascata: la scheda avverte del rischio di cadute, quindi lì tieni il cane al guinzaglio corto.",
+    "About 850 m of the walk is a mountain path (T2): watch your footing on the way up to the platform.": "Circa 850 m del percorso sono un sentiero di montagna (T2): fai attenzione a dove metti i piedi salendo alla piattaforma.",
+    "The start crosses the hamlet lane and a few metres of the D241: keep your dog on a lead there.": "La partenza attraversa la stradina della frazione e pochi metri della D241: lì tieni il cane al guinzaglio."
+  }
+}

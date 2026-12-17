@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-corna-imagna-loop",
+  "distanceKm": 5.4,
+  "ascentM": 281,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 737
+    },
+    {
+      "km": 0.4,
+      "elev": 698
+    },
+    {
+      "km": 0.8,
+      "elev": 644
+    },
+    {
+      "km": 1.2,
+      "elev": 612
+    },
+    {
+      "km": 1.5,
+      "elev": 587
+    },
+    {
+      "km": 1.6,
+      "elev": 608
+    },
+    {
+      "km": 2,
+      "elev": 677
+    },
+    {
+      "km": 2.5,
+      "elev": 685
+    },
+    {
+      "km": 2.9,
+      "elev": 671
+    },
+    {
+      "km": 3.3,
+      "elev": 701
+    },
+    {
+      "km": 3.6,
+      "elev": 749
+    },
+    {
+      "km": 4,
+      "elev": 824
+    },
+    {
+      "km": 4.1,
+      "elev": 837
+    },
+    {
+      "km": 4.4,
+      "elev": 783
+    },
+    {
+      "km": 4.8,
+      "elev": 739
+    },
+    {
+      "km": 5.3,
+      "elev": 741
+    },
+    {
+      "km": 5.4,
+      "elev": 737
+    }
+  ]
+}

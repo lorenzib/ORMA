@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-mollard-le-raclet",
+  "distanceKm": 3.2,
+  "ascentM": 285,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1159
+    },
+    {
+      "km": 0.2,
+      "elev": 1209
+    },
+    {
+      "km": 0.5,
+      "elev": 1273
+    },
+    {
+      "km": 0.7,
+      "elev": 1351
+    },
+    {
+      "km": 1,
+      "elev": 1344
+    },
+    {
+      "km": 1.2,
+      "elev": 1320
+    },
+    {
+      "km": 1.5,
+      "elev": 1310
+    },
+    {
+      "km": 1.7,
+      "elev": 1324
+    },
+    {
+      "km": 1.9,
+      "elev": 1308
+    },
+    {
+      "km": 2.2,
+      "elev": 1346
+    },
+    {
+      "km": 2.4,
+      "elev": 1356
+    },
+    {
+      "km": 2.6,
+      "elev": 1295
+    },
+    {
+      "km": 2.9,
+      "elev": 1230
+    },
+    {
+      "km": 3.1,
+      "elev": 1174
+    },
+    {
+      "km": 3.2,
+      "elev": 1159
+    }
+  ]
+}

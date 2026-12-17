@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-villard-bernon-croix-du-jet",
+  "distanceKm": 2.4,
+  "ascentM": 199,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 989
+    },
+    {
+      "km": 0.2,
+      "elev": 1008
+    },
+    {
+      "km": 0.4,
+      "elev": 1038
+    },
+    {
+      "km": 0.5,
+      "elev": 1072
+    },
+    {
+      "km": 0.7,
+      "elev": 1102
+    },
+    {
+      "km": 0.9,
+      "elev": 1153
+    },
+    {
+      "km": 1.1,
+      "elev": 1196
+    },
+    {
+      "km": 1.2,
+      "elev": 1216
+    },
+    {
+      "km": 1.4,
+      "elev": 1171
+    },
+    {
+      "km": 1.6,
+      "elev": 1116
+    },
+    {
+      "km": 1.8,
+      "elev": 1076
+    },
+    {
+      "km": 2,
+      "elev": 1045
+    },
+    {
+      "km": 2.1,
+      "elev": 1018
+    },
+    {
+      "km": 2.4,
+      "elev": 992
+    }
+  ]
+}

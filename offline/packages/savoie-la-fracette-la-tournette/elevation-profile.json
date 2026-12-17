@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-fracette-la-tournette",
+  "distanceKm": 2.4,
+  "ascentM": 257,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 723
+    },
+    {
+      "km": 0.2,
+      "elev": 752
+    },
+    {
+      "km": 0.4,
+      "elev": 807
+    },
+    {
+      "km": 0.6,
+      "elev": 875
+    },
+    {
+      "km": 0.7,
+      "elev": 914
+    },
+    {
+      "km": 0.9,
+      "elev": 941
+    },
+    {
+      "km": 1.1,
+      "elev": 969
+    },
+    {
+      "km": 1.2,
+      "elev": 981
+    },
+    {
+      "km": 1.3,
+      "elev": 969
+    },
+    {
+      "km": 1.5,
+      "elev": 934
+    },
+    {
+      "km": 1.6,
+      "elev": 913
+    },
+    {
+      "km": 1.8,
+      "elev": 878
+    },
+    {
+      "km": 2,
+      "elev": 807
+    },
+    {
+      "km": 2.2,
+      "elev": 756
+    },
+    {
+      "km": 2.4,
+      "elev": 728
+    }
+  ]
+}

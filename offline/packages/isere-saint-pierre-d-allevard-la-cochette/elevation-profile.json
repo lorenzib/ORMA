@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-saint-pierre-d-allevard-la-cochette",
+  "distanceKm": 4.9,
+  "ascentM": 445,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 514
+    },
+    {
+      "km": 0.4,
+      "elev": 555
+    },
+    {
+      "km": 0.7,
+      "elev": 611
+    },
+    {
+      "km": 1.1,
+      "elev": 651
+    },
+    {
+      "km": 1.5,
+      "elev": 746
+    },
+    {
+      "km": 1.9,
+      "elev": 827
+    },
+    {
+      "km": 2.2,
+      "elev": 921
+    },
+    {
+      "km": 2.4,
+      "elev": 967
+    },
+    {
+      "km": 2.5,
+      "elev": 940
+    },
+    {
+      "km": 2.9,
+      "elev": 858
+    },
+    {
+      "km": 3.3,
+      "elev": 763
+    },
+    {
+      "km": 3.7,
+      "elev": 671
+    },
+    {
+      "km": 4,
+      "elev": 617
+    },
+    {
+      "km": 4.4,
+      "elev": 568
+    },
+    {
+      "km": 4.8,
+      "elev": 519
+    },
+    {
+      "km": 4.9,
+      "elev": 514
+    }
+  ]
+}
