@@ -5156,7 +5156,10 @@
     "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca": {
       "name": "Santo Stefano d’Aveto to Monte Maggiorasca",
       "slug": "santo-stefano-d-aveto-to-monte-maggiorasca",
-      "gloss": "path 308 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Monte Maggiorasca, and back the same way"
+      "gloss": "path 308 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Monte Maggiorasca, and back the same way",
+      "retired": [
+        "santo-stefano-d-aveto-to-passo-della-roncalla"
+      ]
     },
     "liguria-osm-villanoce-re-di-coppe": {
       "name": "Villanoce to Re di Coppe",
@@ -10979,11 +10982,6 @@
       "name": "Santo Stefano d’Aveto to Monte Roncalla",
       "slug": "santo-stefano-d-aveto-to-monte-roncalla",
       "gloss": "path 307 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Monte Roncalla, past Monte Groppo Rosso, and back the same way"
-    },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "name": "Santo Stefano d’Aveto to Passo della Roncalla",
-      "slug": "santo-stefano-d-aveto-to-passo-della-roncalla",
-      "gloss": "path 309 from Santo Stefano d’Aveto up through the woods and open slopes of the Val d’Aveto to Passo della Roncalla, and back the same way"
     },
     "liguria-osm-tonno-monte-buio": {
       "name": "Tonno to Monte Buio",

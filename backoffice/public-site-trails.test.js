@@ -985,8 +985,10 @@ describe('the existing-site verification boundary',()=>{
     // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
     // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
     // figures measured by ORMA (OSM east lane).
-    expect(catalogue).toHaveLength(3374);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3372);
+    // Then 3373 and 3371 without Santo Stefano d'Aveto to Passo della Roncalla,
+    // a duplicate of the Monte Maggiorasca walk (redirects there).
+    expect(catalogue).toHaveLength(3373);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3371);
   });
 
   test('requires the artwork the public trail page needs',()=>{
