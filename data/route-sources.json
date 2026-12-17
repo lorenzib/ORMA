@@ -26793,6 +26793,46 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "tuscany-osm-palazzo-del-pero-crocina": {
+      "url": "https://www.openstreetmap.org/relation/3077456",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "156: Palazzo del Pero – Sentiero 50 località Crocina",
+      "quote": "156 · Palazzo del Pero – Sentiero 50 località Crocina · difficoltà E · 5.5 km · codice LARE1560",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T21:00:00.000Z"
+    },
+    "tuscany-osm-rigutino-monte-lignano": {
+      "url": "https://www.openstreetmap.org/relation/14941652",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "145: Rigutino – Monte Lignano",
+      "quote": "145 · Rigutino – Monte Lignano · difficoltà E · 4.5 km · codice LARE1450",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T21:00:00.000Z"
+    },
+    "tuscany-osm-pomaio-alpe-di-poti": {
+      "url": "https://www.openstreetmap.org/relation/14965402",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "133: Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti",
+      "quote": "133 · Sentiero 131 in Loc Pomaio – Sentiero 50 presso Poti · difficoltà E · 4.1 km · codice LARE1330",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T21:00:00.000Z"
+    },
+    "tuscany-osm-germagnano-loop": {
+      "url": "https://www.openstreetmap.org/relation/14990469",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "806B: Germagnano – La Spinella",
+      "quote": "806B · Germagnano – La Spinella · difficoltà E · codice LARE806B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T21:00:00.000Z"
+    },
+    "tuscany-osm-tifi-croce-coperta": {
+      "url": "https://www.openstreetmap.org/relation/15002250",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "088: Tifi – Sentiero 78 presso Croce Coperta",
+      "quote": "088 · Tifi – Sentiero 78 presso Croce Coperta · difficoltà E · codice LARE0880",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T21:00:00.000Z"
     }
   }
 }
