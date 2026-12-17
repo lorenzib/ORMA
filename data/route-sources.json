@@ -18218,14 +18218,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T10:00:00.000Z"
     },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "url": "https://www.openstreetmap.org/relation/7222665",
-      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
-      "name": "309: Santo Stefano d’Aveto – Passo della Roncalla",
-      "quote": "309 · Santo Stefano d’Aveto – Passo della Roncalla · difficoltà E · codice GGEB30912PE",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-12T10:00:00.000Z"
-    },
     "liguria-osm-tonno-monte-buio": {
       "url": "https://www.openstreetmap.org/relation/7349620",
       "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",

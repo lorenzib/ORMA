@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:18:37.409Z",
+  "generatedAt": "2026-12-17T17:32:45.497Z",
   "regions": {
     "dolomites": {
       "trailCount": 746,
@@ -2952,8 +2952,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 247,
-      "trails": "data/regions/apennines-trails.js?v=11fbf48839f9",
+      "trailCount": 246,
+      "trails": "data/regions/apennines-trails.js?v=417743b17029",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3053,7 +3053,6 @@
         "liguria-osm-cabanne-passo-del-bozale": "data/trail-details/liguria-osm-cabanne-passo-del-bozale.js?v=0bb5156adbcf",
         "liguria-osm-cerisola-lago-delle-lame": "data/trail-details/liguria-osm-cerisola-lago-delle-lame.js?v=6c8a3a5cddd8",
         "liguria-osm-santo-stefano-d-aveto-monte-roncalla": "data/trail-details/liguria-osm-santo-stefano-d-aveto-monte-roncalla.js?v=649383779e1e",
-        "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": "data/trail-details/liguria-osm-santo-stefano-d-aveto-passo-della-roncalla.js?v=cf58b4fb321f",
         "liguria-osm-olmarello-monticello-loop": "data/trail-details/liguria-osm-olmarello-monticello-loop.js?v=7f56556cc775",
         "liguria-osm-zanego-ameglia": "data/trail-details/liguria-osm-zanego-ameglia.js?v=16e20a42d320",
         "liguria-osm-romito-magra-san-lorenzo": "data/trail-details/liguria-osm-romito-magra-san-lorenzo.js?v=4f3079dfafd8",
@@ -6455,7 +6454,6 @@
     "liguria-osm-cabanne-passo-del-bozale": "apennines",
     "liguria-osm-cerisola-lago-delle-lame": "apennines",
     "liguria-osm-santo-stefano-d-aveto-monte-roncalla": "apennines",
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": "apennines",
     "liguria-osm-olmarello-monticello-loop": "apennines",
     "liguria-osm-zanego-ameglia": "apennines",
     "liguria-osm-romito-magra-san-lorenzo": "apennines",
@@ -9194,7 +9192,6 @@
     "marmolada-sottoguda-val-franzei": "sottoguda-val-franzei",
     "arabba-passo-campolongo-cherz": "passo-campolongo-altipiano-del-cherz",
     "liguria-osm-santo-stefano-d-aveto-monte-roncalla": "santo-stefano-d-aveto-to-monte-roncalla",
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": "santo-stefano-d-aveto-to-passo-della-roncalla",
     "liguria-osm-tonno-monte-buio": "tonno-to-monte-buio",
     "liguria-osm-case-palazzo-monte-croce-loop": "monte-croce-loop-from-case-palazzo",
     "liguria-osm-acquasanta-passo-del-turchino": "acquasanta-to-passo-del-turchino",
@@ -12570,7 +12567,6 @@
     "sottoguda-val-franzei": "marmolada-sottoguda-val-franzei",
     "passo-campolongo-altipiano-del-cherz": "arabba-passo-campolongo-cherz",
     "santo-stefano-d-aveto-to-monte-roncalla": "liguria-osm-santo-stefano-d-aveto-monte-roncalla",
-    "santo-stefano-d-aveto-to-passo-della-roncalla": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
     "tonno-to-monte-buio": "liguria-osm-tonno-monte-buio",
     "monte-croce-loop-from-case-palazzo": "liguria-osm-case-palazzo-monte-croce-loop",
     "acquasanta-to-passo-del-turchino": "liguria-osm-acquasanta-passo-del-turchino",
@@ -13678,6 +13674,7 @@
     "passo-del-gotro-rifugio-ghedina": "campiglio-val-d-algone-malga-movlina",
     "sentiero-dei-ciclamini": "valle-maira-sentiero-dei-ciclamini",
     "lago-moro-from-rovera": "orobie-lago-moro-foppolo",
+    "santo-stefano-d-aveto-to-passo-della-roncalla": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca",
     "costa-di-serina-to-passo-barbata": "lombardy-tagliata-passo-barbata",
     "albino-to-forcella-di-pradalunga": "lombardy-albino-forcella-di-pradalunga",
     "rifugio-monte-vaccaro-from-colderol": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro",
