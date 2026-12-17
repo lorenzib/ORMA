@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-riedli-wiriehorn",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.8,
+    "ascentM": 427,
+    "highestPointM": 1395,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 46.612303,
+    "lng": 7.534138,
+    "label": "Riedli, the Wiriehorn valley station car park, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Downhill bikers use the path between Röschtenschwend and the mountain hotel on their way to the start of the bike run: keep your dog on a short lead there.",
+    "About two fifths of the walk is on quiet lanes through the Riedli holiday centre and Entschwil: keep your dog close for the odd car.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Riedli up to the Wiriehorn mountain hotel": "Da Riedli all’hotel di montagna Wiriehorn",
+    "Riedli, the Wiriehorn valley station car park, the published start": "Riedli, il parcheggio della stazione a valle del Wiriehorn, la partenza ufficiale",
+    "Downhill bikers use the path between Röschtenschwend and the mountain hotel on their way to the start of the bike run: keep your dog on a short lead there.": "Tra Röschtenschwend e l’hotel di montagna i biker della discesa usano il sentiero per raggiungere la partenza della pista: lì tieni il cane al guinzaglio corto.",
+    "About two fifths of the walk is on quiet lanes through the Riedli holiday centre and Entschwil: keep your dog close for the odd car.": "Circa due quinti del percorso sono su stradine tranquille nel centro vacanze di Riedli e a Entschwil: tieni il cane vicino per qualche auto.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}

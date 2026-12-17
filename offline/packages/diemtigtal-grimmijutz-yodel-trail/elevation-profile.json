@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-grimmijutz-yodel-trail",
+  "distanceKm": 11.8,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1215
+    },
+    {
+      "km": 0.9,
+      "elev": 1257
+    },
+    {
+      "km": 1.8,
+      "elev": 1349
+    },
+    {
+      "km": 2.7,
+      "elev": 1477
+    },
+    {
+      "km": 3.6,
+      "elev": 1608
+    },
+    {
+      "km": 4.5,
+      "elev": 1742
+    },
+    {
+      "km": 5.3,
+      "elev": 1722
+    },
+    {
+      "km": 6.2,
+      "elev": 1742
+    },
+    {
+      "km": 7,
+      "elev": 1736
+    },
+    {
+      "km": 8,
+      "elev": 1622
+    },
+    {
+      "km": 8.9,
+      "elev": 1492
+    },
+    {
+      "km": 9.8,
+      "elev": 1392
+    },
+    {
+      "km": 10.6,
+      "elev": 1262
+    },
+    {
+      "km": 11.6,
+      "elev": 1218
+    },
+    {
+      "km": 11.7,
+      "elev": 1214
+    },
+    {
+      "km": 11.8,
+      "elev": 1215
+    }
+  ]
+}
