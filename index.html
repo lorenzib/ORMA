@@ -250,13 +250,11 @@ try{if(localStorage.getItem('dolopaws-profile-summary'))document.documentElement
           <div id="liDogList"></div>
           <button type="button" class="li-menu-item" id="liAddDogBtn" data-i18n="mobile.addDog">＋ Add another dog</button>
           <a class="li-menu-item" id="liManageLink" href="account.html?next=%2F" hidden data-i18n="page.index.setUpYourDogsProfile">Set up your dog's profile</a>
-          <div class="li-menu-div" role="separator"></div>
-          <a class="li-menu-item" href="saved.html" data-i18n="mobile.savedTrails">Saved trails</a>
-          <a class="li-menu-item" href="downloads.html" data-i18n="mobile.downloads">Offline maps</a>
-          <!-- The last trails opened, where the rest of this dog's things are.
-               Empty until one is, and it says so rather than showing nothing. -->
-          <div class="li-menu-kick" data-i18n="mobile.recentlyViewed">Recently viewed</div>
-          <div id="liRecentList"><span class="li-menu-note" data-i18n="page.index.trailsYouOpenWillAppear">Trails you open will appear here.</span></div>
+          <!-- Saved and Offline maps are not repeated here (owner, 16 Dec
+               2026): Saved is in the top bar and holds the offline maps.
+               The last trails opened show only once there is one. -->
+          <div class="li-menu-kick" id="liRecentKick" data-i18n="mobile.recentlyViewed" hidden>Recently viewed</div>
+          <div id="liRecentList" hidden></div>
           <div class="li-menu-div" role="separator"></div>
           <a class="li-menu-item" href="settings.html" data-i18n="mobile.settings">Account settings</a>
           <div class="li-menu-div" role="separator"></div>

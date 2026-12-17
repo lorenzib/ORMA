@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-170022",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 709,
+    "highestPointM": 2457,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.163417,
+    "lng": 7.274494,
+    "label": "Pian della Casa del Re (1,735 m), at the end of the Vallone della Valletta dirt road above Terme di Valdieri, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole walk is a mountain path (T2) and the board calls it a little tiring: steep zigzags and long stretches of rough steps; take it slowly and give your dog rests.",
+    "High mountain ground below peaks over 3,000 m: check the weather, carry warm layers and turn back if a storm builds.",
+    "Chamois and ibex live in the valley: keep your dog on its lead so it doesn’t chase them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Remondino from Pian della Casa del Re": "Il Rifugio Remondino dal Pian della Casa del Re",
+    "Pian della Casa del Re (1,735 m), at the end of the Vallone della Valletta dirt road above Terme di Valdieri, the published start": "Il Pian della Casa del Re (1.735 m), in fondo alla sterrata del Vallone della Valletta sopra Terme di Valdieri, la partenza ufficiale",
+    "The whole walk is a mountain path (T2) and the board calls it a little tiring: steep zigzags and long stretches of rough steps; take it slowly and give your dog rests.": "Tutto il percorso è sentiero di montagna (T2) e la scheda lo definisce un po’ faticoso: tornanti ripidi e lunghi tratti di gradini irregolari; procedi con calma e fai riposare il cane.",
+    "High mountain ground below peaks over 3,000 m: check the weather, carry warm layers and turn back if a storm builds.": "Alta montagna sotto cime di oltre 3.000 m: controlla il meteo, porta indumenti caldi e torna indietro se si forma un temporale.",
+    "Chamois and ibex live in the valley: keep your dog on its lead so it doesn’t chase them.": "Nel vallone vivono camosci e stambecchi: tieni il cane al guinzaglio perché non li insegua."
+  }
+}

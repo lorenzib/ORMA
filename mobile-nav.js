@@ -875,17 +875,8 @@
       const phoneNews = menuItem(copy('mobile.notifications', 'Notifications'), 'account.html#notifications', 'mobile.notifications');
       phoneNews.classList.add('nav-phone-only');
       menu.appendChild(phoneNews);
-      const savedLabel = activeName && activeName !== 'Your dog'
-        ? copy('mobile.savedFor', 'Saved for {name}', { name:activeName.replace(/[&<>"]/g, '') })
-        : copy('mobile.savedTrails', 'Saved trails');
-      const savedItem = menuItem(
-        '<span class="nav-dogmenu-heart" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20C5 15 3 11.5 3 8.5a4.5 4.5 0 0 1 9-1 4.5 4.5 0 0 1 9 1c0 3-2 6.5-9 11.5Z"/></svg></span>' + savedLabel +
-        (Number.isFinite(summary.saved) ? '<span class="nav-dogmenu-count">' + summary.saved + '</span>' : ''),
-        'saved.html');
-      // Built since 2026-09-01 and never appended: a one-line deletion in an
-      // unrelated commit took Saved trails off the phone menu entirely.
-      menu.appendChild(savedItem);
-      menu.appendChild(menuItem(copy('mobile.downloads', 'Offline maps'), 'downloads.html', 'mobile.downloads'));
+      // Saved and Offline maps are not repeated here (owner, 16 Dec 2026):
+      // Saved is in the top bar, and it holds the offline maps.
       menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
       menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the

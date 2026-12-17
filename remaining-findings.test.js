@@ -133,3 +133,38 @@ describe('App: About ORMA is in the menu (M7)', () => {
     expect(read('app-shell.css')).toContain('html.orma-app body:has(.acct-wrap) .site-footer{display:none !important;}');
   });
 });
+
+// Navigation fixes of 16 Dec 2026 (owner's "build all five").
+describe('navigation: Record top bar, Account list, Explore names', () => {
+  const fs = require('fs');
+  const path = require('path');
+  const file = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
+
+  test('the website Record screen adds the site top bar; the app and a live recording do not', () => {
+    const js = file('walk-page.js');
+    expect(js).toContain("if(appOnly && !document.querySelector('.topnav')){");
+    expect(js).toContain("document.body.classList.add('wr-site-top', 'has-site-tabbar');");
+    const html = file('walk.html');
+    expect(html).toContain('body.wr-site-top .wr-apponly{top:var(--topnav-sticky-offset,64px);}');
+    // The coming-soon line is plain text, not a pill.
+    expect(html).toContain('.wr-gate-card .wr-apponly-soon{color:#DDE5D8;font-weight:600;}');
+  });
+
+  test('Account on a phone is a list; a section opens with a way back', () => {
+    const html = file('account.html');
+    expect(html).toContain('body:not(.aa-list) .aa-side{display:none;}');
+    expect(html).toContain('body.aa-list .aa-main{display:none;}');
+    expect(html).toContain('id="acctUp" data-i18n="acct.backToAccount"');
+    expect(html).not.toContain('overflow-x:auto;-webkit-overflow-scrolling:touch;}\n    .aa-side__hd');
+    const js = file('account-area.js');
+    expect(js).toContain("setList(!first && !window.location.hash && !window.location.search);");
+    const i18n = file('i18n.js');
+    expect(i18n.match(/'acct\.backToAccount'/g)).toHaveLength(2);
+  });
+
+  test('Compare and the empty states say Explore', () => {
+    expect(file('compare.html')).toContain('data-i18n="topbar.tab.explore">Explore</a></li>');
+    expect(file('i18n.js')).toContain("'downloads.empty.action': 'Explore trails',");
+    expect(file('trail.js')).toContain("${tx('Explore trails')}");
+  });
+});

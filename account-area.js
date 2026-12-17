@@ -35,8 +35,19 @@
     });
   }
 
+  // Phones (owner, 16 Dec 2026): the page opens as the list of sections, and
+  // a section takes the screen once it is chosen, with "← Account" leading
+  // back. body.aa-list is the list; account.html styles it below 900 px and
+  // a computer, which shows menu and section side by side, ignores it.
+  function setList(on){
+    document.body.classList.toggle('aa-list', !!on);
+  }
+
   function go(section, tab, options){
     if(SECTIONS.indexOf(section) === -1) section = 'dog';
+    // A section asked for by name with a tab (Edit dog, the vet card) is
+    // somewhere to land, not the list.
+    if(tab) setList(false);
     var changed = section !== current;
     current = section;
     all('[data-acct-panel]').forEach(function(panel){
@@ -66,6 +77,24 @@
 
   all('[data-acct-go]').forEach(function(button){
     button.addEventListener('click', function(){ go(button.getAttribute('data-acct-go')); });
+  });
+
+  // Any line of the menu opens its page: the sections above, a dog, Add a
+  // dog. Log out opens its own question and keeps the list.
+  var menuEl = document.getElementById('acctMenu');
+  if(menuEl) menuEl.addEventListener('click', function(event){
+    var item = event.target.closest && event.target.closest('.aa-item');
+    if(!item || item.id === 'logOutBtn') return;
+    setList(false);
+    if(window.scrollY > 0) window.scrollTo(0, 0);
+  });
+  var up = document.getElementById('acctUp');
+  if(up) up.addEventListener('click', function(){
+    setList(true);
+    if(window.history && window.history.replaceState){
+      window.history.replaceState(null, '', window.location.pathname);
+    }
+    window.scrollTo(0, 0);
   });
 
   var tabButtons = all('[data-dog-tab]');
@@ -99,7 +128,7 @@
 
   window.addEventListener('hashchange', function(){
     var section = sectionFromHash();
-    if(section) go(section, null, { keepAddress:true });
+    if(section){ setList(false); go(section, null, { keepAddress:true }); }
   });
 
   window.ORMAAccountArea = {
@@ -109,5 +138,8 @@
   };
 
   var first = sectionFromHash();
+  // A plain account.html is the list. An address that names a section
+  // (#notifications) or a task (?edit=1, ?add=1, ?logout=1) opens that.
+  setList(!first && !window.location.hash && !window.location.search);
   if(first) go(first, window.location.hash === '#vet' ? 'vet' : null, { keepAddress:true });
 })();
