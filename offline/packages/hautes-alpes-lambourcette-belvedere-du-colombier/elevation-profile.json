@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-lambourcette-belvedere-du-colombier",
+  "distanceKm": 2.7,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1262
+    },
+    {
+      "km": 0.2,
+      "elev": 1291
+    },
+    {
+      "km": 0.4,
+      "elev": 1336
+    },
+    {
+      "km": 0.6,
+      "elev": 1357
+    },
+    {
+      "km": 0.8,
+      "elev": 1392
+    },
+    {
+      "km": 1,
+      "elev": 1427
+    },
+    {
+      "km": 1.2,
+      "elev": 1430
+    },
+    {
+      "km": 1.4,
+      "elev": 1426
+    },
+    {
+      "km": 1.6,
+      "elev": 1447
+    },
+    {
+      "km": 1.8,
+      "elev": 1404
+    },
+    {
+      "km": 2,
+      "elev": 1380
+    },
+    {
+      "km": 2.2,
+      "elev": 1334
+    },
+    {
+      "km": 2.4,
+      "elev": 1311
+    },
+    {
+      "km": 2.6,
+      "elev": 1260
+    },
+    {
+      "km": 2.7,
+      "elev": 1262
+    }
+  ]
+}

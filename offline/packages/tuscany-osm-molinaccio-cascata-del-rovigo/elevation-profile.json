@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-molinaccio-cascata-del-rovigo",
+  "distanceKm": 6,
+  "ascentM": 245,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 490
+    },
+    {
+      "km": 0.2,
+      "elev": 475
+    },
+    {
+      "km": 0.5,
+      "elev": 516
+    },
+    {
+      "km": 0.9,
+      "elev": 540
+    },
+    {
+      "km": 1.4,
+      "elev": 563
+    },
+    {
+      "km": 1.9,
+      "elev": 586
+    },
+    {
+      "km": 2.3,
+      "elev": 584
+    },
+    {
+      "km": 2.8,
+      "elev": 614
+    },
+    {
+      "km": 3,
+      "elev": 636
+    },
+    {
+      "km": 3.2,
+      "elev": 613
+    },
+    {
+      "km": 3.7,
+      "elev": 584
+    },
+    {
+      "km": 4.1,
+      "elev": 591
+    },
+    {
+      "km": 4.6,
+      "elev": 567
+    },
+    {
+      "km": 5.1,
+      "elev": 544
+    },
+    {
+      "km": 5.5,
+      "elev": 506
+    },
+    {
+      "km": 6,
+      "elev": 483
+    }
+  ]
+}

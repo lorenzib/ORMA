@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "brixen-fane-alm",
+  "generatedAt": "2026-12-14T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 334,
+    "highestPointM": 1747,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.863937,
+    "lng": 11.622148,
+    "label": "The Berg am Boden car park at the head of the Valser Tal, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.8836637,
+      "lng": 11.6211602,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "The first stretch to the Kurzkofel hut is on the valley road, which shuttles and cars use: keep your dog on a short lead there.",
+    "Cows graze around the Fane Alm in summer and the Mühlbach rule keeps dogs off meadows in the growing season: keep your dog on a short lead and on the path.",
+    "The path climbs beside a deep gorge: keep your dog close where the edge is near.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-14",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Milk Path from Vals to the Fane Alm": "Il Sentiero del latte da Valles alla Malga Fane",
+    "The Berg am Boden car park at the head of the Valser Tal, the published start": "Il parcheggio Berg am Boden in fondo alla Val di Valles, la partenza indicata",
+    "The first stretch to the Kurzkofel hut is on the valley road, which shuttles and cars use: keep your dog on a short lead there.": "Il primo tratto fino alla Malga Kurzkofel è sulla strada della valle, percorsa da navette e auto: lì tieni il cane al guinzaglio corto.",
+    "Cows graze around the Fane Alm in summer and the Mühlbach rule keeps dogs off meadows in the growing season: keep your dog on a short lead and on the path.": "D’estate intorno alla Malga Fane pascolano le vacche, e il regolamento di Rio di Pusteria vieta i cani sui prati nella stagione vegetativa: tieni il cane al guinzaglio corto e sul sentiero.",
+    "The path climbs beside a deep gorge: keep your dog close where the edge is near.": "Il sentiero sale accanto a una gola profonda: tieni il cane vicino dove il bordo è vicino."
+  }
+}

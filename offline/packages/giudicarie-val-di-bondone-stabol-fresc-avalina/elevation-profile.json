@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "giudicarie-val-di-bondone-stabol-fresc-avalina",
+  "distanceKm": 11.8,
+  "ascentM": 773,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1305
+    },
+    {
+      "km": 0.9,
+      "elev": 1502
+    },
+    {
+      "km": 1.8,
+      "elev": 1648
+    },
+    {
+      "km": 2.7,
+      "elev": 1974
+    },
+    {
+      "km": 3.6,
+      "elev": 2069
+    },
+    {
+      "km": 4.5,
+      "elev": 2044
+    },
+    {
+      "km": 5.4,
+      "elev": 1970
+    },
+    {
+      "km": 6.3,
+      "elev": 1888
+    },
+    {
+      "km": 7.2,
+      "elev": 1811
+    },
+    {
+      "km": 8.1,
+      "elev": 1727
+    },
+    {
+      "km": 9,
+      "elev": 1579
+    },
+    {
+      "km": 9.9,
+      "elev": 1457
+    },
+    {
+      "km": 10.8,
+      "elev": 1393
+    },
+    {
+      "km": 11.7,
+      "elev": 1298
+    },
+    {
+      "km": 11.8,
+      "elev": 1305
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-le-fein-cabane-forestiere-du-champ-du-comte",
+  "distanceKm": 3.9,
+  "ascentM": 249,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1084
+    },
+    {
+      "km": 0.3,
+      "elev": 1108
+    },
+    {
+      "km": 0.6,
+      "elev": 1134
+    },
+    {
+      "km": 0.9,
+      "elev": 1172
+    },
+    {
+      "km": 1.2,
+      "elev": 1208
+    },
+    {
+      "km": 1.5,
+      "elev": 1249
+    },
+    {
+      "km": 1.8,
+      "elev": 1311
+    },
+    {
+      "km": 1.9,
+      "elev": 1333
+    },
+    {
+      "km": 2,
+      "elev": 1323
+    },
+    {
+      "km": 2.3,
+      "elev": 1264
+    },
+    {
+      "km": 2.6,
+      "elev": 1218
+    },
+    {
+      "km": 2.9,
+      "elev": 1181
+    },
+    {
+      "km": 3.2,
+      "elev": 1142
+    },
+    {
+      "km": 3.5,
+      "elev": 1112
+    },
+    {
+      "km": 3.8,
+      "elev": 1092
+    },
+    {
+      "km": 3.9,
+      "elev": 1084
+    }
+  ]
+}

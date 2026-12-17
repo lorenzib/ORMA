@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mavignola-valchestria",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 667,
+    "highestPointM": 1883,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.195229,
+    "lng": 10.79547,
+    "label": "Località Mistrin at the last houses of Sant’Antonio di Mavignola, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start crosses the SS239, a busy main road: keep your dog on a short lead there.",
+    "The small ladder to the Clemp fort is not on the walk: if you visit the fort, keep your dog off the ladder.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-12"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Malga Valchestria from Sant’Antonio di Mavignola": "Malga Valchestria da Sant’Antonio di Mavignola",
+    "Località Mistrin at the last houses of Sant’Antonio di Mavignola, the published start": "La località Mistrin alle ultime case di Sant’Antonio di Mavignola, la partenza ufficiale",
+    "The start crosses the SS239, a busy main road: keep your dog on a short lead there.": "La partenza attraversa la SS239, una strada statale trafficata: lì tieni il cane al guinzaglio corto.",
+    "The small ladder to the Clemp fort is not on the walk: if you visit the fort, keep your dog off the ladder.": "La scaletta per il forte di Clemp non fa parte della camminata: se visiti il forte, tieni il cane lontano dalla scaletta.",
+    "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room.": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie."
+  }
+}

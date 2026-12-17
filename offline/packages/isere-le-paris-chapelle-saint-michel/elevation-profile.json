@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-paris-chapelle-saint-michel",
+  "distanceKm": 3.3,
+  "ascentM": 233,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 512
+    },
+    {
+      "km": 0.3,
+      "elev": 529
+    },
+    {
+      "km": 0.5,
+      "elev": 576
+    },
+    {
+      "km": 0.8,
+      "elev": 630
+    },
+    {
+      "km": 1,
+      "elev": 648
+    },
+    {
+      "km": 1.2,
+      "elev": 652
+    },
+    {
+      "km": 1.5,
+      "elev": 591
+    },
+    {
+      "km": 1.7,
+      "elev": 565
+    },
+    {
+      "km": 2,
+      "elev": 624
+    },
+    {
+      "km": 2.2,
+      "elev": 644
+    },
+    {
+      "km": 2.5,
+      "elev": 639
+    },
+    {
+      "km": 2.7,
+      "elev": 583
+    },
+    {
+      "km": 3,
+      "elev": 535
+    },
+    {
+      "km": 3.2,
+      "elev": 521
+    },
+    {
+      "km": 3.3,
+      "elev": 512
+    }
+  ]
+}

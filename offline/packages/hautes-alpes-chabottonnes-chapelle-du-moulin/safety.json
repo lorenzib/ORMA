@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-chabottonnes-chapelle-du-moulin",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 43,
+    "highestPointM": 1122,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 44.658595,
+    "lng": 6.191288,
+    "label": "Chabottonnes, Saint-Jean-Saint-Nicolas, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle du Moulin from Chabottonnes": "Da Chabottonnes alla Chapelle du Moulin",
+    "Chabottonnes, Saint-Jean-Saint-Nicolas, where the waymarked path starts": "Chabottonnes, Saint-Jean-Saint-Nicolas, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

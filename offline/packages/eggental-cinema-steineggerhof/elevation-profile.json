@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "eggental-cinema-steineggerhof",
+  "distanceKm": 4.8,
+  "ascentM": 221,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 819
+    },
+    {
+      "km": 0.4,
+      "elev": 812
+    },
+    {
+      "km": 0.5,
+      "elev": 787
+    },
+    {
+      "km": 0.8,
+      "elev": 804
+    },
+    {
+      "km": 1.1,
+      "elev": 838
+    },
+    {
+      "km": 1.5,
+      "elev": 859
+    },
+    {
+      "km": 1.8,
+      "elev": 902
+    },
+    {
+      "km": 2.2,
+      "elev": 942
+    },
+    {
+      "km": 2.4,
+      "elev": 994
+    },
+    {
+      "km": 2.5,
+      "elev": 950
+    },
+    {
+      "km": 2.9,
+      "elev": 914
+    },
+    {
+      "km": 3.3,
+      "elev": 870
+    },
+    {
+      "km": 3.6,
+      "elev": 870
+    },
+    {
+      "km": 4,
+      "elev": 912
+    },
+    {
+      "km": 4.4,
+      "elev": 879
+    },
+    {
+      "km": 4.7,
+      "elev": 823
+    },
+    {
+      "km": 4.8,
+      "elev": 819
+    }
+  ]
+}

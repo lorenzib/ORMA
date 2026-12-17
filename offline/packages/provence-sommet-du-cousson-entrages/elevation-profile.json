@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sommet-du-cousson-entrages",
+  "distanceKm": 11.9,
+  "ascentM": 743,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 962
+    },
+    {
+      "km": 0.9,
+      "elev": 1056
+    },
+    {
+      "km": 1.9,
+      "elev": 1193
+    },
+    {
+      "km": 2.7,
+      "elev": 1144
+    },
+    {
+      "km": 3.6,
+      "elev": 1061
+    },
+    {
+      "km": 4.5,
+      "elev": 1092
+    },
+    {
+      "km": 5.4,
+      "elev": 1187
+    },
+    {
+      "km": 6.3,
+      "elev": 1337
+    },
+    {
+      "km": 7.2,
+      "elev": 1400
+    },
+    {
+      "km": 7.8,
+      "elev": 1480
+    },
+    {
+      "km": 8.1,
+      "elev": 1447
+    },
+    {
+      "km": 9.1,
+      "elev": 1364
+    },
+    {
+      "km": 10,
+      "elev": 1198
+    },
+    {
+      "km": 10.9,
+      "elev": 1059
+    },
+    {
+      "km": 11.8,
+      "elev": 959
+    },
+    {
+      "km": 11.9,
+      "elev": 961
+    }
+  ]
+}

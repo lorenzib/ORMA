@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-forest-les-lagiers-maison-forestiere-de-joubelle",
+  "distanceKm": 6.7,
+  "ascentM": 323,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1424
+    },
+    {
+      "km": 0.5,
+      "elev": 1461
+    },
+    {
+      "km": 1,
+      "elev": 1520
+    },
+    {
+      "km": 1.5,
+      "elev": 1574
+    },
+    {
+      "km": 2,
+      "elev": 1611
+    },
+    {
+      "km": 2.6,
+      "elev": 1681
+    },
+    {
+      "km": 3,
+      "elev": 1706
+    },
+    {
+      "km": 3.1,
+      "elev": 1700
+    },
+    {
+      "km": 3.5,
+      "elev": 1673
+    },
+    {
+      "km": 4,
+      "elev": 1692
+    },
+    {
+      "km": 4.5,
+      "elev": 1634
+    },
+    {
+      "km": 5,
+      "elev": 1577
+    },
+    {
+      "km": 5.5,
+      "elev": 1532
+    },
+    {
+      "km": 6,
+      "elev": 1480
+    },
+    {
+      "km": 6.5,
+      "elev": 1443
+    },
+    {
+      "km": 6.7,
+      "elev": 1424
+    }
+  ]
+}

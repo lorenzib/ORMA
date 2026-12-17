@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sommet-du-trainon-saint-geniez",
+  "distanceKm": 9.5,
+  "ascentM": 567,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1123
+    },
+    {
+      "km": 0.7,
+      "elev": 1217
+    },
+    {
+      "km": 1.5,
+      "elev": 1293
+    },
+    {
+      "km": 2.2,
+      "elev": 1365
+    },
+    {
+      "km": 2.9,
+      "elev": 1348
+    },
+    {
+      "km": 3.6,
+      "elev": 1441
+    },
+    {
+      "km": 4.2,
+      "elev": 1558
+    },
+    {
+      "km": 4.7,
+      "elev": 1629
+    },
+    {
+      "km": 4.9,
+      "elev": 1615
+    },
+    {
+      "km": 5.7,
+      "elev": 1483
+    },
+    {
+      "km": 6.4,
+      "elev": 1374
+    },
+    {
+      "km": 7.1,
+      "elev": 1362
+    },
+    {
+      "km": 7.8,
+      "elev": 1309
+    },
+    {
+      "km": 8.6,
+      "elev": 1212
+    },
+    {
+      "km": 9.3,
+      "elev": 1147
+    },
+    {
+      "km": 9.5,
+      "elev": 1123
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-des-charbonniers-baudinard",
+  "distanceKm": 1.9,
+  "ascentM": 75,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 580
+    },
+    {
+      "km": 0.2,
+      "elev": 575
+    },
+    {
+      "km": 0.3,
+      "elev": 565
+    },
+    {
+      "km": 0.4,
+      "elev": 558
+    },
+    {
+      "km": 0.6,
+      "elev": 546
+    },
+    {
+      "km": 0.7,
+      "elev": 535
+    },
+    {
+      "km": 0.9,
+      "elev": 498
+    },
+    {
+      "km": 1,
+      "elev": 537
+    },
+    {
+      "km": 1.1,
+      "elev": 551
+    },
+    {
+      "km": 1.3,
+      "elev": 559
+    },
+    {
+      "km": 1.4,
+      "elev": 572
+    },
+    {
+      "km": 1.6,
+      "elev": 576
+    },
+    {
+      "km": 1.7,
+      "elev": 582
+    },
+    {
+      "km": 1.8,
+      "elev": 585
+    },
+    {
+      "km": 1.9,
+      "elev": 583
+    }
+  ]
+}

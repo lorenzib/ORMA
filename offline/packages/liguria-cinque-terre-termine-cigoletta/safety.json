@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-cinque-terre-termine-cigoletta",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14,
+    "ascentM": 645,
+    "highestPointM": 804,
+    "expectedDuration": "6 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 44.153638,
+    "lng": 9.671851,
+    "label": "The Passo del Termine above Vernazza, by the Colle al Termine bus stop, at the end of the park’s path 598-3"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 9.5 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.",
+    "Near the Foce di Drignana the path follows a dirt road and a short stretch of tarmac, and it crosses the ridge road at Il Termine: keep your dog close.",
+    "The earth path on the ridge is rough in places, and small wild animals cross it even by day: keep your dog on a lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Il Termine to the Cigoletta on the Cinque Terre ridge (path 598-3, AV5T)": "Dal Termine alla Cigoletta sul crinale delle Cinque Terre (sentiero 598-3, AV5T)",
+    "The Passo del Termine above Vernazza, by the Colle al Termine bus stop, at the end of the park’s path 598-3": "Il Passo del Termine sopra Vernazza, alla fermata dell’autobus Colle al Termine, al termine del sentiero 598-3 del parco",
+    "About 9.5 km is graded T2 (mountain path), with stony and uneven stretches: take it slowly with older or short-legged dogs.": "Circa 9,5 km sono di grado T2 (sentiero di montagna), con tratti sassosi e irregolari: affrontali con calma con cani anziani o dalle zampe corte.",
+    "Near the Foce di Drignana the path follows a dirt road and a short stretch of tarmac, and it crosses the ridge road at Il Termine: keep your dog close.": "Vicino alla Foce di Drignana il sentiero segue una strada sterrata e un breve tratto asfaltato, e al Termine attraversa la strada di crinale: tieni il cane vicino.",
+    "The earth path on the ridge is rough in places, and small wild animals cross it even by day: keep your dog on a lead.": "Il sentiero di crinale in terra battuta è a tratti sconnesso, e anche di giorno si incontrano piccoli animali selvatici: tieni il cane al guinzaglio."
+  }
+}

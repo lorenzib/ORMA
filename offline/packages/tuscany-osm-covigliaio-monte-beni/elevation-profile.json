@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-covigliaio-monte-beni",
+  "distanceKm": 6.7,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.5,
+      "elev": 897
+    },
+    {
+      "km": 1,
+      "elev": 964
+    },
+    {
+      "km": 1.5,
+      "elev": 1024
+    },
+    {
+      "km": 2,
+      "elev": 1083
+    },
+    {
+      "km": 2.5,
+      "elev": 1157
+    },
+    {
+      "km": 3,
+      "elev": 1222
+    },
+    {
+      "km": 3.5,
+      "elev": 1196
+    },
+    {
+      "km": 3.6,
+      "elev": 1222
+    },
+    {
+      "km": 4.1,
+      "elev": 1159
+    },
+    {
+      "km": 4.6,
+      "elev": 1090
+    },
+    {
+      "km": 5.1,
+      "elev": 1034
+    },
+    {
+      "km": 5.6,
+      "elev": 971
+    },
+    {
+      "km": 6.1,
+      "elev": 905
+    },
+    {
+      "km": 6.6,
+      "elev": 861
+    },
+    {
+      "km": 6.7,
+      "elev": 860
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautesalpes-17677",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.63,
+    "ascentM": 137,
+    "highestPointM": 934,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Easy",
+    "shadePercent": 30
+  },
+  "trailhead": {
+    "lat": 44.608954,
+    "lng": 6.529412,
+    "label": "The car park in front of the old railway station at Les Peschiers, Châteauroux-les-Alpes, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 1.9 km of the walk is on quiet lanes (the Route de la Vague and the Route du Serre des Gayes), and the start is by the N94 exit: keep your dog on a lead on them.",
+    "Low, open and sunny (about 900 m): in summer go early and carry water for your dog.",
+    "If you go down from the chapel to the Durance to watch the Rabioux wave, keep your dog out of the river: the current is strong.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chemin de la Durance from Châteauroux-les-Alpes": "Il Chemin de la Durance da Châteauroux-les-Alpes",
+    "The car park in front of the old railway station at Les Peschiers, Châteauroux-les-Alpes, the published start": "Il parcheggio davanti alla vecchia stazione ferroviaria di Les Peschiers, Châteauroux-les-Alpes, la partenza ufficiale",
+    "About 1.9 km of the walk is on quiet lanes (the Route de la Vague and the Route du Serre des Gayes), and the start is by the N94 exit: keep your dog on a lead on them.": "Circa 1,9 km del percorso sono su stradine tranquille (la Route de la Vague e la Route du Serre des Gayes) e la partenza è vicino all’uscita della N94: lì tieni il cane al guinzaglio.",
+    "Low, open and sunny (about 900 m): in summer go early and carry water for your dog.": "Basso, aperto e soleggiato (circa 900 m): d’estate parti presto e porta acqua per il cane.",
+    "If you go down from the chapel to the Durance to watch the Rabioux wave, keep your dog out of the river: the current is strong.": "Se dalla cappella scendi alla Durance per vedere l’onda del Rabioux, tieni il cane fuori dal fiume: la corrente è forte."
+  }
+}

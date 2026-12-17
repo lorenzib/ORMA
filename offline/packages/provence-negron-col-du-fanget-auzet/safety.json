@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-negron-col-du-fanget-auzet",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 247,
+    "highestPointM": 1682,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 31
+  },
+  "trailhead": {
+    "lat": 44.327957,
+    "lng": 6.327343,
+    "label": "The Col du Fanget on the D7 (Auzet), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "The walk starts and ends with a short stretch of the D7 at the Col du Fanget: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Négron from the Col du Fanget": "Négron dal Col du Fanget",
+    "The Col du Fanget on the D7 (Auzet), the published start": "Il Col du Fanget sulla D7 (Auzet), la partenza ufficiale",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "The walk starts and ends with a short stretch of the D7 at the Col du Fanget: keep your dog on a short lead there and watch for cars.": "Il percorso inizia e finisce con un breve tratto della D7 al Col du Fanget: lì tieni il cane al guinzaglio corto e attento alle auto."
+  }
+}

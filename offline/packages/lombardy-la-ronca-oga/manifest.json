@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-ronca-oga",
   "name": "Oga from La Ronca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:52.271Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:57:09.850Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 730565,
+  "packageBytes": 729591,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43573,
@@ -28,9 +28,9 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3635,
-    "edgeCount": 3674,
-    "trailNodeCount": 155,
+    "nodeCount": 3615,
+    "edgeCount": 3654,
+    "trailNodeCount": 154,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
@@ -216,8 +216,8 @@
       "required": true,
       "label": "Oga from La Ronca routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 179296,
-      "sha256": "685d33ef3aa14049a082db2d21878958ea116228ceac28d95dc31b4abe6a2840"
+      "bytes": 178322,
+      "sha256": "b1ed5a4c4b8bf07e3e3f85707864fcff1c38df109744949c5dc6547860363eb1"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Oga from La Ronca safety information",
       "url": "safety.json",
       "bytes": 1979,
-      "sha256": "a232d344ec6a373110a378712b66f31a03f4d6eb8897ffc3f4356bf3e747c38d"
+      "sha256": "e77364a725aa57fb2f7952a69668d0bd8776a49811d33b5f33b014bf7aebb681"
     }
   ]
 }

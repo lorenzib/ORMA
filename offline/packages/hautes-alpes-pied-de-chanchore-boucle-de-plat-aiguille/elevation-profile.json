@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pied-de-chanchore-boucle-de-plat-aiguille",
+  "distanceKm": 12,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 850
+    },
+    {
+      "km": 0.9,
+      "elev": 940
+    },
+    {
+      "km": 1.8,
+      "elev": 1056
+    },
+    {
+      "km": 2.7,
+      "elev": 1236
+    },
+    {
+      "km": 3.7,
+      "elev": 1424
+    },
+    {
+      "km": 4.6,
+      "elev": 1554
+    },
+    {
+      "km": 5.3,
+      "elev": 1520
+    },
+    {
+      "km": 6.3,
+      "elev": 1430
+    },
+    {
+      "km": 7.2,
+      "elev": 1352
+    },
+    {
+      "km": 8.1,
+      "elev": 1266
+    },
+    {
+      "km": 9,
+      "elev": 1188
+    },
+    {
+      "km": 9.9,
+      "elev": 1131
+    },
+    {
+      "km": 10.8,
+      "elev": 973
+    },
+    {
+      "km": 11.7,
+      "elev": 865
+    },
+    {
+      "km": 12,
+      "elev": 850
+    }
+  ]
+}

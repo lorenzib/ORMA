@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-du-prieure-ganagobie",
+  "distanceKm": 10.8,
+  "ascentM": 370,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 551
+    },
+    {
+      "km": 0.8,
+      "elev": 624
+    },
+    {
+      "km": 1.6,
+      "elev": 587
+    },
+    {
+      "km": 2.5,
+      "elev": 599
+    },
+    {
+      "km": 3.3,
+      "elev": 589
+    },
+    {
+      "km": 4.1,
+      "elev": 621
+    },
+    {
+      "km": 4.8,
+      "elev": 690
+    },
+    {
+      "km": 5.1,
+      "elev": 702
+    },
+    {
+      "km": 5.6,
+      "elev": 672
+    },
+    {
+      "km": 6.5,
+      "elev": 668
+    },
+    {
+      "km": 7.3,
+      "elev": 607
+    },
+    {
+      "km": 8.2,
+      "elev": 502
+    },
+    {
+      "km": 8.9,
+      "elev": 466
+    },
+    {
+      "km": 9.5,
+      "elev": 410
+    },
+    {
+      "km": 9.7,
+      "elev": 414
+    },
+    {
+      "km": 10.6,
+      "elev": 501
+    },
+    {
+      "km": 10.8,
+      "elev": 551
+    }
+  ]
+}

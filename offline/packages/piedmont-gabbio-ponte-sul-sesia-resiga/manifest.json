@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-gabbio-ponte-sul-sesia-resiga",
   "name": "Ponte sul Sesia Resiga from Gabbio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:47.484Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:19:28.796Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 427153,
@@ -217,7 +217,7 @@
       "label": "Ponte sul Sesia Resiga from Gabbio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66871,
-      "sha256": "34dfd81cd4ebfa3c4f92d83b6afd3870db77cc12239a176f5a3906e9116266bd"
+      "sha256": "3ea7289b52bc712f7fe4430277507e359464613b1bb4bcffdc1e46717180d93d"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Ponte sul Sesia Resiga from Gabbio safety information",
       "url": "safety.json",
       "bytes": 1769,
-      "sha256": "17a5fe067ebff2721692b3618be08e6539954222743d45190314bb1703942eef"
+      "sha256": "af34a98a1e7583a3c2f848e2f9564326ded63f6ff1321b7623455cf1bb2f61b2"
     }
   ]
 }

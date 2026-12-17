@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "algone-forte-credata",
+  "distanceKm": 3.9,
+  "ascentM": 295,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 802
+    },
+    {
+      "km": 0.1,
+      "elev": 789
+    },
+    {
+      "km": 0.3,
+      "elev": 834
+    },
+    {
+      "km": 0.6,
+      "elev": 877
+    },
+    {
+      "km": 0.8,
+      "elev": 909
+    },
+    {
+      "km": 1.2,
+      "elev": 950
+    },
+    {
+      "km": 1.4,
+      "elev": 996
+    },
+    {
+      "km": 1.7,
+      "elev": 1026
+    },
+    {
+      "km": 1.8,
+      "elev": 1063
+    },
+    {
+      "km": 2,
+      "elev": 1024
+    },
+    {
+      "km": 2.3,
+      "elev": 996
+    },
+    {
+      "km": 2.6,
+      "elev": 994
+    },
+    {
+      "km": 2.9,
+      "elev": 904
+    },
+    {
+      "km": 3.2,
+      "elev": 898
+    },
+    {
+      "km": 3.5,
+      "elev": 842
+    },
+    {
+      "km": 3.8,
+      "elev": 789
+    },
+    {
+      "km": 3.9,
+      "elev": 802
+    }
+  ]
+}

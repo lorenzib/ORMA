@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-bois-de-la-fayee-valbelle",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.2,
+    "ascentM": 627,
+    "highestPointM": 1534,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 44.12535,
+    "lng": 5.870388,
+    "label": "The Aire de St Robert on the road from Valbelle to Saint-Étienne-les-Orgues (Valbelle), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb to the Pas de Jean Richaud is steep and gets steeper, as the board says: take it slowly and give your dog rests and water.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-14"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bois de la Fayée and Pas de Jean Richaud loop from the Aire de St Robert": "Anello del Bois de la Fayée e del Pas de Jean Richaud dall’Aire de St Robert",
+    "The Aire de St Robert on the road from Valbelle to Saint-Étienne-les-Orgues (Valbelle), the published start": "L’Aire de St Robert sulla strada da Valbelle a Saint-Étienne-les-Orgues (Valbelle), la partenza ufficiale",
+    "The climb to the Pas de Jean Richaud is steep and gets steeper, as the board says: take it slowly and give your dog rests and water.": "La salita al Pas de Jean Richaud è ripida e diventa sempre più ripida, come dice il Département: sali con calma e concedi al cane pause e acqua.",
+    "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look.": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare.",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

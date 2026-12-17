@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiemme-baite-di-canvere-castelir",
+  "distanceKm": 6.9,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1550
+    },
+    {
+      "km": 0.5,
+      "elev": 1625
+    },
+    {
+      "km": 1.1,
+      "elev": 1719
+    },
+    {
+      "km": 1.6,
+      "elev": 1809
+    },
+    {
+      "km": 2.1,
+      "elev": 1894
+    },
+    {
+      "km": 2.6,
+      "elev": 1969
+    },
+    {
+      "km": 3.1,
+      "elev": 1949
+    },
+    {
+      "km": 3.4,
+      "elev": 1978
+    },
+    {
+      "km": 3.6,
+      "elev": 1964
+    },
+    {
+      "km": 4.1,
+      "elev": 1968
+    },
+    {
+      "km": 4.6,
+      "elev": 1924
+    },
+    {
+      "km": 5.1,
+      "elev": 1847
+    },
+    {
+      "km": 5.7,
+      "elev": 1743
+    },
+    {
+      "km": 6.2,
+      "elev": 1644
+    },
+    {
+      "km": 6.7,
+      "elev": 1568
+    },
+    {
+      "km": 6.9,
+      "elev": 1550
+    }
+  ]
+}

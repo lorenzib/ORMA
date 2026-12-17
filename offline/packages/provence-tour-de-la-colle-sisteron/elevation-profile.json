@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-de-la-colle-sisteron",
+  "distanceKm": 11.9,
+  "ascentM": 491,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 497
+    },
+    {
+      "km": 0.9,
+      "elev": 617
+    },
+    {
+      "km": 1.8,
+      "elev": 717
+    },
+    {
+      "km": 2.7,
+      "elev": 761
+    },
+    {
+      "km": 3.7,
+      "elev": 797
+    },
+    {
+      "km": 4.5,
+      "elev": 866
+    },
+    {
+      "km": 5,
+      "elev": 905
+    },
+    {
+      "km": 5.4,
+      "elev": 885
+    },
+    {
+      "km": 6.3,
+      "elev": 788
+    },
+    {
+      "km": 7.1,
+      "elev": 789
+    },
+    {
+      "km": 8,
+      "elev": 763
+    },
+    {
+      "km": 8.9,
+      "elev": 673
+    },
+    {
+      "km": 9.8,
+      "elev": 571
+    },
+    {
+      "km": 10.7,
+      "elev": 553
+    },
+    {
+      "km": 11.6,
+      "elev": 513
+    },
+    {
+      "km": 11.9,
+      "elev": 497
+    }
+  ]
+}

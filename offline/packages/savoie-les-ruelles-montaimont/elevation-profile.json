@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-ruelles-montaimont",
+  "distanceKm": 3.6,
+  "ascentM": 132,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1765
+    },
+    {
+      "km": 0.3,
+      "elev": 1786
+    },
+    {
+      "km": 0.6,
+      "elev": 1804
+    },
+    {
+      "km": 0.8,
+      "elev": 1832
+    },
+    {
+      "km": 1.1,
+      "elev": 1866
+    },
+    {
+      "km": 1.4,
+      "elev": 1872
+    },
+    {
+      "km": 1.7,
+      "elev": 1908
+    },
+    {
+      "km": 1.9,
+      "elev": 1890
+    },
+    {
+      "km": 2.2,
+      "elev": 1881
+    },
+    {
+      "km": 2.5,
+      "elev": 1868
+    },
+    {
+      "km": 2.7,
+      "elev": 1838
+    },
+    {
+      "km": 3,
+      "elev": 1815
+    },
+    {
+      "km": 3.3,
+      "elev": 1790
+    },
+    {
+      "km": 3.6,
+      "elev": 1772
+    }
+  ]
+}

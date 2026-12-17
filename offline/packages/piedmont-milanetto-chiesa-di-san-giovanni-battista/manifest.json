@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-milanetto-chiesa-di-san-giovanni-battista",
   "name": "Chiesa di San Giovanni Battista from Milanetto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:27.580Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T15:08:38.461Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 262507,
@@ -217,7 +217,7 @@
       "label": "Chiesa di San Giovanni Battista from Milanetto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36864,
-      "sha256": "6b8b1301d2c930ad867b5e2f37325f1d26e68fc15c71ae082c97a7977510eb83"
+      "sha256": "4489a4f77dc2a22d2187339742c260e2b18da8c80ee9a94886e0138b166dde7f"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa di San Giovanni Battista from Milanetto safety information",
       "url": "safety.json",
       "bytes": 1681,
-      "sha256": "b4d625a2cd40ab734ab443608205da40797ef345989f81cc7f392d94f806fdb3"
+      "sha256": "a2a3b4f64bc0d1ad11a451296ea6bfc96e1b04a253044830388bd20b2c20060e"
     }
   ]
 }

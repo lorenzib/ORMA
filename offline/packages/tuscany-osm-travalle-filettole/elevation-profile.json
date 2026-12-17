@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-travalle-filettole",
+  "distanceKm": 11.5,
+  "ascentM": 772,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 82
+    },
+    {
+      "km": 0.9,
+      "elev": 147
+    },
+    {
+      "km": 1.7,
+      "elev": 307
+    },
+    {
+      "km": 2.6,
+      "elev": 388
+    },
+    {
+      "km": 3.5,
+      "elev": 500
+    },
+    {
+      "km": 4.4,
+      "elev": 405
+    },
+    {
+      "km": 5.2,
+      "elev": 241
+    },
+    {
+      "km": 6.1,
+      "elev": 228
+    },
+    {
+      "km": 7,
+      "elev": 376
+    },
+    {
+      "km": 7.7,
+      "elev": 505
+    },
+    {
+      "km": 7.8,
+      "elev": 503
+    },
+    {
+      "km": 8.7,
+      "elev": 410
+    },
+    {
+      "km": 9.6,
+      "elev": 333
+    },
+    {
+      "km": 10.4,
+      "elev": 172
+    },
+    {
+      "km": 11.3,
+      "elev": 89
+    },
+    {
+      "km": 11.5,
+      "elev": 82
+    }
+  ]
+}

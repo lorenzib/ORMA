@@ -10,14 +10,15 @@ const read = name => fs.readFileSync(path.join(__dirname, name), 'utf8');
 
 describe('phone layouts', () => {
   test('one row of chips fits the screen; the rest are inside Filters (option B)', () => {
+    // The phone website has the app's Explore since 16 Dec 2026: no chip row
+    // of its own, the place and the day stay in the title.
     const home = read('homepage-editorial.css');
-    expect(home).toContain('html:not(.orma-app) #returningCustomerHomepage #liToolbar .li-chipscroll .li-chiprow{display:none;}');
-    expect(home).not.toMatch(/\.li-chipscroll\{[^}]*overflow-x/);
+    expect(home).not.toContain('.li-chipscroll');
+    expect(read('homepage-mobile.js')).not.toContain('liChipScroll');
     const index = read('index.html');
     for(const id of ['liQuickSeason', 'liQuickMulti', 'liQuickLifts']) expect(index).toContain(`class="li-quick-filter li-quick-filter--web" id="${id}"`);
     // The app and wide screens never show them: they have chips or questions.
     expect(read('discovery-filters.css')).toContain('#liFiltersMenu .li-quick-filter--web{display:none;}');
-    expect(read('homepage-mobile.js')).toContain('row.insertBefore(filters, chips);');
   });
 
   test('Area and the chip menus open as bottom sheets, with room for the Country list', () => {
@@ -45,14 +46,32 @@ describe('phone layouts', () => {
     expect(sequence).toEqual([1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]);
   });
 
-  test('the signed-in homepage scrolls as one page on the website; the app keeps its sliding list', () => {
+  test("the phone website has the app's Explore: the map with the list sliding over it (owner, 16 Dec 2026)", () => {
     const css = read('homepage-editorial.css');
-    expect(css).toContain('html:not(.orma-app) body.mhome-active:not(.li-location-needed){overflow:visible;height:auto;}');
-    expect(css).toMatch(/html:not\(\.orma-app\) body\.mhome-active #returningCustomerHomepage \.li-map\{position:relative;[^}]*height:210px;/);
-    expect(css).toMatch(/html:not\(\.orma-app\) body\.mhome-active #returningCustomerHomepage \.li-list\{\s*position:static;height:auto !important;/);
+    // The one scrolling page of 4 Dec is gone.
+    expect(css).not.toContain('body.mhome-active:not(.li-location-needed){overflow:visible;height:auto;}');
+    expect(css).not.toMatch(/body\.mhome-active #returningCustomerHomepage \.li-map\{position:relative;/);
     const js = read('homepage-mobile.js');
-    expect(js).toContain("return !document.documentElement.classList.contains('orma-app');");
-    expect(js).toContain('if(flowLayout()){');
+    expect(js).not.toContain('flowLayout');
+    // The app's rules, said again for a phone browser only.
+    const phone = css.slice(css.indexOf("Phone website: the app's Explore"), css.indexOf('/* Where, the season'));
+    expect(phone).toMatch(/^@media \(max-width:700px\)\{$/m);
+    for(const rule of [
+      // No tab bar on the website (17 Dec 2026): the screen runs to the bottom.
+      'html:not(.orma-app) body.mhome-active{--app-tab:0px;}',
+      'html:not(.orma-app) body.mhome-active .li-map{bottom:var(--app-tab);}',
+      'html:not(.orma-app) body.mhome-active .li-list{bottom:var(--app-tab);padding-bottom:0;}',
+      'html:not(.orma-app) body.mhome-active #liNewWrap,',
+      'html:not(.orma-app) body.mhome-active .li-row .li-why-toggle,',
+      'html:not(.orma-app) #trailMap .app-map-tools{position:absolute;top:10px;left:10px;',
+      'html:not(.orma-app) #liFiltersMenu .li-seg--choices{display:grid !important;',
+      'html:not(.orma-app) .topnav > .li-search.app-header-search{',
+    ]) expect(phone).toContain(rule);
+    // The computer website keeps its chip bar: those rules are wide-screen only now.
+    expect(css).toMatch(/@media \(min-width:701px\)\{\s*html:not\(\.orma-app\) #returningCustomerHomepage #liToolbar\{\s*grid-template-columns:minmax\(0,1fr\) auto auto;/);
+    // Cards carry On the map and Directions on every phone.
+    const script = read('script.js');
+    expect(script).toContain('const inApp = liAppExplore();');
   });
 
   test('the footer folds on a phone and stays whole without the script', () => {

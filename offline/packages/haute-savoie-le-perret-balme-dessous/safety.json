@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-le-perret-balme-dessous",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 73,
+    "highestPointM": 773,
+    "expectedDuration": "50 min",
+    "difficulty": "Easy",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 46.059262,
+    "lng": 6.745842,
+    "label": "Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.0591941,
+      "lng": 6.7457231,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.0579935,
+      "lng": 6.7443177,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Balme Dessous from Le Perret": "Da Le Perret a Balme Dessous",
+    "Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts": "Le Perret, Sixt-Fer-à-Cheval, dove parte il sentiero segnato",
+    "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 36% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

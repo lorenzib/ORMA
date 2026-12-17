@@ -1059,13 +1059,11 @@ function liRenderRecentTrails(){
   if(!host) return;
   host.replaceChildren();
   const recent = liRecentTrails();
-  if(!recent.length){
-    const note = document.createElement('span');
-    note.className = 'li-menu-note';
-    note.textContent = tx('Trails you open will appear here.');
-    host.append(note);
-    return;
-  }
+  // Nothing opened yet: no heading over an empty box (owner, 16 Dec 2026).
+  const kick = document.getElementById('liRecentKick');
+  host.hidden = !recent.length;
+  if(kick) kick.hidden = !recent.length;
+  if(!recent.length) return;
   // One row per trail: a small photo, then the name on one line with the
   // area under it. Name and area used to sit side by side, each wrapping in
   // its own narrow column.
@@ -2521,6 +2519,14 @@ function renderLiToolbarContext(profile){
     : tx('Where are we going today?');
 }
 
+// The phone website has the app's Explore (owner, 16 Dec 2026): what the app
+// does on this screen, a phone browser does too. The computer website keeps
+// its chips, its reasons and its plain cards.
+function liAppExplore(){
+  if(document.documentElement.classList.contains('orma-app')) return true;
+  return typeof window.matchMedia === 'function' && !!window.matchMedia('(max-width:700px)').matches;
+}
+
 // The iPhone app asks three questions instead of five rows of choices: how
 // long, what ground, and what the walk must have (shade, water). Trail rating
 // and minimum match are left out because the verdict for your dog already
@@ -2607,7 +2613,7 @@ function renderLiControls(){
     });
   };
 
-  if(document.documentElement.classList.contains('orma-app')){
+  if(liAppExplore()){
     renderLiAppFilterQuestions();
   } else {
     seg('liDistSeg', [
@@ -2624,7 +2630,7 @@ function renderLiControls(){
   // In the app the list follows the map as you move it; that is where you are
   // looking, not a filter you chose, so the badge leaves it out.
   const n = liActiveFilterCount()
-    - (document.documentElement.classList.contains('orma-app') && liViewIsTheFilter() ? 1 : 0);
+    - (liAppExplore() && liViewIsTheFilter() ? 1 : 0);
   const badge = document.getElementById('liFiltersBadge');
   if(badge) badge.textContent = n > 0 ? `(${n})` : '';
   const filtBtn = document.getElementById('liFiltersBtn');
@@ -3206,6 +3212,13 @@ function initLoggedInShell(){
     menu.addEventListener('click', e => e.stopPropagation());
   };
   wireMenu(filtersBtn, document.getElementById('liFiltersMenu'));
+  {
+    const filtersMenu = document.getElementById('liFiltersMenu');
+    const closeFilters = () => { liCloseMenus(); if(filtersBtn) filtersBtn.focus(); };
+    const filtersClose = document.getElementById('liFiltersClose');
+    if(filtersClose) filtersClose.addEventListener('click', closeFilters);
+    if(filtersMenu && window.OrmaSheetPull) window.OrmaSheetPull(filtersMenu, closeFilters);
+  }
   const newBtn = document.getElementById('liNewBtn');
   const newMenu = document.getElementById('liNewMenu');
   if(newBtn && newMenu) wireMenu(newBtn, newMenu);
@@ -4030,16 +4043,22 @@ function liFillGetAppPanel(button, panel){
   panel.innerHTML = '';
   const kick = document.createElement('div');
   kick.className = 'li-menu-kick';
-  kick.textContent = tx('On your phone');
+  // The same words as the sheet and walk.html's screen (device-handoff.js):
+  // the website does not record, on a computer or on a phone (owner, 16 Dec 2026).
+  kick.textContent = tx('In the ORMA app');
   const title = document.createElement('p');
   title.className = 'li-getapp-title';
-  title.textContent = tx('Record your walks with ORMA on your phone');
+  title.textContent = tx('Recording is in the ORMA app');
   const text = document.createElement('p');
   text.className = 'li-getapp-text';
-  text.textContent = safeStore
-    ? tx('Recording follows you on the trail, so it works in the ORMA app, not on a computer.')
-    : tx('Recording follows you on the trail, so it works on a phone, not on a computer. Open app-orma.com on your phone and add ORMA to your home screen.');
+  text.textContent = tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, which keeps the screen on while you walk.');
   panel.append(kick, title, text);
+  if(!safeStore){
+    const soon = document.createElement('p');
+    soon.className = 'li-getapp-text';
+    soon.textContent = tx('The ORMA app is coming to the App Store soon.');
+    panel.appendChild(soon);
+  }
   if(safeStore){
     const link = document.createElement('a');
     link.className = 'li-getapp-store';
@@ -4277,9 +4296,10 @@ async function renderReturningHomepage(profile, options = {}){
     const area = fromTown || t.area
       ? `<span class="li-row-area">${fromTown ? `<strong>${liEscapeHtml(fromTown)}</strong>${t.area ? ' · ' : ''}` : ''}${t.area ? liPersonalisationText(t.area) : ''}</span>`
       : '';
-    // The app keeps On the map and Directions on its cards (its list is the
-    // way to a walk on the trail); the website has them on the trail page.
-    const inApp = document.documentElement.classList.contains('orma-app');
+    // The app and the phone website keep On the map and Directions on their
+    // cards (the list is the way to a walk on the trail); the computer
+    // website has them on the trail page.
+    const inApp = liAppExplore();
     const saveLabel = isFav ? tx('Remove {name} from saved trails', { name:trailDisplayName(t) }) : tx('Save {name}', { name:trailDisplayName(t) });
     return `${isPrimary ? '' : index === TOP_PICKS && !showingSavedOnly ? `<div class="li-alternatives-heading"><span>${tx('Other options for {name}', { name:liPersonalisationText(liScoredSubject(profile)) })}</span></div>` : ''}
     <div class="li-row li-card li-row--compact${selected ? ' tc-selected' : ''}${isPrimary ? ' li-row--answer' : ''}" id="trail-card-${t.id}" data-id="${t.id}" data-rank="${rank}" aria-label="${tx('Rank {rank}: {name}', { rank, name:liPersonalisationText(t.name) })}"${dim ? ' style="opacity:.55;"' : ''}>

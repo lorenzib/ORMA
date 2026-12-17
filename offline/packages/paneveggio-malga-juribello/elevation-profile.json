@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "paneveggio-malga-juribello",
+  "distanceKm": 4.8,
+  "ascentM": 90,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1772
+    },
+    {
+      "km": 0.2,
+      "elev": 1753
+    },
+    {
+      "km": 0.4,
+      "elev": 1777
+    },
+    {
+      "km": 0.8,
+      "elev": 1793
+    },
+    {
+      "km": 1.1,
+      "elev": 1771
+    },
+    {
+      "km": 1.5,
+      "elev": 1794
+    },
+    {
+      "km": 1.8,
+      "elev": 1820
+    },
+    {
+      "km": 2.2,
+      "elev": 1850
+    },
+    {
+      "km": 2.3,
+      "elev": 1859
+    },
+    {
+      "km": 2.6,
+      "elev": 1856
+    },
+    {
+      "km": 2.9,
+      "elev": 1822
+    },
+    {
+      "km": 3.3,
+      "elev": 1789
+    },
+    {
+      "km": 3.6,
+      "elev": 1771
+    },
+    {
+      "km": 4,
+      "elev": 1793
+    },
+    {
+      "km": 4.4,
+      "elev": 1777
+    },
+    {
+      "km": 4.8,
+      "elev": 1772
+    }
+  ]
+}

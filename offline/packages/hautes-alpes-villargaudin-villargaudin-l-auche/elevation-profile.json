@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-villargaudin-villargaudin-l-auche",
+  "distanceKm": 4.7,
+  "ascentM": 416,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1616
+    },
+    {
+      "km": 0.4,
+      "elev": 1671
+    },
+    {
+      "km": 0.7,
+      "elev": 1690
+    },
+    {
+      "km": 1.1,
+      "elev": 1792
+    },
+    {
+      "km": 1.4,
+      "elev": 1847
+    },
+    {
+      "km": 1.8,
+      "elev": 1904
+    },
+    {
+      "km": 2.1,
+      "elev": 1950
+    },
+    {
+      "km": 2.3,
+      "elev": 1982
+    },
+    {
+      "km": 2.4,
+      "elev": 1970
+    },
+    {
+      "km": 2.8,
+      "elev": 1918
+    },
+    {
+      "km": 3.2,
+      "elev": 1873
+    },
+    {
+      "km": 3.5,
+      "elev": 1810
+    },
+    {
+      "km": 3.9,
+      "elev": 1733
+    },
+    {
+      "km": 4.2,
+      "elev": 1667
+    },
+    {
+      "km": 4.6,
+      "elev": 1622
+    },
+    {
+      "km": 4.7,
+      "elev": 1616
+    }
+  ]
+}

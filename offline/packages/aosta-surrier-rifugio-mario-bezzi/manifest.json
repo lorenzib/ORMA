@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "aosta-surrier-rifugio-mario-bezzi",
   "name": "Rifugio Mario Bezzi from Surrier",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:37:09.834Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T06:51:10.472Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 383932,
@@ -217,7 +217,7 @@
       "label": "Rifugio Mario Bezzi from Surrier routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 87997,
-      "sha256": "743e39fb121cb915a262b3bcd9b78f0c3f0e47803b8a922ad919bb003d79ca30"
+      "sha256": "f8476aabb1e586cfce1d6c77015a112b4ca62697038f8facf37b5e52f2d2390e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Rifugio Mario Bezzi from Surrier safety information",
       "url": "safety.json",
       "bytes": 2204,
-      "sha256": "1804030accb4df56de194bc64d284eaf5fcb1db617d80e6cb54027a92f049399"
+      "sha256": "754edabea55e8783b2e75fda0e3161c440d1c5f0405e2155b0a66d39f5c08a23"
     }
   ]
 }

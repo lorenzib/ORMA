@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-asiago-monte-zebio-cai-832",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 437,
+    "highestPointM": 1781,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 45.916598,
+    "lng": 11.524683,
+    "label": "The Croce di Sant’Antonio (about 1,395 m) on the dirt road to Malga Zebio, north of Asiago airport, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.9358975,
+      "lng": 11.5049542,
+      "label": "Fontana Albi di Pastorile",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.7 km is mountain path (T2 on OSM) round the summit: wear proper boots and watch your dog’s footing on roots and stones.",
+    "Keep out of the wartime tunnels and the mine crater, and keep your dog close among the trenches.",
+    "Cows graze around Malga Zebio in summer: keep your dog on the lead and give the herd room.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Zebio loop from the Croce di Sant’Antonio (CAI 832)": "Altopiano di Asiago, sentiero CAI 832: anello del Monte Zebio",
+    "The Croce di Sant’Antonio (about 1,395 m) on the dirt road to Malga Zebio, north of Asiago airport, the published start": "La Croce di Sant’Antonio (circa 1.395 m) sulla strada sterrata per Malga Zebio, a nord dell’aeroporto di Asiago, la partenza indicata",
+    "About 2.7 km is mountain path (T2 on OSM) round the summit: wear proper boots and watch your dog’s footing on roots and stones.": "Circa 2,7 km sono sentiero di montagna (T2 su OSM) attorno alla cima: usa scarponi adatti e fai attenzione all’appoggio del cane su radici e sassi.",
+    "Keep out of the wartime tunnels and the mine crater, and keep your dog close among the trenches.": "Non entrare nelle gallerie di guerra e nel cratere della mina, e tieni il cane vicino tra le trincee.",
+    "Cows graze around Malga Zebio in summer: keep your dog on the lead and give the herd room.": "D’estate le mucche pascolano attorno a Malga Zebio: tieni il cane al guinzaglio e lascia spazio alla mandria."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-pra-prunier-la-posette",
+  "distanceKm": 3.5,
+  "ascentM": 64,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1587
+    },
+    {
+      "km": 0.3,
+      "elev": 1609
+    },
+    {
+      "km": 0.5,
+      "elev": 1612
+    },
+    {
+      "km": 0.8,
+      "elev": 1617
+    },
+    {
+      "km": 1.1,
+      "elev": 1616
+    },
+    {
+      "km": 1.3,
+      "elev": 1630
+    },
+    {
+      "km": 1.6,
+      "elev": 1630
+    },
+    {
+      "km": 1.8,
+      "elev": 1624
+    },
+    {
+      "km": 2,
+      "elev": 1637
+    },
+    {
+      "km": 2.1,
+      "elev": 1634
+    },
+    {
+      "km": 2.3,
+      "elev": 1627
+    },
+    {
+      "km": 2.6,
+      "elev": 1620
+    },
+    {
+      "km": 2.8,
+      "elev": 1611
+    },
+    {
+      "km": 3.1,
+      "elev": 1602
+    },
+    {
+      "km": 3.4,
+      "elev": 1599
+    },
+    {
+      "km": 3.5,
+      "elev": 1587
+    }
+  ]
+}

@@ -126,7 +126,9 @@
       if(tab[0] === 'saved') savedTab = link;
       bar.appendChild(link);
     });
-    document.body.appendChild(bar);
+    // The tabs are the app's alone (17 Dec 2026): the website keeps its
+    // top bar and menu.
+    if(inApp) document.body.appendChild(bar);
   })();
 
   // Visitors without an account have no Saved (owner, 10 Dec 2026): the tab
@@ -864,12 +866,68 @@
     } catch(e){ return null; }
   }
 
+  // The website does not record (owner, 16 Dec 2026): a browser stops
+  // tracking when the screen locks. Outside the app this page is one screen
+  // saying where recording lives; no map, no location prompt. A walk left
+  // unfinished in this browser can still be opened and finished.
+  function unfinishedWalkHere(){
+    try {
+      for(var i = 0; i < localStorage.length; i++){
+        var key = localStorage.key(i);
+        if(!key || key.indexOf('dolopaws-walk-draft-') !== 0) continue;
+        var snap = JSON.parse(localStorage.getItem(key) || 'null');
+        if(snap && Array.isArray(snap.points) && snap.points.length) return true;
+      }
+    } catch(e){}
+    return false;
+  }
+  var appOnly = !inApp && !unfinishedWalkHere();
+  // On the website this screen is the "in the app" message, so it keeps the
+  // site's top bar like every other page (owner, 16 Dec 2026): Record was the
+  // one place with no way to the rest of the site on a computer. The recorder
+  // itself (the app, or an unfinished walk on this phone) keeps the whole
+  // screen. mobile-nav.js turns the plain links into the full bar.
+  if(appOnly && !document.querySelector('.topnav')){
+    var siteTop = document.createElement('div');
+    siteTop.className = 'topnav';
+    siteTop.innerHTML = '<a class="brand" href="./"><img src="logo.svg?v=6" alt="">ORMA</a><div class="links">' +
+      '<a href="./?view=explore" data-i18n="topbar.tab.explore">Explore</a>' +
+      '<a href="collections.html" data-i18n="saved.nav.collections">Collections</a>' +
+      '<a href="safety-guide.html" data-i18n="saved.nav.safety">Dog safety</a>' +
+      '<a href="journal.html" data-i18n="saved.nav.journal">Journal</a>' +
+      '<a class="account-btn" href="./?view=login&amp;next=walk.html" data-i18n="nav.login">Log in</a></div>';
+    document.body.insertBefore(siteTop, document.body.firstChild);
+    document.body.setAttribute('data-dog-banner', 'off');
+    document.body.classList.add('wr-site-top');
+    var siteNav = document.createElement('script');
+    siteNav.src = 'mobile-nav.js?v=20261214-2';
+    document.body.appendChild(siteNav);
+  }
+  function showAppOnly(){
+    var screen = document.getElementById('wrAppOnly');
+    if(!screen || !screen.hidden) return;
+    var copy = window.ORMADeviceHandoff && window.ORMADeviceHandoff.recordingCopy
+      ? window.ORMADeviceHandoff.recordingCopy() : null;
+    var set = function(id, text){ var el = document.getElementById(id); if(el) el.textContent = text; return el; };
+    set('wrAppOnlyKick', copy ? copy.kicker : tx('In the ORMA app'));
+    set('wrAppOnlyTitle', copy ? copy.title : tx('Recording is in the ORMA app'));
+    set('wrAppOnlyText', copy ? copy.text : '');
+    var soon = set('wrAppOnlySoon', copy ? copy.soon : '');
+    if(soon) soon.hidden = !soon.textContent;
+    var store = set('wrAppOnlyStore', copy ? copy.storeLabel : '');
+    if(store && copy && copy.storeUrl){ store.href = copy.storeUrl; store.hidden = false; }
+    set('wrAppOnlyPlan', tx('Draw a route instead'));
+    set('wrAppOnlyBack', tx('Back to Explore'));
+    screen.hidden = false;
+  }
+
   function enterMember(memberUid, summary){
     if(!memberUid) return false;
     els.gate.hidden = true;
     // Mid-walk sign-in keeps recording; the walk is saved to the account.
     uid = memberUid;
     syncGuestSaved();
+    if(appOnly){ showAppOnly(); return true; }
     if(memberUid === GUEST_UID) els.dog.textContent = !window.ORMADeviceHandoff || window.ORMADeviceHandoff.isHandheld()
       ? tx('Recording on this phone') : tx('Recording on this device');
     else if(summary && summary.name) els.dog.textContent = tx('Walking with {name}', { name: summary.name });

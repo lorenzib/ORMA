@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-gavigno-fonte-del-prete-all-alpe",
+  "distanceKm": 3.9,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 0.3,
+      "elev": 804
+    },
+    {
+      "km": 0.7,
+      "elev": 842
+    },
+    {
+      "km": 0.9,
+      "elev": 882
+    },
+    {
+      "km": 1.2,
+      "elev": 930
+    },
+    {
+      "km": 1.5,
+      "elev": 945
+    },
+    {
+      "km": 1.8,
+      "elev": 908
+    },
+    {
+      "km": 2.1,
+      "elev": 904
+    },
+    {
+      "km": 2.4,
+      "elev": 945
+    },
+    {
+      "km": 2.7,
+      "elev": 935
+    },
+    {
+      "km": 3,
+      "elev": 893
+    },
+    {
+      "km": 3.3,
+      "elev": 830
+    },
+    {
+      "km": 3.6,
+      "elev": 802
+    },
+    {
+      "km": 3.9,
+      "elev": 761
+    }
+  ]
+}

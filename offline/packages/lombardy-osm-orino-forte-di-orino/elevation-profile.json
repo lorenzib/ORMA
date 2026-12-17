@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-osm-orino-forte-di-orino",
+  "distanceKm": 6.6,
+  "ascentM": 690,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 442
+    },
+    {
+      "km": 0.5,
+      "elev": 528
+    },
+    {
+      "km": 1,
+      "elev": 633
+    },
+    {
+      "km": 1.5,
+      "elev": 673
+    },
+    {
+      "km": 2,
+      "elev": 781
+    },
+    {
+      "km": 2.5,
+      "elev": 919
+    },
+    {
+      "km": 3,
+      "elev": 1057
+    },
+    {
+      "km": 3.3,
+      "elev": 1100
+    },
+    {
+      "km": 3.5,
+      "elev": 1074
+    },
+    {
+      "km": 4,
+      "elev": 933
+    },
+    {
+      "km": 4.5,
+      "elev": 795
+    },
+    {
+      "km": 5,
+      "elev": 693
+    },
+    {
+      "km": 5.6,
+      "elev": 651
+    },
+    {
+      "km": 6.1,
+      "elev": 535
+    },
+    {
+      "km": 6.6,
+      "elev": 452
+    }
+  ]
+}

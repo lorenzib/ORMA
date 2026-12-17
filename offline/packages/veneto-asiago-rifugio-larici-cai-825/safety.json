@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veneto-asiago-rifugio-larici-cai-825",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 199,
+    "highestPointM": 1857,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 35
+  },
+  "trailhead": {
+    "lat": 45.971192,
+    "lng": 11.412361,
+    "label": "The car park of the Rifugio Larici (about 1,658 m) in the Val Renzola, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The whole path is mountain path (T2 on OSM), short but steady: wear proper boots and keep your dog close on the way down.",
+    "Cows graze on the Pontarina pastures in summer and roe deer feed in the clearings: keep your dog on the lead.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-11"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Larici to Bocchetta Larici (CAI 825)": "Altopiano di Asiago, sentiero CAI 825: dal Rifugio Larici alla Bocchetta Larici",
+    "The car park of the Rifugio Larici (about 1,658 m) in the Val Renzola, the published start": "Il piazzale del Rifugio Larici (circa 1.658 m) in Val Renzola, la partenza indicata",
+    "The whole path is mountain path (T2 on OSM), short but steady: wear proper boots and keep your dog close on the way down.": "Tutto il sentiero è sentiero di montagna (T2 su OSM), breve ma costante: usa scarponi adatti e tieni il cane vicino in discesa.",
+    "Cows graze on the Pontarina pastures in summer and roe deer feed in the clearings: keep your dog on the lead.": "D’estate le mucche pascolano sulla Pontarina e i caprioli si nutrono nelle radure: tieni il cane al guinzaglio."
+  }
+}

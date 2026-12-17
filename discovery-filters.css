@@ -48,6 +48,13 @@
   min-width:0;
 }
 :is(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel)[hidden]{display:none;}
+/* Close cross (16 Dec): phones only, where Filters is a bottom panel like
+   log in, add a dog and the trail pop-ups, which all have one. */
+#liFiltersMenu .li-fhead .li-fclose{display:none;}
+@media (max-width:700px){
+  #liFiltersMenu .li-fhead > span{margin-right:auto;}
+  #liFiltersMenu .li-fhead .li-fclose{display:grid;place-items:center;flex:none;width:44px;height:44px;margin:-8px -10px -8px 0;padding:0;border:0;border-radius:10px;background:none;color:#2E4034;cursor:pointer;}
+}
 
 /* Title row: "Filter trails" and Reset all, kept in view while scrolling. */
 :is(#browseFiltersMenu,#liFiltersMenu,#hpFiltersPanel) :is(.li-fhead,.hp-fpanel-head){

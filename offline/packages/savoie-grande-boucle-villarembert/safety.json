@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-grande-boucle-villarembert",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 341,
+    "highestPointM": 1564,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 45.239657,
+    "lng": 6.268715,
+    "label": "The centre of the Le Corbier resort, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.6 km is on resort and hamlet lanes, with a road crossing in Villarembert: keep your dog on a short lead there.",
+    "The track from Les Courts towards Le Corbier is steep: take it slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grande boucle de Villarembert from Le Corbier": "Grande anello di Villarembert da Le Corbier",
+    "The centre of the Le Corbier resort, the published start": "Il centro della stazione di Le Corbier, la partenza ufficiale",
+    "About 1.6 km is on resort and hamlet lanes, with a road crossing in Villarembert: keep your dog on a short lead there.": "Circa 1,6 km sono su stradine della stazione e delle frazioni, con un attraversamento a Villarembert: lì tieni il cane al guinzaglio corto.",
+    "The track from Les Courts towards Le Corbier is steep: take it slowly.": "Il sentiero da Les Courts verso Le Corbier è ripido: affrontalo con calma."
+  }
+}

@@ -35,17 +35,15 @@ describe('Explore: a tighter top', () => {
     expect(list).toContain('class="li-list-head"');
   });
 
-  test('phone website: the heading offers Draw a route, not a second Record', () => {
-    const phone = css.slice(css.lastIndexOf('@media (max-width:700px){'));
-    expect(phone).toContain('#liToolbar #liRecordBtn,');
-    expect(phone).toContain('#liToolbar #liNewBtn{display:none;}');
-    expect(phone).toContain('#liDrawRouteBtn.li-draw-route{display:inline-flex;margin-right:0;}');
+  test('phone website: no button in the heading, as in the app (16 Dec 2026); Record is the tab below', () => {
+    expect(css).toContain('html:not(.orma-app) body.mhome-active #liNewWrap,');
+    expect(css).not.toContain('#liDrawRouteBtn.li-draw-route{display:inline-flex;margin-right:0;}');
   });
 
   test('the changed files carry a new version', () => {
     for(const page of ['index.html', 'it/index.html']){
-      expect(read(page)).toContain('homepage-editorial.css?v=20261214-2');
-      expect(read(page)).toContain('script.js?v=20261214-2');
+      expect(read(page)).toContain('homepage-editorial.css?v=20261217-1');
+      expect(read(page)).toContain('script.js?v=20261216-2');
     }
   });
 });

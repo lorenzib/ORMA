@@ -2883,7 +2883,6 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
   .auth-modal-redesign.auth-modal--popup.modal-overlay:not([hidden]){align-items:flex-end;}
   .auth-modal-redesign.auth-modal--popup .modal{max-width:none;max-height:92vh;padding:4px 16px calc(20px + env(safe-area-inset-bottom));border-radius:16px 16px 0 0;}
 }
-}
 
 /* ============ DOG MINI-WIZARD ============ */
 .hp-wiz-overlay{position:fixed;inset:0;z-index:100;background:rgba(23,42,28,.55);display:flex;align-items:center;justify-content:center;padding:20px;}
@@ -2911,6 +2910,51 @@ body[data-dog-banner="off"] .dog-profile-banner{display:none!important;}
 .hp-wiz-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 26px 22px;border-top:1px solid var(--paper-line);}
 .hp-wiz-back{background:none;border:none;color:var(--ink-soft);font-size:13px;font-weight:700;cursor:pointer;font-family:'Inter',sans-serif;padding:8px 10px;}
 .hp-wiz-foot[hidden]{display:none;}
+/* Add your dog as a light floating card, the homepage's two steps (owner, 14 Dec 2026). */
+.hp-wiz-modal{max-width:440px;background:#FBF9F3;border-radius:18px;}
+.hp-wiz-head{padding:22px 24px 0;background:none;color:var(--ink);}
+.hp-wiz-head h2{color:var(--ink);font-weight:600;font-size:22px;line-height:1.2;padding-right:36px;}
+.hp-wiz-close{background:transparent;color:var(--ink-soft);width:36px;height:36px;font-size:22px;}
+.hp-wiz-close:hover{background:var(--sage-dim);}
+.hp-wiz-step{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
+.hp-wiz-bars{order:-1;gap:5px;margin:0 0 12px;max-width:52px;}
+.hp-wiz-head{display:flex;flex-direction:column;}
+.hp-wiz-bars span{height:4px;background:#DEDACB;}
+.hp-wiz-bars span.on{background:var(--forest,#3D5445);}
+.hp-wiz-body{padding:12px 24px 4px;min-height:0;}
+.hp-wiz-sub{margin:0 0 14px;color:var(--ink-soft);font-size:14px;line-height:1.45;}
+.hp-wiz-input{margin:0 0 6px;font-size:16px;padding:12px 14px;border-color:var(--paper-line);}
+.hp-wiz-input:focus{outline:none;border-color:#3E7A91;box-shadow:0 0 0 3px rgba(62,122,145,.18);}
+.hp-wiz-q{font-size:14px;font-weight:600;margin:6px 0 8px;}
+.hp-wiz-opts{gap:8px;margin-bottom:12px;}
+.hp-wiz-opt{display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 6px;border-radius:12px;font-size:14px;}
+.hp-wiz-opt small{font-weight:400;font-size:12px;color:var(--ink-soft);}
+.hp-wiz-later{margin:2px 0 6px;font-size:12.5px;color:var(--ink-soft);text-align:center;}
+/* The optional health line in the Add your dog card (owner, 16 Dec 2026). */
+.hp-wiz-health{margin:0 0 12px;}
+.hp-wiz-health summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:50px;box-sizing:border-box;padding:8px 14px;border:1px solid var(--line,#DEDDD0);border-radius:12px;background:#fff;color:var(--ink);cursor:pointer;}
+.hp-wiz-health summary::-webkit-details-marker{display:none;}
+.hp-wiz-health summary::after{content:"+";flex:none;font:400 22px/1 'Inter',sans-serif;color:var(--ink-soft);}
+.hp-wiz-health[open] summary::after{content:"\2013";}
+.hp-wiz-health summary b{display:block;font:600 15px/1.3 'Inter',sans-serif;}
+.hp-wiz-health summary small{display:block;font:400 13px/1.3 'Inter',sans-serif;color:var(--ink-soft);}
+.hp-wiz-health .hp-wiz-health-open,.hp-wiz-health[open] .hp-wiz-health-closed{display:none;}
+.hp-wiz-health[open] .hp-wiz-health-open{display:block;}
+.hp-wiz-conds{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;}
+.hp-wiz-conds label{position:relative;cursor:pointer;}
+.hp-wiz-conds input{position:absolute;inset:0;opacity:0;margin:0;cursor:pointer;}
+.hp-wiz-conds span{display:inline-flex;align-items:center;min-height:38px;box-sizing:border-box;padding:0 14px;border:1px solid var(--line,#DEDDD0);border-radius:999px;background:#fff;color:var(--ink);font:600 14px/1.2 'Inter',sans-serif;}
+.hp-wiz-conds input:checked + span{background:#3D5445;border-color:#2E4034;color:#fff;}
+.hp-wiz-conds input:focus-visible + span{outline:2px solid #7FB3C8;outline-offset:2px;}
+.hp-wiz-effect{margin:10px 0 0;padding:10px 12px;border-radius:12px;background:#EEF3EC;color:#2E4034;font:500 13px/1.4 'Inter',sans-serif;}
+.hp-wiz-effect[hidden]{display:none;}
+.hp-wiz-foot{border-top:0;padding:10px 24px 22px;}
+.hp-wiz-foot .hp-search-btn{flex:1;justify-content:center;}
+.hp-wiz-back[hidden]{display:none;}
+@media (max-width:640px){
+  .hp-wiz-overlay{align-items:flex-end;padding:0;}
+  .hp-wiz-modal{max-width:none;border-radius:18px 18px 0 0;padding-bottom:env(safe-area-inset-bottom);}
+}
 .hp-wiz-payoff{padding-bottom:16px;}
 .hp-wiz-payoff-lead{margin:0 0 16px;color:var(--ink-soft);font-size:14px;line-height:1.55;}
 .hp-wiz-matches{display:grid;gap:8px;}

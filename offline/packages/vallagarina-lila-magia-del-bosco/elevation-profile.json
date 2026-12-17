@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallagarina-lila-magia-del-bosco",
+  "distanceKm": 2.6,
+  "ascentM": 47,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 186
+    },
+    {
+      "km": 0.1,
+      "elev": 181
+    },
+    {
+      "km": 0.2,
+      "elev": 187
+    },
+    {
+      "km": 0.4,
+      "elev": 190
+    },
+    {
+      "km": 0.6,
+      "elev": 194
+    },
+    {
+      "km": 0.9,
+      "elev": 208
+    },
+    {
+      "km": 1,
+      "elev": 214
+    },
+    {
+      "km": 1.2,
+      "elev": 212
+    },
+    {
+      "km": 1.3,
+      "elev": 226
+    },
+    {
+      "km": 1.4,
+      "elev": 212
+    },
+    {
+      "km": 1.6,
+      "elev": 207
+    },
+    {
+      "km": 1.8,
+      "elev": 208
+    },
+    {
+      "km": 2,
+      "elev": 194
+    },
+    {
+      "km": 2.2,
+      "elev": 190
+    },
+    {
+      "km": 2.4,
+      "elev": 187
+    },
+    {
+      "km": 2.6,
+      "elev": 186
+    }
+  ]
+}

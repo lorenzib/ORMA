@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-besozzola-chiesa-valico-di-sant-antonio-806",
+  "distanceKm": 9.8,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 428
+    },
+    {
+      "km": 0.7,
+      "elev": 497
+    },
+    {
+      "km": 1.5,
+      "elev": 547
+    },
+    {
+      "km": 2.2,
+      "elev": 618
+    },
+    {
+      "km": 3,
+      "elev": 769
+    },
+    {
+      "km": 3.5,
+      "elev": 828
+    },
+    {
+      "km": 3.7,
+      "elev": 821
+    },
+    {
+      "km": 4.5,
+      "elev": 692
+    },
+    {
+      "km": 5.1,
+      "elev": 676
+    },
+    {
+      "km": 5.8,
+      "elev": 756
+    },
+    {
+      "km": 6.6,
+      "elev": 778
+    },
+    {
+      "km": 7.3,
+      "elev": 651
+    },
+    {
+      "km": 8.1,
+      "elev": 575
+    },
+    {
+      "km": 8.8,
+      "elev": 508
+    },
+    {
+      "km": 9.5,
+      "elev": 453
+    },
+    {
+      "km": 9.8,
+      "elev": 428
+    }
+  ]
+}

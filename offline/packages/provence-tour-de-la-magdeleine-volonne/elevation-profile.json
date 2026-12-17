@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-de-la-magdeleine-volonne",
+  "distanceKm": 10.6,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 454
+    },
+    {
+      "km": 0.8,
+      "elev": 483
+    },
+    {
+      "km": 1.6,
+      "elev": 548
+    },
+    {
+      "km": 2.4,
+      "elev": 563
+    },
+    {
+      "km": 3.2,
+      "elev": 616
+    },
+    {
+      "km": 4,
+      "elev": 680
+    },
+    {
+      "km": 4.8,
+      "elev": 757
+    },
+    {
+      "km": 5.5,
+      "elev": 848
+    },
+    {
+      "km": 5.9,
+      "elev": 875
+    },
+    {
+      "km": 6.3,
+      "elev": 801
+    },
+    {
+      "km": 7.1,
+      "elev": 751
+    },
+    {
+      "km": 7.9,
+      "elev": 657
+    },
+    {
+      "km": 8.7,
+      "elev": 594
+    },
+    {
+      "km": 9.5,
+      "elev": 554
+    },
+    {
+      "km": 10.2,
+      "elev": 452
+    },
+    {
+      "km": 10.3,
+      "elev": 454
+    },
+    {
+      "km": 10.6,
+      "elev": 454
+    }
+  ]
+}

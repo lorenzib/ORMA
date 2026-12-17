@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-macchino-vellano",
+  "distanceKm": 5,
+  "ascentM": 84,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 752
+    },
+    {
+      "km": 0.4,
+      "elev": 733
+    },
+    {
+      "km": 0.8,
+      "elev": 691
+    },
+    {
+      "km": 1.2,
+      "elev": 656
+    },
+    {
+      "km": 1.5,
+      "elev": 618
+    },
+    {
+      "km": 1.9,
+      "elev": 574
+    },
+    {
+      "km": 2.3,
+      "elev": 512
+    },
+    {
+      "km": 2.7,
+      "elev": 466
+    },
+    {
+      "km": 3,
+      "elev": 480
+    },
+    {
+      "km": 3.4,
+      "elev": 486
+    },
+    {
+      "km": 3.8,
+      "elev": 525
+    },
+    {
+      "km": 4.2,
+      "elev": 527
+    },
+    {
+      "km": 4.5,
+      "elev": 519
+    },
+    {
+      "km": 5,
+      "elev": 521
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-faggiotto-sasso-di-castro",
+  "distanceKm": 5.3,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 934
+    },
+    {
+      "km": 0.5,
+      "elev": 998
+    },
+    {
+      "km": 0.8,
+      "elev": 1024
+    },
+    {
+      "km": 1.2,
+      "elev": 1061
+    },
+    {
+      "km": 1.6,
+      "elev": 1074
+    },
+    {
+      "km": 2,
+      "elev": 1089
+    },
+    {
+      "km": 2.4,
+      "elev": 1206
+    },
+    {
+      "km": 2.7,
+      "elev": 1252
+    },
+    {
+      "km": 2.8,
+      "elev": 1241
+    },
+    {
+      "km": 3.2,
+      "elev": 1156
+    },
+    {
+      "km": 3.6,
+      "elev": 1067
+    },
+    {
+      "km": 4,
+      "elev": 1078
+    },
+    {
+      "km": 4.4,
+      "elev": 1031
+    },
+    {
+      "km": 4.8,
+      "elev": 1001
+    },
+    {
+      "km": 5.2,
+      "elev": 951
+    },
+    {
+      "km": 5.3,
+      "elev": 934
+    }
+  ]
+}

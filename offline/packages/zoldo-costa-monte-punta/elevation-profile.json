@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "zoldo-costa-monte-punta",
+  "distanceKm": 8,
+  "ascentM": 634,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1426
+    },
+    {
+      "km": 0.1,
+      "elev": 1418
+    },
+    {
+      "km": 0.6,
+      "elev": 1519
+    },
+    {
+      "km": 1.2,
+      "elev": 1613
+    },
+    {
+      "km": 1.8,
+      "elev": 1727
+    },
+    {
+      "km": 2.5,
+      "elev": 1730
+    },
+    {
+      "km": 3.1,
+      "elev": 1854
+    },
+    {
+      "km": 3.6,
+      "elev": 1934
+    },
+    {
+      "km": 3.7,
+      "elev": 1934
+    },
+    {
+      "km": 4.3,
+      "elev": 1835
+    },
+    {
+      "km": 4.9,
+      "elev": 1762
+    },
+    {
+      "km": 5.4,
+      "elev": 1687
+    },
+    {
+      "km": 6,
+      "elev": 1621
+    },
+    {
+      "km": 6.6,
+      "elev": 1546
+    },
+    {
+      "km": 7.2,
+      "elev": 1475
+    },
+    {
+      "km": 7.9,
+      "elev": 1438
+    },
+    {
+      "km": 8,
+      "elev": 1426
+    }
+  ]
+}

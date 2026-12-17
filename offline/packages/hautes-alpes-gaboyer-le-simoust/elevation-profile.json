@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-gaboyer-le-simoust",
+  "distanceKm": 4.1,
+  "ascentM": 191,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 906
+    },
+    {
+      "km": 0.3,
+      "elev": 957
+    },
+    {
+      "km": 0.6,
+      "elev": 928
+    },
+    {
+      "km": 0.9,
+      "elev": 947
+    },
+    {
+      "km": 1.3,
+      "elev": 979
+    },
+    {
+      "km": 1.6,
+      "elev": 1033
+    },
+    {
+      "km": 1.7,
+      "elev": 1039
+    },
+    {
+      "km": 1.9,
+      "elev": 1032
+    },
+    {
+      "km": 2.1,
+      "elev": 1035
+    },
+    {
+      "km": 2.4,
+      "elev": 1037
+    },
+    {
+      "km": 2.7,
+      "elev": 992
+    },
+    {
+      "km": 3,
+      "elev": 957
+    },
+    {
+      "km": 3.3,
+      "elev": 924
+    },
+    {
+      "km": 3.7,
+      "elev": 946
+    },
+    {
+      "km": 4,
+      "elev": 929
+    },
+    {
+      "km": 4.1,
+      "elev": 906
+    }
+  ]
+}

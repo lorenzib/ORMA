@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-sasso-gambello-chiesa-della-madonna-del-cardello",
   "name": "Chiesa della Madonna del Cardello from Sasso Gambello",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:35:54.526Z",
+  "version": "2026.12.16-beta.2",
+  "generatedAt": "2026-12-16T05:59:34.850Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 756331,
@@ -217,7 +217,7 @@
       "label": "Chiesa della Madonna del Cardello from Sasso Gambello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 172178,
-      "sha256": "74cedbe82789aaec3c35bf035fa48f2a4142072aad3d1c1caeb07f08c6ad7fe1"
+      "sha256": "b9240a2e8e58181ef05ae6941b674e5ba3e1eb1404ba08226db01de96ae21e3e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Chiesa della Madonna del Cardello from Sasso Gambello safety information",
       "url": "safety.json",
       "bytes": 2058,
-      "sha256": "b26c0fde290d6133d7269975271baa54f3d0cf71d1a888ea10d59dfaf8ec4d6a"
+      "sha256": "f9818f01cbe5b3c93e1931f18b944d8d11081389c07815e5150cc93ba57d9968"
     }
   ]
 }
