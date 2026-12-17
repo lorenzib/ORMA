@@ -16342,6 +16342,61 @@
       "name": "Morat from Lignières",
       "slug": "morat-from-lignieres",
       "gloss": "the waymarked path from Lignières along across open slopes and pastures to Morat, and back the same way"
+    },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "name": "Casera de Usea from Viei",
+      "slug": "casera-de-usea-viei",
+      "gloss": "CAI path 196 from Viei in the Monte Grappa, up through the woods to Casera de Usea, and back the same way"
+    },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "name": "Pian de le Femene from Revine Lago",
+      "slug": "pian-de-le-femene-revine-lago",
+      "gloss": "CAI path 1032 from Revine Lago in the Valbelluna – Valmorel, up through the woods, past Castegne Maor, to Pian de le Femene, and back the same way"
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "name": "Pian Canaie from Malga di Col Indes",
+      "slug": "pian-canaie-malga-di-col-indes",
+      "gloss": "CAI path 922 from Malga di Col Indes in the Alpago – Cansiglio, up through the woods, past Casera Palantina and Col de Cuc, to Pian Canaie, and back the same way"
+    },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "name": "Bivacco Toffolon from Casera Pian Formosa",
+      "slug": "bivacco-toffolon-casera-pian-formosa",
+      "gloss": "CAI path 979 from Casera Pian Formosa in the Alpago – Cansiglio, up over open pastures and slopes to Bivacco Toffolon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "name": "Ponte Su Ru Felizon from Val Granda",
+      "slug": "ponte-su-ru-felizon-val-granda",
+      "gloss": "CAI path 201 from Val Granda in the Ampezzo, up through the woods to Ponte Su Ru Felizon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "name": "Sotto Passo Posporcora from Cadin di Sopra",
+      "slug": "sotto-passo-posporcora-cadin-di-sopra",
+      "gloss": "CAI path 409 from Cadin di Sopra in the Ampezzo, along through the woods to Sotto Passo Posporcora, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "name": "Lago Ghedina from Brite de Val",
+      "slug": "lago-ghedina-brite-de-val",
+      "gloss": "CAI path 416 from Brite de Val in the Ampezzo, up through the woods to Lago Ghedina, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "name": "Rifugio Col Drusciè from Ronco",
+      "slug": "rifugio-col-druscie-ronco",
+      "gloss": "CAI path 413 from Ronco in the Ampezzo, up through the woods to Rifugio Col Drusciè, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "name": "Baita Piè Tofana from Ciadin de Sora",
+      "slug": "baita-pie-tofana-ciadin-de-sora",
+      "gloss": "CAI path 410 from Ciadin de Sora in the Ampezzo, up through woods and clearings, past Pian de Ra Zestes, to Baita Piè Tofana, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "name": "Piè Tofana loop",
+      "slug": "pie-tofana-loop",
+      "gloss": "CAI path 405, a loop from Ristorante Piè Tofana through woods and open meadows, past Rifugio Duca D'Aosta, and back to the start"
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "name": "Casera Silvella from Casamazzagno",
+      "slug": "casera-silvella-casamazzagno",
+      "gloss": "CAI path 147 from Casamazzagno in the Comelico, down through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casera Silvella, and back the same way"
     }
   }
 }

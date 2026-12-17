@@ -9,7 +9,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Ristorante Piè Tofana": "Il parcheggio di Ristorante Piè Tofana",
-  "Route map of Ristorante Piè Tofana loop from Ristorante Piè Tofana: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Ristorante Piè Tofana da Ristorante Piè Tofana: il tracciato e la salita, disegnati da ORMA",
+  "Route map of Piè Tofana loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Ristorante Piè Tofana da Ristorante Piè Tofana: il tracciato e la salita, disegnati da ORMA",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Ristorante Piè Tofana (about 1,678 m), where CAI path 405 begins.": "Parti dal parcheggio di Ristorante Piè Tofana (circa 1.678 m), dove inizia il sentiero CAI 405.",
   "Follow the red and white signs for CAI path 405 towards Ristorante Piè Tofana. On the way the path passes Rifugio Duca D'Aosta after about 4.5 km. The path comes back round to Ristorante Piè Tofana after 6.9 km.": "Segui i segnavia bianco-rossi del sentiero CAI 405 in direzione Ristorante Piè Tofana. Lungo il percorso il sentiero passa per il Rifugio Duca D'Aosta dopo circa 4,5 km. Il sentiero torna a Ristorante Piè Tofana dopo 6,9 km.",
