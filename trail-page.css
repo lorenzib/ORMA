@@ -1869,3 +1869,22 @@ html.td-guest [data-recommendation-save]{display:none!important;}
   .td2 #td2SafetyCard .safety-row-copy b{font-size:14px;}
   .td2 #td2SafetyCard .safety-row-copy small{font-size:13px;}
 }
+
+/* Phone: a "For your dog" row reads name + km on one line, sentence below.
+   Before, the name, the sentence and the km mark ran together in one block. */
+@media(max-width:700px){
+  .td2 #td2SafetyCard .safety-row{display:grid;grid-template-columns:auto minmax(0,1fr) auto;column-gap:11px;align-items:start;}
+  .td2 #td2SafetyCard .safety-row > .pill{grid-column:1;grid-row:1 / span 3;}
+  .td2 #td2SafetyCard .safety-row-copy{display:contents;}
+  .td2 #td2SafetyCard .safety-row-copy > b{grid-column:2;grid-row:1;display:block;align-self:center;font-size:14.5px;line-height:1.3;}
+  .td2 #td2SafetyCard .safety-row > .tp-km{grid-column:3;grid-row:1;margin:0;align-self:center;}
+  .td2 #td2SafetyCard .safety-row-copy > small{grid-column:2 / -1;grid-row:2;margin-top:3px;}
+  .td2 #td2SafetyCard .safety-row-copy > .safety-row-guide{grid-column:2 / -1;grid-row:3;justify-self:start;}
+  /* Reviews: the two buttons share one row under the heading, and a photo
+     credit is one line (the full credit is on the opened photo). */
+  .td2 .td2-rev-head{display:block;}
+  .td2 .td2-rev-actions{display:flex;flex-wrap:nowrap;justify-content:flex-start;gap:8px;margin-top:10px;}
+  .td2 .td2-rev-actions > button{flex:1 1 0;min-width:0;justify-content:center;white-space:nowrap;margin:0;}
+  .td2 .community-photo{min-width:0;}
+  .td2 .community-photo__credit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;overflow-wrap:normal;}
+}

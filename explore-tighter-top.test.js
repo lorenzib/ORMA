@@ -43,7 +43,7 @@ describe('Explore: a tighter top', () => {
   test('the changed files carry a new version', () => {
     for(const page of ['index.html', 'it/index.html']){
       expect(read(page)).toContain('homepage-editorial.css?v=20261216-2');
-      expect(read(page)).toContain('script.js?v=20261216-2');
+      expect(read(page)).toContain('script.js?v=20261217-1');
     }
   });
 });

@@ -357,6 +357,10 @@
       const syncFold = () => {
         const on = !!(phone && phone.matches);
         footer.classList.toggle('hp-footer--fold', on);
+        // Short utility pages end in a strip, not a full-height footer: on
+        // Saved or Journal the footer was taller than the page above it.
+        const file = (location.pathname.split('/').pop() || 'index.html').toLowerCase();
+        footer.classList.toggle('hp-footer--short', on && /^(saved|journal|downloads|notifications|account)\.html$/.test(file));
         folds.forEach(({ group, heading, links }) => {
           if(on){
             heading.setAttribute('role', 'button');
