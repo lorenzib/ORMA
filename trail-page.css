@@ -1888,3 +1888,9 @@ html.td-guest [data-recommendation-save]{display:none!important;}
   .td2 .community-photo{min-width:0;}
   .td2 .community-photo__credit{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%;overflow-wrap:normal;}
 }
+
+/* The area-warning line under the title sits on the light page on a phone,
+   not on the photo, so its words are dark (owner, 17 Dec 2026: unreadable). */
+@media(max-width:700px){
+  .td2-warnings-pointer:not([hidden]){border-color:rgba(186,117,23,.5);background:rgba(255,179,92,.22);color:#6B3F12;}
+}
