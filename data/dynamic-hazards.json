@@ -1,6 +1,6 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-18T17:14:55.197Z",
+  "generatedAt": "2026-12-18T20:15:25.476Z",
   "hazards": [
     {
       "id": "avalanche-aineva:avalanche-3:it-25-bs-01",
@@ -24,7 +24,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-bissina-passo-campo"
@@ -56,7 +56,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa",
@@ -93,7 +93,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "mavignola-valchestria"
@@ -125,7 +125,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T08:18:31.948Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "gailtal-auernig-hoehenweg"
@@ -157,7 +157,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-sotto-frua-alpe-freghera-di-sopra"
@@ -189,7 +189,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valsesia-campello-monti-colle-dell-usciolo",
@@ -223,7 +223,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-alpe-paione-passo-di-variola"
@@ -255,7 +255,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -289,7 +289,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T08:18:31.948Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fvg-mirabila-sentiero-botanico-bila-pec"
@@ -321,7 +321,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -357,7 +357,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "surselva-brigels-survitg",
@@ -403,7 +403,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
@@ -435,7 +435,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -467,7 +467,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -499,7 +499,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-19697977",
@@ -535,7 +535,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -567,7 +567,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -601,14 +601,15 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ascona-locarno-arcegno-energy-places"
       ],
       "trailNames": [
         "Energy places of Arcegno"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-euregio:avalanche-3:it-32-tn-20",
@@ -632,7 +633,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bresimo-sat-bordolona-passo-alplaner",
@@ -672,7 +673,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -704,7 +705,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
@@ -748,7 +749,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bellwald-egga-fieschertal-st-anna",
@@ -757,7 +758,8 @@
       "trailNames": [
         "From Bellwald down to the Fieschertal and back up by St. Anna",
         "The Kneipp path above Blitzingen by Wiler and Ammere"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-aineva:avalanche-3:it-25-so-02",
@@ -781,7 +783,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valtellina-passo-di-campagneda"
@@ -813,7 +815,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valchiavenna-ai-laghi-del-baldiscio"
@@ -845,7 +847,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valtellina-lach-da-la-forcola",
@@ -902,7 +904,7 @@
       "effectiveAt": "2026-12-17T23:00:00Z",
       "expiresAt": "2026-12-18T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "camonica-rifugio-bozzi",
@@ -942,7 +944,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "belalp-salwald-brischeru",
@@ -961,7 +963,8 @@
         "From Mund over the Chastler to Finnen",
         "Through Veronika’s old-growth forest to the Burgen viewpoint at Blatten",
         "From Bellwald down to the Fieschertal and back up by St. Anna"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-6122",
@@ -985,14 +988,15 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lario-dal-passo-del-giovo-al-rifugio-sommafiume"
       ],
       "trailNames": [
         "Passo del Giovo to the Rifugio Sommafiume"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-euregio:avalanche-3:it-32-bz-01-02",
@@ -1016,7 +1020,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -1048,7 +1052,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valdisole-bivacco-malga-baselga",
@@ -1112,7 +1116,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-val-d-algone-malga-movlina"
@@ -1144,7 +1148,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -1176,7 +1180,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -1210,7 +1214,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "meran-giro-delle-malghe-monte-tramontana",
@@ -1244,7 +1248,7 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-lago-bianco"
@@ -1276,14 +1280,15 @@
       "effectiveAt": "2026-12-18T16:00:00Z",
       "expiresAt": "2026-12-19T16:00:00Z",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ascona-locarno-foroglio-calnegia-foroglio"
       ],
       "trailNames": [
         "Val Calnègia from Foroglio and back"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "avalanche-salzburg:avalanche-3:at-05-11",
@@ -1307,7 +1312,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "krimml-finkau-leitenkammerklamm-plattenkogel"
@@ -1339,7 +1344,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -1371,7 +1376,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -1396,7 +1401,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -1595,7 +1600,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -1706,7 +1711,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1817,7 +1822,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -2148,7 +2153,7 @@
       "effectiveAt": "2026-12-18T15:00:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-18T05:14:49.731Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -2327,7 +2332,7 @@
       "effectiveAt": "2026-12-18T15:00:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-18T05:14:49.731Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -2640,7 +2645,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -2765,7 +2770,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -2892,7 +2897,7 @@
       "effectiveAt": "2026-12-18T15:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -3091,7 +3096,7 @@
       "effectiveAt": "2026-12-18T15:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -3202,7 +3207,7 @@
       "effectiveAt": "2026-12-18T10:00:00+00:00",
       "expiresAt": "2026-12-19T11:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fvg-laghi-di-fusine",
@@ -3291,7 +3296,7 @@
       "effectiveAt": "2026-12-18T23:00:00+00:00",
       "expiresAt": "2026-12-19T23:00:00+00:00",
       "firstPublishedAt": "2026-12-18T17:14:55.197Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -3604,7 +3609,8 @@
         "Refuge des Fontainiers from Folampelle",
         "Boucle de Plat Aiguille",
         "Boucle de la Cabane de l'Aiguille"
-      ]
+      ],
+      "sourceStatus": "available"
     },
     {
       "id": "meteoalarm-italy:snow-ice:lombardia",
@@ -3621,7 +3627,7 @@
       "effectiveAt": "2026-12-18T09:00:00+00:00",
       "expiresAt": "2026-12-19T23:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lario-brunate-e-le-sue-chiese",
@@ -4582,7 +4588,7 @@
       "effectiveAt": "2026-12-18T09:00:00+00:00",
       "expiresAt": "2026-12-19T23:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valsesia-gta-tappa-21-campello-monti-rimella",
@@ -5843,7 +5849,7 @@
       "effectiveAt": "2026-12-18T09:00:00+00:00",
       "expiresAt": "2026-12-19T23:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpe-siusi",
@@ -7178,7 +7184,7 @@
       "effectiveAt": "2026-12-18T09:00:00+00:00",
       "expiresAt": "2026-12-19T23:59:00+00:00",
       "firstPublishedAt": "2026-12-17T11:14:20.486Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-ru-courtaud",
@@ -7435,7 +7441,7 @@
       "effectiveAt": "2026-12-18T10:00:00+00:00",
       "expiresAt": "2026-12-19T23:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "tre-cime",
@@ -7732,7 +7738,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-valmouriane-saint-remy",
@@ -7793,7 +7799,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-18T17:14:55.197Z",
+      "lastSeenAt": "2026-12-18T20:15:25.476Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
