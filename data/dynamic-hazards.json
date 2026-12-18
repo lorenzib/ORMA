@@ -1,7 +1,200 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-17T23:14:03.473Z",
+  "generatedAt": "2026-12-18T02:19:01.385Z",
   "hazards": [
+    {
+      "id": "avalanche-aineva:avalanche-3:it-25-bs-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Adamello",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-25-BS-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Adamello",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "22ec283d-51cc-4b7f-8767-d33643fba9b8",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "campiglio-bissina-passo-campo"
+      ],
+      "trailNames": [
+        "From the Malga Bissina dam to Passo Campo by the Lago di Campo"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Adamello - Presanella",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Adamello - Presanella",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa",
+        "campiglio-valina-d-amola-rifugio-segantini-cornisello",
+        "campiglio-trekking-al-rifugio-segantini"
+      ],
+      "trailNames": [
+        "San Giuliano, Garzonè and Vacarsa lakes",
+        "Valina d’Amola – Segantini – Cornisello",
+        "Rifugio Segantini loop"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-01-it-32-tn-04",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Adamello - Presanella / Northern Brenta - Peller",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-01",
+        "IT-32-TN-04"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Adamello - Presanella / Northern Brenta - Peller",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "mavignola-valchestria"
+      ],
+      "trailNames": [
+        "Malga Valchestria from Sant’Antonio di Mavignola"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-21-vb-02",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Alpi Lepontine Nord",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-21-VB-02"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Alpi Lepontine Nord",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Gradual increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "473802aa-aedd-455a-b5e0-c4f69276501d",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "piedmont-sotto-frua-alpe-freghera-di-sopra"
+      ],
+      "trailNames": [
+        "Alpe Freghera di Sopra from Sotto Frua"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-21-vc-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Alpi Pennine",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-21-VC-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Alpi Pennine",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Gradual increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "473802aa-aedd-455a-b5e0-c4f69276501d",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "valsesia-campello-monti-colle-dell-usciolo",
+        "valsesia-campello-monti-lago-del-capezzone"
+      ],
+      "trailNames": [
+        "Campello Monti to the Colle dell’Usciolo",
+        "Campello Monti to the Lago del Capezzone"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-21-vb-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Alpi Pennine di confine",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-21-VB-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Alpi Pennine di confine",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Gradual increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "473802aa-aedd-455a-b5e0-c4f69276501d",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "piedmont-alpe-paione-passo-di-variola"
+      ],
+      "trailNames": [
+        "Passo di Variola from Alpe Paione"
+      ]
+    },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-3222",
       "kind": "avalanche",
@@ -24,7 +217,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heidiland-sargans-mels-wine-route"
@@ -56,7 +249,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -90,7 +283,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -126,7 +319,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "surselva-brigels-survitg",
@@ -172,7 +365,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heidiland-sargans-mels-wine-route",
@@ -198,15 +391,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Glockner Group South",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The backcountry and freeriding conditions remain precarious. Weak layers in the old snowpack necessitate caution and restraint.",
+      "summary": "Increase in danger of dry avalanches as a consequence of new snow and strong wind. Weakly bonded old snow represents the main danger.",
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "cea94d25-0a3e-4965-95cb-a38510186751",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
@@ -234,11 +427,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "a98cb9b4-0f0e-4aa9-bc9f-d7ea3b6cf22f",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-sattele-runde-ochsengarten"
@@ -262,15 +455,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Gurgler Group",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The backcountry and freeriding conditions remain precarious. Weak layers in the old snowpack necessitate caution and restraint.",
+      "summary": "Increase in danger of dry avalanches as a consequence of new snow and strong wind. Weakly bonded old snow represents the main danger.",
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "cea94d25-0a3e-4965-95cb-a38510186751",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -302,7 +495,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "haslital-innertkirchen-urbachtal-loibalp"
@@ -311,6 +504,41 @@
         "From Innertkirchen up to Unterstock and the Loibalp above the Urbachtal"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-bz-08-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Hirzer Range",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-BZ-08-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Hirzer Range",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow represent the main danger. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "d76dc132-dfa5-4ef8-b253-f47fee449765",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "osm-19697977",
+        "meran-passeggiata-alpestre-ai-piedi-del-monte-hirzer",
+        "meran-escursione-alle-malghe-maiser-alm-moschwaldalm"
+      ],
+      "trailNames": [
+        "Panoramaweg, Burgraviato – Merano",
+        "Hirzer alms loop from Klammeben",
+        "Maiser and Moschwald alms loop from Falzeben"
+      ]
     },
     {
       "id": "avalanche-euregio:avalanche-3:at-07-14-02",
@@ -330,11 +558,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "a98cb9b4-0f0e-4aa9-bc9f-d7ea3b6cf22f",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -358,15 +586,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Lasörling Group",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The backcountry and freeriding conditions remain precarious. Weak layers in the old snowpack necessitate caution and restraint.",
+      "summary": "Increase in danger of dry avalanches as a consequence of new snow and strong wind. Weakly bonded old snow represents the main danger.",
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "cea94d25-0a3e-4965-95cb-a38510186751",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel",
@@ -400,7 +628,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-alpentour-saas-balen"
@@ -409,6 +637,45 @@
         "The alp round above Saas-Balen"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-20",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Maddalene",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-20"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Maddalene",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "bresimo-sat-bordolona-passo-alplaner",
+        "bresimo-sat-preghena-sella-di-zoccolo",
+        "bresimo-sat-o112-passo-di-val-clapa",
+        "bresimo-sat-o115b-val-malgazza",
+        "rumo-sat-o142-malga-cemiglio-di-fuori-ruderi"
+      ],
+      "trailNames": [
+        "Passo Alplaner from Malga Bordolona (Val di Bresimo)",
+        "Sella di Zoccolo from Malga Preghena (Val di Bresimo)",
+        "Passo di Val Clapa from Malga Bordolona di Sotto",
+        "Val Malgazza from Malga Preghena di Sotto",
+        "Malga Cemiglio di Fuori - Ruderi from Pont dal Vat"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-4225",
@@ -432,7 +699,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -441,6 +708,206 @@
         "Round the Mattmark lake"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-04",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Northern Brenta - Peller",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-04"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Northern Brenta - Peller",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
+        "campiglio-monte-spinale-rifugio-graffer",
+        "campiglio-madonna-di-campiglio-monte-spinale",
+        "campiglio-sat-vallesinella-tuckett",
+        "campiglio-sat-vallesinella-groste",
+        "ville-d-anaunia-sat-o311-malga-tassulla",
+        "campiglio-lago-delle-malghette-zeledria"
+      ],
+      "trailNames": [
+        "Lago Ritorto",
+        "Monte Spinale – Rifugio Graffer",
+        "Madonna di Campiglio – Monte Spinale",
+        "Rifugio Tuckett from Vallesinella",
+        "Rifugio Graffer (Grostè) from Vallesinella",
+        "Malga Tassulla from Malga Tuena",
+        "Lago delle Malghette from the Malga Zeledria car park"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-25-so-02",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Retiche Centrali",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-25-SO-02"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Retiche Centrali",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "22ec283d-51cc-4b7f-8767-d33643fba9b8",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "valtellina-passo-di-campagneda"
+      ],
+      "trailNames": [
+        "Campo Moro to the Passo di Campagneda"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-25-so-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Retiche Occidentali",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-25-SO-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Retiche Occidentali",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "22ec283d-51cc-4b7f-8767-d33643fba9b8",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "valchiavenna-ai-laghi-del-baldiscio"
+      ],
+      "trailNames": [
+        "Isola to the Baldiscio lakes"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-25-so-03",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Retiche Orientali",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-25-SO-03"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Retiche Orientali",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "22ec283d-51cc-4b7f-8767-d33643fba9b8",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "valtellina-lach-da-la-forcola",
+        "valtellina-rifugio-cassana-val-federia",
+        "valtellina-alpe-federia",
+        "lombardy-campaccio-passo-foscagno",
+        "lombardy-prescedont-bivacco-p-ferrario",
+        "lombardy-compart-baitel-moton-da-l-al",
+        "lombardy-eira-monte-della-neve",
+        "lombardy-eira-ponte-del-brum",
+        "valtellina-bocheta-de-valecia",
+        "lombardy-baite-dei-forni-rifugio-pizzini-frattola",
+        "lombardy-lago-delle-scale-pizzo-della-croce-di-monte-scale",
+        "lombardy-terza-cantoniera-bocchetta-di-forcola",
+        "lombardy-malga-dell-alpe-ponte-dell-alpe"
+      ],
+      "trailNames": [
+        "Forcola lakes from the Forcola di Livigno",
+        "Rifugio Cassana from Val Federia",
+        "Alpe Federia along the Federia stream",
+        "Passo Foscagno from Campaccio",
+        "Bivacco P. Ferrario from Prescedont",
+        "Baitel Moton da l'Al from Compart",
+        "Monte della Neve from Eira",
+        "Ponte del Brum from Eira",
+        "Up the Vallaccia to the Bocheta de Valecia",
+        "Rifugio Pizzini-Frattola from Baite dei Forni",
+        "Pizzo della Croce di Monte Scale from Lago delle Scale",
+        "Bocchetta di Forcola from Terza Cantoniera",
+        "Ponte dell'Alpe from Malga dell'Alpe"
+      ]
+    },
+    {
+      "id": "avalanche-aineva:avalanche-3:it-25-so-03-it-25-bs-01",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Retiche Orientali / Adamello",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-25-SO-03",
+        "IT-25-BS-01"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Retiche Orientali / Adamello",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "New snow and wind slabs represent the main danger. Weak layers in the old snowpack are treacherous.",
+      "sourceKey": "avalanche-aineva",
+      "sourceLabel": "AINEVA",
+      "sourceUrl": "https://bollettini.aineva.it/",
+      "identifier": "22ec283d-51cc-4b7f-8767-d33643fba9b8",
+      "effectiveAt": "2026-12-17T23:00:00Z",
+      "expiresAt": "2026-12-18T23:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "camonica-rifugio-bozzi",
+        "lombardy-la-plagna-cima-di-grom",
+        "lombardy-campo-passo-di-varadega",
+        "lombardy-cane-corni-della-torre",
+        "lombardy-cortebona-bocchetta-di-val-massa"
+      ],
+      "trailNames": [
+        "Rifugio Bozzi from Case di Viso",
+        "Cima di Grom from La Plagna",
+        "Passo di Varadega from Campo",
+        "Corni della Torre from Canè",
+        "Bocchetta di Val Massa from Cortebona"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-4223",
@@ -464,7 +931,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-familienweg-hannig",
@@ -498,7 +965,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heidiland-wangs-pfarrer-kuenzle",
@@ -532,11 +999,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "13948c17-b76d-4245-a88e-84b75781a523",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "93bcf8e4-73f0-4049-b637-882fb1657317",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -545,6 +1012,100 @@
         "Rifugio Sesvenna to Mals"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-19",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Sole, Pejo and Rabbi",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-19"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Sole, Pejo and Rabbi",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "valdisole-bivacco-malga-baselga",
+        "valdisole-rifugio-stavel-denza",
+        "valdisole-passo-tonale-forte-mero-forte-zaccarana",
+        "valdisole-passo-tonale-forte-mero",
+        "valdisole-ortise-malga-stabli",
+        "valdisole-malga-strino",
+        "valdisole-masi-verniana-bait-de-mezol-malga-saviana",
+        "valdisole-peio-paese-lago-covel",
+        "valdisole-percorso-della-fauna-in-val-di-peio",
+        "peio-fontanino-malga-palu",
+        "ossana-sat-o204-lago-di-barco",
+        "vermiglio-sat-o111a-passo-del-tonale",
+        "valdisole-malga-mondent-alta",
+        "valdisole-ortise-malga-pozze",
+        "rabbi-sat-o172-campo-secco",
+        "rabbi-sat-o133a-malga-palu",
+        "valdisole-malga-tremenesca"
+      ],
+      "trailNames": [
+        "Bivacco Malga Baselga",
+        "Rifugio Stavel – Francesco Denza",
+        "Passo Tonale – Forte Mero and Forte Zaccarana",
+        "Passo Tonale – Forte Mero",
+        "Ortisè – Malga Stabli",
+        "Malga Strino",
+        "Forte Strino to Malga Verniana and Malga Saviana",
+        "Peio Paese to Lago Covel",
+        "Wildlife trail in the Val di Peio",
+        "Malga Palù from the Fontanino di Celentino",
+        "Lago di Barco from Sant'Antonio",
+        "Passo del Tonale from Ospizio San Bartolomeo",
+        "Malga Mondent Alta from the Masi di Zora",
+        "Malga Pozze above Ortisè",
+        "Campo Secco from Parcheggio Fontanon",
+        "Malga Palù from Parcheggio Cavalar",
+        "Malga Tremenesca from the Fontanon"
+      ]
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-tn-05",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Southern Brenta",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-TN-05"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Southern Brenta",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow require caution. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "7825b127-5246-403b-9cbe-2000518462a8",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "campiglio-val-d-algone-malga-movlina"
+      ],
+      "trailNames": [
+        "Val d’Algone: from Malga Nambi to Malga Movlina"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-3112",
@@ -568,7 +1129,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "glarnerland-braunwald-nussbuel"
@@ -600,7 +1161,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -624,15 +1185,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Stubai Alps Central",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The backcountry and freeriding conditions remain precarious. Weak layers in the old snowpack necessitate caution and restraint.",
+      "summary": "Increase in danger of dry avalanches as a consequence of new snow and strong wind. Weakly bonded old snow represents the main danger.",
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "498a7154-f52f-40e5-973a-e7679da180dc",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "cea94d25-0a3e-4965-95cb-a38510186751",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -643,6 +1204,39 @@
         "From Sölden up the old alpine path to the Kleblealm"
       ],
       "sourceStatus": "available"
+    },
+    {
+      "id": "avalanche-euregio:avalanche-3:it-32-bz-15",
+      "kind": "avalanche",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Avalanche danger",
+      "area": "Ulten Valley",
+      "dangerLevel": 3,
+      "dangerWord": "considerable",
+      "regionIds": [
+        "IT-32-BZ-15"
+      ],
+      "title": "Avalanche danger 3 of 5, considerable, for Ulten Valley",
+      "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
+      "summary": "Wind slabs and weakly bonded old snow represent the main danger. Increase in danger of dry avalanches as a consequence of new snow and strong wind.",
+      "sourceKey": "avalanche-euregio",
+      "sourceLabel": "Avalanche.report — Euregio",
+      "sourceUrl": "https://avalanche.report/",
+      "identifier": "d76dc132-dfa5-4ef8-b253-f47fee449765",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
+      "firstPublishedAt": "2026-12-18T02:19:01.385Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "meran-giro-delle-malghe-monte-tramontana",
+        "bresimo-sat-o112-passo-di-val-clapa"
+      ],
+      "trailNames": [
+        "Nörderberg alms loop, Naturns",
+        "Passo di Val Clapa from Malga Bordolona di Sotto"
+      ]
     },
     {
       "id": "avalanche-switzerland:avalanche-3:ch-7221",
@@ -666,7 +1260,7 @@
       "effectiveAt": "2026-12-17T16:00:00Z",
       "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-lago-bianco"
@@ -690,15 +1284,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Venediger Group North",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The problem of old snow and spontaneous snowslides",
+      "summary": "A southerly foehn wind is depositing fresh drift snow on a thin layer of old snow",
       "sourceKey": "avalanche-salzburg",
       "sourceLabel": "Lawinenwarndienst Salzburg",
       "sourceUrl": "https://lawine.salzburg.at/",
-      "identifier": "d152d5e4-560a-4e85-af7b-bfeb2fa1dde6",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "92c91ef8-1761-4401-ab5c-c09e7712fce4",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "krimml-finkau-leitenkammerklamm-plattenkogel"
@@ -722,15 +1316,15 @@
       ],
       "title": "Avalanche danger 3 of 5, considerable, for Weisseck, Muhr Valley",
       "message": "The avalanche bulletin gives considerable danger (3 of 5) at this walk's height. Keep to the cleared path, stay away from the foot of steep snowy slopes, and turn back where snow covers the way.",
-      "summary": "The problem of old snow and spontaneous snowslides",
+      "summary": "A southerly foehn wind is depositing fresh drift snow on a thin layer of old snow",
       "sourceKey": "avalanche-salzburg",
       "sourceLabel": "Lawinenwarndienst Salzburg",
       "sourceUrl": "https://lawine.salzburg.at/",
-      "identifier": "82605ace-a66a-4a56-bead-7516ca002260",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "92c91ef8-1761-4401-ab5c-c09e7712fce4",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -758,11 +1352,11 @@
       "sourceKey": "avalanche-euregio",
       "sourceLabel": "Avalanche.report — Euregio",
       "sourceUrl": "https://avalanche.report/",
-      "identifier": "13948c17-b76d-4245-a88e-84b75781a523",
-      "effectiveAt": "2026-12-16T16:00:00Z",
-      "expiresAt": "2026-12-17T16:00:00Z",
+      "identifier": "93bcf8e4-73f0-4049-b637-882fb1657317",
+      "effectiveAt": "2026-12-17T16:00:00Z",
+      "expiresAt": "2026-12-18T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -787,7 +1381,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -986,7 +1580,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -1097,7 +1691,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -1208,7 +1802,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -1539,7 +2133,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -1664,7 +2258,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -1775,7 +2369,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
@@ -1902,7 +2496,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-de-haute-provence-sentier-de-la-rochaille",
@@ -2101,7 +2695,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -2212,7 +2806,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-19T05:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fvg-laghi-di-fusine",
@@ -2301,7 +2895,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-19T05:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lario-brunate-e-le-sue-chiese",
@@ -3262,7 +3856,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-19T22:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valsesia-gta-tappa-21-campello-monti-rimella",
@@ -4523,7 +5117,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-19T05:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpe-siusi",
@@ -5858,7 +6452,7 @@
       "effectiveAt": "2026-12-18T08:00:00+00:00",
       "expiresAt": "2026-12-19T22:59:00+00:00",
       "firstPublishedAt": "2026-12-17T11:14:20.486Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-ru-courtaud",
@@ -6115,7 +6709,7 @@
       "effectiveAt": "2026-12-18T00:00:00+00:00",
       "expiresAt": "2026-12-19T05:59:00+00:00",
       "firstPublishedAt": "2026-12-16T23:13:48.231Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "tre-cime",
@@ -6412,7 +7006,7 @@
       "effectiveAt": "2026-12-17T10:24:43+00:00",
       "expiresAt": "2026-12-18T11:00:00+00:00",
       "firstPublishedAt": "2026-12-17T11:14:20.486Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-schloss-weissenstein",
@@ -6477,7 +7071,7 @@
       "effectiveAt": "2026-12-17T10:24:42+00:00",
       "expiresAt": "2026-12-18T11:00:00+00:00",
       "firstPublishedAt": "2026-12-17T11:14:20.486Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "weissensee-nordic-6-rothns-bichl",
@@ -6530,7 +7124,7 @@
       "effectiveAt": "2026-12-17T10:24:42+00:00",
       "expiresAt": "2026-12-18T11:00:00+00:00",
       "firstPublishedAt": "2026-12-17T11:14:20.486Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "faak-burgarena-finkenstein"
@@ -6555,7 +7149,7 @@
       "effectiveAt": "2026-12-17T23:00:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpes-maritimes-col-d-anelle",
@@ -6666,7 +7260,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-17T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-valmouriane-saint-remy",
@@ -6727,7 +7321,7 @@
       "effectiveAt": "2026-12-17T15:30:00+00:00",
       "expiresAt": "2026-12-18T23:00:00+00:00",
       "firstPublishedAt": "2026-12-16T05:15:37.893Z",
-      "lastSeenAt": "2026-12-17T23:14:03.473Z",
+      "lastSeenAt": "2026-12-18T02:19:01.385Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "provence-barre-de-cuers",
