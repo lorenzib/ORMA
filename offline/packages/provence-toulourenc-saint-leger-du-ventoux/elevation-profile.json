@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-toulourenc-saint-leger-du-ventoux",
+  "distanceKm": 8.4,
+  "ascentM": 426,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 401
+    },
+    {
+      "km": 0.6,
+      "elev": 432
+    },
+    {
+      "km": 1.3,
+      "elev": 478
+    },
+    {
+      "km": 1.9,
+      "elev": 573
+    },
+    {
+      "km": 2.6,
+      "elev": 710
+    },
+    {
+      "km": 3.2,
+      "elev": 688
+    },
+    {
+      "km": 3.8,
+      "elev": 692
+    },
+    {
+      "km": 4.4,
+      "elev": 659
+    },
+    {
+      "km": 5,
+      "elev": 687
+    },
+    {
+      "km": 5.7,
+      "elev": 680
+    },
+    {
+      "km": 6.3,
+      "elev": 644
+    },
+    {
+      "km": 7,
+      "elev": 508
+    },
+    {
+      "km": 7.6,
+      "elev": 453
+    },
+    {
+      "km": 8.3,
+      "elev": 409
+    },
+    {
+      "km": 8.4,
+      "elev": 401
+    }
+  ]
+}

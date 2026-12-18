@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casa-bianca-monte-pietranera-806a",
+  "distanceKm": 7.4,
+  "ascentM": 481,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 633
+    },
+    {
+      "km": 0.1,
+      "elev": 636
+    },
+    {
+      "km": 0.6,
+      "elev": 566
+    },
+    {
+      "km": 1.1,
+      "elev": 451
+    },
+    {
+      "km": 1.7,
+      "elev": 426
+    },
+    {
+      "km": 1.9,
+      "elev": 402
+    },
+    {
+      "km": 2.3,
+      "elev": 439
+    },
+    {
+      "km": 2.8,
+      "elev": 525
+    },
+    {
+      "km": 3.4,
+      "elev": 581
+    },
+    {
+      "km": 3.8,
+      "elev": 621
+    },
+    {
+      "km": 4.4,
+      "elev": 534
+    },
+    {
+      "km": 5,
+      "elev": 459
+    },
+    {
+      "km": 5.5,
+      "elev": 411
+    },
+    {
+      "km": 6.1,
+      "elev": 429
+    },
+    {
+      "km": 6.6,
+      "elev": 533
+    },
+    {
+      "km": 7.2,
+      "elev": 632
+    },
+    {
+      "km": 7.4,
+      "elev": 633
+    }
+  ]
+}

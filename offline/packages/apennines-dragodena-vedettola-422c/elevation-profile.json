@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-dragodena-vedettola-422c",
+  "distanceKm": 4.6,
+  "ascentM": 203,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 710
+    },
+    {
+      "km": 0.4,
+      "elev": 686
+    },
+    {
+      "km": 0.7,
+      "elev": 654
+    },
+    {
+      "km": 0.8,
+      "elev": 648
+    },
+    {
+      "km": 1.1,
+      "elev": 662
+    },
+    {
+      "km": 1.4,
+      "elev": 713
+    },
+    {
+      "km": 1.8,
+      "elev": 768
+    },
+    {
+      "km": 2.1,
+      "elev": 784
+    },
+    {
+      "km": 2.3,
+      "elev": 793
+    },
+    {
+      "km": 2.4,
+      "elev": 785
+    },
+    {
+      "km": 2.8,
+      "elev": 769
+    },
+    {
+      "km": 3.1,
+      "elev": 719
+    },
+    {
+      "km": 3.5,
+      "elev": 668
+    },
+    {
+      "km": 3.8,
+      "elev": 652
+    },
+    {
+      "km": 4.2,
+      "elev": 676
+    },
+    {
+      "km": 4.5,
+      "elev": 708
+    },
+    {
+      "km": 4.6,
+      "elev": 710
+    }
+  ]
+}

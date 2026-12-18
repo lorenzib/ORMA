@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-15655904",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.1,
+    "ascentM": 410,
+    "highestPointM": 1387,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 46.750122,
+    "lng": 7.686515,
+    "label": "Heiligenschwendi, by the rehabilitation clinic and the Alpenblick bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "Short stretches on quiet village and farm roads near Heiligenschwendi and Ringoldswil: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Blueme tower loop from Heiligenschwendi": "Anello della torre Blueme da Heiligenschwendi",
+    "Heiligenschwendi, by the rehabilitation clinic and the Alpenblick bus stop, the published start": "Heiligenschwendi, presso la clinica di riabilitazione e la fermata Alpenblick, la partenza ufficiale",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "Short stretches on quiet village and farm roads near Heiligenschwendi and Ringoldswil: keep your dog close there.": "Brevi tratti su tranquille strade di paese e agricole vicino a Heiligenschwendi e Ringoldswil: lì tieni il cane vicino."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-polcanto-monte-rotondo",
+  "distanceKm": 10.6,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 445
+    },
+    {
+      "km": 0.8,
+      "elev": 453
+    },
+    {
+      "km": 1.6,
+      "elev": 563
+    },
+    {
+      "km": 2.4,
+      "elev": 607
+    },
+    {
+      "km": 3.2,
+      "elev": 625
+    },
+    {
+      "km": 4,
+      "elev": 679
+    },
+    {
+      "km": 4.9,
+      "elev": 720
+    },
+    {
+      "km": 5.3,
+      "elev": 769
+    },
+    {
+      "km": 5.5,
+      "elev": 735
+    },
+    {
+      "km": 6.3,
+      "elev": 703
+    },
+    {
+      "km": 7.1,
+      "elev": 662
+    },
+    {
+      "km": 7.9,
+      "elev": 619
+    },
+    {
+      "km": 8.7,
+      "elev": 586
+    },
+    {
+      "km": 9.5,
+      "elev": 478
+    },
+    {
+      "km": 10.2,
+      "elev": 416
+    },
+    {
+      "km": 10.3,
+      "elev": 420
+    },
+    {
+      "km": 10.6,
+      "elev": 445
+    }
+  ]
+}

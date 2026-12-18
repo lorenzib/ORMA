@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816",
+  "distanceKm": 5,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 727
+    },
+    {
+      "km": 0.4,
+      "elev": 726
+    },
+    {
+      "km": 0.8,
+      "elev": 738
+    },
+    {
+      "km": 1.2,
+      "elev": 760
+    },
+    {
+      "km": 1.5,
+      "elev": 780
+    },
+    {
+      "km": 1.9,
+      "elev": 847
+    },
+    {
+      "km": 2.3,
+      "elev": 883
+    },
+    {
+      "km": 2.5,
+      "elev": 892
+    },
+    {
+      "km": 2.7,
+      "elev": 886
+    },
+    {
+      "km": 3,
+      "elev": 858
+    },
+    {
+      "km": 3.4,
+      "elev": 798
+    },
+    {
+      "km": 3.8,
+      "elev": 764
+    },
+    {
+      "km": 4.2,
+      "elev": 740
+    },
+    {
+      "km": 4.5,
+      "elev": 737
+    },
+    {
+      "km": 4.8,
+      "elev": 719
+    },
+    {
+      "km": 4.9,
+      "elev": 721
+    },
+    {
+      "km": 5,
+      "elev": 727
+    }
+  ]
+}
