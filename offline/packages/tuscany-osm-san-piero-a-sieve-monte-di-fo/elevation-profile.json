@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-piero-a-sieve-monte-di-fo",
+  "distanceKm": 6.9,
+  "ascentM": 275,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 902
+    },
+    {
+      "km": 0.5,
+      "elev": 856
+    },
+    {
+      "km": 1.1,
+      "elev": 840
+    },
+    {
+      "km": 1.6,
+      "elev": 861
+    },
+    {
+      "km": 2.1,
+      "elev": 919
+    },
+    {
+      "km": 2.6,
+      "elev": 966
+    },
+    {
+      "km": 3.1,
+      "elev": 1019
+    },
+    {
+      "km": 3.5,
+      "elev": 1027
+    },
+    {
+      "km": 3.6,
+      "elev": 1025
+    },
+    {
+      "km": 4.1,
+      "elev": 1001
+    },
+    {
+      "km": 4.6,
+      "elev": 925
+    },
+    {
+      "km": 5.1,
+      "elev": 886
+    },
+    {
+      "km": 5.7,
+      "elev": 840
+    },
+    {
+      "km": 5.8,
+      "elev": 839
+    },
+    {
+      "km": 6.2,
+      "elev": 841
+    },
+    {
+      "km": 6.7,
+      "elev": 902
+    },
+    {
+      "km": 6.9,
+      "elev": 902
+    }
+  ]
+}

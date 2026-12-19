@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-san-michele-tesa-569",
+  "distanceKm": 11.7,
+  "ascentM": 473,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 344
+    },
+    {
+      "km": 0.9,
+      "elev": 440
+    },
+    {
+      "km": 1.8,
+      "elev": 513
+    },
+    {
+      "km": 2.7,
+      "elev": 603
+    },
+    {
+      "km": 3.5,
+      "elev": 653
+    },
+    {
+      "km": 4.4,
+      "elev": 623
+    },
+    {
+      "km": 5.3,
+      "elev": 698
+    },
+    {
+      "km": 5.8,
+      "elev": 753
+    },
+    {
+      "km": 6.1,
+      "elev": 734
+    },
+    {
+      "km": 6.9,
+      "elev": 633
+    },
+    {
+      "km": 7.8,
+      "elev": 632
+    },
+    {
+      "km": 8.7,
+      "elev": 626
+    },
+    {
+      "km": 9.6,
+      "elev": 532
+    },
+    {
+      "km": 10.5,
+      "elev": 460
+    },
+    {
+      "km": 11.4,
+      "elev": 362
+    },
+    {
+      "km": 11.7,
+      "elev": 344
+    }
+  ]
+}

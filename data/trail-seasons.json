@@ -694,6 +694,22 @@
         "highPoint": 1806
       }
     },
+    "anniviers-chandolin-botanical-yellow": {
+      "highPoint": 2171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2171
+      }
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "highPoint": 2511,
       "snow": {
@@ -708,6 +724,26 @@
         ],
         "likelihood": "likely",
         "highPoint": 2511
+      }
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "highPoint": 2009,
+      "recommended": {
+        "months": [
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11
+        ],
+        "source": {
+          "label": "Anniviers Tourisme, Chandolin - Percorso ad anello dei Mayens n. 26 (Outdooractive, periodo consigliato April to November)",
+          "url": "https://www.outdooractive.com/it/r/800049278",
+          "accessedAt": "2026-12-04"
+        }
       }
     },
     "anniviers-grimentz-giro-di-roua": {
@@ -2505,6 +2541,18 @@
         "highPoint": 1663
       }
     },
+    "apennines-albergo-del-bosco-round-a11": {
+      "highPoint": 928,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 928
+      }
+    },
     "apennines-balzette-bivacco-ragu-249": {
       "highPoint": 912,
       "snow": {
@@ -2553,6 +2601,66 @@
         "highPoint": 828
       }
     },
+    "apennines-bisar-casoni-ovest-833e": {
+      "highPoint": 629,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 629
+      }
+    },
+    "apennines-buggiano-s-p-20-il-convento-575": {
+      "highPoint": 609,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 609
+      }
+    },
+    "apennines-ca-de-bocchi-torrente-dragone-586": {
+      "highPoint": 934,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 934
+      }
+    },
+    "apennines-ca-di-paullo-round-526": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
+    "apennines-ca-il-groppo-caselle-945": {
+      "highPoint": 852,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 852
+      }
+    },
     "apennines-ca-petriccio-bivacco-fratta-311": {
       "highPoint": 1117,
       "snow": {
@@ -2563,6 +2671,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1117
+      }
+    },
+    "apennines-caberra-round-807": {
+      "highPoint": 756,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 756
+      }
+    },
+    "apennines-caminata-boselli-gavi-163a": {
+      "highPoint": 884,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 884
       }
     },
     "apennines-campitello-round-185": {
@@ -2589,6 +2721,42 @@
         "highPoint": 1039
       }
     },
+    "apennines-cappellazzi-gorro-sud-830a": {
+      "highPoint": 842,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 842
+      }
+    },
+    "apennines-cariseto-casale-135": {
+      "highPoint": 980,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 980
+      }
+    },
+    "apennines-casa-bianca-monte-pietranera-806a": {
+      "highPoint": 636,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 636
+      }
+    },
     "apennines-casa-donnini-valbona-835b": {
       "highPoint": 763,
       "snow": {
@@ -2611,6 +2779,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1107
+      }
+    },
+    "apennines-casa-zucchelli-bergotto-708a": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
       }
     },
     "apennines-cascata-della-brusia-bocconi-423": {
@@ -2637,6 +2817,18 @@
         "highPoint": 1004
       }
     },
+    "apennines-casone-vaserdi-albareto-846": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
+      }
+    },
     "apennines-castello-di-castelcorniglio-round-810c": {
       "highPoint": 693,
       "snow": {
@@ -2661,6 +2853,18 @@
         "highPoint": 713
       }
     },
+    "apennines-chalet-molinatico-round-am": {
+      "highPoint": 1533,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1533
+      }
+    },
     "apennines-chiesa-della-madonna-dell-umilta-ca-telluccio-222": {
       "highPoint": 545,
       "snow": {
@@ -2671,6 +2875,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 545
+      }
+    },
+    "apennines-chiesa-di-san-michele-tesa-569": {
+      "highPoint": 753,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 753
       }
     },
     "apennines-chiesa-di-sant-eufemia-in-pietrapazza-passo-di-monte-carpano-209": {
@@ -2695,6 +2911,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 950
+      }
+    },
+    "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131": {
+      "highPoint": 711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 711
       }
     },
     "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i": {
@@ -2745,6 +2973,18 @@
         "highPoint": 1021
       }
     },
+    "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a": {
+      "highPoint": 757,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 757
+      }
+    },
     "apennines-chiesa-parrocchiale-di-molino-round-415": {
       "highPoint": 1045,
       "snow": {
@@ -2767,6 +3007,66 @@
         ],
         "likelihood": "possible",
         "highPoint": 963
+      }
+    },
+    "apennines-cicogni-praticchia-207": {
+      "highPoint": 844,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 844
+      }
+    },
+    "apennines-cisterna-storica-antico-lavatoio-869a": {
+      "highPoint": 907,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 907
+      }
+    },
+    "apennines-croce-di-petrella-poncema-624a": {
+      "highPoint": 704,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 704
+      }
+    },
+    "apennines-dragodena-vedettola-422c": {
+      "highPoint": 793,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 793
+      }
+    },
+    "apennines-due-bandiere-passo-pia-171": {
+      "highPoint": 717,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 717
       }
     },
     "apennines-fiumana-mandrioli-di-sopra-269": {
@@ -2793,6 +3093,42 @@
         "highPoint": 1065
       }
     },
+    "apennines-fontana-della-piazza-di-roncole-frassineto-841b": {
+      "highPoint": 829,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 829
+      }
+    },
+    "apennines-fontanachiosa-casaleto-825f": {
+      "highPoint": 972,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 972
+      }
+    },
+    "apennines-fontanavento-montelana-041": {
+      "highPoint": 1001,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1001
+      }
+    },
     "apennines-il-pittore-rivoloni-10351432": {
       "highPoint": 813,
       "snow": {
@@ -2803,6 +3139,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 813
+      }
+    },
+    "apennines-isola-lago-di-ponte-563": {
+      "highPoint": 648,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 648
+      }
+    },
+    "apennines-isola-tesa-567": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
       }
     },
     "apennines-la-cammina-madonnina-del-moro-845a": {
@@ -2829,6 +3189,54 @@
         "highPoint": 850
       }
     },
+    "apennines-la-caserma-pineta-di-scurano-762a": {
+      "highPoint": 872,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 872
+      }
+    },
+    "apennines-la-rasola-montecreto-455": {
+      "highPoint": 1047,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1047
+      }
+    },
+    "apennines-la-villa-round-516": {
+      "highPoint": 871,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 871
+      }
+    },
+    "apennines-lago-pontini-verghereto-169": {
+      "highPoint": 1112,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1112
+      }
+    },
     "apennines-le-valli-i-poggioli-339": {
       "highPoint": 731,
       "snow": {
@@ -2841,6 +3249,18 @@
         "highPoint": 731
       }
     },
+    "apennines-levaglie-tarsogno-localita-la-breva-853a": {
+      "highPoint": 848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 848
+      }
+    },
     "apennines-maesta-di-varone-ca-pittori-822a": {
       "highPoint": 569,
       "snow": {
@@ -2851,6 +3271,54 @@
         ],
         "likelihood": "occasional",
         "highPoint": 569
+      }
+    },
+    "apennines-martiri-di-legoreccio-casalecchio-660d": {
+      "highPoint": 543,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 543
+      }
+    },
+    "apennines-mazzi-beo-del-morgallo-865d": {
+      "highPoint": 942,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 942
+      }
+    },
+    "apennines-metteglia-marsaglia-137": {
+      "highPoint": 1242,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1242
+      }
+    },
+    "apennines-moiazze-chiesa-arcipretale-di-sant-antonio-martire-825c": {
+      "highPoint": 544,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 544
       }
     },
     "apennines-molinaccio-monte-piano-213": {
@@ -2889,6 +3357,54 @@
         "highPoint": 830
       }
     },
+    "apennines-mulino-della-piagna-pineto-670a": {
+      "highPoint": 681,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 681
+      }
+    },
+    "apennines-mutti-dadomo-921": {
+      "highPoint": 634,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 634
+      }
+    },
+    "apennines-noveglia-bergazzi-817": {
+      "highPoint": 738,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 738
+      }
+    },
+    "apennines-olina-round-528": {
+      "highPoint": 613,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 613
+      }
+    },
     "apennines-palazzo-saitta-premilcuore-313": {
       "highPoint": 1050,
       "snow": {
@@ -2901,6 +3417,42 @@
         "highPoint": 1050
       }
     },
+    "apennines-panigaro-lago-di-faggio-801c": {
+      "highPoint": 949,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 949
+      }
+    },
+    "apennines-passo-serre-ca-d-albino-451": {
+      "highPoint": 1491,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1491
+      }
+    },
+    "apennines-passo-serre-la-rasola-453": {
+      "highPoint": 1498,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1498
+      }
+    },
     "apennines-pellegrino-parmense-monte-santa-cristina-804": {
       "highPoint": 922,
       "snow": {
@@ -2911,6 +3463,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 922
+      }
+    },
+    "apennines-piastra-di-varsi-round-813": {
+      "highPoint": 951,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 951
       }
     },
     "apennines-poggiolino-corniolo-257": {
@@ -2961,6 +3525,30 @@
         "highPoint": 945
       }
     },
+    "apennines-rigolo-chiesa-costa-029": {
+      "highPoint": 881,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 881
+      }
+    },
+    "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
+      "highPoint": 1461,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1461
+      }
+    },
     "apennines-riti-di-sotto-round-vbt12": {
       "highPoint": 929,
       "snow": {
@@ -2971,6 +3559,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 929
+      }
+    },
+    "apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623": {
+      "highPoint": 691,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 691
       }
     },
     "apennines-roccaccia-poggio-pian-delle-riti-10351437": {
@@ -2997,6 +3597,18 @@
         "highPoint": 948
       }
     },
+    "apennines-san-giovanni-battista-perotti-053": {
+      "highPoint": 630,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 630
+      }
+    },
     "apennines-san-lorenzo-round-181": {
       "highPoint": 1287,
       "snow": {
@@ -3007,6 +3619,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1287
+      }
+    },
+    "apennines-san-nicolo-beata-vergine-del-rosario-9": {
+      "highPoint": 1022,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1022
       }
     },
     "apennines-san-piero-in-bagno-macchia-del-cacio-193": {
@@ -3043,6 +3667,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 767
+      }
+    },
+    "apennines-sant-urbano-i-casa-alfieri-480": {
+      "highPoint": 702,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 702
       }
     },
     "apennines-santa-maria-del-taro-la-rocchetta-alta-via-dei-monti-liguri-867": {
@@ -3093,6 +3729,18 @@
         "highPoint": 320
       }
     },
+    "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
+      }
+    },
     "apennines-savini-round-vbt13": {
       "highPoint": 755,
       "snow": {
@@ -3141,6 +3789,18 @@
         "highPoint": 1305
       }
     },
+    "apennines-tre-croci-round-141": {
+      "highPoint": 1283,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1283
+      }
+    },
     "apennines-tugo-monte-valoria-733": {
       "highPoint": 1212,
       "snow": {
@@ -3153,6 +3813,18 @@
         "highPoint": 1212
       }
     },
+    "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {
+      "highPoint": 992,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 992
+      }
+    },
     "apennines-vallombraia-baracca-costa-di-malanotte-859": {
       "highPoint": 1058,
       "snow": {
@@ -3163,6 +3835,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1058
+      }
+    },
+    "apennines-verano-san-lorenzo-155": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
+      }
+    },
+    "apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923": {
+      "highPoint": 951,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 951
       }
     },
     "apuane-osm-basati-minazzana": {
@@ -4136,6 +4832,21 @@
           "url": "https://www.outdooractive.com/de/r/25944603",
           "accessedAt": "2026-12-10"
         }
+      }
+    },
+    "bellinzona-selvasecca-lucomagno": {
+      "highPoint": 1941,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1941
       }
     },
     "bellwald-egga-fieschertal-st-anna": {
@@ -6055,6 +6766,184 @@
         }
       }
     },
+    "ch-oa-11807480": {
+      "highPoint": 2028,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2028
+      }
+    },
+    "ch-oa-15655904": {
+      "highPoint": 1387,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1387
+      }
+    },
+    "ch-oa-19255897": {
+      "highPoint": 1212,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1212
+      }
+    },
+    "ch-oa-25084699": {
+      "highPoint": 1275,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1275
+      }
+    },
+    "ch-oa-25219509": {
+      "highPoint": 859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 859
+      }
+    },
+    "ch-oa-256314233": {
+      "highPoint": 1219,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1219
+      }
+    },
+    "ch-oa-256315297": {
+      "highPoint": 1174,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1174
+      }
+    },
+    "ch-oa-45783155": {
+      "highPoint": 1340,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1340
+      }
+    },
+    "ch-oa-59558787": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
+      }
+    },
+    "ch-oa-65360968": {
+      "highPoint": 1515,
+      "recommended": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "source": {
+          "label": "Bellinzona e Valli Turismo, Sentiero Nante-Alpe Nuova (SvizzeraMobile 452): a prepared winter path with no months given, default November to April (owner, 4 Dec 2026)",
+          "url": "https://www.outdooractive.com/it/r/65360968",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "ch-oa-66883919": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
+    "ch-oa-67530344": {
+      "highPoint": 1542,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1542
+      }
+    },
+    "ch-oa-800134614": {
+      "highPoint": 976,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 976
+      }
+    },
+    "ch-oa-802066398": {
+      "highPoint": 1356,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1356
+      }
+    },
     "chies-d-alpago-osmcai-934-dente-di-venal": {
       "highPoint": 1868,
       "snow": {
@@ -6224,21 +7113,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1410
-      }
-    },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "highPoint": 1857,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1857
       }
     },
     "comano-terme-sat-o410-ex-malga-lomasone": {
@@ -6560,6 +7434,59 @@
           "url": "https://www.outdooractive.com/it/r/59097614",
           "accessedAt": "2026-12-02"
         }
+      }
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "highPoint": 1316,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1316
+      }
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "highPoint": 1754,
+      "recommended": {
+        "months": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "Naturpark Diemtigtal, Esperienza yodel GrimmiJutz (Outdooractive): the trail is open from the end of May to the end of October",
+          "url": "https://www.outdooractive.com/it/r/803163694",
+          "accessedAt": "2026-12-16"
+        }
+      }
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
+      }
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "highPoint": 1395,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1395
       }
     },
     "dmo-belluno-anello-monte-pezza": {
@@ -12882,6 +13809,30 @@
         "highPoint": 1922
       }
     },
+    "heidiland-bad-ragaz-guschachopf": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
+      }
+    },
+    "heidiland-mels-chapfensee": {
+      "highPoint": 1128,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1128
+      }
+    },
     "heidiland-sargans-mels-wine-route": {
       "highPoint": 568,
       "recommended": {
@@ -13103,6 +14054,21 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "highPoint": 1848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1848
       }
     },
     "iseo-sarnico-croce-predore": {
@@ -17260,18 +18226,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1658
-      }
-    },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "highPoint": 1591,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1591
       }
     },
     "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
@@ -22908,6 +23862,18 @@
         "highPoint": 589
       }
     },
+    "lugano-montecenerino-strada-storica": {
+      "highPoint": 675,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 675
+      }
+    },
     "lugano-novaggio-sentiero-meraviglie": {
       "highPoint": 648,
       "snow": {
@@ -22930,6 +23896,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 747
+      }
+    },
+    "lugano-san-zeno-nature-trail": {
+      "highPoint": 560,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 560
       }
     },
     "lugano-sentiero-olivo": {
@@ -22978,6 +23956,18 @@
           "url": "https://www.outdooractive.com/it/r/305297915",
           "accessedAt": "2026-11-28"
         }
+      }
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "highPoint": 1080,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1080
       }
     },
     "madruzzo-roggia-di-calavino": {
@@ -34780,22 +35770,6 @@
         "highPoint": 1501
       }
     },
-    "pinzolo-sat-o277-lago-ritort": {
-      "highPoint": 2060,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          5,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 2060
-      }
-    },
     "pinzolo-sat-o355-malga-scale-ruderi": {
       "highPoint": 1668,
       "snow": {
@@ -35522,21 +36496,6 @@
         "highPoint": 1666
       }
     },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "highPoint": 1964,
-      "snow": {
-        "months": [
-          1,
-          2,
-          3,
-          4,
-          11,
-          12
-        ],
-        "likelihood": "likely",
-        "highPoint": 1964
-      }
-    },
     "primiero-san-martino-di-castrozza-sat-e355-maso-dei-nanei": {
       "highPoint": 1301,
       "snow": {
@@ -35838,6 +36797,18 @@
         "highPoint": 166
       }
     },
+    "provence-beaumont-de-pertuis-collines": {
+      "highPoint": 525,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 525
+      }
+    },
     "provence-belvedere-de-treguier-moustiers-sainte-marie": {
       "highPoint": 738,
       "snow": {
@@ -35908,6 +36879,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 826
+      }
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "highPoint": 206,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 206
       }
     },
     "provence-boucle-de-boumandariel": {
@@ -36506,6 +37489,18 @@
         "highPoint": 237
       }
     },
+    "provence-cucuron-vaugines-pelerinage": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
+      }
+    },
     "provence-dalle-a-empreintes-viens": {
       "highPoint": 671,
       "snow": {
@@ -36702,6 +37697,18 @@
         "highPoint": 702
       }
     },
+    "provence-forteresse-de-mornas": {
+      "highPoint": 183,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 183
+      }
+    },
     "provence-fregourieres-ponteves": {
       "highPoint": 485,
       "snow": {
@@ -36798,6 +37805,18 @@
         "highPoint": 1073
       }
     },
+    "provence-gypse-mormoiron": {
+      "highPoint": 338,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 338
+      }
+    },
     "provence-hameaux-de-sauze": {
       "highPoint": 1561,
       "snow": {
@@ -36858,6 +37877,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 759
+      }
+    },
+    "provence-la-parisienne-velleron": {
+      "highPoint": 166,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 166
       }
     },
     "provence-la-rouerie-l-escale": {
@@ -37442,6 +38473,18 @@
         "highPoint": 961
       }
     },
+    "provence-plateau-des-courens-beaumes": {
+      "highPoint": 273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 273
+      }
+    },
     "provence-pointe-grenier-la-madrague": {
       "highPoint": 32,
       "snow": {
@@ -37841,6 +38884,18 @@
         "highPoint": 1629
       }
     },
+    "provence-sources-du-riou-aurel": {
+      "highPoint": 844,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 844
+      }
+    },
     "provence-sources-du-rouveiret-digne-les-bains": {
       "highPoint": 1104,
       "snow": {
@@ -37890,6 +38945,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 1896
+      }
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "highPoint": 318,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 318
+      }
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "highPoint": 710,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 710
       }
     },
     "provence-tour-de-gauron-bergue": {
@@ -37952,6 +39031,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 906
+      }
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "highPoint": 253,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 253
       }
     },
     "provence-tour-de-praconteau-peyruis": {
@@ -41703,6 +42794,18 @@
         "highPoint": 798
       }
     },
+    "ticino-melano-cascata-del-botto": {
+      "highPoint": 511,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 511
+      }
+    },
     "tolmezzo-cai-459-tolmezzo": {
       "highPoint": 995,
       "snow": {
@@ -42703,6 +43806,18 @@
         "highPoint": 1057
       }
     },
+    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
+      "highPoint": 1186,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1186
+      }
+    },
     "tuscany-osm-badia-della-valle-passo-della-cavallara": {
       "highPoint": 652,
       "snow": {
@@ -42761,6 +43876,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1108
+      }
+    },
+    "tuscany-osm-campigno-crespino-del-lamone": {
+      "highPoint": 932,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 932
       }
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
@@ -42833,6 +43960,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1363
+      }
+    },
+    "tuscany-osm-case-monte-tavianella-quattro-strade": {
+      "highPoint": 1046,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1046
       }
     },
     "tuscany-osm-castagno-d-andrea-il-casone": {
@@ -43063,6 +44202,18 @@
         "highPoint": 1017
       }
     },
+    "tuscany-osm-il-giogo-santa-brigida": {
+      "highPoint": 835,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 835
+      }
+    },
     "tuscany-osm-la-cassiana-collina": {
       "highPoint": 286,
       "snow": {
@@ -43101,6 +44252,18 @@
         "highPoint": 1616
       }
     },
+    "tuscany-osm-le-falle-poggio-pratone": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "tuscany-osm-le-mulina-sella-degli-scollini": {
       "highPoint": 641,
       "snow": {
@@ -43111,6 +44274,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 641
+      }
+    },
+    "tuscany-osm-londa-pieve-vecchia": {
+      "highPoint": 722,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 722
       }
     },
     "tuscany-osm-lucciana-passo-delle-pescine": {
@@ -43135,6 +44310,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 752
+      }
+    },
+    "tuscany-osm-madonna-del-sasso-il-giogo": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
+    "tuscany-osm-madonna-del-sasso-pratellino": {
+      "highPoint": 653,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 653
       }
     },
     "tuscany-osm-maresca-maceglia": {
@@ -43319,6 +44518,18 @@
         "highPoint": 746
       }
     },
+    "tuscany-osm-polcanto-monte-rotondo": {
+      "highPoint": 769,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 769
+      }
+    },
     "tuscany-osm-ponte-a-gaio-colle-del-gabbro": {
       "highPoint": 1302,
       "snow": {
@@ -43427,6 +44638,18 @@
         "highPoint": 570
       }
     },
+    "tuscany-osm-querciola-poggio-pratone": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
       "highPoint": 1299,
       "snow": {
@@ -43499,6 +44722,30 @@
         "highPoint": 1435
       }
     },
+    "tuscany-osm-san-martino-a-scopeto-tamburino": {
+      "highPoint": 786,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 786
+      }
+    },
+    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
+      "highPoint": 1027,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1027
+      }
+    },
     "tuscany-osm-san-quirico-di-vernio-poggio-di-mezzana": {
       "highPoint": 872,
       "snow": {
@@ -43521,6 +44768,54 @@
         ],
         "likelihood": "occasional",
         "highPoint": 535
+      }
+    },
+    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
+      "highPoint": 763,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 763
+      }
+    },
+    "tuscany-osm-santa-brigida-valico-di-aceraia": {
+      "highPoint": 709,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 709
+      }
+    },
+    "tuscany-osm-scopeti-monte-di-pomino": {
+      "highPoint": 865,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 865
+      }
+    },
+    "tuscany-osm-secchieta-vallombrosa": {
+      "highPoint": 1422,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1422
       }
     },
     "tuscany-osm-sella-di-monte-lavane-giogo-di-corella": {

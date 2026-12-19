@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tour-de-mange-tian-goult",
+  "distanceKm": 4.2,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 233
+    },
+    {
+      "km": 0.3,
+      "elev": 252
+    },
+    {
+      "km": 0.4,
+      "elev": 253
+    },
+    {
+      "km": 0.7,
+      "elev": 220
+    },
+    {
+      "km": 1,
+      "elev": 181
+    },
+    {
+      "km": 1.3,
+      "elev": 147
+    },
+    {
+      "km": 1.6,
+      "elev": 221
+    },
+    {
+      "km": 2,
+      "elev": 236
+    },
+    {
+      "km": 2.3,
+      "elev": 225
+    },
+    {
+      "km": 2.6,
+      "elev": 236
+    },
+    {
+      "km": 2.9,
+      "elev": 172
+    },
+    {
+      "km": 3.2,
+      "elev": 165
+    },
+    {
+      "km": 3.6,
+      "elev": 232
+    },
+    {
+      "km": 3.9,
+      "elev": 253
+    },
+    {
+      "km": 4.2,
+      "elev": 230
+    }
+  ]
+}

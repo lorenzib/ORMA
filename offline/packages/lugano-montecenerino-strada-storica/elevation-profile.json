@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-montecenerino-strada-storica",
+  "distanceKm": 13.1,
+  "ascentM": 626,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 473
+    },
+    {
+      "km": 1,
+      "elev": 561
+    },
+    {
+      "km": 2,
+      "elev": 662
+    },
+    {
+      "km": 3,
+      "elev": 633
+    },
+    {
+      "km": 4,
+      "elev": 553
+    },
+    {
+      "km": 5,
+      "elev": 399
+    },
+    {
+      "km": 6,
+      "elev": 261
+    },
+    {
+      "km": 6.5,
+      "elev": 215
+    },
+    {
+      "km": 6.8,
+      "elev": 218
+    },
+    {
+      "km": 7.8,
+      "elev": 385
+    },
+    {
+      "km": 8.8,
+      "elev": 521
+    },
+    {
+      "km": 9.8,
+      "elev": 590
+    },
+    {
+      "km": 10.5,
+      "elev": 675
+    },
+    {
+      "km": 10.8,
+      "elev": 669
+    },
+    {
+      "km": 11.8,
+      "elev": 583
+    },
+    {
+      "km": 12.8,
+      "elev": 488
+    },
+    {
+      "km": 13.1,
+      "elev": 473
+    }
+  ]
+}

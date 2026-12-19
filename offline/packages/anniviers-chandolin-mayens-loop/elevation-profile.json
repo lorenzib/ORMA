@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-chandolin-mayens-loop",
+  "distanceKm": 3.9,
+  "ascentM": 278,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2009
+    },
+    {
+      "km": 0.3,
+      "elev": 1963
+    },
+    {
+      "km": 0.6,
+      "elev": 1921
+    },
+    {
+      "km": 0.9,
+      "elev": 1923
+    },
+    {
+      "km": 1.2,
+      "elev": 1835
+    },
+    {
+      "km": 1.5,
+      "elev": 1818
+    },
+    {
+      "km": 1.8,
+      "elev": 1800
+    },
+    {
+      "km": 2.1,
+      "elev": 1812
+    },
+    {
+      "km": 2.4,
+      "elev": 1736
+    },
+    {
+      "km": 2.7,
+      "elev": 1760
+    },
+    {
+      "km": 2.9,
+      "elev": 1754
+    },
+    {
+      "km": 3.2,
+      "elev": 1832
+    },
+    {
+      "km": 3.5,
+      "elev": 1961
+    },
+    {
+      "km": 3.9,
+      "elev": 1991
+    }
+  ]
+}

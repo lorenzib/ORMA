@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "marittime-147598",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.84,
+    "ascentM": 330,
+    "highestPointM": 1284,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 44.246352,
+    "lng": 7.32453,
+    "label": "The Rye Museum (Museo della Segale) in Sant’Anna di Valdieri, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 490 m of the loop is a mountain path (T2), with short steep climbs and steep zigzags down to Tetti Bariau: take them slowly.",
+    "The descent on the cobbled Meris mule track is quite steep and can be slippery when wet.",
+    "Lanes through Sant’Anna at the start and the end: keep your dog close where cars can pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lo Viol di Tàit loop from Sant’Anna di Valdieri": "Lo Viol di Tàit da Sant’Anna di Valdieri",
+    "The Rye Museum (Museo della Segale) in Sant’Anna di Valdieri, the published start": "Il Museo della Segale a Sant’Anna di Valdieri, la partenza ufficiale",
+    "About 490 m of the loop is a mountain path (T2), with short steep climbs and steep zigzags down to Tetti Bariau: take them slowly.": "Circa 490 m dell’anello sono sentiero di montagna (T2), con brevi salite ripide e ripidi tornanti in discesa verso Tetti Bariau: affrontali con calma.",
+    "The descent on the cobbled Meris mule track is quite steep and can be slippery when wet.": "La discesa sulla mulattiera selciata della Meris è piuttosto ripida e può essere scivolosa con il bagnato.",
+    "Lanes through Sant’Anna at the start and the end: keep your dog close where cars can pass.": "Stradine di Sant’Anna alla partenza e all’arrivo: tieni il cane vicino dove possono passare auto."
+  }
+}

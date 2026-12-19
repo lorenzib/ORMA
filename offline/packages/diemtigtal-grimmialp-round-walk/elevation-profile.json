@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-grimmialp-round-walk",
+  "distanceKm": 5.4,
+  "ascentM": 123,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1230
+    },
+    {
+      "km": 0.4,
+      "elev": 1246
+    },
+    {
+      "km": 0.9,
+      "elev": 1269
+    },
+    {
+      "km": 1.2,
+      "elev": 1286
+    },
+    {
+      "km": 1.4,
+      "elev": 1316
+    },
+    {
+      "km": 1.7,
+      "elev": 1279
+    },
+    {
+      "km": 2.1,
+      "elev": 1241
+    },
+    {
+      "km": 2.5,
+      "elev": 1233
+    },
+    {
+      "km": 2.9,
+      "elev": 1234
+    },
+    {
+      "km": 3.3,
+      "elev": 1205
+    },
+    {
+      "km": 3.7,
+      "elev": 1164
+    },
+    {
+      "km": 4.1,
+      "elev": 1193
+    },
+    {
+      "km": 4.5,
+      "elev": 1224
+    },
+    {
+      "km": 4.9,
+      "elev": 1226
+    },
+    {
+      "km": 5.3,
+      "elev": 1220
+    },
+    {
+      "km": 5.4,
+      "elev": 1230
+    }
+  ]
+}

@@ -11,58 +11,18 @@
 @media (max-width:700px){
 
   /* ---------- app chrome ---------- */
-  body.mtrail-active .topnav{display:none;}
+  /* App only: the website keeps its top bar and menu (17 Dec 2026). */
+  html.orma-app body.mtrail-active .topnav{display:none;}
   body.mtrail-active .site-footer{display:none;}
 
-  body.mtrail-active .mtrail-top{
-    position:fixed;
-    top:0;left:0;right:0;
-    z-index:60;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:10px;
-    padding:calc(10px + env(safe-area-inset-top)) 16px 10px;
-    background:rgba(247,244,235,.94);
-    -webkit-backdrop-filter:blur(12px);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid rgba(27,31,25,.08);
-  }
-  body.mtrail-active .mtrail-top .back{
-    display:inline-flex;align-items:center;gap:5px;
-    text-decoration:none;color:#4a4d43;
-    font:700 14px 'Inter',sans-serif;
-  }
-  body.mtrail-active .mtrail-top .back span{color:#8A9689;font-weight:600;}
-  body.mtrail-active .mtrail-top .brand{
-    display:inline-flex;align-items:center;gap:8px;
-    font:600 18px 'Bricolage Grotesque',sans-serif;color:#1b1f19;text-decoration:none;
-  }
-  body.mtrail-active .mtrail-top .brand img{width:24px;height:24px;border-radius:7px;}
-  body.mtrail-active .mtrail-top .avlink{text-decoration:none;flex:none;}
-  body.mtrail-active .mtrail-top .av{
-    width:30px;height:30px;border-radius:50%;
-    background-color:#3E7A91;background-size:cover;background-position:center;
-    color:#fff;display:grid;place-items:center;
-    font:800 14px 'Inter',sans-serif;
-  }
-  body.mtrail-active .mtrail-progress{
-    position:absolute;left:0;right:0;bottom:-3px;height:3px;
-    background:rgba(27,31,25,.06);
-  }
-  body.mtrail-active .mtrail-progress span{
-    display:block;height:100%;width:0;background:#3E7A91;
-    transition:width .08s linear;
-  }
-
-  /* Clear the fixed website top bar. */
-  body.mtrail-active .td2{padding-top:calc(var(--mtrail-top,58px) + 3px);}
+  /* The top bar this layer added is gone (16 Dec 2026): the round back arrow
+     on the map is the way back for guest and member (trail-layout.css). */
   body.mtrail-active .td2-wrap{
     padding-bottom:32px;
   }
 
   /* ---------- hero, per the mobile design ---------- */
-  body.mtrail-active .td2-back{display:none;}          /* top bar has back */
+  body.mtrail-active .td2-back{display:none;}          /* the arrow on the map is the way back */
   body.mtrail-active .td2-hero-in{padding:12px 16px 20px;}
   body.mtrail-active .td2-hero-row{margin-top:2px;gap:10px;}
   body.mtrail-active .td2-hero #trailName{font:700 26px/1.15 'Bricolage Grotesque',sans-serif;}

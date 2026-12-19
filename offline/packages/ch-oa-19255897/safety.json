@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-19255897",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 116,
+    "highestPointM": 1210,
+    "expectedDuration": "1 h",
+    "difficulty": "Moderate",
+    "shadePercent": 70
+  },
+  "trailhead": {
+    "lat": 46.750481,
+    "lng": 7.686212,
+    "label": "The Alpenblick bus stop in Heiligenschwendi, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The start and end follow the road through Heiligenschwendi for about 200 m: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Eulenweg owl trail, Heiligenschwendi": "Eulenweg, il sentiero del gufo a Heiligenschwendi",
+    "The Alpenblick bus stop in Heiligenschwendi, the published start": "La fermata Alpenblick a Heiligenschwendi, la partenza ufficiale",
+    "The start and end follow the road through Heiligenschwendi for about 200 m: keep your dog on a lead there.": "L’inizio e la fine seguono per circa 200 m la strada che attraversa Heiligenschwendi: lì tieni il cane al guinzaglio."
+  }
+}
