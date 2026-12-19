@@ -126,7 +126,9 @@
       if(tab[0] === 'saved') savedTab = link;
       bar.appendChild(link);
     });
-    document.body.appendChild(bar);
+    // The tabs are the app's alone (17 Dec 2026): the website keeps its
+    // top bar and menu.
+    if(inApp) document.body.appendChild(bar);
   })();
 
   // Visitors without an account have no Saved (owner, 10 Dec 2026): the tab
@@ -880,6 +882,27 @@
     return false;
   }
   var appOnly = !inApp && !unfinishedWalkHere();
+  // On the website this screen is the "in the app" message, so it keeps the
+  // site's top bar like every other page (owner, 16 Dec 2026): Record was the
+  // one place with no way to the rest of the site on a computer. The recorder
+  // itself (the app, or an unfinished walk on this phone) keeps the whole
+  // screen. mobile-nav.js turns the plain links into the full bar.
+  if(appOnly && !document.querySelector('.topnav')){
+    var siteTop = document.createElement('div');
+    siteTop.className = 'topnav';
+    siteTop.innerHTML = '<a class="brand" href="./"><img src="logo.svg?v=6" alt="">ORMA</a><div class="links">' +
+      '<a href="./?view=explore" data-i18n="topbar.tab.explore">Explore</a>' +
+      '<a href="collections.html" data-i18n="saved.nav.collections">Collections</a>' +
+      '<a href="safety-guide.html" data-i18n="saved.nav.safety">Dog safety</a>' +
+      '<a href="journal.html" data-i18n="saved.nav.journal">Journal</a>' +
+      '<a class="account-btn" href="./?view=login&amp;next=walk.html" data-i18n="nav.login">Log in</a></div>';
+    document.body.insertBefore(siteTop, document.body.firstChild);
+    document.body.setAttribute('data-dog-banner', 'off');
+    document.body.classList.add('wr-site-top');
+    var siteNav = document.createElement('script');
+    siteNav.src = 'mobile-nav.js?v=20261214-2';
+    document.body.appendChild(siteNav);
+  }
   function showAppOnly(){
     var screen = document.getElementById('wrAppOnly');
     if(!screen || !screen.hidden) return;

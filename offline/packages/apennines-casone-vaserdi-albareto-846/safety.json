@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-casone-vaserdi-albareto-846",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 591,
+    "highestPointM": 1055,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 44.425441,
+    "lng": 9.726825,
+    "label": "Casone Vaserdi, Albareto, where waymarked path 846 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Albareto from Casone Vaserdi": "Dal Casone Vaserdi ad Albareto",
+    "Casone Vaserdi, Albareto, where waymarked path 846 starts": "Casone Vaserdi, Albareto, dove parte il sentiero 846",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

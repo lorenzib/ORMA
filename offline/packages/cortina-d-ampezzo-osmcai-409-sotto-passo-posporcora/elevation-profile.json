@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
+  "distanceKm": 14.3,
+  "ascentM": 606,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1466
+    },
+    {
+      "km": 1.1,
+      "elev": 1596
+    },
+    {
+      "km": 2.2,
+      "elev": 1728
+    },
+    {
+      "km": 3.3,
+      "elev": 1784
+    },
+    {
+      "km": 3.7,
+      "elev": 1795
+    },
+    {
+      "km": 4.3,
+      "elev": 1744
+    },
+    {
+      "km": 5.4,
+      "elev": 1723
+    },
+    {
+      "km": 6.5,
+      "elev": 1629
+    },
+    {
+      "km": 7.4,
+      "elev": 1585
+    },
+    {
+      "km": 8.5,
+      "elev": 1719
+    },
+    {
+      "km": 9.6,
+      "elev": 1743
+    },
+    {
+      "km": 10.7,
+      "elev": 1792
+    },
+    {
+      "km": 11.8,
+      "elev": 1756
+    },
+    {
+      "km": 12.9,
+      "elev": 1645
+    },
+    {
+      "km": 14,
+      "elev": 1502
+    },
+    {
+      "km": 14.3,
+      "elev": 1466
+    }
+  ]
+}

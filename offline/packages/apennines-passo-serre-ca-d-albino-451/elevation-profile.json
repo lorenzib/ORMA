@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-passo-serre-ca-d-albino-451",
+  "distanceKm": 7.4,
+  "ascentM": 591,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1474
+    },
+    {
+      "km": 0.6,
+      "elev": 1438
+    },
+    {
+      "km": 1.1,
+      "elev": 1349
+    },
+    {
+      "km": 1.7,
+      "elev": 1302
+    },
+    {
+      "km": 2.2,
+      "elev": 1217
+    },
+    {
+      "km": 2.8,
+      "elev": 1176
+    },
+    {
+      "km": 3.4,
+      "elev": 1050
+    },
+    {
+      "km": 3.7,
+      "elev": 1020
+    },
+    {
+      "km": 3.8,
+      "elev": 1040
+    },
+    {
+      "km": 4.4,
+      "elev": 1159
+    },
+    {
+      "km": 4.9,
+      "elev": 1211
+    },
+    {
+      "km": 5.5,
+      "elev": 1271
+    },
+    {
+      "km": 6.1,
+      "elev": 1316
+    },
+    {
+      "km": 6.6,
+      "elev": 1378
+    },
+    {
+      "km": 7.2,
+      "elev": 1491
+    },
+    {
+      "km": 7.4,
+      "elev": 1474
+    }
+  ]
+}

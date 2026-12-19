@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-asciano-scarpa-d-orlando",
+  "distanceKm": 3.5,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 22
+    },
+    {
+      "km": 0.1,
+      "elev": 21
+    },
+    {
+      "km": 0.3,
+      "elev": 30
+    },
+    {
+      "km": 0.6,
+      "elev": 72
+    },
+    {
+      "km": 0.8,
+      "elev": 95
+    },
+    {
+      "km": 1.1,
+      "elev": 147
+    },
+    {
+      "km": 1.4,
+      "elev": 200
+    },
+    {
+      "km": 1.6,
+      "elev": 273
+    },
+    {
+      "km": 1.8,
+      "elev": 328
+    },
+    {
+      "km": 1.9,
+      "elev": 296
+    },
+    {
+      "km": 2.1,
+      "elev": 214
+    },
+    {
+      "km": 2.4,
+      "elev": 158
+    },
+    {
+      "km": 2.7,
+      "elev": 106
+    },
+    {
+      "km": 2.9,
+      "elev": 79
+    },
+    {
+      "km": 3.2,
+      "elev": 36
+    },
+    {
+      "km": 3.5,
+      "elev": 22
+    }
+  ]
+}

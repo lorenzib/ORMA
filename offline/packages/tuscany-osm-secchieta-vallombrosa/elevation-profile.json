@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-secchieta-vallombrosa",
+  "distanceKm": 10.3,
+  "ascentM": 468,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1422
+    },
+    {
+      "km": 0.8,
+      "elev": 1347
+    },
+    {
+      "km": 1.6,
+      "elev": 1292
+    },
+    {
+      "km": 2.4,
+      "elev": 1231
+    },
+    {
+      "km": 3.2,
+      "elev": 1167
+    },
+    {
+      "km": 4,
+      "elev": 1096
+    },
+    {
+      "km": 4.6,
+      "elev": 1016
+    },
+    {
+      "km": 5.1,
+      "elev": 993
+    },
+    {
+      "km": 5.4,
+      "elev": 1009
+    },
+    {
+      "km": 6.2,
+      "elev": 1077
+    },
+    {
+      "km": 7,
+      "elev": 1138
+    },
+    {
+      "km": 7.7,
+      "elev": 1209
+    },
+    {
+      "km": 8.5,
+      "elev": 1274
+    },
+    {
+      "km": 9.3,
+      "elev": 1317
+    },
+    {
+      "km": 10.1,
+      "elev": 1401
+    },
+    {
+      "km": 10.3,
+      "elev": 1422
+    }
+  ]
+}

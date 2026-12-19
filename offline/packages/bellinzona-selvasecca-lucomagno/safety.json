@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bellinzona-selvasecca-lucomagno",
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 183,
+    "highestPointM": 1941,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 46.53773,
+    "lng": 8.833425,
+    "label": "Acquacalda, the Centro Pro Natura Lucomagno, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "OSM rates the reserve path T2, a mountain path, for about 3.6 km: roots, rocks and wet ground in places; good shoes and a steady pace.",
+    "Deer live in the reserve and cows graze the Alpe Stabbio Nuovo in summer: keep your dog on a lead and on the path.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-18",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Selvasecca forest reserve loop at Acquacalda": "L’anello della riserva forestale della Selvasecca ad Acquacalda",
+    "Acquacalda, the Centro Pro Natura Lucomagno, the published start": "Acquacalda, il Centro Pro Natura Lucomagno, la partenza ufficiale",
+    "OSM rates the reserve path T2, a mountain path, for about 3.6 km: roots, rocks and wet ground in places; good shoes and a steady pace.": "OSM classifica il sentiero della riserva T2, sentiero di montagna, per circa 3,6 km: radici, rocce e tratti umidi; servono buone scarpe e passo regolare.",
+    "Deer live in the reserve and cows graze the Alpe Stabbio Nuovo in summer: keep your dog on a lead and on the path.": "Nella riserva vivono i cervi e d’estate all’Alpe Stabbio Nuovo pascolano le mucche: tieni il cane al guinzaglio e sul sentiero."
+  }
+}

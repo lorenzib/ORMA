@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
+  "distanceKm": 13.1,
+  "ascentM": 637,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1110
+    },
+    {
+      "km": 1,
+      "elev": 1128
+    },
+    {
+      "km": 2,
+      "elev": 1130
+    },
+    {
+      "km": 3,
+      "elev": 1165
+    },
+    {
+      "km": 4,
+      "elev": 1048
+    },
+    {
+      "km": 5,
+      "elev": 952
+    },
+    {
+      "km": 6,
+      "elev": 814
+    },
+    {
+      "km": 6.5,
+      "elev": 729
+    },
+    {
+      "km": 6.8,
+      "elev": 752
+    },
+    {
+      "km": 7.8,
+      "elev": 940
+    },
+    {
+      "km": 8.8,
+      "elev": 1035
+    },
+    {
+      "km": 9.8,
+      "elev": 1108
+    },
+    {
+      "km": 10.5,
+      "elev": 1186
+    },
+    {
+      "km": 10.8,
+      "elev": 1129
+    },
+    {
+      "km": 11.8,
+      "elev": 1131
+    },
+    {
+      "km": 12.8,
+      "elev": 1107
+    },
+    {
+      "km": 13.1,
+      "elev": 1110
+    }
+  ]
+}

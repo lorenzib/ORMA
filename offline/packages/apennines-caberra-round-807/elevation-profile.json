@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-caberra-round-807",
+  "distanceKm": 5.8,
+  "ascentM": 137,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 683
+    },
+    {
+      "km": 0.4,
+      "elev": 641
+    },
+    {
+      "km": 0.9,
+      "elev": 663
+    },
+    {
+      "km": 1.3,
+      "elev": 660
+    },
+    {
+      "km": 1.8,
+      "elev": 635
+    },
+    {
+      "km": 2.2,
+      "elev": 632
+    },
+    {
+      "km": 2.4,
+      "elev": 627
+    },
+    {
+      "km": 2.6,
+      "elev": 638
+    },
+    {
+      "km": 3,
+      "elev": 685
+    },
+    {
+      "km": 3.4,
+      "elev": 707
+    },
+    {
+      "km": 3.9,
+      "elev": 719
+    },
+    {
+      "km": 4.3,
+      "elev": 733
+    },
+    {
+      "km": 4.6,
+      "elev": 756
+    },
+    {
+      "km": 4.7,
+      "elev": 750
+    },
+    {
+      "km": 5.2,
+      "elev": 723
+    },
+    {
+      "km": 5.6,
+      "elev": 684
+    },
+    {
+      "km": 5.8,
+      "elev": 683
+    }
+  ]
+}

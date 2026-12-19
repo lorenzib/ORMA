@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-santa-brigida-cascina-di-monterotondo",
+  "distanceKm": 6.2,
+  "ascentM": 366,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 402
+    },
+    {
+      "km": 0.5,
+      "elev": 476
+    },
+    {
+      "km": 0.9,
+      "elev": 517
+    },
+    {
+      "km": 1.4,
+      "elev": 555
+    },
+    {
+      "km": 1.9,
+      "elev": 616
+    },
+    {
+      "km": 2.4,
+      "elev": 723
+    },
+    {
+      "km": 2.8,
+      "elev": 756
+    },
+    {
+      "km": 3.2,
+      "elev": 759
+    },
+    {
+      "km": 3.5,
+      "elev": 763
+    },
+    {
+      "km": 3.7,
+      "elev": 737
+    },
+    {
+      "km": 4.2,
+      "elev": 647
+    },
+    {
+      "km": 4.6,
+      "elev": 559
+    },
+    {
+      "km": 5.1,
+      "elev": 530
+    },
+    {
+      "km": 5.6,
+      "elev": 487
+    },
+    {
+      "km": 6.1,
+      "elev": 433
+    },
+    {
+      "km": 6.2,
+      "elev": 402
+    }
+  ]
+}
