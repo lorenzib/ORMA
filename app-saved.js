@@ -3,8 +3,10 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
 // The iPhone app's Saved tab: the trails you saved, split into the ones that
 // are good today and the ones that are not, with the reason (out of season, a
 // low match for your dog), and the routes you drew underneath.
-// scripts/build-app.js adds this script to the app's saved.html only; the
-// website never loads it. It shows on saved.html opened plainly; any query or
+// scripts/build-app.js adds this script to the app's saved.html, and the
+// website's saved.html loads it for a phone browser (owner, 17 Dec 2026: the
+// phone website uses the app's Saved); a wider browser keeps the website
+// page. It shows on saved.html opened plainly; any query or
 // hash is the full page as before. The verdicts are the ones Explore shows:
 // the same engine (recommendTrail), the same words (match-verdict.js) and the
 // same season rule (trail-season-words.js). The look is in app-shell.css
@@ -13,6 +15,10 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
   if(window.__ormaAppSaved) return;
   window.__ormaAppSaved = true;
   if(window.location.search || window.location.hash) return;
+  // On the website only a phone-width browser gets this screen; it starts when
+  // the window becomes that narrow. saved.html's own styles show it then.
+  const inApp = document.documentElement.classList.contains('orma-app');
+  const phone = !inApp && typeof window.matchMedia === 'function' ? window.matchMedia('(max-width:700px)') : null;
 
   // Script-written wording goes through i18n.js; the English sentence is its own key.
   function tx(text, vars){
@@ -299,6 +305,12 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
     window.addEventListener('orma-drafts-synced', draw);
   }
 
-  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
-  else start();
+  function boot(){
+    if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', start);
+    else start();
+  }
+  if(phone && !phone.matches && typeof phone.addEventListener === 'function'){
+    const narrowed = event => { if(event.matches){ phone.removeEventListener('change', narrowed); boot(); } };
+    phone.addEventListener('change', narrowed);
+  } else boot();
 })();

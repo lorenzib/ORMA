@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rigolo-chiesa-costa-029",
+  "distanceKm": 5.1,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 699
+    },
+    {
+      "km": 0.4,
+      "elev": 685
+    },
+    {
+      "km": 0.5,
+      "elev": 667
+    },
+    {
+      "km": 0.8,
+      "elev": 668
+    },
+    {
+      "km": 1.2,
+      "elev": 724
+    },
+    {
+      "km": 1.6,
+      "elev": 760
+    },
+    {
+      "km": 1.9,
+      "elev": 791
+    },
+    {
+      "km": 2.3,
+      "elev": 849
+    },
+    {
+      "km": 2.5,
+      "elev": 881
+    },
+    {
+      "km": 2.7,
+      "elev": 871
+    },
+    {
+      "km": 3,
+      "elev": 796
+    },
+    {
+      "km": 3.4,
+      "elev": 791
+    },
+    {
+      "km": 3.8,
+      "elev": 702
+    },
+    {
+      "km": 4.2,
+      "elev": 737
+    },
+    {
+      "km": 4.6,
+      "elev": 670
+    },
+    {
+      "km": 5,
+      "elev": 691
+    },
+    {
+      "km": 5.1,
+      "elev": 699
+    }
+  ]
+}

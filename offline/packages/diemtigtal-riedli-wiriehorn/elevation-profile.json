@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-riedli-wiriehorn",
+  "distanceKm": 10.5,
+  "ascentM": 427,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.8,
+      "elev": 1080
+    },
+    {
+      "km": 1.7,
+      "elev": 1099
+    },
+    {
+      "km": 2.4,
+      "elev": 1116
+    },
+    {
+      "km": 3.2,
+      "elev": 1192
+    },
+    {
+      "km": 4,
+      "elev": 1207
+    },
+    {
+      "km": 4.8,
+      "elev": 1356
+    },
+    {
+      "km": 5.2,
+      "elev": 1395
+    },
+    {
+      "km": 5.6,
+      "elev": 1372
+    },
+    {
+      "km": 6.4,
+      "elev": 1239
+    },
+    {
+      "km": 7.2,
+      "elev": 1180
+    },
+    {
+      "km": 8,
+      "elev": 1147
+    },
+    {
+      "km": 8.8,
+      "elev": 1098
+    },
+    {
+      "km": 9.6,
+      "elev": 1096
+    },
+    {
+      "km": 10.4,
+      "elev": 1030
+    },
+    {
+      "km": 10.5,
+      "elev": 991
+    }
+  ]
+}

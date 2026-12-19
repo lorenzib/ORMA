@@ -62,7 +62,7 @@
   function effectLines(codes) {
     var has = function (c) { return codes.indexOf(c) !== -1; };
     var out = [];
-    if (has('joints') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    if (has('joints') || has('back') || has('recovering')) out.push(t('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if (has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heart', 'Shorter walks with less climb.'));
     if (has('heat') || has('cardiac') || has('overweight')) out.push(t('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
     if (has('vision')) out.push(t('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
@@ -99,7 +99,7 @@
     // What the dog already has is ticked, and the line opens to show it.
     var had = Array.isArray(existing.conditions) ? existing.conditions : [];
     had.forEach(function (code) {
-      var box = aboutStep.querySelector('input[name="hpDfCond"][value="' + (code === 'back' ? 'joints' : code) + '"]');
+      var box = aboutStep.querySelector('input[name="hpDfCond"][value="' + code + '"]');
       if (box) box.checked = true;
     });
     if (health && tickedConditions().length) { health.open = true; paintEffect(); }
@@ -146,10 +146,9 @@
     // Keep what the full wizard or an earlier visit said about the dog
     // (energy, steep ground); name, size, age and health come from here.
     var base = existing && existing.name === (name || existing.name) ? existing : {};
-    // The boxes are the dog's conditions now. "Joints or back" is one box; a
-    // dog that had "back" from the fuller profile keeps it while it is ticked.
+    // The boxes are the dog's conditions now: the same seven as the full
+    // form and Account (owner, 17 Dec 2026), joints and back each their own.
     var conditions = tickedConditions();
-    if (conditions.indexOf('joints') !== -1 && Array.isArray(base.conditions) && base.conditions.indexOf('back') !== -1) conditions.push('back');
     var profile = {
       name: name || t('hp.wizard.yourDogCap', 'Your dog'),
       breed: base.breed || '',

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-pietrabuona-sant-anna",
+  "distanceKm": 9.7,
+  "ascentM": 542,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 129
+    },
+    {
+      "km": 0.8,
+      "elev": 223
+    },
+    {
+      "km": 1.5,
+      "elev": 329
+    },
+    {
+      "km": 2.2,
+      "elev": 419
+    },
+    {
+      "km": 3,
+      "elev": 510
+    },
+    {
+      "km": 3.7,
+      "elev": 595
+    },
+    {
+      "km": 4.4,
+      "elev": 680
+    },
+    {
+      "km": 5.2,
+      "elev": 673
+    },
+    {
+      "km": 5.3,
+      "elev": 681
+    },
+    {
+      "km": 5.9,
+      "elev": 610
+    },
+    {
+      "km": 6.6,
+      "elev": 520
+    },
+    {
+      "km": 7.4,
+      "elev": 428
+    },
+    {
+      "km": 8.1,
+      "elev": 345
+    },
+    {
+      "km": 8.9,
+      "elev": 237
+    },
+    {
+      "km": 9.6,
+      "elev": 143
+    },
+    {
+      "km": 9.7,
+      "elev": 129
+    }
+  ]
+}

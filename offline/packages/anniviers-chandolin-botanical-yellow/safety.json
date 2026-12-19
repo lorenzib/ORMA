@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-chandolin-botanical-yellow",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.6,
+    "ascentM": 172,
+    "highestPointM": 2171,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.251937,
+    "lng": 7.597917,
+    "label": "Chandolin, the tourist office, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The first stretch is the Sierre–Zinal race path, busy on race day in August and with walkers in summer: keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Yellow botanical trail above Chandolin": "Il sentiero botanico giallo sopra Chandolin",
+    "Chandolin, the tourist office, the published start": "Chandolin, l’ufficio turistico, la partenza ufficiale",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The first stretch is the Sierre–Zinal race path, busy on race day in August and with walkers in summer: keep your dog close.": "Il primo tratto è il sentiero della gara Sierre–Zinal, affollato il giorno della corsa ad agosto e d’estate dagli escursionisti: tieni il cane vicino."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a",
+  "distanceKm": 4.3,
+  "ascentM": 122,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 684
+    },
+    {
+      "km": 0.3,
+      "elev": 691
+    },
+    {
+      "km": 0.7,
+      "elev": 681
+    },
+    {
+      "km": 1,
+      "elev": 713
+    },
+    {
+      "km": 1.3,
+      "elev": 728
+    },
+    {
+      "km": 1.6,
+      "elev": 709
+    },
+    {
+      "km": 2,
+      "elev": 755
+    },
+    {
+      "km": 2.1,
+      "elev": 757
+    },
+    {
+      "km": 2.2,
+      "elev": 755
+    },
+    {
+      "km": 2.6,
+      "elev": 721
+    },
+    {
+      "km": 2.9,
+      "elev": 718
+    },
+    {
+      "km": 3.2,
+      "elev": 709
+    },
+    {
+      "km": 3.5,
+      "elev": 683
+    },
+    {
+      "km": 3.6,
+      "elev": 680
+    },
+    {
+      "km": 3.8,
+      "elev": 685
+    },
+    {
+      "km": 4.2,
+      "elev": 689
+    },
+    {
+      "km": 4.3,
+      "elev": 684
+    }
+  ]
+}

@@ -275,11 +275,12 @@
   if (nearbyWalks && cards.parentNode) cards.parentNode.insertBefore(nearbyWalks, cards.nextSibling);
   if (mapStack && !mapStack.querySelector('*:not([hidden])')) mapStack.hidden = true;
 
-  // On a phone and tablet the score card goes into Your dog, after what
-  // matters on the walk (its "Why" link opens it there); on a wide screen it
-  // stays in the side column, in view while the cards change.
+  // On a phone and tablet the score card opens Your dog, before the
+  // description and what matters on the walk, as in the app (owner, 17 Dec
+  // 2026; its "Why" link opens it there); on a wide screen it stays in the
+  // side column, in view while the cards change.
   var movers = [
-    { el: page.querySelector('.td2-plan-stack'), panel: 'dog', first: false }
+    { el: page.querySelector('.td2-plan-stack'), panel: 'dog', first: true }
   ].filter(function (m) { return m.el; });
   movers.forEach(function (m) { m.home = m.el.parentNode; m.next = m.el.nextSibling; });
   function placeMovers() {

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-grimmialp-round-walk",
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 123,
+    "highestPointM": 1316,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Easy",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.565899,
+    "lng": 7.478978,
+    "label": "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About a third of the loop is on quiet hamlet lanes, with a short stretch beside the valley road at Schwenden: keep your dog close there.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The first stretch is a children’s play trail and busy with families at weekends: keep your dog close by the play stations.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-18",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grimmialp round walk from Senggiweid": "Il giro della Grimmialp da Senggiweid",
+    "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start": "Senggiweid alla Grimmialp, presso l’InfoPoint del percorso Grimmimutz, la partenza ufficiale",
+    "About a third of the loop is on quiet hamlet lanes, with a short stretch beside the valley road at Schwenden: keep your dog close there.": "Circa un terzo dell’anello è su stradine tranquille tra le frazioni, con un breve tratto accanto alla strada della valle a Schwenden: lì tieni il cane vicino.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The first stretch is a children’s play trail and busy with families at weekends: keep your dog close by the play stations.": "Il primo tratto è un percorso gioco per bambini, affollato di famiglie nel fine settimana: tieni il cane vicino presso le postazioni."
+  }
+}
