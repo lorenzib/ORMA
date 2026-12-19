@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-chitignano-sgolo-del-rogai",
+  "distanceKm": 9.5,
+  "ascentM": 567,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 584
+    },
+    {
+      "km": 0.7,
+      "elev": 688
+    },
+    {
+      "km": 1.5,
+      "elev": 796
+    },
+    {
+      "km": 2.2,
+      "elev": 898
+    },
+    {
+      "km": 2.9,
+      "elev": 950
+    },
+    {
+      "km": 3.6,
+      "elev": 1018
+    },
+    {
+      "km": 4.3,
+      "elev": 1088
+    },
+    {
+      "km": 4.7,
+      "elev": 1151
+    },
+    {
+      "km": 4.9,
+      "elev": 1127
+    },
+    {
+      "km": 5.6,
+      "elev": 1045
+    },
+    {
+      "km": 6.4,
+      "elev": 983
+    },
+    {
+      "km": 7.1,
+      "elev": 900
+    },
+    {
+      "km": 7.8,
+      "elev": 822
+    },
+    {
+      "km": 8.5,
+      "elev": 719
+    },
+    {
+      "km": 9.2,
+      "elev": 617
+    },
+    {
+      "km": 9.5,
+      "elev": 584
+    }
+  ]
+}

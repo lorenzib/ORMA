@@ -1,0 +1,15 @@
+// tuscany-osm-matraia-marlia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "path 11 from Matraia down through the woods and open slopes of Monte Pisano to Marlia, and back the same way": "il sentiero 11 da Matraia scende tra i boschi e i pendii aperti del Monte Pisano a Marlia, e ritorno per la stessa via",
+  "Path 11 from Matraia to Marlia, through the woods and open slopes of Monte Pisano: 7.6 km there and back with 265 m of climb, about 2 h 35.": "Il sentiero 11 da Matraia a Marlia, tra i boschi e i pendii aperti del Monte Pisano: 7,6 km andata e ritorno con 265 m di dislivello, circa 2 h 35.",
+  "Start at Matraia: 3.8 km and about 20 m down to Marlia, then the same way back, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.": "Parti da Matraia: 3,8 km e circa 20 m di discesa fino a Marlia, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurate da ORMA. Abbastanza bassa da percorrere tutto l’anno; nelle giornate calde d’estate parti presto.",
+  "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
+  "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
+  "Matraia, where path 11 starts": "Matraia, dove parte il sentiero 11",
+  "Route map of Matraia to Marlia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Matraia a Marlia: il tracciato e la salita, disegnati da ORMA",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Start at Matraia. Path 11 starts here: follow its red and white waymarks.": "Parti da Matraia. Il sentiero 11 parte da qui: segui i suoi segnavia bianco-rossi.",
+  "Follow the waymarks of path 11 to Marlia. Come back the same way.": "Segui i segnavia del sentiero 11 fino a Marlia. Torna per la stessa via.",
+  "Path 11 waymarks from Matraia; Marlia; back the same way.": "Segnavia del sentiero 11 da Matraia; Marlia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

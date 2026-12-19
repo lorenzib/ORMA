@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-cucigliana-campo-dei-lupi",
+  "distanceKm": 2.1,
+  "ascentM": 165,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 18
+    },
+    {
+      "km": 0.2,
+      "elev": 33
+    },
+    {
+      "km": 0.4,
+      "elev": 63
+    },
+    {
+      "km": 0.5,
+      "elev": 69
+    },
+    {
+      "km": 0.7,
+      "elev": 92
+    },
+    {
+      "km": 0.8,
+      "elev": 116
+    },
+    {
+      "km": 1,
+      "elev": 168
+    },
+    {
+      "km": 1.1,
+      "elev": 183
+    },
+    {
+      "km": 1.2,
+      "elev": 147
+    },
+    {
+      "km": 1.3,
+      "elev": 121
+    },
+    {
+      "km": 1.5,
+      "elev": 92
+    },
+    {
+      "km": 1.7,
+      "elev": 67
+    },
+    {
+      "km": 1.8,
+      "elev": 57
+    },
+    {
+      "km": 2,
+      "elev": 34
+    },
+    {
+      "km": 2.1,
+      "elev": 20
+    }
+  ]
+}

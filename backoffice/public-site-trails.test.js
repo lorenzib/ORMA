@@ -1006,8 +1006,29 @@ describe('the existing-site verification boundary',()=>{
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
     // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
     // Apennines and foothills.
-    expect(catalogue).toHaveLength(3483);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3481);
+    // Then 3494 and 3492 with 11 walks on numbered red-and-white CAI paths
+    // that carry a CAI grade (owner, 15 Dec: graded paths count as official
+    // CAI paths), drawn from the OSM line with all figures measured by ORMA
+    // (OSM east lane)
+    // Then 3497 and 3495 with 3 walks on the purple-and-white paths of the
+    // Attimis and Faedis path map, the communes’ own network (owner rule of
+    // 15 Dec: a commune page names the route), drawn from the OSM line with
+    // all figures measured by ORMA (OSM east lane)
+    // Then 3509 and 3507 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3510 and 3508 with 1 walk on SAT register paths (OSM east lane)
+    // Then 3517 and 3515 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3518 and 3516 with 1 walk on a path of the Veneto list of alpine
+    // paths (DGR 952/2016), drawn from the OSM line with all figures
+    // measured by ORMA (OSM east lane)
+    // Then 3541 and 3539 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3556 and 3554 with more walks in Provence & Côte d’Azur: the red
+    // rocks of the Estérel above the sea, and the lakes and oak woods of
+    // the Pays de Fayence.
+    expect(catalogue).toHaveLength(3556);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3554);
   });
 
   test('requires the artwork the public trail page needs',()=>{

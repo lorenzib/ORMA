@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-cap-dramont-saint-raphael",
+  "distanceKm": 3.7,
+  "ascentM": 151,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 5
+    },
+    {
+      "km": 0.3,
+      "elev": 13
+    },
+    {
+      "km": 0.6,
+      "elev": 42
+    },
+    {
+      "km": 0.9,
+      "elev": 62
+    },
+    {
+      "km": 1.1,
+      "elev": 96
+    },
+    {
+      "km": 1.2,
+      "elev": 106
+    },
+    {
+      "km": 1.4,
+      "elev": 89
+    },
+    {
+      "km": 1.7,
+      "elev": 33
+    },
+    {
+      "km": 2,
+      "elev": 45
+    },
+    {
+      "km": 2.3,
+      "elev": 19
+    },
+    {
+      "km": 2.6,
+      "elev": 22
+    },
+    {
+      "km": 2.9,
+      "elev": 31
+    },
+    {
+      "km": 3.2,
+      "elev": 48
+    },
+    {
+      "km": 3.4,
+      "elev": 28
+    },
+    {
+      "km": 3.7,
+      "elev": 4
+    }
+  ]
+}
