@@ -279728,6 +279728,1247 @@
       ],
       startPoint: { lat: 44.019345, lng: 10.989996, label: "Badia a Taona, where path 117 starts" },
       desc: "Path 117 from Badia a Taona to Santo Stefano a Monachino, through the woods and open slopes of the Pistoia mountains: 13.1 km there and back with 637 m of climb, about 5 h."
+    },
+    'apennines-le-valcelle-round-405': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Le Valcelle – Le Valcelle”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Piobbico (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: 75 m on tertiary or bigger roads (under 300 m); lanes 7%; 4.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 405 (relation 1538657, operator Club Alpino Italiano, cai_scale E), 9.6 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 320–743 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 80% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Valcelle (Piobbico)",
+      distance: 9.6,
+      elevation: 558,
+      hours: '4.17',
+      routeShape: 'loop',
+      routeShapeNote: "CAI path 405 is a waymarked loop of 9.6 km from Le Valcelle, with 558 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Valcelle (Piobbico), at about 332 m. The red and white signs for CAI path 405 start here.",
+        "sequence": "Follow the signs for CAI path 405 through the woods, past Chiesa di Sant'Antonio, and round back to Le Valcelle.",
+        "switches": "CAI path 405 signs at Le Valcelle; Chiesa di Sant'Antonio; back to Le Valcelle.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 405 (relation 1538657), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1538657",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.6 km from Le Valcelle, Piobbico, where CAI path 405 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it; the stored line is drawn on 25 OSM ways along the published line, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 405 from Le Valcelle, past Chiesa di Sant'Antonio, and back to Le Valcelle, as the waymarks number it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 405: 9.6 km round from Le Valcelle, between about 320 m and 743 m, grade E, with 558 m of climb, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 405 (relation 1538657): OpenStreetMap hiking route 1538657 · ref 405 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","The path crosses or follows a road for about 75 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked loop: from Le Valcelle (about 332 m) CAI path 405 goes through the woods past Chiesa di Sant'Antonio and back to the start, between about 320 m and 743 m.",
+      waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Piobbico the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Le Valcelle: 9.6 km round with about 558 m of climb, about 4 h 10, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 405: Le Valcelle – Le Valcelle (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1538657" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 405 (relation 1538657), the waymarked line", url: "https://www.openstreetmap.org/relation/1538657" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.587729, lng: 12.530738, label: "Le Valcelle, Piobbico, where CAI path 405 starts" },
+      desc: "CAI path 405, a waymarked loop from Le Valcelle through the woods past Chiesa di Sant'Antonio, back to the start: 9.6 km round with 558 m of climb, about 4 h 10."
+    },
+    'apennines-serravalle-di-carda-chiesa-di-san-luca-225': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Serravalle di Carda – Chiesa di San Luca”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Apecchio and Cagli (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 8%; 4.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 225 (relation 1538728, operator Club Alpino Italiano, cai_scale E), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 666–807 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 57% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Serravalle di Carda – Chiesa di San Luca (Apecchio)",
+      distance: 8.6,
+      elevation: 335,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 225 runs one way, from Serravalle di Carda to Chiesa di San Luca (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 335 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Serravalle di Carda (Apecchio), at about 725 m. The red and white signs for CAI path 225 start here.",
+        "sequence": "Follow the signs for CAI path 225 past Cascata della Cornacchia to Chiesa di San Luca. Come back the same way.",
+        "switches": "CAI path 225 signs at Serravalle di Carda; Cascata della Cornacchia; Chiesa di San Luca; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 225 (relation 1538728), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1538728",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Serravalle di Carda, Apecchio, where CAI path 225 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 225 from Serravalle di Carda to Chiesa di San Luca, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 225 one way: 4.3 km from Serravalle di Carda (about 725 m) to Chiesa di San Luca (about 666 m), grade E. There and back on the same path: 8.6 km with 335 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 225 (relation 1538728): OpenStreetMap hiking route 1538728 · ref 225 · to Serravalle di Carda · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 4.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Serravalle di Carda (about 725 m) CAI path 225 runs through the woods past Cascata della Cornacchia to Chiesa di San Luca (about 666 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Apecchio and Cagli the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Serravalle di Carda: 4.3 km and about 139 m up to Chiesa di San Luca, then the same way back, about 3 h 05 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 225: Serravalle di Carda – Chiesa di San Luca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1538728" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 225 (relation 1538728), the waymarked line", url: "https://www.openstreetmap.org/relation/1538728" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.539845, lng: 12.501339, label: "Serravalle di Carda, Apecchio, where CAI path 225 starts" },
+      desc: "CAI path 225 from Serravalle di Carda along through the woods past Cascata della Cornacchia to Chiesa di San Luca, and back the same way: 8.6 km there and back with 335 m of climb, about 3 h 05."
+    },
+    'apennines-col-lungo-prato-del-conte-228': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Col Lungo – Prato del Conte”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Apecchio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; 4.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 228 (relation 1538759, operator Club Alpino Italiano, cai_scale E), 2.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,002–1,138 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col Lungo – Prato del Conte (Apecchio)",
+      distance: 4.5,
+      elevation: 330,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 228 runs one way, from Col Lungo to Prato del Conte (2.2 km). ORMA walks it there and back on the same path: 4.5 km with 330 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Col Lungo (Apecchio), at about 1,002 m. The red and white signs for CAI path 228 start here.",
+        "sequence": "Follow the signs for CAI path 228 to Prato del Conte. Come back the same way.",
+        "switches": "CAI path 228 signs at Col Lungo; Prato del Conte; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 228 (relation 1538759), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1538759",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from Col Lungo, Apecchio, where CAI path 228 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 228 from Col Lungo to Prato del Conte, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 228 one way: 2.2 km from Col Lungo (about 1,002 m) to Prato del Conte (about 1,063 m), grade E. There and back on the same path: 4.5 km with 330 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 228 (relation 1538759): OpenStreetMap hiking route 1538759 · ref 228 · to Prato del Conte · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Col Lungo (about 1,002 m) CAI path 228 runs through the woods to Prato del Conte (about 1,063 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Apecchio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Col Lungo: 2.2 km and about 197 m up to Prato del Conte, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 228: Col Lungo – Prato del Conte (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1538759" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 228 (relation 1538759), the waymarked line", url: "https://www.openstreetmap.org/relation/1538759" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.556788, lng: 12.497021, label: "Col Lungo, Apecchio, where CAI path 228 starts" },
+      desc: "CAI path 228 from Col Lungo along through the woods to Prato del Conte, and back the same way: 4.5 km there and back with 330 m of climb, about 2 h 20."
+    },
+    'apennines-rio-vitoschio-colluccio-230': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Rio Vitoschio – Colluccio”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Piobbico and Apecchio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; 9.0 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 230 (relation 1539935, operator Club Alpino Italiano, cai_scale E), 5.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 362–784 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 87% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rio Vitoschio – Colluccio (Piobbico)",
+      distance: 10.5,
+      elevation: 594,
+      hours: '4.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 230 runs one way, from Rio Vitoschio to Colluccio (5.3 km). ORMA walks it there and back on the same path: 10.5 km with 594 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rio Vitoschio (Piobbico), at about 362 m; there is a car park. The red and white signs for CAI path 230 start here.",
+        "sequence": "Follow the signs for CAI path 230 past Grotta del Pennato to Colluccio. Come back the same way.",
+        "switches": "CAI path 230 signs at Rio Vitoschio; Grotta del Pennato; Colluccio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 230 (relation 1539935), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1539935",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.3 km from Rio Vitoschio, Piobbico, where CAI path 230 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 10.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 230 from Rio Vitoschio to Colluccio, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 230 one way: 5.3 km from Rio Vitoschio (about 362 m) to Colluccio (about 752 m), grade E. There and back on the same path: 10.5 km with 594 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 230 (relation 1539935): OpenStreetMap hiking route 1539935 · ref 230 · to Colluccio · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 9.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Rio Vitoschio (about 362 m) CAI path 230 climbs through the woods past Grotta del Pennato to Colluccio (about 752 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Piobbico and Apecchio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Rio Vitoschio: 5.3 km and about 491 m up to Colluccio, then the same way back, about 4 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 230: Rio Vitoschio – Colluccio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1539935" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 230 (relation 1539935), the waymarked line", url: "https://www.openstreetmap.org/relation/1539935" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.582958, lng: 12.491111, label: "Rio Vitoschio, Piobbico, where CAI path 230 starts" },
+      desc: "CAI path 230 from Rio Vitoschio up through the woods past Grotta del Pennato to Colluccio, and back the same way: 10.5 km there and back with 594 m of climb, about 4 h 30."
+    },
+    'apennines-pian-del-monte-casa-crescentini-333': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Pian del Monte – Casa Crescentini”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Urbino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: 50 m on tertiary or bigger roads (under 300 m); lanes 0%; no T2. The line is OSM hiking route 333 (relation 2797097, operator Club Alpino Italiano, cai_scale E), 3.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 320–545 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 31% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian del Monte – Casa Crescentini (Urbino)",
+      distance: 7.7,
+      elevation: 293,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 333 runs one way, from Pian del Monte to Casa Crescentini (3.9 km). ORMA walks it there and back on the same path: 7.7 km with 293 m of climb, about 2 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pian del Monte (Urbino), at about 545 m. The red and white signs for CAI path 333 start here.",
+        "sequence": "Follow the signs for CAI path 333 to Casa Crescentini. Come back the same way.",
+        "switches": "CAI path 333 signs at Pian del Monte; Casa Crescentini; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 333 (relation 2797097), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2797097",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from Pian del Monte, Urbino, where CAI path 333 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 333 from Pian del Monte to Casa Crescentini, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 333 one way: 3.9 km from Pian del Monte (about 545 m) to Casa Crescentini (about 324 m), grade E. There and back on the same path: 7.7 km with 293 m of climb in all, about 2 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 333 (relation 2797097): OpenStreetMap hiking route 2797097 · ref 333 · to Casa Crescentini · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The path crosses or follows a road for about 50 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Pian del Monte (about 545 m) CAI path 333 drops through woods and clearings to Casa Crescentini (about 324 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Urbino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pian del Monte: 3.9 km and about 36 m up to Casa Crescentini, then the same way back, about 2 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 333: Pian del Monte – Casa Crescentini (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2797097" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 333 (relation 2797097), the waymarked line", url: "https://www.openstreetmap.org/relation/2797097" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.72559, lng: 12.707643, label: "Pian del Monte, Urbino, where CAI path 333 starts" },
+      desc: "CAI path 333 from Pian del Monte down through woods and clearings to Casa Crescentini, and back the same way: 7.7 km there and back with 293 m of climb, about 2 h 45."
+    },
+    'apennines-san-vitale-casa-nuova-pianello-331': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “San Vitale – Casa Nuova Pianello”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Urbino (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 1%; 2.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 331 (relation 3225017, operator Club Alpino Italiano, cai_scale E), 4.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 498–630 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 7% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Vitale – Casa Nuova Pianello (Urbino)",
+      distance: 8.3,
+      elevation: 291,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 331 runs one way, from San Vitale to Casa Nuova Pianello (4.1 km). ORMA walks it there and back on the same path: 8.3 km with 291 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Vitale (Urbino), at about 515 m. The red and white signs for CAI path 331 start here.",
+        "sequence": "Follow the signs for CAI path 331 past Colla Romana to Casa Nuova Pianello. Come back the same way.",
+        "switches": "CAI path 331 signs at San Vitale; Colla Romana; Casa Nuova Pianello; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 331 (relation 3225017), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3225017",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from San Vitale, Urbino, where CAI path 331 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 331 from San Vitale to Casa Nuova Pianello, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 331 one way: 4.1 km from San Vitale (about 515 m) to Casa Nuova Pianello (about 630 m), grade E. There and back on the same path: 8.3 km with 291 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 331 (relation 3225017): OpenStreetMap hiking route 3225017 · ref 331 · to Loc Casa Nuova Pianello · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 7,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from San Vitale (about 515 m) CAI path 331 runs across open slopes and pastures past Colla Romana to Casa Nuova Pianello (about 630 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Urbino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at San Vitale: 4.1 km and about 204 m up to Casa Nuova Pianello, then the same way back, about 2 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 331: San Vitale – Casa Nuova Pianello (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3225017" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 331 (relation 3225017), the waymarked line", url: "https://www.openstreetmap.org/relation/3225017" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.720162, lng: 12.709468, label: "San Vitale, Urbino, where CAI path 331 starts" },
+      desc: "CAI path 331 from San Vitale along across open slopes and pastures past Colla Romana to Casa Nuova Pianello, and back the same way: 8.3 km there and back with 291 m of climb, about 2 h 50."
+    },
+    'apennines-fonte-picella-san-lazzaro-341': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Fonte Picella – San Lazzaro”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Fossombrone (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 2%; 2.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 341 (relation 3834419, operator Club Alpino Italiano, cai_scale E), 3.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 138–637 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 1% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fonte Picella – San Lazzaro (Fossombrone)",
+      distance: 6.1,
+      elevation: 491,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 341 runs one way, from Fonte Picella to San Lazzaro (3.1 km). ORMA walks it there and back on the same path: 6.1 km with 491 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fonte Picella (Fossombrone), at about 637 m. The red and white signs for CAI path 341 start here.",
+        "sequence": "Follow the signs for CAI path 341 to San Lazzaro. Come back the same way.",
+        "switches": "CAI path 341 signs at Fonte Picella; San Lazzaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 341 (relation 3834419), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3834419",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Fonte Picella, Fossombrone, where CAI path 341 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 341 from Fonte Picella to San Lazzaro, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 341 one way: 3.1 km from Fonte Picella (about 637 m) to San Lazzaro (about 138 m), grade E. There and back on the same path: 6.1 km with 491 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 341 (relation 3834419): OpenStreetMap hiking route 3834419 · ref 341 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 1,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Fonte Picella (about 637 m) CAI path 341 drops across open slopes and pastures to San Lazzaro (about 138 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Fossombrone the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fonte Picella: 3.1 km and about 0 m up to San Lazzaro, then the same way back, about 3 h 25 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 341: Fonte Picella – San Lazzaro (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3834419" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 341 (relation 3834419), the waymarked line", url: "https://www.openstreetmap.org/relation/3834419" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.699301, lng: 12.768428, label: "Fonte Picella, Fossombrone, where CAI path 341 starts" },
+      desc: "CAI path 341 from Fonte Picella down across open slopes and pastures to San Lazzaro, and back the same way: 6.1 km there and back with 491 m of climb, about 3 h 25."
+    },
+    'apennines-cesana-bassa-san-lazzaro-342': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Cesana Bassa – San Lazzaro”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Fossombrone (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 3%; 2.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 342 (relation 3837600, operator Club Alpino Italiano, cai_scale E), 2.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 138–553 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (14% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cesana Bassa – San Lazzaro (Fossombrone)",
+      distance: 5.8,
+      elevation: 415,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 342 runs one way, from Cesana Bassa to San Lazzaro (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 415 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cesana Bassa (Fossombrone), at about 553 m; there is a car park. The red and white signs for CAI path 342 start here.",
+        "sequence": "Follow the signs for CAI path 342 to San Lazzaro. Come back the same way.",
+        "switches": "CAI path 342 signs at Cesana Bassa; San Lazzaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 342 (relation 3837600), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3837600",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Cesana Bassa, Fossombrone, where CAI path 342 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 342 from Cesana Bassa to San Lazzaro, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 342 one way: 2.9 km from Cesana Bassa (about 553 m) to San Lazzaro (about 138 m), grade E. There and back on the same path: 5.8 km with 415 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 342 (relation 3837600): OpenStreetMap hiking route 3837600 · ref 342 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Cesana Bassa (about 553 m) CAI path 342 drops across open slopes and pastures to San Lazzaro (about 138 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way (Sorgente Acquasanta); check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Fossombrone the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cesana Bassa: 2.9 km and about 0 m up to San Lazzaro, then the same way back, about 2 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 342: Cesana Bassa – San Lazzaro (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3837600" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 342 (relation 3837600), the waymarked line", url: "https://www.openstreetmap.org/relation/3837600" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.700728, lng: 12.777241, label: "Cesana Bassa, Fossombrone, where CAI path 342 starts" },
+      desc: "CAI path 342 from Cesana Bassa down across open slopes and pastures to San Lazzaro, and back the same way: 5.8 km there and back with 415 m of climb, about 2 h 55."
+    },
+    'apennines-piaggiasecca-passo-porraia-136b': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Piaggiasecca – Passo Porraia”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sassoferrato (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 1%; 0.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 136B (relation 5423252, operator Cai Fabriano, cai_scale E), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 644–930 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 87% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piaggiasecca – Passo Porraia (Sassoferrato)",
+      distance: 5.5,
+      elevation: 337,
+      hours: '2.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 136B runs one way, from Piaggiasecca to Passo Porraia (2.8 km). ORMA walks it there and back on the same path: 5.5 km with 337 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Piaggiasecca (Sassoferrato), at about 644 m. The red and white signs for CAI path 136B start here.",
+        "sequence": "Follow the signs for CAI path 136B to Passo Porraia. Come back the same way.",
+        "switches": "CAI path 136B signs at Piaggiasecca; Passo Porraia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 136B (relation 5423252), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5423252",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Piaggiasecca, Sassoferrato, where CAI path 136B starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 136B from Piaggiasecca to Passo Porraia, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 136B one way: 2.8 km from Piaggiasecca (about 644 m) to Passo Porraia (about 930 m), grade E. There and back on the same path: 5.5 km with 337 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 136B (relation 5423252): OpenStreetMap hiking route 5423252 · ref 136B · operator Cai Fabriano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Piaggiasecca (about 644 m) CAI path 136B climbs through the woods to Passo Porraia (about 930 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Sassoferrato the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Piaggiasecca: 2.8 km and about 308 m up to Passo Porraia, then the same way back, about 2 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 136B: Piaggiasecca – Passo Porraia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5423252" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 136B (relation 5423252), the waymarked line", url: "https://www.openstreetmap.org/relation/5423252" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.377442, lng: 12.782917, label: "Piaggiasecca, Sassoferrato, where CAI path 136B starts" },
+      desc: "CAI path 136B from Piaggiasecca up through the woods to Passo Porraia, and back the same way: 5.5 km there and back with 337 m of climb, about 2 h 30."
+    },
+    'apennines-la-forchetta-serra-sant-abbondio-273': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “La Forchetta – Serra Sant'Abbondio”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Serra Sant'Abbondio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; 0.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 273 (relation 7411150, operator Club Alpino Italiano, cai_scale E), 6.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 499–941 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 38% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Forchetta – Serra Sant'Abbondio (Serra Sant'Abbondio)",
+      distance: 12.5,
+      elevation: 624,
+      hours: '4.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 273 runs one way, from La Forchetta to Serra Sant'Abbondio (6.3 km). ORMA walks it there and back on the same path: 12.5 km with 624 m of climb, about 4 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Forchetta (Serra Sant'Abbondio), at about 777 m. The red and white signs for CAI path 273 start here.",
+        "sequence": "Follow the signs for CAI path 273 past Monte Val Canale and Rifugio della Gingualdese to Serra Sant'Abbondio. Come back the same way.",
+        "switches": "CAI path 273 signs at La Forchetta; Monte Val Canale; Rifugio della Gingualdese; Serra Sant'Abbondio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 273 (relation 7411150), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7411150",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from La Forchetta, Serra Sant'Abbondio, where CAI path 273 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 12.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 273 from La Forchetta to Serra Sant'Abbondio, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 273 one way: 6.3 km from La Forchetta (about 777 m) to Serra Sant'Abbondio (about 499 m), grade E. There and back on the same path: 12.5 km with 624 m of climb in all, about 4 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 273 (relation 7411150): OpenStreetMap hiking route 7411150 · ref 273 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from La Forchetta (about 777 m) CAI path 273 drops through woods and clearings past Monte Val Canale and Rifugio della Gingualdese to Serra Sant'Abbondio (about 499 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Serra Sant'Abbondio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at La Forchetta: 6.3 km and about 177 m up to Serra Sant'Abbondio, then the same way back, about 4 h 55 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 273: La Forchetta – Serra Sant'Abbondio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7411150" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 273 (relation 7411150), the waymarked line", url: "https://www.openstreetmap.org/relation/7411150" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.475584, lng: 12.727578, label: "La Forchetta, Serra Sant'Abbondio, where CAI path 273 starts" },
+      desc: "CAI path 273 from La Forchetta down through woods and clearings past Monte Val Canale and Rifugio della Gingualdese to Serra Sant'Abbondio, and back the same way: 12.5 km there and back with 624 m of climb, about 4 h 55."
+    },
+    'apennines-cimate-di-rave-serra-sant-abbondio-vp': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Via dei Pastori”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Frontone and Serra Sant'Abbondio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 2%; 8.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route VP (relation 7411291, operator Club Alpino Italiano, cai_scale E), 7.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 522–882 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (11% shared cells; ends checked against every catalogue walk). Shade 51% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cimate di Rave – Serra Sant'Abbondio (Frontone)",
+      distance: 15.2,
+      elevation: 660,
+      hours: '5.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path VP runs one way, from Cimate di Rave to Serra Sant'Abbondio (7.6 km). ORMA walks it there and back on the same path: 15.2 km with 660 m of climb, about 5 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cimate di Rave (Frontone), at about 810 m. The red and white signs for CAI path VP start here.",
+        "sequence": "Follow the signs for CAI path VP past Rifugio della Gingualdese and Monte Mura to Serra Sant'Abbondio. Come back the same way.",
+        "switches": "CAI path VP signs at Cimate di Rave; Rifugio della Gingualdese; Monte Mura; Serra Sant'Abbondio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route VP (relation 7411291), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7411291",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.6 km from Cimate di Rave, Frontone, where CAI path VP starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 15.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path VP from Cimate di Rave to Serra Sant'Abbondio, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path VP one way: 7.6 km from Cimate di Rave (about 810 m) to Serra Sant'Abbondio (about 522 m), grade E. There and back on the same path: 15.2 km with 660 m of climb in all, about 5 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route VP (relation 7411291): OpenStreetMap hiking route 7411291 · name Via dei Pastori · ref VP · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 8.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Cimate di Rave (about 810 m) CAI path VP drops through woods and clearings past Rifugio della Gingualdese and Monte Mura to Serra Sant'Abbondio (about 522 m).",
+      waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Frontone and Serra Sant'Abbondio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cimate di Rave: 7.6 km and about 186 m up to Serra Sant'Abbondio, then the same way back, about 5 h 35 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path VP: Via dei Pastori (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7411291" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route VP (relation 7411291), the waymarked line", url: "https://www.openstreetmap.org/relation/7411291" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.479754, lng: 12.728604, label: "Cimate di Rave, Frontone, where CAI path VP starts" },
+      desc: "CAI path VP from Cimate di Rave down through woods and clearings past Rifugio della Gingualdese and Monte Mura to Serra Sant'Abbondio, and back the same way: 15.2 km there and back with 660 m of climb, about 5 h 35."
+    },
+    'apennines-edicola-dei-reduci-pian-dell-angelo-181b': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Edicola dei Reduci – Pian dell'Angelo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sassoferrato (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 181B (relation 7413501, operator Club Alpino Italiano, cai_scale E), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 460–610 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 44% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Edicola dei Reduci – Pian dell'Angelo (Sassoferrato)",
+      distance: 4.6,
+      elevation: 176,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 181B runs one way, from Edicola dei Reduci to Pian dell'Angelo (2.3 km). ORMA walks it there and back on the same path: 4.6 km with 176 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Edicola dei Reduci (Sassoferrato), at about 462 m; there is a car park. The red and white signs for CAI path 181B start here.",
+        "sequence": "Follow the signs for CAI path 181B to Pian dell'Angelo. Come back the same way.",
+        "switches": "CAI path 181B signs at Edicola dei Reduci; Pian dell'Angelo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 181B (relation 7413501), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7413501",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Edicola dei Reduci, Sassoferrato, where CAI path 181B starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 181B from Edicola dei Reduci to Pian dell'Angelo, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 181B one way: 2.3 km from Edicola dei Reduci (about 462 m) to Pian dell'Angelo (about 610 m), grade E. There and back on the same path: 4.6 km with 176 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 181B (relation 7413501): OpenStreetMap hiking route 7413501 · ref 181B · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 44,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Edicola dei Reduci (about 462 m) CAI path 181B climbs through woods and clearings to Pian dell'Angelo (about 610 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Sassoferrato the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Edicola dei Reduci: 2.3 km and about 163 m up to Pian dell'Angelo, then the same way back, about 1 h 35 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 181B: Edicola dei Reduci – Pian dell'Angelo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7413501" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 181B (relation 7413501), the waymarked line", url: "https://www.openstreetmap.org/relation/7413501" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.486987, lng: 12.810355, label: "Edicola dei Reduci, Sassoferrato, where CAI path 181B starts" },
+      desc: "CAI path 181B from Edicola dei Reduci up through woods and clearings to Pian dell'Angelo, and back the same way: 4.6 km there and back with 176 m of climb, about 1 h 35."
+    },
+    'apennines-edicola-dei-reduci-poggio-le-pratelle-182': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Edicola dei Reduci – Poggio le Pratelle”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sassoferrato (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 182 (relation 7413505, operator Club Alpino Italiano, cai_scale E), 2.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 455–749 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (5% shared cells; ends checked against every catalogue walk). Shade 80% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Edicola dei Reduci – Poggio le Pratelle (Sassoferrato)",
+      distance: 5,
+      elevation: 287,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 182 runs one way, from Edicola dei Reduci to Poggio le Pratelle (2.5 km). ORMA walks it there and back on the same path: 5.0 km with 287 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Edicola dei Reduci (Sassoferrato), at about 462 m; there is a car park. The red and white signs for CAI path 182 start here.",
+        "sequence": "Follow the signs for CAI path 182 to Poggio le Pratelle. Come back the same way.",
+        "switches": "CAI path 182 signs at Edicola dei Reduci; Poggio le Pratelle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 182 (relation 7413505), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7413505",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Edicola dei Reduci, Sassoferrato, where CAI path 182 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 182 from Edicola dei Reduci to Poggio le Pratelle, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 182 one way: 2.5 km from Edicola dei Reduci (about 462 m) to Poggio le Pratelle (about 749 m), grade E. There and back on the same path: 5.0 km with 287 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 182 (relation 7413505): OpenStreetMap hiking route 7413505 · ref 182 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Edicola dei Reduci (about 462 m) CAI path 182 climbs through the woods to Poggio le Pratelle (about 749 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Sassoferrato the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Edicola dei Reduci: 2.5 km and about 287 m up to Poggio le Pratelle, then the same way back, about 2 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 182: Edicola dei Reduci – Poggio le Pratelle (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7413505" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 182 (relation 7413505), the waymarked line", url: "https://www.openstreetmap.org/relation/7413505" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.486987, lng: 12.810355, label: "Edicola dei Reduci, Sassoferrato, where CAI path 182 starts" },
+      desc: "CAI path 182 from Edicola dei Reduci up through the woods to Poggio le Pratelle, and back the same way: 5.0 km there and back with 287 m of climb, about 2 h 10."
+    },
+    'apennines-prima-cappelluccia-sant-ubaldo-257': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Monte Ingino”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Gubbio (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 4%; no T2. The line is OSM hiking route 257 (relation 7428738, operator Club Alpino Italiano, cai_scale E), 3.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 639–870 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prima Cappelluccia – Sant'Ubaldo (Gubbio)",
+      distance: 6,
+      elevation: 350,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 257 runs one way, from Prima Cappelluccia to Sant'Ubaldo (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 350 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Prima Cappelluccia (Gubbio), at about 639 m; there is a car park. The red and white signs for CAI path 257 start here.",
+        "sequence": "Follow the signs for CAI path 257 past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo. Come back the same way.",
+        "switches": "CAI path 257 signs at Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; Sant'Ubaldo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 257 (relation 7428738), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7428738",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Prima Cappelluccia, Gubbio, where CAI path 257 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 257 from Prima Cappelluccia to Sant'Ubaldo, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 257 one way: 3.0 km from Prima Cappelluccia (about 639 m) to Sant'Ubaldo (about 755 m), grade E. There and back on the same path: 6.0 km with 350 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 257 (relation 7428738): OpenStreetMap hiking route 7428738 · name Monte Ingino · ref 257 · to Intersezione percorso 251 · operator Club Alpino Italiano · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Umbria, Natura 2000 management plans: no measure for walkers’ dogs (only stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Prima Cappelluccia (about 639 m) CAI path 257 runs through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo (about 755 m).",
+      waterDescription: "OSM maps 5 fountains or springs on the way (Fonte di Sant'Ubaldo); check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Gubbio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Prima Cappelluccia: 3.0 km and about 233 m up to Sant'Ubaldo, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 257: Monte Ingino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7428738" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 257 (relation 7428738), the waymarked line", url: "https://www.openstreetmap.org/relation/7428738" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.352853, lng: 12.584496, label: "Prima Cappelluccia, Gubbio, where CAI path 257 starts" },
+      desc: "CAI path 257 from Prima Cappelluccia along through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo, and back the same way: 6.0 km there and back with 350 m of climb, about 2 h 35."
+    },
+    'apennines-pianello-chiesa-di-san-luca-si': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Pianello – Chiesa di San Luca”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Cagli (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 26%; 7.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route SI (relation 7462142, cai_scale E), 5.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 413–770 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (1% shared cells; ends checked against every catalogue walk). Shade 60% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pianello – Chiesa di San Luca (Cagli)",
+      distance: 10.7,
+      elevation: 721,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path SI runs one way, from Pianello to Chiesa di San Luca (5.4 km). ORMA walks it there and back on the same path: 10.7 km with 721 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pianello (Cagli), at about 415 m. The red and white signs for waymarked path SI start here.",
+        "sequence": "Follow the signs for waymarked path SI past Arco di Fondarca, Fondarca and Grotta delle Nottole to Chiesa di San Luca. Come back the same way.",
+        "switches": "Waymarked path SI signs at Pianello; Arco di Fondarca; Fondarca; Grotta delle Nottole; Chiesa di San Luca; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route SI (relation 7462142), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7462142",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Pianello, Cagli, where waymarked path SI starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path SI from Pianello to Chiesa di San Luca, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path SI one way: 5.4 km from Pianello (about 415 m) to Chiesa di San Luca (about 666 m), grade E. There and back on the same path: 10.7 km with 721 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route SI (relation 7462142): OpenStreetMap hiking route 7462142 · ref SI · to Pieia · cai_scale E · network nwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 60,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 7.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 26% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path: from Pianello (about 415 m) waymarked path SI climbs through the woods past Arco di Fondarca, Fondarca and Grotta delle Nottole to Chiesa di San Luca (about 666 m).",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In Cagli the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pianello: 5.4 km and about 488 m up to Chiesa di San Luca, then the same way back, about 5 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path SI: Pianello – Chiesa di San Luca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7462142" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route SI (relation 7462142), the waymarked line", url: "https://www.openstreetmap.org/relation/7462142" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.5152, lng: 12.55673, label: "Pianello, Cagli, where waymarked path SI starts" },
+      desc: "Waymarked path SI from Pianello up through the woods past Arco di Fondarca, Fondarca and Grotta delle Nottole to Chiesa di San Luca, and back the same way: 10.7 km there and back with 721 m of climb, about 5 h 10."
+    },
+    'apennines-oratorio-del-carmine-valle-di-cacciata-461': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Oratorio del Carmine – Valle di Cacciata”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Urbania (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 6%; no T2. The line is OSM hiking route 461 (relation 9396359, cai_scale T), 6.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 267–757 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 32% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oratorio del Carmine – Valle di Cacciata (Urbania)",
+      distance: 12.8,
+      elevation: 522,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 461 runs one way, from Oratorio del Carmine to Valle di Cacciata (6.4 km). ORMA walks it there and back on the same path: 12.8 km with 522 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oratorio del Carmine (Urbania), at about 277 m. The red and white signs for waymarked path 461 start here.",
+        "sequence": "Follow the signs for waymarked path 461 to Valle di Cacciata. Come back the same way.",
+        "switches": "Waymarked path 461 signs at Oratorio del Carmine; Valle di Cacciata; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 461 (relation 9396359), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9396359",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.4 km from Oratorio del Carmine, Urbania, where waymarked path 461 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 12.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 461 from Oratorio del Carmine to Valle di Cacciata, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 461 one way: 6.4 km from Oratorio del Carmine (about 277 m) to Valle di Cacciata (about 757 m), grade T. There and back on the same path: 12.8 km with 522 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 461 (relation 9396359): OpenStreetMap hiking route 9396359 · ref 461 · cai_scale T · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Oratorio del Carmine (about 277 m) waymarked path 461 climbs through woods and clearings to Valle di Cacciata (about 757 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Urbania the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Oratorio del Carmine: 6.4 km and about 502 m up to Valle di Cacciata, then the same way back, about 4 h 35 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 461: Oratorio del Carmine – Valle di Cacciata (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9396359" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 461 (relation 9396359), the waymarked line", url: "https://www.openstreetmap.org/relation/9396359" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.668187, lng: 12.521533, label: "Oratorio del Carmine, Urbania, where waymarked path 461 starts" },
+      desc: "Waymarked path 461 from Oratorio del Carmine up through woods and clearings to Valle di Cacciata, and back the same way: 12.8 km there and back with 522 m of climb, about 4 h 35."
+    },
+    'apennines-oratorio-del-carmine-monte-del-picchio-465': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Oratorio del Carmine – Monte del Picchio”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Urbania (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 40%; no T2. The line is OSM hiking route 465 (relation 9406328, cai_scale T), 5.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 274–691 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (3% shared cells; ends checked against every catalogue walk). Shade 19% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oratorio del Carmine – Monte del Picchio (Urbania)",
+      distance: 10.6,
+      elevation: 451,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 465 runs one way, from Oratorio del Carmine to Monte del Picchio (5.3 km). ORMA walks it there and back on the same path: 10.6 km with 451 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oratorio del Carmine (Urbania), at about 274 m. The red and white signs for waymarked path 465 start here.",
+        "sequence": "Follow the signs for waymarked path 465 to Monte del Picchio. Come back the same way.",
+        "switches": "Waymarked path 465 signs at Oratorio del Carmine; Monte del Picchio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 465 (relation 9406328), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9406328",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.3 km from Oratorio del Carmine, Urbania, where waymarked path 465 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 10.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 465 from Oratorio del Carmine to Monte del Picchio, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 465 one way: 5.3 km from Oratorio del Carmine (about 274 m) to Monte del Picchio (about 691 m), grade T. There and back on the same path: 10.6 km with 451 m of climb in all, about 3 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 465 (relation 9406328): OpenStreetMap hiking route 9406328 · ref 465 · to Monte del Picchio · cai_scale T · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Marche, Natura 2000 site conservation measures (2025 site sheets): no measure for walkers’ dogs (only guardian, stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 19,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 40% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path: from Oratorio del Carmine (about 274 m) waymarked path 465 climbs across open slopes and pastures to Monte del Picchio (about 691 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Urbania the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Oratorio del Carmine: 5.3 km and about 429 m up to Monte del Picchio, then the same way back, about 3 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 465: Oratorio del Carmine – Monte del Picchio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9406328" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 465 (relation 9406328), the waymarked line", url: "https://www.openstreetmap.org/relation/9406328" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.668387, lng: 12.521276, label: "Oratorio del Carmine, Urbania, where waymarked path 465 starts" },
+      desc: "Waymarked path 465 from Oratorio del Carmine up across open slopes and pastures to Monte del Picchio, and back the same way: 10.6 km there and back with 451 m of climb, about 3 h 50."
+    },
+    'apennines-col-celone-candeleto-113': {
+      // Hand audit: 16 December 2026, verified on arrival (new-trail Apennines, waymarked OSM routes batch 3).
+      // the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines): “Col Celone – Candeleto”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the route gives no length, climb or time, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Pietralunga (national rule; no commune dog rule used). No park or reserve on the line (Marche open data; Monte Cucco communes excluded). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route 113 (relation 13715477, cai_scale E), 5.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 411–693 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 67% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col Celone – Candeleto (Pietralunga)",
+      distance: 11.5,
+      elevation: 535,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 113 runs one way, from Col Celone to Candeleto (5.7 km). ORMA walks it there and back on the same path: 11.5 km with 535 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Col Celone (Pietralunga), at about 633 m. The red and white signs for waymarked path 113 start here.",
+        "sequence": "Follow the signs for waymarked path 113 to Candeleto. Come back the same way.",
+        "switches": "Waymarked path 113 signs at Col Celone; Candeleto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 113 (relation 13715477), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13715477",
+            "authority": "the body that keeps and waymarks the path (CAI section, park or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-16"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-16',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo within 30 m of the line (Commons and Mapillary searched 16 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.7 km from Col Celone, Pietralunga, where waymarked path 113 starts, as the waymarked path network on OpenStreetMap (CAI paths of the Umbria–Marche Apennines) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 113 from Col Celone to Candeleto, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 113 one way: 5.7 km from Col Celone (about 633 m) to Candeleto (about 656 m), grade E. There and back on the same path: 11.5 km with 535 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 113 (relation 13715477): OpenStreetMap hiking route 13715477 · ref 113 · to Candeleto · cai_scale E · network lwn",
+          "Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Regione Umbria, Natura 2000 management plans: no measure for walkers’ dogs (only stray and hunting dogs)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-16'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path: from Col Celone (about 633 m) waymarked path 113 runs through the woods to Candeleto (about 656 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "In Pietralunga the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Col Celone: 5.7 km and about 278 m up to Candeleto, then the same way back, about 4 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 113: Col Celone – Candeleto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13715477" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Marche open data: aree protette ufficiali (parks and reserves)", url: "https://dati.regione.marche.it/dataset/83ca7c8b-fd6d-4a5e-a81f-692735751c4d" },
+        { label: "OpenStreetMap hiking route 113 (relation 13715477), the waymarked line", url: "https://www.openstreetmap.org/relation/13715477" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.421306, lng: 12.383253, label: "Col Celone, Pietralunga, where waymarked path 113 starts" },
+      desc: "Waymarked path 113 from Col Celone along through the woods to Candeleto, and back the same way: 11.5 km there and back with 535 m of climb, about 4 h 15."
     }
   };
 

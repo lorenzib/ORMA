@@ -1006,8 +1006,10 @@ describe('the existing-site verification boundary',()=>{
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
     // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
     // Apennines and foothills.
-    expect(catalogue).toHaveLength(3483);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3481);
+    // Then 3501 and 3499 with 18 walks on waymarked OSM/CAI paths in the
+    // Umbria–Marche Apennines (Apennines OSM batch 3).
+    expect(catalogue).toHaveLength(3501);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3499);
   });
 
   test('requires the artwork the public trail page needs',()=>{

@@ -2841,6 +2841,18 @@
         "highPoint": 713
       }
     },
+    "apennines-cesana-bassa-san-lazzaro-342": {
+      "highPoint": 557,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 557
+      }
+    },
     "apennines-chalet-molinatico-round-am": {
       "highPoint": 1533,
       "snow": {
@@ -3009,6 +3021,18 @@
         "highPoint": 844
       }
     },
+    "apennines-cimate-di-rave-serra-sant-abbondio-vp": {
+      "highPoint": 882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 882
+      }
+    },
     "apennines-cisterna-storica-antico-lavatoio-869a": {
       "highPoint": 907,
       "snow": {
@@ -3019,6 +3043,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 907
+      }
+    },
+    "apennines-col-celone-candeleto-113": {
+      "highPoint": 694,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 694
+      }
+    },
+    "apennines-col-lungo-prato-del-conte-228": {
+      "highPoint": 1137,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1137
       }
     },
     "apennines-croce-di-petrella-poncema-624a": {
@@ -3055,6 +3103,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 717
+      }
+    },
+    "apennines-edicola-dei-reduci-pian-dell-angelo-181b": {
+      "highPoint": 610,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 610
+      }
+    },
+    "apennines-edicola-dei-reduci-poggio-le-pratelle-182": {
+      "highPoint": 748,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 748
       }
     },
     "apennines-fiumana-mandrioli-di-sopra-269": {
@@ -3115,6 +3187,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1001
+      }
+    },
+    "apennines-fonte-picella-san-lazzaro-341": {
+      "highPoint": 640,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 640
       }
     },
     "apennines-il-pittore-rivoloni-10351432": {
@@ -3189,6 +3273,18 @@
         "highPoint": 872
       }
     },
+    "apennines-la-forchetta-serra-sant-abbondio-273": {
+      "highPoint": 942,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 942
+      }
+    },
     "apennines-la-rasola-montecreto-455": {
       "highPoint": 1047,
       "snow": {
@@ -3223,6 +3319,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1112
+      }
+    },
+    "apennines-le-valcelle-round-405": {
+      "highPoint": 767,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 767
       }
     },
     "apennines-le-valli-i-poggioli-339": {
@@ -3393,6 +3501,30 @@
         "highPoint": 613
       }
     },
+    "apennines-oratorio-del-carmine-monte-del-picchio-465": {
+      "highPoint": 689,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 689
+      }
+    },
+    "apennines-oratorio-del-carmine-valle-di-cacciata-461": {
+      "highPoint": 755,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 755
+      }
+    },
     "apennines-palazzo-saitta-premilcuore-313": {
       "highPoint": 1050,
       "snow": {
@@ -3453,6 +3585,42 @@
         "highPoint": 922
       }
     },
+    "apennines-piaggiasecca-passo-porraia-136b": {
+      "highPoint": 930,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 930
+      }
+    },
+    "apennines-pian-del-monte-casa-crescentini-333": {
+      "highPoint": 564,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 564
+      }
+    },
+    "apennines-pianello-chiesa-di-san-luca-si": {
+      "highPoint": 776,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 776
+      }
+    },
     "apennines-piastra-di-varsi-round-813": {
       "highPoint": 951,
       "snow": {
@@ -3501,6 +3669,18 @@
         "highPoint": 572
       }
     },
+    "apennines-prima-cappelluccia-sant-ubaldo-257": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
     "apennines-rifugio-prato-bovi-casa-valdanda-433": {
       "highPoint": 945,
       "snow": {
@@ -3535,6 +3715,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1461
+      }
+    },
+    "apennines-rio-vitoschio-colluccio-230": {
+      "highPoint": 783,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 783
       }
     },
     "apennines-riti-di-sotto-round-vbt12": {
@@ -3631,6 +3823,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1033
+      }
+    },
+    "apennines-san-vitale-casa-nuova-pianello-331": {
+      "highPoint": 632,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 632
       }
     },
     "apennines-sant-agata-in-montalto-monte-tiravento-331": {
@@ -3751,6 +3955,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 758
+      }
+    },
+    "apennines-serravalle-di-carda-chiesa-di-san-luca-225": {
+      "highPoint": 827,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 827
       }
     },
     "apennines-torre-piezometrica-campeggi-865b": {
