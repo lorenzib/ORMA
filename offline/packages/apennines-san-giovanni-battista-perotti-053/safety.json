@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-giovanni-battista-perotti-053",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 47,
+    "highestPointM": 630,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Easy",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 44.644951,
+    "lng": 9.49859,
+    "label": "San Giovanni Battista, Ferriere, where waymarked path 053 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 4.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Perotti from San Giovanni Battista": "Da San Giovanni Battista a Perotti",
+    "San Giovanni Battista, Ferriere, where waymarked path 053 starts": "San Giovanni Battista, Ferriere, dove parte il sentiero 053",
+    "About 4.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

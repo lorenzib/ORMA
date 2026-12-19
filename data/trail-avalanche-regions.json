@@ -247,11 +247,23 @@
       ],
       "highPoint": 1806
     },
+    "anniviers-chandolin-botanical-yellow": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 2171
+    },
     "anniviers-chandolin-lac-noir-illsee": {
       "regions": [
         "CH-4124"
       ],
       "highPoint": 2511
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "regions": [
+        "CH-4124"
+      ],
+      "highPoint": 2009
     },
     "anniviers-grimentz-giro-di-roua": {
       "regions": [
@@ -1261,6 +1273,12 @@
       ],
       "highPoint": 1335
     },
+    "bellinzona-selvasecca-lucomagno": {
+      "regions": [
+        "CH-6113"
+      ],
+      "highPoint": 1941
+    },
     "bellwald-egga-fieschertal-st-anna": {
       "regions": [
         "CH-4214",
@@ -1399,12 +1417,6 @@
         "IT-34-BL-06"
       ],
       "highPoint": 1055
-    },
-    "borso-del-grappa-osmcai-196-casera-de-usea": {
-      "regions": [
-        "IT-34-BL-06"
-      ],
-      "highPoint": 949
     },
     "bosentino-castel-vigolo": {
       "regions": [
@@ -1957,17 +1969,95 @@
       ],
       "highPoint": 1034
     },
+    "ch-oa-11807480": {
+      "regions": [
+        "CH-5222"
+      ],
+      "highPoint": 2028
+    },
+    "ch-oa-15655904": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1387
+    },
+    "ch-oa-19255897": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1212
+    },
+    "ch-oa-25084699": {
+      "regions": [
+        "CH-1222"
+      ],
+      "highPoint": 1275
+    },
+    "ch-oa-25219509": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 859
+    },
+    "ch-oa-256314233": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1219
+    },
+    "ch-oa-256315297": {
+      "regions": [
+        "CH-1212"
+      ],
+      "highPoint": 1174
+    },
+    "ch-oa-45783155": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1340
+    },
+    "ch-oa-59558787": {
+      "regions": [
+        "CH-6113"
+      ],
+      "highPoint": 795
+    },
+    "ch-oa-65360968": {
+      "regions": [
+        "CH-6112"
+      ],
+      "highPoint": 1515
+    },
+    "ch-oa-66883919": {
+      "regions": [
+        "CH-1241"
+      ],
+      "highPoint": 740
+    },
+    "ch-oa-67530344": {
+      "regions": [
+        "CH-5214"
+      ],
+      "highPoint": 1542
+    },
+    "ch-oa-800134614": {
+      "regions": [
+        "CH-5124"
+      ],
+      "highPoint": 976
+    },
+    "ch-oa-802066398": {
+      "regions": [
+        "CH-1231"
+      ],
+      "highPoint": 1356
+    },
     "chies-d-alpago-osmcai-934-dente-di-venal": {
       "regions": [
         "IT-34-BL-05"
       ],
       "highPoint": 1868
-    },
-    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
-      "regions": [
-        "IT-34-BL-05"
-      ],
-      "highPoint": 1977
     },
     "chiusaforte-cai-623-casera-larice": {
       "regions": [
@@ -2079,12 +2169,6 @@
       ],
       "highPoint": 1928
     },
-    "comelico-superiore-osmcai-147-casera-silvella": {
-      "regions": [
-        "IT-34-BL-03"
-      ],
-      "highPoint": 1993
-    },
     "como-intelvi-rifugio-prabello": {
       "regions": [
         "CH-6132",
@@ -2143,42 +2227,6 @@
         "IT-34-BL-02"
       ],
       "highPoint": 1530
-    },
-    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1718
-    },
-    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 2092
-    },
-    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1795
-    },
-    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1685
-    },
-    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1744
-    },
-    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
-      "regions": [
-        "IT-34-BL-02"
-      ],
-      "highPoint": 1468
     },
     "cortina-forcella-lerosa": {
       "regions": [
@@ -2239,6 +2287,30 @@
         "CH-1312"
       ],
       "highPoint": 1551
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "regions": [
+        "CH-1228"
+      ],
+      "highPoint": 1316
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "regions": [
+        "CH-1228"
+      ],
+      "highPoint": 1754
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "regions": [
+        "CH-1228"
+      ],
+      "highPoint": 1422
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "regions": [
+        "CH-1228"
+      ],
+      "highPoint": 1395
     },
     "dmo-belluno-anello-monte-pezza": {
       "regions": [
@@ -3393,6 +3465,19 @@
       ],
       "highPoint": 1271
     },
+    "heidiland-bad-ragaz-guschachopf": {
+      "regions": [
+        "CH-3224"
+      ],
+      "highPoint": 800
+    },
+    "heidiland-mels-chapfensee": {
+      "regions": [
+        "CH-3223",
+        "CH-3224"
+      ],
+      "highPoint": 1128
+    },
     "heidiland-sargans-mels-wine-route": {
       "regions": [
         "CH-3222",
@@ -3490,6 +3575,12 @@
         "CH-1213"
       ],
       "highPoint": 1372
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "regions": [
+        "CH-1213"
+      ],
+      "highPoint": 1848
     },
     "iseo-colmi": {
       "regions": [
@@ -6390,6 +6481,12 @@
       ],
       "highPoint": 589
     },
+    "lugano-montecenerino-strada-storica": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 675
+    },
     "lugano-novaggio-sentiero-meraviglie": {
       "regions": [
         "CH-6131"
@@ -6402,6 +6499,12 @@
       ],
       "highPoint": 747
     },
+    "lugano-san-zeno-nature-trail": {
+      "regions": [
+        "CH-6131"
+      ],
+      "highPoint": 560
+    },
     "lugano-sentiero-olivo": {
       "regions": [
         "CH-6131"
@@ -6413,6 +6516,12 @@
         "CH-6131"
       ],
       "highPoint": 599
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "regions": [
+        "IT-36-UD-05"
+      ],
+      "highPoint": 1080
     },
     "madruzzo-roggia-di-calavino": {
       "regions": [
@@ -11762,12 +11871,6 @@
       ],
       "highPoint": 1180
     },
-    "revine-lago-osmcai-1032-pian-de-le-femene": {
-      "regions": [
-        "IT-34-BL-06"
-      ],
-      "highPoint": 1131
-    },
     "riva-bastione-santa-maria-maddalena": {
       "regions": [
         "IT-32-TN-18"
@@ -12392,12 +12495,6 @@
       ],
       "highPoint": 1095
     },
-    "tambre-osmcai-922-pian-canaie": {
-      "regions": [
-        "IT-34-BL-05"
-      ],
-      "highPoint": 1662
-    },
     "tambre-osmcai-984-pozzetto-presso-la-grotta-delle-trine": {
       "regions": [
         "IT-34-BL-05",
@@ -12499,6 +12596,12 @@
         "CH-1213"
       ],
       "highPoint": 798
+    },
+    "ticino-melano-cascata-del-botto": {
+      "regions": [
+        "CH-6132"
+      ],
+      "highPoint": 511
     },
     "tolmezzo-cai-459-tolmezzo": {
       "regions": [

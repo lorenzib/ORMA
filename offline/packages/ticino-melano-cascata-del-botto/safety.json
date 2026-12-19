@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ticino-melano-cascata-del-botto",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 214,
+    "highestPointM": 511,
+    "expectedDuration": "2 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 77
+  },
+  "trailhead": {
+    "lat": 45.922231,
+    "lng": 8.985886,
+    "label": "Melano, by the commune notice board on the Via Capeleta, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "After the clearing the path narrows and runs along a steeper slope, more exposed (T2 on OSM): keep your dog close and on a short lead there.",
+    "Swimming is banned at the Cascata del Botto: keep your dog out of the pool and the stream, which can run fast after rain.",
+    "The Via Carbonera out of Melano is an asphalt lane with some traffic: keep your dog close on it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cascata del Botto from Melano to Rovio": "La Cascata del Botto da Melano a Rovio",
+    "Melano, by the commune notice board on the Via Capeleta, the published start": "Melano, presso l’albo comunale sulla Via Capeleta, la partenza ufficiale",
+    "After the clearing the path narrows and runs along a steeper slope, more exposed (T2 on OSM): keep your dog close and on a short lead there.": "Dopo la radura il sentiero si restringe e corre su un pendio più ripido, più esposto (T2 su OSM): lì tieni il cane vicino e al guinzaglio corto.",
+    "Swimming is banned at the Cascata del Botto: keep your dog out of the pool and the stream, which can run fast after rain.": "Alla Cascata del Botto è vietato fare il bagno: tieni il cane fuori dalla pozza e dal torrente, che dopo la pioggia può essere impetuoso.",
+    "The Via Carbonera out of Melano is an asphalt lane with some traffic: keep your dog close on it.": "La Via Carbonera in uscita da Melano è una stradina asfaltata con un po’ di traffico: lì tieni il cane vicino."
+  }
+}

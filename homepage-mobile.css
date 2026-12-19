@@ -70,6 +70,12 @@
   body.mhome-active .li-location-nudge[hidden]{display:none;}
   body.mhome-active .li-location-nudge-copy strong{font-size:12.5px;}
   body.mhome-active .li-location-nudge-copy small{font-size:11px;}
+  /* One line on a phone: the title says what to do, the second line is kept
+     only where it carries a fact (how far the nearest walk is). */
+  body.mhome-active .li-location-nudge:not([data-state="out-of-range"]){padding:6px 8px 6px 12px;}
+  body.mhome-active .li-location-nudge:not([data-state="out-of-range"]) .li-location-nudge-copy small{display:none;}
+  body.mhome-active .li-location-nudge:not([data-state="out-of-range"]) .li-location-nudge-copy{min-width:0;}
+  body.mhome-active .li-location-nudge:not([data-state="out-of-range"]) .li-location-nudge-copy strong{display:block;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   body.mhome-active .li-location-nudge-action{height:30px;padding:0 11px;font-size:11px;margin-left:0;}
   /* Match the compact collection controls: same 42px rhythm and 12.5px label. */
   body.mhome-active .li-new,
@@ -142,7 +148,10 @@
   body.mhome-active .li-map.map-fs #trailMap .map-panel{top:calc(52px + env(safe-area-inset-top));bottom:auto;max-height:calc(100% - 64px - env(safe-area-inset-top) - env(safe-area-inset-bottom));}
   body.mhome-active .li-map.map-fs #trailMap .maplibregl-ctrl-top-right{top:calc(52px + env(safe-area-inset-top));}
 
-  body.mhome-active .maplibregl-ctrl-bottom-right{left:auto;right:0;max-width:32%;}
+  body.mhome-active .maplibregl-ctrl-bottom-right{left:auto;right:6px;max-width:32%;}
+  /* The closed credits button is a whole 24px circle, not half of one. */
+  body.mhome-active .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib.maplibregl-compact{min-width:24px;min-height:24px;box-sizing:border-box;margin:0 4px 6px 0;}
+  body.mhome-active .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib.maplibregl-compact:not(.maplibregl-compact-show){width:24px;}
   body.mhome-active .maplibregl-ctrl-bottom-right .maplibregl-ctrl-attrib{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
 
   /* ---- HIDDEN SHEET: dragging (or tapping) the handle down collapses

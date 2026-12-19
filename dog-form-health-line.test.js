@@ -10,7 +10,8 @@ const vm = require('vm');
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
 const html = read('index.html');
 const DOG_KEY = 'dolopaws-pending-dog-profile';
-const CODES = ['joints', 'recovering', 'cardiac', 'overweight', 'heat', 'vision'];
+// Seven since 17 Dec 2026: joints and back each have their own box.
+const CODES = ['joints', 'back', 'recovering', 'cardiac', 'overweight', 'heat', 'vision'];
 
 function setup(existing){
   window.localStorage.clear();
@@ -34,7 +35,7 @@ function tick(code){
 }
 
 describe('the quick form\'s health line', () => {
-  test('is optional, closed, and holds the six boxes the score reads', () => {
+  test('is optional, closed, and holds the seven boxes the score reads', () => {
     setup();
     const line = document.getElementById('hpDfHealth');
     expect(line.open).toBe(false);
@@ -68,7 +69,7 @@ describe('the quick form\'s health line', () => {
     expect(read('styles.css')).toMatch(/\.hp-wiz-conds span\{[^}]*min-height:38px/);
   });
 
-  test('the app\'s first launch and the floating card ask the same six', () => {
+  test('the app\'s first launch and the floating card ask the same seven', () => {
     const app = read('app-welcome.js');
     const card = read('homepage-search.js');
     CODES.forEach(code => {
@@ -77,6 +78,21 @@ describe('the quick form\'s health line', () => {
     });
     expect(app).toContain("conditions: conditions.slice(),");
     expect(card).toContain("conditions: conditions,");
+  });
+
+  // Owner, 17 Dec 2026: one list of words in the quick form, the full form and Account.
+  test('the quick form, the full form and Account name the seven the same way', () => {
+    const WORDS = ['Joints or hips', 'Back or discs', 'Recovering from injury or surgery', 'Heart condition', 'Overweight', 'Struggles in heat, flat-nosed', 'Poor sight or hearing'];
+    const home = read('index.html'), full = read('dog-wizard.js'), account = read('account.html'), app = read('app-welcome.js'), it = read('i18n-phrases-it.js');
+    WORDS.forEach(word => {
+      expect(home).toContain(`>${word}</span>`);
+      expect(account).toContain(`>${word}</span>`);
+      expect(full).toContain(`tx('${word}')`);
+      expect(app).toContain(`text:'${word}'`);
+      expect(it).toContain(`"${word}":`);
+    });
+    expect(full).toContain("tx('Low: short flat walks, up to 5 km')");
+    expect(account).toContain('>Short flat walks, up to 5 km<');
   });
 
   test('every word has an Italian line', () => {
