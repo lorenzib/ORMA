@@ -48,6 +48,24 @@
     heroPhoto.addEventListener('load', syncTile);
     syncTile();
   }
+  // Phones (owner, 16 Dec 2026): the map is the top of the page for guest and
+  // member alike, as in the app, so the way back is a round arrow on it and
+  // the website's top bar is hidden there (trail-layout.css). It goes where
+  // the page's own back link goes: Explore, or the list the visitor came from.
+  var back = document.createElement('a');
+  back.className = 'tl-back';
+  back.id = 'tlBack';
+  back.href = './?view=explore';
+  back.setAttribute('data-i18n-aria-label', 'page.trail.backToExplore');
+  back.setAttribute('aria-label', tr('page.trail.backToExplore', 'Back to Explore'));
+  back.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>';
+  ($('trailMapBox') || mapCard || band).appendChild(back);
+  back.addEventListener('click', function () {
+    var crumb = $('tdBreadcrumb');
+    var href = crumb && crumb.getAttribute('href');
+    if (href && !/^browse-trails\.html(?:[?#]|$)/.test(href)) back.setAttribute('href', href);
+  });
+
   tile.addEventListener('click', function () {
     // The walkers' photos open in the page's own viewer; with none yet, the
     // main photo opens on its own.
@@ -257,11 +275,12 @@
   if (nearbyWalks && cards.parentNode) cards.parentNode.insertBefore(nearbyWalks, cards.nextSibling);
   if (mapStack && !mapStack.querySelector('*:not([hidden])')) mapStack.hidden = true;
 
-  // On a phone and tablet the score card goes into Your dog, after what
-  // matters on the walk (its "Why" link opens it there); on a wide screen it
-  // stays in the side column, in view while the cards change.
+  // On a phone and tablet the score card opens Your dog, before the
+  // description and what matters on the walk, as in the app (owner, 17 Dec
+  // 2026; its "Why" link opens it there); on a wide screen it stays in the
+  // side column, in view while the cards change.
   var movers = [
-    { el: page.querySelector('.td2-plan-stack'), panel: 'dog', first: false }
+    { el: page.querySelector('.td2-plan-stack'), panel: 'dog', first: true }
   ].filter(function (m) { return m.el; });
   movers.forEach(function (m) { m.home = m.el.parentNode; m.next = m.el.nextSibling; });
   function placeMovers() {

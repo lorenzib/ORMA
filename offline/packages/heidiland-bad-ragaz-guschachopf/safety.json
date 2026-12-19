@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-bad-ragaz-guschachopf",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 3.3,
+    "ascentM": 245,
+    "highestPointM": 800,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 47.002787,
+    "lng": 9.500601,
+    "label": "Bad Ragaz, the Post bus stop in the village centre, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The last bit up to the viewpoint is a short, steep flight of steps: take it slowly and keep your dog close.",
+    "The start and finish cross the busy village centre of Bad Ragaz: keep your dog on a lead there and at the bus stop.",
+    "A short stretch of the way down follows the asphalt Valenserstrasse: keep your dog close for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Guschachopf viewpoint loop from Bad Ragaz": "L’anello del Guschachopf da Bad Ragaz",
+    "Bad Ragaz, the Post bus stop in the village centre, the published start": "Bad Ragaz, la fermata dell’autobus Post nel centro del paese, la partenza ufficiale",
+    "The last bit up to the viewpoint is a short, steep flight of steps: take it slowly and keep your dog close.": "L’ultimo pezzo fino al punto panoramico è una breve e ripida scalinata: affrontala con calma e tieni il cane vicino.",
+    "The start and finish cross the busy village centre of Bad Ragaz: keep your dog on a lead there and at the bus stop.": "La partenza e l’arrivo attraversano il trafficato centro di Bad Ragaz: lì e alla fermata tieni il cane al guinzaglio.",
+    "A short stretch of the way down follows the asphalt Valenserstrasse: keep your dog close for cars.": "Un breve tratto della discesa segue la Valenserstrasse asfaltata: tieni il cane vicino per le auto."
+  }
+}

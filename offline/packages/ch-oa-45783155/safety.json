@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-45783155",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.7,
+    "ascentM": 69,
+    "highestPointM": 1340,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 1
+  },
+  "trailhead": {
+    "lat": 46.716283,
+    "lng": 9.170989,
+    "label": "The Vella, Sumsiaras post bus stop, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "No shade on the way: on a hot day carry water for your dog.",
+    "The walk starts by the valley road at Vella: keep your dog on a lead while crossing it.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vella to the Davos Munts lake": "Da Vella al lago di Davos Munts",
+    "The Vella, Sumsiaras post bus stop, the published start": "La fermata postale Vella, Sumsiaras, la partenza ufficiale",
+    "No shade on the way: on a hot day carry water for your dog.": "Nessuna ombra lungo il percorso: nelle giornate calde porta acqua per il cane.",
+    "The walk starts by the valley road at Vella: keep your dog on a lead while crossing it.": "Il percorso parte accanto alla strada della valle a Vella: tieni il cane al guinzaglio quando la attraversi."
+  }
+}

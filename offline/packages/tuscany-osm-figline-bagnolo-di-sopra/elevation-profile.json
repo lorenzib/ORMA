@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-figline-bagnolo-di-sopra",
+  "distanceKm": 7.2,
+  "ascentM": 399,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 125
+    },
+    {
+      "km": 0.6,
+      "elev": 212
+    },
+    {
+      "km": 1.1,
+      "elev": 269
+    },
+    {
+      "km": 1.5,
+      "elev": 323
+    },
+    {
+      "km": 1.7,
+      "elev": 306
+    },
+    {
+      "km": 2.2,
+      "elev": 259
+    },
+    {
+      "km": 2.8,
+      "elev": 209
+    },
+    {
+      "km": 3.3,
+      "elev": 134
+    },
+    {
+      "km": 3.6,
+      "elev": 105
+    },
+    {
+      "km": 3.8,
+      "elev": 111
+    },
+    {
+      "km": 4.3,
+      "elev": 188
+    },
+    {
+      "km": 4.8,
+      "elev": 239
+    },
+    {
+      "km": 5.4,
+      "elev": 306
+    },
+    {
+      "km": 6,
+      "elev": 271
+    },
+    {
+      "km": 6.5,
+      "elev": 214
+    },
+    {
+      "km": 7.1,
+      "elev": 139
+    },
+    {
+      "km": 7.2,
+      "elev": 125
+    }
+  ]
+}

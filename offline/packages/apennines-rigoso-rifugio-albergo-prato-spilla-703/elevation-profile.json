@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rigoso-rifugio-albergo-prato-spilla-703",
+  "distanceKm": 10.6,
+  "ascentM": 575,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1129
+    },
+    {
+      "km": 0.9,
+      "elev": 1192
+    },
+    {
+      "km": 1.6,
+      "elev": 1220
+    },
+    {
+      "km": 2.4,
+      "elev": 1328
+    },
+    {
+      "km": 3,
+      "elev": 1461
+    },
+    {
+      "km": 3.2,
+      "elev": 1409
+    },
+    {
+      "km": 4,
+      "elev": 1403
+    },
+    {
+      "km": 4.9,
+      "elev": 1356
+    },
+    {
+      "km": 5.5,
+      "elev": 1357
+    },
+    {
+      "km": 6.3,
+      "elev": 1392
+    },
+    {
+      "km": 7.1,
+      "elev": 1399
+    },
+    {
+      "km": 8,
+      "elev": 1400
+    },
+    {
+      "km": 8.8,
+      "elev": 1223
+    },
+    {
+      "km": 9.6,
+      "elev": 1185
+    },
+    {
+      "km": 10.4,
+      "elev": 1167
+    },
+    {
+      "km": 10.6,
+      "elev": 1129
+    }
+  ]
+}

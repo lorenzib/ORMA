@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-mutti-dadomo-921",
+  "distanceKm": 7.1,
+  "ascentM": 261,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 614
+    },
+    {
+      "km": 0.6,
+      "elev": 631
+    },
+    {
+      "km": 1.1,
+      "elev": 620
+    },
+    {
+      "km": 1.6,
+      "elev": 572
+    },
+    {
+      "km": 2.2,
+      "elev": 543
+    },
+    {
+      "km": 2.7,
+      "elev": 538
+    },
+    {
+      "km": 3.2,
+      "elev": 608
+    },
+    {
+      "km": 3.7,
+      "elev": 619
+    },
+    {
+      "km": 4.3,
+      "elev": 554
+    },
+    {
+      "km": 4.8,
+      "elev": 512
+    },
+    {
+      "km": 5.3,
+      "elev": 555
+    },
+    {
+      "km": 5.8,
+      "elev": 596
+    },
+    {
+      "km": 6.2,
+      "elev": 634
+    },
+    {
+      "km": 6.4,
+      "elev": 626
+    },
+    {
+      "km": 6.9,
+      "elev": 609
+    },
+    {
+      "km": 7.1,
+      "elev": 614
+    }
+  ]
+}

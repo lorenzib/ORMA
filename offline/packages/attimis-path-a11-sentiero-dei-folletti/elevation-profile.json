@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "attimis-path-a11-sentiero-dei-folletti",
+  "distanceKm": 3.2,
+  "ascentM": 474,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 707
+    },
+    {
+      "km": 0.3,
+      "elev": 646
+    },
+    {
+      "km": 0.5,
+      "elev": 618
+    },
+    {
+      "km": 0.7,
+      "elev": 592
+    },
+    {
+      "km": 0.8,
+      "elev": 623
+    },
+    {
+      "km": 1,
+      "elev": 631
+    },
+    {
+      "km": 1.2,
+      "elev": 677
+    },
+    {
+      "km": 1.5,
+      "elev": 710
+    },
+    {
+      "km": 1.7,
+      "elev": 761
+    },
+    {
+      "km": 2,
+      "elev": 789
+    },
+    {
+      "km": 2.2,
+      "elev": 810
+    },
+    {
+      "km": 2.4,
+      "elev": 840
+    },
+    {
+      "km": 2.7,
+      "elev": 821
+    },
+    {
+      "km": 2.9,
+      "elev": 793
+    },
+    {
+      "km": 3.2,
+      "elev": 746
+    }
+  ]
+}

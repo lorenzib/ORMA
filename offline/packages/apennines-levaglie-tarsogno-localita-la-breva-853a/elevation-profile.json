@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-levaglie-tarsogno-localita-la-breva-853a",
+  "distanceKm": 11.2,
+  "ascentM": 368,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 713
+    },
+    {
+      "km": 0.9,
+      "elev": 728
+    },
+    {
+      "km": 1.7,
+      "elev": 682
+    },
+    {
+      "km": 2.6,
+      "elev": 636
+    },
+    {
+      "km": 3.4,
+      "elev": 725
+    },
+    {
+      "km": 4.3,
+      "elev": 764
+    },
+    {
+      "km": 5.1,
+      "elev": 786
+    },
+    {
+      "km": 5.6,
+      "elev": 848
+    },
+    {
+      "km": 5.8,
+      "elev": 825
+    },
+    {
+      "km": 6.7,
+      "elev": 788
+    },
+    {
+      "km": 7.5,
+      "elev": 779
+    },
+    {
+      "km": 8.4,
+      "elev": 635
+    },
+    {
+      "km": 8.7,
+      "elev": 631
+    },
+    {
+      "km": 9.2,
+      "elev": 670
+    },
+    {
+      "km": 10.1,
+      "elev": 721
+    },
+    {
+      "km": 10.9,
+      "elev": 726
+    },
+    {
+      "km": 11.2,
+      "elev": 713
+    }
+  ]
+}

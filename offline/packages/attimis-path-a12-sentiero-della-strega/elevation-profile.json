@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "attimis-path-a12-sentiero-della-strega",
+  "distanceKm": 2.2,
+  "ascentM": 126,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 730
+    },
+    {
+      "km": 0.2,
+      "elev": 745
+    },
+    {
+      "km": 0.3,
+      "elev": 768
+    },
+    {
+      "km": 0.5,
+      "elev": 796
+    },
+    {
+      "km": 0.7,
+      "elev": 823
+    },
+    {
+      "km": 0.8,
+      "elev": 828
+    },
+    {
+      "km": 1,
+      "elev": 820
+    },
+    {
+      "km": 1.1,
+      "elev": 852
+    },
+    {
+      "km": 1.2,
+      "elev": 860
+    },
+    {
+      "km": 1.3,
+      "elev": 833
+    },
+    {
+      "km": 1.5,
+      "elev": 826
+    },
+    {
+      "km": 1.7,
+      "elev": 818
+    },
+    {
+      "km": 1.8,
+      "elev": 805
+    },
+    {
+      "km": 2,
+      "elev": 772
+    },
+    {
+      "km": 2.2,
+      "elev": 743
+    }
+  ]
+}

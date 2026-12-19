@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-verano-san-lorenzo-155",
+  "distanceKm": 6.2,
+  "ascentM": 276,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 816
+    },
+    {
+      "km": 0.5,
+      "elev": 720
+    },
+    {
+      "km": 0.9,
+      "elev": 670
+    },
+    {
+      "km": 1.4,
+      "elev": 613
+    },
+    {
+      "km": 1.8,
+      "elev": 594
+    },
+    {
+      "km": 1.9,
+      "elev": 600
+    },
+    {
+      "km": 2.4,
+      "elev": 644
+    },
+    {
+      "km": 2.8,
+      "elev": 657
+    },
+    {
+      "km": 3.2,
+      "elev": 672
+    },
+    {
+      "km": 3.7,
+      "elev": 647
+    },
+    {
+      "km": 4.2,
+      "elev": 617
+    },
+    {
+      "km": 4.6,
+      "elev": 613
+    },
+    {
+      "km": 5.1,
+      "elev": 676
+    },
+    {
+      "km": 5.6,
+      "elev": 708
+    },
+    {
+      "km": 6.1,
+      "elev": 793
+    },
+    {
+      "km": 6.2,
+      "elev": 816
+    }
+  ]
+}
