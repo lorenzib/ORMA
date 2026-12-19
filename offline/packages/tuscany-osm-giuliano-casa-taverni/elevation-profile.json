@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-giuliano-casa-taverni",
+  "distanceKm": 10,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 434
+    },
+    {
+      "km": 0.8,
+      "elev": 527
+    },
+    {
+      "km": 1.5,
+      "elev": 666
+    },
+    {
+      "km": 2.3,
+      "elev": 782
+    },
+    {
+      "km": 3,
+      "elev": 826
+    },
+    {
+      "km": 3.8,
+      "elev": 949
+    },
+    {
+      "km": 4.6,
+      "elev": 1040
+    },
+    {
+      "km": 4.9,
+      "elev": 1065
+    },
+    {
+      "km": 5.2,
+      "elev": 1054
+    },
+    {
+      "km": 5.9,
+      "elev": 977
+    },
+    {
+      "km": 6.7,
+      "elev": 863
+    },
+    {
+      "km": 7.5,
+      "elev": 793
+    },
+    {
+      "km": 8.2,
+      "elev": 710
+    },
+    {
+      "km": 9,
+      "elev": 575
+    },
+    {
+      "km": 9.8,
+      "elev": 470
+    },
+    {
+      "km": 10,
+      "elev": 434
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rastel-dagay-antheor-saint-raphael",
+  "distanceKm": 5.3,
+  "ascentM": 155,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 130
+    },
+    {
+      "km": 0.2,
+      "elev": 123
+    },
+    {
+      "km": 0.4,
+      "elev": 148
+    },
+    {
+      "km": 0.8,
+      "elev": 159
+    },
+    {
+      "km": 1.2,
+      "elev": 165
+    },
+    {
+      "km": 1.6,
+      "elev": 174
+    },
+    {
+      "km": 2,
+      "elev": 235
+    },
+    {
+      "km": 2.4,
+      "elev": 256
+    },
+    {
+      "km": 2.8,
+      "elev": 254
+    },
+    {
+      "km": 3.2,
+      "elev": 248
+    },
+    {
+      "km": 3.6,
+      "elev": 180
+    },
+    {
+      "km": 4,
+      "elev": 166
+    },
+    {
+      "km": 4.4,
+      "elev": 163
+    },
+    {
+      "km": 4.8,
+      "elev": 160
+    },
+    {
+      "km": 5.2,
+      "elev": 123
+    },
+    {
+      "km": 5.3,
+      "elev": 130
+    }
+  ]
+}

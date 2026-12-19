@@ -1538,7 +1538,6 @@ ${reviewRecord}
         <a href="${sitePageHref('journal.html')}">${L('Journal')}</a>
         <a href="${sitePageHref('saved.html')}">${L('Saved trails')}</a>
         <a href="${sitePageHref('downloads.html')}">${L('Offline maps')}</a>
-        <a href="${sitePageHref('walk.html')}">${L('Record a walk')}</a>
       </div>
     </div>
     <div>

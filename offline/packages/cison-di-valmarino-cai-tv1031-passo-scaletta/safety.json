@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cison-di-valmarino-cai-tv1031-passo-scaletta",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 643,
+    "highestPointM": 892,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 87
+  },
+  "trailhead": {
+    "lat": 45.985443,
+    "lng": 12.172674,
+    "label": "Capitello Santa Ottilia, where CAI path 1031 begins"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.985593,
+      "lng": 12.1726812,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo Scaletta from Capitello Santa Ottilia": "Passo Scaletta da Capitello Santa Ottilia",
+    "Capitello Santa Ottilia, where CAI path 1031 begins": "Il Capitello Santa Ottilia, dove inizia il sentiero CAI 1031"
+  }
+}
