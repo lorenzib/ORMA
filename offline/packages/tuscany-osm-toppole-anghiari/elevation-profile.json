@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-toppole-anghiari",
+  "distanceKm": 14,
+  "ascentM": 317,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 442
+    },
+    {
+      "km": 1.1,
+      "elev": 449
+    },
+    {
+      "km": 2.1,
+      "elev": 458
+    },
+    {
+      "km": 3.2,
+      "elev": 407
+    },
+    {
+      "km": 4.3,
+      "elev": 317
+    },
+    {
+      "km": 5.4,
+      "elev": 321
+    },
+    {
+      "km": 6.5,
+      "elev": 386
+    },
+    {
+      "km": 7.3,
+      "elev": 382
+    },
+    {
+      "km": 8.3,
+      "elev": 337
+    },
+    {
+      "km": 9.5,
+      "elev": 318
+    },
+    {
+      "km": 9.7,
+      "elev": 316
+    },
+    {
+      "km": 10.4,
+      "elev": 373
+    },
+    {
+      "km": 11.5,
+      "elev": 448
+    },
+    {
+      "km": 12.2,
+      "elev": 474
+    },
+    {
+      "km": 12.6,
+      "elev": 468
+    },
+    {
+      "km": 13.7,
+      "elev": 422
+    },
+    {
+      "km": 14,
+      "elev": 442
+    }
+  ]
+}

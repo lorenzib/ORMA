@@ -30,8 +30,9 @@
   // The optional health line, as on the homepage (owner, 16 Dec 2026): the
   // same six boxes, codes and words as homepage-dog-first.js.
   const CONDITIONS = [
-    { v:'joints', key:'hp.df.cond.joints', text:'Joints or back' },
-    { v:'recovering', key:'hp.df.cond.recovering', text:'Recovering from injury' },
+    { v:'joints', key:'hp.df.cond.joints', text:'Joints or hips' },
+    { v:'back', key:'hp.df.cond.back', text:'Back or discs' },
+    { v:'recovering', key:'hp.df.cond.recovering', text:'Recovering from injury or surgery' },
     { v:'cardiac', key:'hp.df.cond.cardiac', text:'Heart condition' },
     { v:'overweight', key:'hp.df.cond.overweight', text:'Overweight' },
     { v:'heat', key:'hp.df.cond.heat', text:'Struggles in heat, flat-nosed' },
@@ -75,7 +76,7 @@
   function effectLines(){
     const has = code => conditions.includes(code);
     const out = [];
-    if(has('joints') || has('recovering')) out.push(label('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
+    if(has('joints') || has('back') || has('recovering')) out.push(label('hp.df.fx.joints', 'Shorter, gentler walks; long descents count more.'));
     else if(has('cardiac') || has('overweight')) out.push(label('hp.df.fx.heart', 'Shorter walks with less climb.'));
     if(has('heat') || has('cardiac') || has('overweight')) out.push(label('hp.df.fx.heat', 'Hot, shadeless walks score lower.'));
     if(has('vision')) out.push(label('hp.df.fx.vision', 'Exposed or narrow paths score lower.'));
@@ -170,7 +171,7 @@
       weightBand: sizeBand,
       conditions: conditions.slice(),
       healthNotes: '',
-      jointIssues: conditions.includes('joints'),
+      jointIssues: conditions.includes('joints') || conditions.includes('back'),
       heatIssues: conditions.includes('heat'),
       behaviour: {},
       steepnessLimit: null,

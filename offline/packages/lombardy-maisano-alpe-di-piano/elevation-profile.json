@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-maisano-alpe-di-piano",
+  "distanceKm": 6.7,
+  "ascentM": 459,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 485
+    },
+    {
+      "km": 0.5,
+      "elev": 538
+    },
+    {
+      "km": 1,
+      "elev": 608
+    },
+    {
+      "km": 1.5,
+      "elev": 684
+    },
+    {
+      "km": 2.1,
+      "elev": 735
+    },
+    {
+      "km": 2.5,
+      "elev": 853
+    },
+    {
+      "km": 3.1,
+      "elev": 933
+    },
+    {
+      "km": 3.5,
+      "elev": 924
+    },
+    {
+      "km": 3.7,
+      "elev": 938
+    },
+    {
+      "km": 4,
+      "elev": 880
+    },
+    {
+      "km": 4.5,
+      "elev": 772
+    },
+    {
+      "km": 5,
+      "elev": 701
+    },
+    {
+      "km": 5.5,
+      "elev": 633
+    },
+    {
+      "km": 6,
+      "elev": 564
+    },
+    {
+      "km": 6.6,
+      "elev": 492
+    },
+    {
+      "km": 6.7,
+      "elev": 485
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-podere-morra-podere-ripostena",
+  "distanceKm": 12.1,
+  "ascentM": 350,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 570
+    },
+    {
+      "km": 0.9,
+      "elev": 540
+    },
+    {
+      "km": 1.8,
+      "elev": 465
+    },
+    {
+      "km": 2.8,
+      "elev": 371
+    },
+    {
+      "km": 3.7,
+      "elev": 290
+    },
+    {
+      "km": 4.6,
+      "elev": 305
+    },
+    {
+      "km": 5.5,
+      "elev": 245
+    },
+    {
+      "km": 6.3,
+      "elev": 248
+    },
+    {
+      "km": 6.6,
+      "elev": 245
+    },
+    {
+      "km": 7.2,
+      "elev": 287
+    },
+    {
+      "km": 8.1,
+      "elev": 293
+    },
+    {
+      "km": 9.1,
+      "elev": 345
+    },
+    {
+      "km": 10,
+      "elev": 445
+    },
+    {
+      "km": 10.9,
+      "elev": 517
+    },
+    {
+      "km": 11.8,
+      "elev": 565
+    },
+    {
+      "km": 12.1,
+      "elev": 570
+    }
+  ]
+}

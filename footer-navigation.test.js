@@ -61,7 +61,6 @@ describe('footer navigation', () => {
       ['journal.html', 'Journal'],
       ['saved.html', 'Saved trails'],
       ['downloads.html', 'Offline maps'],
-      ['walk.html', 'Record a walk'],
       // Follow Us and Get the app are icon/badge links, so they carry no
       // text node and never appear in this list.
       ['about.html', 'About us'],

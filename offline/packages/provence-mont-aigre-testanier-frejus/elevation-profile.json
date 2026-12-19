@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-mont-aigre-testanier-frejus",
+  "distanceKm": 6.2,
+  "ascentM": 185,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 309
+    },
+    {
+      "km": 0.5,
+      "elev": 268
+    },
+    {
+      "km": 0.8,
+      "elev": 264
+    },
+    {
+      "km": 1,
+      "elev": 280
+    },
+    {
+      "km": 1.4,
+      "elev": 312
+    },
+    {
+      "km": 1.9,
+      "elev": 347
+    },
+    {
+      "km": 2.4,
+      "elev": 331
+    },
+    {
+      "km": 2.9,
+      "elev": 335
+    },
+    {
+      "km": 3.3,
+      "elev": 373
+    },
+    {
+      "km": 3.7,
+      "elev": 414
+    },
+    {
+      "km": 4.2,
+      "elev": 441
+    },
+    {
+      "km": 4.7,
+      "elev": 389
+    },
+    {
+      "km": 5.1,
+      "elev": 352
+    },
+    {
+      "km": 5.6,
+      "elev": 354
+    },
+    {
+      "km": 6.1,
+      "elev": 314
+    },
+    {
+      "km": 6.2,
+      "elev": 309
+    }
+  ]
+}

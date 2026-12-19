@@ -1,0 +1,16 @@
+// piedmont-intragna-scarpiola in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path R07 from Intragna up across open slopes and pastures past Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza and Sunfai to Scarpiola, and back the same way": "il sentiero R07 da Intragna su pendii aperti e pascoli passando per Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza e Sunfai fino a Scarpiola, e ritorno per la stessa via",
+  "Waymarked path R07 from Intragna up across open slopes and pastures past Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza and Sunfai to Scarpiola, and back the same way: 6.6 km there and back with 615 m of climb, about 4 h 05.": "Il sentiero R07 da Intragna su pendii aperti e pascoli passando per Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza e Sunfai fino a Scarpiola, e ritorno per la stessa via: 6,6 km andata e ritorno con 615 m di dislivello, circa 4 h 05.",
+  "Start at Intragna: 3.3 km and about 615 m up to Scarpiola, then the same way back, about 4 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Intragna: 3,3 km e circa 615 m di salita fino a Scarpiola, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 1.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Intragna, where waymarked path R07 starts": "Intragna, dove parte il sentiero R07",
+  "Route map of Scarpiola from Intragna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Intragna a Scarpiola: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Intragna, at about 713 m; there is a car park. The red and white signs for waymarked path R07 start here.": "Parti da Intragna, a circa 713 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero R07.",
+  "Follow the signs for waymarked path R07 past Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza and Sunfai to Scarpiola. Come back the same way.": "Segui i segnavia del sentiero R07 passando per Chiesa parrocchiale di San Giacomo, Grotta di Lourdes, La Piazza e Sunfai fino a Scarpiola. Torna per la stessa via.",
+  "Waymarked path R07 signs at Intragna; Chiesa parrocchiale di San Giacomo; Grotta di Lourdes; La Piazza; Sunfai; Scarpiola; back the same way.": "Segnavia del sentiero R07 a Intragna; Chiesa parrocchiale di San Giacomo; Grotta di Lourdes; La Piazza; Sunfai; Scarpiola; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
