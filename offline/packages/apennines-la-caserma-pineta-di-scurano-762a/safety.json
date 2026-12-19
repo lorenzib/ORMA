@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-la-caserma-pineta-di-scurano-762a",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 281,
+    "highestPointM": 872,
+    "expectedDuration": "2 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 8
+  },
+  "trailhead": {
+    "lat": 44.496505,
+    "lng": 10.287664,
+    "label": "La Caserma, Neviano degli Arduini, where waymarked path 762A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The path crosses or follows a road for about 50 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pineta di Scurano from La Caserma": "Da La Caserma a Pineta di Scurano",
+    "La Caserma, Neviano degli Arduini, where waymarked path 762A starts": "La Caserma, Neviano degli Arduini, dove parte il sentiero 762A",
+    "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

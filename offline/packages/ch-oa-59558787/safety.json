@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-59558787",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 460,
+    "highestPointM": 795,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.415593,
+    "lng": 8.978241,
+    "label": "The little square of Malvaglia Rongie, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 950 m is a mountain path (T2) through the chestnut woods: wear proper shoes and take it slowly with your dog.",
+    "The walk passes through the villages of Malvaglia, Ludiano and Semione and crosses the valley road: keep your dog on a lead there.",
+    "The lower Blenio valley is hot in summer: walk early, and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Serravalle castle circuit from Malvaglia": "Giro del Castello di Serravalle da Malvaglia",
+    "The little square of Malvaglia Rongie, the published start": "La piazzetta di Malvaglia Rongie, la partenza ufficiale",
+    "About 950 m is a mountain path (T2) through the chestnut woods: wear proper shoes and take it slowly with your dog.": "Circa 950 m sono un sentiero di montagna (T2) nei boschi di castagni: porta scarpe adatte e procedi con calma con il cane.",
+    "The walk passes through the villages of Malvaglia, Ludiano and Semione and crosses the valley road: keep your dog on a lead there.": "Il percorso attraversa i paesi di Malvaglia, Ludiano e Semione e la strada della valle: lì tieni il cane al guinzaglio.",
+    "The lower Blenio valley is hot in summer: walk early, and carry water for your dog.": "D’estate la bassa Valle di Blenio è calda: cammina presto e porta acqua per il cane."
+  }
+}

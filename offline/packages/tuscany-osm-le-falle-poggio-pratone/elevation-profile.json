@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-le-falle-poggio-pratone",
+  "distanceKm": 14.5,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 82
+    },
+    {
+      "km": 1.1,
+      "elev": 193
+    },
+    {
+      "km": 2.2,
+      "elev": 372
+    },
+    {
+      "km": 3.3,
+      "elev": 420
+    },
+    {
+      "km": 4.4,
+      "elev": 500
+    },
+    {
+      "km": 5.5,
+      "elev": 566
+    },
+    {
+      "km": 6.6,
+      "elev": 657
+    },
+    {
+      "km": 7.3,
+      "elev": 693
+    },
+    {
+      "km": 7.6,
+      "elev": 667
+    },
+    {
+      "km": 8.7,
+      "elev": 588
+    },
+    {
+      "km": 9.8,
+      "elev": 536
+    },
+    {
+      "km": 10.9,
+      "elev": 482
+    },
+    {
+      "km": 12,
+      "elev": 390
+    },
+    {
+      "km": 13.1,
+      "elev": 249
+    },
+    {
+      "km": 14.2,
+      "elev": 117
+    },
+    {
+      "km": 14.5,
+      "elev": 82
+    }
+  ]
+}

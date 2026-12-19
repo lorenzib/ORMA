@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-il-giogo-santa-brigida",
+  "distanceKm": 6,
+  "ascentM": 450,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 413
+    },
+    {
+      "km": 0.2,
+      "elev": 404
+    },
+    {
+      "km": 0.5,
+      "elev": 452
+    },
+    {
+      "km": 0.9,
+      "elev": 510
+    },
+    {
+      "km": 1.4,
+      "elev": 591
+    },
+    {
+      "km": 1.8,
+      "elev": 696
+    },
+    {
+      "km": 2.3,
+      "elev": 747
+    },
+    {
+      "km": 2.7,
+      "elev": 829
+    },
+    {
+      "km": 2.8,
+      "elev": 835
+    },
+    {
+      "km": 3.1,
+      "elev": 833
+    },
+    {
+      "km": 3.6,
+      "elev": 764
+    },
+    {
+      "km": 4,
+      "elev": 727
+    },
+    {
+      "km": 4.5,
+      "elev": 616
+    },
+    {
+      "km": 4.9,
+      "elev": 527
+    },
+    {
+      "km": 5.4,
+      "elev": 458
+    },
+    {
+      "km": 5.8,
+      "elev": 407
+    },
+    {
+      "km": 6,
+      "elev": 413
+    }
+  ]
+}

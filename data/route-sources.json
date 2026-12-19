@@ -8490,14 +8490,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T18:00:00.000Z"
     },
-    "comano-terme-sat-o333-passo-del-gotro": {
-      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
-      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
-      "name": "Rifugio Ghedina – Passo del Gotro",
-      "quote": "Catasto SAT · O333 · RIFUGIO GHEDINA PASSO DEL GOTRO · Difficoltà E · Lunghezza 4930 m",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T18:00:00.000Z"
-    },
     "ledro-sat-o435-bocca-di-saval": {
       "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
       "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
@@ -8599,14 +8591,6 @@
       "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
       "name": "Ballino - Chiesa – Rifugio Monte San Pietro",
       "quote": "Catasto SAT · O406 · BALLINO - chiesa RIFUGIO MONTE SAN PIETRO · Difficoltà E · Lunghezza 7410 m",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T21:00:00.000Z"
-    },
-    "pinzolo-sat-o277-lago-ritort": {
-      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
-      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
-      "name": "Madonna di Campiglio – Lago Ritort",
-      "quote": "Catasto SAT · O277 · MADONNA DI CAMPIGLIO - piazza Righi LAGO RITÒRT · Difficoltà E · Lunghezza 7090 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
     },
@@ -8855,14 +8839,6 @@
       "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
       "name": "Val Malene – Malga Val del Lago",
       "quote": "Catasto SAT · E367 · VAL MALENE - presso le Case della Centrale pr. MALGA VAL DEL LAGO · Difficoltà E · Lunghezza 4340 m",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-10T21:00:00.000Z"
-    },
-    "primiero-san-martino-di-castrozza-sat-e348-malga-rolle": {
-      "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
-      "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
-      "name": "Ristorante Malga Ces – Malga Rolle",
-      "quote": "Catasto SAT · E348 · RISTORANTE MALGA CÉS MALGA ROLLE · Difficoltà E · Lunghezza 3840 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
     },
@@ -18242,14 +18218,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-12T10:00:00.000Z"
     },
-    "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla": {
-      "url": "https://www.openstreetmap.org/relation/7222665",
-      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
-      "name": "309: Santo Stefano d’Aveto – Passo della Roncalla",
-      "quote": "309 · Santo Stefano d’Aveto – Passo della Roncalla · difficoltà E · codice GGEB30912PE",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-12T10:00:00.000Z"
-    },
     "liguria-osm-tonno-monte-buio": {
       "url": "https://www.openstreetmap.org/relation/7349620",
       "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
@@ -26825,6 +26793,974 @@
       "quote": "OpenStreetMap hiking route 17878408 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "provence-plateau-des-courens-beaumes": {
+      "url": "https://www.provenceguide.com/equipements/cote-rhone/d11-beaumes-et-le-plateau-des-courens/provence-4600038-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "D11 Beaumes et le Plateau des Courens",
+      "quote": "Départ : Parking Place du Marché, Beaumes-de-Venise · Boucle · Distance : 6 km · Dénivelé : +249 m · Durée : 2h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-forteresse-de-mornas": {
+      "url": "https://www.provenceguide.com/equipements/cote-rhone/sentier-de-randonnee-forteresse-de-mornas/provence-5078996-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "Sentier de randonnée Forteresse de Mornas",
+      "quote": "Départ : place de la Fontaine · Boucle · Distance : 3 km · Dénivelé : +153 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-la-parisienne-velleron": {
+      "url": "https://www.provenceguide.com/equipements/avignon/a04-balade-decouverte-la-parisienne/provence-5517229-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "A04 Balade & Découverte - La Parisienne",
+      "quote": "Départ : Parking du Pont de Pichichi, chemin des Murets · Boucle · Distance : 6 km · Dénivelé : +101 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-bondelon-fontaine-de-vaucluse": {
+      "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/m02-bondelon/provence-5855287-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "M02 Bondelon",
+      "quote": "Départ : Parking D25 ou D24 (payant) · Boucle · Distance : 7 km · Dénivelé : +257 m · Durée : 2h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-beaumont-de-pertuis-collines": {
+      "url": "https://www.provenceguide.com/equipements/luberon/beaumont-de-pertuis-entre-collines-boisees-et-cultures-ancestrales/provence-6718910-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "BEAUMONT-DE-PERTUIS - Entre collines boisées et cultures ancestrales",
+      "quote": "Départ : Parking Gaston Bremond, Beaumont-de-Pertuis · Boucle · Distance : 12 km · Dénivelé : +283 m · Durée : 4h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-cucuron-vaugines-pelerinage": {
+      "url": "https://www.provenceguide.com/equipements/luberon/cucuron-vaugines-chemin-de-pelerinage/provence-6718925-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "CUCURON-VAUGINES - Chemin de pèlerinage",
+      "quote": "Départ : Office de tourisme (cours Pourrières), Cucuron · Boucle · Distance : 8 km · Dénivelé : +214 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-tour-de-mange-tian-goult": {
+      "url": "https://www.provenceguide.com/equipements/luberon/goult-tour-de-mange-tian/provence-6718937-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "GOULT - Tour de Mange-Tian",
+      "quote": "Départ : Parking place de la Libération, Goult · Boucle · Distance : 4 km · Dénivelé : +253 m · Durée : 1h30 · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-tete-du-soldat-lagnes": {
+      "url": "https://www.provenceguide.com/equipements/isle-sur-la-sorgues/lagnes-tete-du-soldat-et-mur-de-la-peste/provence-6718944-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "LAGNES - Tête du soldat et Mur de la peste",
+      "quote": "Départ : Place de la Mairie, Lagnes · Boucle · Distance : 9 km · Dénivelé : +300 m · Durée : 3h · Difficulté : Difficile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-sources-du-riou-aurel": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/aurel-les-sources-du-riou/provence-6806177-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "AUREL - Les sources du Riou",
+      "quote": "Départ : Place de la Mairie, Aurel · Boucle · Distance : 7 km · Dénivelé : +268 m · Durée : 3h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-gypse-mormoiron": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/mormoiron-le-gypse/provence-6806252-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "MORMOIRON – Le gypse",
+      "quote": "Départ : Mormoiron - Parking du chemin de Ratoneau · Boucle · Distance : 4 km · Dénivelé : +147 m · Durée : 2h · Difficulté : Facile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "provence-toulourenc-saint-leger-du-ventoux": {
+      "url": "https://www.provenceguide.com/equipements/mont-ventoux/st-leger-du-ventoux-patrimoine-geologique-et-historique/provence-6806317-1.html",
+      "publisher": "Vaucluse Provence Attractivité",
+      "name": "ST-LEGER-DU-VENTOUX - Patrimoine géologique et historique",
+      "quote": "Départ : Parking Maison forestière Chanteperdrix, St-Léger-du-Ventoux · Aller-retour · Distance : 8 km · Dénivelé : +426 m · Durée : 3h · Difficulté : Intermédiaire",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T21:00:00.000Z"
+    },
+    "ch-oa-15655904": {
+      "url": "https://www.outdooractive.com/it/r/15655904",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Blueme – alla torre panoramica sopra il lago di Thun",
+      "quote": "Media · Distanza 10,1 km · Durata 3:10 h · Salita 410 m · Discesa 410 m · Punto più alto 1.394 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-19255897": {
+      "url": "https://www.outdooractive.com/it/r/19255897",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Eulenweg Heiligenschwendi",
+      "quote": "Facile · Distanza 2,1 km · Durata 1:00 h · Salita 116 m · Discesa 116 m · Punto più alto 1.217 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-25084699": {
+      "url": "https://www.outdooractive.com/it/r/25084699",
+      "publisher": "Berner Wanderwege (BWW, the canton of Bern’s hiking-trail association, on Outdooractive)",
+      "name": "Gstaad: l’ultimo paradiso in un mondo pazzo",
+      "quote": "Facile · Distanza 6,9 km · Durata 1:45 h · Salita 10 m · Discesa 280 m · Punto più alto 1.274 m · Da punto a punto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-802066398": {
+      "url": "https://www.outdooractive.com/it/r/802066398",
+      "publisher": "Tourismus Adelboden-Lenk-Kandersteg (on Outdooractive)",
+      "name": "Wildnis-Trail Kandersteg",
+      "quote": "Facile · Distanza 4,8 km · Durata 1:35 h · Salita 170 m · Discesa 170 m · Punto più alto 1.338 m · Percorso ad anello · “tenere il cane al guinzaglio”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-25219509": {
+      "url": "https://www.outdooractive.com/it/r/25219509",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Senda d’art - percorso d’arte sul Reno",
+      "quote": "Facile · Distanza 1,6 km · Durata 0:25 h · Salita 14 m · Discesa 0 m · Da punto a punto · “Lungo il percorso artistico di 1,5 chilometri sono ormai presenti più di 50 oggetti”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-45783155": {
+      "url": "https://www.outdooractive.com/it/r/45783155",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Vella - Davos Munts",
+      "quote": "Facile · Distanza 1,8 km · Durata 0:30 h · Salita 67 m · Discesa 2 m · Da punto a punto · “Lungo il percorso si trovano circa 30 pietre miliari con date di eventi storici importanti della Val Lumnezia”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-67530344": {
+      "url": "https://www.outdooractive.com/it/r/67530344",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso con audio Hilarius a Surcuolm",
+      "quote": "Facile · Aperto · Distanza 3,5 km · Durata 1:05 h · Salita 150 m · Discesa 146 m · Punto più alto 1.548 m · “il picchio Hilarius conduce gli escursionisti a 15 tappe”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-800134614": {
+      "url": "https://www.outdooractive.com/it/r/800134614",
+      "publisher": "Surselva Tourismus AG (the Surselva regional tourist board, on Outdooractive)",
+      "name": "Percorso esperienziale “Minas da Gulatsch”",
+      "quote": "Media · Distanza 4,1 km · Durata 2:30 h · Salita 103 m · Discesa 103 m · Andata e ritorno · “Il ritorno avviene sullo stesso percorso dell’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-256314233": {
+      "url": "https://www.outdooractive.com/it/r/256314233",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Schwanden – Niesenbänkli Ringoldswil",
+      "quote": "Media · Distanza 5,9 km · Durata 1:50 h · Salita 228 m · Discesa 228 m · Punto più alto 1.203 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-256315297": {
+      "url": "https://www.outdooractive.com/it/r/256315297",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Oberhofen - Niesenbänkli sopra il Lago di Thun",
+      "quote": "Media · Distanza 8,7 km · Durata 3:25 h · Salita 605 m · Discesa 590 m · Punto più alto 1.175 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-66883919": {
+      "url": "https://www.outdooractive.com/it/r/66883919",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Escursione ad anello cascata Erschwanden",
+      "quote": "Facile · Distanza 8,7 km · Durata 2:35 h · Salita 211 m · Discesa 211 m · Punto più alto 738 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-11807480": {
+      "url": "https://www.outdooractive.com/it/r/11807480",
+      "publisher": "Viamala Tourismus (the Viamala regional tourist board, on Outdooractive)",
+      "name": "761 Lago di montagna Libi",
+      "quote": "Media · Distanza 9,7 km · Durata 3:53 h · Salita 513 m · Discesa 513 m · Punto più alto 2.016 m · Percorso ad anello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-59558787": {
+      "url": "https://www.outdooractive.com/it/r/59558787",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys regional tourist board, on Outdooractive)",
+      "name": "Giro del Castello di Serravalle (SvizzeraMobile 626)",
+      "quote": "Distanza 6,2 km · Durata 2:35 h · Salita 460 m · Discesa 460 m · Punto più alto 780 m · Percorso ad anello · SvizzeraMobile 626",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ch-oa-65360968": {
+      "url": "https://www.outdooractive.com/it/r/65360968",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys regional tourist board, on Outdooractive)",
+      "name": "Sentiero Nante-Alpe Nuova (SvizzeraMobile 452)",
+      "quote": "Media · Distanza 6 km · Durata 1:55 h · Salita 120 m · Discesa 120 m · Punto più alto 1.499 m · Percorso ad anello · SvizzeraMobile 452 (sentiero invernale)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "bellinzona-selvasecca-lucomagno": {
+      "url": "https://www.outdooractive.com/it/r/801528728",
+      "publisher": "Bellinzona e Valli Turismo (the Bellinzona and valleys tourist board, on Outdooractive)",
+      "name": "Riserva forestale della Selvasecca, Lucomagno",
+      "quote": "Distanza 4 km · Durata 1:30 h · Salita 183 m · Discesa 183 m · Facile · “L’unico esteso bosco di pino cembro in Ticino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmialp-round-walk": {
+      "url": "https://www.outdooractive.com/it/r/37941113",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Percorso per passeggino Grimmialp",
+      "quote": "Distanza 5,5 km · Durata 1:45 h · Salita 123 m · Discesa 123 m · T1, Facile · “Semplicemente un bel giro”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmimutz-adventure-trail": {
+      "url": "https://www.outdooractive.com/it/r/37266554",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Percorso avventura Grimmimutz",
+      "quote": "Distanza 4,1 km · Durata 1:30 h · Salita 186 m · Discesa 186 m · T1, Facile · “I bambini leggono lungo il percorso la storia di Grimmimutz, giocano alle tappe e scoprono la natura”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-riedli-wiriehorn": {
+      "url": "https://www.outdooractive.com/it/r/62907200",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Stazione a valle Riedli fino all’hotel di montagna Wiriehorn",
+      "quote": "Distanza 5,4 km · Durata 1:45 h · Salita 427 m · Discesa 0 m · T1, Facile · “Chi preferisce camminare in discesa: l’escursione è anche ben percorribile in ordine inverso”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "diemtigtal-grimmijutz-yodel-trail": {
+      "url": "https://www.outdooractive.com/it/r/803163694",
+      "publisher": "Naturpark Diemtigtal (the regional nature park of the Diemtigtal, on Outdooractive)",
+      "name": "Esperienza yodel GrimmiJutz",
+      "quote": "Distanza 6 km · Durata 2:00 h · Salita 126 m · Discesa 611 m · T2, Media · “Il sentiero ti porta dalla stazione a monte della ferrovia di Grimmialp indietro in valle”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lugano-montecenerino-strada-storica": {
+      "url": "https://www.outdooractive.com/it/r/800822473",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Via storica del Montecenerino",
+      "quote": "Distanza 6,8 km · Durata 2:10 h · Salita 186 m · Discesa 440 m · T2, Media · “L’antico selciato che scavalca il Monte Ceneri, collegando Rivera a Quartino”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "ticino-melano-cascata-del-botto": {
+      "url": "https://www.outdooractive.com/it/r/801413682",
+      "publisher": "Ticino Turismo (the cantonal tourist board, on Outdooractive)",
+      "name": "Melano - Cascata del Botto - Rovio",
+      "quote": "Distanza 2,5 km · Durata 0:55 h · Salita 211 m · Facile · “Il rientro può avvenire … rientrando altrimenti dal sentiero utilizzato all’andata”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lugano-san-zeno-nature-trail": {
+      "url": "https://www.outdooractive.com/it/r/800741434",
+      "publisher": "Lugano Region (the Lugano regional tourist board, on Outdooractive)",
+      "name": "Sentiero naturalistico San Zeno",
+      "quote": "Distanza 5 km · Durata 1:35 h · Salita 217 m · Discesa 197 m · T2, Media · “Lunghezza del percorso: circa 3,5 km” · “Sentiero educativo creato con la prospettiva di avvicinare il maggior numero possibile di persone all’ambiente naturale”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "interlaken-wilerallmi-oberbaergli": {
+      "url": "https://www.outdooractive.com/it/r/256310183",
+      "publisher": "Interlaken Tourismus (the Interlaken regional tourist board, on Outdooractive)",
+      "name": "Wilerallmi – Oberbärgli",
+      "quote": "Distanza 9,5 km · Durata 3:35 h · Salita 700 m · Discesa 699 m · Media · “Breve escursione sportiva in montagna da Wilerallmi attraverso il ripido bosco di montagna fino all’alpe Underbärgli”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "heidiland-bad-ragaz-guschachopf": {
+      "url": "https://www.outdooractive.com/it/r/42392431",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso circolare Guschachopf",
+      "quote": "Distanza 3,3 km · Durata 1:18 h · Salita 245 m · Discesa 239 m · Facile · “Il punto panoramico ricompensa con una magnifica vista su Bad Ragaz e il Sarganserland”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "heidiland-mels-chapfensee": {
+      "url": "https://www.outdooractive.com/it/r/23430744",
+      "publisher": "Heidiland Tourismus (the Heidiland regional tourist board, on Outdooractive)",
+      "name": "Percorso ad anello Chapfensee",
+      "quote": "Distanza 4,2 km · Durata 1:15 h · Salita 125 m · Discesa 125 m · T1, Facile · “Percorso ad anello presso il bello Chapfensee sopra Mels”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "anniviers-chandolin-mayens-loop": {
+      "url": "https://www.outdooractive.com/it/r/800049278",
+      "publisher": "Val d’Anniviers (Anniviers Tourisme, the valley’s tourist office, on Outdooractive)",
+      "name": "Chandolin - Percorso ad anello dei Mayens n. 26",
+      "quote": "Distanza 3,9 km · Durata 1:30 h · Salita 278 m · Discesa 278 m · Media · “Percorrete la zona rustica e bucolica dei Mayens di Chandolin”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "anniviers-chandolin-botanical-yellow": {
+      "url": "https://www.outdooractive.com/it/r/56667096",
+      "publisher": "Val d’Anniviers (Anniviers Tourisme, the valley’s tourist office, on Outdooractive)",
+      "name": "Chandolin - Passeggiate Botaniche: sentiero didattico giallo",
+      "quote": "Distanza 3,6 km · Durata 1:15 h · Salita 172 m · Discesa 172 m · “Anello attraverso la foresta e l’alpeggio, alla scoperta del Vecchio Larice di Chandolin”",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-16T18:00:00.000Z"
+    },
+    "lusevera-osmcai-730-sella-foredor": {
+      "url": "https://www.openstreetmap.org/relation/1994196",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pers – Sella Foredor",
+      "quote": "Club Alpino Italiano · sentiero 730 · Troi da Vedronge",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T09:54:00.000Z"
+    },
+    "apennines-panigaro-lago-di-faggio-801c": {
+      "url": "https://www.openstreetmap.org/relation/10043295",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Panigaro – Lago di Faggio",
+      "quote": "OpenStreetMap hiking route 10043295 · ref 801C · to Panigaro · operator Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-caberra-round-807": {
+      "url": "https://www.openstreetmap.org/relation/10043313",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Caberra – Caberra",
+      "quote": "OpenStreetMap hiking route 10043313 · ref 807 · to Caberra · operator CAI Parma, sottosezione di Fidenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-san-giovanni-battista-perotti-053": {
+      "url": "https://www.openstreetmap.org/relation/10043358",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "San Giovanni Battista – Perotti",
+      "quote": "OpenStreetMap hiking route 10043358 · ref 053 · to Perotti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-caminata-boselli-gavi-163a": {
+      "url": "https://www.openstreetmap.org/relation/10047358",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Caminata Boselli – Gavi",
+      "quote": "OpenStreetMap hiking route 10047358 · ref 163A · to Gavi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cicogni-praticchia-207": {
+      "url": "https://www.openstreetmap.org/relation/10047533",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cicogni – Praticchia",
+      "quote": "OpenStreetMap hiking route 10047533 · ref 207 · to Praticchia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rigolo-chiesa-costa-029": {
+      "url": "https://www.openstreetmap.org/relation/10057311",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rigolo Chiesa – Costa",
+      "quote": "OpenStreetMap hiking route 10057311 · ref 029 · to Costa · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontanavento-montelana-041": {
+      "url": "https://www.openstreetmap.org/relation/10057397",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Fontanavento – Montelana",
+      "quote": "OpenStreetMap hiking route 10057397 · ref 041 · to Montelana · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-verano-san-lorenzo-155": {
+      "url": "https://www.openstreetmap.org/relation/10057404",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Verano – San Lorenzo",
+      "quote": "OpenStreetMap hiking route 10057404 · ref 155 · to Chiesa di Calenzano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-vezzolacca-chiesa-di-san-lorenzo-martire-923": {
+      "url": "https://www.openstreetmap.org/relation/10066115",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Vezzolacca – Chiesa di San Lorenzo Martire",
+      "quote": "OpenStreetMap hiking route 10066115 · ref 923 · to Bore · operator CAI PIACENZA · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mutti-dadomo-921": {
+      "url": "https://www.openstreetmap.org/relation/10066250",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Mutti – Dadomo",
+      "quote": "OpenStreetMap hiking route 10066250 · ref 921 · to Dadomo · operator CAI PIACENZA · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-il-groppo-caselle-945": {
+      "url": "https://www.openstreetmap.org/relation/10066614",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Ca' Il Groppo – Caselle",
+      "quote": "OpenStreetMap hiking route 10066614 · ref 945 · to Percorso 917 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cappellazzi-gorro-sud-830a": {
+      "url": "https://www.openstreetmap.org/relation/10072006",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cappellazzi – Gorro Sud",
+      "quote": "OpenStreetMap hiking route 10072006 · ref 830A · to Gorro sud · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-bisar-casoni-ovest-833e": {
+      "url": "https://www.openstreetmap.org/relation/10072159",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Pian della Stella - Casoni Ovest",
+      "quote": "OpenStreetMap hiking route 10072159 · name Pian della Stella - Casoni Ovest · ref 833E · to Casoni Ovest · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casa-bianca-monte-pietranera-806a": {
+      "url": "https://www.openstreetmap.org/relation/11039147",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Bianca – Monte Pietranera",
+      "quote": "OpenStreetMap hiking route 11039147 · ref 806A · to Valico di Sant'Antonio · operator Club Alpino Italiano - sezione di Parma (sottosezione di Fidenza) · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chalet-molinatico-round-am": {
+      "url": "https://www.openstreetmap.org/relation/11064355",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello del Molinatico",
+      "quote": "OpenStreetMap hiking route 11064355 · name Anello del Molinatico · ref AM · to Chalet del Molinatico · operator Club Alpino Italiano - Sezione di Parma - Gruppo territoriale Alta Val Taro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cariseto-casale-135": {
+      "url": "https://www.openstreetmap.org/relation/11204152",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cariseto – Casale",
+      "quote": "OpenStreetMap hiking route 11204152 · ref 135 · to Cariseto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-levaglie-tarsogno-localita-la-breva-853a": {
+      "url": "https://www.openstreetmap.org/relation/12684454",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Marzuola Tarsogno (Località La Breva)",
+      "quote": "OpenStreetMap hiking route 12684454 · name Marzuola Tarsogno (Località La Breva) · ref 853A · to Tarsogno (Località La Breva) · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-santuario-della-nativita-di-maria-vergine-pianlavagnolo-13740816": {
+      "url": "https://www.openstreetmap.org/relation/13740816",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Santuario della Natività di Maria Vergine – Pianlavagnolo",
+      "quote": "OpenStreetMap hiking route 13740816 · to Pianlavagnolo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-cisterna-storica-antico-lavatoio-869a": {
+      "url": "https://www.openstreetmap.org/relation/13804019",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cisterna Storica – Antico Lavatoio",
+      "quote": "OpenStreetMap hiking route 13804019 · ref 869A · to Pianlavagnolo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-moiazze-chiesa-arcipretale-di-sant-antonio-martire-825c": {
+      "url": "https://www.openstreetmap.org/relation/13806446",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Bedonia - Forana",
+      "quote": "OpenStreetMap hiking route 13806446 · name Bedonia - Forana · ref 825C · to Follo · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mazzi-beo-del-morgallo-865d": {
+      "url": "https://www.openstreetmap.org/relation/14778412",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Case Mazzi - Beo del Morgallo",
+      "quote": "OpenStreetMap hiking route 14778412 · name Case Mazzi - Beo del Morgallo · ref 865D · to Beo del Morgallo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casone-vaserdi-albareto-846": {
+      "url": "https://www.openstreetmap.org/relation/15868944",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello dei Castagni di Albareto - da Albareto alla strada del Passo dei 2 Santi",
+      "quote": "OpenStreetMap hiking route 15868944 · name Anello dei Castagni di Albareto - da Albareto alla strada del Passo dei 2 Santi · ref 846 · to Strada del Passo dei 2 Santi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-metteglia-marsaglia-137": {
+      "url": "https://www.openstreetmap.org/relation/16115660",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Metteglia – Marsaglia",
+      "quote": "OpenStreetMap hiking route 16115660 · ref 137 · to Marsaglia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-due-bandiere-passo-pia-171": {
+      "url": "https://www.openstreetmap.org/relation/16127478",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Due Bandiere – Passo Pia",
+      "quote": "OpenStreetMap hiking route 16127478 · ref 171 · to Passo Pia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-albergo-del-bosco-round-a11": {
+      "url": "https://www.openstreetmap.org/relation/17544511",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello dei laghi naturali del Rudo e del Gallo",
+      "quote": "OpenStreetMap hiking route 17544511 · name Anello dei laghi naturali del Rudo e del Gallo · ref A11 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontana-della-piazza-di-roncole-frassineto-841b": {
+      "url": "https://www.openstreetmap.org/relation/18778621",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Fontana di Roncole – Frassineto",
+      "quote": "OpenStreetMap hiking route 18778621 · ref 841B · to Frassineto · operator Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-casa-zucchelli-bergotto-708a": {
+      "url": "https://www.openstreetmap.org/relation/19018353",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Zucchelli – Bergotto",
+      "quote": "OpenStreetMap hiking route 19018353 · ref 708A · to Bergotto · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-noveglia-bergazzi-817": {
+      "url": "https://www.openstreetmap.org/relation/19715635",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Noveglia – Bergazzi",
+      "quote": "OpenStreetMap hiking route 19715635 · ref 817 · to Bergazzi · operator Gruppo Sentieri Comune di Bardi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-fontanachiosa-casaleto-825f": {
+      "url": "https://www.openstreetmap.org/relation/20462424",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casaleto-Fontanachiosa",
+      "quote": "OpenStreetMap hiking route 20462424 · name Casaleto-Fontanachiosa · ref 825F · to Fontanachiosa · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-piastra-di-varsi-round-813": {
+      "url": "https://www.openstreetmap.org/relation/21374453",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Piastra di Varsi-Rocca-Tosca-Città d'Umbrìa",
+      "quote": "OpenStreetMap hiking route 21374453 · name Sentiero Piastra di Varsi-Rocca-Tosca-Città d'Umbrìa · ref 813 · to Rocca di Varsi · operator Club Alpino Italiano - Sezione di Parma · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-tre-croci-round-141": {
+      "url": "https://www.openstreetmap.org/relation/2317494",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Tre Croci – Tre Croci",
+      "quote": "OpenStreetMap hiking route 2317494 · ref 141 · to Rifugio Monte Cavallo (Percorso 153) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-dragodena-vedettola-422c": {
+      "url": "https://www.openstreetmap.org/relation/3594385",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Dragodena – Vedettola",
+      "quote": "OpenStreetMap hiking route 3594385 · ref 422C · to Vedettola · operator Comunità Montana Appennino Modena Est · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-isola-lago-di-ponte-563": {
+      "url": "https://www.openstreetmap.org/relation/4030048",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Isola – Lago di Ponte",
+      "quote": "OpenStreetMap hiking route 4030048 · ref 563 · to Lago di Ponte · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-isola-tesa-567": {
+      "url": "https://www.openstreetmap.org/relation/4863178",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Isola – Tesa",
+      "quote": "OpenStreetMap hiking route 4863178 · ref 567 · to Percorso CAI 553 (Villaggio Monte Freddo) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-di-san-michele-tesa-569": {
+      "url": "https://www.openstreetmap.org/relation/4863561",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Chiesa di San Michele – Tesa",
+      "quote": "OpenStreetMap hiking route 4863561 · ref 569 · to Percorso CAI 553 (Villaggio Monte Freddo) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-buggiano-s-p-20-il-convento-575": {
+      "url": "https://www.openstreetmap.org/relation/4863727",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Buggiano – Il Convento",
+      "quote": "OpenStreetMap hiking route 4863727 · ref 575 · to S. P. 20 (Il Convento) · operator CAI Faenza · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131": {
+      "url": "https://www.openstreetmap.org/relation/6336520",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Chiesa di Santa Maria Assunta – Tre Casoni",
+      "quote": "OpenStreetMap hiking route 6336520 · ref 131 · to Tre Casoni (percorso 101) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623": {
+      "url": "https://www.openstreetmap.org/relation/7752632",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rocca di Monte Battaglia – Chiesa di Santa Maria Assunta in Baffadi",
+      "quote": "OpenStreetMap hiking route 7752632 · ref 623 · to Monte Battaglia · operator CAI Imola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-villa-round-516": {
+      "url": "https://www.openstreetmap.org/relation/9224458",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Anello Pavullo",
+      "quote": "OpenStreetMap hiking route 9224458 · name Anello Pavullo · ref 516 · to Pavullo del Frignano · operator CAI Pavullo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-lago-pontini-verghereto-169": {
+      "url": "https://www.openstreetmap.org/relation/9741075",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Diego Brighi",
+      "quote": "OpenStreetMap hiking route 9741075 · name Sentiero Diego Brighi · ref 169 · to Verghereto · operator CAI Cesena;Fumaiolo Sentieri · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-rigoso-rifugio-albergo-prato-spilla-703": {
+      "url": "https://www.openstreetmap.org/relation/1114107",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rigoso – Rifugio Albergo Prato Spilla",
+      "quote": "OpenStreetMap hiking route 1114107 · ref 703 · to Prato Spilla · operator Club Alpino Italiano - sezione di Parma · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-passo-serre-ca-d-albino-451": {
+      "url": "https://www.openstreetmap.org/relation/3997119",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Passo Serre – Cà D'Albino",
+      "quote": "OpenStreetMap hiking route 3997119 · ref 451 · to Passo Serre · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-passo-serre-la-rasola-453": {
+      "url": "https://www.openstreetmap.org/relation/3997120",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Passo Serre – La Rasola",
+      "quote": "OpenStreetMap hiking route 3997120 · ref 453 · to Passo Serre · operator CAI Modena · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-rasola-montecreto-455": {
+      "url": "https://www.openstreetmap.org/relation/3997121",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "La Rasola – Montecreto",
+      "quote": "OpenStreetMap hiking route 3997121 · ref 455 · to La Rasola · operator CAI Modena · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-sant-urbano-i-casa-alfieri-480": {
+      "url": "https://www.openstreetmap.org/relation/7875372",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sant'Urbano I – Casa Alfieri",
+      "quote": "OpenStreetMap hiking route 7875372 · ref 480 · to Casa Alfieri · operator C.A.I. · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-valditacca-torrente-cedra-di-trefiumi-pfv": {
+      "url": "https://www.openstreetmap.org/relation/10101007",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso Verde delle Frazioni",
+      "quote": "OpenStreetMap hiking route 10101007 · name Percorso Verde delle Frazioni · ref PFV · to Torrente Cedra di Trefiumi · operator Parchi del Ducato · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-mulino-della-piagna-pineto-670a": {
+      "url": "https://www.openstreetmap.org/relation/10130881",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Mulino della Piagna – Pineto",
+      "quote": "OpenStreetMap hiking route 10130881 · ref 670A · to Pineto · operator CAI Reggio Emilia · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-croce-di-petrella-poncema-624a": {
+      "url": "https://www.openstreetmap.org/relation/10156887",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Croce di Petrella – Poncema",
+      "quote": "OpenStreetMap hiking route 10156887 · ref 624A · to Croce di Petrella · operator CAI Reggio Emilia · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-chiesa-parr-s-pietro-in-valestra-passo-della-regina-618a": {
+      "url": "https://www.openstreetmap.org/relation/10183571",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Valestra – Passo della Regina",
+      "quote": "OpenStreetMap hiking route 10183571 · ref 618A · to Passo della Regina · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-de-bocchi-torrente-dragone-586": {
+      "url": "https://www.openstreetmap.org/relation/10188505",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cà De' Bocchi – Torrente Dragone",
+      "quote": "OpenStreetMap hiking route 10188505 · ref 586 · to Torrente Dragone · operator Comunità Montana Modena Ovest · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-ca-di-paullo-round-526": {
+      "url": "https://www.openstreetmap.org/relation/10394887",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cà di Paullo – Cà di Paullo",
+      "quote": "OpenStreetMap hiking route 10394887 · ref 526 · to Pavullo · operator CAI Pavullo · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-olina-round-528": {
+      "url": "https://www.openstreetmap.org/relation/11822687",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Olina – Olina",
+      "quote": "OpenStreetMap hiking route 11822687 · ref 528 · to Olina · operator CAI Pavullo nel Frignano · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-martiri-di-legoreccio-casalecchio-660d": {
+      "url": "https://www.openstreetmap.org/relation/11987210",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Martiri di Legoreccio – Casalecchio",
+      "quote": "OpenStreetMap hiking route 11987210 · ref 660D · to Percorso 660B · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-la-caserma-pineta-di-scurano-762a": {
+      "url": "https://www.openstreetmap.org/relation/14127213",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "La Caserma (Centro Parco) - Pineta di Scurano",
+      "quote": "OpenStreetMap hiking route 14127213 · name La Caserma (Centro Parco) - Pineta di Scurano · ref 762A · to Pineta di Scurano · operator Parchi del Ducato · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "apennines-san-nicolo-beata-vergine-del-rosario-9": {
+      "url": "https://www.openstreetmap.org/relation/17499077",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "percorso comunale 9",
+      "quote": "OpenStreetMap hiking route 17499077 · name percorso comunale 9 · ref 9 · to Fanano piazza Corsini · operator comune di Sestola · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T12:00:00.000Z"
+    },
+    "tuscany-osm-le-falle-poggio-pratone": {
+      "url": "https://www.openstreetmap.org/relation/2524566",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "703: Le Falle – Poggio Pratone",
+      "quote": "703 · Le Falle – Poggio Pratone · difficoltà E · codice LFIC7030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-querciola-poggio-pratone": {
+      "url": "https://www.openstreetmap.org/relation/2524567",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "709: Querciola – Poggio Pratone",
+      "quote": "709 · Querciola – Poggio Pratone · difficoltà E · codice LFIC7090",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-polcanto-monte-rotondo": {
+      "url": "https://www.openstreetmap.org/relation/7738668",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "303: Polcanto – Monte Rotondo",
+      "quote": "303 · Polcanto – Monte Rotondo · difficoltà E · 5.3 km · salita 650 m · codice LFIE3030",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-san-martino-a-scopeto-tamburino": {
+      "url": "https://www.openstreetmap.org/relation/7738716",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "312: San Martino a Scopeto – Tamburino",
+      "quote": "312 · San Martino a Scopeto – Tamburino · difficoltà T · 4.2 km · salita 600 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-madonna-del-sasso-pratellino": {
+      "url": "https://www.openstreetmap.org/relation/7743940",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "201: Madonna del Sasso – Sentiero 204, nei pressi di Pratellino",
+      "quote": "201 · Madonna del Sasso – Sentiero 204, nei pressi di Pratellino · difficoltà E · 2.0 km · codice LFIE2010",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-madonna-del-sasso-il-giogo": {
+      "url": "https://www.openstreetmap.org/relation/7743941",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "202: Madonna del Sasso – sentiero 00 (il Giogo)",
+      "quote": "202 · Madonna del Sasso – sentiero 00 (il Giogo) · difficoltà E · 1.9 km · codice LFIE2020",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-santa-brigida-cascina-di-monterotondo": {
+      "url": "https://www.openstreetmap.org/relation/7744038",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "209: Santa Brigida – Cascina di Monterotondo (Percorso 00)",
+      "quote": "209 · Santa Brigida – Cascina di Monterotondo (Percorso 00) · difficoltà E · codice LFIE2090",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-il-giogo-santa-brigida": {
+      "url": "https://www.openstreetmap.org/relation/7743944",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "205: Il Giogo (Percorso 00) – Santa Brigida",
+      "quote": "205 · Il Giogo (Percorso 00) – Santa Brigida · difficoltà E · 3.0 km · codice LFIE2050",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-santa-brigida-valico-di-aceraia": {
+      "url": "https://www.openstreetmap.org/relation/7743965",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "206: sentiero 00 (pressi valico di Aceraia) – Santa Brigida",
+      "quote": "206 · sentiero 00 (pressi valico di Aceraia) – Santa Brigida · difficoltà T · 3.4 km · codice LFIE2060",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-scopeti-monte-di-pomino": {
+      "url": "https://www.openstreetmap.org/relation/3829685",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "265A: Scopeti – Monte di Pomino sent. 215",
+      "quote": "265A · Scopeti – Monte di Pomino sent. 215 · difficoltà T · 6.0 km · codice LFIE265A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-londa-pieve-vecchia": {
+      "url": "https://www.openstreetmap.org/relation/3829927",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "205B: Londa – Pieve Vecchia sent. 5",
+      "quote": "205B · Londa – Pieve Vecchia sent. 5 · difficoltà E · 4.5 km · salita 680 m · codice LFIE205B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-case-monte-tavianella-quattro-strade": {
+      "url": "https://www.openstreetmap.org/relation/7766634",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "429: Case Monte Tavianella – Quattro strade",
+      "quote": "429 · Case Monte Tavianella – Quattro strade · difficoltà E · codice LPON4290",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-san-piero-a-sieve-monte-di-fo": {
+      "url": "https://www.openstreetmap.org/relation/21522127",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "VD alt: San Piero a Sieve – Monte di Fò",
+      "quote": "VD alt · San Piero a Sieve – Monte di Fò",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-secchieta-vallombrosa": {
+      "url": "https://www.openstreetmap.org/relation/318511",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "912: Secchieta – Vallombrosa",
+      "quote": "912 · Secchieta – Vallombrosa · difficoltà T · codice LFIC9120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-campigno-crespino-del-lamone": {
+      "url": "https://www.openstreetmap.org/relation/7820388",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "539: Campigno – Crespino del Lamone",
+      "quote": "539 · Campigno – Crespino del Lamone · difficoltà E · 6.5 km · tempo 2:45 · codice LFIE5390",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": {
+      "url": "https://www.openstreetmap.org/relation/13216523",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "117: Badia a Taona – Santo Stefano a Monachino",
+      "quote": "117 · Badia a Taona – Santo Stefano a Monachino · difficoltà E · codice LPTN1170",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "url": "https://www.openstreetmap.org/relation/6457019",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Viei – Casera de Usea",
+      "quote": "Club Alpino Italiano · sentiero 196 · nei pressi della Chiesa – Casera de Usea - innesto sentiero 102",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "url": "https://www.openstreetmap.org/relation/19265729",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Revine Lago – Pian de le Femene",
+      "quote": "Club Alpino Italiano · sentiero 1032 · Revine Lago – Pian de le Femene",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "url": "https://www.openstreetmap.org/relation/2967445",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Malga di Col Indes – Pian Canaie",
+      "quote": "Club Alpino Italiano · sentiero 922 · Pian Canaie – Malga di Col Indes",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "url": "https://www.openstreetmap.org/relation/8661238",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casera Pian Formosa – Bivacco Toffolon",
+      "quote": "Club Alpino Italiano · sentiero 979 · Casera Pian Formosa – Bivacco Toffolon (innesto sentiero 928 a Forcella Antander)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "url": "https://www.openstreetmap.org/relation/7452205",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Val Granda – Ponte Su Ru Felizon",
+      "quote": "Club Alpino Italiano · sentiero 201 · Ponte su Ru Felizon - km 110 s.s.51 – Val Granda - sentiero 202",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "url": "https://www.openstreetmap.org/relation/15791296",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cadin di Sopra – Sotto Passo Posporcora",
+      "quote": "Club Alpino Italiano · sentiero 409 · A monte Lago Ghedina – sotto Passo Posporcora - innesto sentiero 401",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "url": "https://www.openstreetmap.org/relation/15791301",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Brite de Val – Lago Ghedina",
+      "quote": "Club Alpino Italiano · sentiero 416 · S.S. 51 - Ponte de Ra Piencia - La Verra – verso lago Ghedina",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "url": "https://www.openstreetmap.org/relation/15791302",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ronco – Rifugio Col Drusciè",
+      "quote": "Club Alpino Italiano · sentiero 413 · S.R. 48 - Ronco – Rifugio Col Drusciè",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "url": "https://www.openstreetmap.org/relation/15795790",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ciadin de Sora – Baita Piè Tofana",
+      "quote": "Club Alpino Italiano · sentiero 410 · Ciadin de Sora – Piè Tofana - da sentiero 405",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "url": "https://www.openstreetmap.org/relation/16278501",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ristorante Piè Tofana",
+      "quote": "Club Alpino Italiano · sentiero 405 · Ristorante Piè Tofana – Ristorante Piè Tofana",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "url": "https://www.openstreetmap.org/relation/13507662",
+      "publisher": "Club Alpino Italiano (CAI) sections and the Società degli Alpinisti Tridentini (SAT), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casamazzagno – Casera Silvella",
+      "quote": "Club Alpino Italiano · sentiero 147 · Nik Trail",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T17:13:00.000Z"
     },
     "attimis-path-a11-sentiero-dei-folletti": {
       "url": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",

@@ -143,10 +143,11 @@ describe('trail page layout D', () => {
     expect(selectedTab()).toBe('dog');
   });
 
-  test('on a phone the score card moves into Your dog, after the hazards', () => {
+  // Owner, 17 Dec 2026: the score first, as in the app.
+  test('on a phone the score card opens Your dog, before the description', () => {
     load({ phone: true });
     const dog = document.getElementById('tlPanel-dog');
-    expect(dog.lastElementChild.classList.contains('td2-plan-stack')).toBe(true);
+    expect(dog.firstElementChild.classList.contains('td2-plan-stack')).toBe(true);
   });
 
   test('on a wide screen the score card stays in the side column', () => {
