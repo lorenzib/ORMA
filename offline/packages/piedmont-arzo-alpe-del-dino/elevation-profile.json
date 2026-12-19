@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-arzo-alpe-del-dino",
+  "distanceKm": 3,
+  "ascentM": 439,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 448
+    },
+    {
+      "km": 0.2,
+      "elev": 492
+    },
+    {
+      "km": 0.5,
+      "elev": 564
+    },
+    {
+      "km": 0.7,
+      "elev": 635
+    },
+    {
+      "km": 0.9,
+      "elev": 701
+    },
+    {
+      "km": 1.1,
+      "elev": 780
+    },
+    {
+      "km": 1.4,
+      "elev": 844
+    },
+    {
+      "km": 1.5,
+      "elev": 887
+    },
+    {
+      "km": 1.6,
+      "elev": 864
+    },
+    {
+      "km": 1.8,
+      "elev": 780
+    },
+    {
+      "km": 2,
+      "elev": 717
+    },
+    {
+      "km": 2.2,
+      "elev": 648
+    },
+    {
+      "km": 2.5,
+      "elev": 575
+    },
+    {
+      "km": 2.7,
+      "elev": 509
+    },
+    {
+      "km": 2.9,
+      "elev": 458
+    },
+    {
+      "km": 3,
+      "elev": 448
+    }
+  ]
+}
