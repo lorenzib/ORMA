@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-acquadalto-loop",
+  "distanceKm": 13.2,
+  "ascentM": 544,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 453
+    },
+    {
+      "km": 1.1,
+      "elev": 506
+    },
+    {
+      "km": 2,
+      "elev": 566
+    },
+    {
+      "km": 3,
+      "elev": 574
+    },
+    {
+      "km": 4,
+      "elev": 641
+    },
+    {
+      "km": 5,
+      "elev": 723
+    },
+    {
+      "km": 6,
+      "elev": 736
+    },
+    {
+      "km": 6.8,
+      "elev": 749
+    },
+    {
+      "km": 7.4,
+      "elev": 827
+    },
+    {
+      "km": 7.9,
+      "elev": 794
+    },
+    {
+      "km": 8.9,
+      "elev": 705
+    },
+    {
+      "km": 9.8,
+      "elev": 713
+    },
+    {
+      "km": 10.8,
+      "elev": 670
+    },
+    {
+      "km": 11.8,
+      "elev": 597
+    },
+    {
+      "km": 12.9,
+      "elev": 488
+    },
+    {
+      "km": 13.2,
+      "elev": 453
+    }
+  ]
+}

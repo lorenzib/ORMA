@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-matraia-marlia",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.56,
+    "ascentM": 265,
+    "highestPointM": 287,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.912741,
+    "lng": 10.572541,
+    "label": "Matraia, where path 11 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Matraia to Marlia": "Da Matraia a Marlia",
+    "Matraia, where path 11 starts": "Matraia, dove parte il sentiero 11",
+    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

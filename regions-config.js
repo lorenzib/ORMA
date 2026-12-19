@@ -55,6 +55,7 @@
     // Valbelluna (DMO Dolomiti Bellunesi batch 1, 8 Dec 2026): OSM place nodes.
     ['Nevegal', 46.0927, 12.2810, 'Valbelluna – Nevegal', 'dolomites', 'belluno'],
     ['Valmorel (Limana)', 46.0543, 12.2281, 'Valbelluna – Valmorel', 'dolomites', 'belluno'],
+    ['Cison di Valmarino / Vallata', 45.9690, 12.1440, 'Vallata – Prealpi Trevigiane', 'dolomites', 'treviso'],
     ['Pieve di Cadore', 46.4276, 12.3730, 'Belluno – Agordino', 'dolomites', 'belluno'],
     ['Forno di Zoldo / Val di Zoldo', 46.3486, 12.1846, 'Val di Zoldo', 'dolomites', 'belluno'],
     // Bolzano sat in 'Val di Fiemme – Latemar' and Vipiteno in 'Val di Funes –
@@ -345,6 +346,7 @@
     ['Venzone', 46.3326, 13.1383, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
     ['Gemona del Friuli', 46.2757, 13.1385, 'Gemonese – Prealpi Giulie', 'friuli', 'udine'],
     ['Savogna / Valli del Natisone', 46.1600, 13.5330, 'Valli del Natisone', 'friuli', 'udine'],
+    ['Attimis / Valli del Torre', 46.1925, 13.3080, 'Valli del Torre', 'friuli', 'udine'],
     ['Claut / Valcellina', 46.2690, 12.5140, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Cimolais', 46.2884, 12.4382, 'Dolomiti Friulane', 'friuli', 'pordenone'],
     ['Erto e Casso', 46.2755, 12.3713, 'Dolomiti Friulane', 'friuli', 'pordenone'],
@@ -608,6 +610,12 @@
     ['Stazzema', 43.9937, 10.3112, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
     ['Seravezza', 43.9947, 10.2283, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
     ['Camaiore', 43.9417, 10.3036, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
+    ['Calci', 43.7246, 10.5174, 'Monte Pisano', 'apennines', 'pisa'],
+    ['Vicopisano', 43.6993, 10.5830, 'Monte Pisano', 'apennines', 'pisa'],
+    ['Buti', 43.7287, 10.5866, 'Monte Pisano', 'apennines', 'pisa'],
+    ['San Giuliano Terme', 43.7629, 10.4404, 'Monte Pisano', 'apennines', 'pisa'],
+    ['Capannori', 43.8417, 10.5730, 'Monte Pisano', 'apennines', 'lucca'],
+    ['Lucca', 43.8430, 10.5079, 'Monte Pisano', 'apennines', 'lucca'],
     ['Palagnana (Stazzema)', 44.0030, 10.3560, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
     ['Arni (Stazzema)', 44.0597, 10.2333, 'Apuan Alps – Versilia', 'apennines', 'lucca'],
     ['Massa', 44.0354, 10.1396, 'Apuan Alps – Massa and Carrara', 'apennines', 'massa-carrara'],
@@ -664,6 +672,14 @@
     ['Loro Ciuffenna', 43.5923, 11.6330, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
     ['Castelfranco di Sopra', 43.6213, 11.5544, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
     ['Talla', 43.6015, 11.7880, 'Pratomagno – Vallombrosa', 'apennines', 'arezzo'],
+    ['Arezzo', 43.4633, 11.8797, 'Alpe di Poti – Arezzo', 'apennines', 'arezzo'],
+    ['Rigutino', 43.4116, 11.8395, 'Alpe di Poti – Arezzo', 'apennines', 'arezzo'],
+    ['Anghiari', 43.5409, 12.0574, 'Valtiberina', 'apennines', 'arezzo'],
+    ['Sansepolcro', 43.5726, 12.1405, 'Valtiberina', 'apennines', 'arezzo'],
+    ['Caprese Michelangelo', 43.6403, 11.9853, 'Valtiberina', 'apennines', 'arezzo'],
+    ['Subbiano', 43.5789, 11.8714, 'Casentino', 'apennines', 'arezzo'],
+    ['Chitignano', 43.6604, 11.8817, 'Casentino', 'apennines', 'arezzo'],
+    ['Castel Focognano', 43.6530, 11.8320, 'Casentino', 'apennines', 'arezzo'],
     // ---- Switzerland ----
     // Graubünden: the Engadin, Val Poschiavo and Val Bregaglia lie beside
     // Livigno and Valchiavenna, so these are village centres, not commune

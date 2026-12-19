@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "chies-d-alpago-osmcai-979-bivacco-toffolon",
+  "distanceKm": 4.7,
+  "ascentM": 761,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1217
+    },
+    {
+      "km": 0.4,
+      "elev": 1315
+    },
+    {
+      "km": 0.7,
+      "elev": 1409
+    },
+    {
+      "km": 1.1,
+      "elev": 1565
+    },
+    {
+      "km": 1.4,
+      "elev": 1695
+    },
+    {
+      "km": 1.8,
+      "elev": 1811
+    },
+    {
+      "km": 2.2,
+      "elev": 1915
+    },
+    {
+      "km": 2.4,
+      "elev": 1977
+    },
+    {
+      "km": 2.5,
+      "elev": 1947
+    },
+    {
+      "km": 2.8,
+      "elev": 1845
+    },
+    {
+      "km": 3.2,
+      "elev": 1705
+    },
+    {
+      "km": 3.5,
+      "elev": 1603
+    },
+    {
+      "km": 3.9,
+      "elev": 1467
+    },
+    {
+      "km": 4.3,
+      "elev": 1325
+    },
+    {
+      "km": 4.6,
+      "elev": 1244
+    },
+    {
+      "km": 4.7,
+      "elev": 1217
+    }
+  ]
+}

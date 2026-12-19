@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-massa-pisana-pozzuolo",
+  "distanceKm": 13,
+  "ascentM": 618,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 22
+    },
+    {
+      "km": 1,
+      "elev": 85
+    },
+    {
+      "km": 2,
+      "elev": 191
+    },
+    {
+      "km": 3,
+      "elev": 216
+    },
+    {
+      "km": 4,
+      "elev": 205
+    },
+    {
+      "km": 4.9,
+      "elev": 197
+    },
+    {
+      "km": 5.9,
+      "elev": 106
+    },
+    {
+      "km": 6.7,
+      "elev": 58
+    },
+    {
+      "km": 7.8,
+      "elev": 163
+    },
+    {
+      "km": 8.7,
+      "elev": 216
+    },
+    {
+      "km": 9.7,
+      "elev": 207
+    },
+    {
+      "km": 10,
+      "elev": 227
+    },
+    {
+      "km": 10.7,
+      "elev": 201
+    },
+    {
+      "km": 11.7,
+      "elev": 92
+    },
+    {
+      "km": 12.7,
+      "elev": 30
+    },
+    {
+      "km": 13,
+      "elev": 22
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-buti-prato-a-giovo",
+  "distanceKm": 10.1,
+  "ascentM": 548,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 98
+    },
+    {
+      "km": 0.8,
+      "elev": 151
+    },
+    {
+      "km": 1.5,
+      "elev": 228
+    },
+    {
+      "km": 2.3,
+      "elev": 316
+    },
+    {
+      "km": 3.1,
+      "elev": 385
+    },
+    {
+      "km": 3.8,
+      "elev": 449
+    },
+    {
+      "km": 4.6,
+      "elev": 602
+    },
+    {
+      "km": 5.1,
+      "elev": 625
+    },
+    {
+      "km": 5.2,
+      "elev": 615
+    },
+    {
+      "km": 6,
+      "elev": 473
+    },
+    {
+      "km": 6.8,
+      "elev": 411
+    },
+    {
+      "km": 7.5,
+      "elev": 351
+    },
+    {
+      "km": 8.3,
+      "elev": 264
+    },
+    {
+      "km": 9.1,
+      "elev": 163
+    },
+    {
+      "km": 9.8,
+      "elev": 109
+    },
+    {
+      "km": 10.1,
+      "elev": 98
+    }
+  ]
+}
