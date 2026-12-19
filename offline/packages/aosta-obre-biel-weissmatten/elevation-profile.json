@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-obre-biel-weissmatten",
+  "distanceKm": 5.5,
+  "ascentM": 554,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1470
+    },
+    {
+      "km": 0.4,
+      "elev": 1577
+    },
+    {
+      "km": 0.8,
+      "elev": 1617
+    },
+    {
+      "km": 1.3,
+      "elev": 1686
+    },
+    {
+      "km": 1.7,
+      "elev": 1809
+    },
+    {
+      "km": 2.1,
+      "elev": 1933
+    },
+    {
+      "km": 2.4,
+      "elev": 1999
+    },
+    {
+      "km": 2.7,
+      "elev": 2021
+    },
+    {
+      "km": 2.9,
+      "elev": 2011
+    },
+    {
+      "km": 3.3,
+      "elev": 1967
+    },
+    {
+      "km": 3.7,
+      "elev": 1847
+    },
+    {
+      "km": 4.1,
+      "elev": 1722
+    },
+    {
+      "km": 4.6,
+      "elev": 1636
+    },
+    {
+      "km": 5,
+      "elev": 1583
+    },
+    {
+      "km": 5.4,
+      "elev": 1505
+    },
+    {
+      "km": 5.5,
+      "elev": 1470
+    }
+  ]
+}
