@@ -27673,6 +27673,54 @@
       "quote": "117 · Badia a Taona – Santo Stefano a Monachino · difficoltà E · codice LPTN1170",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": {
+      "url": "https://www.openstreetmap.org/relation/305482",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "101: Abbadia a Isola – Il Mandorlo",
+      "quote": "101 · Abbadia a Isola – Il Mandorlo · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "tuscany-osm-podere-morra-podere-ripostena": {
+      "url": "https://www.openstreetmap.org/relation/306146",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "110: Podere Morra – Podere Ripostena",
+      "quote": "110 · Podere Morra – Podere Ripostena · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "tuscany-osm-rosia-tonni": {
+      "url": "https://www.openstreetmap.org/relation/306158",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "114: Rosia – Tonni",
+      "quote": "114 · Rosia – Tonni · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "tuscany-osm-valli-piazza-ai-lecci": {
+      "url": "https://www.openstreetmap.org/relation/306188",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "118: Valli – Piazza ai Lecci (sent. 117)",
+      "quote": "118 · Valli – Piazza ai Lecci (sent. 117) · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "tuscany-osm-pieve-di-molli-sovicille": {
+      "url": "https://www.openstreetmap.org/relation/306191",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "112: Sovicille – Pieve di Molli",
+      "quote": "112 · Sovicille – Pieve di Molli · difficoltà E · codice LSIC1120",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "tuscany-osm-scorgiano-casa-giubileo": {
+      "url": "https://www.openstreetmap.org/relation/2513950",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "103: Casa Giubileo – Scorgiano",
+      "quote": "103 · Casa Giubileo – Scorgiano · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
     }
   }
 }

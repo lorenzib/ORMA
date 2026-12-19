@@ -279728,6 +279728,410 @@
       ],
       startPoint: { lat: 44.019345, lng: 10.989996, label: "Badia a Taona, where path 117 starts" },
       desc: "Path 117 from Badia a Taona to Santo Stefano a Monachino, through the woods and open slopes of the Pistoia mountains: 13.1 km there and back with 637 m of climb, about 5 h."
+    },
+    'tuscany-osm-abbadia-a-isola-il-mandorlo': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “101: Abbadia a Isola – Il Mandorlo”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Monteriggioni (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 101 (relation 305482, kept by the Club Alpino Italiano (CAI)), 3.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 190 to 280 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Abbadia a Isola – Il Mandorlo (Monteriggioni)",
+      distance: 7.19,
+      elevation: 87,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 101 runs one way, from Abbadia a Isola to Il Mandorlo (3.6 km). ORMA walks it there and back on the same path: 7.2 km with 87 m of climb, about 2 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Abbadia a Isola. Path 101 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 101 to Il Mandorlo. Come back the same way.",
+        "switches": "Path 101 waymarks from Abbadia a Isola; Il Mandorlo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 101 (relation 305482), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/305482",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Abbadia a Isola, where path 101 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 101 from Abbadia a Isola to Il Mandorlo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 101 one way: 3.6 km from Abbadia a Isola (about 200 m) to Il Mandorlo (about 260 m), grade T. There and back on the same path: 7.2 km with 87 m of climb in all, about 2 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 101 (relation 305482), 101: Abbadia a Isola – Il Mandorlo",
+          "Comune di Monteriggioni: Regolamento di Polizia Urbana e Rurale, Comune di Monteriggioni, D.C.C. n. 20 del 27.03.2003, modificato da ultimo con D.C.C. n. 10 del 06.03.2025, Art. 23 c.1 (Cani): “Ai cani accompagnati dal proprietario o da altro detentore è consentito l'accesso a tutte le aree pubbliche e di uso pubblico purché tenuti al guinzaglio”",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 101, waymarked by the Club Alpino Italiano (CAI), grade T: from Abbadia a Isola (about 200 m) to Il Mandorlo (about 260 m), between 190 m and 280 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: Monteriggioni’s Regolamento di Polizia Urbana e Rurale requires both in every public place, paths included.",
+      tips: "Start at Abbadia a Isola: 3.6 km and about 70 m up to Il Mandorlo, then the same way back, about 2 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 101: 101: Abbadia a Isola – Il Mandorlo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/305482" },
+        { label: "Comune di Monteriggioni: Regolamento di Polizia Urbana e Rurale (Art. 23)", url: "https://www.comune.monteriggioni.si.it/it-it/download/regolamento-polizia-urbana-rurale-pdf-4093-5-1262-a337e647d4bc40c5907086475a96894a" },
+        { label: "OpenStreetMap hiking route 101 (relation 305482), the waymarked line", url: "https://www.openstreetmap.org/relation/305482" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.389197, lng: 11.19677, label: "Abbadia a Isola, where path 101 starts" },
+      desc: "Path 101 from Abbadia a Isola to Il Mandorlo, through the woods and open slopes of the Montagnola Senese: 7.2 km there and back with 87 m of climb, about 2 h."
+    },
+    'tuscany-osm-podere-morra-podere-ripostena': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “110: Podere Morra – Podere Ripostena”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Sovicille, Siena (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 110 (relation 306146, kept by the Club Alpino Italiano (CAI)), 6.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 250 to 570 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Podere Morra – Podere Ripostena (Sovicille, Siena)",
+      distance: 12.14,
+      elevation: 350,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 110 runs one way, from Podere Morra to Podere Ripostena (6.1 km). ORMA walks it there and back on the same path: 12.1 km with 350 m of climb, about 4 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Podere Morra. Path 110 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 110 to Podere Ripostena. Come back the same way.",
+        "switches": "Path 110 waymarks from Podere Morra; Podere Ripostena; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 110 (relation 306146), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/306146",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.1 km from Podere Morra, where path 110 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 51 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 110 from Podere Morra to Podere Ripostena, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 110 one way: 6.1 km from Podere Morra (about 570 m) to Podere Ripostena (about 250 m), grade T. There and back on the same path: 12.1 km with 350 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 110 (relation 306146), 110: Podere Morra – Podere Ripostena",
+          "Comune di Sovicille: Regolamento di Polizia Locale (Urbana e rurale), Comune di Sovicille, 06.09.2002, Art. 32 c.1 (Cani): “E' fatto obbligo ai conduttori di cani, su suolo pubblico o aperto al pubblico: a) di condurli al guinzaglio; b) di munirli di museruola, se di grossa taglia o di indole aggressiva”",
+          "Comune di Siena: Regolamento comunale per la tutela e il benessere degli animali, approved by Consiglio Comunale 19 June 2025 (D.C.C. number not stated; replaces D.C.C. n. 14 del 10/02/2015), Art. 35, comma 3 (Accesso dei cani nelle aree pubbliche o aperte al pubblico): “In tutte le aree urbane e nei luoghi aperti al pubblico, ai proprietari/conduttori è fatto obbligo di utilizzare sempre il guinzaglio ad una misura non superiore a 1,50 metri”",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 110, waymarked by the Club Alpino Italiano (CAI), grade T: from Podere Morra (about 570 m) to Podere Ripostena (about 250 m), between 250 m and 570 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle large dogs: Sovicille’s Regolamento di Polizia Locale requires a lead on all public land, paths included.",
+      tips: "Start at Podere Morra: 6.1 km and about 10 m down to Podere Ripostena, then the same way back, about 4 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 110: 110: Podere Morra – Podere Ripostena (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306146" },
+        { label: "Comune di Sovicille: Regolamento di Polizia Locale (Art. 32)", url: "https://www.comune.sovicille.si.it/s3prod/uploads/ckeditor/attachments/1/2/3/6/0/9/Regolamento_Polizia_Locale.pdf" },
+        { label: "Comune di Siena: Regolamento per la tutela e il benessere degli animali (Art. 35)", url: "https://www.comune.siena.it/sites/default/files/2025-10/Regolamento_tutela_animali_2025.pdf" },
+        { label: "OpenStreetMap hiking route 110 (relation 306146), the waymarked line", url: "https://www.openstreetmap.org/relation/306146" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.306694, lng: 11.182161, label: "Podere Morra, where path 110 starts" },
+      desc: "Path 110 from Podere Morra to Podere Ripostena, through the woods and open slopes of the Montagnola Senese: 12.1 km there and back with 350 m of climb, about 4 h."
+    },
+    'tuscany-osm-rosia-tonni': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “114: Rosia – Tonni”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Sovicille (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (8%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 114 (relation 306158, kept by the Club Alpino Italiano (CAI)), 4.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 220 to 440 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rosia – Tonni (Sovicille)",
+      distance: 9.06,
+      elevation: 290,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 114 runs one way, from Rosia to Tonni (4.5 km). ORMA walks it there and back on the same path: 9.1 km with 290 m of climb, about 3 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rosia. Path 114 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 114 to Tonni. Come back the same way.",
+        "switches": "Path 114 waymarks from Rosia; Tonni; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 114 (relation 306158), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/306158",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from Rosia, where path 114 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 114 from Rosia to Tonni, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 114 one way: 4.5 km from Rosia (about 220 m) to Tonni (about 420 m), grade T. There and back on the same path: 9.1 km with 290 m of climb in all, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 114 (relation 306158), 114: Rosia – Tonni",
+          "Comune di Sovicille: Regolamento di Polizia Locale (Urbana e rurale), Comune di Sovicille, 06.09.2002, Art. 32 c.1 (Cani): “E' fatto obbligo ai conduttori di cani, su suolo pubblico o aperto al pubblico: a) di condurli al guinzaglio; b) di munirli di museruola, se di grossa taglia o di indole aggressiva”",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track on path 114, waymarked by the Club Alpino Italiano (CAI), grade T: from Rosia (about 220 m) to Tonni (about 420 m), between 220 m and 440 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle large dogs: Sovicille’s Regolamento di Polizia Locale requires a lead on all public land, paths included.",
+      tips: "Start at Rosia: 4.5 km and about 240 m up to Tonni, then the same way back, about 3 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 114: 114: Rosia – Tonni (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306158" },
+        { label: "Comune di Sovicille: Regolamento di Polizia Locale (Art. 32)", url: "https://www.comune.sovicille.si.it/s3prod/uploads/ckeditor/attachments/1/2/3/6/0/9/Regolamento_Polizia_Locale.pdf" },
+        { label: "OpenStreetMap hiking route 114 (relation 306158), the waymarked line", url: "https://www.openstreetmap.org/relation/306158" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.245276, lng: 11.220026, label: "Rosia, where path 114 starts" },
+      desc: "Path 114 from Rosia to Tonni, through the woods and open slopes of the Montagnola Senese: 9.1 km there and back with 290 m of climb, about 3 h."
+    },
+    'tuscany-osm-valli-piazza-ai-lecci': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “118: Valli – Piazza ai Lecci (sent. 117)”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Siena (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 118 (relation 306188, kept by the Club Alpino Italiano (CAI)), 3.8 km one way, chained with no gaps and drawn from the other end, so it starts at Valli; figures measured by ORMA (EU-DEM 25 m: 260 to 410 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valli – Piazza ai Lecci (Siena)",
+      distance: 7.67,
+      elevation: 238,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 118 runs one way, from Valli to Piazza ai Lecci (3.8 km). ORMA walks it there and back on the same path: 7.7 km with 238 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Valli. Path 118 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 118 to Piazza ai Lecci. Come back the same way.",
+        "switches": "Path 118 waymarks from Valli; Piazza ai Lecci; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 118 (relation 306188), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/306188",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from Valli, where path 118 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 118 from Valli to Piazza ai Lecci, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 118 one way: 3.8 km from Valli (about 260 m) to Piazza ai Lecci (about 340 m), grade T. There and back on the same path: 7.7 km with 238 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 118 (relation 306188), 118: Valli – Piazza ai Lecci (sent. 117)",
+          "Comune di Siena: Regolamento comunale per la tutela e il benessere degli animali, approved by Consiglio Comunale 19 June 2025 (D.C.C. number not stated; replaces D.C.C. n. 14 del 10/02/2015), Art. 35, comma 3 (Accesso dei cani nelle aree pubbliche o aperte al pubblico): “In tutte le aree urbane e nei luoghi aperti al pubblico, ai proprietari/conduttori è fatto obbligo di utilizzare sempre il guinzaglio ad una misura non superiore a 1,50 metri”",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 118, waymarked by the Club Alpino Italiano (CAI), grade T: from Valli (about 260 m) to Piazza ai Lecci (about 340 m), between 260 m and 410 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: Siena’s Regolamento per la tutela e il benessere degli animali requires both in every public place, paths included.",
+      tips: "Start at Valli: 3.8 km and about 160 m up to Piazza ai Lecci, then the same way back, about 2 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 118: 118: Valli – Piazza ai Lecci (sent. 117) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306188" },
+        { label: "Comune di Siena: Regolamento per la tutela e il benessere degli animali (Art. 35)", url: "https://www.comune.siena.it/sites/default/files/2025-10/Regolamento_tutela_animali_2025.pdf" },
+        { label: "OpenStreetMap hiking route 118 (relation 306188), the waymarked line", url: "https://www.openstreetmap.org/relation/306188" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.299219, lng: 11.244065, label: "Valli, where path 118 starts" },
+      desc: "Path 118 from Valli to Piazza ai Lecci, through the woods and open slopes of the Montagnola Senese: 7.7 km there and back with 238 m of climb, about 2 h 35."
+    },
+    'tuscany-osm-pieve-di-molli-sovicille': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “112: Sovicille – Pieve di Molli”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Sovicille (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 250 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.3 km of quiet lanes (6%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 112 (relation 306191, register code LSIC1120, kept by the Club Alpino Italiano (CAI)), 4.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 240 to 560 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pieve di Molli – Sovicille (Sovicille)",
+      distance: 8.9,
+      elevation: 312,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 112 runs one way, from Pieve di Molli to Sovicille (4.5 km). ORMA walks it there and back on the same path: 8.9 km with 312 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pieve di Molli. Path 112 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 112 to Sovicille. Come back the same way.",
+        "switches": "Path 112 waymarks from Pieve di Molli; Sovicille; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 112 (relation 306191), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/306191",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.5 km from Pieve di Molli, where path 112 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 112 from Pieve di Molli to Sovicille, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 112 one way: 4.5 km from Pieve di Molli (about 560 m) to Sovicille (about 250 m), grade E. There and back on the same path: 8.9 km with 312 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 112 (relation 306191), 112: Sovicille – Pieve di Molli",
+          "Comune di Sovicille: Regolamento di Polizia Locale (Urbana e rurale), Comune di Sovicille, 06.09.2002, Art. 32 c.1 (Cani): “E' fatto obbligo ai conduttori di cani, su suolo pubblico o aperto al pubblico: a) di condurli al guinzaglio; b) di munirli di museruola, se di grossa taglia o di indole aggressiva”",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and forest track on path 112, waymarked by the Club Alpino Italiano (CAI), grade E: from Pieve di Molli (about 560 m) to Sovicille (about 250 m), between 240 m and 560 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle large dogs: Sovicille’s Regolamento di Polizia Locale requires a lead on all public land, paths included.",
+      tips: "Start at Pieve di Molli: 4.5 km and about 0 m down to Sovicille, then the same way back, about 3 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 112: 112: Sovicille – Pieve di Molli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/306191" },
+        { label: "Comune di Sovicille: Regolamento di Polizia Locale (Art. 32)", url: "https://www.comune.sovicille.si.it/s3prod/uploads/ckeditor/attachments/1/2/3/6/0/9/Regolamento_Polizia_Locale.pdf" },
+        { label: "OpenStreetMap hiking route 112 (relation 306191), the waymarked line", url: "https://www.openstreetmap.org/relation/306191" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.279653, lng: 11.186505, label: "Pieve di Molli, where path 112 starts" },
+      desc: "Path 112 from Pieve di Molli to Sovicille, through the woods and open slopes of the Montagnola Senese: 8.9 km there and back with 312 m of climb, about 3 h 05."
+    },
+    'tuscany-osm-scorgiano-casa-giubileo': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Montagnola Senese, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “103: Casa Giubileo – Scorgiano”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Monteriggioni (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.5 km of quiet lanes (33%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 103 (relation 2513950, kept by the Club Alpino Italiano (CAI)), 4.6 km one way, chained with no gaps and drawn from the other end, so it starts at Scorgiano; figures measured by ORMA (EU-DEM 25 m: 260 to 520 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Scorgiano – Casa Giubileo (Monteriggioni)",
+      distance: 9.29,
+      elevation: 272,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 103 runs one way, from Scorgiano to Casa Giubileo (4.6 km). ORMA walks it there and back on the same path: 9.3 km with 272 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Scorgiano. Path 103 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 103 to Casa Giubileo. Come back the same way.",
+        "switches": "Path 103 waymarks from Scorgiano; Casa Giubileo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 103 (relation 2513950), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2513950",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan Apennine paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from Scorgiano, where path 103 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 103 from Scorgiano to Casa Giubileo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 103 one way: 4.6 km from Scorgiano (about 280 m) to Casa Giubileo (about 520 m), grade T. There and back on the same path: 9.3 km with 272 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 103 (relation 2513950), 103: Casa Giubileo – Scorgiano",
+          "Comune di Monteriggioni: Regolamento di Polizia Urbana e Rurale, Comune di Monteriggioni, D.C.C. n. 20 del 27.03.2003, modificato da ultimo con D.C.C. n. 10 del 06.03.2025, Art. 23 c.1 (Cani): “Ai cani accompagnati dal proprietario o da altro detentore è consentito l'accesso a tutte le aree pubbliche e di uso pubblico purché tenuti al guinzaglio”",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 103, waymarked by the Club Alpino Italiano (CAI), grade T: from Scorgiano (about 280 m) to Casa Giubileo (about 520 m), between 260 m and 520 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead and carry a muzzle: Monteriggioni’s Regolamento di Polizia Urbana e Rurale requires both in every public place, paths included.",
+      tips: "Start at Scorgiano: 4.6 km and about 260 m up to Casa Giubileo, then the same way back, about 3 h 05 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 103: 103: Casa Giubileo – Scorgiano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2513950" },
+        { label: "Comune di Monteriggioni: Regolamento di Polizia Urbana e Rurale (Art. 23)", url: "https://www.comune.monteriggioni.si.it/it-it/download/regolamento-polizia-urbana-rurale-pdf-4093-5-1262-a337e647d4bc40c5907086475a96894a" },
+        { label: "OpenStreetMap hiking route 103 (relation 2513950), the waymarked line", url: "https://www.openstreetmap.org/relation/2513950" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.353824, lng: 11.162767, label: "Scorgiano, where path 103 starts" },
+      desc: "Path 103 from Scorgiano to Casa Giubileo, through the woods and open slopes of the Montagnola Senese: 9.3 km there and back with 272 m of climb, about 3 h 05."
     }
   };
 

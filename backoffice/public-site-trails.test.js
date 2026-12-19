@@ -1004,10 +1004,10 @@ describe('the existing-site verification boundary',()=>{
     // published register lists (OSM east lane)
     // Then 3467 and 3465 with 55 walks on waymarked OSM/CAI paths in the
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
-    // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
+    // Then 3489 and 3487 with walks on the CAI paths of the Tuscan
     // Apennines and foothills.
-    expect(catalogue).toHaveLength(3483);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3481);
+    expect(catalogue).toHaveLength(3489);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3487);
   });
 
   test('requires the artwork the public trail page needs',()=>{

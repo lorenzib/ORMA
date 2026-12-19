@@ -43578,6 +43578,18 @@
         "highPoint": 422
       }
     },
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": {
+      "highPoint": 281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 281
+      }
+    },
     "tuscany-osm-acqua-zolfina-balze": {
       "highPoint": 288,
       "snow": {
@@ -44314,6 +44326,30 @@
         "highPoint": 746
       }
     },
+    "tuscany-osm-pieve-di-molli-sovicille": {
+      "highPoint": 562,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 562
+      }
+    },
+    "tuscany-osm-podere-morra-podere-ripostena": {
+      "highPoint": 570,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 570
+      }
+    },
     "tuscany-osm-polcanto-monte-rotondo": {
       "highPoint": 769,
       "snow": {
@@ -44456,6 +44492,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1299
+      }
+    },
+    "tuscany-osm-rosia-tonni": {
+      "highPoint": 436,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 436
       }
     },
     "tuscany-osm-roti-poggio-cattarelle": {
@@ -44602,6 +44650,18 @@
         "highPoint": 865
       }
     },
+    "tuscany-osm-scorgiano-casa-giubileo": {
+      "highPoint": 524,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 524
+      }
+    },
     "tuscany-osm-secchieta-vallombrosa": {
       "highPoint": 1422,
       "snow": {
@@ -44732,6 +44792,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 828
+      }
+    },
+    "tuscany-osm-valli-piazza-ai-lecci": {
+      "highPoint": 409,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 409
       }
     },
     "tuscany-osm-vallombrosa-bocca-di-lupo": {

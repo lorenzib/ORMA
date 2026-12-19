@@ -15821,6 +15821,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-acqua-zolfina-balze": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -16126,6 +16131,16 @@
       "noSunShare": 0,
       "points": 11
     },
+    "tuscany-osm-pieve-di-molli-sovicille": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-podere-morra-podere-ripostena": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-polcanto-monte-rotondo": {
       "hours": 4.2,
       "noSunShare": 0.1,
@@ -16185,6 +16200,11 @@
       "hours": 6.3,
       "noSunShare": 0.06,
       "points": 18
+    },
+    "tuscany-osm-rosia-tonni": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-roti-poggio-cattarelle": {
       "hours": 7.8,
@@ -16246,6 +16266,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-scorgiano-casa-giubileo": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-secchieta-vallombrosa": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -16298,6 +16323,11 @@
     },
     "tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-valli-piazza-ai-lecci": {
+      "hours": 8.4,
       "noSunShare": 0,
       "points": 20
     },

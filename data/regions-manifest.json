@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:28:26.657Z",
+  "generatedAt": "2026-12-19T13:51:58.708Z",
   "regions": {
     "dolomites": {
       "trailCount": 746,
@@ -2955,8 +2955,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 315,
-      "trails": "data/regions/apennines-trails.js?v=418cab3bb92a",
+      "trailCount": 321,
+      "trails": "data/regions/apennines-trails.js?v=9d3a5b38b66a",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3272,7 +3272,13 @@
         "tuscany-osm-san-piero-a-sieve-monte-di-fo": "data/trail-details/tuscany-osm-san-piero-a-sieve-monte-di-fo.js?v=097d8c3c1b36",
         "tuscany-osm-secchieta-vallombrosa": "data/trail-details/tuscany-osm-secchieta-vallombrosa.js?v=9ce220739ea7",
         "tuscany-osm-campigno-crespino-del-lamone": "data/trail-details/tuscany-osm-campigno-crespino-del-lamone.js?v=d85cc2b95057",
-        "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": "data/trail-details/tuscany-osm-badia-a-taona-santo-stefano-a-monachino.js?v=d96c58189859"
+        "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": "data/trail-details/tuscany-osm-badia-a-taona-santo-stefano-a-monachino.js?v=d96c58189859",
+        "tuscany-osm-abbadia-a-isola-il-mandorlo": "data/trail-details/tuscany-osm-abbadia-a-isola-il-mandorlo.js?v=e8e1cdeff200",
+        "tuscany-osm-podere-morra-podere-ripostena": "data/trail-details/tuscany-osm-podere-morra-podere-ripostena.js?v=549d9e929934",
+        "tuscany-osm-rosia-tonni": "data/trail-details/tuscany-osm-rosia-tonni.js?v=63dc69737a82",
+        "tuscany-osm-valli-piazza-ai-lecci": "data/trail-details/tuscany-osm-valli-piazza-ai-lecci.js?v=037fa02fbc43",
+        "tuscany-osm-pieve-di-molli-sovicille": "data/trail-details/tuscany-osm-pieve-di-molli-sovicille.js?v=8c1433e0a8ed",
+        "tuscany-osm-scorgiano-casa-giubileo": "data/trail-details/tuscany-osm-scorgiano-casa-giubileo.js?v=fe25bcc683b2"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -6784,6 +6790,12 @@
     "tuscany-osm-secchieta-vallombrosa": "apennines",
     "tuscany-osm-campigno-crespino-del-lamone": "apennines",
     "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": "apennines",
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": "apennines",
+    "tuscany-osm-podere-morra-podere-ripostena": "apennines",
+    "tuscany-osm-rosia-tonni": "apennines",
+    "tuscany-osm-valli-piazza-ai-lecci": "apennines",
+    "tuscany-osm-pieve-di-molli-sovicille": "apennines",
+    "tuscany-osm-scorgiano-casa-giubileo": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -10594,6 +10606,12 @@
     "tuscany-osm-secchieta-vallombrosa": "secchieta-to-vallombrosa",
     "tuscany-osm-campigno-crespino-del-lamone": "campigno-to-crespino-del-lamone",
     "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": "badia-a-taona-to-santo-stefano-a-monachino",
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": "abbadia-a-isola-to-il-mandorlo",
+    "tuscany-osm-podere-morra-podere-ripostena": "podere-morra-to-podere-ripostena",
+    "tuscany-osm-rosia-tonni": "rosia-to-tonni",
+    "tuscany-osm-valli-piazza-ai-lecci": "valli-to-piazza-ai-lecci",
+    "tuscany-osm-pieve-di-molli-sovicille": "pieve-di-molli-to-sovicille",
+    "tuscany-osm-scorgiano-casa-giubileo": "scorgiano-to-casa-giubileo",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -14079,6 +14097,12 @@
     "secchieta-to-vallombrosa": "tuscany-osm-secchieta-vallombrosa",
     "campigno-to-crespino-del-lamone": "tuscany-osm-campigno-crespino-del-lamone",
     "badia-a-taona-to-santo-stefano-a-monachino": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
+    "abbadia-a-isola-to-il-mandorlo": "tuscany-osm-abbadia-a-isola-il-mandorlo",
+    "podere-morra-to-podere-ripostena": "tuscany-osm-podere-morra-podere-ripostena",
+    "rosia-to-tonni": "tuscany-osm-rosia-tonni",
+    "valli-to-piazza-ai-lecci": "tuscany-osm-valli-piazza-ai-lecci",
+    "pieve-di-molli-to-sovicille": "tuscany-osm-pieve-di-molli-sovicille",
+    "scorgiano-to-casa-giubileo": "tuscany-osm-scorgiano-casa-giubileo",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -16892,6 +16892,36 @@
       "name": "Badia a Taona to Santo Stefano a Monachino",
       "slug": "badia-a-taona-to-santo-stefano-a-monachino",
       "gloss": "path 117 from Badia a Taona down through the woods and open slopes of the Pistoia mountains to Santo Stefano a Monachino, and back the same way"
+    },
+    "tuscany-osm-abbadia-a-isola-il-mandorlo": {
+      "name": "Abbadia a Isola to Il Mandorlo",
+      "slug": "abbadia-a-isola-to-il-mandorlo",
+      "gloss": "path 101 from Abbadia a Isola up through the woods and open slopes of the Montagnola Senese to Il Mandorlo, and back the same way"
+    },
+    "tuscany-osm-podere-morra-podere-ripostena": {
+      "name": "Podere Morra to Podere Ripostena",
+      "slug": "podere-morra-to-podere-ripostena",
+      "gloss": "path 110 from Podere Morra down through the woods and open slopes of the Montagnola Senese to Podere Ripostena, and back the same way"
+    },
+    "tuscany-osm-rosia-tonni": {
+      "name": "Rosia to Tonni",
+      "slug": "rosia-to-tonni",
+      "gloss": "path 114 from Rosia up through the woods and open slopes of the Montagnola Senese to Tonni, and back the same way"
+    },
+    "tuscany-osm-valli-piazza-ai-lecci": {
+      "name": "Valli to Piazza ai Lecci",
+      "slug": "valli-to-piazza-ai-lecci",
+      "gloss": "path 118 from Valli up through the woods and open slopes of the Montagnola Senese to Piazza ai Lecci, and back the same way"
+    },
+    "tuscany-osm-pieve-di-molli-sovicille": {
+      "name": "Pieve di Molli to Sovicille",
+      "slug": "pieve-di-molli-to-sovicille",
+      "gloss": "path 112 from Pieve di Molli down through the woods and open slopes of the Montagnola Senese to Sovicille, and back the same way"
+    },
+    "tuscany-osm-scorgiano-casa-giubileo": {
+      "name": "Scorgiano to Casa Giubileo",
+      "slug": "scorgiano-to-casa-giubileo",
+      "gloss": "path 103 from Scorgiano up through the woods and open slopes of the Montagnola Senese to Casa Giubileo, and back the same way"
     }
   }
 }

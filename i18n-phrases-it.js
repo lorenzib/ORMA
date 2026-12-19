@@ -1340,6 +1340,7 @@ window.ORMA_PHRASES_IT = {
   "Lake Como": "Lago di Como",
   "Lake Como – Grigne": "Lago di Como – Grigne",
   "Monte Morello – Florentine hills": "Monte Morello – Colline fiorentine",
+  "Montagnola Senese": "Montagnola Senese",
   "Hall-Wattens – Absam and the Halltal": "Hall-Wattens – Absam e l’Halltal",
   "Lake Iseo": "Lago d’Iseo",
   "Bergamo hills": "Colli di Bergamo",

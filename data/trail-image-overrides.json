@@ -48813,6 +48813,21 @@
       }
     },
     {
+      "id": "tuscany-osm-abbadia-a-isola-il-mandorlo",
+      "approvedReviewId": "orma-route-map-tuscany-osm-abbadia-a-isola-il-mandorlo",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-abbadia-a-isola-il-mandorlo-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-abbadia-a-isola-il-mandorlo-route-map.jpg",
+        "imageAlt": "Route map of Abbadia a Isola to Il Mandorlo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-acqua-zolfina-balze",
       "approvedReviewId": "orma-route-map-tuscany-osm-acqua-zolfina-balze",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -49728,6 +49743,36 @@
       }
     },
     {
+      "id": "tuscany-osm-pieve-di-molli-sovicille",
+      "approvedReviewId": "orma-route-map-tuscany-osm-pieve-di-molli-sovicille",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-pieve-di-molli-sovicille-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-pieve-di-molli-sovicille-route-map.jpg",
+        "imageAlt": "Route map of Pieve di Molli to Sovicille: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-podere-morra-podere-ripostena",
+      "approvedReviewId": "orma-route-map-tuscany-osm-podere-morra-podere-ripostena",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-podere-morra-podere-ripostena-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-podere-morra-podere-ripostena-route-map.jpg",
+        "imageAlt": "Route map of Podere Morra to Podere Ripostena: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-polcanto-monte-rotondo",
       "approvedReviewId": "orma-route-map-tuscany-osm-polcanto-monte-rotondo",
       "approvedAt": "2026-12-17T18:00:00.000Z",
@@ -49900,6 +49945,21 @@
         "imageIcon": "images/trails/tuscany-osm-rifugio-casentini-fontana-a-troghi-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-rifugio-casentini-fontana-a-troghi-route-map.jpg",
         "imageAlt": "Route map of Rifugio Casentini loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-rosia-tonni",
+      "approvedReviewId": "orma-route-map-tuscany-osm-rosia-tonni",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-rosia-tonni-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-rosia-tonni-route-map.jpg",
+        "imageAlt": "Route map of Rosia to Tonni: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -50088,6 +50148,21 @@
       }
     },
     {
+      "id": "tuscany-osm-scorgiano-casa-giubileo",
+      "approvedReviewId": "orma-route-map-tuscany-osm-scorgiano-casa-giubileo",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-scorgiano-casa-giubileo-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-scorgiano-casa-giubileo-route-map.jpg",
+        "imageAlt": "Route map of Scorgiano to Casa Giubileo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-secchieta-vallombrosa",
       "approvedReviewId": "orma-route-map-tuscany-osm-secchieta-vallombrosa",
       "approvedAt": "2026-12-17T18:00:00.000Z",
@@ -50245,6 +50320,21 @@
         "imageIcon": "images/trails/tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-vaiano-localita-le-mura-poggio-mandrione-massipiani-route-map.jpg",
         "imageAlt": "Route map of Vaiano (località Le Mura) to Poggio Mandrione/Massipiani: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-valli-piazza-ai-lecci",
+      "approvedReviewId": "orma-route-map-tuscany-osm-valli-piazza-ai-lecci",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-valli-piazza-ai-lecci-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-valli-piazza-ai-lecci-route-map.jpg",
+        "imageAlt": "Route map of Valli to Piazza ai Lecci: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
