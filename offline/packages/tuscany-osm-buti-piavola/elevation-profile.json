@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-buti-piavola",
+  "distanceKm": 5.4,
+  "ascentM": 342,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 135
+    },
+    {
+      "km": 0.4,
+      "elev": 197
+    },
+    {
+      "km": 0.8,
+      "elev": 231
+    },
+    {
+      "km": 1.2,
+      "elev": 276
+    },
+    {
+      "km": 1.7,
+      "elev": 301
+    },
+    {
+      "km": 2.1,
+      "elev": 355
+    },
+    {
+      "km": 2.5,
+      "elev": 430
+    },
+    {
+      "km": 2.7,
+      "elev": 474
+    },
+    {
+      "km": 2.8,
+      "elev": 467
+    },
+    {
+      "km": 3.2,
+      "elev": 369
+    },
+    {
+      "km": 3.7,
+      "elev": 315
+    },
+    {
+      "km": 4.1,
+      "elev": 278
+    },
+    {
+      "km": 4.5,
+      "elev": 249
+    },
+    {
+      "km": 4.9,
+      "elev": 216
+    },
+    {
+      "km": 5.3,
+      "elev": 145
+    },
+    {
+      "km": 5.4,
+      "elev": 135
+    }
+  ]
+}

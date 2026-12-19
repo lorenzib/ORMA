@@ -1894,3 +1894,7 @@ html.td-guest [data-recommendation-save]{display:none!important;}
 @media(max-width:700px){
   .td2-warnings-pointer:not([hidden]){border-color:rgba(186,117,23,.5);background:rgba(255,179,92,.22);color:#6B3F12;}
 }
+
+/* The website does not record (owner, 18 Dec 2026): no Record button in the
+   action row, on the map or in the "…" menu. The app keeps all three. */
+html:not(.orma-app) #heroStartHike,html:not(.orma-app) #tdMoreRecord,html:not(.orma-app) .td2 #mapStartHikeBtn,html:not(.orma-app) .td2 .mobile-map-hike-slot{display:none!important;}

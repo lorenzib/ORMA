@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rigutino-monte-lignano",
+  "distanceKm": 8.5,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 289
+    },
+    {
+      "km": 0.6,
+      "elev": 376
+    },
+    {
+      "km": 1.3,
+      "elev": 463
+    },
+    {
+      "km": 1.9,
+      "elev": 502
+    },
+    {
+      "km": 2.6,
+      "elev": 570
+    },
+    {
+      "km": 3.2,
+      "elev": 660
+    },
+    {
+      "km": 3.9,
+      "elev": 755
+    },
+    {
+      "km": 4.2,
+      "elev": 810
+    },
+    {
+      "km": 4.4,
+      "elev": 801
+    },
+    {
+      "km": 5.1,
+      "elev": 681
+    },
+    {
+      "km": 5.7,
+      "elev": 594
+    },
+    {
+      "km": 6.3,
+      "elev": 534
+    },
+    {
+      "km": 7,
+      "elev": 482
+    },
+    {
+      "km": 7.6,
+      "elev": 392
+    },
+    {
+      "km": 8.3,
+      "elev": 311
+    },
+    {
+      "km": 8.5,
+      "elev": 289
+    }
+  ]
+}

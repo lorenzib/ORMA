@@ -2352,11 +2352,11 @@ function liToggleHeadMenu(button){
 
 
 function liCloseMenus(){
-  ['liFiltersMenu', 'liNewMenu', 'liGetAppMenu', 'liAccountMenu', 'liGreetSwitchMenu', 'liBellMenu', 'liAreaMenu', 'liDayMenu', 'liSortMenu'].forEach(id => {
+  ['liFiltersMenu', 'liNewMenu', 'liAccountMenu', 'liGreetSwitchMenu', 'liBellMenu', 'liAreaMenu', 'liDayMenu', 'liSortMenu'].forEach(id => {
     const menu = document.getElementById(id);
     if(menu) menu.hidden = true;
   });
-  ['liFiltersBtn', 'liNewBtn', 'liGetAppBtn', 'liAccountBtn', 'liGreetSwitchBtn', 'liBellBtn', 'liSortBtn'].forEach(id => {
+  ['liFiltersBtn', 'liNewBtn', 'liAccountBtn', 'liGreetSwitchBtn', 'liBellBtn', 'liSortBtn'].forEach(id => {
     const btn = document.getElementById(id);
     if(btn) btn.setAttribute('aria-expanded', 'false');
   });
@@ -3228,14 +3228,6 @@ function initLoggedInShell(){
   const newBtn = document.getElementById('liNewBtn');
   const newMenu = document.getElementById('liNewMenu');
   if(newBtn && newMenu) wireMenu(newBtn, newMenu);
-  // "Record in the app", on a computer only (styles hide it on a phone and
-  // in the app, where Record is a tab).
-  const getAppBtn = document.getElementById('liGetAppBtn');
-  const getAppMenu = document.getElementById('liGetAppMenu');
-  if(getAppBtn && getAppMenu){
-    liFillGetAppPanel(getAppBtn, getAppMenu);
-    wireMenu(getAppBtn, getAppMenu);
-  }
   // Recently viewed moved under the dog pill, so it is filled when that opens.
   const accountBtn = document.getElementById('liAccountBtn');
   wireMenu(accountBtn, document.getElementById('liAccountMenu'));
@@ -4039,41 +4031,6 @@ function liTightenTop(){
   apply();
   if(typeof wide.addEventListener === 'function') wide.addEventListener('change', apply);
   else if(typeof wide.addListener === 'function') wide.addListener(apply);
-}
-
-function liFillGetAppPanel(button, panel){
-  const label = document.getElementById('liGetAppLabel');
-  if(label) label.textContent = tx('Record in the app');
-  const store = String(button.dataset.appStoreUrl || '').trim();
-  const safeStore = /^https:\/\/apps\.apple\.com\//.test(store) ? store : '';
-  panel.innerHTML = '';
-  const kick = document.createElement('div');
-  kick.className = 'li-menu-kick';
-  // The same words as the sheet and walk.html's screen (device-handoff.js):
-  // the website does not record, on a computer or on a phone (owner, 16 Dec 2026).
-  kick.textContent = tx('In the ORMA app');
-  const title = document.createElement('p');
-  title.className = 'li-getapp-title';
-  title.textContent = tx('Recording is in the ORMA app');
-  const text = document.createElement('p');
-  text.className = 'li-getapp-text';
-  text.textContent = tx('A browser stops tracking when the screen locks, so walks are recorded in the ORMA app, which keeps the screen on while you walk.');
-  panel.append(kick, title, text);
-  if(!safeStore){
-    const soon = document.createElement('p');
-    soon.className = 'li-getapp-text';
-    soon.textContent = tx('The ORMA app is coming to the App Store soon.');
-    panel.appendChild(soon);
-  }
-  if(safeStore){
-    const link = document.createElement('a');
-    link.className = 'li-getapp-store';
-    link.href = safeStore;
-    link.target = '_blank';
-    link.rel = 'noopener';
-    link.textContent = tx('Download on the App Store');
-    panel.appendChild(link);
-  }
 }
 
 // ---- Compare (owner, 11 Dec 2026). The tick and tray lived on the Trails

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-du-defens-lieutenante-puget-sur-argens",
+  "distanceKm": 7.8,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 71
+    },
+    {
+      "km": 0.3,
+      "elev": 71
+    },
+    {
+      "km": 0.6,
+      "elev": 77
+    },
+    {
+      "km": 1.2,
+      "elev": 98
+    },
+    {
+      "km": 1.8,
+      "elev": 137
+    },
+    {
+      "km": 2.4,
+      "elev": 132
+    },
+    {
+      "km": 3,
+      "elev": 141
+    },
+    {
+      "km": 3.2,
+      "elev": 167
+    },
+    {
+      "km": 3.6,
+      "elev": 149
+    },
+    {
+      "km": 4.2,
+      "elev": 123
+    },
+    {
+      "km": 4.8,
+      "elev": 101
+    },
+    {
+      "km": 5.3,
+      "elev": 116
+    },
+    {
+      "km": 6,
+      "elev": 116
+    },
+    {
+      "km": 6.5,
+      "elev": 90
+    },
+    {
+      "km": 7.1,
+      "elev": 86
+    },
+    {
+      "km": 7.7,
+      "elev": 73
+    },
+    {
+      "km": 7.8,
+      "elev": 71
+    }
+  ]
+}

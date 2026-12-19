@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-vorno-monte-zano",
+  "distanceKm": 5.1,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 93
+    },
+    {
+      "km": 0.4,
+      "elev": 150
+    },
+    {
+      "km": 0.8,
+      "elev": 212
+    },
+    {
+      "km": 1.2,
+      "elev": 239
+    },
+    {
+      "km": 1.6,
+      "elev": 338
+    },
+    {
+      "km": 1.9,
+      "elev": 359
+    },
+    {
+      "km": 2.3,
+      "elev": 407
+    },
+    {
+      "km": 2.5,
+      "elev": 433
+    },
+    {
+      "km": 2.7,
+      "elev": 417
+    },
+    {
+      "km": 3.1,
+      "elev": 359
+    },
+    {
+      "km": 3.5,
+      "elev": 338
+    },
+    {
+      "km": 3.9,
+      "elev": 246
+    },
+    {
+      "km": 4.3,
+      "elev": 214
+    },
+    {
+      "km": 4.6,
+      "elev": 155
+    },
+    {
+      "km": 5,
+      "elev": 98
+    },
+    {
+      "km": 5.1,
+      "elev": 93
+    }
+  ]
+}
