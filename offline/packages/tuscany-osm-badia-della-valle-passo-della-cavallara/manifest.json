@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-badia-della-valle-passo-della-cavallara",
+  "name": "Badia della Valle to Passo della Cavallara",
+  "version": "2026.12.16-beta.1",
+  "generatedAt": "2026-12-16T17:53:29.325Z",
+  "scoringVersion": "1.10.0",
+  "verificationStatus": "source-verified",
+  "packageBytes": 431859,
+  "packageBudgetBytes": 5242880,
+  "bounds": {
+    "south": 44.06958,
+    "west": 11.66817,
+    "north": 44.08278,
+    "east": 11.69472
+  },
+  "image": {
+    "width": 1200,
+    "height": 831
+  },
+  "mapCorridor": {
+    "strategy": "fixed-bounds-svg-v1",
+    "scaleLevels": [
+      1
+    ],
+    "width": 1200,
+    "height": 831
+  },
+  "routingGraph": {
+    "strategy": "osm-walking-graph-v1",
+    "nodeCount": 1003,
+    "edgeCount": 1011,
+    "trailNodeCount": 207,
+    "maxRejoinRouteM": 1500
+  },
+  "elevationProfile": {
+    "strategy": "route-profile-v1",
+    "pointCount": 15,
+    "distanceKm": 4.5,
+    "ascentM": 248,
+    "source": "ORMA route profile",
+    "demPackaged": false
+  },
+  "evidence": {
+    "version": "1.0.0",
+    "tier": "mapped",
+    "tierLabel": "Mapped route",
+    "categories": {
+      "route": {
+        "sourceState": "mapped",
+        "sourceLabel": "Mapped data",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "water": {
+        "sourceState": "mapped",
+        "sourceLabel": "Mapped data",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "heat": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "exposure": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "livestock": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "surfaceHazards": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      },
+      "access": {
+        "sourceState": "unknown",
+        "sourceLabel": "Evidence unknown",
+        "freshnessState": "unknown",
+        "freshnessLabel": "Freshness unknown",
+        "observedAt": null,
+        "observedLabel": "date unknown"
+      }
+    }
+  },
+  "attribution": "Route data © ORMA; © OpenStreetMap contributors where applicable",
+  "licenceUrl": "https://www.openstreetmap.org/copyright",
+  "resources": [
+    {
+      "role": "shell",
+      "required": true,
+      "label": "Offline trail page",
+      "url": "/offline/trail.html",
+      "bytes": 8882,
+      "sha256": "dd318d4d668e40f5960f4f2aeb5fd3137d713746aaf06fd99a69424e69e8e5a3"
+    },
+    {
+      "role": "style",
+      "required": true,
+      "label": "Offline trail styles",
+      "url": "/offline/offline.css",
+      "bytes": 10613,
+      "sha256": "d9404017fdccc0b8d9e69f71622fa70e8d213793bfe1eeccc512d3175b601851"
+    },
+    {
+      "role": "app",
+      "required": true,
+      "label": "Offline trail application",
+      "url": "/offline/offline-app.js",
+      "bytes": 52799,
+      "sha256": "5b0765e79c80d976357c0c2c7c3184f3b4464ebcc781ac9aa90ea10d881183e8"
+    },
+    {
+      "role": "gps-policy",
+      "required": true,
+      "label": "GPS safety policy",
+      "url": "/hike-gps-policy.js",
+      "bytes": 3987,
+      "sha256": "752e25b27a0843cfb7c3dd38958a220ea86d045564bd6d0e956e788d62f9d23a"
+    },
+    {
+      "role": "route-rejoin",
+      "required": true,
+      "label": "Offline route rejoin guidance",
+      "url": "/route-rejoin.js",
+      "bytes": 2981,
+      "sha256": "da9f712e32f9abc39071092a88c5876d297a831b75a7e0d6392c0dbde7e34c96"
+    },
+    {
+      "role": "hike-distance",
+      "required": true,
+      "label": "Direction-neutral walked distance",
+      "url": "/hike-distance.js",
+      "bytes": 2828,
+      "sha256": "d320ca20b3b59a7961834da24ca3367ba898f6850ec7206d051f9bbb9c614175"
+    },
+    {
+      "role": "footpath-router",
+      "required": true,
+      "label": "Offline mapped footpath router",
+      "url": "/footpath-router.js",
+      "bytes": 12815,
+      "sha256": "6d1aa1e1d9de371505d1bb4f006f38c2c0978abeaacb0436b27af5c4e696ad61"
+    },
+    {
+      "role": "elevation-engine",
+      "required": true,
+      "label": "Offline route elevation engine",
+      "url": "/offline-elevation.js",
+      "bytes": 2575,
+      "sha256": "6200f5e716264112ff69d82cade64f1c9df0b96674e76d9b83ae388360de77ec"
+    },
+    {
+      "role": "session",
+      "required": true,
+      "label": "Durable hike session",
+      "url": "/hike-session.js",
+      "bytes": 6484,
+      "sha256": "825cf5b9e27acc260f408e224ec2d5c3d84c27373ff2f6c98ac06fc07c01f72d"
+    },
+    {
+      "role": "completion",
+      "required": true,
+      "label": "Durable hike completion",
+      "url": "/hike-completions.js",
+      "bytes": 6065,
+      "sha256": "0abbaafe655171cc19251c14888c94e1f5c99e9c1e5c428bd8a632ee69f1fc00"
+    },
+    {
+      "role": "outcome",
+      "required": true,
+      "label": "Private post-hike outcome",
+      "url": "/post-hike-outcomes.js",
+      "bytes": 11204,
+      "sha256": "2c851a286d24d2c832075864e267e0f8714d78ee68076ae9ded5c71aabdf3c00"
+    },
+    {
+      "role": "map",
+      "required": true,
+      "label": "Badia della Valle to Passo della Cavallara OSM offline map",
+      "url": "map.svg",
+      "bytes": 231936,
+      "sha256": "bee166497f03d9154e8e024cd290f9097189aed779349e8fa1d2444a338ed559"
+    },
+    {
+      "role": "route",
+      "required": true,
+      "label": "Badia della Valle to Passo della Cavallara route",
+      "url": "route.geojson",
+      "bytes": 26335,
+      "sha256": "19579caadf9fee799c1eff1618d4d763b3176d4f6105f6c1816f65bf12d71c6d"
+    },
+    {
+      "role": "footpath-network",
+      "required": true,
+      "label": "Badia della Valle to Passo della Cavallara routable footpath corridor",
+      "url": "footpath-network.json",
+      "bytes": 49346,
+      "sha256": "d56779078d3f5fde732d062c8f273626178d96b40264e4842ae20f8ca47b4d2c"
+    },
+    {
+      "role": "elevation-profile",
+      "required": true,
+      "label": "Badia della Valle to Passo della Cavallara stored route elevation profile",
+      "url": "elevation-profile.json",
+      "bytes": 900,
+      "sha256": "ae763276cf22d18547e2047248d18eafa0071d16ba34e47a60e3d82bd2c8d7f6"
+    },
+    {
+      "role": "safety",
+      "required": true,
+      "label": "Badia della Valle to Passo della Cavallara safety information",
+      "url": "safety.json",
+      "bytes": 2109,
+      "sha256": "28fa274c8056c51128807acc9c59ce952c984586937dc2c4607a3180b66b82dc"
+    }
+  ]
+}

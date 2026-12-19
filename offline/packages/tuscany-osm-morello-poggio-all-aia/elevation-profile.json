@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-morello-poggio-all-aia",
+  "distanceKm": 6.4,
+  "ascentM": 631,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 289
+    },
+    {
+      "km": 0.5,
+      "elev": 350
+    },
+    {
+      "km": 1,
+      "elev": 394
+    },
+    {
+      "km": 1.5,
+      "elev": 503
+    },
+    {
+      "km": 1.9,
+      "elev": 598
+    },
+    {
+      "km": 2.4,
+      "elev": 733
+    },
+    {
+      "km": 2.9,
+      "elev": 843
+    },
+    {
+      "km": 3.2,
+      "elev": 919
+    },
+    {
+      "km": 3.3,
+      "elev": 893
+    },
+    {
+      "km": 3.8,
+      "elev": 753
+    },
+    {
+      "km": 4.3,
+      "elev": 634
+    },
+    {
+      "km": 4.8,
+      "elev": 553
+    },
+    {
+      "km": 5.3,
+      "elev": 409
+    },
+    {
+      "km": 5.7,
+      "elev": 375
+    },
+    {
+      "km": 6.2,
+      "elev": 299
+    },
+    {
+      "km": 6.4,
+      "elev": 289
+    }
+  ]
+}

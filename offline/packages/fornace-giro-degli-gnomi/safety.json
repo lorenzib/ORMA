@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fornace-giro-degli-gnomi",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 110,
+    "highestPointM": 974,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 65
+  },
+  "trailhead": {
+    "lat": 46.130669,
+    "lng": 11.20422,
+    "label": "The car park at Pian del Gacc above Fornace, the published start"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.1302689,
+      "lng": 11.2040492,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 46.1305162,
+      "lng": 11.2036136,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 1.1 km of the loop follows quiet asphalt lanes: keep your dog on a short lead there.",
+    "Old mine tunnels and pits (canope) lie by the path: keep your dog on the path and out of them.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Gnomes’ loop on the Monte Piano above Fornace": "Il Giro degli Gnomi sul Monte Piano sopra Fornace",
+    "The car park at Pian del Gacc above Fornace, the published start": "Il parcheggio di Pian del Gacc sopra Fornace, la partenza indicata",
+    "About 1.1 km of the loop follows quiet asphalt lanes: keep your dog on a short lead there.": "Circa 1,1 km del giro segue stradine asfaltate tranquille: lì tieni il cane al guinzaglio corto.",
+    "Old mine tunnels and pits (canope) lie by the path: keep your dog on the path and out of them.": "Accanto al sentiero ci sono antiche gallerie e pozzi minerari (canope): tieni il cane sul sentiero e lontano da essi."
+  }
+}

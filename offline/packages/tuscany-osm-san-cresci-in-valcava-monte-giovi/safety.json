@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.51,
+    "ascentM": 438,
+    "highestPointM": 812,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.915789,
+    "lng": 11.403663,
+    "label": "San Cresci in Valcava, where path 309 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Cresci in Valcava to Monte Giovi": "Da San Cresci in Valcava al Monte Giovi",
+    "San Cresci in Valcava, where path 309 starts": "San Cresci in Valcava, dove parte il sentiero 309",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+  }
+}

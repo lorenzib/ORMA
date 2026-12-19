@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-seiglieres-chamrousse-1400",
+  "distanceKm": 5,
+  "ascentM": 320,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1075
+    },
+    {
+      "km": 0.4,
+      "elev": 1115
+    },
+    {
+      "km": 0.8,
+      "elev": 1169
+    },
+    {
+      "km": 1.2,
+      "elev": 1225
+    },
+    {
+      "km": 1.5,
+      "elev": 1283
+    },
+    {
+      "km": 1.9,
+      "elev": 1322
+    },
+    {
+      "km": 2.3,
+      "elev": 1386
+    },
+    {
+      "km": 2.5,
+      "elev": 1404
+    },
+    {
+      "km": 2.6,
+      "elev": 1394
+    },
+    {
+      "km": 3,
+      "elev": 1326
+    },
+    {
+      "km": 3.4,
+      "elev": 1294
+    },
+    {
+      "km": 3.7,
+      "elev": 1236
+    },
+    {
+      "km": 4.1,
+      "elev": 1176
+    },
+    {
+      "km": 4.5,
+      "elev": 1121
+    },
+    {
+      "km": 4.9,
+      "elev": 1080
+    },
+    {
+      "km": 5,
+      "elev": 1075
+    }
+  ]
+}

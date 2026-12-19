@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-beigua-maddalena-passo-fruia",
+  "distanceKm": 9.5,
+  "ascentM": 435,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 369
+    },
+    {
+      "km": 0.7,
+      "elev": 421
+    },
+    {
+      "km": 1.5,
+      "elev": 461
+    },
+    {
+      "km": 2.2,
+      "elev": 491
+    },
+    {
+      "km": 2.9,
+      "elev": 549
+    },
+    {
+      "km": 3.6,
+      "elev": 688
+    },
+    {
+      "km": 4.4,
+      "elev": 816
+    },
+    {
+      "km": 4.6,
+      "elev": 844
+    },
+    {
+      "km": 5.1,
+      "elev": 802
+    },
+    {
+      "km": 5.8,
+      "elev": 693
+    },
+    {
+      "km": 6.5,
+      "elev": 556
+    },
+    {
+      "km": 7.2,
+      "elev": 528
+    },
+    {
+      "km": 8,
+      "elev": 476
+    },
+    {
+      "km": 8.7,
+      "elev": 437
+    },
+    {
+      "km": 9.4,
+      "elev": 382
+    },
+    {
+      "km": 9.5,
+      "elev": 369
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-cartherin-les-piffets",
+  "distanceKm": 3.3,
+  "ascentM": 70,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 632
+    },
+    {
+      "km": 0.3,
+      "elev": 660
+    },
+    {
+      "km": 0.5,
+      "elev": 649
+    },
+    {
+      "km": 0.8,
+      "elev": 634
+    },
+    {
+      "km": 1,
+      "elev": 643
+    },
+    {
+      "km": 1.3,
+      "elev": 654
+    },
+    {
+      "km": 1.4,
+      "elev": 675
+    },
+    {
+      "km": 1.6,
+      "elev": 662
+    },
+    {
+      "km": 1.7,
+      "elev": 661
+    },
+    {
+      "km": 2,
+      "elev": 671
+    },
+    {
+      "km": 2.2,
+      "elev": 642
+    },
+    {
+      "km": 2.5,
+      "elev": 635
+    },
+    {
+      "km": 2.7,
+      "elev": 636
+    },
+    {
+      "km": 3,
+      "elev": 660
+    },
+    {
+      "km": 3.3,
+      "elev": 647
+    }
+  ]
+}

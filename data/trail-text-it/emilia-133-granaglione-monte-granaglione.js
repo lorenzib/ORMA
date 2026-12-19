@@ -5,7 +5,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start in Granaglione: 2.4 km and about 400 m up to the 103 junction, then the same way back, about 2 h by the register’s times.": "Parti da Granaglione: 2,4 km e circa 400 m di salita fino al bivio con il 103, poi ritorno per la stessa via, circa 2 h secondo i tempi del catasto.",
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "A steep climb of about 400 m in under 2.5 km: go at your dog’s pace": "Una salita ripida di circa 400 m in meno di 2,5 km: segui il ritmo del cane",
-  "Woodland path and track": "Sentiero nel bosco e carrareccia",
+  "Woodland path and track": "Sentiero nel bosco e pista",
   "The village of Granaglione in the upper Reno valley, where CAI path 133 starts": "Il paese di Granaglione in alta valle del Reno, dove parte il sentiero CAI 133",
   "Route map of From Granaglione up CAI path 133 past an old lime kiln to the beech woods: its line and its climb, drawn by ORMA": "Mappa del percorso Da Granaglione ai boschi del Monte di Granaglione, sentiero CAI 133: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",

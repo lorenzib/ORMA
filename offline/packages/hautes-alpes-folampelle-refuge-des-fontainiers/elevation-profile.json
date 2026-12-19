@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-folampelle-refuge-des-fontainiers",
+  "distanceKm": 2.5,
+  "ascentM": 126,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1600
+    },
+    {
+      "km": 0.2,
+      "elev": 1626
+    },
+    {
+      "km": 0.4,
+      "elev": 1639
+    },
+    {
+      "km": 0.6,
+      "elev": 1647
+    },
+    {
+      "km": 0.8,
+      "elev": 1674
+    },
+    {
+      "km": 1,
+      "elev": 1694
+    },
+    {
+      "km": 1.2,
+      "elev": 1721
+    },
+    {
+      "km": 1.3,
+      "elev": 1726
+    },
+    {
+      "km": 1.5,
+      "elev": 1697
+    },
+    {
+      "km": 1.8,
+      "elev": 1672
+    },
+    {
+      "km": 1.9,
+      "elev": 1650
+    },
+    {
+      "km": 2.1,
+      "elev": 1638
+    },
+    {
+      "km": 2.3,
+      "elev": 1626
+    },
+    {
+      "km": 2.5,
+      "elev": 1600
+    }
+  ]
+}

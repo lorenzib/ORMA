@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-place-de-depot-de-bois-du-pas-de-l-ane-alpage-du-charmont-som",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.5,
+    "ascentM": 389,
+    "highestPointM": 1661,
+    "expectedDuration": "2 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.32166,
+    "lng": 5.740845,
+    "label": "Place de dépôt de bois du Pas de l'Âne, Saint-Pierre-de-Chartreuse, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Alpage du Charmont Som from Place de dépôt de bois du Pas de l'Âne": "Da Place de dépôt de bois du Pas de l'Âne all’Alpage du Charmont Som",
+    "Place de dépôt de bois du Pas de l'Âne, Saint-Pierre-de-Chartreuse, where the waymarked path starts": "Place de dépôt de bois du Pas de l'Âne, Saint-Pierre-de-Chartreuse, dove parte il sentiero segnato",
+    "About 2.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}
