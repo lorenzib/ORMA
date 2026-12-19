@@ -36821,6 +36821,18 @@
         "highPoint": 461
       }
     },
+    "provence-cap-taillat-escalet-ramatuelle": {
+      "highPoint": 29,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 29
+      }
+    },
     "provence-caramantran-digne-les-bains": {
       "highPoint": 945,
       "snow": {
@@ -37625,6 +37637,18 @@
         "highPoint": 338
       }
     },
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": {
+      "highPoint": 363,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 363
+      }
+    },
     "provence-hameaux-de-sauze": {
       "highPoint": 1561,
       "snow": {
@@ -38149,6 +38173,18 @@
         "highPoint": 1104
       }
     },
+    "provence-panoramas-la-croix-valmer": {
+      "highPoint": 311,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 311
+      }
+    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "highPoint": 1154,
       "snow": {
@@ -38479,6 +38515,18 @@
         "highPoint": 563
       }
     },
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": {
+      "highPoint": 347,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 347
+      }
+    },
     "provence-saint-amas-viens": {
       "highPoint": 688,
       "snow": {
@@ -38525,6 +38573,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 579
+      }
+    },
+    "provence-semaphore-gigaro-la-croix-valmer": {
+      "highPoint": 135,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 135
       }
     },
     "provence-sentier-botanique-roseliere-sausset": {

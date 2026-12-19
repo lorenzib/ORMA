@@ -279728,6 +279728,337 @@
       ],
       startPoint: { lat: 44.019345, lng: 10.989996, label: "Badia a Taona, where path 117 starts" },
       desc: "Path 117 from Badia a Taona to Santo Stefano a Monachino, through the woods and open slopes of the Pistoia mountains: 13.1 km there and back with 637 m of climb, about 5 h."
+    },
+    'provence-panoramas-la-croix-valmer': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Provence batch 13, Maures and Saint-Tropez peninsula, Provence & Côte d’Azur).
+      // Golfe de Saint-Tropez Destination, sentiers de randonnées: “Panoramas”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Golfe de Saint-Tropez tourism office walk page on golfe-saint-tropez-information.com (Apidae, La Croix-Valmer tourist office): a loop from the tourist office in the village up through the vineyards and the forest to the GR51 crest path and back down to the village. The page gives 8.5 km, 289 m and 135 min, orange grade (assez difficile); measured on the board’s GPX 8.52 km and 269 m, within the tolerances, so the page’s figures are used. Commune: La Croix-Valmer (Var), in the partner zone (aire d’adhésion) of the Port-Cros national park, no park rule. Roads, as the page gives them: the Rue Louis Martin and the Rue Frédéric Mistral, village streets, at the start and on the way back to the village; the rest is paths and tracks; no D-road named. A hill walk through vineyards and forest to the crest (high point 310 m) with sea and mountain views; not a village stroll. The page warns of a hard climb and a long steep descent, and that walking in the vineyard is strictly banned. No flocks in the page text. Dog rule: the page says dogs on a lead only.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Croix-Valmer village – vignoble – GR51 des crêtes (La Croix-Valmer)",
+      distance: 8.5,
+      elevation: 289,
+      hours: '2.25',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a long stem walked both ways, from the village up to the GR51 on the crest and back down past the wine estate, as the board publishes it (8.5 km, 289 m, 2 h 15).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the tourist office in La Croix-Valmer, 287 rue Louis Martin, the page’s start.",
+        "sequence": "Walk up the Rue Louis Martin. At the top, take the Rue Frédéric Mistral ahead and to the left, signed “CCE Air France”. About 50 m past the wine estate, take the path climbing on your left. At the small gate, go into the vineyard, turn right and keep along the fence as far as the bank: walking among the vines is strictly banned. Follow the path on your right, a hard climb. At the top, take the track ahead of you. At the junction with the GR51, with a green water tank in front of you, turn left. After the reservoir, turn left, and at the junction 50 m further on turn left again. After a long, steep descent, take the path on the right towards the wine estate and go back into the village.",
+        "switches": "Up the Rue Louis Martin; ahead-left on the Rue Frédéric Mistral (“CCE Air France”); left up the path 50 m past the wine estate; through the gate, right along the fence to the bank; right up the steep path; ahead on the track; left on the GR51 at the green water tank; left after the reservoir, left again 50 m on; long steep descent; right on the path to the wine estate and back to the village.",
+        "sources": [
+          {
+            "label": "Golfe de Saint-Tropez tourism office, Panoramas (GPX from the walk page)",
+            "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/panoramas-6086223",
+            "authority": "Golfe de Saint-Tropez tourism office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the GR51 on the crest above La Croix-Valmer over the vineyards to the Golfe de Saint-Tropez): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.5 km from The tourist office, 287 rue Louis Martin, La Croix-Valmer, as Golfe de Saint-Tropez Destination, sentiers de randonnées publishes it; the stored line is drawn on 24 OSM ways along the published line, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the tourist office, go up the Rue Louis Martin and the Rue Frédéric Mistral, then up the yellow-signed path through the vineyard to the GR51 on the crest, left along it and down back to the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 8.5 km loop, 289 m of climb, 2 h 15 (135 min), orange grade (assez difficile), between 90 m and 310 m (Golfe de Saint-Tropez tourism office, walk page on golfe-saint-tropez-information.com). Measured on the board’s GPX: 8.5 km and 269 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Golfe de Saint-Tropez tourism office, “Panoramas” (walk page on golfe-saint-tropez-information.com)",
+          "Golfe de Saint-Tropez tourism office, walk page «Panoramas» on golfe-saint-tropez-information.com: route, figures, directions and GPX (Apidae, La Croix-Valmer tourist office)",
+          "Golfe de Saint-Tropez tourism office, walk page «Panoramas», animals: «Chiens acceptés en laisse uniquement»",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The path up from the vineyard is a hard climb and the way down is a long, steep descent: take your time and let your dog set the pace","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Village streets, vineyard edge, forest paths and tracks",
+      shadeDescription: "The page gives no detail on shade; the vineyards are open and the crest part runs through forest.",
+      terrainDescription: "From the village the walk climbs along the edge of the vineyards of La Croix-Valmer, then up a steep path into the forest to the GR51 on the crest. From there the views reach over the Golfe de Saint-Tropez, the sea and the hills, before a long steep track drops back to the vineyards.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the tourist office’s walk page says dogs are accepted on a lead only (“Chiens acceptés en laisse uniquement”). Walking among the vines is strictly banned: keep your dog by the fence along the vineyard.",
+      tips: "Start at the tourist office in the village: 8.5 km, 289 m of climb, 2 h 15 as the tourist office lists, orange grade. Best from autumn to spring, early in the day.",
+      sourceLinks: [
+        { label: "Golfe de Saint-Tropez: Panoramas", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/panoramas-6086223" },
+        { label: "Golfe de Saint-Tropez: Panoramas", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/panoramas-6086223" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.206844, lng: 6.568409, label: "The tourist office, 287 rue Louis Martin, La Croix-Valmer, the published start" },
+      desc: "A loop from La Croix-Valmer up through the vineyards and the forest to the GR51 on the crest, with views over the Golfe de Saint-Tropez: 8.5 km, 2 h 15 as the Golfe de Saint-Tropez tourism office lists."
+    },
+    'provence-semaphore-gigaro-la-croix-valmer': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Provence batch 13, Maures and Saint-Tropez peninsula, Provence & Côte d’Azur).
+      // Golfe de Saint-Tropez Destination, sentiers de randonnées: “Sémaphore”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // Golfe de Saint-Tropez tourism office walk page on golfe-saint-tropez-information.com (Apidae, La Croix-Valmer tourist office): a loop from the Plage de Gigaro at the entrance of the Domaine du Cap Lardier along the coastal path past the Jovat and Brouis beaches and the Pointe d’Andati, up to the Pins Blancs and the old signal station (Vieux Sémaphore), and back down a valley by the vineyard. The page gives 6 km, 341 m and 120 min, blue grade (modéré); measured on the board’s GPX 6.16 km and 162 m: the km is within the tolerance, and the page’s climb is kept, as climbs on this up-and-down coast read low on the DEM and the page names a long flight of steps (the page’s 341 m is used, measured 162 m). Commune: La Croix-Valmer (Var). The page places it “au cœur du Parc national de Port-Cros”; La Croix-Valmer is in the park’s partner zone (aire d’adhésion), so no park rule is applied. Roads, as the page gives them: the coastal path, a track to the signal station, a path down the valley and the Route Forestière de Gigaro back to the start; no D-road. A coastal and hill walk (high point 135 m) over rock and earth with wide sea views; not a village stroll. The page warns of wet, slippery stretches from the waves, a hard climb to the Pins Blancs and a big flight of steps after the Plage des Brouis. No flocks in the page text. Dog rule: the page says dogs on a lead only in the Domaine du Cap Lardier, and on the beaches only to cross them.
+      // The stored line follows the board’s own line, 99% and 99%.
+      area: "Plage de Gigaro – Plage des Brouis – Pointe d’Andati – Pins Blancs – Vieux Sémaphore (La Croix-Valmer)",
+      distance: 6,
+      elevation: 341,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop along the coast to the Pointe d’Andati, up to the old signal station and back down a valley to Gigaro, as the board publishes it (6 km, 341 m, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Plage de Gigaro, at the entrance of the Domaine du Cap Lardier in La Croix-Valmer, the page’s start.",
+        "sequence": "Follow the yellow waymarks. From the Plage de Gigaro, take the Sentier du Littoral past the Plage de Jovat and the Plage des Brouis, where a long flight of steps climbs away from the beach, and round the Pointe d’Andati. Climb hard up to the Pins Blancs and carry on along the track towards the Vieux Sémaphore; you pass it at the water tank. After the tank, leave the way to Cap Lardier on your right and turn left, down towards the vineyard. At the wooden barriers, turn left following “plage de Gigaro” and go down the valley to a metal gate. Take the path to the right of the gate and follow the stream. At the Route Forestière de Gigaro, turn right back to the start.",
+        "switches": "Yellow waymarks; Sentier du Littoral from the Plage de Gigaro past Jovat and the Plage des Brouis (long steps); round the Pointe d’Andati; steep climb to the Pins Blancs; track to the Vieux Sémaphore and its water tank; left after the tank (Cap Lardier to the right) down to the vineyard; left at the wooden barriers (“plage de Gigaro”) down the valley to the metal gate; path to its right along the stream; right on the Route Forestière de Gigaro to the start.",
+        "sources": [
+          {
+            "label": "Golfe de Saint-Tropez tourism office, Sémaphore (GPX from the walk page)",
+            "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/semaphore-6086515",
+            "authority": "Golfe de Saint-Tropez tourism office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the coastal path near the Pointe d’Andati above the Plage des Brouis, with the sea and Cap Lardier behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The Plage de Gigaro at the entrance of the Domaine du Cap Lardier (La Croix-Valmer), as Golfe de Saint-Tropez Destination, sentiers de randonnées publishes it; the stored line is drawn on 15 OSM ways along the published line, 6.2 km, with 99% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "From the Plage de Gigaro, follow the yellow-waymarked Sentier du Littoral past the Plage des Brouis up to the Pins Blancs and the Vieux Sémaphore, then down the valley along the “plage de Gigaro” signs back to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km loop, 341 m of climb, 2 h (120 min), blue grade (modéré), between sea level and 135 m (Golfe de Saint-Tropez tourism office, walk page on golfe-saint-tropez-information.com). Measured on the board’s GPX: 6.2 km and 162 m; the page’s climb is kept. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Golfe de Saint-Tropez tourism office, “Sémaphore” (walk page on golfe-saint-tropez-information.com)",
+          "Golfe de Saint-Tropez tourism office, walk page «Sémaphore» on golfe-saint-tropez-information.com: route, figures, directions and GPX (Apidae, La Croix-Valmer tourist office)",
+          "Golfe de Saint-Tropez tourism office, walk page «Sémaphore», animals: «Les chiens sont acceptés dans le domaine du Cap Lardier, en laisse uniquement. Ils ont le droit d’accéder aux plages, si ce n’est que pour traverser.»",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Some stretches of the coastal path are wet and slippery from the waves: keep your dog close there, and stay off the path in a rough sea","A long flight of steps after the Plage des Brouis and a hard climb to the Pins Blancs: take it slowly with your dog","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Rocky coastal path, steps, tracks and a valley path",
+      shadeDescription: "The page gives no detail on shade; the coastal path is mostly in the open, with some woodland inland.",
+      terrainDescription: "The coastal path runs over rock and earth past the small beaches of Jovat and the Brouis, climbs a long flight of steps and rounds the Pointe d’Andati before a hard climb to the Pins Blancs. A track leads on to the old signal station, and a path drops back down a valley by the vineyard and along a stream.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the walk page says dogs are accepted in the Domaine du Cap Lardier on a lead only (“Les chiens sont acceptés dans le domaine du Cap Lardier, en laisse uniquement”). On the beaches dogs may only cross, not stay (“Ils ont le droit d’accéder aux plages, si ce n’est que pour traverser”). The walk passes the Jovat and Brouis beaches: cross them without stopping, with your dog close.",
+      tips: "Park near the Plage de Gigaro (parking charged June to September): 6 km, 341 m of climb, 2 h as the tourist office lists, blue grade. Avoid days with a heavy swell; best from autumn to spring.",
+      sourceLinks: [
+        { label: "Golfe de Saint-Tropez: Sémaphore", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/semaphore-6086515" },
+        { label: "Golfe de Saint-Tropez: Sémaphore", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/semaphore-6086515" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.183772, lng: 6.600543, label: "The Plage de Gigaro at the entrance of the Domaine du Cap Lardier (La Croix-Valmer), the published start" },
+      desc: "A loop from the Plage de Gigaro along the coast past small beaches and up to the old signal station, back down a quiet valley by the vineyard: 6 km, 2 h as the Golfe de Saint-Tropez tourism office lists."
+    },
+    'provence-cap-taillat-escalet-ramatuelle': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Provence batch 13, Maures and Saint-Tropez peninsula, Provence & Côte d’Azur).
+      // Golfe de Saint-Tropez Destination, sentiers de randonnées: “"Plage de l'Escalet - Isthme du cap Taillat" - Sentier du littoral - Ramatuelle”, drawn on 64 OSM ways along its published line (data/board-line-routes.geojson).
+      // Golfe de Saint-Tropez tourism office walk page on golfe-saint-tropez-information.com (Apidae, Ramatuelle tourist office): a there-and-back walk from the car park of the Plage de l’Escalet along the coastal path to the Pointe de la Douane, up across the isthmus of Cap Taillat to the old watchtower on its top, and back the same way as the page says. The page gives 5.5 km, 113 m and 140 min, no level; the board’s GPX is drawn out and back: measured 5.40 km and 62 m, within the tolerances, so the page’s figures are used. Commune: Ramatuelle (Var), in the partner zone (aire d’adhésion) of the Port-Cros national park, no park rule. Roads, as the page gives them: from the car park, a short walk up a boulevard that ends in a dead end, then the coastal path; no D-road. A coastal walk among pines, coves and turquoise water (high point a low headland) with a 360° view from the tower; not a village stroll. The page warns that the start of the path can be under water in a rough sea and advises sports shoes. No flocks in the page text. Dog rule: the page says dogs on a lead.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plage de l’Escalet – Pointe de la Douane – isthme du Cap Taillat (Ramatuelle)",
+      distance: 5.5,
+      elevation: 113,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back walk on the coastal path to the watchtower of Cap Taillat and back the same way, as the board publishes it (5.5 km, 113 m, 2 h 20).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Plage de l’Escalet in Ramatuelle, next to the tennis courts, the page’s start.",
+        "sequence": "From the car park, walk up the boulevard heading south-west, which ends in a dead end. There, take the coastal path starting on the left; a little higher up it joins the Sentier du Littoral, waymarked yellow. Keep on along it to the Pointe de la Douane, then take the path climbing towards the isthmus and follow the clear path to the small top of Cap Taillat with its old watchtower and a view all round, from Cap Camarat and its signal station to the islands of Porquerolles, over the Bastide Blanche vineyard and Cap Lardier. Come back the same way to the car park.",
+        "switches": "Up the boulevard south-west to the dead end; left on the coastal path, up to the yellow Sentier du Littoral; along it to the Pointe de la Douane; up the path to the isthmus and on to the watchtower on Cap Taillat; back the same way.",
+        "sources": [
+          {
+            "label": "Golfe de Saint-Tropez tourism office, \"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle (GPX from the walk page)",
+            "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/ramatuelle/plage-de-l-escalet-isthme-du-cap-taillat-sentier-du-littoral-ramatuelle-4757939",
+            "authority": "Golfe de Saint-Tropez tourism office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the old watchtower on Cap Taillat above the isthmus and its turquoise water, seen from the coastal path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.5 km from The car park of the Plage de l’Escalet, next to the tennis courts (Ramatuelle), as Golfe de Saint-Tropez Destination, sentiers de randonnées publishes it; the stored line is drawn on 64 OSM ways along the published line, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park of the Plage de l’Escalet, walk up the boulevard to its dead end, then along the yellow-waymarked Sentier du Littoral to the Pointe de la Douane and up to the watchtower of Cap Taillat, and back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.5 km there and back, 113 m of climb, 2 h 20 (140 min), no level given, from near sea level to the low top of Cap Taillat (Golfe de Saint-Tropez tourism office, walk page on golfe-saint-tropez-information.com). Measured on the board’s GPX, drawn out and back: 5.4 km and 62 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Golfe de Saint-Tropez tourism office, “\"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle” (walk page on golfe-saint-tropez-information.com)",
+          "Golfe de Saint-Tropez tourism office, walk page «\"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle» on golfe-saint-tropez-information.com: route, figures, directions and GPX (Apidae, Ramatuelle tourist office)",
+          "Golfe de Saint-Tropez tourism office, walk page «\"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle», animals: «Chiens tenus en laisse»",
+          "OpenStreetMap ways along the board’s line (64 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Near the start the path has a stretch that the sea covers when it is rough: don’t set off in a heavy swell","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Coastal path among pines and coves",
+      shadeDescription: "The page mentions pines along the path; much of the coastal path is in the open.",
+      terrainDescription: "The coastal path of Ramatuelle runs among pines above small coves and turquoise water to the Pointe de la Douane. A short climb crosses the isthmus to the small top of Cap Taillat, where an old watchtower looks out over Cap Camarat, the Golfe de Saint-Tropez, Cap Lardier and the islands of Porquerolles.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the walk page asks for dogs to be kept on a lead (“Chiens tenus en laisse”). The path runs close above the water: keep your dog away from the edge of the rocks.",
+      tips: "Park at the Plage de l’Escalet car park next to the tennis courts: 5.5 km, 113 m of climb, 2 h 20 as the tourist office lists. Wear sports shoes, as the page advises; best outside the summer months.",
+      sourceLinks: [
+        { label: "Golfe de Saint-Tropez: \"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/ramatuelle/plage-de-l-escalet-isthme-du-cap-taillat-sentier-du-littoral-ramatuelle-4757939" },
+        { label: "Golfe de Saint-Tropez: \"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/ramatuelle/plage-de-l-escalet-isthme-du-cap-taillat-sentier-du-littoral-ramatuelle-4757939" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.187546, lng: 6.64165, label: "The car park of the Plage de l’Escalet, next to the tennis courts (Ramatuelle), the published start" },
+      desc: "A there-and-back walk on Ramatuelle’s coastal path among pines and coves from the Plage de l’Escalet to the old watchtower on Cap Taillat: 5.5 km, 2 h 20 as the Golfe de Saint-Tropez tourism office lists."
+    },
+    'provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Provence batch 13, Maures and Saint-Tropez peninsula, Provence & Côte d’Azur).
+      // Golfe de Saint-Tropez Destination, sentiers de randonnées: “Hameau de la Mourre - Les Cabrettes”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Golfe de Saint-Tropez tourism office walk page on golfe-saint-tropez-information.com (Apidae, Rando 8 of La Garde-Freinet): a loop from the free car park at the entrance of the Hameau de la Mourre. The page gives 10.5 km, 500 m of climb and 210 min, blue level (Modéré); its text also says “une boucle d’environ 16 km”, but the stage distances in its own step list add up to about 10 km and the board’s GPX measures 9.52 km (within 15% of 10.5 km), so the 10.5 km set is used and the 16 km read as a typo. Measured climb 323 m (Terrarium DEM, which reads low on this coast): the page’s 500 m is kept. Commune: La Garde-Freinet (Var). Roads, as the page gives them: the D75 and the turn at the Col de Vignon only to drive to the start; the walk itself is on a forest track and paths (“randonnée sur une piste forestière”), through the small hamlets of Les Cabrettes, Camp Long and Les Poulas; no road walking named. A forest walk in the Massif des Maures (high point about 365 m measured), not a village stroll. The page’s info block says “Patous présents à hauteur du Camp Long”: patou line. Dog rule: the page says only “Animaux acceptés”, no lead rule; no line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hameau de la Mourre – Hautes et Basses Cabrettes – Camp Long – Les Poulas – piste E 222 (La Garde-Freinet)",
+      distance: 10.5,
+      elevation: 500,
+      hours: '3.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the Hameau de la Mourre down to the Cabrettes hamlets and a stream, then up and along a long forest track past Camp Long and Les Poulas and back down track E 222, as the board publishes it (10.5 km, 500 m of climb, 3:30 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "From La Garde-Freinet drive the D75 towards Plan-de-la-Tour; at the Col de Vignon turn left for the Hameau de la Mourre and park in the small free car park on the right as you arrive. The walk starts at the entrance of the hamlet, at the post marked 8.",
+        "sequence": "From the post marked 8, follow the track down through the woods to the hamlet of Les Hautes Cabrettes, about 1 km. Keep left on the track and go down another 500 m to Les Basses Cabrettes. There leave the track: turn right after the ruined building and take the path down through the trees to the stream, about 300 m. Cross the small bridge and follow the path to the left, above the stream, for about 250 m. Then climb to the right and follow the path along the fenced vineyard at the edge of the wood. At a fork, take the steep track up on the right. At the top, by a green water tank, keep right on this track. After about 1.5 km you reach a group of houses, Camp Long, where protection dogs are kept. The track passes an old mine (fenced off, no access) and leads to Les Poulas, about 1.4 km on. Carry on along the same track for about 1.5 km more, with wide views over the wild hills. At the crossing of four tracks, by a water tank, take track E 222 down on the right, back to the Hameau de la Mourre, about 1.4 km.",
+        "switches": "Track down from post 8 to Les Hautes Cabrettes; left down to Les Basses Cabrettes; right after the ruin on the path down to the stream; over the small bridge, left above the stream; right up along the fenced vineyard; right up the steep track at the fork; right at the green water tank; on past Camp Long, the old mine and Les Poulas; right down track E 222 at the four-track crossing; back to La Mourre.",
+        "sources": [
+          {
+            "label": "Golfe de Saint-Tropez tourism office, Hameau de la Mourre - Les Cabrettes (GPX from the walk page)",
+            "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/hameau-de-la-mourre-les-cabrettes-4598954",
+            "authority": "Golfe de Saint-Tropez tourism office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the forest track above Camp Long or Les Poulas with the wooded hills of the Massif des Maures behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.5 km from The free car park at the entrance of the Hameau de la Mourre (La Garde-Freinet), as Golfe de Saint-Tropez Destination, sentiers de randonnées publishes it; the stored line is drawn on 7 OSM ways along the published line, 9.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the post marked 8 at the entrance of the Hameau de la Mourre, follow the yellow waymarks down the track to Les Cabrettes and the stream, then up the steep track and along the ridge track past Camp Long and Les Poulas, and back down track E 222, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.5 km loop, 500 m of climb, 210 min, blue level (Modéré), between 155 m and 365 m measured (Golfe de Saint-Tropez tourism office, walk page on golfe-saint-tropez-information.com). Measured on the board’s GPX: 9.5 km and 323 m; the page’s climb is used. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Golfe de Saint-Tropez tourism office, “Hameau de la Mourre - Les Cabrettes” (walk page on golfe-saint-tropez-information.com)",
+          "Golfe de Saint-Tropez tourism office, walk page «Hameau de la Mourre - Les Cabrettes» on golfe-saint-tropez-information.com: route, figures, directions and GPX (Apidae, La Garde-Freinet tourist office walk sheet Rando 8)",
+          "Golfe de Saint-Tropez tourism office, same page, info block: «Patous présents à hauteur du Camp Long»",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Just after the stream a steep track climbs to a green water tank: take it slowly with your dog on a warm day","Summer days are hot here: walk early in the morning and carry plenty of water for your dog"],
+      terrainType: "Forest tracks and woodland paths",
+      shadeDescription: "Most of the walk is in the forest of the Maures, but the long track along the hills leaves stretches in the sun.",
+      terrainDescription: "A forest track drops through the woods past the small stone hamlets of Les Cabrettes to a stream, crossed on a small bridge, and a path climbs past a fenced vineyard. A steep track then leads up to a long, rolling track through wild, wooded hills past Camp Long, an old mine and Les Poulas, with far views over the Massif des Maures and the Plaine des Maures.",
+      waterDescription: "The path crosses a stream on a small bridge near Les Basses Cabrettes; the page gives no drinking water point and asks walkers to bring plenty of water. Bring water and a bowl for your dog.",
+      dogNotes: "Protection dogs (patous) are kept at Camp Long: put your dog on a short lead before the houses and pass calmly. Keep it close too through the other hamlets and along the fenced vineyard.",
+      tips: "Park at the entrance of the Hameau de la Mourre, reached from the D75 by the Col de Vignon: 10.5 km, 500 m of climb, 3 h 30 as the tourist office lists. Good shoes and plenty of water, as the page says; spring and autumn suit it best.",
+      sourceLinks: [
+        { label: "Golfe de Saint-Tropez: Hameau de la Mourre - Les Cabrettes", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/hameau-de-la-mourre-les-cabrettes-4598954" },
+        { label: "Golfe de Saint-Tropez: Hameau de la Mourre - Les Cabrettes", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/hameau-de-la-mourre-les-cabrettes-4598954" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/227/150/18585315/2023CCGST_FicheRando8FR.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.342168, lng: 6.492841, label: "The free car park at the entrance of the Hameau de la Mourre (La Garde-Freinet), the published start" },
+      desc: "A long loop on forest tracks in the Massif des Maures from the Hameau de la Mourre, down past the Cabrettes hamlets to a stream and back along the hills by Camp Long and Les Poulas: 10.5 km, 3 h 30 as the Golfe de Saint-Tropez tourism office lists."
+    },
+    'provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet': {
+      // Hand audit: 17 December 2026, verified on arrival (new-trail Provence batch 13, Maures and Saint-Tropez peninsula, Provence & Côte d’Azur).
+      // Golfe de Saint-Tropez Destination, sentiers de randonnées: “La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Golfe de Saint-Tropez tourism office walk page on golfe-saint-tropez-information.com (Apidae, Rando 10 of La Garde-Freinet): a there-and-back walk from the free Saint-Joseph car park, “Retour par le même chemin” as the page says. The page gives about 4 km, 180 m of climb and 120 min, blue level (Modéré). The board’s GPX draws one way only (from the watermill back towards the village); built as a there-and-back on the same path: measured 4.24 km and 193 m, which matches the page’s figures for the whole walk, so the page’s 4 km, 180 m and 2 h are used. Commune: La Garde-Freinet (Var). Roads, as the page gives them: the RD558, the Rue des Jardins and the Rue Saint-Joseph only to drive to the car park; from there a waymarked path, no road walking named. A valley walk below the village (high point about 348 m measured) that skirts a dam, fords the river and passes two heritage sites, the restored 17th-century apiary of Blay and the ruins of the Blanche watermill; mostly a path through the countryside and woods, not a village stroll. No flocks in the page text. Dog rule: the page says only “Animaux acceptés”, no lead rule; no line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking Saint-Joseph – barrage – gué – Rucher de Blay – Moulin de Blanche (La Garde-Freinet)",
+      distance: 4,
+      elevation: 180,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back walk from La Garde-Freinet down a valley, round a dam and across a ford to the Rucher de Blay and the Blanche watermill, and back the same way, as the board publishes it (4 km, 180 m of climb, 2:00 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Coming from Grimaud or Le Luc, leave the RD558 at the town hall (Mairie) of La Garde-Freinet, pass the town hall on your right, carry on along the Rue des Jardins, then turn left into the Rue Saint-Joseph to the free Saint-Joseph car park, the page’s start.",
+        "sequence": "From the Saint-Joseph car park, follow the waymarked path down into the valley for about 30 minutes, until you are above the dam. There, turn left on the path down to the river and cross it at the ford. Climb the other side up to the Rucher de Blay, the restored 17th-century apiary; stay out of its enclosure, as the page warns of bees. Carry on along the waymarked path to the ruins of the Blanche watermill. Turn round there and come back the same way, across the ford and up to the car park.",
+        "switches": "Waymarked path down from the Saint-Joseph car park, about 30 min, to above the dam; left down to the river, across the ford; up the other side to the Rucher de Blay (stay outside the enclosure); on to the ruins of the Blanche watermill; back the same way.",
+        "sources": [
+          {
+            "label": "Golfe de Saint-Tropez tourism office, La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche (GPX from the walk page)",
+            "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/la-garde-freinet-le-rucher-de-blay-et-le-moulin-a-eau-de-blanche-3369688",
+            "authority": "Golfe de Saint-Tropez tourism office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-17"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-17',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the restored stone apiary of the Rucher de Blay in the valley below La Garde-Freinet, seen from the path outside its enclosure): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4 km from The free Saint-Joseph car park in La Garde-Freinet, as Golfe de Saint-Tropez Destination, sentiers de randonnées publishes it; the stored line is drawn on 7 OSM ways along the published line, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Saint-Joseph car park, follow the yellow waymarks down the valley to above the dam, then left across the ford, up to the Rucher de Blay and on to the Blanche watermill, and back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 4 km there and back, 180 m of climb, 120 min, blue level (Modéré), between 195 m and 348 m measured (Golfe de Saint-Tropez tourism office, walk page on golfe-saint-tropez-information.com). The board’s GPX draws one way only; the stored line goes out and back on the same path: 4.2 km and 193 m measured, so the page’s figures are kept."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Golfe de Saint-Tropez tourism office, “La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche” (walk page on golfe-saint-tropez-information.com)",
+          "Golfe de Saint-Tropez tourism office, walk page «La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche» on golfe-saint-tropez-information.com: route, figures, directions and GPX (Apidae, La Garde-Freinet tourist office walk sheet Rando 10)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-17'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The path fords the river below the dam: expect wet stones and wet paws, and don’t cross when the water is high","Bees are kept at the Rucher de Blay: stay out of the enclosure and keep your dog with you as you pass","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Valley path with a ford",
+      shadeDescription: "The page gives no detail on shade.",
+      terrainDescription: "A waymarked path goes down from the edge of La Garde-Freinet into a valley, skirts a dam and drops to the river, crossed at a ford. On the far side it climbs to the Rucher de Blay, a 17th-century stone apiary that has been restored, and goes on to the ruins of the Blanche watermill, past old stone hamlets.",
+      waterDescription: "The path crosses the river at a ford below the dam; the page gives no drinking water point and asks walkers to bring plenty of water. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog close at the Rucher de Blay and don’t let it into the enclosure: the page warns of the bees. Most dogs enjoy the ford; mind slippery stones.",
+      tips: "Park at the free Saint-Joseph car park in La Garde-Freinet: 4 km there and back, 180 m of climb, 2 h as the tourist office lists. Good shoes and plenty of water, as the page says; spring and autumn suit it best.",
+      sourceLinks: [
+        { label: "Golfe de Saint-Tropez: La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/la-garde-freinet-le-rucher-de-blay-et-le-moulin-a-eau-de-blanche-3369688" },
+        { label: "Golfe de Saint-Tropez: La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche", url: "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/la-garde-freinet-le-rucher-de-blay-et-le-moulin-a-eau-de-blanche-3369688" },
+        { label: "Walk sheet (PDF)", url: "https://static.apidae-tourisme.com/filestore/objets-touristiques/documents/6/151/18585350/2023CCGST_FicheRando10FR.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.328584, lng: 6.457145, label: "The free Saint-Joseph car park in La Garde-Freinet, the published start" },
+      desc: "A short there-and-back walk from La Garde-Freinet down a valley, round a dam and across a ford to a 17th-century apiary and the ruins of a watermill: 4 km, 2 h as the Golfe de Saint-Tropez tourism office lists."
     }
   };
 

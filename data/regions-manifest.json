@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T19:28:26.657Z",
+  "generatedAt": "2026-12-19T14:52:33.175Z",
   "regions": {
     "dolomites": {
       "trailCount": 746,
@@ -3280,8 +3280,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 194,
-      "trails": "data/regions/provence-trails.js?v=a40c45f636e4",
+      "trailCount": 199,
+      "trails": "data/regions/provence-trails.js?v=89f44391e007",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -3476,7 +3476,12 @@
         "provence-tete-du-soldat-lagnes": "data/trail-details/provence-tete-du-soldat-lagnes.js?v=216f3e93259e",
         "provence-sources-du-riou-aurel": "data/trail-details/provence-sources-du-riou-aurel.js?v=faccf13c264d",
         "provence-gypse-mormoiron": "data/trail-details/provence-gypse-mormoiron.js?v=4cb4b1cde877",
-        "provence-toulourenc-saint-leger-du-ventoux": "data/trail-details/provence-toulourenc-saint-leger-du-ventoux.js?v=8b56a288c2d4"
+        "provence-toulourenc-saint-leger-du-ventoux": "data/trail-details/provence-toulourenc-saint-leger-du-ventoux.js?v=8b56a288c2d4",
+        "provence-panoramas-la-croix-valmer": "data/trail-details/provence-panoramas-la-croix-valmer.js?v=d9cb030c28a9",
+        "provence-semaphore-gigaro-la-croix-valmer": "data/trail-details/provence-semaphore-gigaro-la-croix-valmer.js?v=539dc3dd3fe1",
+        "provence-cap-taillat-escalet-ramatuelle": "data/trail-details/provence-cap-taillat-escalet-ramatuelle.js?v=febbab8e0648",
+        "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": "data/trail-details/provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet.js?v=1e366f0cbf2b",
+        "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": "data/trail-details/provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet.js?v=e12b40c91713"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -6978,6 +6983,11 @@
     "provence-sources-du-riou-aurel": "provence",
     "provence-gypse-mormoiron": "provence",
     "provence-toulourenc-saint-leger-du-ventoux": "provence",
+    "provence-panoramas-la-croix-valmer": "provence",
+    "provence-semaphore-gigaro-la-croix-valmer": "provence",
+    "provence-cap-taillat-escalet-ramatuelle": "provence",
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": "provence",
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -10594,6 +10604,11 @@
     "tuscany-osm-secchieta-vallombrosa": "secchieta-to-vallombrosa",
     "tuscany-osm-campigno-crespino-del-lamone": "campigno-to-crespino-del-lamone",
     "tuscany-osm-badia-a-taona-santo-stefano-a-monachino": "badia-a-taona-to-santo-stefano-a-monachino",
+    "provence-panoramas-la-croix-valmer": "vineyards-and-gr51-crest-loop-from-la-croix-valmer",
+    "provence-semaphore-gigaro-la-croix-valmer": "vieux-semaphore-loop-from-the-plage-de-gigaro",
+    "provence-cap-taillat-escalet-ramatuelle": "cap-taillat-watchtower-from-the-plage-de-l-escalet",
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": "les-cabrettes-and-les-poulas-loop-from-the-hameau-de-la-mourre",
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": "rucher-de-blay-and-moulin-de-blanche-from-la-garde-freinet",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -14079,6 +14094,11 @@
     "secchieta-to-vallombrosa": "tuscany-osm-secchieta-vallombrosa",
     "campigno-to-crespino-del-lamone": "tuscany-osm-campigno-crespino-del-lamone",
     "badia-a-taona-to-santo-stefano-a-monachino": "tuscany-osm-badia-a-taona-santo-stefano-a-monachino",
+    "vineyards-and-gr51-crest-loop-from-la-croix-valmer": "provence-panoramas-la-croix-valmer",
+    "vieux-semaphore-loop-from-the-plage-de-gigaro": "provence-semaphore-gigaro-la-croix-valmer",
+    "cap-taillat-watchtower-from-the-plage-de-l-escalet": "provence-cap-taillat-escalet-ramatuelle",
+    "les-cabrettes-and-les-poulas-loop-from-the-hameau-de-la-mourre": "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet",
+    "rucher-de-blay-and-moulin-de-blanche-from-la-garde-freinet": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

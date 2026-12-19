@@ -1006,8 +1006,11 @@ describe('the existing-site verification boundary',()=>{
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
     // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
     // Apennines and foothills.
-    expect(catalogue).toHaveLength(3483);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3481);
+    // Then 3488 and 3486 with more walks in Provence & Côte d’Azur: the
+    // cork-oak hills of the Maures and the wild capes of the Saint-Tropez
+    // peninsula.
+    expect(catalogue).toHaveLength(3488);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3486);
   });
 
   test('requires the artwork the public trail page needs',()=>{

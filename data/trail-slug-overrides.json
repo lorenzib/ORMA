@@ -16892,6 +16892,31 @@
       "name": "Badia a Taona to Santo Stefano a Monachino",
       "slug": "badia-a-taona-to-santo-stefano-a-monachino",
       "gloss": "path 117 from Badia a Taona down through the woods and open slopes of the Pistoia mountains to Santo Stefano a Monachino, and back the same way"
+    },
+    "provence-panoramas-la-croix-valmer": {
+      "name": "Vineyards and GR51 crest loop from La Croix-Valmer",
+      "slug": "vineyards-and-gr51-crest-loop-from-la-croix-valmer",
+      "gloss": "a loop from the village of La Croix-Valmer up through the vineyards and the forest to the GR51 on the crest, with views over the Golfe de Saint-Tropez"
+    },
+    "provence-semaphore-gigaro-la-croix-valmer": {
+      "name": "Vieux Sémaphore loop from the Plage de Gigaro",
+      "slug": "vieux-semaphore-loop-from-the-plage-de-gigaro",
+      "gloss": "a loop from the Plage de Gigaro along the coastal path past the Jovat and Brouis beaches, up to the old signal station and back down a valley by the vineyard"
+    },
+    "provence-cap-taillat-escalet-ramatuelle": {
+      "name": "Cap Taillat watchtower from the Plage de l’Escalet",
+      "slug": "cap-taillat-watchtower-from-the-plage-de-l-escalet",
+      "gloss": "a there-and-back walk on the coastal path of Ramatuelle from the Plage de l’Escalet past pines and coves to the isthmus and the old watchtower of Cap Taillat"
+    },
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": {
+      "name": "Les Cabrettes and Les Poulas loop from the Hameau de la Mourre",
+      "slug": "les-cabrettes-and-les-poulas-loop-from-the-hameau-de-la-mourre",
+      "gloss": "a loop on forest tracks and paths from the Hameau de la Mourre down past the Cabrettes hamlets to a stream, then up and along a long track by Camp Long and Les Poulas in the Massif des Maures"
+    },
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": {
+      "name": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet",
+      "slug": "rucher-de-blay-and-moulin-de-blanche-from-la-garde-freinet",
+      "gloss": "a there-and-back walk from the Saint-Joseph car park in La Garde-Freinet down a valley past a dam, across a ford to a 17th-century apiary and on to the ruins of a watermill"
     }
   }
 }

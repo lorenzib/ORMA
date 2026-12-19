@@ -41341,6 +41341,21 @@
       }
     },
     {
+      "id": "provence-cap-taillat-escalet-ramatuelle",
+      "approvedReviewId": "orma-route-map-provence-cap-taillat-escalet-ramatuelle",
+      "approvedAt": "2026-12-17T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-cap-taillat-escalet-ramatuelle-route-map.jpg",
+        "heroImage": "images/trails/provence-cap-taillat-escalet-ramatuelle-route-map.jpg",
+        "imageAlt": "Route map of Cap Taillat watchtower from the Plage de l’Escalet: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-caramantran-digne-les-bains",
       "approvedReviewId": "orma-route-map-provence-caramantran-digne-les-bains",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -42331,6 +42346,21 @@
       }
     },
     {
+      "id": "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet",
+      "approvedReviewId": "orma-route-map-provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet",
+      "approvedAt": "2026-12-17T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet-route-map.jpg",
+        "heroImage": "images/trails/provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet-route-map.jpg",
+        "imageAlt": "Route map of Les Cabrettes and Les Poulas loop from the Hameau de la Mourre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-hameaux-de-sauze",
       "approvedReviewId": "orma-route-map-provence-hameaux-de-sauze",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -42976,6 +43006,21 @@
       }
     },
     {
+      "id": "provence-panoramas-la-croix-valmer",
+      "approvedReviewId": "orma-route-map-provence-panoramas-la-croix-valmer",
+      "approvedAt": "2026-12-17T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-panoramas-la-croix-valmer-route-map.jpg",
+        "heroImage": "images/trails/provence-panoramas-la-croix-valmer-route-map.jpg",
+        "imageAlt": "Route map of Vineyards and GR51 crest loop from La Croix-Valmer: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-pas-des-portes-noyers-sur-jabron",
       "approvedReviewId": "orma-route-map-provence-pas-des-portes-noyers-sur-jabron",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -43381,6 +43426,21 @@
       }
     },
     {
+      "id": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
+      "approvedReviewId": "orma-route-map-provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
+      "approvedAt": "2026-12-17T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet-route-map.jpg",
+        "heroImage": "images/trails/provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet-route-map.jpg",
+        "imageAlt": "Route map of Rucher de Blay and Moulin de Blanche from La Garde-Freinet: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-saint-amas-viens",
       "approvedReviewId": "orma-route-map-provence-saint-amas-viens",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -43433,6 +43493,21 @@
         "imageIcon": "images/trails/provence-saut-du-moine-simiane-la-rotonde-route-map.jpg",
         "heroImage": "images/trails/provence-saut-du-moine-simiane-la-rotonde-route-map.jpg",
         "imageAlt": "Route map of Saut du Moine loop from the Abbaye de Valsaintes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-semaphore-gigaro-la-croix-valmer",
+      "approvedReviewId": "orma-route-map-provence-semaphore-gigaro-la-croix-valmer",
+      "approvedAt": "2026-12-17T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-semaphore-gigaro-la-croix-valmer-route-map.jpg",
+        "heroImage": "images/trails/provence-semaphore-gigaro-la-croix-valmer-route-map.jpg",
+        "imageAlt": "Route map of Vieux Sémaphore loop from the Plage de Gigaro: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

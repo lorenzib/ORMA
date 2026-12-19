@@ -13396,6 +13396,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-cap-taillat-escalet-ramatuelle": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-caramantran-digne-les-bains": {
       "hours": 6,
       "noSunShare": 0.05,
@@ -13726,6 +13731,11 @@
       "noSunShare": 0,
       "points": 19
     },
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-hameaux-de-sauze": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -13941,6 +13951,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-panoramas-la-croix-valmer": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "hours": 4.5,
       "noSunShare": 0.1,
@@ -14076,6 +14091,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 18
+    },
     "provence-saint-amas-viens": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -14093,6 +14113,11 @@
     },
     "provence-saut-du-moine-simiane-la-rotonde": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-semaphore-gigaro-la-croix-valmer": {
+      "hours": 8,
       "noSunShare": 0,
       "points": 20
     },

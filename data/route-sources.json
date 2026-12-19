@@ -27673,6 +27673,46 @@
       "quote": "117 · Badia a Taona – Santo Stefano a Monachino · difficoltà E · codice LPTN1170",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "provence-panoramas-la-croix-valmer": {
+      "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/panoramas-6086223",
+      "publisher": "Golfe de Saint-Tropez tourism office",
+      "name": "Panoramas",
+      "quote": "Départ : Office de Tourisme, 287 rue Louis Martin, La Croix-Valmer · Boucle · Distance : 8,5 km · Dénivelé : +289 m · Durée : 2 h 15 · Niveau : orange (assez difficile)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T12:00:00.000Z"
+    },
+    "provence-semaphore-gigaro-la-croix-valmer": {
+      "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-croix-valmer/semaphore-6086515",
+      "publisher": "Golfe de Saint-Tropez tourism office",
+      "name": "Sémaphore",
+      "quote": "Départ : Plage de Gigaro, entrée du Domaine du Cap Lardier · Boucle · Distance : 6 km · Dénivelé : +341 m · Durée : 2 h · Niveau : bleu (modéré)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T12:00:00.000Z"
+    },
+    "provence-cap-taillat-escalet-ramatuelle": {
+      "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/ramatuelle/plage-de-l-escalet-isthme-du-cap-taillat-sentier-du-littoral-ramatuelle-4757939",
+      "publisher": "Golfe de Saint-Tropez tourism office",
+      "name": "\"Plage de l'Escalet - Isthme du cap Taillat\" - Sentier du littoral - Ramatuelle",
+      "quote": "Départ : Parking de la plage de l’Escalet, à côté des tennis · Aller-retour · Distance : 5,5 km · Dénivelé : +113 m · Durée : 2 h 20",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T12:00:00.000Z"
+    },
+    "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet": {
+      "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/hameau-de-la-mourre-les-cabrettes-4598954",
+      "publisher": "Golfe de Saint-Tropez tourism office",
+      "name": "Hameau de la Mourre - Les Cabrettes",
+      "quote": "Départ : Hameau de la Mourre · Boucle · Distance : 10,5 km · Dénivelé : +500 m · Durée : 210 min · Niveau : bleu - Modéré",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T12:00:00.000Z"
+    },
+    "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet": {
+      "url": "https://www.golfe-saint-tropez-information.com/fr/loisirs/loisirs-sportifs/la-garde-freinet/la-garde-freinet-le-rucher-de-blay-et-le-moulin-a-eau-de-blanche-3369688",
+      "publisher": "Golfe de Saint-Tropez tourism office",
+      "name": "La Garde Freinet - Le rucher de Blay et le moulin à eau de Blanche",
+      "quote": "Départ : Parking Saint-Joseph · Aller-retour · Distance : 4 km · Dénivelé : +180 m · Durée : 120 min · Niveau : bleu - Modéré",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-17T12:00:00.000Z"
     }
   }
 }
