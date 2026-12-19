@@ -159,19 +159,20 @@
     f[2].forEach(function (o) { BEHAVIOUR_LABELS[f[0]][o[0]] = o[1].split(', ')[0]; });
   });
 
+  // One list of words for the quick form, this form and Account (owner, 17 Dec 2026).
   var CONDITION_OPTIONS = [
-    ['joints', tx('Joint or mobility issues (hip or elbow dysplasia, arthritis, luxating patella)')],
-    ['back', tx('Back or disc problems (e.g. IVDD)')],
-    ['heat', tx('Heat sensitivity or breathing difficulty (incl. flat-nosed breeds)')],
-    ['cardiac', tx('Heart condition')],
+    ['joints', tx('Joints or hips')],
+    ['back', tx('Back or discs')],
     ['recovering', tx('Recovering from injury or surgery')],
-    ['vision', tx('Impaired vision or hearing')],
+    ['cardiac', tx('Heart condition')],
     ['overweight', tx('Overweight')],
+    ['heat', tx('Struggles in heat, flat-nosed')],
+    ['vision', tx('Poor sight or hearing')],
   ];
   var CONDITION_LABELS = {
-    joints: tx('Joint or mobility issues'), back: tx('Back or disc problems'),
-    heat: tx('Heat sensitivity / breathing'), cardiac: tx('Heart condition'),
-    recovering: tx('Recovering from injury or surgery'), vision: tx('Impaired vision or hearing'),
+    joints: tx('Joints or hips'), back: tx('Back or discs'),
+    heat: tx('Struggles in heat, flat-nosed'), cardiac: tx('Heart condition'),
+    recovering: tx('Recovering from injury or surgery'), vision: tx('Poor sight or hearing'),
     overweight: tx('Overweight'),
   };
 
@@ -558,9 +559,9 @@
           tx('Fitness level') + ' <span class="dw-required" aria-label="' + tx('required') + '">*</span>' +
         '</span>' +
         '<div class="dw-option-group" role="group" aria-labelledby="dwFitnessLabel">' +
-          optBtn('fitness', 'low',      tx('Low \u2014 puppy, senior, or just starting out')) +
-          optBtn('fitness', 'moderate', tx('Moderate \u2014 everyday walker')) +
-          optBtn('fitness', 'high',     tx('High \u2014 mountain-ready')) +
+          optBtn('fitness', 'low',      tx('Low: short flat walks, up to 5 km')) +
+          optBtn('fitness', 'moderate', tx('Moderate: a couple of hours, some climbing, up to 10 km')) +
+          optBtn('fitness', 'high',     tx('High: all-day routes, up to 18 km')) +
         '</div>' +
         '<span class="dw-field-error" id="dwFitnessErr" role="alert" hidden>' +
           tx('Please select a fitness level.') +

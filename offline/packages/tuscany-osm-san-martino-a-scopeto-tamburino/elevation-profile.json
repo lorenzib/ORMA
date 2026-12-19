@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-san-martino-a-scopeto-tamburino",
+  "distanceKm": 9,
+  "ascentM": 419,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 394
+    },
+    {
+      "km": 0.7,
+      "elev": 380
+    },
+    {
+      "km": 1.4,
+      "elev": 467
+    },
+    {
+      "km": 2.1,
+      "elev": 531
+    },
+    {
+      "km": 2.7,
+      "elev": 606
+    },
+    {
+      "km": 3.4,
+      "elev": 677
+    },
+    {
+      "km": 4.1,
+      "elev": 763
+    },
+    {
+      "km": 4.5,
+      "elev": 786
+    },
+    {
+      "km": 4.7,
+      "elev": 772
+    },
+    {
+      "km": 5.3,
+      "elev": 708
+    },
+    {
+      "km": 6,
+      "elev": 617
+    },
+    {
+      "km": 6.7,
+      "elev": 558
+    },
+    {
+      "km": 7.4,
+      "elev": 487
+    },
+    {
+      "km": 8.1,
+      "elev": 395
+    },
+    {
+      "km": 8.3,
+      "elev": 378
+    },
+    {
+      "km": 8.7,
+      "elev": 385
+    },
+    {
+      "km": 9,
+      "elev": 394
+    }
+  ]
+}

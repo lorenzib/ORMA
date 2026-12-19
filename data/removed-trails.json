@@ -430,6 +430,16 @@
       "note": "Runs 62% on the same path as primiero-laghi-di-colbricon (Laghi di Colbricon from Malga Rolle), already on ORMA; the 50% duplicate check of 14 December 2026 found it. Its address now opens that walk. Owner's decision, 15 December 2026.",
       "removedAt": "2026-12-15",
       "redirectsTo": "primiero-laghi-di-colbricon"
+    },
+    {
+      "id": "liguria-osm-santo-stefano-d-aveto-passo-della-roncalla",
+      "name": "Santo Stefano d’Aveto to Passo della Roncalla",
+      "slug": "santo-stefano-d-aveto-to-passo-della-roncalla",
+      "area": "Santo Stefano d’Aveto – Val d’Aveto",
+      "reason": "duplicate",
+      "note": "Built by the coast and pre-Alps OSM lane on path 309, which shares 92% of its line with liguria-osm-santo-stefano-d-aveto-monte-maggiorasca (Santo Stefano d’Aveto to Monte Maggiorasca, path 308), published in an earlier Liguria batch: the Roncalla walk is the lower part of the Maggiorasca walk. Its address now opens that walk. Duplicate check of 15 December 2026; owner's decision to remove the live duplicates, 14 December 2026.",
+      "removedAt": "2026-12-15",
+      "redirectsTo": "liguria-osm-santo-stefano-d-aveto-monte-maggiorasca"
     }
   ]
 }

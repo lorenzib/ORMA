@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-25219509",
+  "distanceKm": 3.1,
+  "ascentM": 14,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 847
+    },
+    {
+      "km": 0.2,
+      "elev": 850
+    },
+    {
+      "km": 0.4,
+      "elev": 853
+    },
+    {
+      "km": 0.6,
+      "elev": 852
+    },
+    {
+      "km": 0.8,
+      "elev": 852
+    },
+    {
+      "km": 1.1,
+      "elev": 855
+    },
+    {
+      "km": 1.5,
+      "elev": 859
+    },
+    {
+      "km": 1.6,
+      "elev": 859
+    },
+    {
+      "km": 2,
+      "elev": 855
+    },
+    {
+      "km": 2.4,
+      "elev": 852
+    },
+    {
+      "km": 2.6,
+      "elev": 852
+    },
+    {
+      "km": 2.8,
+      "elev": 853
+    },
+    {
+      "km": 2.9,
+      "elev": 850
+    },
+    {
+      "km": 3.1,
+      "elev": 847
+    }
+  ]
+}

@@ -154,7 +154,10 @@
       normalizeTrail:window.DoloPawsRecommendationAdaptersV1.normalizeTrail,
     }));
     const compareReturn = currentHref();
-    let html = `<div class="compare-scroll" role="region" aria-label="${tx('Trail comparison table')}" tabindex="0">` +
+    // On a phone the third trail starts off screen; say that it is there.
+    let html = (entries.length > 2
+      ? `<p class="compare-swipe">${esc(tx('{n} trails · swipe sideways to see them all →').replace('{n}', String(entries.length)))}</p>` : '') +
+      `<div class="compare-scroll" role="region" aria-label="${tx('Trail comparison table')}" tabindex="0">` +
       `<div class="compare-table" style="--compare-count:${entries.length}">` +
       '<div class="compare-label" aria-hidden="true">' + tx('Trail') + '</div>';
     html += entries.map(entry =>

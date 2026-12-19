@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-casoli-lucchio",
+  "distanceKm": 4.1,
+  "ascentM": 482,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 338
+    },
+    {
+      "km": 0.4,
+      "elev": 392
+    },
+    {
+      "km": 0.6,
+      "elev": 362
+    },
+    {
+      "km": 0.9,
+      "elev": 345
+    },
+    {
+      "km": 1.3,
+      "elev": 391
+    },
+    {
+      "km": 1.6,
+      "elev": 494
+    },
+    {
+      "km": 1.9,
+      "elev": 555
+    },
+    {
+      "km": 2.2,
+      "elev": 555
+    },
+    {
+      "km": 2.5,
+      "elev": 592
+    },
+    {
+      "km": 2.8,
+      "elev": 588
+    },
+    {
+      "km": 3.1,
+      "elev": 598
+    },
+    {
+      "km": 3.4,
+      "elev": 619
+    },
+    {
+      "km": 3.7,
+      "elev": 613
+    },
+    {
+      "km": 4,
+      "elev": 691
+    },
+    {
+      "km": 4.1,
+      "elev": 683
+    }
+  ]
+}

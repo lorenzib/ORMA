@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ca-di-paullo-round-526",
+  "distanceKm": 8.5,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 694
+    },
+    {
+      "km": 0.6,
+      "elev": 684
+    },
+    {
+      "km": 0.8,
+      "elev": 679
+    },
+    {
+      "km": 1.3,
+      "elev": 684
+    },
+    {
+      "km": 2,
+      "elev": 715
+    },
+    {
+      "km": 2.6,
+      "elev": 794
+    },
+    {
+      "km": 3.2,
+      "elev": 739
+    },
+    {
+      "km": 3.8,
+      "elev": 780
+    },
+    {
+      "km": 4.5,
+      "elev": 813
+    },
+    {
+      "km": 5.1,
+      "elev": 860
+    },
+    {
+      "km": 5.3,
+      "elev": 870
+    },
+    {
+      "km": 5.7,
+      "elev": 845
+    },
+    {
+      "km": 6.4,
+      "elev": 864
+    },
+    {
+      "km": 7,
+      "elev": 826
+    },
+    {
+      "km": 7.7,
+      "elev": 781
+    },
+    {
+      "km": 8.3,
+      "elev": 704
+    },
+    {
+      "km": 8.5,
+      "elev": 694
+    }
+  ]
+}
