@@ -220,15 +220,19 @@
     var listsWalks = !headerOnly || dog.kind === 'guest';
     if(dog.kind !== 'none' && listsWalks){
       if(entries.length) html += weekHtml(entries);
+      var inApp = document.documentElement.classList.contains('orma-app');
       var heading = name ? tr('dog.walks.title', '{name}’s walks', { name:name }) : tr('dog.walks.titleAnon', 'Your walks');
       html += '<div class="dg-head"><h2>' + esc(heading) + '</h2>' +
         (entries.length && !headerOnly ? '<a href="journal.html">' + esc(tr('dog.walks.all', 'See all {n}', { n:entries.length })) + '</a>' : '') + '</div>';
       if(entries.length){
         html += entries.slice(0, headerOnly ? 20 : 3).map(walkCard).join('');
-        if(member) html += '<div class="dg-adds"><a href="journal.html">' + esc(tr('dog.walks.add', '+ Add a past walk')) + '</a><a href="walk.html">' + esc(tr('dog.walks.record', 'Record a walk')) + '</a></div>';
+        // The website does not record (owner, 18 Dec 2026): only the app offers it.
+        if(member) html += '<div class="dg-adds"><a href="journal.html">' + esc(tr('dog.walks.add', '+ Add a past walk')) + '</a>' +
+          (inApp ? '<a href="walk.html">' + esc(tr('dog.walks.record', 'Record a walk')) + '</a>' : '') + '</div>';
       } else {
-        html += '<a class="dg-walk dg-walk--empty" href="walk.html"><span class="dg-walk-icon" aria-hidden="true">+</span><span><b>' +
-          esc(tr('dog.walks.firstTitle', 'Your first walk goes here')) + '</b><small>' + esc(tr('dog.walks.firstCopy', 'Record it live, or add one you have already done.')) + '</small></span></a>';
+        html += '<a class="dg-walk dg-walk--empty" href="' + (inApp ? 'walk.html' : 'journal.html') + '"><span class="dg-walk-icon" aria-hidden="true">+</span><span><b>' +
+          esc(tr('dog.walks.firstTitle', 'Your first walk goes here')) + '</b><small>' +
+          esc(inApp ? tr('dog.walks.firstCopy', 'Record it live, or add one you have already done.') : tr('dog.walks.firstCopyWeb', 'Add one you have already done, or record it in the ORMA app.')) + '</small></span></a>';
       }
     }
 

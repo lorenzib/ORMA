@@ -1,66 +1,43 @@
 const fs = require('fs');
 const path = require('path');
-const vm = require('vm');
 
-// On a computer the list offers "Record in the app" in place of "Record a
-// walk" (owner, 11 and 14 Dec 2026). No App Store address exists yet, so the
-// panel sends people to the phone website until index.html carries one.
+// The website does not offer Record (owner, 18 Dec 2026): a walk is recorded
+// in the app. The "Record in the app" button the list showed on a computer
+// (11 and 14 Dec) is gone, and so are the other Record offers on the website.
+// The app keeps every one of them.
 const read = file => fs.readFileSync(path.join(__dirname, file), 'utf8');
-const script = read('script.js');
-const index = read('index.html');
-const css = read('homepage-editorial.css');
 
-function fn(name){
-  const start = script.indexOf(`function ${name}(`);
-  let depth = 0;
-  for(let i = script.indexOf('{', start); i < script.length; i++){
-    if(script[i] === '{') depth++;
-    else if(script[i] === '}' && --depth === 0) return script.slice(start, i + 1);
-  }
-  throw new Error(`${name} not found`);
-}
-
-function panelFor(storeUrl){
-  document.body.innerHTML = `<button id="liGetAppBtn" data-app-store-url="${storeUrl}"><span id="liGetAppLabel"></span></button><div id="liGetAppMenu"></div>`;
-  const run = new Function('tx', 'document', `${fn('liFillGetAppPanel')}; return liFillGetAppPanel;`)(text => text, document);
-  const panel = document.getElementById('liGetAppMenu');
-  run(document.getElementById('liGetAppBtn'), panel);
-  return panel;
-}
-
-describe('get the app, on a computer', () => {
-  test('the button sits with the create actions and is wired as a menu', () => {
-    expect(index).toMatch(/<button type="button" class="li-new li-new-main li-getapp" id="liGetAppBtn" aria-haspopup="true" aria-expanded="false" data-app-store-url="">/);
-    expect(index.indexOf('id="liGetAppBtn"')).toBeGreaterThan(index.indexOf('id="liDrawRouteBtn"'));
-    expect(script).toContain('wireMenu(getAppBtn, getAppMenu);');
+describe('no Record offers on the website', () => {
+  test('Explore on a computer shows Draw a route alone', () => {
+    const index = read('index.html');
+    expect(index).toContain('id="liDrawRouteBtn"');
+    expect(index).not.toContain('liGetAppBtn');
+    expect(read('script.js')).not.toContain('GetApp');
+    expect(read('homepage-editorial.css')).not.toContain('liGetApp');
   });
 
-  test('it shows on a computer only, never on a phone or in the app', () => {
-    expect(css).toContain('#returningCustomerHomepage #liGetAppBtn,#returningCustomerHomepage #liGetAppMenu{display:none;}');
-    expect(css).toMatch(/@media \(min-width:701px\)\{\s*html:not\(\.orma-app\) #returningCustomerHomepage #liGetAppBtn\{display:inline-flex;/);
-  });
-
-  test('with no store address the panel says the app is coming soon and shows no store button', () => {
-    const panel = panelFor('');
-    expect(document.getElementById('liGetAppLabel').textContent).toBe('Record in the app');
-    expect(panel.textContent).toContain('Recording is in the ORMA app');
-    expect(panel.textContent).toContain('The ORMA app is coming to the App Store soon.');
-    // The phone website does not record any more (owner, 16 Dec 2026).
-    expect(panel.textContent).not.toContain('app-orma.com');
-    expect(panel.querySelector('a')).toBeNull();
-  });
-
-  test('an App Store address adds the store button; any other address is ignored', () => {
-    const store = panelFor('https://apps.apple.com/app/id1').querySelector('a.li-getapp-store');
-    expect(store.getAttribute('href')).toBe('https://apps.apple.com/app/id1');
-    expect(store.getAttribute('rel')).toBe('noopener');
-    expect(panelFor('https://example.com/app').querySelector('a')).toBeNull();
-  });
-
-  test('every sentence has Italian', () => {
-    const it = read('i18n-phrases-it.js');
-    for(const text of ['Record in the app', 'In the ORMA app', 'Recording is in the ORMA app', 'The ORMA app is coming to the App Store soon.', 'Download on the App Store']){
-      expect(it).toContain(`"${text}":`);
+  test('the footer and the dog menu carry no Record a walk link', () => {
+    for(const page of ['index.html', 'trail.html', 'journal.html', 'saved.html', 'guides/paw-protection.html']){
+      expect(read(page)).not.toMatch(/walk\.html">Record a walk<\/a>/);
     }
+    expect(read('scripts/generate-trail-pages.js')).not.toContain("L('Record a walk')");
+    expect(read('mobile-nav.js')).not.toContain("menuItem(copy('footer.record'");
+  });
+
+  test('the trail page hides its Record buttons outside the app', () => {
+    expect(read('trail-page.css')).toContain('html:not(.orma-app) #heroStartHike,html:not(.orma-app) #tdMoreRecord,html:not(.orma-app) .td2 #mapStartHikeBtn,html:not(.orma-app) .td2 .mobile-map-hike-slot{display:none!important;}');
+    // The app's own rules still place the button.
+    expect(read('app-shell.css')).toContain('html.orma-app body .td2-actrow>#heroStartHike{position:fixed;');
+  });
+
+  test('Journal says where recorded walks come from, in English and Italian', () => {
+    expect(read('dog-passport.js')).toContain("classList.contains('orma-app') ? 'journal.passport.next' : 'journal.passport.nextWeb'");
+    const i18n = read('i18n.js');
+    for(const key of ['journal.passport.nextWeb', 'journal.empty.copyWeb', 'dog.walks.firstCopyWeb']){
+      expect(i18n.split(`'${key}': `).length).toBe(3);
+    }
+    const journal = read('journal.html');
+    expect(journal).toContain("document.getElementById('jnEmptyLiveBtn').hidden = true;");
+    expect(read('dog-page.js')).toContain("(inApp ? 'walk.html' : 'journal.html')");
   });
 });
