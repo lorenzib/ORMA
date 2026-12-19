@@ -6,6 +6,36 @@
     "url": "https://registry.opendata.aws/terrain-tiles/"
   },
   "trails": {
+    "acciano-osmcai-22-chiesa-di-sant-erasmo": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "acciano-osmcai-22a-chiesa-di-sant-erasmo": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "acciano-osmcai-22b-colle-della-difensa": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "acciano-osmcai-la2-rovine-del-castello-di-beffi": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "acquafondata-osmcai-140-monte-monna-acquafondata": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "acquafondata-osmcai-141-monte-monna-casale": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "agordo-cai-bl553-case-campon": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -210,6 +240,16 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "amaseno-osmcai-535-monte-delle-fate": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "amatrice-osmcai-381f-eremo-della-croce": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 11
     },
     "amblar-don-sat-o531-ex-malga-di-amblar-bivacco": {
       "hours": 6.4,
@@ -1836,6 +1876,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "borbona-osmcai-468-monte-gabbia": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "borca-di-cadore-cai-bl476-malga-ciauta": {
       "hours": 5,
       "noSunShare": 0,
@@ -2126,6 +2171,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "campodimele-osmcai-905-sella-di-monte-faggeto-cai907": {
+      "hours": 2.9,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "canavese-oa-305298442": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -2151,6 +2201,31 @@
       "noSunShare": 0,
       "points": 16
     },
+    "cappadocia-osmcai-512-valico-la-serra": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cappadocia-osmcai-574a-camporotondo": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "cappadocia-osmcai-577a-rifugio-pratalata": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cappadocia-osmcai-579-monte-camiciola": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "cappadocia-osmcai-582-cappadocia-largo-vittorio-veneto": {
+      "hours": 3.6,
+      "noSunShare": 0.25,
+      "points": 20
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -2173,6 +2248,11 @@
     },
     "carisolo-cascata-amola-nambrone": {
       "hours": 3.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "carpineto-romano-osmcai-708-monte-pizzone": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2246,8 +2326,18 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "cassino-osmcai-801-montecassino": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "castel-condino-boniprati": {
       "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "castel-san-vincenzo-osmcai-m6-rifugio-del-falco": {
+      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2284,6 +2374,16 @@
     "cavareno-sat-o527-passo-mendola": {
       "hours": 6.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "ceccano-osmcai-733-monte-siserno": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ceccano-osmcai-740-punta-la-lenza": {
+      "hours": 3.7,
+      "noSunShare": 0.3,
       "points": 20
     },
     "cei-caverne-austro-ungariche": {
@@ -2506,10 +2606,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "cittareale-osmcai-474-monte-prato": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "civezzano-sat-e471-montepiano": {
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "civitella-alfedena-osmcai-i6-colle-pizzuto": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 9
     },
     "claut-cai-901-ricovero-casera-feron": {
       "hours": 0,
@@ -2525,6 +2635,11 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 6
+    },
+    "colle-san-magno-osmcai-831-rifugio-pozzacone": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "comano-terme-sat-o410-ex-malga-lomasone": {
       "hours": 4.6,
@@ -2560,6 +2675,16 @@
       "hours": 5.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "coreno-ausonio-osmcai-973-monte-maio": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "coreno-ausonio-osmcai-974-localita-colle-vallicella": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 9
     },
     "corio-sentiero-del-redio": {
       "hours": 7.1,
@@ -3026,10 +3151,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "esperia-osmcai-964-santuario-madonna-di-monte-vetro": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "esperia-osmcai-965-monte-lago": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 14
+    },
     "faak-burgarena-finkenstein": {
       "hours": 3.8,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 18
     },
     "fassa-alpe-di-fuciade": {
       "hours": 5.9,
@@ -3195,6 +3335,11 @@
       "hours": 7.1,
       "noSunShare": 0,
       "points": 18
+    },
+    "fiamignano-osmcai-491-c-le-pacilli": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "hours": 5.4,
@@ -3380,6 +3525,11 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 13
+    },
+    "fontecchio-osmcai-20d-chiesa-di-sant-anna": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "fornace-giro-degli-gnomi": {
       "hours": 6.8,
@@ -5206,6 +5356,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "itri-osmcai-949-santuario-madonna-della-civita": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "katschberg-herzerlweg": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -5483,6 +5638,11 @@
     },
     "ledro-trek-low-pieve-mezzolago": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "leonessa-osmcai-425-prato-dei-sassi": {
+      "hours": 3.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -9001,6 +9161,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "norma-osmcai-701-monte-lupone": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "norma-osmcai-704-sella-dell-ardigheta": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "nosellari-lago-di-lavarone": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -9986,6 +10156,16 @@
       "noSunShare": 1,
       "points": 20
     },
+    "ovindoli-osmcai-11-bivacco-naturale-la-serra": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "ovindoli-osmcai-11d-pizzo-di-ovindoli": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "paganella-andalo-tana-ermellino": {
       "hours": 5.7,
       "noSunShare": 0,
@@ -10056,6 +10236,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "patrica-osmcai-726-monte-cacume": {
+      "hours": 6,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "paularo-cai-449-sella-meledis": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -10100,6 +10285,16 @@
       "hours": 0,
       "noSunShare": 0.9,
       "points": 20
+    },
+    "pescasseroli-osmcai-c2-colle-carpio": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pescorocchiano-osmcai-478e-colle-staglino": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 14
     },
     "pfyn-finges-huegelweg": {
       "hours": 2.2,
@@ -13046,6 +13241,16 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "poggio-bustone-osmcai-421-cima-d-arme": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "poggio-bustone-osmcai-441-monte-ceresa": {
+      "hours": 6.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "pomarolo-savignano": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -13083,6 +13288,11 @@
     },
     "possagno-osmcai-195-castel-cesil": {
       "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "prata-d-ansidonia-osmcai-536-castel-camponeschi": {
+      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -13238,6 +13448,11 @@
     },
     "primiero-via-della-frutta-antica": {
       "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "prossedi-osmcai-739-fontana-dei-papi-prossedi": {
+      "hours": 7.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -14386,6 +14601,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "rocca-di-cambio-osmcai-r10-monte-ocre": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "roero-sentiero-del-gioco": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -14536,6 +14756,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "san-benedetto-in-perillis-osmcai-576-forcella-di-acciano": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -14590,6 +14820,16 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 14
+    },
+    "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "santi-cosma-e-damiano-osmcai-976-monte-maio": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "santo-stefano-di-cadore-osmcai-197-malga-chiastellin": {
       "hours": 6.7,
@@ -15131,6 +15371,11 @@
       "noSunShare": 0,
       "points": 11
     },
+    "scanno-osmcai-y6-valico-del-campitello": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "schio-cai-vi400-pozza-lunga-in-busa-novegno": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -15331,6 +15576,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "sgurgola-osmcai-737-rifugio-santa-maria": {
+      "hours": 1.8,
+      "noSunShare": 0.4,
+      "points": 15
+    },
     "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
       "hours": 4.1,
       "noSunShare": 0.15,
@@ -15369,6 +15619,11 @@
     "smarano-passeggiata-della-merlonga": {
       "hours": 6.9,
       "noSunShare": 0,
+      "points": 20
+    },
+    "sonnino-osmcai-503-rifugio-gasperone": {
+      "hours": 6.6,
+      "noSunShare": 0.1,
       "points": 20
     },
     "soraga-di-fassa-sat-e571-col-da-la-polenta": {
@@ -15421,6 +15676,16 @@
       "noSunShare": 0.7,
       "points": 20
     },
+    "supino-osmcai-718-monte-malaina": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "supino-osmcai-723-monte-gemma": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "surselva-brigels-la-cuorta": {
       "hours": 3.7,
       "noSunShare": 0.15,
@@ -15458,6 +15723,11 @@
     },
     "surselva-vella-triel": {
       "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {
+      "hours": 8.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -15524,6 +15794,16 @@
     "tenno-sat-o480-bosco-monte-san-pietro": {
       "hours": 6.8,
       "noSunShare": 0,
+      "points": 20
+    },
+    "terelle-osmcai-825-monte-obachelle": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "terracina-osmcai-544-sella-leano": {
+      "hours": 5.3,
+      "noSunShare": 0.2,
       "points": 20
     },
     "terragnolo-forra-del-lupo": {
@@ -16746,6 +17026,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "vallemaio-osmcai-975b-sella-costa-carosa-monte-maio": {
+      "hours": 4.4,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "vallepietra-osmcai-685-piazzale-della-ss-trinita": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "vallesabbia-vaiale-passo-della-berga": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -17130,6 +17420,11 @@
       "hours": 6.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "villetta-barrea-osmcai-h3-pian-del-molino": {
+      "hours": 3.3,
+      "noSunShare": 0.42,
+      "points": 19
     },
     "villnoess-da-russis-fino-al-passo-delle-erbe": {
       "hours": 0.9,

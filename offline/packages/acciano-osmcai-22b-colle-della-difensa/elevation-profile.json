@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "acciano-osmcai-22b-colle-della-difensa",
+  "distanceKm": 6.9,
+  "ascentM": 403,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 740
+    },
+    {
+      "km": 0.5,
+      "elev": 846
+    },
+    {
+      "km": 1,
+      "elev": 896
+    },
+    {
+      "km": 1.6,
+      "elev": 980
+    },
+    {
+      "km": 2.1,
+      "elev": 1023
+    },
+    {
+      "km": 2.6,
+      "elev": 1060
+    },
+    {
+      "km": 3.1,
+      "elev": 1079
+    },
+    {
+      "km": 3.4,
+      "elev": 1099
+    },
+    {
+      "km": 3.6,
+      "elev": 1095
+    },
+    {
+      "km": 4.1,
+      "elev": 1060
+    },
+    {
+      "km": 4.6,
+      "elev": 1034
+    },
+    {
+      "km": 5.1,
+      "elev": 996
+    },
+    {
+      "km": 5.7,
+      "elev": 917
+    },
+    {
+      "km": 6.2,
+      "elev": 882
+    },
+    {
+      "km": 6.7,
+      "elev": 760
+    },
+    {
+      "km": 6.9,
+      "elev": 740
+    }
+  ]
+}

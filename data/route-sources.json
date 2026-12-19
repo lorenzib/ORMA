@@ -27673,6 +27673,478 @@
       "quote": "117 · Badia a Taona – Santo Stefano a Monachino · difficoltà E · codice LPTN1170",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-17T18:00:00.000Z"
+    },
+    "norma-osmcai-701-monte-lupone": {
+      "url": "https://www.openstreetmap.org/relation/11622356",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Selva di Cori – Monte Lupone",
+      "quote": "Sezione CAI di Latina · sentiero 701 · Selva di Cori- Monte Lupone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "norma-osmcai-704-sella-dell-ardigheta": {
+      "url": "https://www.openstreetmap.org/relation/11624070",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ospedaletto – Sella dell'Ardigheta",
+      "quote": "Sezione CAI di Latina · sentiero 704 · Ospedaletto-Sella Dell'Ardigheta (M. Lupone)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "patrica-osmcai-726-monte-cacume": {
+      "url": "https://www.openstreetmap.org/relation/1368353",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Patrica – Monte Cacume",
+      "quote": "Sezione CAI di Frosinone · sentiero 726 · Patrica-Monte Cacume",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "itri-osmcai-949-santuario-madonna-della-civita": {
+      "url": "https://www.openstreetmap.org/relation/7815975",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Contrada Raino – Santuario Madonna della Civita",
+      "quote": "Parco Naturale dei Monti Aurunci · sentiero 949 · Contrada Raino-Madonna della Civita",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "supino-osmcai-723-monte-gemma": {
+      "url": "https://www.openstreetmap.org/relation/10583966",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fonte di Santa Serena – Monte Gemma",
+      "quote": "Sezione CAI di Frosinone · sentiero 723 · Pian della Croce (Fonte di Santa Serena)-Monte Gemma",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "carpineto-romano-osmcai-708-monte-pizzone": {
+      "url": "https://www.openstreetmap.org/relation/11632712",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pian della Faggeta – Monte Pizzone",
+      "quote": "Sezione CAI di Colleferro · sentiero 708 · Pian della Faggeta-Monte Pizzone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "supino-osmcai-718-monte-malaina": {
+      "url": "https://www.openstreetmap.org/relation/11636544",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pian della Croce – Monte Malaina",
+      "quote": "Sezione CAI di Frosinone · sentiero 718 · Pian della Croce - Monte Malaina (Sentiero Papa Giovanni Paolo II)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "amaseno-osmcai-535-monte-delle-fate": {
+      "url": "https://www.openstreetmap.org/relation/12306617",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ravicelle – Monte delle Fate",
+      "quote": "Sezione CAI di Frosinone · sentiero 535 · Valle Vettia(Ravicelle)-Monte delle Fate",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "campodimele-osmcai-905-sella-di-monte-faggeto-cai907": {
+      "url": "https://www.openstreetmap.org/relation/12337593",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Portelle – Sella di Monte Faggeto",
+      "quote": "Parco Naturale dei Monti Aurunci · sentiero 905 · Canale del Tasso-Monte Faggeto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "terracina-osmcai-544-sella-leano": {
+      "url": "https://www.openstreetmap.org/relation/13501072",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "La Fiora – Sella Leano",
+      "quote": "Sezione CAI di Latina · sentiero 544 · La Fiora – Sella Leano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "sgurgola-osmcai-737-rifugio-santa-maria": {
+      "url": "https://www.openstreetmap.org/relation/13657819",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Chiesa Madonna de Viano – Rifugio Santa Maria",
+      "quote": "Club Alpino Italiano · sentiero 737 · Chiesa Madonna de Viano-Rifugio Santa Maria",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "ceccano-osmcai-733-monte-siserno": {
+      "url": "https://www.openstreetmap.org/relation/15508441",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fontana del Gatto – Monte Siserno",
+      "quote": "Sezione Cai di Frosinone · sentiero 733 · Fontana del Gatto - Monte Siserno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "sonnino-osmcai-503-rifugio-gasperone": {
+      "url": "https://www.openstreetmap.org/relation/15810804",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponte dei Ladri – Rifugio Gasperone",
+      "quote": "Associazione Brigante Gasbarrone · sentiero 503 · Rifugio Gasperone-Ponte dei Ladri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "prossedi-osmcai-739-fontana-dei-papi-prossedi": {
+      "url": "https://www.openstreetmap.org/relation/18089264",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Prossedi",
+      "quote": "Sezione CAI Latina · sentiero 739 · Giro di Costa La Grilla",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "ceccano-osmcai-740-punta-la-lenza": {
+      "url": "https://www.openstreetmap.org/relation/18089685",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "La Badia – Punta la Lenza",
+      "quote": "Sezione CAI di Frosinone · sentiero 740 · Sentiero della Croce",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "castel-san-vincenzo-osmcai-m6-rifugio-del-falco": {
+      "url": "https://www.openstreetmap.org/relation/10479182",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Michele a Foce – Rifugio del Falco",
+      "quote": "PNALM · sentiero M6 · San Michele a Foce – Rifugio del Falco",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cassino-osmcai-801-montecassino": {
+      "url": "https://www.openstreetmap.org/relation/12227231",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monacato – Montecassino",
+      "quote": "Sezione CAI di Cassino · sentiero 801 · Cavendish Road",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "coreno-ausonio-osmcai-973-monte-maio": {
+      "url": "https://www.openstreetmap.org/relation/12609411",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Coreno Ausonio – Monte Maio",
+      "quote": "Sezione CAI di Esperia · sentiero 973 · Coreno Ausonio-Costa Carosa-Monte Maio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "vallemaio-osmcai-975b-sella-costa-carosa-monte-maio": {
+      "url": "https://www.openstreetmap.org/relation/12612277",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vallemaio – Sella Costa Carosa",
+      "quote": "Sezione CAI di Esperia · sentiero 975B · Vallemaio-Monte Maio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "coreno-ausonio-osmcai-974-localita-colle-vallicella": {
+      "url": "https://www.openstreetmap.org/relation/12615055",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Piedi di Serra – Colle Vallicella",
+      "quote": "Sezione CAI di Esperia · sentiero 974 · Antica via Serra",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "santi-cosma-e-damiano-osmcai-976-monte-maio": {
+      "url": "https://www.openstreetmap.org/relation/12617294",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Ventosa – Monte Maio",
+      "quote": "Sezione CAI di Esperia · sentiero 976 · Località Ventosa-Monte Maio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "esperia-osmcai-964-santuario-madonna-di-monte-vetro": {
+      "url": "https://www.openstreetmap.org/relation/14140204",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monticelli – Santuario Madonna di Monte Vetro",
+      "quote": "CAI Esperia · sentiero 964 · Madonna di Monte Vetro",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "esperia-osmcai-965-monte-lago": {
+      "url": "https://www.openstreetmap.org/relation/14140317",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valle Rio Polleca – Monte Lago",
+      "quote": "CAI Esperia · sentiero 965 · Rio Polleca-Monte Lago",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acquafondata-osmcai-141-monte-monna-casale": {
+      "url": "https://www.openstreetmap.org/relation/18884916",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fontana Vecchia – Monte Monna Casale",
+      "quote": "Sezione CAI di Cassino · sentiero 141 · Monte Monna Casale",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acquafondata-osmcai-140-monte-monna-acquafondata": {
+      "url": "https://www.openstreetmap.org/relation/18884945",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Acquafondata – Monte Monna Acquafondata",
+      "quote": "Sezione CAI di Cassino · sentiero 140 · Monte Monna Acquafondata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "colle-san-magno-osmcai-831-rifugio-pozzacone": {
+      "url": "https://www.openstreetmap.org/relation/21166868",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tigione – Rifugio Pozzacone",
+      "quote": "Sezione CAI di Cassino · sentiero 831 · Tigione - Pozzacone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "terelle-osmcai-825-monte-obachelle": {
+      "url": "https://www.openstreetmap.org/relation/21167177",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Terelle – Monte Obachelle",
+      "quote": "Sezione CAI di Cassino · sentiero 825 · Terelle - Monte Obachelle",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "vallepietra-osmcai-685-piazzale-della-ss-trinita": {
+      "url": "https://www.openstreetmap.org/relation/12032481",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Santuario della Santissima Trinità",
+      "quote": "Club Alpino Italiano · sentiero 685 · Santuario della Santissima Trinità – Santuario della Santissima Trinità",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {
+      "url": "https://www.openstreetmap.org/relation/15056668",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Poggiofilippo Fontanile – Madonnina delle Nevi",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 540C · Poggiofilippo fontanile – Madonnina delle Nevi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cappadocia-osmcai-579-monte-camiciola": {
+      "url": "https://www.openstreetmap.org/relation/16072124",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Croce Trinità – Monte Camiciola",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 579 · Monte Camiciola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cappadocia-osmcai-582-cappadocia-largo-vittorio-veneto": {
+      "url": "https://www.openstreetmap.org/relation/17732825",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cappadocia",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 582 · Sentiero di San Tommaso",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cappadocia-osmcai-512-valico-la-serra": {
+      "url": "https://www.openstreetmap.org/relation/19118843",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Le Fossette – Valico la Serra",
+      "quote": "Gruppo C.A.I. Tagliacozzo · sentiero 512 · Valico La Serra – Le Fossette",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova": {
+      "url": "https://www.openstreetmap.org/relation/19134070",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tremonti – Parrocchia di Sant'Antonio da Padova",
+      "quote": "Gruppo C.A.I. Tagliacozzo · sentiero 518 · Tremonti – Sante Marie/Tremonti",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cappadocia-osmcai-577a-rifugio-pratalata": {
+      "url": "https://www.openstreetmap.org/relation/19383662",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cappadocia – Rifugio Pratalata",
+      "quote": "Gruppo C.A.I. Tagliacozzo · sentiero 577A · Cappadocia – Rifugio Pratalata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cappadocia-osmcai-574a-camporotondo": {
+      "url": "https://www.openstreetmap.org/relation/19672926",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pian delle Scagne – Camporotondo",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 574A · Camporotondo – Pian delle Scagne",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "pescasseroli-osmcai-c2-colle-carpio": {
+      "url": "https://www.openstreetmap.org/relation/9634567",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vallone Pesco di Lordo – Colle Carpio",
+      "quote": "Club Alpino Italiano · sentiero C2 · Colle Carpio – Vallone Pesco di Lordo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "scanno-osmcai-y6-valico-del-campitello": {
+      "url": "https://www.openstreetmap.org/relation/9796381",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Serra di Zio Mas – Valico del Campitello",
+      "quote": "Club Alpino Italiano · sentiero Y6 · Serra di Zio Mas – Valico del Campitello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "villetta-barrea-osmcai-h3-pian-del-molino": {
+      "url": "https://www.openstreetmap.org/relation/9797028",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Villetta Barrea – Pian del Molino",
+      "quote": "Club Alpino Italiano · sentiero H3 · Villetta Barrea – Pian del Molino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "civitella-alfedena-osmcai-i6-colle-pizzuto": {
+      "url": "https://www.openstreetmap.org/relation/10639543",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Civitella Alfedena – Colle Pizzuto",
+      "quote": "Club Alpino Italiano · sentiero I6 · Civitella Alfedena – Colle Pizzuto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "leonessa-osmcai-425-prato-dei-sassi": {
+      "url": "https://www.openstreetmap.org/relation/10646158",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fontenova – Prato dei Sassi",
+      "quote": "CAI Leonessa · sentiero 425 · Fontenova - Prato dei Sassi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "poggio-bustone-osmcai-441-monte-ceresa": {
+      "url": "https://www.openstreetmap.org/relation/11211872",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Poggio Bustone – Monte Ceresa",
+      "quote": "Sezione CAI di Rieti sottosezione Poggio Bustone · sentiero 441 · Poggio Bustone incrocio sentiero 420 – Monte Ceresa - cippo di confine 454",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte": {
+      "url": "https://www.openstreetmap.org/relation/12326759",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fontanile Quattroventi – Piazzetta di Pomonte",
+      "quote": "C.A.I. SEZ. RIETI · sentiero 351A · San Martino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "pescorocchiano-osmcai-478e-colle-staglino": {
+      "url": "https://www.openstreetmap.org/relation/13895164",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Santa Lucia Giove Rotondo – Colle Staglino",
+      "quote": "Club Alpino Italiano · sentiero 478E · Santa Lucia Giove Rotondo - Colle Staglino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "fontecchio-osmcai-20d-chiesa-di-sant-anna": {
+      "url": "https://www.openstreetmap.org/relation/9864610",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Stazione di Fontecchio – Chiesa di Sant'Anna",
+      "quote": "Club Alpino Italiano · sentiero 20D · Stazione di Fontecchio – Pagliare di Fontecchio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "rocca-di-cambio-osmcai-r10-monte-ocre": {
+      "url": "https://www.openstreetmap.org/relation/9865082",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "La Cona – Monte Ocre",
+      "quote": "Club Alpino Italiano · sentiero R10 · La Cona – Monte Ocre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "ovindoli-osmcai-11-bivacco-naturale-la-serra": {
+      "url": "https://www.openstreetmap.org/relation/9870034",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ovindoli – Bivacco Naturale la Serra",
+      "quote": "Parco Regionale Sirente Velino · sentiero 11 · Ovindoli – Serra di Celano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "fiamignano-osmcai-491-c-le-pacilli": {
+      "url": "https://www.openstreetmap.org/relation/12216979",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Settefonti",
+      "quote": "Club Alpino Italiano · sentiero 491 · Settefonti – Colle Pacilli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "borbona-osmcai-468-monte-gabbia": {
+      "url": "https://www.openstreetmap.org/relation/14187761",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Santa Maria del Monte – Monte Gabbia",
+      "quote": "Club Alpino Italiano · sentiero 468 · Santa Maria del Monte – Monte Gabbia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "ovindoli-osmcai-11d-pizzo-di-ovindoli": {
+      "url": "https://www.openstreetmap.org/relation/14965091",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Potito",
+      "quote": "Club Alpino Italiano · sentiero 11 D · Anello Pizzo di Ovindoli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "prata-d-ansidonia-osmcai-536-castel-camponeschi": {
+      "url": "https://www.openstreetmap.org/relation/20737465",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Nicandro – Castel Camponeschi",
+      "quote": "CAI L'Aquila · sentiero 536 · Sentiero Tommaso Fasciani",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acciano-osmcai-22-chiesa-di-sant-erasmo": {
+      "url": "https://www.openstreetmap.org/relation/9856957",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Succiano – Chiesa di Sant'Erasmo",
+      "quote": "Club Alpino Italiano · sentiero 22 · Succiano – Chiesa di Sant'Erasmo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acciano-osmcai-22a-chiesa-di-sant-erasmo": {
+      "url": "https://www.openstreetmap.org/relation/9864623",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Roccapreturo – Chiesa di Sant'Erasmo",
+      "quote": "Club Alpino Italiano · sentiero 22A · Roccapreturo – Chiesa di Sant'Erasmo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acciano-osmcai-22b-colle-della-difensa": {
+      "url": "https://www.openstreetmap.org/relation/9864626",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Roccapreturo – Colle della Difensa",
+      "quote": "Club Alpino Italiano · sentiero 22B · Roccapreturo – Colle della Difensa",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "acciano-osmcai-la2-rovine-del-castello-di-beffi": {
+      "url": "https://www.openstreetmap.org/relation/9864932",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Stazione di Acciano – Rovine del Castello di Beffi",
+      "quote": "Club Alpino Italiano · sentiero LA2 · Stazione di Acciano – Beffi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
+      "url": "https://www.openstreetmap.org/relation/18229956",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Benedetto in Perillis – Colle Acquare",
+      "quote": "Club Alpino Italiano · sentiero 575 · San Benedetto in Perillis – Colle Acquare",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "san-benedetto-in-perillis-osmcai-576-forcella-di-acciano": {
+      "url": "https://www.openstreetmap.org/relation/18230371",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Benedetto in Perillis – Forcella di Acciano",
+      "quote": "Club Alpino Italiano · sentiero 576 · San Benedetto in Perillis – Forcella di Acciano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "poggio-bustone-osmcai-421-cima-d-arme": {
+      "url": "https://www.openstreetmap.org/relation/11211746",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Poggio Bustone – Cima d'Arme",
+      "quote": "CAI Rieti Sottosezione Poggio Bustone · sentiero 421 · Poggio Bustone – Cima d'Arme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "amatrice-osmcai-381f-eremo-della-croce": {
+      "url": "https://www.openstreetmap.org/relation/12626706",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casale Gentile – Eremo della Croce",
+      "quote": "Comune di Amatrice · sentiero 381F · Eremo della Croce – Casale Gentile (300)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "cittareale-osmcai-474-monte-prato": {
+      "url": "https://www.openstreetmap.org/relation/12757220",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cittareale – Monte Prato",
+      "quote": "Club Alpino Italiano · sentiero 474 · Cittareale – Monte Prato",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:50:00.000Z"
     }
   }
 }

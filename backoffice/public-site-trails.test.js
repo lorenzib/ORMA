@@ -1006,8 +1006,12 @@ describe('the existing-site verification boundary',()=>{
     // Emilia-Romagna Apennines (Apennines OSM batch 2).
     // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
     // Apennines and foothills.
-    expect(catalogue).toHaveLength(3483);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3481);
+    // Then 3544 and 3542 with 61 walks on CAI waymarked paths in Lazio,
+    // Abruzzo and Molise, measured by ORMA on the OpenStreetMap line
+    // Then 3542 and 3540 with 59 walks on CAI waymarked paths in Lazio,
+    // Abruzzo and Molise, measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(3542);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3540);
   });
 
   test('requires the artwork the public trail page needs',()=>{

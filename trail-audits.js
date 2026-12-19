@@ -279728,6 +279728,4036 @@
       ],
       startPoint: { lat: 44.019345, lng: 10.989996, label: "Badia a Taona, where path 117 starts" },
       desc: "Path 117 from Badia a Taona to Santo Stefano a Monachino, through the woods and open slopes of the Pistoia mountains: 13.1 km there and back with 637 m of climb, about 5 h."
+    },
+    'norma-osmcai-701-monte-lupone': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Selva di Cori – Monte Lupone”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Norma, Cori, Segni. Dog rules: Norma: lead in all public areas; Cori: no commune rule found, national rule; Segni: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 701 (Sezione CAI di Latina), in no published register: OSM hiking relation 11622356 (ref 701, operator Sezione CAI di Latina, sac_scale -), chained 5238 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 750 m up and 17 m down one way, high point 1367 m. Start access: public road within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selva di Cori – Monte Lupone (Norma, Cori, Segni, Monti Lepini)",
+      distance: 10.5,
+      elevation: 767,
+      hours: '5.40',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 701 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Selva di Cori and Monte Lupone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.5 km with 767 m of climb, about 5 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Selva di Cori (about 632 m), where CAI path 701 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 701 towards Monte Lupone. On the way the path passes Monte Della Noce after about 3.3 km, Monte Ardigheta after about 4.0 km and Su Stampu after about 4.6 km. It reaches Monte Lupone (about 1,367 m) after 5.2 km. Come back the same way.",
+        "switches": "CAI 701 signs from Selva di Cori; past Monte Della Noce; past Monte Ardigheta; past Su Stampu; on to Monte Lupone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 701 (relation 11622356), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11622356",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Selva di Cori, where CAI path 701 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 701 and Monte Lupone from Selva di Cori, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 701 (relation 11622356), between Selva di Cori and Monte Lupone, there and back on the same path: 10.5 km with 767 m of climb in all, about 5 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11622356: CAI path 701 “Selva di Cori – Monte Lupone”",
+          "Regolamento comunale sulla tutela degli animali (act number/date not given in the PDF), Art. 22 (Accesso ai giardini, parchi ed aree pubbliche), c.2: \"E' fatto obbligo di utilizzare il guinzaglio\" - applies to all public areas and areas of public use. Muzzle only where needed.",
+          "Comune di Cori: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Segni: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Norma asks for dogs on a lead in all public areas","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Selva di Cori (about 632 m) through woods and clearings, past Monte Della Noce and Monte Ardigheta, to Monte Lupone (about 1,367 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Norma’s regulation requires one in all public areas.",
+      tips: "Start at Selva di Cori: 5.2 km and about 750 m of climbing to Monte Lupone, then the same way back, about 5 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 701: Selva di Cori – Monte Lupone", url: "https://www.openstreetmap.org/relation/11622356" },
+        { label: "Comune di Norma - Regolamento Animali (PDF)", url: "https://mycity.s3.sbg.io.cloud.ovh.net/3769503/Regolamento-Animali..pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.61196, lng: 12.963544, label: "Selva di Cori, where CAI path 701 begins" },
+      desc: "CAI path 701 from Selva di Cori through woods and clearings, past Monte Della Noce and Monte Ardigheta, to Monte Lupone at about 1,367 m: 10.5 km there and back with 767 m of climb, about 5 h 25."
+    },
+    'norma-osmcai-704-sella-dell-ardigheta': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Ospedaletto – Sella dell'Ardigheta”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Norma, Cori. Dog rules: Norma: lead in all public areas; Cori: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.4 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 704 (Sezione CAI di Latina), in no published register: OSM hiking relation 11624070 (ref 704, operator Sezione CAI di Latina, sac_scale -), chained 5612 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 655 m up and 12 m down one way, high point 1248 m. Start access: public road within 200 m (OSM). Shade 46% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ospedaletto – Sella dell'Ardigheta (Norma, Cori, Monti Lepini)",
+      distance: 11.2,
+      elevation: 668,
+      hours: '4.96',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 704 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between Ospedaletto and Sella dell'Ardigheta; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.2 km with 668 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ospedaletto (about 604 m), where CAI path 704 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 704 towards Sella dell'Ardigheta. It reaches Sella dell'Ardigheta (about 1,248 m) after 5.6 km. Come back the same way.",
+        "switches": "CAI 704 signs from Ospedaletto; on to Sella dell'Ardigheta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 704 (relation 11624070), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11624070",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.6 km from Ospedaletto, where CAI path 704 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 704 and Sella dell'Ardigheta from Ospedaletto, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 704 (relation 11624070), between Ospedaletto and Sella dell'Ardigheta, there and back on the same path: 11.2 km with 668 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11624070: CAI path 704 “Ospedaletto – Sella dell'Ardigheta”",
+          "Regolamento comunale sulla tutela degli animali (act number/date not given in the PDF), Art. 22 (Accesso ai giardini, parchi ed aree pubbliche), c.2: \"E' fatto obbligo di utilizzare il guinzaglio\" - applies to all public areas and areas of public use. Muzzle only where needed.",
+          "Comune di Cori: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Norma asks for dogs on a lead in all public areas","About 3.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Ospedaletto (about 604 m) through woods and open meadows to Sella dell'Ardigheta (about 1,248 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Norma’s regulation requires one in all public areas.",
+      tips: "Start at Ospedaletto: 5.6 km and about 655 m of climbing to Sella dell'Ardigheta, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 704: Ospedaletto – Sella dell'Ardigheta", url: "https://www.openstreetmap.org/relation/11624070" },
+        { label: "Comune di Norma - Regolamento Animali (PDF)", url: "https://mycity.s3.sbg.io.cloud.ovh.net/3769503/Regolamento-Animali..pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.61905, lng: 12.988673, label: "Ospedaletto, where CAI path 704 begins" },
+      desc: "CAI path 704 from Ospedaletto through woods and open meadows to Sella dell'Ardigheta at about 1,248 m: 11.2 km there and back with 668 m of climb, about 5 h."
+    },
+    'patrica-osmcai-726-monte-cacume': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Patrica – Monte Cacume”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Patrica. Dog rules: Patrica: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 334 m of quiet lanes in all; 6.8 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 726 (Sezione CAI di Frosinone), in no published register: OSM hiking relation 1368353 (ref 726, operator Sezione CAI di Frosinone, sac_scale -), chained 3581 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 617 m up and 0 m down one way, high point 1052 m. Start access: public road within 200 m (OSM). Shade 68% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Patrica – Monte Cacume (Patrica, Monti Lepini)",
+      distance: 7.2,
+      elevation: 617,
+      hours: '4.18',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 726 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Patrica and Monte Cacume; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.2 km with 617 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Patrica (about 434 m), where CAI path 726 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 726 towards Monte Cacume. It reaches Monte Cacume (about 1,051 m) after 3.6 km. Come back the same way.",
+        "switches": "CAI 726 signs from Patrica; on to Monte Cacume; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 726 (relation 1368353), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1368353",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Patrica, where CAI path 726 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 726 and Monte Cacume from Patrica, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 726 (relation 1368353), between Patrica and Monte Cacume, there and back on the same path: 7.2 km with 617 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 1368353: CAI path 726 “Patrica – Monte Cacume”",
+          "Comune di Patrica: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 68,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 6.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 334 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Patrica (about 434 m) through woods and clearings to Monte Cacume (about 1,051 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.3 and 2.1 km and a spring at about 2.1 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Patrica the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Patrica: 3.6 km and about 617 m of climbing to Monte Cacume, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 726: Patrica – Monte Cacume", url: "https://www.openstreetmap.org/relation/1368353" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.589971, lng: 13.241233, label: "Patrica, where CAI path 726 begins" },
+      desc: "CAI path 726 from Patrica through woods and clearings to Monte Cacume at about 1,051 m: 7.2 km there and back with 617 m of climb, about 4 h 10."
+    },
+    'itri-osmcai-949-santuario-madonna-della-civita': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Contrada Raino – Santuario Madonna della Civita”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Itri. Dog rules: Itri: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,118 m of quiet lanes in all; no T2 or harder grade. CAI path 949 (Parco Naturale dei Monti Aurunci), in no published register: OSM hiking relation 7815975 (ref 949, operator Parco Naturale dei Monti Aurunci, sac_scale -), chained 2575 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 417 m up and 0 m down one way, high point 665 m. Start access: car park within 200 m (OSM). Shade 9% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Contrada Raino – Santuario Madonna della Civita (Itri, Monti Aurunci)",
+      distance: 5.2,
+      elevation: 417,
+      hours: '2.87',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 949 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Contrada Raino and Santuario Madonna della Civita; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.2 km with 417 m of climb, about 2 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Contrada Raino (about 248 m), where CAI path 949 begins.",
+        "sequence": "Follow the red and white signs for CAI path 949 towards Santuario Madonna della Civita. It reaches Santuario Madonna della Civita (about 665 m) after 2.6 km. Come back the same way.",
+        "switches": "CAI 949 signs from Contrada Raino; on to Santuario Madonna della Civita; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 949 (relation 7815975), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7815975",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from The car park at Contrada Raino, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 949 and Santuario Madonna della Civita from Contrada Raino, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 949 (relation 7815975), between Contrada Raino and Santuario Madonna della Civita, there and back on the same path: 5.2 km with 417 m of climb in all, about 2 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 7815975: CAI path 949 “Contrada Raino – Santuario Madonna della Civita”",
+          "Comune di Itri: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Contrada Raino (about 248 m) over open ground to Santuario Madonna della Civita (about 665 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Itri the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Contrada Raino: 2.6 km and about 417 m of climbing to Santuario Madonna della Civita, then the same way back, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 949: Contrada Raino – Santuario Madonna della Civita", url: "https://www.openstreetmap.org/relation/7815975" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.317256, lng: 13.526733, label: "The car park at Contrada Raino" },
+      desc: "CAI path 949 from Contrada Raino over open ground to Santuario Madonna della Civita at about 665 m: 5.2 km there and back with 417 m of climb, about 2 h 50."
+    },
+    'supino-osmcai-723-monte-gemma': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Fonte di Santa Serena – Monte Gemma”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Supino. Dog rules: Supino: lead everywhere in the commune; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,496 m of quiet lanes in all; no T2 or harder grade. CAI path 723 (Sezione CAI di Frosinone), in no published register: OSM hiking relation 10583966 (ref 723, operator Sezione CAI di Frosinone, sac_scale -), chained 2685 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 348 m up and 23 m down one way, high point 1427 m. Start access: car park within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fonte di Santa Serena – Monte Gemma (Supino, Monti Lepini)",
+      distance: 5.4,
+      elevation: 370,
+      hours: '2.65',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 723 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Fonte di Santa Serena and Monte Gemma; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.4 km with 370 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Fonte di Santa Serena (about 1,100 m), where CAI path 723 begins.",
+        "sequence": "Follow the red and white signs for CAI path 723 towards Monte Gemma. It reaches Monte Gemma (about 1,427 m) after 2.7 km. Come back the same way.",
+        "switches": "CAI 723 signs from Fonte di Santa Serena; on to Monte Gemma; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 723 (relation 10583966), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10583966",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from The car park at Fonte di Santa Serena, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 723 and Monte Gemma from Fonte di Santa Serena, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 723 (relation 10583966), between Fonte di Santa Serena and Monte Gemma, there and back on the same path: 5.4 km with 370 m of climb in all, about 2 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10583966: CAI path 723 “Fonte di Santa Serena – Monte Gemma”",
+          "Regolamento di Polizia Urbana, Del. C.C. n. 3 del 13/05/2014, Art. 38 (Cani) c.3 a): \"condurre i cani al guinzaglio\" - unqualified, then b) repeats the national 1.5 m rule in urban/public places and c) muzzle carried. Weak: the general lead line sits in a list that otherwise copies the national ordinance.",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Supino asks for dogs on a lead everywhere in the commune","About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Fonte di Santa Serena (about 1,100 m) through the woods to Monte Gemma (about 1,427 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km and a spring at about 0.0 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Supino’s regulation requires one everywhere in the commune.",
+      tips: "Start at Fonte di Santa Serena: 2.7 km and about 348 m of climbing to Monte Gemma, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 723: Fonte di Santa Serena – Monte Gemma", url: "https://www.openstreetmap.org/relation/10583966" },
+        { label: "Comune di Supino - Regolamento Polizia Urbana 2014 (PDF)", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7120/allegati/statuto-e-regolamenti-supino/regolamento-polizia-urbana-2014.pdf" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.602006, lng: 13.166044, label: "The car park at Fonte di Santa Serena" },
+      desc: "CAI path 723 from Fonte di Santa Serena through the woods to Monte Gemma at about 1,427 m: 5.4 km there and back with 370 m of climb, about 2 h 40."
+    },
+    'carpineto-romano-osmcai-708-monte-pizzone': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Pian della Faggeta – Monte Pizzone”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Carpineto Romano. Dog rules: Carpineto Romano: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 708 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11632712 (ref 708, operator Sezione CAI di Colleferro, sac_scale -), chained 4383 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 418 m up and 11 m down one way, high point 1266 m. Start access: car park within 200 m (OSM). Shade 29% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian della Faggeta – Monte Pizzone (Carpineto Romano, Monti Lepini)",
+      distance: 8.8,
+      elevation: 429,
+      hours: '3.39',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 708 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Pian della Faggeta and Monte Pizzone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.8 km with 429 m of climb, about 3 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pian della Faggeta (about 859 m), where CAI path 708 begins.",
+        "sequence": "Follow the red and white signs for CAI path 708 towards Monte Pizzone. On the way the path passes Ouso di Pozzo Comune after about 0.3 km. It reaches Monte Pizzone (about 1,258 m) after 4.4 km. Come back the same way.",
+        "switches": "CAI 708 signs from Pian della Faggeta; past Ouso di Pozzo Comune; on to Monte Pizzone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 708 (relation 11632712), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11632712",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from The car park at Pian della Faggeta, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 708 and Monte Pizzone from Pian della Faggeta, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 708 (relation 11632712), between Pian della Faggeta and Monte Pizzone, there and back on the same path: 8.8 km with 429 m of climb in all, about 3 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11632712: CAI path 708 “Pian della Faggeta – Monte Pizzone”",
+          "Comune di Carpineto Romano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Pian della Faggeta (about 859 m) through woods and open meadows, past Ouso di Pozzo Comune, to Monte Pizzone (about 1,258 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Carpineto Romano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pian della Faggeta: 4.4 km and about 418 m of climbing to Monte Pizzone, then the same way back, about 3 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 708: Pian della Faggeta – Monte Pizzone", url: "https://www.openstreetmap.org/relation/11632712" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.57844, lng: 13.106488, label: "The car park at Pian della Faggeta" },
+      desc: "CAI path 708 from Pian della Faggeta through woods and open meadows, past Ouso di Pozzo Comune, to Monte Pizzone at about 1,258 m: 8.8 km there and back with 429 m of climb, about 3 h 25."
+    },
+    'supino-osmcai-718-monte-malaina': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Pian della Croce – Monte Malaina”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Supino, Carpineto Romano. Dog rules: Supino: lead everywhere in the commune; Carpineto Romano: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 718 (Sezione CAI di Frosinone), in no published register: OSM hiking relation 11636544 (ref 718, operator Sezione CAI di Frosinone, sac_scale -), chained 2476 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 364 m up and 0 m down one way, high point 1469 m. Start access: car park within 200 m (OSM). Shade 45% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian della Croce – Monte Malaina (Supino, Carpineto Romano, Monti Lepini)",
+      distance: 5,
+      elevation: 364,
+      hours: '2.56',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 718 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Pian della Croce and Monte Malaina; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.0 km with 364 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Pian della Croce (about 1,100 m), where CAI path 718 begins.",
+        "sequence": "Follow the red and white signs for CAI path 718 towards Monte Malaina. On the way the path passes Grotta di Monte Fato after about 1.5 km. It reaches Monte Malaina (about 1,469 m) after 2.5 km. Come back the same way.",
+        "switches": "CAI 718 signs from Pian della Croce; past Grotta di Monte Fato; on to Monte Malaina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 718 (relation 11636544), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11636544",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from The car park at Pian della Croce, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 718 and Monte Malaina from Pian della Croce, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 718 (relation 11636544), between Pian della Croce and Monte Malaina, there and back on the same path: 5.0 km with 364 m of climb in all, about 2 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11636544: CAI path 718 “Pian della Croce – Monte Malaina”",
+          "Regolamento di Polizia Urbana, Del. C.C. n. 3 del 13/05/2014, Art. 38 (Cani) c.3 a): \"condurre i cani al guinzaglio\" - unqualified, then b) repeats the national 1.5 m rule in urban/public places and c) muzzle carried. Weak: the general lead line sits in a list that otherwise copies the national ordinance.",
+          "Comune di Carpineto Romano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Supino asks for dogs on a lead everywhere in the commune","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Pian della Croce (about 1,100 m) through woods and open meadows, past Grotta di Monte Fato, to Monte Malaina (about 1,469 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km and a spring at about 0.0 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Supino’s regulation requires one everywhere in the commune.",
+      tips: "Start at Pian della Croce: 2.5 km and about 364 m of climbing to Monte Malaina, then the same way back, about 2 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 718: Pian della Croce – Monte Malaina", url: "https://www.openstreetmap.org/relation/11636544" },
+        { label: "Comune di Supino - Regolamento Polizia Urbana 2014 (PDF)", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/7120/allegati/statuto-e-regolamenti-supino/regolamento-polizia-urbana-2014.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.602006, lng: 13.166044, label: "The car park at Pian della Croce" },
+      desc: "CAI path 718 from Pian della Croce through woods and open meadows, past Grotta di Monte Fato, to Monte Malaina at about 1,469 m: 5.0 km there and back with 364 m of climb, about 2 h 35."
+    },
+    'amaseno-osmcai-535-monte-delle-fate': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Ravicelle – Monte delle Fate”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Amaseno, Sonnino. Dog rules: Amaseno: no commune rule found, national rule; Sonnino: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 842 m of quiet lanes in all; no T2 or harder grade. CAI path 535 (Sezione CAI di Frosinone), in no published register: OSM hiking relation 12306617 (ref 535, operator Sezione CAI di Frosinone, sac_scale -), chained 3861 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 592 m up and 0 m down one way, high point 1057 m. Start access: public road within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ravicelle – Monte delle Fate (Amaseno, Sonnino, Monti Ausoni)",
+      distance: 7.7,
+      elevation: 592,
+      hours: '4.12',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 535 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Ravicelle and Monte delle Fate; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 592 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ravicelle (about 465 m), where CAI path 535 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 535 towards Monte delle Fate. On the way the path passes In ricordo dei torciaroli deceduti after about 2.1 km and Jo Caturo after about 3.0 km. It reaches Monte delle Fate (about 1,057 m) after 3.9 km. Come back the same way.",
+        "switches": "CAI 535 signs from Ravicelle; past In ricordo dei torciaroli deceduti; past Jo Caturo; on to Monte delle Fate; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 535 (relation 12306617), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12306617",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from Ravicelle, where CAI path 535 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 535 and Monte delle Fate from Ravicelle, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 535 (relation 12306617), between Ravicelle and Monte delle Fate, there and back on the same path: 7.7 km with 592 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12306617: CAI path 535 “Ravicelle – Monte delle Fate”",
+          "Comune di Amaseno: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Sonnino: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 842 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Ausoni: from Ravicelle (about 465 m) through woods and open meadows, past In ricordo dei torciaroli deceduti and Jo Caturo, to Monte delle Fate (about 1,057 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Amaseno and Sonnino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ravicelle: 3.9 km and about 592 m of climbing to Monte delle Fate, then the same way back, about 4 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 535: Ravicelle – Monte delle Fate", url: "https://www.openstreetmap.org/relation/12306617" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.414884, lng: 13.310406, label: "Ravicelle, where CAI path 535 begins" },
+      desc: "CAI path 535 from Ravicelle through woods and open meadows, past In ricordo dei torciaroli deceduti and Jo Caturo, to Monte delle Fate at about 1,057 m: 7.7 km there and back with 592 m of climb, about 4 h 05."
+    },
+    'campodimele-osmcai-905-sella-di-monte-faggeto-cai907': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Portelle – Sella di Monte Faggeto”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Campodimele, Esperia. Dog rules: Campodimele: no commune rule found, national rule; Esperia: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 905 (Parco Naturale dei Monti Aurunci), in no published register: OSM hiking relation 12337593 (ref 905, operator Parco Naturale dei Monti Aurunci, sac_scale -), chained 3041 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 564 m up and 0 m down one way, high point 1157 m. Start access: public road within 200 m (OSM). Shade 64% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Portelle – Sella di Monte Faggeto (Campodimele, Esperia, Monti Aurunci)",
+      distance: 6.1,
+      elevation: 564,
+      hours: '3.77',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 905 is a waymarked path kept by the Club Alpino Italiano (Parco Naturale dei Monti Aurunci), between Portelle and Sella di Monte Faggeto; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.1 km with 564 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Portelle (about 594 m), where CAI path 905 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 905 towards Sella di Monte Faggeto. On the way the path passes Ciauca dell'Orticara after about 2.6 km. It reaches Sella di Monte Faggeto (about 1,155 m) after 3.0 km. Come back the same way.",
+        "switches": "CAI 905 signs from Portelle; past Ciauca dell'Orticara; on to Sella di Monte Faggeto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 905 (relation 12337593), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12337593",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Portelle, where CAI path 905 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 905 and Sella di Monte Faggeto from Portelle, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 905 (relation 12337593), between Portelle and Sella di Monte Faggeto, there and back on the same path: 6.1 km with 564 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12337593: CAI path 905 “Portelle – Sella di Monte Faggeto”",
+          "Comune di Campodimele: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Esperia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Portelle (about 594 m) through woods and clearings, past Ciauca dell'Orticara, to Sella di Monte Faggeto (about 1,155 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.0 km and a spring at about 0.6 km from the start; check they are flowing, and bring water and a bowl for your dog. Rifugio di Monte Faggeto serves drinks in its open season.",
+      dogNotes: "In Campodimele and Esperia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Portelle: 3.0 km and about 564 m of climbing to Sella di Monte Faggeto, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 905: Portelle – Sella di Monte Faggeto", url: "https://www.openstreetmap.org/relation/12337593" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.384088, lng: 13.536091, label: "Portelle, where CAI path 905 begins" },
+      desc: "CAI path 905 from Portelle through woods and clearings, past Ciauca dell'Orticara, to Sella di Monte Faggeto at about 1,155 m: 6.1 km there and back with 564 m of climb, about 3 h 45."
+    },
+    'terracina-osmcai-544-sella-leano': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “La Fiora – Sella Leano”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Terracina. Dog rules: Terracina: lead in places open to the public; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,196 m of quiet lanes in all; no T2 or harder grade. CAI path 544 (Sezione CAI di Latina), in no published register: OSM hiking relation 13501072 (ref 544, operator Sezione CAI di Latina, sac_scale -), chained 4019 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 410 m up and 0 m down one way, high point 422 m. Start access: car park within 200 m (OSM). Shade 62% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Fiora – Sella Leano (Terracina, Monti Ausoni)",
+      distance: 8,
+      elevation: 410,
+      hours: '3.19',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 544 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Latina), between La Fiora and Sella Leano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.0 km with 410 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at La Fiora (about 12 m), where CAI path 544 begins.",
+        "sequence": "Follow the red and white signs for CAI path 544 towards Sella Leano. It reaches Sella Leano (about 422 m) after 4.0 km. Come back the same way.",
+        "switches": "CAI 544 signs from La Fiora; on to Sella Leano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 544 (relation 13501072), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13501072",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from The car park at La Fiora, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 544 and Sella Leano from La Fiora, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 544 (relation 13501072), between La Fiora and Sella Leano, there and back on the same path: 8.0 km with 410 m of climb in all, about 3 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13501072: CAI path 544 “La Fiora – Sella Leano”",
+          "Regolamento di Polizia Urbana (approval act not stated in PDF; repeals the 1949 reg., Del. C.C. n. 31/1949), Art. 8 c.1: \"In luogo pubblico o aperto al pubblico ... è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio\" (max 1.5 m). Close to the national rule; muzzle carried only for dogs deemed dangerous.",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 62,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Terracina asks for dogs on a lead in places open to the public","About 1.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Ausoni: from La Fiora (about 12 m) through woods and clearings to Sella Leano (about 422 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.0 and 0.8 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Terracina’s regulation requires one in places open to the public.",
+      tips: "Start at La Fiora: 4.0 km and about 410 m of climbing to Sella Leano, then the same way back, about 3 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 544: La Fiora – Sella Leano", url: "https://www.openstreetmap.org/relation/13501072" },
+        { label: "Comune di Terracina - Regolamento di Polizia Urbana (PDF)", url: "https://mycity.s3.sbg.io.cloud.ovh.net/4264454/1943660_REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.333236, lng: 13.198318, label: "The car park at La Fiora" },
+      desc: "CAI path 544 from La Fiora through woods and clearings to Sella Leano at about 422 m: 8.0 km there and back with 410 m of climb, about 3 h 10."
+    },
+    'sgurgola-osmcai-737-rifugio-santa-maria': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Chiesa Madonna de Viano – Rifugio Santa Maria”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sgurgola, Gorga. Dog rules: Sgurgola: no commune rule found, national rule; Gorga: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 737 (Club Alpino Italiano), in no published register: OSM hiking relation 13657819 (ref 737, operator Club Alpino Italiano, sac_scale -), chained 1671 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 540 m up and 0 m down one way, high point 936 m. Start access: car park within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chiesa Madonna de Viano – Rifugio Santa Maria (Sgurgola, Gorga, Monti Lepini)",
+      distance: 3.3,
+      elevation: 540,
+      hours: '3.30',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 737 is a waymarked path kept by the Club Alpino Italiano (CAI), between Chiesa Madonna de Viano and Rifugio Santa Maria; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.3 km with 540 m of climb, about 3 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Chiesa Madonna de Viano (about 389 m), where CAI path 737 begins.",
+        "sequence": "Follow the red and white signs for CAI path 737 towards Rifugio Santa Maria. It reaches Rifugio Santa Maria (about 936 m) after 1.7 km. Come back the same way.",
+        "switches": "CAI 737 signs from Chiesa Madonna de Viano; on to Rifugio Santa Maria; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 737 (relation 13657819), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13657819",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from The car park at Chiesa Madonna de Viano, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 737 and Rifugio Santa Maria from Chiesa Madonna de Viano, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 737 (relation 13657819), between Chiesa Madonna de Viano and Rifugio Santa Maria, there and back on the same path: 3.3 km with 540 m of climb in all, about 3 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13657819: CAI path 737 “Chiesa Madonna de Viano – Rifugio Santa Maria”",
+          "Comune di Sgurgola: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Gorga: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monti Lepini: from Chiesa Madonna de Viano (about 389 m) through the woods to Rifugio Santa Maria (about 936 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog. Rifugio Santa Maria serves drinks in its open season.",
+      dogNotes: "In Sgurgola and Gorga the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Chiesa Madonna de Viano: 1.7 km and about 540 m of climbing to Rifugio Santa Maria, then the same way back, about 3 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 737: Chiesa Madonna de Viano – Rifugio Santa Maria", url: "https://www.openstreetmap.org/relation/13657819" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.664681, lng: 13.156064, label: "The car park at Chiesa Madonna de Viano" },
+      desc: "CAI path 737 from Chiesa Madonna de Viano through the woods to Rifugio Santa Maria at about 936 m: 3.3 km there and back with 540 m of climb, about 3 h 20."
+    },
+    'ceccano-osmcai-733-monte-siserno': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Fontana del Gatto – Monte Siserno”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ceccano, Giuliano di Roma. Dog rules: Ceccano: no commune rule found, national rule; Giuliano di Roma: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 190 m of quiet lanes in all; no T2 or harder grade. CAI path 733 (Sezione Cai di Frosinone), in no published register: OSM hiking relation 15508441 (ref 733, operator Sezione Cai di Frosinone, sac_scale -), chained 3668 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 542 m up and 37 m down one way, high point 783 m. Start access: public road within 200 m (OSM). Shade 34% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontana del Gatto – Monte Siserno (Ceccano, Giuliano di Roma, Monti Ausoni)",
+      distance: 7.3,
+      elevation: 580,
+      hours: '4.01',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 733 is a waymarked path kept by the Club Alpino Italiano (Sezione Cai di Frosinone), between Fontana del Gatto and Monte Siserno; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.3 km with 580 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fontana del Gatto (about 269 m), where CAI path 733 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 733 towards Monte Siserno. It reaches Monte Siserno (about 783 m) after 3.7 km. Come back the same way.",
+        "switches": "CAI 733 signs from Fontana del Gatto; on to Monte Siserno; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 733 (relation 15508441), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15508441",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.7 km from Fontana del Gatto, where CAI path 733 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 733 and Monte Siserno from Fontana del Gatto, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 733 (relation 15508441), between Fontana del Gatto and Monte Siserno, there and back on the same path: 7.3 km with 580 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15508441: CAI path 733 “Fontana del Gatto – Monte Siserno”",
+          "Comune di Ceccano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Giuliano di Roma: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Ausoni: from Fontana del Gatto (about 269 m) through woods and open meadows to Monte Siserno (about 783 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Ceccano and Giuliano di Roma the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fontana del Gatto: 3.7 km and about 542 m of climbing to Monte Siserno, then the same way back, about 4 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 733: Fontana del Gatto – Monte Siserno", url: "https://www.openstreetmap.org/relation/15508441" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.54869, lng: 13.304863, label: "Fontana del Gatto, where CAI path 733 begins" },
+      desc: "CAI path 733 from Fontana del Gatto through woods and open meadows to Monte Siserno at about 783 m: 7.3 km there and back with 580 m of climb, about 4 h."
+    },
+    'sonnino-osmcai-503-rifugio-gasperone': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Ponte dei Ladri – Rifugio Gasperone”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sonnino. Dog rules: Sonnino: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,116 m of quiet lanes in all; no T2 or harder grade. CAI path 503 (Associazione Brigante Gasbarrone), in no published register: OSM hiking relation 15810804 (ref 503, operator Associazione Brigante Gasbarrone, sac_scale -), chained 4956 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 392 m up and 81 m down one way, high point 799 m. Start access: car park within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ponte dei Ladri – Rifugio Gasperone (Sonnino, Monti Ausoni)",
+      distance: 9.9,
+      elevation: 473,
+      hours: '3.76',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 503 is a waymarked path kept by the Club Alpino Italiano (Associazione Brigante Gasbarrone), between Ponte dei Ladri and Rifugio Gasperone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 473 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Ponte dei Ladri (about 444 m), where CAI path 503 begins.",
+        "sequence": "Follow the red and white signs for CAI path 503 towards Rifugio Gasperone. On the way the path passes Chiesa della Madonna della Pietà after about 1.0 km. It reaches Rifugio Gasperone (about 752 m) after 5.0 km. Come back the same way.",
+        "switches": "CAI 503 signs from Ponte dei Ladri; past Chiesa della Madonna della Pietà; on to Rifugio Gasperone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 503 (relation 15810804), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15810804",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5 km from Largo degli Austriaci at Ponte dei Ladri, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 503 and Rifugio Gasperone from Ponte dei Ladri, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 503 (relation 15810804), between Ponte dei Ladri and Rifugio Gasperone, there and back on the same path: 9.9 km with 473 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15810804: CAI path 503 “Ponte dei Ladri – Rifugio Gasperone”",
+          "Comune di Sonnino: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Ausoni: from Ponte dei Ladri (about 444 m) over open ground, past Chiesa della Madonna della Pietà, to Rifugio Gasperone (about 752 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Sonnino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ponte dei Ladri: 5.0 km and about 392 m of climbing to Rifugio Gasperone, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 503: Ponte dei Ladri – Rifugio Gasperone", url: "https://www.openstreetmap.org/relation/15810804" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.410343, lng: 13.24442, label: "Largo degli Austriaci at Ponte dei Ladri" },
+      desc: "CAI path 503 from Ponte dei Ladri over open ground, past Chiesa della Madonna della Pietà, to Rifugio Gasperone at about 752 m: 9.9 km there and back with 473 m of climb, about 3 h 45."
+    },
+    'prossedi-osmcai-739-fontana-dei-papi-prossedi': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Prossedi”, drawn on 20 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Prossedi, Maenza. Dog rules: Prossedi: no commune rule found, national rule; Maenza: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 6 m of quiet lanes in all; no T2 or harder grade. CAI path 739 (Sezione CAI Latina), in no published register: OSM hiking relation 18089264 (ref 739, operator Sezione CAI Latina, sac_scale -), chained 11236 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 499 m up and 526 m down one way, high point 665 m. Start access: car park within 200 m (OSM). Shade 36% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prossedi (Prossedi, Maenza, Monti Ausoni)",
+      distance: 11.2,
+      elevation: 499,
+      hours: '4.17',
+      routeShape: 'loop',
+      routeShapeNote: "Path 739 is a waymarked loop from Prossedi kept by the Club Alpino Italiano (Sezione CAI Latina); no length, climb or time is published for it. ORMA measured them on its OSM line: 11.2 km with 499 m of climb, about 4 h 10.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Prossedi (about 222 m), where CAI path 739 begins.",
+        "sequence": "Follow the red and white signs for CAI path 739 towards Fontana dei Papi, Prossedi. On the way the path passes Le Cimate after about 2.3 km. The path comes back round to Prossedi after 11.2 km.",
+        "switches": "CAI 739 signs from Prossedi; past Le Cimate; round to Prossedi.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 739 (relation 18089264), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18089264",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.2 km from The car park at Prossedi, as CAI waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 20 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 739 from Prossedi, round the loop past Le Cimate and back to Prossedi, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 739 (relation 18089264): 11.2 km with 499 m of climb, about 4 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18089264: CAI path 739 “Prossedi”",
+          "Comune di Prossedi: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Maenza: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (20 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI loop in the Monti Ausoni: from Prossedi (about 222 m) through woods and open meadows, past Le Cimate,, up to about 665 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 11.2 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Prossedi and Maenza the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Prossedi: the loop is 11.2 km with about 499 m of climbing, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 739: Prossedi", url: "https://www.openstreetmap.org/relation/18089264" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.516164, lng: 13.260637, label: "The car park at Prossedi" },
+      desc: "CAI path 739, a loop from Prossedi through woods and open meadows: 11.2 km with 499 m of climb, about 4 h 10."
+    },
+    'ceccano-osmcai-740-punta-la-lenza': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “La Badia – Punta la Lenza”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ceccano. Dog rules: Ceccano: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 462 m of quiet lanes in all; no T2 or harder grade. CAI path 740 (Sezione CAI di Frosinone), in no published register: OSM hiking relation 18089685 (ref 740, operator Sezione CAI di Frosinone, sac_scale -), chained 4168 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 576 m up and 10 m down one way, high point 760 m. Start access: car park within 200 m (OSM). Shade 79% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Badia – Punta la Lenza (Ceccano, Monti Ausoni)",
+      distance: 8.3,
+      elevation: 586,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 740 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between La Badia and Punta la Lenza; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 586 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at La Badia (about 195 m), where CAI path 740 begins.",
+        "sequence": "Follow the red and white signs for CAI path 740 towards Punta la Lenza. It reaches Punta la Lenza (about 758 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI 740 signs from La Badia; on to Punta la Lenza; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 740 (relation 18089685), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18089685",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from The car park at La Badia, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 740 and Punta la Lenza from La Badia, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 740 (relation 18089685), between La Badia and Punta la Lenza, there and back on the same path: 8.3 km with 586 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18089685: CAI path 740 “La Badia – Punta la Lenza”",
+          "Comune di Ceccano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 79,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 462 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monti Ausoni: from La Badia (about 195 m) through the woods to Punta la Lenza (about 758 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Ceccano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at La Badia: 4.2 km and about 576 m of climbing to Punta la Lenza, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 740: La Badia – Punta la Lenza", url: "https://www.openstreetmap.org/relation/18089685" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.542092, lng: 13.327409, label: "The car park at La Badia" },
+      desc: "CAI path 740 from La Badia through the woods to Punta la Lenza at about 758 m: 8.3 km there and back with 586 m of climb, about 4 h 10."
+    },
+    'castel-san-vincenzo-osmcai-m6-rifugio-del-falco': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “San Michele a Foce – Rifugio del Falco”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Castel San Vincenzo, Pizzone. Dog rules: Castel San Vincenzo: no commune rule found, national rule; Pizzone: no commune rule found, national rule; PNALM: listed path, lead always; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco nazionale dell'Abruzzo, Lazio e Molise. Roads: 0 m of tertiary or bigger road in all, 56 m of quiet lanes in all; no T2 or harder grade. CAI path M6 (PNALM), in no published register: OSM hiking relation 10479182 (ref M6, operator PNALM, sac_scale -), chained 6798 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 541 m up and 58 m down one way, high point 1400 m. Start access: car park within 200 m (OSM). Shade 99% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Michele a Foce – Rifugio del Falco (Castel San Vincenzo, Pizzone, Mainarde)",
+      distance: 13.6,
+      elevation: 599,
+      hours: '5.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path M6 is a waymarked path kept by the Club Alpino Italiano (PNALM), between San Michele a Foce and Rifugio del Falco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.6 km with 599 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at San Michele a Foce (about 916 m), where CAI path M6 begins.",
+        "sequence": "Follow the red and white signs for CAI path M6 towards Rifugio del Falco. It reaches Rifugio del Falco (about 1,398 m) after 6.8 km. Come back the same way.",
+        "switches": "CAI M6 signs from San Michele a Foce; on to Rifugio del Falco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route M6 (relation 10479182), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10479182",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from The car park at San Michele a Foce, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 13.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path M6 and Rifugio del Falco from San Michele a Foce, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path M6 (relation 10479182), between San Michele a Foce and Rifugio del Falco, there and back on the same path: 13.6 km with 599 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10479182: CAI path M6 “San Michele a Foce – Rifugio del Falco”",
+          "Comune di Castel San Vincenzo: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Pizzone: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise: dogs only on the paths the park lists as open to them, always on a lead (leaflet “Come comportarsi”, PNALMdocumento-618-5; director’s integration of the disciplina attuativa, 25 July 2024, art. 1). ORMA builds only listed paths.",
+          "Natura 2000: the line crosses IT7120132 Parco Nazionale d; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Mainarde: from San Michele a Foce (about 916 m) through the woods to Rifugio del Falco (about 1,398 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 5.8 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the national park allows dogs on this path only on a lead. Do not stray onto paths the park closes to dogs. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at San Michele a Foce: 6.8 km and about 541 m of climbing to Rifugio del Falco, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path M6: San Michele a Foce – Rifugio del Falco", url: "https://www.openstreetmap.org/relation/10479182" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "PNALM, Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica (25 July 2024)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.649738, lng: 14.024596, label: "The car park at San Michele a Foce" },
+      desc: "CAI path M6 from San Michele a Foce through the woods to Rifugio del Falco at about 1,398 m: 13.6 km there and back with 599 m of climb, about 5 h."
+    },
+    'cassino-osmcai-801-montecassino': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Monacato – Montecassino”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cassino. Dog rules: Cassino: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 801 (Sezione CAI di Cassino), in no published register: OSM hiking relation 12227231 (ref 801, operator Sezione CAI di Cassino, sac_scale -), chained 4650 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 349 m up and 114 m down one way, high point 502 m. Start access: public road within 200 m (OSM). Shade 72% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monacato – Montecassino (Cassino, Cassino – Valle del Liri)",
+      distance: 9.3,
+      elevation: 463,
+      hours: '3.63',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 801 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Monacato and Montecassino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.3 km with 463 m of climb, about 3 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Monacato (about 203 m), where CAI path 801 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 801 towards Montecassino. On the way the path passes Aia di Murro after about 1.9 km. It reaches Montecassino (about 439 m) after 4.7 km. Come back the same way.",
+        "switches": "CAI 801 signs from Monacato; past Aia di Murro; on to Montecassino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 801 (relation 12227231), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12227231",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.7 km from Monacato, where CAI path 801 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 801 and Montecassino from Monacato, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 801 (relation 12227231), between Monacato and Montecassino, there and back on the same path: 9.3 km with 463 m of climb in all, about 3 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12227231: CAI path 801 “Monacato – Montecassino”",
+          "Comune di Cassino: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 72,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Monacato (about 203 m) through woods and clearings, past Aia di Murro, to Montecassino (about 439 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cassino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Monacato: 4.7 km and about 349 m of climbing to Montecassino, then the same way back, about 3 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 801: Monacato – Montecassino", url: "https://www.openstreetmap.org/relation/12227231" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.52041, lng: 13.811795, label: "Monacato, where CAI path 801 begins" },
+      desc: "CAI path 801 from Monacato through woods and clearings, past Aia di Murro, to Montecassino at about 439 m: 9.3 km there and back with 463 m of climb, about 3 h 40."
+    },
+    'coreno-ausonio-osmcai-973-monte-maio': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Coreno Ausonio – Monte Maio”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Coreno Ausonio, Vallemaio. Dog rules: Coreno Ausonio: no commune rule found, national rule; Vallemaio: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 252 m of quiet lanes in all; no T2 or harder grade. CAI path 973 (Sezione CAI di Esperia), in no published register: OSM hiking relation 12609411 (ref 973, operator Sezione CAI di Esperia, sac_scale -), chained 6496 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 655 m up and 67 m down one way, high point 908 m. Start access: car park within 200 m (OSM). Shade 33% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Coreno Ausonio – Monte Maio (Coreno Ausonio, Vallemaio, Monti Aurunci)",
+      distance: 13,
+      elevation: 722,
+      hours: '5.47',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 973 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Coreno Ausonio and Monte Maio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.0 km with 722 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Coreno Ausonio (about 320 m), where CAI path 973 begins.",
+        "sequence": "Follow the red and white signs for CAI path 973 towards Monte Maio. It reaches Monte Maio (about 908 m) after 6.5 km. Come back the same way.",
+        "switches": "CAI 973 signs from Coreno Ausonio; on to Monte Maio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 973 (relation 12609411), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12609411",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.5 km from The car park at Coreno Ausonio, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 973 and Monte Maio from Coreno Ausonio, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 973 (relation 12609411), between Coreno Ausonio and Monte Maio, there and back on the same path: 13.0 km with 722 m of climb in all, about 5 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12609411: CAI path 973 “Coreno Ausonio – Monte Maio”",
+          "Comune di Coreno Ausonio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Vallemaio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 252 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Coreno Ausonio (about 320 m) through woods and open meadows to Monte Maio (about 908 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Coreno Ausonio and Vallemaio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Coreno Ausonio: 6.5 km and about 655 m of climbing to Monte Maio, then the same way back, about 5 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 973: Coreno Ausonio – Monte Maio", url: "https://www.openstreetmap.org/relation/12609411" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.346133, lng: 13.777794, label: "The car park at Coreno Ausonio" },
+      desc: "CAI path 973 from Coreno Ausonio through woods and open meadows to Monte Maio at about 908 m: 13.0 km there and back with 722 m of climb, about 5 h 30."
+    },
+    'vallemaio-osmcai-975b-sella-costa-carosa-monte-maio': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Vallemaio – Sella Costa Carosa”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Vallemaio. Dog rules: Vallemaio: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 894 m of quiet lanes in all; no T2 or harder grade. CAI path 975B (Sezione CAI di Esperia), in no published register: OSM hiking relation 12612277 (ref 975B, operator Sezione CAI di Esperia, sac_scale -), chained 2257 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 389 m up and 0 m down one way, high point 694 m. Start access: car park within 200 m (OSM). Shade 78% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vallemaio – Sella Costa Carosa (Vallemaio, Monti Aurunci)",
+      distance: 4.5,
+      elevation: 389,
+      hours: '2.64',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 975B is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Vallemaio and Sella Costa Carosa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.5 km with 389 m of climb, about 2 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Vallemaio (about 309 m), where CAI path 975B begins.",
+        "sequence": "Follow the red and white signs for CAI path 975B towards Sella Costa Carosa. It reaches Sella Costa Carosa (about 694 m) after 2.3 km. Come back the same way.",
+        "switches": "CAI 975B signs from Vallemaio; on to Sella Costa Carosa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 975B (relation 12612277), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12612277",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from The car park at Vallemaio, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 975B and Sella Costa Carosa from Vallemaio, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 975B (relation 12612277), between Vallemaio and Sella Costa Carosa, there and back on the same path: 4.5 km with 389 m of climb in all, about 2 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12612277: CAI path 975B “Vallemaio – Sella Costa Carosa”",
+          "Comune di Vallemaio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 78,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 894 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Vallemaio (about 309 m) through the woods to Sella Costa Carosa (about 694 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Vallemaio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Vallemaio: 2.3 km and about 389 m of climbing to Sella Costa Carosa, then the same way back, about 2 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 975B: Vallemaio – Sella Costa Carosa", url: "https://www.openstreetmap.org/relation/12612277" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.365674, lng: 13.811553, label: "The car park at Vallemaio" },
+      desc: "CAI path 975B from Vallemaio through the woods to Sella Costa Carosa at about 694 m: 4.5 km there and back with 389 m of climb, about 2 h 40."
+    },
+    'coreno-ausonio-osmcai-974-localita-colle-vallicella': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Piedi di Serra – Colle Vallicella”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Coreno Ausonio. Dog rules: Coreno Ausonio: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 974 (Sezione CAI di Esperia), in no published register: OSM hiking relation 12615055 (ref 974, operator Sezione CAI di Esperia, sac_scale -), chained 978 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 170 m up and 0 m down one way, high point 243 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piedi di Serra – Colle Vallicella (Coreno Ausonio, Monti Aurunci)",
+      distance: 2,
+      elevation: 170,
+      hours: '1.15',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 974 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Piedi di Serra and Colle Vallicella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.0 km with 170 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Piedi di Serra (about 73 m), where CAI path 974 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 974 towards Colle Vallicella. It reaches Colle Vallicella (about 243 m) after 1.0 km. Come back the same way.",
+        "switches": "CAI 974 signs from Piedi di Serra; on to Colle Vallicella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 974 (relation 12615055), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12615055",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from Piedi di Serra, where CAI path 974 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 1.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 974 and Colle Vallicella from Piedi di Serra, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 974 (relation 12615055), between Piedi di Serra and Colle Vallicella, there and back on the same path: 2.0 km with 170 m of climb in all, about 1 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12615055: CAI path 974 “Piedi di Serra – Colle Vallicella”",
+          "Comune di Coreno Ausonio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Piedi di Serra (about 73 m) over open ground to Colle Vallicella (about 243 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Coreno Ausonio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Piedi di Serra: 1.0 km and about 170 m of climbing to Colle Vallicella, then the same way back, about 1 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 974: Piedi di Serra – Colle Vallicella", url: "https://www.openstreetmap.org/relation/12615055" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.332959, lng: 13.762037, label: "Piedi di Serra, where CAI path 974 begins" },
+      desc: "CAI path 974 from Piedi di Serra over open ground to Colle Vallicella at about 243 m: 2.0 km there and back with 170 m of climb, about 1 h 10."
+    },
+    'santi-cosma-e-damiano-osmcai-976-monte-maio': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Località Ventosa – Monte Maio”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Santi Cosma e Damiano, Coreno Ausonio, Vallemaio. Dog rules: Santi Cosma e Damiano: no commune rule found, national rule; Coreno Ausonio: no commune rule found, national rule; Vallemaio: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,666 m of quiet lanes in all; no T2 or harder grade. CAI path 976 (Sezione CAI di Esperia), in no published register: OSM hiking relation 12617294 (ref 976, operator Sezione CAI di Esperia, sac_scale -), chained 6595 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 687 m up and 41 m down one way, high point 910 m. Start access: public road within 200 m (OSM). Shade 11% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Località Ventosa – Monte Maio (Santi Cosma e Damiano, Coreno Ausonio, Vallemaio, Monti Aurunci)",
+      distance: 13.2,
+      elevation: 727,
+      hours: '5.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 976 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Esperia), between Località Ventosa and Monte Maio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.2 km with 727 m of climb, about 5 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Località Ventosa (about 264 m), where CAI path 976 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 976 towards Monte Maio. On the way the path passes Monte Feuci after about 5.4 km. It reaches Monte Maio (about 908 m) after 6.6 km. Come back the same way.",
+        "switches": "CAI 976 signs from Località Ventosa; past Monte Feuci; on to Monte Maio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 976 (relation 12617294), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12617294",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.6 km from Località Ventosa, where CAI path 976 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 13.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 976 and Monte Maio from Località Ventosa, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 976 (relation 12617294), between Località Ventosa and Monte Maio, there and back on the same path: 13.2 km with 727 m of climb in all, about 5 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12617294: CAI path 976 “Località Ventosa – Monte Maio”",
+          "Comune di Santi Cosma e Damiano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Coreno Ausonio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Vallemaio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Località Ventosa (about 264 m) over open ground, past Monte Feuci, to Monte Maio (about 908 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Santi Cosma e Damiano, Coreno Ausonio and Vallemaio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Località Ventosa: 6.6 km and about 687 m of climbing to Monte Maio, then the same way back, about 5 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 976: Località Ventosa – Monte Maio", url: "https://www.openstreetmap.org/relation/12617294" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.306643, lng: 13.80853, label: "Località Ventosa, where CAI path 976 begins" },
+      desc: "CAI path 976 from Località Ventosa over open ground, past Monte Feuci, to Monte Maio at about 908 m: 13.2 km there and back with 727 m of climb, about 5 h 30."
+    },
+    'esperia-osmcai-964-santuario-madonna-di-monte-vetro': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Monticelli – Santuario Madonna di Monte Vetro”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Esperia. Dog rules: Esperia: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 964 (CAI Esperia), in no published register: OSM hiking relation 14140204 (ref 964, operator CAI Esperia, sac_scale -), chained 2270 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 379 m up and 0 m down one way, high point 468 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monticelli – Santuario Madonna di Monte Vetro (Esperia, Monti Aurunci)",
+      distance: 4.5,
+      elevation: 379,
+      hours: '2.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 964 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Monticelli and Santuario Madonna di Monte Vetro; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.5 km with 379 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Monticelli (about 89 m), where CAI path 964 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 964 towards Santuario Madonna di Monte Vetro. It reaches Santuario Madonna di Monte Vetro (about 468 m) after 2.3 km. Come back the same way.",
+        "switches": "CAI 964 signs from Monticelli; on to Santuario Madonna di Monte Vetro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 964 (relation 14140204), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14140204",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Monticelli, where CAI path 964 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 964 and Santuario Madonna di Monte Vetro from Monticelli, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 964 (relation 14140204), between Monticelli and Santuario Madonna di Monte Vetro, there and back on the same path: 4.5 km with 379 m of climb in all, about 2 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 14140204: CAI path 964 “Monticelli – Santuario Madonna di Monte Vetro”",
+          "Comune di Esperia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Monticelli (about 89 m) over open ground to Santuario Madonna di Monte Vetro (about 468 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Esperia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Monticelli: 2.3 km and about 379 m of climbing to Santuario Madonna di Monte Vetro, then the same way back, about 2 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 964: Monticelli – Santuario Madonna di Monte Vetro", url: "https://www.openstreetmap.org/relation/14140204" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.407664, lng: 13.633747, label: "Monticelli, where CAI path 964 begins" },
+      desc: "CAI path 964 from Monticelli over open ground to Santuario Madonna di Monte Vetro at about 468 m: 4.5 km there and back with 379 m of climb, about 2 h 35."
+    },
+    'esperia-osmcai-965-monte-lago': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Valle Rio Polleca – Monte Lago”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Esperia. Dog rules: Esperia: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 965 (CAI Esperia), in no published register: OSM hiking relation 14140317 (ref 965, operator CAI Esperia, sac_scale -), chained 1606 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 208 m up and 33 m down one way, high point 689 m. Start access: public road within 200 m (OSM). Shade 14% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valle Rio Polleca – Monte Lago (Esperia, Monti Aurunci)",
+      distance: 3.2,
+      elevation: 241,
+      hours: '1.69',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 965 is a waymarked path kept by the Club Alpino Italiano (CAI Esperia), between Valle Rio Polleca and Monte Lago; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 241 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Valle Rio Polleca (about 510 m), where CAI path 965 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 965 towards Monte Lago. On the way the path passes Valle Lago after about 0.9 km. It reaches Monte Lago (about 689 m) after 1.6 km. Come back the same way.",
+        "switches": "CAI 965 signs from Valle Rio Polleca; past Valle Lago; on to Monte Lago; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 965 (relation 14140317), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14140317",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Valle Rio Polleca, where CAI path 965 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 965 and Monte Lago from Valle Rio Polleca, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 965 (relation 14140317), between Valle Rio Polleca and Monte Lago, there and back on the same path: 3.2 km with 241 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 14140317: CAI path 965 “Valle Rio Polleca – Monte Lago”",
+          "Comune di Esperia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6040043 Monti Ausoni e Aurunci; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 14,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Aurunci: from Valle Rio Polleca (about 510 m) over open ground, past Valle Lago, to Monte Lago (about 689 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 0.9, 0.9, 0.9 and 0.9 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Esperia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Valle Rio Polleca: 1.6 km and about 208 m of climbing to Monte Lago, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 965: Valle Rio Polleca – Monte Lago", url: "https://www.openstreetmap.org/relation/14140317" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.371348, lng: 13.657289, label: "Valle Rio Polleca, where CAI path 965 begins" },
+      desc: "CAI path 965 from Valle Rio Polleca over open ground, past Valle Lago, to Monte Lago at about 689 m: 3.2 km there and back with 241 m of climb, about 1 h 40."
+    },
+    'acquafondata-osmcai-141-monte-monna-casale': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Fontana Vecchia – Monte Monna Casale”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acquafondata. Dog rules: Acquafondata: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 141 (Sezione CAI di Cassino), in no published register: OSM hiking relation 18884916 (ref 141, operator Sezione CAI di Cassino, sac_scale -), chained 3974 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 591 m up and 0 m down one way, high point 1376 m. Start access: public road within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontana Vecchia – Monte Monna Casale (Acquafondata, Mainarde)",
+      distance: 7.9,
+      elevation: 591,
+      hours: '4.14',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 141 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Fontana Vecchia and Monte Monna Casale; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.9 km with 591 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fontana Vecchia (about 785 m), where CAI path 141 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 141 towards Monte Monna Casale. It reaches Monte Monna Casale (about 1,376 m) after 4.0 km. Come back the same way.",
+        "switches": "CAI 141 signs from Fontana Vecchia; on to Monte Monna Casale; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 141 (relation 18884916), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18884916",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Fontana Vecchia, where CAI path 141 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 141 and Monte Monna Casale from Fontana Vecchia, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 141 (relation 18884916), between Fontana Vecchia and Monte Monna Casale, there and back on the same path: 7.9 km with 591 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18884916: CAI path 141 “Fontana Vecchia – Monte Monna Casale”",
+          "Comune di Acquafondata: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Mainarde: from Fontana Vecchia (about 785 m) through woods and clearings to Monte Monna Casale (about 1,376 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Acquafondata the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fontana Vecchia: 4.0 km and about 591 m of climbing to Monte Monna Casale, then the same way back, about 4 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 141: Fontana Vecchia – Monte Monna Casale", url: "https://www.openstreetmap.org/relation/18884916" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.561702, lng: 13.990711, label: "Fontana Vecchia, where CAI path 141 begins" },
+      desc: "CAI path 141 from Fontana Vecchia through woods and clearings to Monte Monna Casale at about 1,376 m: 7.9 km there and back with 591 m of climb, about 4 h 10."
+    },
+    'acquafondata-osmcai-140-monte-monna-acquafondata': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Acquafondata – Monte Monna Acquafondata”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acquafondata. Dog rules: Acquafondata: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 140 (Sezione CAI di Cassino), in no published register: OSM hiking relation 18884945 (ref 140, operator Sezione CAI di Cassino, sac_scale -), chained 3217 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 368 m up and 0 m down one way, high point 1304 m. Start access: public road within 200 m (OSM). Shade 56% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Acquafondata – Monte Monna Acquafondata (Acquafondata, Mainarde)",
+      distance: 6.4,
+      elevation: 368,
+      hours: '2.77',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 140 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Acquafondata and Monte Monna Acquafondata; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.4 km with 368 m of climb, about 2 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Acquafondata (about 936 m), where CAI path 140 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 140 towards Monte Monna Acquafondata. It reaches Monte Monna Acquafondata (about 1,304 m) after 3.2 km. Come back the same way.",
+        "switches": "CAI 140 signs from Acquafondata; on to Monte Monna Acquafondata; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 140 (relation 18884945), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18884945",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Acquafondata, where CAI path 140 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 140 and Monte Monna Acquafondata from Acquafondata, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 140 (relation 18884945), between Acquafondata and Monte Monna Acquafondata, there and back on the same path: 6.4 km with 368 m of climb in all, about 2 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18884945: CAI path 140 “Acquafondata – Monte Monna Acquafondata”",
+          "Comune di Acquafondata: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Mainarde: from Acquafondata (about 936 m) through woods and clearings to Monte Monna Acquafondata (about 1,304 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Acquafondata the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Acquafondata: 3.2 km and about 368 m of climbing to Monte Monna Acquafondata, then the same way back, about 2 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 140: Acquafondata – Monte Monna Acquafondata", url: "https://www.openstreetmap.org/relation/18884945" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.545654, lng: 13.950667, label: "Acquafondata, where CAI path 140 begins" },
+      desc: "CAI path 140 from Acquafondata through woods and clearings to Monte Monna Acquafondata at about 1,304 m: 6.4 km there and back with 368 m of climb, about 2 h 45."
+    },
+    'colle-san-magno-osmcai-831-rifugio-pozzacone': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Tigione – Rifugio Pozzacone”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Colle San Magno, Terelle. Dog rules: Colle San Magno: no commune rule found, national rule; Terelle: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,522 m of quiet lanes in all; 6.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 831 (Sezione CAI di Cassino), in no published register: OSM hiking relation 21166868 (ref 831, operator Sezione CAI di Cassino, sac_scale -), chained 4134 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 644 m up and 12 m down one way, high point 1281 m. Start access: public road within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tigione – Rifugio Pozzacone (Colle San Magno, Terelle, Cassino – Valle del Liri)",
+      distance: 8.3,
+      elevation: 656,
+      hours: '4.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 831 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Tigione and Rifugio Pozzacone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 656 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Tigione (about 650 m), where CAI path 831 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 831 towards Rifugio Pozzacone. It reaches Rifugio Pozzacone (about 1,281 m) after 4.1 km. Come back the same way.",
+        "switches": "CAI 831 signs from Tigione; on to Rifugio Pozzacone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 831 (relation 21166868), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21166868",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from Tigione, where CAI path 831 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 831 and Rifugio Pozzacone from Tigione, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 831 (relation 21166868), between Tigione and Rifugio Pozzacone, there and back on the same path: 8.3 km with 656 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 21166868: CAI path 831 “Tigione – Rifugio Pozzacone”",
+          "Comune di Colle San Magno: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Terelle: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6050028 Massiccio del Monte Cairo (aree sommitali); Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 6.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Tigione (about 650 m) through the woods to Rifugio Pozzacone (about 1,281 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 2.4 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Colle San Magno and Terelle the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Tigione: 4.1 km and about 644 m of climbing to Rifugio Pozzacone, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 831: Tigione – Rifugio Pozzacone", url: "https://www.openstreetmap.org/relation/21166868" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.553616, lng: 13.708556, label: "Tigione, where CAI path 831 begins" },
+      desc: "CAI path 831 from Tigione through the woods to Rifugio Pozzacone at about 1,281 m: 8.3 km there and back with 656 m of climb, about 4 h 30."
+    },
+    'terelle-osmcai-825-monte-obachelle': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Terelle – Monte Obachelle”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Terelle, Colle San Magno. Dog rules: Terelle: no commune rule found, national rule; Colle San Magno: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 356 m of quiet lanes in all; 0.8 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 825 (Sezione CAI di Cassino), in no published register: OSM hiking relation 21167177 (ref 825, operator Sezione CAI di Cassino, sac_scale -), chained 6763 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 554 m up and 41 m down one way, high point 1450 m. Start access: car park within 200 m (OSM). Shade 16% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Terelle – Monte Obachelle (Terelle, Colle San Magno, Cassino – Valle del Liri)",
+      distance: 13.5,
+      elevation: 595,
+      hours: '4.97',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 825 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Terelle and Monte Obachelle; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.5 km with 595 m of climb, about 5 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Terelle (about 932 m), where CAI path 825 begins.",
+        "sequence": "Follow the red and white signs for CAI path 825 towards Monte Obachelle. On the way the path passes Rifugio Otraturo after about 3.3 km. It reaches Monte Obachelle (about 1,450 m) after 6.8 km. Come back the same way.",
+        "switches": "CAI 825 signs from Terelle; past Rifugio Otraturo; on to Monte Obachelle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 825 (relation 21167177), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21167177",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from The car park at Terelle, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 13.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 825 and Monte Obachelle from Terelle, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 825 (relation 21167177), between Terelle and Monte Obachelle, there and back on the same path: 13.5 km with 595 m of climb in all, about 5 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 21167177: CAI path 825 “Terelle – Monte Obachelle”",
+          "Comune di Terelle: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Colle San Magno: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6050028 Massiccio del Monte Cairo (aree sommitali); Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 16,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 356 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Terelle (about 932 m) over open ground, past Rifugio Otraturo, to Monte Obachelle (about 1,450 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 4.4, 4.4, 4.4 and 4.4 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Terelle and Colle San Magno the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Terelle: 6.8 km and about 554 m of climbing to Monte Obachelle, then the same way back, about 5 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 825: Terelle – Monte Obachelle", url: "https://www.openstreetmap.org/relation/21167177" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.554191, lng: 13.776055, label: "The car park at Terelle" },
+      desc: "CAI path 825 from Terelle over open ground, past Rifugio Otraturo, to Monte Obachelle at about 1,450 m: 13.5 km there and back with 595 m of climb, about 5 h."
+    },
+    'vallepietra-osmcai-685-piazzale-della-ss-trinita': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Santuario della Santissima Trinità”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Vallepietra. Dog rules: Vallepietra: no commune rule found, national rule; Simbruini: Regolamento Art. 80, lead in the whole park; N2000 Lazio/Molise: no walker dog rule. Protected areas on the line (OSM): Parco naturale regionale Monti Simbruini. Roads: 0 m of tertiary or bigger road in all, 32 m of quiet lanes in all; 2.4 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 685 (Club Alpino Italiano), in no published register: OSM hiking relation 12032481 (ref 685, operator Club Alpino Italiano, sac_scale -), chained 6293 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 315 m up and 324 m down one way, high point 1643 m. Start access: car park within 200 m (OSM). Shade 41% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santuario della Santissima Trinità (Vallepietra, Monti Simbruini)",
+      distance: 6.3,
+      elevation: 315,
+      hours: '2.48',
+      routeShape: 'loop',
+      routeShapeNote: "Path 685 is a waymarked loop from Santuario della Santissima Trinità kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.3 km with 315 m of climb, about 2 h 30.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Santuario della Santissima Trinità (about 1,442 m), where CAI path 685 begins.",
+        "sequence": "Follow the red and white signs for CAI path 685 towards Santuario della Santissima Trinità. The path comes back round to Santuario della Santissima Trinità after 6.3 km.",
+        "switches": "CAI 685 signs from Santuario della Santissima Trinità; round to Santuario della Santissima Trinità.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 685 (relation 12032481), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12032481",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from Santuario della Santissima Trinità at Santuario della Santissima Trinità, as CAI waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 7 OSM ways along the published line, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 685 from Santuario della Santissima Trinità, round the loop and back to Santuario della Santissima Trinità, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 685 (relation 12032481): 6.3 km with 315 m of climb, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12032481: CAI path 685 “Santuario della Santissima Trinità”",
+          "Comune di Vallepietra: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco naturale regionale dei Monti Simbruini, Regolamento del Parco (Deliberazione del Commissario Straordinario n. 58 of 14 August 2015, rev. 3), Art. 80: “è fatto divieto di introdurre cani non tenuti al guinzaglio, su tutto il territorio del parco”",
+          "Natura 2000: the line crosses IT6050008 Monti Simbruini ed Ernici; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Monti Simbruini park asks for dogs on a lead everywhere in the park","About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI loop in the Monti Simbruini: from Santuario della Santissima Trinità (about 1,442 m) through woods and open meadows, up to about 1,643 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the Monti Simbruini park rules require one everywhere in the park.",
+      tips: "Start at Santuario della Santissima Trinità: the loop is 6.3 km with about 315 m of climbing, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 685: Santuario della Santissima Trinità", url: "https://www.openstreetmap.org/relation/12032481" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco dei Monti Simbruini, Regolamento del Parco (PDF), Art. 80", url: "https://www.parchilazio.it/documenti/schede/reg_generaleente_det_168_2007.pdf" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.956889, lng: 13.241815, label: "Santuario della Santissima Trinità at Santuario della Santissima Trinità" },
+      desc: "CAI path 685, a loop from Santuario della Santissima Trinità through woods and open meadows: 6.3 km with 315 m of climb, about 2 h 30."
+    },
+    'tagliacozzo-osmcai-540c-madonnina-delle-nevi': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Poggiofilippo Fontanile – Madonnina delle Nevi”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Tagliacozzo. Dog rules: Tagliacozzo: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 276 m of quiet lanes in all; no T2 or harder grade. CAI path 540C (Gruppo CAI Tagliacozzo), in no published register: OSM hiking relation 15056668 (ref 540C, operator Gruppo CAI Tagliacozzo, sac_scale -), chained 3197 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 175 m up and 122 m down one way, high point 1181 m. Start access: public road within 200 m (OSM). Shade 4% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Poggiofilippo Fontanile – Madonnina delle Nevi (Tagliacozzo, Marsica)",
+      distance: 6.4,
+      elevation: 297,
+      hours: '2.39',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 540C is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Poggiofilippo Fontanile and Madonnina delle Nevi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.4 km with 297 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Poggiofilippo Fontanile (about 1,029 m), where CAI path 540C begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 540C towards Madonnina delle Nevi. On the way the path passes Monte Tagliata after about 1.4 km and Monte Castiglione after about 2.1 km. It reaches Madonnina delle Nevi (about 1,078 m) after 3.2 km. Come back the same way.",
+        "switches": "CAI 540C signs from Poggiofilippo Fontanile; past Monte Tagliata; past Monte Castiglione; on to Madonnina delle Nevi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 540C (relation 15056668), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15056668",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Poggiofilippo Fontanile, where CAI path 540C begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 540C and Madonnina delle Nevi from Poggiofilippo Fontanile, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 540C (relation 15056668), between Poggiofilippo Fontanile and Madonnina delle Nevi, there and back on the same path: 6.4 km with 297 m of climb in all, about 2 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 15056668: CAI path 540C “Poggiofilippo Fontanile – Madonnina delle Nevi”",
+          "Comune di Tagliacozzo: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 276 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Poggiofilippo Fontanile (about 1,029 m) over open ground, past Monte Tagliata and Monte Castiglione, to Madonnina delle Nevi (about 1,078 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Tagliacozzo the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Poggiofilippo Fontanile: 3.2 km and about 175 m of climbing to Madonnina delle Nevi, then the same way back, about 2 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 540C: Poggiofilippo Fontanile – Madonnina delle Nevi", url: "https://www.openstreetmap.org/relation/15056668" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.086053, lng: 13.304942, label: "Poggiofilippo Fontanile, where CAI path 540C begins" },
+      desc: "CAI path 540C from Poggiofilippo Fontanile over open ground, past Monte Tagliata and Monte Castiglione, to Madonnina delle Nevi at about 1,078 m: 6.4 km there and back with 297 m of climb, about 2 h 25."
+    },
+    'cappadocia-osmcai-579-monte-camiciola': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Croce Trinità – Monte Camiciola”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 374 m of quiet lanes in all; no T2 or harder grade. CAI path 579 (Gruppo CAI Tagliacozzo), in no published register: OSM hiking relation 16072124 (ref 579, operator Gruppo CAI Tagliacozzo, sac_scale -), chained 3462 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 276 m up and 264 m down one way, high point 1688 m. Start access: public road within 200 m (OSM). Shade 72% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Croce Trinità – Monte Camiciola (Cappadocia, Marsica)",
+      distance: 6.9,
+      elevation: 540,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 579 is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Croce Trinità and Monte Camiciola; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 540 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Croce Trinità (about 1,407 m), where CAI path 579 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 579 towards Monte Camiciola. On the way the path passes Osservatorio after about 1.6 km. It reaches Monte Camiciola (about 1,424 m) after 3.5 km. Come back the same way.",
+        "switches": "CAI 579 signs from Croce Trinità; past Osservatorio; on to Monte Camiciola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 579 (relation 16072124), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/16072124",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Croce Trinità, where CAI path 579 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 579 and Monte Camiciola from Croce Trinità, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 579 (relation 16072124), between Croce Trinità and Monte Camiciola, there and back on the same path: 6.9 km with 540 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 16072124: CAI path 579 “Croce Trinità – Monte Camiciola”",
+          "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT7110207 Monti Simbruini; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 72,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 374 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Croce Trinità (about 1,407 m) through woods and clearings, past Osservatorio, to Monte Camiciola (about 1,424 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Croce Trinità: 3.5 km and about 276 m of climbing to Monte Camiciola, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 579: Croce Trinità – Monte Camiciola", url: "https://www.openstreetmap.org/relation/16072124" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.982133, lng: 13.276614, label: "Croce Trinità, where CAI path 579 begins" },
+      desc: "CAI path 579 from Croce Trinità through woods and clearings, past Osservatorio, to Monte Camiciola at about 1,424 m: 6.9 km there and back with 540 m of climb, about 3 h 45."
+    },
+    'cappadocia-osmcai-582-cappadocia-largo-vittorio-veneto': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Cappadocia”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 94 m of tertiary or bigger road in all, 2,144 m of quiet lanes in all; no T2 or harder grade. CAI path 582 (Gruppo CAI Tagliacozzo), in no published register: OSM hiking relation 17732825 (ref 582, operator Gruppo CAI Tagliacozzo, sac_scale -), chained 4550 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 261 m up and 267 m down one way, high point 1142 m. Start access: car park within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cappadocia (Cappadocia, Marsica)",
+      distance: 4.5,
+      elevation: 261,
+      hours: '1.97',
+      routeShape: 'loop',
+      routeShapeNote: "Path 582 is a waymarked loop from Cappadocia kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo); no length, climb or time is published for it. ORMA measured them on its OSM line: 4.5 km with 261 m of climb, about 2 h.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cappadocia (about 1,101 m), where CAI path 582 begins.",
+        "sequence": "Follow the red and white signs for CAI path 582 towards Cappadocia. On the way the path passes Santa Margherita after about 0.3 km, Grotta di Mallalate after about 2.1 km and Vecchia Sorgente di San Tommaso after about 2.6 km. The path comes back round to Cappadocia after 4.5 km.",
+        "switches": "CAI 582 signs from Cappadocia; past Santa Margherita; past Grotta di Mallalate; past Vecchia Sorgente di San Tommaso; round to Cappadocia.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 582 (relation 17732825), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17732825",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from The car park at Cappadocia, as CAI waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 13 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 582 from Cappadocia, round the loop past Santa Margherita and back to Cappadocia, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 582 (relation 17732825): 4.5 km with 261 m of climb, about 2 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 17732825: CAI path 582 “Cappadocia”",
+          "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The walk crosses or briefly follows a main road (about 94 m in all): keep your dog on a short lead there","About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI loop in the Marsica: from Cappadocia (about 1,101 m) over open ground, past Santa Margherita and Grotta di Mallalate,, up to about 1,142 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows fountains at about 0.7, 3.9 and 4.4 km and a spring at about 2.6 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cappadocia: the loop is 4.5 km with about 261 m of climbing, about 2 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 582: Cappadocia", url: "https://www.openstreetmap.org/relation/17732825" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.006947, lng: 13.279471, label: "The car park at Cappadocia" },
+      desc: "CAI path 582, a loop from Cappadocia over open ground: 4.5 km with 261 m of climb, about 2 h."
+    },
+    'cappadocia-osmcai-512-valico-la-serra': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Le Fossette – Valico la Serra”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 512 (Gruppo C.A.I. Tagliacozzo), in no published register: OSM hiking relation 19118843 (ref 512, operator Gruppo C.A.I. Tagliacozzo, sac_scale -), chained 4931 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 264 m up and 324 m down one way, high point 1593 m. Start access: public road within 200 m (OSM). Shade 42% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Fossette – Valico la Serra (Cappadocia, Marsica)",
+      distance: 9.9,
+      elevation: 588,
+      hours: '4.37',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 512 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Le Fossette and Valico la Serra; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 588 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Fossette (about 1,428 m), where CAI path 512 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 512 towards Valico la Serra. On the way the path passes Colle Secco after about 1.0 km and Monte Padiglione after about 3.4 km. It reaches Valico la Serra (about 1,369 m) after 4.9 km. Come back the same way.",
+        "switches": "CAI 512 signs from Le Fossette; past Colle Secco; past Monte Padiglione; on to Valico la Serra; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 512 (relation 19118843), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19118843",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.9 km from Le Fossette, where CAI path 512 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 512 and Valico la Serra from Le Fossette, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 512 (relation 19118843), between Le Fossette and Valico la Serra, there and back on the same path: 9.9 km with 588 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19118843: CAI path 512 “Le Fossette – Valico la Serra”",
+          "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT7110207 Monti Simbruini; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 42,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Le Fossette (about 1,428 m) through woods and open meadows, past Colle Secco and Monte Padiglione, to Valico la Serra (about 1,369 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Le Fossette: 4.9 km and about 264 m of climbing to Valico la Serra, then the same way back, about 4 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 512: Le Fossette – Valico la Serra", url: "https://www.openstreetmap.org/relation/19118843" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.997553, lng: 13.270764, label: "Le Fossette, where CAI path 512 begins" },
+      desc: "CAI path 512 from Le Fossette through woods and open meadows, past Colle Secco and Monte Padiglione, to Valico la Serra at about 1,369 m: 9.9 km there and back with 588 m of climb, about 4 h 20."
+    },
+    'sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Tremonti – Parrocchia di Sant'Antonio da Padova”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sante Marie, Tagliacozzo. Dog rules: Sante Marie: no commune rule found, national rule; Tagliacozzo: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,262 m of quiet lanes in all; no T2 or harder grade. CAI path 518 (Gruppo C.A.I. Tagliacozzo), in no published register: OSM hiking relation 19134070 (ref 518, operator Gruppo C.A.I. Tagliacozzo, sac_scale -), chained 5249 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 211 m up and 115 m down one way, high point 1207 m. Start access: public road within 200 m (OSM). Shade 65% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Tremonti – Parrocchia di Sant'Antonio da Padova (Sante Marie, Tagliacozzo, Marsica)",
+      distance: 10.5,
+      elevation: 326,
+      hours: '3.49',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 518 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Tremonti and Parrocchia di Sant'Antonio da Padova; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.5 km with 326 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Tremonti (about 987 m), where CAI path 518 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 518 towards Parrocchia di Sant'Antonio da Padova. On the way the path passes Chiesetta di San Quirico after about 0.6 km. It reaches Parrocchia di Sant'Antonio da Padova (about 1,084 m) after 5.2 km. Come back the same way.",
+        "switches": "CAI 518 signs from Tremonti; past Chiesetta di San Quirico; on to Parrocchia di Sant'Antonio da Padova; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 518 (relation 19134070), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19134070",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Tremonti, where CAI path 518 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 518 and Parrocchia di Sant'Antonio da Padova from Tremonti, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 518 (relation 19134070), between Tremonti and Parrocchia di Sant'Antonio da Padova, there and back on the same path: 10.5 km with 326 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19134070: CAI path 518 “Tremonti – Parrocchia di Sant'Antonio da Padova”",
+          "Comune di Sante Marie: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Tagliacozzo: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Tremonti (about 987 m) through woods and clearings, past Chiesetta di San Quirico, to Parrocchia di Sant'Antonio da Padova (about 1,084 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Sante Marie and Tagliacozzo the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Tremonti: 5.2 km and about 211 m of climbing to Parrocchia di Sant'Antonio da Padova, then the same way back, about 3 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 518: Tremonti – Parrocchia di Sant'Antonio da Padova", url: "https://www.openstreetmap.org/relation/19134070" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.107738, lng: 13.194934, label: "Tremonti, where CAI path 518 begins" },
+      desc: "CAI path 518 from Tremonti through woods and clearings, past Chiesetta di San Quirico, to Parrocchia di Sant'Antonio da Padova at about 1,084 m: 10.5 km there and back with 326 m of climb, about 3 h 30."
+    },
+    'cappadocia-osmcai-577a-rifugio-pratalata': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Cappadocia – Rifugio Pratalata”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 577A (Gruppo C.A.I. Tagliacozzo), in no published register: OSM hiking relation 19383662 (ref 577A, operator Gruppo C.A.I. Tagliacozzo, sac_scale -), chained 2451 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 93 m up and 175 m down one way, high point 1506 m. Start access: public road within 200 m (OSM). Shade 95% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cappadocia – Rifugio Pratalata (Cappadocia, Marsica)",
+      distance: 4.9,
+      elevation: 268,
+      hours: '2.04',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 577A is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Cappadocia and Rifugio Pratalata; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.9 km with 268 m of climb, about 2 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cappadocia (about 1,427 m), where CAI path 577A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 577A towards Rifugio Pratalata. It reaches Rifugio Pratalata (about 1,345 m) after 2.5 km. Come back the same way.",
+        "switches": "CAI 577A signs from Cappadocia; on to Rifugio Pratalata; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 577A (relation 19383662), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19383662",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Cappadocia, where CAI path 577A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 577A and Rifugio Pratalata from Cappadocia, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 577A (relation 19383662), between Cappadocia and Rifugio Pratalata, there and back on the same path: 4.9 km with 268 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19383662: CAI path 577A “Cappadocia – Rifugio Pratalata”",
+          "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT7110207 Monti Simbruini; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 95,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Cappadocia (about 1,427 m) through the woods to Rifugio Pratalata (about 1,345 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Cappadocia: 2.5 km and about 93 m of climbing to Rifugio Pratalata, then the same way back, about 2 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 577A: Cappadocia – Rifugio Pratalata", url: "https://www.openstreetmap.org/relation/19383662" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.982444, lng: 13.272823, label: "Cappadocia, where CAI path 577A begins" },
+      desc: "CAI path 577A from Cappadocia through the woods to Rifugio Pratalata at about 1,345 m: 4.9 km there and back with 268 m of climb, about 2 h."
+    },
+    'cappadocia-osmcai-574a-camporotondo': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Pian delle Scagne – Camporotondo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 562 m of quiet lanes in all; no T2 or harder grade. CAI path 574A (Gruppo CAI Tagliacozzo), in no published register: OSM hiking relation 19672926 (ref 574A, operator Gruppo CAI Tagliacozzo, sac_scale -), chained 1016 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 45 m up and 0 m down one way, high point 1478 m. Start access: public road within 200 m (OSM). Shade 80% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pian delle Scagne – Camporotondo (Cappadocia, Marsica)",
+      distance: 2,
+      elevation: 45,
+      hours: '0.63',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 574A is a waymarked path kept by the Club Alpino Italiano (Gruppo CAI Tagliacozzo), between Pian delle Scagne and Camporotondo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.0 km with 45 m of climb, about 0 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pian delle Scagne (about 1,427 m), where CAI path 574A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 574A towards Camporotondo. It reaches Camporotondo (about 1,478 m) after 1.0 km. Come back the same way.",
+        "switches": "CAI 574A signs from Pian delle Scagne; on to Camporotondo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 574A (relation 19672926), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19672926",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from Pian delle Scagne, where CAI path 574A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 574A and Camporotondo from Pian delle Scagne, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 574A (relation 19672926), between Pian delle Scagne and Camporotondo, there and back on the same path: 2.0 km with 45 m of climb in all, about 0 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 19672926: CAI path 574A “Pian delle Scagne – Camporotondo”",
+          "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT7110207 Monti Simbruini; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 562 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Marsica: from Pian delle Scagne (about 1,427 m) through the woods to Camporotondo (about 1,478 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Pian delle Scagne: 1.0 km and about 45 m of climbing to Camporotondo, then the same way back, about 0 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 574A: Pian delle Scagne – Camporotondo", url: "https://www.openstreetmap.org/relation/19672926" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.982239, lng: 13.272715, label: "Pian delle Scagne, where CAI path 574A begins" },
+      desc: "CAI path 574A from Pian delle Scagne through the woods to Camporotondo at about 1,478 m: 2.0 km there and back with 45 m of climb, about 0 h 40."
+    },
+    'pescasseroli-osmcai-c2-colle-carpio': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Vallone Pesco di Lordo – Colle Carpio”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Pescasseroli. Dog rules: Pescasseroli: no commune rule found, national rule; PNALM: listed path, lead always; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco nazionale dell'Abruzzo, Lazio e Molise. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path C2 (Club Alpino Italiano), in no published register: OSM hiking relation 9634567 (ref C2, operator Club Alpino Italiano, sac_scale -), chained 3648 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 183 m up and 54 m down one way, high point 1337 m. Start access: public road within 200 m (OSM). Shade 59% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vallone Pesco di Lordo – Colle Carpio (Pescasseroli, Alto Sangro)",
+      distance: 7.3,
+      elevation: 237,
+      hours: '2.46',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path C2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Vallone Pesco di Lordo and Colle Carpio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.3 km with 237 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vallone Pesco di Lordo (about 1,154 m), where CAI path C2 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path C2 towards Colle Carpio. It reaches Colle Carpio (about 1,283 m) after 3.6 km. Come back the same way.",
+        "switches": "CAI C2 signs from Vallone Pesco di Lordo; on to Colle Carpio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route C2 (relation 9634567), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9634567",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Vallone Pesco di Lordo, where CAI path C2 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path C2 and Colle Carpio from Vallone Pesco di Lordo, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path C2 (relation 9634567), between Vallone Pesco di Lordo and Colle Carpio, there and back on the same path: 7.3 km with 237 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9634567: CAI path C2 “Vallone Pesco di Lordo – Colle Carpio”",
+          "Comune di Pescasseroli: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise: dogs only on the paths the park lists as open to them, always on a lead (leaflet “Come comportarsi”, PNALMdocumento-618-5; director’s integration of the disciplina attuativa, 25 July 2024, art. 1). ORMA builds only listed paths.",
+          "Natura 2000: the line crosses IT7120132 Parco Nazionale d; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Alto Sangro: from Vallone Pesco di Lordo (about 1,154 m) through woods and clearings to Colle Carpio (about 1,283 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the national park allows dogs on this path only on a lead. Do not stray onto paths the park closes to dogs. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Vallone Pesco di Lordo: 3.6 km and about 183 m of climbing to Colle Carpio, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path C2: Vallone Pesco di Lordo – Colle Carpio", url: "https://www.openstreetmap.org/relation/9634567" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "PNALM, Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica (25 July 2024)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.796506, lng: 13.78424, label: "Vallone Pesco di Lordo, where CAI path C2 begins" },
+      desc: "CAI path C2 from Vallone Pesco di Lordo through woods and clearings to Colle Carpio at about 1,283 m: 7.3 km there and back with 237 m of climb, about 2 h 30."
+    },
+    'scanno-osmcai-y6-valico-del-campitello': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Serra di Zio Mas – Valico del Campitello”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Scanno. Dog rules: Scanno: no commune rule found, national rule; PNALM: listed path, lead always; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco nazionale dell'Abruzzo, Lazio e Molise. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path Y6 (Club Alpino Italiano), in no published register: OSM hiking relation 9796381 (ref Y6, operator Club Alpino Italiano, sac_scale -), chained 3394 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 282 m up and 11 m down one way, high point 1832 m. Start access: public road within 200 m (OSM). Shade 23% from OSM forest polygons. Largest overlap with a live walk 4%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Serra di Zio Mas – Valico del Campitello (Scanno, Scanno – Valle del Sagittario)",
+      distance: 6.8,
+      elevation: 293,
+      hours: '2.48',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path Y6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Serra di Zio Mas and Valico del Campitello; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.8 km with 293 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Serra di Zio Mas (about 1,554 m), where CAI path Y6 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path Y6 towards Valico del Campitello. It reaches Valico del Campitello (about 1,832 m) after 3.4 km. Come back the same way.",
+        "switches": "CAI Y6 signs from Serra di Zio Mas; on to Valico del Campitello; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route Y6 (relation 9796381), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9796381",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Serra di Zio Mas, where CAI path Y6 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path Y6 and Valico del Campitello from Serra di Zio Mas, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path Y6 (relation 9796381), between Serra di Zio Mas and Valico del Campitello, there and back on the same path: 6.8 km with 293 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9796381: CAI path Y6 “Serra di Zio Mas – Valico del Campitello”",
+          "Comune di Scanno: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise: dogs only on the paths the park lists as open to them, always on a lead (leaflet “Come comportarsi”, PNALMdocumento-618-5; director’s integration of the disciplina attuativa, 25 July 2024, art. 1). ORMA builds only listed paths.",
+          "Natura 2000: the line crosses IT7120132 Parco Nazionale d; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path around Scanno, in the Sagittario valley: from Serra di Zio Mas (about 1,554 m) over open pastures and slopes to Valico del Campitello (about 1,832 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the national park allows dogs on this path only on a lead. Do not stray onto paths the park closes to dogs. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Serra di Zio Mas: 3.4 km and about 282 m of climbing to Valico del Campitello, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path Y6: Serra di Zio Mas – Valico del Campitello", url: "https://www.openstreetmap.org/relation/9796381" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "PNALM, Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica (25 July 2024)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.84005, lng: 13.893077, label: "Serra di Zio Mas, where CAI path Y6 begins" },
+      desc: "CAI path Y6 from Serra di Zio Mas over open pastures and slopes to Valico del Campitello at about 1,832 m: 6.8 km there and back with 293 m of climb, about 2 h 30."
+    },
+    'villetta-barrea-osmcai-h3-pian-del-molino': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Villetta Barrea – Pian del Molino”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Villetta Barrea, Civitella Alfedena. Dog rules: Villetta Barrea: no commune rule found, national rule; Civitella Alfedena: no commune rule found, national rule; PNALM: listed path, lead always; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco nazionale dell'Abruzzo, Lazio e Molise. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path H3 (Club Alpino Italiano), in no published register: OSM hiking relation 9797028 (ref H3, operator Club Alpino Italiano, sac_scale -), chained 2220 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 111 m up and 45 m down one way, high point 1102 m. Start access: car park within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villetta Barrea – Pian del Molino (Villetta Barrea, Civitella Alfedena, Alto Sangro)",
+      distance: 4.4,
+      elevation: 156,
+      hours: '1.53',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path H3 is a waymarked path kept by the Club Alpino Italiano (CAI), between Villetta Barrea and Pian del Molino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 156 m of climb, about 1 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Villetta Barrea (about 986 m), where CAI path H3 begins.",
+        "sequence": "Follow the red and white signs for CAI path H3 towards Pian del Molino. It reaches Pian del Molino (about 1,043 m) after 2.2 km. Come back the same way.",
+        "switches": "CAI H3 signs from Villetta Barrea; on to Pian del Molino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route H3 (relation 9797028), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9797028",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from The car park at Villetta Barrea, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path H3 and Pian del Molino from Villetta Barrea, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path H3 (relation 9797028), between Villetta Barrea and Pian del Molino, there and back on the same path: 4.4 km with 156 m of climb in all, about 1 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9797028: CAI path H3 “Villetta Barrea – Pian del Molino”",
+          "Comune di Villetta Barrea: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Civitella Alfedena: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise: dogs only on the paths the park lists as open to them, always on a lead (leaflet “Come comportarsi”, PNALMdocumento-618-5; director’s integration of the disciplina attuativa, 25 July 2024, art. 1). ORMA builds only listed paths.",
+          "Natura 2000: the line crosses IT7120132 Parco Nazionale d; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 3.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Alto Sangro: from Villetta Barrea (about 986 m) through woods and open meadows to Pian del Molino (about 1,043 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the national park allows dogs on this path only on a lead. Do not stray onto paths the park closes to dogs. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Villetta Barrea: 2.2 km and about 111 m of climbing to Pian del Molino, then the same way back, about 1 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path H3: Villetta Barrea – Pian del Molino", url: "https://www.openstreetmap.org/relation/9797028" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "PNALM, Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica (25 July 2024)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.774724, lng: 13.934371, label: "The car park at Villetta Barrea" },
+      desc: "CAI path H3 from Villetta Barrea through woods and open meadows to Pian del Molino at about 1,043 m: 4.4 km there and back with 156 m of climb, about 1 h 30."
+    },
+    'civitella-alfedena-osmcai-i6-colle-pizzuto': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Civitella Alfedena – Colle Pizzuto”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Civitella Alfedena. Dog rules: Civitella Alfedena: no commune rule found, national rule; PNALM: listed path, lead always; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco nazionale dell'Abruzzo, Lazio e Molise. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path I6 (Club Alpino Italiano), in no published register: OSM hiking relation 10639543 (ref I6, operator Club Alpino Italiano, sac_scale -), chained 920 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 26 m up and 21 m down one way, high point 1100 m. Start access: bus stop within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Civitella Alfedena – Colle Pizzuto (Civitella Alfedena, Alto Sangro)",
+      distance: 1.8,
+      elevation: 47,
+      hours: '0.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path I6 is a waymarked path kept by the Club Alpino Italiano (CAI), between Civitella Alfedena and Colle Pizzuto; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.8 km with 47 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Civitella Alfedena (about 1,084 m), where CAI path I6 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path I6 towards Colle Pizzuto. It reaches Colle Pizzuto (about 1,098 m) after 0.9 km. Come back the same way.",
+        "switches": "CAI I6 signs from Civitella Alfedena; on to Colle Pizzuto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route I6 (relation 10639543), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10639543",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.9 km from Civitella Alfedena, where CAI path I6 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 1.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path I6 and Colle Pizzuto from Civitella Alfedena, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path I6 (relation 10639543), between Civitella Alfedena and Colle Pizzuto, there and back on the same path: 1.8 km with 47 m of climb in all, about 0 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10639543: CAI path I6 “Civitella Alfedena – Colle Pizzuto”",
+          "Comune di Civitella Alfedena: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Nazionale d’Abruzzo, Lazio e Molise: dogs only on the paths the park lists as open to them, always on a lead (leaflet “Come comportarsi”, PNALMdocumento-618-5; director’s integration of the disciplina attuativa, 25 July 2024, art. 1). ORMA builds only listed paths.",
+          "Natura 2000: the line crosses IT7120132 Parco Nazionale d; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Alto Sangro: from Civitella Alfedena (about 1,084 m) over open ground to Colle Pizzuto (about 1,098 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the national park allows dogs on this path only on a lead. Do not stray onto paths the park closes to dogs. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Civitella Alfedena: 0.9 km and about 26 m of climbing to Colle Pizzuto, then the same way back, about 0 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path I6: Civitella Alfedena – Colle Pizzuto", url: "https://www.openstreetmap.org/relation/10639543" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "PNALM, Integrazione disciplina attuativa in materia di accessibilità e fruizione turistica (25 July 2024)", url: "https://static.parcoabruzzo.it/pdf/INTEGRAZIONE-DISCIPLINA-ATTUATIVA_MATERIA-ACCESSIBILITA-FRUIZIONE-TURISTICA_agg25-07-24.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.76404, lng: 13.946306, label: "Civitella Alfedena, where CAI path I6 begins" },
+      desc: "CAI path I6 from Civitella Alfedena over open ground to Colle Pizzuto at about 1,098 m: 1.8 km there and back with 47 m of climb, about 0 h 35."
+    },
+    'leonessa-osmcai-425-prato-dei-sassi': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Fontenova – Prato dei Sassi”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Leonessa. Dog rules: Leonessa: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 425 (CAI Leonessa), in no published register: OSM hiking relation 10646158 (ref 425, operator CAI Leonessa, sac_scale -), chained 2927 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 578 m up and 0 m down one way, high point 2007 m. Start access: public road within 200 m (OSM). Shade 65% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontenova – Prato dei Sassi (Leonessa, Monti Reatini)",
+      distance: 5.9,
+      elevation: 578,
+      hours: '3.82',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 425 is a waymarked path kept by the Club Alpino Italiano (CAI Leonessa), between Fontenova and Prato dei Sassi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.9 km with 578 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fontenova (about 1,420 m), where CAI path 425 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 425 towards Prato dei Sassi. On the way the path passes Sassetelli after about 2.6 km. It reaches Prato dei Sassi (about 2,007 m) after 2.9 km. Come back the same way.",
+        "switches": "CAI 425 signs from Fontenova; past Sassetelli; on to Prato dei Sassi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 425 (relation 10646158), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10646158",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Fontenova, where CAI path 425 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 425 and Prato dei Sassi from Fontenova, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 425 (relation 10646158), between Fontenova and Prato dei Sassi, there and back on the same path: 5.9 km with 578 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 10646158: CAI path 425 “Fontenova – Prato dei Sassi”",
+          "Comune di Leonessa: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6020005 Monti Reatini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Reatini: from Fontenova (about 1,420 m) through woods and clearings, past Sassetelli, to Prato dei Sassi (about 2,007 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Leonessa the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fontenova: 2.9 km and about 578 m of climbing to Prato dei Sassi, then the same way back, about 3 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 425: Fontenova – Prato dei Sassi", url: "https://www.openstreetmap.org/relation/10646158" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.496039, lng: 12.997545, label: "Fontenova, where CAI path 425 begins" },
+      desc: "CAI path 425 from Fontenova through woods and clearings, past Sassetelli, to Prato dei Sassi at about 2,007 m: 5.9 km there and back with 578 m of climb, about 3 h 50."
+    },
+    'poggio-bustone-osmcai-441-monte-ceresa': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Poggio Bustone – Monte Ceresa”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Poggio Bustone. Dog rules: Poggio Bustone: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,324 m of quiet lanes in all; no T2 or harder grade. CAI path 441 (Sezione CAI di Rieti sottosezione Poggio Bustone), in no published register: OSM hiking relation 11211872 (ref 441, operator Sezione CAI di Rieti sottosezione Poggio Bustone, sac_scale -), chained 5677 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 647 m up and 95 m down one way, high point 1514 m. Start access: public road within 200 m (OSM). Shade 51% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Poggio Bustone – Monte Ceresa (Poggio Bustone, Monti Reatini)",
+      distance: 11.4,
+      elevation: 741,
+      hours: '5.37',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 441 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Rieti sottosezione Poggio Bustone), between Poggio Bustone and Monte Ceresa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.4 km with 741 m of climb, about 5 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Poggio Bustone (about 959 m), where CAI path 441 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 441 towards Monte Ceresa. On the way the path passes Colle la Forca after about 2.1 km. It reaches Monte Ceresa (about 1,508 m) after 5.7 km. Come back the same way.",
+        "switches": "CAI 441 signs from Poggio Bustone; past Colle la Forca; on to Monte Ceresa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 441 (relation 11211872), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11211872",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.7 km from Poggio Bustone, where CAI path 441 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 11.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 441 and Monte Ceresa from Poggio Bustone, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 441 (relation 11211872), between Poggio Bustone and Monte Ceresa, there and back on the same path: 11.4 km with 741 m of climb in all, about 5 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11211872: CAI path 441 “Poggio Bustone – Monte Ceresa”",
+          "Comune di Poggio Bustone: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6020005 Monti Reatini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 51,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Monti Reatini: from Poggio Bustone (about 959 m) through woods and clearings, past Colle la Forca, to Monte Ceresa (about 1,508 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Poggio Bustone the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Poggio Bustone: 5.7 km and about 647 m of climbing to Monte Ceresa, then the same way back, about 5 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 441: Poggio Bustone – Monte Ceresa", url: "https://www.openstreetmap.org/relation/11211872" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.502467, lng: 12.907679, label: "Poggio Bustone, where CAI path 441 begins" },
+      desc: "CAI path 441 from Poggio Bustone through woods and clearings, past Colle la Forca, to Monte Ceresa at about 1,508 m: 11.4 km there and back with 741 m of climb, about 5 h 20."
+    },
+    'fara-in-sabina-osmcai-351a-piazzetta-di-pomonte': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Fontanile Quattroventi – Piazzetta di Pomonte”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Fara in Sabina. Dog rules: Fara in Sabina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 192 m of quiet lanes in all; no T2 or harder grade. CAI path 351A (C.A.I. SEZ. RIETI), in no published register: OSM hiking relation 12326759 (ref 351A, operator C.A.I. SEZ. RIETI, sac_scale -), chained 2070 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 170 m up and 134 m down one way, high point 480 m. Start access: public road within 200 m (OSM). Shade 11% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontanile Quattroventi – Piazzetta di Pomonte (Fara in Sabina, Sabina)",
+      distance: 4.1,
+      elevation: 303,
+      hours: '2.14',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 351A is a waymarked path kept by the Club Alpino Italiano (C.A.I. SEZ. RIETI), between Fontanile Quattroventi and Piazzetta di Pomonte; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.1 km with 303 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fontanile Quattroventi (about 311 m), where CAI path 351A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 351A towards Piazzetta di Pomonte. On the way the path passes Monte Acuziano after about 1.2 km. It reaches Piazzetta di Pomonte (about 347 m) after 2.1 km. Come back the same way.",
+        "switches": "CAI 351A signs from Fontanile Quattroventi; past Monte Acuziano; on to Piazzetta di Pomonte; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 351A (relation 12326759), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12326759",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.1 km from Fontanile Quattroventi, where CAI path 351A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 351A and Piazzetta di Pomonte from Fontanile Quattroventi, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 351A (relation 12326759), between Fontanile Quattroventi and Piazzetta di Pomonte, there and back on the same path: 4.1 km with 303 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12326759: CAI path 351A “Fontanile Quattroventi – Piazzetta di Pomonte”",
+          "Comune di Fara in Sabina: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 192 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Sabina hills: from Fontanile Quattroventi (about 311 m) over open ground, past Monte Acuziano, to Piazzetta di Pomonte (about 347 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Fara in Sabina the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fontanile Quattroventi: 2.1 km and about 170 m of climbing to Piazzetta di Pomonte, then the same way back, about 2 h 10 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 351A: Fontanile Quattroventi – Piazzetta di Pomonte", url: "https://www.openstreetmap.org/relation/12326759" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.217394, lng: 12.710148, label: "Fontanile Quattroventi, where CAI path 351A begins" },
+      desc: "CAI path 351A from Fontanile Quattroventi over open ground, past Monte Acuziano, to Piazzetta di Pomonte at about 347 m: 4.1 km there and back with 303 m of climb, about 2 h 10."
+    },
+    'pescorocchiano-osmcai-478e-colle-staglino': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Santa Lucia Giove Rotondo – Colle Staglino”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Pescorocchiano. Dog rules: Pescorocchiano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 124 m of quiet lanes in all; no T2 or harder grade. CAI path 478E (Club Alpino Italiano), in no published register: OSM hiking relation 13895164 (ref 478E, operator Club Alpino Italiano, sac_scale -), chained 1598 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 284 m up and 0 m down one way, high point 1111 m. Start access: public road within 200 m (OSM). Shade 100% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Lucia Giove Rotondo – Colle Staglino (Pescorocchiano, Cicolano)",
+      distance: 3.2,
+      elevation: 284,
+      hours: '1.91',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 478E is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Lucia Giove Rotondo and Colle Staglino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 284 m of climb, about 1 h 55, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Santa Lucia Giove Rotondo (about 828 m), where CAI path 478E begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 478E towards Colle Staglino. It reaches Colle Staglino (about 1,111 m) after 1.6 km. Come back the same way.",
+        "switches": "CAI 478E signs from Santa Lucia Giove Rotondo; on to Colle Staglino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 478E (relation 13895164), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13895164",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Santa Lucia Giove Rotondo, where CAI path 478E begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 478E and Colle Staglino from Santa Lucia Giove Rotondo, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 478E (relation 13895164), between Santa Lucia Giove Rotondo and Colle Staglino, there and back on the same path: 3.2 km with 284 m of climb in all, about 1 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 13895164: CAI path 478E “Santa Lucia Giove Rotondo – Colle Staglino”",
+          "Comune di Pescorocchiano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 124 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Cicolano: from Santa Lucia Giove Rotondo (about 828 m) through the woods to Colle Staglino (about 1,111 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Pescorocchiano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Santa Lucia Giove Rotondo: 1.6 km and about 284 m of climbing to Colle Staglino, then the same way back, about 1 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 478E: Santa Lucia Giove Rotondo – Colle Staglino", url: "https://www.openstreetmap.org/relation/13895164" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.191282, lng: 13.097897, label: "Santa Lucia Giove Rotondo, where CAI path 478E begins" },
+      desc: "CAI path 478E from Santa Lucia Giove Rotondo through the woods to Colle Staglino at about 1,111 m: 3.2 km there and back with 284 m of climb, about 1 h 55."
+    },
+    'fontecchio-osmcai-20d-chiesa-di-sant-anna': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Stazione di Fontecchio – Chiesa di Sant'Anna”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Fontecchio. Dog rules: Fontecchio: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 5.8 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 20D (Club Alpino Italiano), in no published register: OSM hiking relation 9864610 (ref 20D, operator Club Alpino Italiano, sac_scale -), chained 3616 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 491 m up and 10 m down one way, high point 1029 m. Start access: public road within 200 m (OSM). Shade 83% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stazione di Fontecchio – Chiesa di Sant'Anna (Fontecchio, Valle dell’Aterno)",
+      distance: 7.2,
+      elevation: 502,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 20D is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Fontecchio and Chiesa di Sant'Anna; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.2 km with 502 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Stazione di Fontecchio (about 529 m), where CAI path 20D begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 20D towards Chiesa di Sant'Anna. It reaches Chiesa di Sant'Anna (about 1,013 m) after 3.6 km. Come back the same way.",
+        "switches": "CAI 20D signs from Stazione di Fontecchio; on to Chiesa di Sant'Anna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 20D (relation 9864610), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9864610",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Stazione di Fontecchio, where CAI path 20D begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 20D and Chiesa di Sant'Anna from Stazione di Fontecchio, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 20D (relation 9864610), between Stazione di Fontecchio and Chiesa di Sant'Anna, there and back on the same path: 7.2 km with 502 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9864610: CAI path 20D “Stazione di Fontecchio – Chiesa di Sant'Anna”",
+          "Comune di Fontecchio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 5.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Stazione di Fontecchio (about 529 m) through the woods to Chiesa di Sant'Anna (about 1,013 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 3.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Fontecchio the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Stazione di Fontecchio: 3.6 km and about 491 m of climbing to Chiesa di Sant'Anna, then the same way back, about 3 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 20D: Stazione di Fontecchio – Chiesa di Sant'Anna", url: "https://www.openstreetmap.org/relation/9864610" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.222643, lng: 13.604347, label: "Stazione di Fontecchio, where CAI path 20D begins" },
+      desc: "CAI path 20D from Stazione di Fontecchio through the woods to Chiesa di Sant'Anna at about 1,013 m: 7.2 km there and back with 502 m of climb, about 3 h 35."
+    },
+    'rocca-di-cambio-osmcai-r10-monte-ocre': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “La Cona – Monte Ocre”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Rocca di Cambio, Lucoli. Dog rules: Rocca di Cambio: no commune rule found, national rule; Lucoli: Regolamento PU e rurale 2021 Art. 54, lead in areas open to the public; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 2,978 m of quiet lanes in all; 4.2 km OSM sac_scale mountain_hiking (T2): caution line. CAI path R10 (Club Alpino Italiano), in no published register: OSM hiking relation 9865082 (ref R10, operator Club Alpino Italiano, sac_scale -), chained 7546 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 762 m up and 11 m down one way, high point 2093 m. Start access: public road within 200 m (OSM). Shade 14% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Cona – Monte Ocre (Rocca di Cambio, Lucoli, Altopiano delle Rocche)",
+      distance: 15.1,
+      elevation: 773,
+      hours: '6.01',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path R10 is a waymarked path kept by the Club Alpino Italiano (CAI), between La Cona and Monte Ocre; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.1 km with 773 m of climb, about 6 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Cona (about 1,342 m), where CAI path R10 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path R10 towards Monte Ocre. On the way the path passes Settacque after about 5.9 km. It reaches Monte Ocre (about 2,092 m) after 7.5 km. Come back the same way.",
+        "switches": "CAI R10 signs from La Cona; past Settacque; on to Monte Ocre; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route R10 (relation 9865082), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9865082",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.5 km from La Cona, where CAI path R10 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 15.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path R10 and Monte Ocre from La Cona, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path R10 (relation 9865082), between La Cona and Monte Ocre, there and back on the same path: 15.1 km with 773 m of climb in all, about 6 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9865082: CAI path R10 “La Cona – Monte Ocre”",
+          "Comune di Rocca di Cambio: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Lucoli, Regolamento di Polizia Urbana e Rurale (DCC 11 of 22 June 2021), Art. 54 d: dogs on a lead “sulle strade e nelle aree aperte al pubblico”; Art. 27: lead and muzzle only in public avenues and gardens",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 14,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Lucoli asks for dogs on a lead on streets and in areas open to the public","Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path over open pastures and slopes, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open, much of it above the tree line.",
+      terrainDescription: "A quiet CAI path in the Altopiano delle Rocche: from La Cona (about 1,342 m) over open pastures and slopes, past Settacque, to Monte Ocre (about 2,092 m).",
+      waterDescription: "OpenStreetMap shows a spring at about 5.9 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: Lucoli’s police regulation requires one on streets and in areas open to the public. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at La Cona: 7.5 km and about 762 m of climbing to Monte Ocre, then the same way back, about 6 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path R10: La Cona – Monte Ocre", url: "https://www.openstreetmap.org/relation/9865082" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Comune di Lucoli, Regolamento di Polizia Urbana e Rurale (PDF), Art. 54", url: "https://comune.lucoli.aq.it/wp-content/uploads/2024/02/regolamento-polizia-urbana-e-rurale.pdf" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.225749, lng: 13.482815, label: "La Cona, where CAI path R10 begins" },
+      desc: "CAI path R10 from La Cona over open pastures and slopes, past Settacque, to Monte Ocre at about 2,092 m: 15.1 km there and back with 773 m of climb, about 6 h."
+    },
+    'ovindoli-osmcai-11-bivacco-naturale-la-serra': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Ovindoli – Bivacco Naturale la Serra”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Ovindoli, Celano. Dog rules: Ovindoli: no commune rule found, national rule; Celano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 11 (Parco Regionale Sirente Velino), in no published register: OSM hiking relation 9870034 (ref 11, operator Parco Regionale Sirente Velino, sac_scale -), chained 5464 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 493 m up and 0 m down one way, high point 1879 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ovindoli – Bivacco Naturale la Serra (Ovindoli, Celano, Altopiano delle Rocche)",
+      distance: 10.9,
+      elevation: 493,
+      hours: '4.04',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 11 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale Sirente Velino), between Ovindoli and Bivacco Naturale la Serra; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.9 km with 493 m of climb, about 4 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ovindoli (about 1,377 m), where CAI path 11 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 11 towards Bivacco Naturale la Serra. It reaches Bivacco Naturale la Serra (about 1,876 m) after 5.5 km. Come back the same way.",
+        "switches": "CAI 11 signs from Ovindoli; on to Bivacco Naturale la Serra; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11 (relation 9870034), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9870034",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.5 km from Ovindoli, where CAI path 11 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 11 and Bivacco Naturale la Serra from Ovindoli, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 11 (relation 9870034), between Ovindoli and Bivacco Naturale la Serra, there and back on the same path: 10.9 km with 493 m of climb in all, about 4 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9870034: CAI path 11 “Ovindoli – Bivacco Naturale la Serra”",
+          "Comune di Ovindoli: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Celano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 1.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Altopiano delle Rocche: from Ovindoli (about 1,377 m) over open pastures and slopes to Bivacco Naturale la Serra (about 1,876 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 1.5 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Ovindoli and Celano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Ovindoli: 5.5 km and about 493 m of climbing to Bivacco Naturale la Serra, then the same way back, about 4 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 11: Ovindoli – Bivacco Naturale la Serra", url: "https://www.openstreetmap.org/relation/9870034" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.132027, lng: 13.527136, label: "Ovindoli, where CAI path 11 begins" },
+      desc: "CAI path 11 from Ovindoli over open pastures and slopes to Bivacco Naturale la Serra at about 1,876 m: 10.9 km there and back with 493 m of climb, about 4 h."
+    },
+    'fiamignano-osmcai-491-c-le-pacilli': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Settefonti”, drawn on 2 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Fiamignano. Dog rules: Fiamignano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 491 (Club Alpino Italiano), in no published register: OSM hiking relation 12216979 (ref 491, operator Club Alpino Italiano, sac_scale -), chained 7734 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 336 m up and 294 m down one way, high point 1471 m. Start access: public road within 200 m (OSM). Shade 59% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Settefonti (Fiamignano, Cicolano)",
+      distance: 7.7,
+      elevation: 336,
+      hours: '2.79',
+      routeShape: 'loop',
+      routeShapeNote: "Path 491 is a waymarked loop from Settefonti kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 7.7 km with 336 m of climb, about 2 h 45.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Settefonti (about 1,133 m), where CAI path 491 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 491 towards Colle Pacilli. The path comes back round to Settefonti after 7.7 km.",
+        "switches": "CAI 491 signs from Settefonti; round to Settefonti.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 491 (relation 12216979), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12216979",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.7 km from Settefonti, where CAI path 491 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 2 OSM ways along the published line, 7.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 491 from Settefonti, round the loop and back to Settefonti, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 491 (relation 12216979): 7.7 km with 336 m of climb, about 2 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12216979: CAI path 491 “Settefonti”",
+          "Comune di Fiamignano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (2 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI loop in the Cicolano: from Settefonti (about 1,133 m) through woods and clearings, up to about 1,471 m, and back to the start.",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Fiamignano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Settefonti: the loop is 7.7 km with about 336 m of climbing, about 2 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 491: Settefonti", url: "https://www.openstreetmap.org/relation/12216979" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.299881, lng: 13.167547, label: "Settefonti, where CAI path 491 begins" },
+      desc: "CAI path 491, a loop from Settefonti through woods and clearings: 7.7 km with 336 m of climb, about 2 h 45."
+    },
+    'borbona-osmcai-468-monte-gabbia': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Santa Maria del Monte – Monte Gabbia”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Borbona. Dog rules: Borbona: lead and muzzle for all dogs in public places. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 468 (Club Alpino Italiano), in no published register: OSM hiking relation 14187761 (ref 468, operator Club Alpino Italiano, sac_scale -), chained 4233 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 495 m up and 16 m down one way, high point 1485 m. Start access: public road within 200 m (OSM). Shade 22% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Maria del Monte – Monte Gabbia (Borbona, Monti Reatini)",
+      distance: 8.5,
+      elevation: 511,
+      hours: '3.78',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 468 is a waymarked path kept by the Club Alpino Italiano (CAI), between Santa Maria del Monte and Monte Gabbia; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.5 km with 511 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Santa Maria del Monte (about 1,002 m), where CAI path 468 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 468 towards Monte Gabbia. It reaches Monte Gabbia (about 1,481 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI 468 signs from Santa Maria del Monte; on to Monte Gabbia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 468 (relation 14187761), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14187761",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from Santa Maria del Monte, where CAI path 468 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 468 and Monte Gabbia from Santa Maria del Monte, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 468 (relation 14187761), between Santa Maria del Monte and Monte Gabbia, there and back on the same path: 8.5 km with 511 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 14187761: CAI path 468 “Santa Maria del Monte – Monte Gabbia”",
+          "Regolamento di Polizia Urbana (no act number in the scanned PDF; published in Amministrazione trasparente 04/07/2025), Art. 54: \"Nei luoghi pubblici o comunque aperti al pubblico transito, e' vietato far circolare cani ... se' non assicurati al guinzaglio\". Art. 66: dogs \"non possono circolare ... senza essere muniti di museruola a paniere\". Old-style text, OCR.",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 22,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Borbona asks for every dog to be on a lead and muzzled in places open to the public","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Reatini: from Santa Maria del Monte (about 1,002 m) over open ground to Monte Gabbia (about 1,481 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead and muzzled in Borbona: its police regulation requires both in places open to the public.",
+      tips: "Start at Santa Maria del Monte: 4.2 km and about 495 m of climbing to Monte Gabbia, then the same way back, about 3 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 468: Santa Maria del Monte – Monte Gabbia", url: "https://www.openstreetmap.org/relation/14187761" },
+        { label: "Comune di Borbona - Atti generali, Regolamento di Polizia Urbana (PDF)", url: "https://www.halleyweb.com/c057006/zf/index.php/atti-generali/index/dettaglio-voce/atto/14/voce/12" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.493825, lng: 13.139116, label: "Santa Maria del Monte, where CAI path 468 begins" },
+      desc: "CAI path 468 from Santa Maria del Monte over open ground to Monte Gabbia at about 1,481 m: 8.5 km there and back with 511 m of climb, about 3 h 45."
+    },
+    'ovindoli-osmcai-11d-pizzo-di-ovindoli': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “San Potito”, drawn on 14 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Ovindoli. Dog rules: Ovindoli: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 166 m of tertiary or bigger road in all, 726 m of quiet lanes in all; no T2 or harder grade. CAI path 11 D (Club Alpino Italiano), in no published register: OSM hiking relation 14965091 (ref 11 D, operator Club Alpino Italiano, sac_scale -), chained 4719 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 405 m up and 430 m down one way, high point 1527 m. Start access: car park within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Potito (Ovindoli, Altopiano delle Rocche)",
+      distance: 4.7,
+      elevation: 405,
+      hours: '2.80',
+      routeShape: 'loop',
+      routeShapeNote: "Path 11 D is a waymarked loop from San Potito kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 4.7 km with 405 m of climb, about 2 h 50.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at San Potito (about 1,122 m), where CAI path 11 D begins.",
+        "sequence": "Follow the red and white signs for CAI path 11 D towards Pizzo di Ovindoli. The path comes back round to San Potito after 4.7 km.",
+        "switches": "CAI 11 D signs from San Potito; round to San Potito.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 11D (relation 14965091), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14965091",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.7 km from The car park at San Potito, as CAI waymarked paths as mapped in OpenStreetMap publishes it; the stored line is drawn on 14 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 11 D from San Potito, round the loop and back to San Potito, as the CAI path network numbers it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 11 D (relation 14965091): 4.7 km with 405 m of climb, about 2 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 14965091: CAI path 11D “San Potito”",
+          "Comune di Ovindoli: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (14 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 43,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","The walk crosses or briefly follows a main road (about 166 m in all): keep your dog on a short lead there","About 726 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI loop in the Altopiano delle Rocche: from San Potito (about 1,122 m) through woods and open meadows, up to about 1,527 m, and back to the start.",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Ovindoli the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at San Potito: the loop is 4.7 km with about 405 m of climbing, about 2 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 11D: San Potito", url: "https://www.openstreetmap.org/relation/14965091" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.120938, lng: 13.515942, label: "The car park at San Potito" },
+      desc: "CAI path 11 D, a loop from San Potito through woods and open meadows: 4.7 km with 405 m of climb, about 2 h 50."
+    },
+    'prata-d-ansidonia-osmcai-536-castel-camponeschi': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “San Nicandro – Castel Camponeschi”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Prata d'Ansidonia. Dog rules: Prata d'Ansidonia: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,014 m of quiet lanes in all; no T2 or harder grade. CAI path 536 (CAI L'Aquila), in no published register: OSM hiking relation 20737465 (ref 536, operator CAI L'Aquila, sac_scale -), chained 5113 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 68 m up and 53 m down one way, high point 903 m. Start access: public road within 200 m (OSM). Shade 69% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Nicandro – Castel Camponeschi (Prata d'Ansidonia, Valle dell’Aterno)",
+      distance: 10.2,
+      elevation: 122,
+      hours: '2.88',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 536 is a waymarked path kept by the Club Alpino Italiano (CAI L'Aquila), between San Nicandro and Castel Camponeschi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.2 km with 122 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Nicandro (about 849 m), where CAI path 536 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 536 towards Castel Camponeschi. It reaches Castel Camponeschi (about 869 m) after 5.1 km. Come back the same way.",
+        "switches": "CAI 536 signs from San Nicandro; on to Castel Camponeschi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 536 (relation 20737465), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/20737465",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.1 km from San Nicandro, where CAI path 536 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 536 and Castel Camponeschi from San Nicandro, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 536 (relation 20737465), between San Nicandro and Castel Camponeschi, there and back on the same path: 10.2 km with 122 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 20737465: CAI path 536 “San Nicandro – Castel Camponeschi”",
+          "Comune di Prata d'Ansidonia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Forest track and mountain path, with stretches of quiet lane",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from San Nicandro (about 849 m) through woods and clearings to Castel Camponeschi (about 869 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 5.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Prata d'Ansidonia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at San Nicandro: 5.1 km and about 68 m of climbing to Castel Camponeschi, then the same way back, about 2 h 55 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 536: San Nicandro – Castel Camponeschi", url: "https://www.openstreetmap.org/relation/20737465" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.280912, lng: 13.592028, label: "San Nicandro, where CAI path 536 begins" },
+      desc: "CAI path 536 from San Nicandro through woods and clearings to Castel Camponeschi at about 869 m: 10.2 km there and back with 122 m of climb, about 2 h 55."
+    },
+    'acciano-osmcai-22-chiesa-di-sant-erasmo': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Succiano – Chiesa di Sant'Erasmo”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acciano. Dog rules: Acciano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 174 m of quiet lanes in all; no T2 or harder grade. CAI path 22 (Club Alpino Italiano), in no published register: OSM hiking relation 9856957 (ref 22, operator Club Alpino Italiano, sac_scale -), chained 3251 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 520 m up and 0 m down one way, high point 1153 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Succiano – Chiesa di Sant'Erasmo (Acciano, Valle dell’Aterno)",
+      distance: 6.5,
+      elevation: 520,
+      hours: '3.59',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 22 is a waymarked path kept by the Club Alpino Italiano (CAI), between Succiano and Chiesa di Sant'Erasmo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.5 km with 520 m of climb, about 3 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Succiano (about 626 m), where CAI path 22 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 22 towards Chiesa di Sant'Erasmo. It reaches Chiesa di Sant'Erasmo (about 1,153 m) after 3.3 km. Come back the same way.",
+        "switches": "CAI 22 signs from Succiano; on to Chiesa di Sant'Erasmo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 22 (relation 9856957), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9856957",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from Succiano, where CAI path 22 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 22 and Chiesa di Sant'Erasmo from Succiano, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 22 (relation 9856957), between Succiano and Chiesa di Sant'Erasmo, there and back on the same path: 6.5 km with 520 m of climb in all, about 3 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9856957: CAI path 22 “Succiano – Chiesa di Sant'Erasmo”",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 174 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Succiano (about 626 m) over open ground to Chiesa di Sant'Erasmo (about 1,153 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Acciano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Succiano: 3.3 km and about 520 m of climbing to Chiesa di Sant'Erasmo, then the same way back, about 3 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 22: Succiano – Chiesa di Sant'Erasmo", url: "https://www.openstreetmap.org/relation/9856957" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.202592, lng: 13.666865, label: "Succiano, where CAI path 22 begins" },
+      desc: "CAI path 22 from Succiano over open ground to Chiesa di Sant'Erasmo at about 1,153 m: 6.5 km there and back with 520 m of climb, about 3 h 35."
+    },
+    'acciano-osmcai-22a-chiesa-di-sant-erasmo': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Roccapreturo – Chiesa di Sant'Erasmo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acciano. Dog rules: Acciano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 344 m of quiet lanes in all; no T2 or harder grade. CAI path 22A (Club Alpino Italiano), in no published register: OSM hiking relation 9864623 (ref 22A, operator Club Alpino Italiano, sac_scale -), chained 2755 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 434 m up and 22 m down one way, high point 1153 m. Start access: public road within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roccapreturo – Chiesa di Sant'Erasmo (Acciano, Valle dell’Aterno)",
+      distance: 5.5,
+      elevation: 456,
+      hours: '3.12',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 22A is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Chiesa di Sant'Erasmo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.5 km with 456 m of climb, about 3 h 05, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Roccapreturo (about 740 m), where CAI path 22A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 22A towards Chiesa di Sant'Erasmo. It reaches Chiesa di Sant'Erasmo (about 1,153 m) after 2.8 km. Come back the same way.",
+        "switches": "CAI 22A signs from Roccapreturo; on to Chiesa di Sant'Erasmo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 22A (relation 9864623), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9864623",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Roccapreturo, where CAI path 22A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 22A and Chiesa di Sant'Erasmo from Roccapreturo, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 22A (relation 9864623), between Roccapreturo and Chiesa di Sant'Erasmo, there and back on the same path: 5.5 km with 456 m of climb in all, about 3 h 05 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9864623: CAI path 22A “Roccapreturo – Chiesa di Sant'Erasmo”",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 344 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Roccapreturo (about 740 m) over open ground to Chiesa di Sant'Erasmo (about 1,153 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Acciano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Roccapreturo: 2.8 km and about 434 m of climbing to Chiesa di Sant'Erasmo, then the same way back, about 3 h 05 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 22A: Roccapreturo – Chiesa di Sant'Erasmo", url: "https://www.openstreetmap.org/relation/9864623" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.196381, lng: 13.697032, label: "Roccapreturo, where CAI path 22A begins" },
+      desc: "CAI path 22A from Roccapreturo over open ground to Chiesa di Sant'Erasmo at about 1,153 m: 5.5 km there and back with 456 m of climb, about 3 h 05."
+    },
+    'acciano-osmcai-22b-colle-della-difensa': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Roccapreturo – Colle della Difensa”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acciano. Dog rules: Acciano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 344 m of quiet lanes in all; no T2 or harder grade. CAI path 22B (Club Alpino Italiano), in no published register: OSM hiking relation 9864626 (ref 22B, operator Club Alpino Italiano, sac_scale -), chained 3456 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 382 m up and 22 m down one way, high point 1100 m. Start access: public road within 200 m (OSM). Shade 17% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roccapreturo – Colle della Difensa (Acciano, Valle dell’Aterno)",
+      distance: 6.9,
+      elevation: 403,
+      hours: '3.02',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 22B is a waymarked path kept by the Club Alpino Italiano (CAI), between Roccapreturo and Colle della Difensa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.9 km with 403 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Roccapreturo (about 740 m), where CAI path 22B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 22B towards Colle della Difensa. On the way the path passes Chiesa Madonna della Valle after about 1.7 km. It reaches Colle della Difensa (about 1,100 m) after 3.5 km. Come back the same way.",
+        "switches": "CAI 22B signs from Roccapreturo; past Chiesa Madonna della Valle; on to Colle della Difensa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 22B (relation 9864626), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9864626",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Roccapreturo, where CAI path 22B begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 22B and Colle della Difensa from Roccapreturo, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 22B (relation 9864626), between Roccapreturo and Colle della Difensa, there and back on the same path: 6.9 km with 403 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9864626: CAI path 22B “Roccapreturo – Colle della Difensa”",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 344 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Forest track, with stretches of quiet lane",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Roccapreturo (about 740 m) over open ground, past Chiesa Madonna della Valle, to Colle della Difensa (about 1,100 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Acciano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Roccapreturo: 3.5 km and about 382 m of climbing to Colle della Difensa, then the same way back, about 3 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 22B: Roccapreturo – Colle della Difensa", url: "https://www.openstreetmap.org/relation/9864626" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.196381, lng: 13.697032, label: "Roccapreturo, where CAI path 22B begins" },
+      desc: "CAI path 22B from Roccapreturo over open ground, past Chiesa Madonna della Valle, to Colle della Difensa at about 1,100 m: 6.9 km there and back with 403 m of climb, about 3 h."
+    },
+    'acciano-osmcai-la2-rovine-del-castello-di-beffi': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Stazione di Acciano – Rovine del Castello di Beffi”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Acciano, Tione degli Abruzzi. Dog rules: Acciano: no commune rule found, national rule; Tione degli Abruzzi: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 190 m of quiet lanes in all; no T2 or harder grade. CAI path LA2 (Club Alpino Italiano), in no published register: OSM hiking relation 9864932 (ref LA2, operator Club Alpino Italiano, sac_scale -), chained 4188 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 145 m up and 0 m down one way, high point 618 m. Start access: public road within 200 m (OSM). Shade 57% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Stazione di Acciano – Rovine del Castello di Beffi (Acciano, Tione degli Abruzzi, Valle dell’Aterno)",
+      distance: 8.4,
+      elevation: 145,
+      hours: '2.48',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path LA2 is a waymarked path kept by the Club Alpino Italiano (CAI), between Stazione di Acciano and Rovine del Castello di Beffi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.4 km with 145 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Stazione di Acciano (about 473 m), where CAI path LA2 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path LA2 towards Rovine del Castello di Beffi. On the way the path passes Chiesa di Santa Maria Silvana al Fiume after about 3.5 km. It reaches Rovine del Castello di Beffi (about 618 m) after 4.2 km. Come back the same way.",
+        "switches": "CAI LA2 signs from Stazione di Acciano; past Chiesa di Santa Maria Silvana al Fiume; on to Rovine del Castello di Beffi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route LA2 (relation 9864932), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9864932",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from Stazione di Acciano, where CAI path LA2 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path LA2 and Rovine del Castello di Beffi from Stazione di Acciano, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path LA2 (relation 9864932), between Stazione di Acciano and Rovine del Castello di Beffi, there and back on the same path: 8.4 km with 145 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9864932: CAI path LA2 “Stazione di Acciano – Rovine del Castello di Beffi”",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Tione degli Abruzzi: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 57,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Stazione di Acciano (about 473 m) through woods and clearings, past Chiesa di Santa Maria Silvana al Fiume, to Rovine del Castello di Beffi (about 618 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Acciano and Tione degli Abruzzi the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Stazione di Acciano: 4.2 km and about 145 m of climbing to Rovine del Castello di Beffi, then the same way back, about 2 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path LA2: Stazione di Acciano – Rovine del Castello di Beffi", url: "https://www.openstreetmap.org/relation/9864932" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.176849, lng: 13.711316, label: "Stazione di Acciano, where CAI path LA2 begins" },
+      desc: "CAI path LA2 from Stazione di Acciano through woods and clearings, past Chiesa di Santa Maria Silvana al Fiume, to Rovine del Castello di Beffi at about 618 m: 8.4 km there and back with 145 m of climb, about 2 h 30."
+    },
+    'san-benedetto-in-perillis-osmcai-575-colle-acquare': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “San Benedetto in Perillis – Colle Acquare”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: San Benedetto in Perillis, Acciano. Dog rules: San Benedetto in Perillis: no commune rule found, national rule; Acciano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 575 (Club Alpino Italiano), in no published register: OSM hiking relation 18229956 (ref 575, operator Club Alpino Italiano, sac_scale -), chained 2906 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 282 m up and 13 m down one way, high point 1136 m. Start access: bus stop within 200 m (OSM). Shade 80% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Benedetto in Perillis – Colle Acquare (San Benedetto in Perillis, Acciano, Valle dell’Aterno)",
+      distance: 5.8,
+      elevation: 295,
+      hours: '2.30',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 575 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Colle Acquare; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.8 km with 295 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Benedetto in Perillis (about 859 m), where CAI path 575 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 575 towards Colle Acquare. It reaches Colle Acquare (about 1,136 m) after 2.9 km. Come back the same way.",
+        "switches": "CAI 575 signs from San Benedetto in Perillis; on to Colle Acquare; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 575 (relation 18229956), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18229956",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from San Benedetto in Perillis, where CAI path 575 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 575 and Colle Acquare from San Benedetto in Perillis, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 575 (relation 18229956), between San Benedetto in Perillis and Colle Acquare, there and back on the same path: 5.8 km with 295 m of climb in all, about 2 h 20 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18229956: CAI path 575 “San Benedetto in Perillis – Colle Acquare”",
+          "Comune di San Benedetto in Perillis: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from San Benedetto in Perillis (about 859 m) through the woods to Colle Acquare (about 1,136 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In San Benedetto in Perillis and Acciano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at San Benedetto in Perillis: 2.9 km and about 282 m of climbing to Colle Acquare, then the same way back, about 2 h 20 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 575: San Benedetto in Perillis – Colle Acquare", url: "https://www.openstreetmap.org/relation/18229956" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.18141, lng: 13.768345, label: "San Benedetto in Perillis, where CAI path 575 begins" },
+      desc: "CAI path 575 from San Benedetto in Perillis through the woods to Colle Acquare at about 1,136 m: 5.8 km there and back with 295 m of climb, about 2 h 20."
+    },
+    'san-benedetto-in-perillis-osmcai-576-forcella-di-acciano': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “San Benedetto in Perillis – Forcella di Acciano”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: San Benedetto in Perillis, Acciano. Dog rules: San Benedetto in Perillis: no commune rule found, national rule; Acciano: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 576 (Club Alpino Italiano), in no published register: OSM hiking relation 18230371 (ref 576, operator Club Alpino Italiano, sac_scale -), chained 2426 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 187 m up and 0 m down one way, high point 1060 m. Start access: public road within 200 m (OSM). Shade 50% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Benedetto in Perillis – Forcella di Acciano (San Benedetto in Perillis, Acciano, Valle dell’Aterno)",
+      distance: 4.9,
+      elevation: 187,
+      hours: '1.71',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 576 is a waymarked path kept by the Club Alpino Italiano (CAI), between San Benedetto in Perillis and Forcella di Acciano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.9 km with 187 m of climb, about 1 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Benedetto in Perillis (about 867 m), where CAI path 576 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 576 towards Forcella di Acciano. It reaches Forcella di Acciano (about 1,045 m) after 2.4 km. Come back the same way.",
+        "switches": "CAI 576 signs from San Benedetto in Perillis; on to Forcella di Acciano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 576 (relation 18230371), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18230371",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.4 km from San Benedetto in Perillis, where CAI path 576 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 576 and Forcella di Acciano from San Benedetto in Perillis, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 576 (relation 18230371), between San Benedetto in Perillis and Forcella di Acciano, there and back on the same path: 4.9 km with 187 m of climb in all, about 1 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18230371: CAI path 576 “San Benedetto in Perillis – Forcella di Acciano”",
+          "Comune di San Benedetto in Perillis: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Acciano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from San Benedetto in Perillis (about 867 m) through woods and clearings to Forcella di Acciano (about 1,045 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In San Benedetto in Perillis and Acciano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at San Benedetto in Perillis: 2.4 km and about 187 m of climbing to Forcella di Acciano, then the same way back, about 1 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 576: San Benedetto in Perillis – Forcella di Acciano", url: "https://www.openstreetmap.org/relation/18230371" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.189653, lng: 13.76654, label: "San Benedetto in Perillis, where CAI path 576 begins" },
+      desc: "CAI path 576 from San Benedetto in Perillis through woods and clearings to Forcella di Acciano at about 1,045 m: 4.9 km there and back with 187 m of climb, about 1 h 45."
+    },
+    'poggio-bustone-osmcai-421-cima-d-arme': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Poggio Bustone – Cima d'Arme”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Poggio Bustone. Dog rules: Poggio Bustone: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 778 m of quiet lanes in all; 1.7 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 421 (CAI Rieti Sottosezione Poggio Bustone), in no published register: OSM hiking relation 11211746 (ref 421, operator CAI Rieti Sottosezione Poggio Bustone, sac_scale -), chained 4140 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 796 m up and 0 m down one way, high point 1647 m. Start access: car park within 200 m (OSM). Shade 82% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Poggio Bustone – Cima d'Arme (Poggio Bustone, Monti Reatini)",
+      distance: 8.3,
+      elevation: 796,
+      hours: '5.28',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 421 is a waymarked path kept by the Club Alpino Italiano (CAI Rieti Sottosezione Poggio Bustone), between Poggio Bustone and Cima d'Arme; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.3 km with 796 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Poggio Bustone (about 852 m), where CAI path 421 begins.",
+        "sequence": "Follow the red and white signs for CAI path 421 towards Cima d'Arme. On the way the path passes Piccola Grotta (vicino alla croce di ferro) after about 0.8 km. It reaches Cima d'Arme (about 1,647 m) after 4.1 km. Come back the same way.",
+        "switches": "CAI 421 signs from Poggio Bustone; past Piccola Grotta (vicino alla croce di ferro); on to Cima d'Arme; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 421 (relation 11211746), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11211746",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from The car park at Poggio Bustone, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 421 and Cima d'Arme from Poggio Bustone, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 421 (relation 11211746), between Poggio Bustone and Cima d'Arme, there and back on the same path: 8.3 km with 796 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11211746: CAI path 421 “Poggio Bustone – Cima d'Arme”",
+          "Comune di Poggio Bustone: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Natura 2000: the line crosses IT6020005 Monti Reatini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 778 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path, with stretches of quiet lane",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Monti Reatini: from Poggio Bustone (about 852 m) through the woods, past Piccola Grotta (vicino alla croce di ferro), to Cima d'Arme (about 1,647 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Poggio Bustone the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Poggio Bustone: 4.1 km and about 796 m of climbing to Cima d'Arme, then the same way back, about 5 h 15 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 421: Poggio Bustone – Cima d'Arme", url: "https://www.openstreetmap.org/relation/11211746" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lazio, DGR 612/2011 (PDF)", url: "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.505265, lng: 12.893586, label: "The car park at Poggio Bustone" },
+      desc: "CAI path 421 from Poggio Bustone through the woods, past Piccola Grotta (vicino alla croce di ferro), to Cima d'Arme at about 1,647 m: 8.3 km there and back with 796 m of climb, about 5 h 15."
+    },
+    'amatrice-osmcai-381f-eremo-della-croce': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Casale Gentile – Eremo della Croce”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Amatrice. Dog rules: Amatrice: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 308 m of quiet lanes in all; no T2 or harder grade. CAI path 381F (Comune di Amatrice), in no published register: OSM hiking relation 12626706 (ref 381F, operator Comune di Amatrice, sac_scale -), chained 1156 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 78 m up and 0 m down one way, high point 944 m. Start access: public road within 200 m (OSM). Shade 33% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casale Gentile – Eremo della Croce (Amatrice, Monti della Laga)",
+      distance: 2.3,
+      elevation: 78,
+      hours: '0.79',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 381F is a waymarked path kept by the Club Alpino Italiano (Comune di Amatrice), between Casale Gentile and Eremo della Croce; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.3 km with 78 m of climb, about 0 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casale Gentile (about 853 m), where CAI path 381F begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 381F towards Eremo della Croce. It reaches Eremo della Croce (about 941 m) after 1.2 km. Come back the same way.",
+        "switches": "CAI 381F signs from Casale Gentile; on to Eremo della Croce; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 381F (relation 12626706), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12626706",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from Casale Gentile, where CAI path 381F begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 381F and Eremo della Croce from Casale Gentile, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 381F (relation 12626706), between Casale Gentile and Eremo della Croce, there and back on the same path: 2.3 km with 78 m of climb in all, about 0 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12626706: CAI path 381F “Casale Gentile – Eremo della Croce”",
+          "Comune di Amatrice: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 308 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Mountain path through woods and meadows, with stretches of quiet lane",
+      shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+      terrainDescription: "A quiet CAI path in the Monti della Laga: from Casale Gentile (about 853 m) through woods and open meadows to Eremo della Croce (about 941 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Amatrice the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Casale Gentile: 1.2 km and about 78 m of climbing to Eremo della Croce, then the same way back, about 0 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 381F: Casale Gentile – Eremo della Croce", url: "https://www.openstreetmap.org/relation/12626706" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.634381, lng: 13.283424, label: "Casale Gentile, where CAI path 381F begins" },
+      desc: "CAI path 381F from Casale Gentile through woods and open meadows to Eremo della Croce at about 941 m: 2.3 km there and back with 78 m of climb, about 0 h 45."
+    },
+    'cittareale-osmcai-474-monte-prato': {
+      // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Cittareale – Monte Prato”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cittareale, Amatrice. Dog rules: Cittareale: no commune rule found, national rule; Amatrice: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 146 m of quiet lanes in all; no T2 or harder grade. CAI path 474 (Club Alpino Italiano), in no published register: OSM hiking relation 12757220 (ref 474, operator Club Alpino Italiano, sac_scale -), chained 6433 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 762 m up and 17 m down one way, high point 1782 m. Start access: car park within 200 m (OSM). Shade 15% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cittareale – Monte Prato (Cittareale, Amatrice, Monti Reatini)",
+      distance: 12.9,
+      elevation: 778,
+      hours: '5.76',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 474 is a waymarked path kept by the Club Alpino Italiano (CAI), between Cittareale and Monte Prato; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.9 km with 778 m of climb, about 5 h 45, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cittareale (about 1,021 m), where CAI path 474 begins.",
+        "sequence": "Follow the red and white signs for CAI path 474 towards Monte Prato. It reaches Monte Prato (about 1,766 m) after 6.4 km. Come back the same way.",
+        "switches": "CAI 474 signs from Cittareale; on to Monte Prato; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 474 (relation 12757220), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12757220",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.4 km from The car park at Cittareale, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 12.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 474 and Monte Prato from Cittareale, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 474 (relation 12757220), between Cittareale and Monte Prato, there and back on the same path: 12.9 km with 778 m of climb in all, about 5 h 45 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12757220: CAI path 474 “Cittareale – Monte Prato”",
+          "Comune di Cittareale: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Amatrice: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 15,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 146 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Mountain path over open pastures and slopes",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Monti Reatini: from Cittareale (about 1,021 m) over open pastures and slopes to Monte Prato (about 1,766 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cittareale and Amatrice the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cittareale: 6.4 km and about 762 m of climbing to Monte Prato, then the same way back, about 5 h 45 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 474: Cittareale – Monte Prato", url: "https://www.openstreetmap.org/relation/12757220" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.61986, lng: 13.159156, label: "The car park at Cittareale" },
+      desc: "CAI path 474 from Cittareale over open pastures and slopes to Monte Prato at about 1,766 m: 12.9 km there and back with 778 m of climb, about 5 h 45."
     }
   };
 
