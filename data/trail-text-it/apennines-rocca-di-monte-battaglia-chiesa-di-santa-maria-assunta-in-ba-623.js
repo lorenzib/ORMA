@@ -1,0 +1,15 @@
+// apennines-rocca-di-monte-battaglia-chiesa-di-santa-maria-assunta-in-ba-623 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 623 from Rocca di Monte Battaglia down through the woods past Monte Scappa to Chiesa di Santa Maria Assunta in Baffadi, and back the same way": "il sentiero CAI 623 dalla Rocca di Monte Battaglia nel bosco passando per Monte Scappa fino alla Chiesa di Santa Maria Assunta in Baffadi, e ritorno per la stessa via",
+  "CAI path 623 from Rocca di Monte Battaglia down through the woods past Monte Scappa to Chiesa di Santa Maria Assunta in Baffadi, and back the same way: 9.6 km there and back with 565 m of climb, about 4 h 15.": "Il sentiero CAI 623 dalla Rocca di Monte Battaglia nel bosco passando per Monte Scappa fino alla Chiesa di Santa Maria Assunta in Baffadi, e ritorno per la stessa via: 9,6 km andata e ritorno con 565 m di dislivello, circa 4 h 15.",
+  "Start at Rocca di Monte Battaglia: 4.8 km and about 68 m up to Chiesa di Santa Maria Assunta in Baffadi, then the same way back, about 4 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Rocca di Monte Battaglia: 4,8 km e circa 68 m di salita fino alla Chiesa di Santa Maria Assunta in Baffadi, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Rocca di Monte Battaglia, Casola Valsenio, where CAI path 623 starts": "Rocca di Monte Battaglia, Casola Valsenio, dove parte il sentiero CAI 623",
+  "Route map of Chiesa di Santa Maria Assunta in Baffadi from Rocca di Monte Battaglia: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Rocca di Monte Battaglia alla Chiesa di Santa Maria Assunta in Baffadi: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Rocca di Monte Battaglia (Casola Valsenio), at about 691 m. The red and white signs for CAI path 623 start here.": "Parti dalla Rocca di Monte Battaglia (Casola Valsenio), a circa 691 m. Qui partono i segnavia bianco-rossi del sentiero CAI 623.",
+  "Follow the signs for CAI path 623 past Monte Scappa to Chiesa di Santa Maria Assunta in Baffadi. Come back the same way.": "Segui i segnavia del sentiero CAI 623 passando per Monte Scappa fino alla Chiesa di Santa Maria Assunta in Baffadi. Torna per la stessa via.",
+  "CAI path 623 signs at Rocca di Monte Battaglia; Monte Scappa; Chiesa di Santa Maria Assunta in Baffadi; back the same way.": "Segnavia del sentiero CAI 623 alla Rocca di Monte Battaglia; Monte Scappa; Chiesa di Santa Maria Assunta in Baffadi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

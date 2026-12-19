@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-la-parisienne-velleron",
+  "distanceKm": 6.6,
+  "ascentM": 101,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 81
+    },
+    {
+      "km": 0.5,
+      "elev": 91
+    },
+    {
+      "km": 1,
+      "elev": 93
+    },
+    {
+      "km": 1.5,
+      "elev": 91
+    },
+    {
+      "km": 2,
+      "elev": 89
+    },
+    {
+      "km": 2.5,
+      "elev": 102
+    },
+    {
+      "km": 3,
+      "elev": 143
+    },
+    {
+      "km": 3.5,
+      "elev": 147
+    },
+    {
+      "km": 4,
+      "elev": 147
+    },
+    {
+      "km": 4.4,
+      "elev": 162
+    },
+    {
+      "km": 4.5,
+      "elev": 166
+    },
+    {
+      "km": 5,
+      "elev": 148
+    },
+    {
+      "km": 5.5,
+      "elev": 139
+    },
+    {
+      "km": 6,
+      "elev": 96
+    },
+    {
+      "km": 6.5,
+      "elev": 88
+    },
+    {
+      "km": 6.6,
+      "elev": 82
+    }
+  ]
+}

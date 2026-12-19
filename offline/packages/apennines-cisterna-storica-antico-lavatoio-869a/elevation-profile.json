@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cisterna-storica-antico-lavatoio-869a",
+  "distanceKm": 10.5,
+  "ascentM": 394,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 894
+    },
+    {
+      "km": 0.8,
+      "elev": 850
+    },
+    {
+      "km": 1.6,
+      "elev": 850
+    },
+    {
+      "km": 1.9,
+      "elev": 907
+    },
+    {
+      "km": 2.4,
+      "elev": 864
+    },
+    {
+      "km": 3.2,
+      "elev": 799
+    },
+    {
+      "km": 4,
+      "elev": 774
+    },
+    {
+      "km": 4.8,
+      "elev": 741
+    },
+    {
+      "km": 5.6,
+      "elev": 755
+    },
+    {
+      "km": 5.8,
+      "elev": 740
+    },
+    {
+      "km": 6.4,
+      "elev": 770
+    },
+    {
+      "km": 7.2,
+      "elev": 807
+    },
+    {
+      "km": 8,
+      "elev": 842
+    },
+    {
+      "km": 8.8,
+      "elev": 875
+    },
+    {
+      "km": 9.6,
+      "elev": 830
+    },
+    {
+      "km": 10.4,
+      "elev": 896
+    },
+    {
+      "km": 10.5,
+      "elev": 894
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-panigaro-lago-di-faggio-801c",
+  "distanceKm": 6.6,
+  "ascentM": 388,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 780
+    },
+    {
+      "km": 0.5,
+      "elev": 907
+    },
+    {
+      "km": 1,
+      "elev": 920
+    },
+    {
+      "km": 1.4,
+      "elev": 949
+    },
+    {
+      "km": 1.5,
+      "elev": 908
+    },
+    {
+      "km": 2,
+      "elev": 801
+    },
+    {
+      "km": 2.5,
+      "elev": 786
+    },
+    {
+      "km": 3,
+      "elev": 834
+    },
+    {
+      "km": 3.5,
+      "elev": 845
+    },
+    {
+      "km": 4,
+      "elev": 798
+    },
+    {
+      "km": 4.5,
+      "elev": 802
+    },
+    {
+      "km": 5,
+      "elev": 900
+    },
+    {
+      "km": 5.6,
+      "elev": 920
+    },
+    {
+      "km": 6,
+      "elev": 929
+    },
+    {
+      "km": 6.5,
+      "elev": 790
+    },
+    {
+      "km": 6.6,
+      "elev": 780
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-passo-serre-la-rasola-453",
+  "distanceKm": 6.8,
+  "ascentM": 469,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1474
+    },
+    {
+      "km": 0.5,
+      "elev": 1498
+    },
+    {
+      "km": 1,
+      "elev": 1391
+    },
+    {
+      "km": 1.6,
+      "elev": 1244
+    },
+    {
+      "km": 2.1,
+      "elev": 1156
+    },
+    {
+      "km": 2.6,
+      "elev": 1043
+    },
+    {
+      "km": 3.1,
+      "elev": 1037
+    },
+    {
+      "km": 3.3,
+      "elev": 1026
+    },
+    {
+      "km": 3.6,
+      "elev": 1030
+    },
+    {
+      "km": 4.1,
+      "elev": 1037
+    },
+    {
+      "km": 4.6,
+      "elev": 1117
+    },
+    {
+      "km": 5.1,
+      "elev": 1234
+    },
+    {
+      "km": 5.6,
+      "elev": 1364
+    },
+    {
+      "km": 6.1,
+      "elev": 1482
+    },
+    {
+      "km": 6.6,
+      "elev": 1491
+    },
+    {
+      "km": 6.8,
+      "elev": 1474
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lugano-san-zeno-nature-trail",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 414,
+    "highestPointM": 560,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 46.04012,
+    "lng": 8.932668,
+    "label": "Lamone-Cadempino railway station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The board rates the trail T2: rock outcrops and roots in places on the hill; take the descents steadily.",
+    "The last 140 m into Taverne run along the busy cantonal road: keep your dog on a short lead there and at the station.",
+    "About a third of the walk is on village lanes in Lamone and Taverne: keep your dog close for the odd car.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "San Zeno nature trail from Lamone to Taverne": "Il sentiero naturalistico San Zeno da Lamone a Taverne",
+    "Lamone-Cadempino railway station, the published start": "La stazione ferroviaria di Lamone-Cadempino, la partenza ufficiale",
+    "The board rates the trail T2: rock outcrops and roots in places on the hill; take the descents steadily.": "Il portale classifica il sentiero T2: in alcuni punti sulla collina ci sono rocce affioranti e radici; affronta le discese con passo regolare.",
+    "The last 140 m into Taverne run along the busy cantonal road: keep your dog on a short lead there and at the station.": "Gli ultimi 140 m fino a Taverne corrono lungo la trafficata strada cantonale: lì e alla stazione tieni il cane al guinzaglio corto.",
+    "About a third of the walk is on village lanes in Lamone and Taverne: keep your dog close for the odd car.": "Circa un terzo del percorso è su stradine di paese a Lamone e Taverne: tieni il cane vicino per qualche auto."
+  }
+}
