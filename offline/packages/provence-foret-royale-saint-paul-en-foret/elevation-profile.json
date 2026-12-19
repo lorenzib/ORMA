@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-foret-royale-saint-paul-en-foret",
+  "distanceKm": 8,
+  "ascentM": 133,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 214
+    },
+    {
+      "km": 0.6,
+      "elev": 200
+    },
+    {
+      "km": 1.2,
+      "elev": 211
+    },
+    {
+      "km": 1.8,
+      "elev": 225
+    },
+    {
+      "km": 2.4,
+      "elev": 246
+    },
+    {
+      "km": 3,
+      "elev": 267
+    },
+    {
+      "km": 3.6,
+      "elev": 295
+    },
+    {
+      "km": 4.2,
+      "elev": 307
+    },
+    {
+      "km": 4.4,
+      "elev": 323
+    },
+    {
+      "km": 4.8,
+      "elev": 295
+    },
+    {
+      "km": 5.4,
+      "elev": 290
+    },
+    {
+      "km": 6,
+      "elev": 270
+    },
+    {
+      "km": 6.6,
+      "elev": 212
+    },
+    {
+      "km": 7.1,
+      "elev": 194
+    },
+    {
+      "km": 7.2,
+      "elev": 196
+    },
+    {
+      "km": 7.8,
+      "elev": 215
+    },
+    {
+      "km": 8,
+      "elev": 213
+    }
+  ]
+}

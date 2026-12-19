@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-scorgiano-casa-giubileo",
+  "distanceKm": 9.3,
+  "ascentM": 272,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 281
+    },
+    {
+      "km": 0.7,
+      "elev": 277
+    },
+    {
+      "km": 1,
+      "elev": 260
+    },
+    {
+      "km": 1.4,
+      "elev": 297
+    },
+    {
+      "km": 2.1,
+      "elev": 358
+    },
+    {
+      "km": 2.8,
+      "elev": 410
+    },
+    {
+      "km": 3.5,
+      "elev": 444
+    },
+    {
+      "km": 4.3,
+      "elev": 505
+    },
+    {
+      "km": 4.6,
+      "elev": 524
+    },
+    {
+      "km": 4.8,
+      "elev": 508
+    },
+    {
+      "km": 5.6,
+      "elev": 462
+    },
+    {
+      "km": 6.2,
+      "elev": 428
+    },
+    {
+      "km": 6.9,
+      "elev": 378
+    },
+    {
+      "km": 7.6,
+      "elev": 315
+    },
+    {
+      "km": 8.4,
+      "elev": 263
+    },
+    {
+      "km": 9.1,
+      "elev": 266
+    },
+    {
+      "km": 9.3,
+      "elev": 281
+    }
+  ]
+}

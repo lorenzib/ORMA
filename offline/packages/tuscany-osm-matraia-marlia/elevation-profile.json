@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-matraia-marlia",
+  "distanceKm": 7.5,
+  "ascentM": 265,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 287
+    },
+    {
+      "km": 0.6,
+      "elev": 168
+    },
+    {
+      "km": 1.1,
+      "elev": 125
+    },
+    {
+      "km": 1.7,
+      "elev": 104
+    },
+    {
+      "km": 2.3,
+      "elev": 89
+    },
+    {
+      "km": 2.9,
+      "elev": 85
+    },
+    {
+      "km": 3.4,
+      "elev": 65
+    },
+    {
+      "km": 3.8,
+      "elev": 53
+    },
+    {
+      "km": 3.9,
+      "elev": 60
+    },
+    {
+      "km": 4.5,
+      "elev": 81
+    },
+    {
+      "km": 5,
+      "elev": 99
+    },
+    {
+      "km": 5.6,
+      "elev": 91
+    },
+    {
+      "km": 6.2,
+      "elev": 122
+    },
+    {
+      "km": 6.8,
+      "elev": 167
+    },
+    {
+      "km": 7.3,
+      "elev": 243
+    },
+    {
+      "km": 7.5,
+      "elev": 287
+    }
+  ]
+}

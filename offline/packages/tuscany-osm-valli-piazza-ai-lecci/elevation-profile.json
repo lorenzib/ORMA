@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-valli-piazza-ai-lecci",
+  "distanceKm": 7.6,
+  "ascentM": 238,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 259
+    },
+    {
+      "km": 0.6,
+      "elev": 352
+    },
+    {
+      "km": 1.2,
+      "elev": 409
+    },
+    {
+      "km": 1.8,
+      "elev": 379
+    },
+    {
+      "km": 2.3,
+      "elev": 332
+    },
+    {
+      "km": 2.9,
+      "elev": 333
+    },
+    {
+      "km": 3.5,
+      "elev": 317
+    },
+    {
+      "km": 4,
+      "elev": 329
+    },
+    {
+      "km": 4.6,
+      "elev": 333
+    },
+    {
+      "km": 5.1,
+      "elev": 333
+    },
+    {
+      "km": 5.8,
+      "elev": 368
+    },
+    {
+      "km": 6.3,
+      "elev": 401
+    },
+    {
+      "km": 6.9,
+      "elev": 372
+    },
+    {
+      "km": 7.5,
+      "elev": 298
+    },
+    {
+      "km": 7.6,
+      "elev": 259
+    }
+  ]
+}

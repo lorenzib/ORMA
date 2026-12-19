@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-collio-colomba",
+  "distanceKm": 10.3,
+  "ascentM": 770,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 275
+    },
+    {
+      "km": 0.8,
+      "elev": 352
+    },
+    {
+      "km": 1.6,
+      "elev": 432
+    },
+    {
+      "km": 2.4,
+      "elev": 545
+    },
+    {
+      "km": 3.1,
+      "elev": 715
+    },
+    {
+      "km": 3.9,
+      "elev": 890
+    },
+    {
+      "km": 4.7,
+      "elev": 956
+    },
+    {
+      "km": 5.1,
+      "elev": 1031
+    },
+    {
+      "km": 5.4,
+      "elev": 1000
+    },
+    {
+      "km": 6.2,
+      "elev": 947
+    },
+    {
+      "km": 6.9,
+      "elev": 783
+    },
+    {
+      "km": 7.8,
+      "elev": 570
+    },
+    {
+      "km": 8.5,
+      "elev": 465
+    },
+    {
+      "km": 9.3,
+      "elev": 378
+    },
+    {
+      "km": 10.1,
+      "elev": 303
+    },
+    {
+      "km": 10.3,
+      "elev": 275
+    }
+  ]
+}

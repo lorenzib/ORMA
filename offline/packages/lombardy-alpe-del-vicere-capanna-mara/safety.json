@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-del-vicere-capanna-mara",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 273,
+    "highestPointM": 1123,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.826522,
+    "lng": 9.189271,
+    "label": "Alpe del Vicerè, Erba, where waymarked path 23 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Capanna Mara from Alpe del Vicerè": "Dall’Alpe del Vicerè alla Capanna Mara",
+    "Alpe del Vicerè, Erba, where waymarked path 23 starts": "Alpe del Vicerè, Erba, dove parte il sentiero 23",
+    "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

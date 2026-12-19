@@ -1013,16 +1013,6 @@ html.orma-app #liMoveSearch{display:none !important;}
 }
 
 
-/* "Record in the app" on a computer (owner, 11 and 14 Dec 2026). Hidden on a
-   phone and in the app, where Record is a tab of its own. */
-#returningCustomerHomepage #liGetAppBtn,#returningCustomerHomepage #liGetAppMenu{display:none;}
-@media (min-width:701px){
-  html:not(.orma-app) #returningCustomerHomepage #liGetAppBtn{display:inline-flex;border-radius:var(--radius-pill);}
-  html:not(.orma-app) #returningCustomerHomepage #liGetAppMenu:not([hidden]){display:block;left:auto;right:0;width:300px;padding:14px 16px 16px;}
-}
-.li-getapp-title{margin:4px 0 6px;font:600 15px/1.3 'Bricolage Grotesque',sans-serif;color:var(--ink);}
-.li-getapp-text{margin:0;font:400 13px/1.5 'Inter',sans-serif;color:var(--ink-soft);}
-.li-getapp-store{display:inline-flex;align-items:center;min-height:40px;margin-top:12px;padding:8px 16px;border-radius:var(--radius-pill);background:var(--brand-green);color:#fff;font:600 13px 'Inter',sans-serif;text-decoration:none;}
 
 /* ---- Computer website: a tighter top (owner, 14 Dec 2026) ----
    The list's "369 trails", Show all trails, Sort and Saved sat in a 90px
