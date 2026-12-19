@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-pontet-chalets-de-bramousse",
   "name": "Chalets de Bramousse from Le Pontet",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:18:53.215Z",
+  "version": "2026.12.17-beta.2",
+  "generatedAt": "2026-12-17T04:51:26.781Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 283980,
@@ -217,7 +217,7 @@
       "label": "Chalets de Bramousse from Le Pontet routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 54243,
-      "sha256": "107af6da868200ab3f3508e887cd82ddc04c449e48b839f7d39243fe5301dbde"
+      "sha256": "e2039fb258a1c0cc6c6e397a232ce4e12d579c5c5c8e10cb1de03f434526a8df"
     },
     {
       "role": "elevation-profile",
@@ -225,7 +225,7 @@
       "label": "Chalets de Bramousse from Le Pontet stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 954,
-      "sha256": "20b51f64d00e78019654fd8dd3503e1f8a23de6e2c7fc52876d45a83b9c44fe8"
+      "sha256": "ea0d145fc0168db0cc7ad0ba998cc2135c0f49b36ec3786bbd159a70737b8d0c"
     },
     {
       "role": "safety",
@@ -233,7 +233,7 @@
       "label": "Chalets de Bramousse from Le Pontet safety information",
       "url": "safety.json",
       "bytes": 1739,
-      "sha256": "a07e22ed88f54212e03ee3d9df558f208ba45e41741abbe1cb93c8b363ffd8f0"
+      "sha256": "f171b5a6d9d24e405dd0e5e8e1e48ffabd3634f24e298c0091a89af117571615"
     }
   ]
 }

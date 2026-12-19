@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-256315297",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 8.7,
+    "ascentM": 605,
+    "highestPointM": 1174,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 44
+  },
+  "trailhead": {
+    "lat": 46.728844,
+    "lng": 7.670872,
+    "label": "The Oberhofen, Wichterheer bus stop by Lake Thun, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb up the Gass and the Riderbach gorge is steep, with steps: take it slowly with an older dog.",
+    "The walk starts by the lakeside main road in Oberhofen: keep your dog on a lead while crossing it and on the village lanes.",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Oberhofen to the Niesenbänkli above Lake Thun": "Da Oberhofen al Niesenbänkli sopra il lago di Thun",
+    "The Oberhofen, Wichterheer bus stop by Lake Thun, the published start": "La fermata Oberhofen, Wichterheer sul lago di Thun, la partenza ufficiale",
+    "The climb up the Gass and the Riderbach gorge is steep, with steps: take it slowly with an older dog.": "La salita per la Gass e la gola del Riderbach è ripida, con gradini: procedi con calma con un cane anziano.",
+    "The walk starts by the lakeside main road in Oberhofen: keep your dog on a lead while crossing it and on the village lanes.": "Il percorso parte accanto alla strada principale lungo il lago a Oberhofen: tieni il cane al guinzaglio quando la attraversi e sulle stradine del paese.",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-65360968",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 120,
+    "highestPointM": 1515,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 26
+  },
+  "trailhead": {
+    "lat": 46.518746,
+    "lng": 8.618168,
+    "label": "Nante, the hamlet above Airolo, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In winter the path may be snowy or icy: wear good boots and check that it is prepared before you go.",
+    "The loop crosses the Alpe di Ravina – Garzonera wildlife rest zone: from 24 December to 31 March stay on the marked route, as the board also asks.",
+    "The start in Nante is on the Via Nante road: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Nante – Alpe Nuova forest loop above Airolo": "Sentiero Nante – Alpe Nuova sopra Airolo",
+    "Nante, the hamlet above Airolo, the published start": "Nante, il nucleo sopra Airolo, la partenza ufficiale",
+    "In winter the path may be snowy or icy: wear good boots and check that it is prepared before you go.": "D’inverno il sentiero può essere innevato o ghiacciato: porta buoni scarponi e verifica che sia battuto prima di partire.",
+    "The loop crosses the Alpe di Ravina – Garzonera wildlife rest zone: from 24 December to 31 March stay on the marked route, as the board also asks.": "L’anello attraversa la zona di tranquillità per la fauna Alpe di Ravina – Garzonera: dal 24 dicembre al 31 marzo resta sul percorso segnalato, come chiede anche il portale.",
+    "The start in Nante is on the Via Nante road: keep your dog on a lead there.": "La partenza a Nante è sulla Via Nante: lì tieni il cane al guinzaglio."
+  }
+}

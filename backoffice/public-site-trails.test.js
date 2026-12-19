@@ -981,11 +981,36 @@ describe('the existing-site verification boundary',()=>{
     // Then 3377 and 3375 with 29 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 6).
-    // Then 3379 and 3377 with two photo-held Upper Engadin walks built with
+    // Then 3374 and 3372 with 39 walks from the SAT path register in
+    // Trentino (Valsugana, Trento and the Bondone, Fiemme, Primiero, Val di
+    // Sole, Cembra and the Brenta), drawn from the OSM waymarked line with
+    // figures measured by ORMA (OSM east lane).
+    // Then 3373 and 3371 without Santo Stefano d'Aveto to Passo della Roncalla,
+    // a duplicate of the Monte Maggiorasca walk (redirects there).
+    // Then 3384 and 3382 with more walks in Provence & Côte d’Azur: the
+    // hills of the Vaucluse, from the Luberon and the Monts de Vaucluse to
+    // the Dentelles and the foot of the Ventoux.
+    // Then 3398 and 3396 with fourteen photo-held Swiss walks built with
+    // their route map (holds-switzerland-1): Heiligenschwendi, Saanenmöser,
+    // Kandersteg, Trun, Vella, Surcuolm, Rueun, Schwanden, Oberhofen,
+    // Bönigen, Mathon, Malvaglia and Nante.
+    // Then 3411 and 3409 with thirteen Swiss walks held only for a photo,
+    // built with their route map: the Selvasecca reserve on the Lucomagno,
+    // four walks at Grimmialp and Riedli in the Diemtigtal, the
+    // Montecenerino, the Cascata del Botto and the San Zeno trail in
+    // Ticino, Wilerallmi – Oberbärgli above Lake Thun, the Guschachopf and
+    // the Chapfensee in Heidiland, and two loops at Chandolin.
+    // Then 3412 and 3410 with 1 walk on a CAI waymarked path that no
+    // published register lists (OSM east lane)
+    // Then 3467 and 3465 with 55 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 2).
+    // Then 3483 and 3481 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3485 and 3483 with two photo-held Upper Engadin walks built with
     // their route map (holds-leftovers-1): the Gravatscha floodplain loop
     // at Bever and the La Punt – Madulain forest nature trail.
-    expect(catalogue).toHaveLength(3379);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3377);
+    expect(catalogue).toHaveLength(3485);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3483);
   });
 
   test('requires the artwork the public trail page needs',()=>{

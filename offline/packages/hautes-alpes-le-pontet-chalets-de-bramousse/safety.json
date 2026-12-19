@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-pontet-chalets-de-bramousse",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-17T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -35,7 +35,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-15",
+      "downloadedAt": "2026-12-17",
       "licence": "ODbL"
     }
   ],

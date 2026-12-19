@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-25084699",
+  "generatedAt": "2026-12-18T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.7,
+    "ascentM": 290,
+    "highestPointM": 1275,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 2
+  },
+  "trailhead": {
+    "lat": 46.517297,
+    "lng": 7.311078,
+    "label": "Saanenmöser railway station, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Almost no shade on the whole walk: on a hot day start early and carry plenty of water for your dog.",
+    "About a third of the walk is on quiet lanes and service roads between the chalets: keep your dog close there.",
+    "Saanenmöser station is the start: keep your dog on a lead on the platform and while crossing the railway.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-18",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Panorama path from Saanenmöser to Gstaad": "Sentiero panoramico da Saanenmöser a Gstaad",
+    "Saanenmöser railway station, the published start": "La stazione di Saanenmöser, la partenza ufficiale",
+    "Almost no shade on the whole walk: on a hot day start early and carry plenty of water for your dog.": "Quasi nessuna ombra su tutto il percorso: nelle giornate calde parti presto e porta molta acqua per il cane.",
+    "About a third of the walk is on quiet lanes and service roads between the chalets: keep your dog close there.": "Circa un terzo del percorso è su tranquille stradine e strade di servizio tra gli chalet: lì tieni il cane vicino.",
+    "Saanenmöser station is the start: keep your dog on a lead on the platform and while crossing the railway.": "La partenza è alla stazione di Saanenmöser: tieni il cane al guinzaglio sul marciapiede e quando attraversi la ferrovia."
+  }
+}

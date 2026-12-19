@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-chiesa-di-santa-maria-assunta-tre-casoni-131",
+  "distanceKm": 7.4,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 403
+    },
+    {
+      "km": 0.6,
+      "elev": 456
+    },
+    {
+      "km": 1.2,
+      "elev": 540
+    },
+    {
+      "km": 1.7,
+      "elev": 620
+    },
+    {
+      "km": 2.3,
+      "elev": 650
+    },
+    {
+      "km": 2.8,
+      "elev": 698
+    },
+    {
+      "km": 3.4,
+      "elev": 689
+    },
+    {
+      "km": 3.9,
+      "elev": 681
+    },
+    {
+      "km": 4.4,
+      "elev": 700
+    },
+    {
+      "km": 4.5,
+      "elev": 711
+    },
+    {
+      "km": 5,
+      "elev": 669
+    },
+    {
+      "km": 5.6,
+      "elev": 635
+    },
+    {
+      "km": 6.1,
+      "elev": 550
+    },
+    {
+      "km": 6.7,
+      "elev": 486
+    },
+    {
+      "km": 7.3,
+      "elev": 411
+    },
+    {
+      "km": 7.4,
+      "elev": 403
+    }
+  ]
+}

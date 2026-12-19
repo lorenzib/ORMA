@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-mulino-della-piagna-pineto-670a",
+  "distanceKm": 4.7,
+  "ascentM": 243,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 458
+    },
+    {
+      "km": 0.4,
+      "elev": 463
+    },
+    {
+      "km": 0.7,
+      "elev": 501
+    },
+    {
+      "km": 1.1,
+      "elev": 579
+    },
+    {
+      "km": 1.4,
+      "elev": 620
+    },
+    {
+      "km": 1.8,
+      "elev": 658
+    },
+    {
+      "km": 2,
+      "elev": 681
+    },
+    {
+      "km": 2.1,
+      "elev": 673
+    },
+    {
+      "km": 2.5,
+      "elev": 674
+    },
+    {
+      "km": 2.9,
+      "elev": 657
+    },
+    {
+      "km": 3.2,
+      "elev": 629
+    },
+    {
+      "km": 3.6,
+      "elev": 593
+    },
+    {
+      "km": 3.9,
+      "elev": 512
+    },
+    {
+      "km": 4.3,
+      "elev": 474
+    },
+    {
+      "km": 4.6,
+      "elev": 452
+    },
+    {
+      "km": 4.7,
+      "elev": 458
+    }
+  ]
+}

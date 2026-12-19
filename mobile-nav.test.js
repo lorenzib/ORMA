@@ -41,22 +41,28 @@ describe('shared navigation hardening', () => {
     expect(nav.querySelectorAll('.topbar-search')).toHaveLength(1);
   });
 
-  // Owner, 7 Dec 2026: four plain tabs, as in the outdoor apps people know.
-  test('the hamburger is gone; phones get a four-tab bar with the current section marked', () => {
+  // Owner, 17 Dec 2026: the bottom tabs are the app's alone. A phone browser
+  // has its own toolbar there, and no trail website stacks a second bar on it.
+  test('the website has no bottom tab bar; the app keeps its four tabs', () => {
     expect(document.querySelector('.mobile-nav-toggle')).toBeNull();
-    const bar = document.querySelector('.site-tabbar');
+    expect(document.querySelector('.site-tabbar')).toBeNull();
+    expect(document.body.classList.contains('has-site-tabbar')).toBe(false);
+    expect(mobileNav).toContain("if(!inApp) return;\n      tabbarMode = true;");
+    const frame = document.createElement('iframe');
+    document.body.appendChild(frame);
+    const app = frame.contentWindow;
+    app.localStorage.clear();
+    app.document.documentElement.classList.add('orma-app');
+    app.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>';
+    app.eval(mobileNav);
+    const bar = app.document.querySelector('.site-tabbar');
     expect(bar).not.toBeNull();
-    expect(document.body.classList.contains('has-site-tabbar')).toBe(true);
-    expect([...bar.querySelectorAll('a')].map(a => [a.textContent, a.getAttribute('href')])).toEqual([
-      ['Explore', './?view=explore'],
-      ['Saved', 'saved.html'],
-      ['Record', 'walk.html'],
-      ['Journal', 'journal.html'],
-    ]);
+    expect([...bar.querySelectorAll('a')].map(a => a.textContent)).toEqual(['Explore', 'Saved', 'Record', 'Journal']);
     bar.querySelectorAll('a').forEach(a => expect(a.querySelector('svg')).not.toBeNull());
     // Owner, 10 Dec 2026: Saved is a member's tab, so a guest sees three.
     expect([...bar.querySelectorAll('a')].filter(a => a.style.display !== 'none').map(a => a.textContent))
       .toEqual(['Explore', 'Record', 'Journal']);
+    frame.remove();
   });
 
   // Owner, 10 Dec 2026: no Saved for a guest anywhere, and the My walks
@@ -81,11 +87,9 @@ describe('shared navigation hardening', () => {
     const shown = () => [...doc.querySelectorAll('.hp-footer-grid > div:nth-child(4) a')]
       .filter(a => a.style.display !== 'none').map(a => a.textContent);
     const heading = () => doc.querySelector('.hp-footer-grid > div:nth-child(4) > .hp-footer-h').textContent;
-    const tabs = () => [...doc.querySelectorAll('.site-tabbar a')].filter(a => a.style.display !== 'none').map(a => a.textContent);
 
     expect(heading()).toBe('On the trail');
     expect(shown()).toEqual(['Offline maps', 'Record a walk', 'Draw a route', 'Log in to keep your walks']);
-    expect(tabs()).not.toContain('Saved');
     // The log-in line opens the header's own dialog rather than leaving the page.
     let opened = 0;
     isolated.DoloPawsAuthUI = { openLogin(){ opened += 1; } };
@@ -99,7 +103,6 @@ describe('shared navigation hardening', () => {
     isolated.dispatchEvent(new isolated.CustomEvent('dolopaws-auth-changed', { detail:{ user:{ uid:'u1' } } }));
     expect(heading()).toBe('My walks');
     expect(shown()).toEqual(['My walks', 'Saved trails', 'Offline maps', 'Record a walk', 'Draw a route']);
-    expect(tabs()).toContain('Saved');
     expect([...doc.querySelectorAll('.topnav .links > a')].map(a => a.textContent)).toContain('Saved');
   });
 
@@ -346,8 +349,11 @@ describe('shared navigation hardening', () => {
     // Saved, Downloaded and Recently viewed are this dog's things, under the
     // dog pill. Saved was built but never appended for a fortnight.
     const menu = isolated.document.querySelector('.nav-dogmenu');
-    expect([...menu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(expect.arrayContaining(['saved.html', 'downloads.html']));
+    // Since 16 Dec 2026 Saved and Offline maps are not repeated here: Saved
+    // is in the top bar and holds the offline maps.
+    const menuLinks = [...menu.querySelectorAll('a')].map(a => a.getAttribute('href'));
+    expect(menuLinks).not.toContain('saved.html');
+    expect(menuLinks).not.toContain('downloads.html');
     const kicks = [...menu.querySelectorAll('.nav-dogmenu-kick')].map(kick => kick.textContent);
     expect(kicks).toContain('Recently viewed');
     const recent = [...menu.querySelectorAll('a')]
@@ -551,7 +557,9 @@ describe('shared navigation hardening', () => {
     expect(guest.links.querySelectorAll('.nav-menubtn')).toHaveLength(1);
     expect(guestMenu.hidden).toBe(true);
     expect([...guestMenu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html', 'downloads.html']);
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html', 'downloads.html', 'walk.html']);
+    // Record is a line in the menu that says where recording lives (17 Dec 2026).
+    expect(guestMenu.querySelector('a[href="walk.html"]').textContent).toBe('Record a walk: get the app');
     expect(guestMenu.querySelector('[aria-current="page"]').getAttribute('href')).toBe('collections.html');
     guest.links.querySelector('.nav-menubtn').click();
     expect(guestMenu.hidden).toBe(false);
@@ -560,7 +568,7 @@ describe('shared navigation hardening', () => {
 
     const member = freshNav('/saved.html', { name:'Eddie', dogs:[] });
     expect([...member.links.querySelectorAll('.nav-phonemenu a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html', 'downloads.html',
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html', 'downloads.html', 'walk.html',
         'account.html#notifications', 'account.html#details', 'account.html?logout=1']);
     member.frame.remove();
 
@@ -719,6 +727,7 @@ describe('shared navigation hardening', () => {
     const isolated = frame.contentWindow;
     isolated.localStorage.clear();
     isolated.localStorage.setItem('dolopaws-pending-dog-profile', JSON.stringify({ name:'Pippy Belle' }));
+    isolated.document.documentElement.classList.add('orma-app');
     isolated.document.body.innerHTML = '<nav class="topnav"><a class="brand" href="/">ORMA</a><div class="links"></div></nav>';
     isolated.eval(mobileNav);
     const tab = isolated.document.querySelector('.site-tab--dog');

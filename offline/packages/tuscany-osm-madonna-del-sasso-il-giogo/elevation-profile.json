@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-madonna-del-sasso-il-giogo",
+  "distanceKm": 3.7,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 566
+    },
+    {
+      "km": 0.3,
+      "elev": 606
+    },
+    {
+      "km": 0.6,
+      "elev": 648
+    },
+    {
+      "km": 0.8,
+      "elev": 705
+    },
+    {
+      "km": 1.1,
+      "elev": 760
+    },
+    {
+      "km": 1.4,
+      "elev": 778
+    },
+    {
+      "km": 1.7,
+      "elev": 864
+    },
+    {
+      "km": 1.8,
+      "elev": 870
+    },
+    {
+      "km": 1.9,
+      "elev": 864
+    },
+    {
+      "km": 2.2,
+      "elev": 817
+    },
+    {
+      "km": 2.5,
+      "elev": 773
+    },
+    {
+      "km": 2.8,
+      "elev": 722
+    },
+    {
+      "km": 3,
+      "elev": 662
+    },
+    {
+      "km": 3.3,
+      "elev": 616
+    },
+    {
+      "km": 3.6,
+      "elev": 575
+    },
+    {
+      "km": 3.7,
+      "elev": 566
+    }
+  ]
+}

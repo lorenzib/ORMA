@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "diemtigtal-grimmimutz-adventure-trail",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 186,
+    "highestPointM": 1422,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.565899,
+    "lng": 7.478978,
+    "label": "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A children’s play trail, busy with families at weekends and in the holidays: keep your dog close and on a lead by the play stations and the barbecue places.",
+    "The path runs beside the Senggibach: keep your dog out of the stream where the banks are steep.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grimmimutz adventure trail at Grimmialp": "Il percorso avventura Grimmimutz alla Grimmialp",
+    "Senggiweid at Grimmialp, by the Grimmimutz InfoPoint, the published start": "Senggiweid alla Grimmialp, presso l’InfoPoint del percorso Grimmimutz, la partenza ufficiale",
+    "A children’s play trail, busy with families at weekends and in the holidays: keep your dog close and on a lead by the play stations and the barbecue places.": "Un percorso gioco per bambini, affollato di famiglie nei fine settimana e nelle vacanze: tieni il cane vicino e al guinzaglio presso le postazioni gioco e le aree per grigliare.",
+    "The path runs beside the Senggibach: keep your dog out of the stream where the banks are steep.": "Il sentiero corre accanto al Senggibach: tieni il cane fuori dal torrente dove le sponde sono ripide."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-scopeti-monte-di-pomino",
+  "distanceKm": 11.8,
+  "ascentM": 733,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 129
+    },
+    {
+      "km": 0.9,
+      "elev": 264
+    },
+    {
+      "km": 1.8,
+      "elev": 375
+    },
+    {
+      "km": 2.7,
+      "elev": 451
+    },
+    {
+      "km": 3.6,
+      "elev": 597
+    },
+    {
+      "km": 4.5,
+      "elev": 698
+    },
+    {
+      "km": 5.4,
+      "elev": 793
+    },
+    {
+      "km": 5.9,
+      "elev": 865
+    },
+    {
+      "km": 6.2,
+      "elev": 835
+    },
+    {
+      "km": 7.1,
+      "elev": 721
+    },
+    {
+      "km": 8,
+      "elev": 628
+    },
+    {
+      "km": 8.9,
+      "elev": 494
+    },
+    {
+      "km": 9.8,
+      "elev": 382
+    },
+    {
+      "km": 10.7,
+      "elev": 306
+    },
+    {
+      "km": 11.6,
+      "elev": 170
+    },
+    {
+      "km": 11.8,
+      "elev": 129
+    }
+  ]
+}
