@@ -16893,6 +16893,371 @@
       "slug": "badia-a-taona-to-santo-stefano-a-monachino",
       "gloss": "path 117 from Badia a Taona down through the woods and open slopes of the Pistoia mountains to Santo Stefano a Monachino, and back the same way"
     },
+    "borso-del-grappa-osmcai-196-casera-de-usea": {
+      "name": "Casera de Usea from Viei",
+      "slug": "casera-de-usea-viei",
+      "gloss": "CAI path 196 from Viei in the Monte Grappa, up through the woods to Casera de Usea, and back the same way"
+    },
+    "revine-lago-osmcai-1032-pian-de-le-femene": {
+      "name": "Pian de le Femene from Revine Lago",
+      "slug": "pian-de-le-femene-revine-lago",
+      "gloss": "CAI path 1032 from Revine Lago in the Valbelluna – Valmorel, up through the woods, past Castegne Maor, to Pian de le Femene, and back the same way"
+    },
+    "tambre-osmcai-922-pian-canaie": {
+      "name": "Pian Canaie from Malga di Col Indes",
+      "slug": "pian-canaie-malga-di-col-indes",
+      "gloss": "CAI path 922 from Malga di Col Indes in the Alpago – Cansiglio, up through the woods, past Casera Palantina and Col de Cuc, to Pian Canaie, and back the same way"
+    },
+    "chies-d-alpago-osmcai-979-bivacco-toffolon": {
+      "name": "Bivacco Toffolon from Casera Pian Formosa",
+      "slug": "bivacco-toffolon-casera-pian-formosa",
+      "gloss": "CAI path 979 from Casera Pian Formosa in the Alpago – Cansiglio, up over open pastures and slopes to Bivacco Toffolon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-201-ponte-su-ru-felizon": {
+      "name": "Ponte Su Ru Felizon from Val Granda",
+      "slug": "ponte-su-ru-felizon-val-granda",
+      "gloss": "CAI path 201 from Val Granda in the Ampezzo, up through the woods to Ponte Su Ru Felizon, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora": {
+      "name": "Sotto Passo Posporcora from Cadin di Sopra",
+      "slug": "sotto-passo-posporcora-cadin-di-sopra",
+      "gloss": "CAI path 409 from Cadin di Sopra in the Ampezzo, along through the woods to Sotto Passo Posporcora, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-416-lago-ghedina": {
+      "name": "Lago Ghedina from Brite de Val",
+      "slug": "lago-ghedina-brite-de-val",
+      "gloss": "CAI path 416 from Brite de Val in the Ampezzo, up through the woods to Lago Ghedina, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie": {
+      "name": "Rifugio Col Drusciè from Ronco",
+      "slug": "rifugio-col-druscie-ronco",
+      "gloss": "CAI path 413 from Ronco in the Ampezzo, up through the woods to Rifugio Col Drusciè, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-410-baita-pie-tofana": {
+      "name": "Baita Piè Tofana from Ciadin de Sora",
+      "slug": "baita-pie-tofana-ciadin-de-sora",
+      "gloss": "CAI path 410 from Ciadin de Sora in the Ampezzo, up through woods and clearings, past Pian de Ra Zestes, to Baita Piè Tofana, and back the same way"
+    },
+    "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana": {
+      "name": "Piè Tofana loop",
+      "slug": "pie-tofana-loop",
+      "gloss": "CAI path 405, a loop from Ristorante Piè Tofana through woods and open meadows, past Rifugio Duca D'Aosta, and back to the start"
+    },
+    "comelico-superiore-osmcai-147-casera-silvella": {
+      "name": "Casera Silvella from Casamazzagno",
+      "slug": "casera-silvella-casamazzagno",
+      "gloss": "CAI path 147 from Casamazzagno in the Comelico, down through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casera Silvella, and back the same way"
+    },
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "name": "Sentiero dei Folletti loop from Subit",
+      "slug": "sentiero-dei-folletti-subit",
+      "gloss": "Attimis–Faedis path A11, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a12-sentiero-della-strega": {
+      "name": "Sentiero della Strega loop from Subit",
+      "slug": "sentiero-della-strega-subit",
+      "gloss": "Attimis–Faedis path A12, a loop from Subit through the woods and back to the start"
+    },
+    "attimis-path-a13-chiesa-di-sant-anna": {
+      "name": "Chiesa di Sant'Anna from Subit",
+      "slug": "chiesa-di-sant-anna-subit",
+      "gloss": "Attimis–Faedis path A13 from Subit in the Valli del Torre, along through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way"
+    },
+    "tuscany-osm-figline-bagnolo-di-sopra": {
+      "name": "Figline to Bagnolo di Sopra",
+      "slug": "figline-to-bagnolo-di-sopra",
+      "gloss": "path 412B from Figline across through the woods and open slopes of the hills to Bagnolo di Sopra, and back the same way"
+    },
+    "tuscany-osm-cascina-di-spedaletto-culipiana": {
+      "name": "Cascina di Spedaletto to Culipiana",
+      "slug": "cascina-di-spedaletto-to-culipiana",
+      "gloss": "path 413 from Cascina di Spedaletto up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Culipiana, and back the same way"
+    },
+    "tuscany-osm-pietrabuona-sant-anna": {
+      "name": "Pietrabuona to Sant’Anna",
+      "slug": "pietrabuona-to-sant-anna",
+      "gloss": "path 255 from Pietrabuona up through the woods and open slopes of the Svizzera Pesciatina to Sant’Anna, past Medicina, and back the same way"
+    },
+    "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
+      "name": "Sasso di Bibbio to Faggio di San Giuseppe",
+      "slug": "sasso-di-bibbio-to-faggio-di-san-giuseppe",
+      "gloss": "path 427A from Sasso di Bibbio up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Faggio di San Giuseppe, and back the same way"
+    },
+    "tuscany-osm-acquadalto-loop": {
+      "name": "Acquadalto loop",
+      "slug": "acquadalto-loop",
+      "gloss": "a loop on path 40 from Acquadalto, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-casoli-lucchio": {
+      "name": "Casoli loop",
+      "slug": "casoli-loop",
+      "gloss": "a loop on path 386 from Casoli, past Via della Sambuca, through the woods and open slopes of the Val di Lima and the Serchio valley"
+    },
+    "tuscany-osm-pontenano-abetina-dei-bardi": {
+      "name": "Pontenano to Abetina dei Bardi",
+      "slug": "pontenano-to-abetina-dei-bardi",
+      "gloss": "path 946 from Pontenano up through the woods and open slopes of the Pratomagno to Abetina dei Bardi, and back the same way"
+    },
+    "tuscany-osm-castello-di-valenzano-il-casotto": {
+      "name": "Castello di Valenzano loop",
+      "slug": "castello-di-valenzano-loop",
+      "gloss": "a loop on path 016 from Castello di Valenzano, through the woods and open slopes of the Casentino"
+    },
+    "tuscany-osm-chitignano-sgolo-del-rogai": {
+      "name": "Chitignano to Sgolo del Rogai",
+      "slug": "chitignano-to-sgolo-del-rogai",
+      "gloss": "path 028 from Chitignano up through the woods and open slopes of the Casentino to Sgolo del Rogai, and back the same way"
+    },
+    "tuscany-osm-fonte-del-baregno-l-imposto": {
+      "name": "Fonte del Baregno to L’Imposto",
+      "slug": "fonte-del-baregno-to-l-imposto",
+      "gloss": "path 013 from Fonte del Baregno up through the woods and open slopes of the Casentino to L’Imposto, and back the same way"
+    },
+    "tuscany-osm-giuliano-casa-taverni": {
+      "name": "Giuliano to Casa Taverni",
+      "slug": "giuliano-to-casa-taverni",
+      "gloss": "path 011 from Giuliano up through the woods and open slopes of the Casentino to Casa Taverni, and back the same way"
+    },
+    "tuscany-osm-casa-magona-casa-giuncaine": {
+      "name": "Casa Magona to Casa Giuncaine",
+      "slug": "casa-magona-to-casa-giuncaine",
+      "gloss": "path 931A from Casa Magona across through the woods and open slopes of the Casentino to Casa Giuncaine, and back the same way"
+    },
+    "telve-sat-e374-malga-d-ezze": {
+      "name": "Malga d'Ezze from Malga Valtrighetta",
+      "slug": "malga-d-ezze-malga-valtrighetta",
+      "gloss": "SAT path 374 from Malga Valtrighetta in the Valsugana, up through woods and open meadows, past Orto Botanico and Baito Agnelezza, to Malga d'Ezze, and back the same way"
+    },
+    "tuscany-osm-palazzo-del-pero-crocina": {
+      "name": "Palazzo del Pero to Crocina",
+      "slug": "palazzo-del-pero-to-crocina",
+      "gloss": "path 156 from Palazzo del Pero up through the woods and open slopes of the Valtiberina and the Arezzo hills to Crocina, and back the same way"
+    },
+    "tuscany-osm-rigutino-monte-lignano": {
+      "name": "Rigutino to Monte Lignano",
+      "slug": "rigutino-to-monte-lignano",
+      "gloss": "path 145 from Rigutino up through the woods and open slopes of the Valtiberina and the Arezzo hills to Monte Lignano, and back the same way"
+    },
+    "tuscany-osm-toppole-anghiari": {
+      "name": "Toppole to Anghiari",
+      "slug": "toppole-to-anghiari",
+      "gloss": "path 106 from Toppole down through the woods and open slopes of the Valtiberina and the Arezzo hills to Anghiari, and back the same way"
+    },
+    "tuscany-osm-quarantola-monte-castellaccio": {
+      "name": "Quarantola to Monte Castellaccio",
+      "slug": "quarantola-to-monte-castellaccio",
+      "gloss": "path 131A from Quarantola across through the woods and open slopes of the Valtiberina and the Arezzo hills to Monte Castellaccio, and back the same way"
+    },
+    "tuscany-osm-pomaio-alpe-di-poti": {
+      "name": "Pomaio to Alpe di Poti",
+      "slug": "pomaio-to-alpe-di-poti",
+      "gloss": "path 133 from Pomaio up through the woods and open slopes of the Valtiberina and the Arezzo hills to Alpe di Poti, and back the same way"
+    },
+    "tuscany-osm-germagnano-loop": {
+      "name": "Germagnano loop",
+      "slug": "germagnano-loop",
+      "gloss": "a loop on path 806B from Germagnano, through the woods and open slopes of the Valtiberina and the Arezzo hills"
+    },
+    "tuscany-osm-tifi-croce-coperta": {
+      "name": "Tifi to Croce Coperta",
+      "slug": "tifi-to-croce-coperta",
+      "gloss": "path 088 from Tifi up through the woods and open slopes of the Valtiberina and the Arezzo hills to Croce Coperta, and back the same way"
+    },
+    "cison-di-valmarino-cai-tv1031-passo-scaletta": {
+      "name": "Passo Scaletta from Capitello Santa Ottilia",
+      "slug": "passo-scaletta-capitello-santa-ottilia",
+      "gloss": "CAI path 1031 from Capitello Santa Ottilia in the Vallata – Prealpi Trevigiane, up through the woods to Passo Scaletta, and back the same way"
+    },
+    "tuscany-osm-calci-campo-di-croce": {
+      "name": "Calci to Campo di Croce",
+      "slug": "calci-to-campo-di-croce",
+      "gloss": "path 131 from Calci up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-castelmaggiore-monte-cascetto": {
+      "name": "Castelmaggiore to Monte Cascetto",
+      "slug": "castelmaggiore-to-monte-cascetto",
+      "gloss": "path 135 from Castelmaggiore up through the woods and open slopes of Monte Pisano to Monte Cascetto, past Tre Colli and Bisantola, and back the same way"
+    },
+    "tuscany-osm-certosa-di-calci-prato-a-giovo": {
+      "name": "Certosa di Calci to Prato a Giovo",
+      "slug": "certosa-di-calci-to-prato-a-giovo",
+      "gloss": "path 141 from Certosa di Calci up through the woods and open slopes of Monte Pisano to Prato a Giovo, past Montemagno, and back the same way"
+    },
+    "tuscany-osm-noce-prato-a-ceccottino": {
+      "name": "Noce to Prato a Ceccottino",
+      "slug": "noce-to-prato-a-ceccottino",
+      "gloss": "path 145 from Noce up through the woods and open slopes of Monte Pisano to Prato a Ceccottino, past Col Focetta, and back the same way"
+    },
+    "tuscany-osm-buti-prato-a-giovo": {
+      "name": "Buti to Prato a Giovo",
+      "slug": "buti-to-prato-a-giovo",
+      "gloss": "path 146 from Buti up through the woods and open slopes of Monte Pisano to Prato a Giovo, and back the same way"
+    },
+    "tuscany-osm-panicale-col-di-cincia": {
+      "name": "Panicale to Col di Cincia",
+      "slug": "panicale-to-col-di-cincia",
+      "gloss": "path 148A from Panicale up through the woods and open slopes of Monte Pisano to Col di Cincia, and back the same way"
+    },
+    "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
+      "name": "Castelmaggiore to Campo di Croce",
+      "slug": "castelmaggiore-to-campo-di-croce",
+      "gloss": "path 133 from Castelmaggiore up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-ripafratta-sacrario-della-romagna": {
+      "name": "Ripafratta to Sacrario della Romagna",
+      "slug": "ripafratta-to-sacrario-della-romagna",
+      "gloss": "path 105 from Ripafratta up through the woods and open slopes of Monte Pisano to Sacrario della Romagna, and back the same way"
+    },
+    "tuscany-osm-meati-sacrario-della-romagna": {
+      "name": "Meati to Sacrario della Romagna",
+      "slug": "meati-to-sacrario-della-romagna",
+      "gloss": "path 106 from Meati up through the woods and open slopes of Monte Pisano to Sacrario della Romagna, and back the same way"
+    },
+    "tuscany-osm-pugnano-lecciaia": {
+      "name": "Pugnano to Lecciaia",
+      "slug": "pugnano-to-lecciaia",
+      "gloss": "path 107 from Pugnano up through the woods and open slopes of Monte Pisano to Lecciaia, and back the same way"
+    },
+    "tuscany-osm-gattaiola-quattro-venti-via-monte-della-romagna": {
+      "name": "Gattaiola to Quattro Venti",
+      "slug": "gattaiola-to-quattro-venti",
+      "gloss": "path 108 from Gattaiola up through the woods and open slopes of Monte Pisano to Quattro Venti, past Casa Martello, and back the same way"
+    },
+    "tuscany-osm-massa-pisana-pozzuolo": {
+      "name": "Massa Pisana to Pozzuolo",
+      "slug": "massa-pisana-to-pozzuolo",
+      "gloss": "path 112 from Massa Pisana across through the woods and open slopes of Monte Pisano to Pozzuolo, past San Cerbone, and back the same way"
+    },
+    "tuscany-osm-asciano-scarpa-d-orlando": {
+      "name": "Asciano to Scarpa d’Orlando",
+      "slug": "asciano-to-scarpa-d-orlando",
+      "gloss": "path 119 from Asciano up through the woods and open slopes of Monte Pisano to Scarpa d’Orlando, and back the same way"
+    },
+    "tuscany-osm-agnano-foce-di-calci": {
+      "name": "Agnano to Foce di Calci",
+      "slug": "agnano-to-foce-di-calci",
+      "gloss": "path 125 from Agnano up through the woods and open slopes of Monte Pisano to Foce di Calci, and back the same way"
+    },
+    "tuscany-osm-san-giusto-spuntone-di-santallago": {
+      "name": "San Giusto to Spuntone di Santallago",
+      "slug": "san-giusto-to-spuntone-di-santallago",
+      "gloss": "path 130 from San Giusto up through the woods and open slopes of Monte Pisano to Spuntone di Santallago, past Santallago, and back the same way"
+    },
+    "tuscany-osm-vorno-monte-zano": {
+      "name": "Vorno to Monte Zano",
+      "slug": "vorno-to-monte-zano",
+      "gloss": "path 126 from Vorno up through the woods and open slopes of Monte Pisano to Monte Zano, and back the same way"
+    },
+    "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": {
+      "name": "Santa Maria al Giudice to Croce a Vaccoli",
+      "slug": "santa-maria-al-giudice-to-croce-a-vaccoli",
+      "gloss": "path 116 from Santa Maria al Giudice up through the woods and open slopes of Monte Pisano to Croce a Vaccoli, past Moriglion di Penna, and back the same way"
+    },
+    "tuscany-osm-matraia-marlia": {
+      "name": "Matraia to Marlia",
+      "slug": "matraia-to-marlia",
+      "gloss": "path 11 from Matraia down through the woods and open slopes of Monte Pisano to Marlia, and back the same way"
+    },
+    "tuscany-osm-cerasomma-torre-niccolai": {
+      "name": "Cerasomma to Torre Niccolai",
+      "slug": "cerasomma-to-torre-niccolai",
+      "gloss": "path 104 from Cerasomma up through the woods and open slopes of Monte Pisano to Torre Niccolai, and back the same way"
+    },
+    "tuscany-osm-buti-piavola": {
+      "name": "Buti to Piavola",
+      "slug": "buti-to-piavola",
+      "gloss": "path 144 from Buti up through the woods and open slopes of Monte Pisano to Piavola, and back the same way"
+    },
+    "tuscany-osm-vorno-campo-di-croce": {
+      "name": "Vorno to Campo di Croce",
+      "slug": "vorno-to-campo-di-croce",
+      "gloss": "path 124 from Vorno up through the woods and open slopes of Monte Pisano to Campo di Croce, and back the same way"
+    },
+    "tuscany-osm-sant-andrea-di-compito-castagnone": {
+      "name": "Sant’Andrea di Compito to Castagnone",
+      "slug": "sant-andrea-di-compito-to-castagnone",
+      "gloss": "path 132 from Sant’Andrea di Compito up through the woods and open slopes of Monte Pisano to Castagnone, and back the same way"
+    },
+    "tuscany-osm-cucigliana-campo-dei-lupi": {
+      "name": "Cucigliana to Campo dei Lupi",
+      "slug": "cucigliana-to-campo-dei-lupi",
+      "gloss": "path 147A from Cucigliana up through the woods and open slopes of Monte Pisano to Campo dei Lupi, and back the same way"
+    },
+    "provence-foret-royale-saint-paul-en-foret": {
+      "name": "Forêt Royale and the Fontcounille valley from the D55 near Saint-Paul-en-Forêt",
+      "slug": "foret-royale-and-the-fontcounille-valley-from-the-d55-near-saint-paul-en-foret",
+      "gloss": "a loop on forest tracks from the D55 near Saint-Paul-en-Forêt through the Forêt Royale, up the Fontcounille valley and over a col above the Lac de Méaulx"
+    },
+    "provence-pierre-du-coucou-bagnols-en-foret": {
+      "name": "Pierre du Coucou and the Oppidum de la Forteresse loop from Bagnols-en-Forêt",
+      "slug": "pierre-du-coucou-and-the-oppidum-de-la-forteresse-loop-from-bagnols-en-foret",
+      "gloss": "a loop from the cemetery of Bagnols-en-Forêt up to the Col de la Pierre du Coucou, past an old millstone quarry to the Celtic hill fort of the Forteresse and back"
+    },
+    "provence-lac-de-meaulx-saint-paul-en-foret": {
+      "name": "Lac de Méaulx loop from the D55 near Saint-Paul-en-Forêt",
+      "slug": "lac-de-meaulx-loop-from-the-d55-near-saint-paul-en-foret",
+      "gloss": "a loop from the D55 near Saint-Paul-en-Forêt round the Lac de Méaulx, over its dam and back up the Endre through the woods"
+    },
+    "provence-lac-du-rioutard-saint-paul-en-foret": {
+      "name": "Lac du Rioutard from the Chemin de la Tyre, Saint-Paul-en-Forêt",
+      "slug": "lac-du-rioutard-from-the-chemin-de-la-tyre-saint-paul-en-foret",
+      "gloss": "a short walk from the Chemin de la Tyre below Saint-Paul-en-Forêt down to the Lac du Rioutard and round it on a botanical trail"
+    },
+    "provence-pont-des-tuves-montauroux": {
+      "name": "Pont des Tuves loop from the Montauroux stadium",
+      "slug": "pont-des-tuves-loop-from-the-montauroux-stadium",
+      "gloss": "a loop from the stadium of Montauroux down through the woods to the Pont des Tuves and its tufa waterfall and back up a wooded valley"
+    },
+    "provence-lac-perrin-roquebrune-sur-argens": {
+      "name": "Lac Perrin and the banks of the Argens from Roquebrune-sur-Argens",
+      "slug": "lac-perrin-and-the-banks-of-the-argens-from-roquebrune-sur-argens",
+      "gloss": "a flat there-and-back walk from the Lac Perrin car park along both shores of the lake to the wooded banks of the Argens"
+    },
+    "provence-barrage-de-malpasset-frejus": {
+      "name": "Barrage de Malpasset loop from the A8 car park, Fréjus",
+      "slug": "barrage-de-malpasset-loop-from-the-a8-car-park-frejus",
+      "gloss": "a loop from the car park under the A8 above Fréjus past the blocks of the broken Malpasset dam, across the Reyran and up to the viewpoint over the dam"
+    },
+    "provence-cap-dramont-saint-raphael": {
+      "name": "Cap Dramont loop from Camp Long beach, Saint-Raphaël",
+      "slug": "cap-dramont-loop-from-camp-long-beach-saint-raphael",
+      "gloss": "a loop from Camp Long beach round Cap Dramont on the clifftop path, up to the semaphore and back past the little port of Le Poussaï"
+    },
+    "provence-circuit-des-3-lacs-puget-sur-argens": {
+      "name": "Three lakes loop from the Aire Guy Manganelli, Puget-sur-Argens",
+      "slug": "three-lakes-loop-from-the-aire-guy-manganelli-puget-sur-argens",
+      "gloss": "a loop on tracks from the picnic area opposite the Domaine de la Lieutenante above Puget-sur-Argens past three small lakes"
+    },
+    "provence-grand-defens-dramont-saint-raphael": {
+      "name": "Grand Défens and the Dramont belvedere loop from Saint-Raphaël",
+      "slug": "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael",
+      "gloss": "a loop from the Grand Défens track in Saint-Raphaël over the ridge by the DFCI lookout, down through the heather and the Vallon d’Aiguebonne to the belvedere above the Dramont, and back by the Crapa pond"
+    },
+    "provence-grand-tour-de-lours-saint-raphael": {
+      "name": "Pic de l’Ours and Dent de l’Ours loop from Le Trayas",
+      "slug": "pic-de-lours-and-dent-de-lours-loop-from-le-trayas",
+      "gloss": "a loop from Le Trayas station up through the pines of the eastern Estérel to the Col Notre-Dame and the top of the Pic de l’Ours, along a balcony path below the Dent de l’Ours to the Col des Lentisques and back down towards the sea"
+    },
+    "provence-mont-aigre-testanier-frejus": {
+      "name": "Mont Aigre loop from the Col du Testanier",
+      "slug": "mont-aigre-loop-from-the-col-du-testanier",
+      "gloss": "a loop from the Col du Testanier in the western Estérel down a stream valley and up to the Maison Forestière des Cantonniers, the Pas d’Adam and the top of the Mont Aigre, back along the ridge past the Maison Forestière du Malpey"
+    },
+    "provence-rastel-dagay-antheor-saint-raphael": {
+      "name": "Rastel d’Agay from the Plateau d’Anthéor",
+      "slug": "rastel-dagay-from-the-plateau-dantheor",
+      "gloss": "a there-and-back from the Rastel track near the Plateau d’Anthéor along a track above the sea to the oratory of Saint-Honorat, up a forest path to the viewpoint of the Rastel d’Agay and along the ridge to the Drapeau"
+    },
+    "provence-mont-vinaigre-testanier-frejus": {
+      "name": "Mont Vinaigre from the Col du Testanier",
+      "slug": "mont-vinaigre-from-the-col-du-testanier",
+      "gloss": "a there-and-back from the Col du Testanier up through the woods of the western Estérel past a helicopter pad and the fire lookout tower to the platform of the Mont Vinaigre"
+    },
+    "provence-foret-du-defens-lieutenante-puget-sur-argens": {
+      "name": "Forêt du Défens loop from La Lieutenante",
+      "slug": "foret-du-defens-loop-from-la-lieutenante",
+      "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
+    },
     "engadin-gravatscha-innauen": {
       "name": "Gravatscha floodplain loop from Bever",
       "slug": "gravatscha-innauen-loop-bever",

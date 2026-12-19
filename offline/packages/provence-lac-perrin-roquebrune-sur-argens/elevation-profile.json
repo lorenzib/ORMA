@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-perrin-roquebrune-sur-argens",
+  "distanceKm": 5.3,
+  "ascentM": 25,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 11
+    },
+    {
+      "km": 0.5,
+      "elev": 12
+    },
+    {
+      "km": 0.8,
+      "elev": 10
+    },
+    {
+      "km": 1.2,
+      "elev": 8
+    },
+    {
+      "km": 1.6,
+      "elev": 10
+    },
+    {
+      "km": 2,
+      "elev": 9
+    },
+    {
+      "km": 2.4,
+      "elev": 10
+    },
+    {
+      "km": 2.6,
+      "elev": 12
+    },
+    {
+      "km": 2.7,
+      "elev": 8
+    },
+    {
+      "km": 2.8,
+      "elev": 10
+    },
+    {
+      "km": 3.3,
+      "elev": 9
+    },
+    {
+      "km": 3.6,
+      "elev": 10
+    },
+    {
+      "km": 4,
+      "elev": 8
+    },
+    {
+      "km": 4.5,
+      "elev": 10
+    },
+    {
+      "km": 4.9,
+      "elev": 10
+    },
+    {
+      "km": 5.3,
+      "elev": 11
+    }
+  ]
+}

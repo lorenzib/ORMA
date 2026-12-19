@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "attimis-path-a11-sentiero-dei-folletti",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 3.2,
+    "ascentM": 474,
+    "highestPointM": 840,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 46.205799,
+    "lng": 13.345268,
+    "label": "The car park at Subit"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 22 m in all): keep your dog on a short lead there.",
+    "About 231 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero dei Folletti loop from Subit": "Anello Sentiero dei Folletti da Subit",
+    "The car park at Subit": "Il parcheggio di Subit",
+    "The walk crosses or briefly follows a main road (about 22 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 22 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 231 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 231 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

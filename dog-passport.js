@@ -450,7 +450,7 @@
     }).join('');
     stamps += '<a class="jp-stamp jp-next" href="walk.html">' +
       '<span class="jp-ring" aria-hidden="true">+</span>' +
-      '<span class="jp-when">' + esc(t('journal.passport.next')) + '</span></a>';
+      '<span class="jp-when">' + esc(t(document.documentElement.classList.contains('orma-app') ? 'journal.passport.next' : 'journal.passport.nextWeb')) + '</span></a>';
 
     var milestones = '<h3 class="jp-h">' + esc(t('journal.passport.milestones')) + '</h3><div class="jp-miles">' +
       passport.milestones.map(function(m){
