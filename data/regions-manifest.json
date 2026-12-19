@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T21:48:34.287Z",
+  "generatedAt": "2026-12-17T21:26:17.178Z",
   "regions": {
     "dolomites": {
       "trailCount": 749,
@@ -2823,7 +2823,7 @@
     },
     "tyrol": {
       "trailCount": 116,
-      "trails": "data/regions/tyrol-trails.js?v=0c97a28fd55e",
+      "trails": "data/regions/tyrol-trails.js?v=d57bad469658",
       "details": {
         "osttirol-rundwanderung-schloss-weissenstein": "data/trail-details/osttirol-rundwanderung-schloss-weissenstein.js?v=982d6040c1e9",
         "osttirol-naturkraftweg-umbalfaelle": "data/trail-details/osttirol-naturkraftweg-umbalfaelle.js?v=28c799ebbfc3",
@@ -2928,7 +2928,7 @@
         "osttirol-porzehuette-klapfsee": "data/trail-details/osttirol-porzehuette-klapfsee.js?v=971422983dbd",
         "osttirol-lucknerhuette-glocknerwinkel": "data/trail-details/osttirol-lucknerhuette-glocknerwinkel.js?v=4b5e7801eb21",
         "wildschoenau-niederau-foisching": "data/trail-details/wildschoenau-niederau-foisching.js?v=7e92d800ee70",
-        "kitzbuehel-schleierwasserfall": "data/trail-details/kitzbuehel-schleierwasserfall.js?v=0f5634e85ae1",
+        "kitzbuehel-schleierwasserfall": "data/trail-details/kitzbuehel-schleierwasserfall.js?v=0261943c2e27",
         "winter-wipptal-waldraster-joechl": "data/trail-details/winter-wipptal-waldraster-joechl.js?v=bfcf7b4d9f76",
         "lesachtal-obergail-steineckenalm": "data/trail-details/lesachtal-obergail-steineckenalm.js?v=dfb2d6a7f33b",
         "kirchbach-jochalmrunde": "data/trail-details/kirchbach-jochalmrunde.js?v=6a4a4cfd165e",

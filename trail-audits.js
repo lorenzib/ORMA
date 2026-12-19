@@ -272458,14 +272458,14 @@
     'kitzbuehel-schleierwasserfall': {
       // Hand audit: 16 December 2026, verified on arrival (Photo-held walks, holds-austria-bavaria-1: Tyrol, East Tyrol, Carinthia and Bavarian board walks, built with their route map; Austrian dog standard of 27 October 2026 and German dog standard of 4 December 2026).
       // Kitzbühel Tourismus on Outdooractive: “Cascata Schleierwasserfall”, drawn on 32 OSM ways along its published line (data/board-line-routes.geojson).
-      // Commune: Kitzbühel for the whole line (Nominatim); its 2026 dog order puts dogs on a lead on the roads and paths on its plan, so ORMA says lead throughout. No protected area on the line (Austria lane screen, Tyrol protected areas). Roads: no tertiary road, quiet lanes about 29% of the line (Austria lane screen of 1 December 2026), then field and forest paths; the board grades it as a plain walk with one steeper climb after the Köglern farm. Board months May–October (photo sheet row 252). Loop: 6.29 km on the board line.
+      // Commune: Kitzbühel for the whole line (Nominatim); its 2026 dog order puts dogs on a lead on the roads and paths on its plan, so ORMA says lead throughout. No protected area on the line (Austria lane screen, Tyrol protected areas). Roads: no tertiary road, quiet lanes about 29% of the line (Austria lane screen of 1 December 2026), then field and forest paths; the board grades it as a plain walk with one steeper climb after the Köglern farm. Board months May–October (photo sheet row 252). Loop: 6.29 km on the board line, drawn 6.36 km; its first 1.25 km are walked again at the end (walkedTwice rule).
       // The stored line follows the board’s own line, 100% and 99%.
       area: "Kitzbühel – Köglerbach – Schleierwasserfall – Waltenberg",
       distance: 6.3,
       elevation: 187,
       hours: '2.5',
       routeShape: 'loop',
-      routeShapeNote: "A loop, as the board’s own line draws it.",
+      routeShapeNote: "A loop whose first stretch, from the Tennisstadion to the Köglerbach, is walked again on the way back, as the board’s own line draws it.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park in front of the Tennisstadion on the south side of Kitzbühel, where Kitzbühel Tourismus starts the walk. Shops and bakeries on the Jochberger Straße are a few minutes away.",
@@ -272518,6 +272518,10 @@
       sourceLinks: [
         { label: "Kitzbühel Tourismus on Outdooractive, Cascata Schleierwasserfall", url: "https://www.outdooractive.com/it/r/803916745" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      walkedTwice: [
+        { from: 0, to: 1.25, note: "From the Tennisstadion along the lane and the Köglerbach, walked out at the start." },
+        { from: 5.1, to: 6.36, note: "The same stretch walked back after the Ebnerkapelle, as the board’s own line goes." }
       ],
       startPoint: { lat: 47.441289, lng: 12.399755, label: "Car park in front of the Tennisstadion, Kitzbühel" },
       desc: "A short round from Kitzbühel up the Köglerbach to the Schleierwasserfall and the Waltenberg farm, and back past the Ebnerkapelle. 6.3 km, about 2 h 30."

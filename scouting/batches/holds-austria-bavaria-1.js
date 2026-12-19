@@ -127,7 +127,7 @@ const walks = [
     distance: 6.3,
     elevation: 187,
     hours: '2.5',
-    comment: 'Commune: Kitzbühel for the whole line (Nominatim); its 2026 dog order puts dogs on a lead on the roads and paths on its plan, so ORMA says lead throughout. No protected area on the line (Austria lane screen, Tyrol protected areas). Roads: no tertiary road, quiet lanes about 29% of the line (Austria lane screen of 1 December 2026), then field and forest paths; the board grades it as a plain walk with one steeper climb after the Köglern farm. Board months May–October (photo sheet row 252). Loop: 6.29 km on the board line.',
+    comment: 'Commune: Kitzbühel for the whole line (Nominatim); its 2026 dog order puts dogs on a lead on the roads and paths on its plan, so ORMA says lead throughout. No protected area on the line (Austria lane screen, Tyrol protected areas). Roads: no tertiary road, quiet lanes about 29% of the line (Austria lane screen of 1 December 2026), then field and forest paths; the board grades it as a plain walk with one steeper climb after the Köglern farm. Board months May–October (photo sheet row 252). Loop: 6.29 km on the board line, drawn 6.36 km; its first 1.25 km are walked again at the end (walkedTwice rule).',
     startLabel: 'Car park in front of the Tennisstadion, Kitzbühel',
     guidance: {
       mode: 'landmarks',
@@ -136,7 +136,11 @@ const walks = [
       switches: 'Signs for the Schleierwasserfall along the Köglerbach; steeper after the Köglern farm to the waterfall; about 20 minutes up to the Waltenberg farm; signs for the Ebnerkapelle; down past the chapel to the Tennisstadion.',
     },
     routeNumbers: 'From the Tennisstadion car park follow the signs for the Schleierwasserfall along the Köglerbach, climb on to the Waltenberg farm, then follow the signs for the Ebnerkapelle back down to the start.',
-    shapeNote: 'A loop, as the board’s own line draws it.',
+    shapeNote: 'A loop whose first stretch, from the Tennisstadion to the Köglerbach, is walked again on the way back, as the board’s own line draws it.',
+    walkedTwice: [
+      { from: 0, to: 1.25, note: 'From the Tennisstadion along the lane and the Köglerbach, walked out at the start.' },
+      { from: 5.1, to: 6.36, note: 'The same stretch walked back after the Ebnerkapelle, as the board’s own line goes.' },
+    ],
     elevationText: 'Official: 6.3 km round, 187 m of climb, 2:30 h, between 756 m and 1,020 m (Kitzbühel Tourismus, Outdooractive 803916745).',
     photo: null,
     photoWanted: 'a photo of the path or of the Schleierwasserfall itself (not the road)',
