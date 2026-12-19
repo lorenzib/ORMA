@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-pontenano-abetina-dei-bardi",
+  "distanceKm": 9.7,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 794
+    },
+    {
+      "km": 0.7,
+      "elev": 923
+    },
+    {
+      "km": 1.5,
+      "elev": 1043
+    },
+    {
+      "km": 2.2,
+      "elev": 1103
+    },
+    {
+      "km": 3,
+      "elev": 1107
+    },
+    {
+      "km": 3.7,
+      "elev": 1109
+    },
+    {
+      "km": 4.4,
+      "elev": 1106
+    },
+    {
+      "km": 4.8,
+      "elev": 1143
+    },
+    {
+      "km": 5,
+      "elev": 1128
+    },
+    {
+      "km": 5.8,
+      "elev": 1081
+    },
+    {
+      "km": 6.5,
+      "elev": 1133
+    },
+    {
+      "km": 7.3,
+      "elev": 1113
+    },
+    {
+      "km": 8,
+      "elev": 1049
+    },
+    {
+      "km": 8.7,
+      "elev": 957
+    },
+    {
+      "km": 9.4,
+      "elev": 842
+    },
+    {
+      "km": 9.7,
+      "elev": 794
+    }
+  ]
+}

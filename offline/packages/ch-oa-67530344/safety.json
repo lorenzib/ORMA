@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ch-oa-67530344",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 150,
+    "highestPointM": 1542,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 47
+  },
+  "trailhead": {
+    "lat": 46.757144,
+    "lng": 9.149291,
+    "label": "The top of Surcuolm village, where the trail leaves the village, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "About a third of the loop is on quiet lanes above the village, used by the odd car: keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Hilarius audio trail, Surcuolm": "Percorso audio Hilarius a Surcuolm",
+    "The top of Surcuolm village, where the trail leaves the village, the published start": "La parte alta del paese di Surcuolm, dove il percorso lascia il paese, la partenza ufficiale",
+    "Cows may graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso possono pascolare mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "About a third of the loop is on quiet lanes above the village, used by the odd car: keep your dog close there.": "Circa un terzo dell’anello è su tranquille stradine sopra il paese, percorse da qualche auto: lì tieni il cane vicino."
+  }
+}

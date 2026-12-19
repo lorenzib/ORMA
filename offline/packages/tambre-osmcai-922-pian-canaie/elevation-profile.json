@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tambre-osmcai-922-pian-canaie",
+  "distanceKm": 9,
+  "ascentM": 586,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1079
+    },
+    {
+      "km": 0.7,
+      "elev": 1168
+    },
+    {
+      "km": 1.4,
+      "elev": 1284
+    },
+    {
+      "km": 2.1,
+      "elev": 1395
+    },
+    {
+      "km": 2.8,
+      "elev": 1463
+    },
+    {
+      "km": 3.4,
+      "elev": 1511
+    },
+    {
+      "km": 4.1,
+      "elev": 1585
+    },
+    {
+      "km": 4.7,
+      "elev": 1662
+    },
+    {
+      "km": 5.4,
+      "elev": 1526
+    },
+    {
+      "km": 6.1,
+      "elev": 1474
+    },
+    {
+      "km": 6.8,
+      "elev": 1416
+    },
+    {
+      "km": 7.5,
+      "elev": 1305
+    },
+    {
+      "km": 8.1,
+      "elev": 1185
+    },
+    {
+      "km": 8.8,
+      "elev": 1112
+    },
+    {
+      "km": 9,
+      "elev": 1079
+    }
+  ]
+}

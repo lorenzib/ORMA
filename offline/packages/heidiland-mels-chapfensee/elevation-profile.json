@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heidiland-mels-chapfensee",
+  "distanceKm": 4.1,
+  "ascentM": 125,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1109
+    },
+    {
+      "km": 0.2,
+      "elev": 1128
+    },
+    {
+      "km": 0.3,
+      "elev": 1121
+    },
+    {
+      "km": 0.6,
+      "elev": 1107
+    },
+    {
+      "km": 1,
+      "elev": 1070
+    },
+    {
+      "km": 1.3,
+      "elev": 1045
+    },
+    {
+      "km": 1.4,
+      "elev": 1030
+    },
+    {
+      "km": 1.5,
+      "elev": 1031
+    },
+    {
+      "km": 1.9,
+      "elev": 1060
+    },
+    {
+      "km": 2.2,
+      "elev": 1043
+    },
+    {
+      "km": 2.5,
+      "elev": 1038
+    },
+    {
+      "km": 2.7,
+      "elev": 1040
+    },
+    {
+      "km": 3,
+      "elev": 1083
+    },
+    {
+      "km": 3.4,
+      "elev": 1094
+    },
+    {
+      "km": 3.7,
+      "elev": 1113
+    },
+    {
+      "km": 4,
+      "elev": 1125
+    },
+    {
+      "km": 4.1,
+      "elev": 1109
+    }
+  ]
+}

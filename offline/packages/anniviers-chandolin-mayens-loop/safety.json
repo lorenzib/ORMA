@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "anniviers-chandolin-mayens-loop",
+  "generatedAt": "2026-12-17T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 278,
+    "highestPointM": 2009,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 40
+  },
+  "trailhead": {
+    "lat": 46.251834,
+    "lng": 7.597853,
+    "label": "Chandolin, by the tourist office in the village, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The climb from La Rèche to the Mayens du Zoc is short but steep, with a few steps: take it slowly with older dogs.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.",
+    "The start and finish run through Chandolin on the village road: keep your dog on a lead in the village, as the commune asks.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-17",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mayens loop below Chandolin": "L’anello dei Mayens sotto Chandolin",
+    "Chandolin, by the tourist office in the village, the published start": "Chandolin, presso l’ufficio turistico del villaggio, la partenza ufficiale",
+    "The climb from La Rèche to the Mayens du Zoc is short but steep, with a few steps: take it slowly with older dogs.": "La salita dalla Rèche ai Mayen dello Zoc è breve ma ripida, con qualche gradino: affrontala con calma con i cani anziani.",
+    "Cows graze the pastures on this walk in summer: keep your dog on a short lead near the herds and walk round them calmly.": "D’estate sui pascoli di questo percorso pascolano mucche: tieni il cane al guinzaglio corto vicino alle mandrie e aggirale con calma.",
+    "The start and finish run through Chandolin on the village road: keep your dog on a lead in the village, as the commune asks.": "La partenza e l’arrivo passano per Chandolin sulla strada del villaggio: nel villaggio tieni il cane al guinzaglio, come chiede il comune."
+  }
+}

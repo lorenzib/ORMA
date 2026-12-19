@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-forteresse-de-mornas",
+  "distanceKm": 2.8,
+  "ascentM": 153,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 83
+    },
+    {
+      "km": 0.2,
+      "elev": 123
+    },
+    {
+      "km": 0.4,
+      "elev": 136
+    },
+    {
+      "km": 0.7,
+      "elev": 170
+    },
+    {
+      "km": 0.9,
+      "elev": 183
+    },
+    {
+      "km": 1.1,
+      "elev": 163
+    },
+    {
+      "km": 1.3,
+      "elev": 133
+    },
+    {
+      "km": 1.5,
+      "elev": 101
+    },
+    {
+      "km": 1.7,
+      "elev": 76
+    },
+    {
+      "km": 2,
+      "elev": 52
+    },
+    {
+      "km": 2.2,
+      "elev": 49
+    },
+    {
+      "km": 2.4,
+      "elev": 43
+    },
+    {
+      "km": 2.6,
+      "elev": 49
+    },
+    {
+      "km": 2.8,
+      "elev": 80
+    }
+  ]
+}
