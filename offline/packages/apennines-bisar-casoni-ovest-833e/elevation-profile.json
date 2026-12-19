@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-bisar-casoni-ovest-833e",
+  "distanceKm": 4.7,
+  "ascentM": 213,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 413
+    },
+    {
+      "km": 0.4,
+      "elev": 455
+    },
+    {
+      "km": 0.7,
+      "elev": 466
+    },
+    {
+      "km": 1.1,
+      "elev": 512
+    },
+    {
+      "km": 1.4,
+      "elev": 578
+    },
+    {
+      "km": 1.8,
+      "elev": 588
+    },
+    {
+      "km": 2.1,
+      "elev": 625
+    },
+    {
+      "km": 2.3,
+      "elev": 629
+    },
+    {
+      "km": 2.4,
+      "elev": 628
+    },
+    {
+      "km": 2.8,
+      "elev": 597
+    },
+    {
+      "km": 3.2,
+      "elev": 582
+    },
+    {
+      "km": 3.6,
+      "elev": 519
+    },
+    {
+      "km": 3.8,
+      "elev": 480
+    },
+    {
+      "km": 4.2,
+      "elev": 464
+    },
+    {
+      "km": 4.5,
+      "elev": 440
+    },
+    {
+      "km": 4.7,
+      "elev": 413
+    }
+  ]
+}

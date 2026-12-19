@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fontanachiosa-casaleto-825f",
+  "distanceKm": 6.1,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 877
+    },
+    {
+      "km": 0.5,
+      "elev": 866
+    },
+    {
+      "km": 0.9,
+      "elev": 838
+    },
+    {
+      "km": 1.4,
+      "elev": 904
+    },
+    {
+      "km": 1.9,
+      "elev": 968
+    },
+    {
+      "km": 2,
+      "elev": 972
+    },
+    {
+      "km": 2.4,
+      "elev": 904
+    },
+    {
+      "km": 2.9,
+      "elev": 810
+    },
+    {
+      "km": 3.1,
+      "elev": 777
+    },
+    {
+      "km": 3.4,
+      "elev": 818
+    },
+    {
+      "km": 3.8,
+      "elev": 906
+    },
+    {
+      "km": 4.2,
+      "elev": 971
+    },
+    {
+      "km": 4.7,
+      "elev": 908
+    },
+    {
+      "km": 5.1,
+      "elev": 831
+    },
+    {
+      "km": 5.6,
+      "elev": 860
+    },
+    {
+      "km": 6.1,
+      "elev": 881
+    }
+  ]
+}

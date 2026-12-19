@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-ca-il-groppo-caselle-945",
+  "distanceKm": 10.6,
+  "ascentM": 562,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 852
+    },
+    {
+      "km": 0.8,
+      "elev": 730
+    },
+    {
+      "km": 1.6,
+      "elev": 680
+    },
+    {
+      "km": 2.4,
+      "elev": 652
+    },
+    {
+      "km": 3.2,
+      "elev": 565
+    },
+    {
+      "km": 4,
+      "elev": 462
+    },
+    {
+      "km": 4.8,
+      "elev": 410
+    },
+    {
+      "km": 5.3,
+      "elev": 358
+    },
+    {
+      "km": 5.5,
+      "elev": 385
+    },
+    {
+      "km": 6.3,
+      "elev": 451
+    },
+    {
+      "km": 7.1,
+      "elev": 532
+    },
+    {
+      "km": 7.9,
+      "elev": 636
+    },
+    {
+      "km": 8.7,
+      "elev": 673
+    },
+    {
+      "km": 9.5,
+      "elev": 703
+    },
+    {
+      "km": 10.3,
+      "elev": 816
+    },
+    {
+      "km": 10.6,
+      "elev": 852
+    }
+  ]
+}
