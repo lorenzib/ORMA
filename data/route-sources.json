@@ -28257,6 +28257,486 @@
       "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "aosta-epraz-borelly": {
+      "url": "https://www.openstreetmap.org/relation/14556415",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Stradina Chateau de Quart - Croce di Fana",
+      "quote": "OpenStreetMap hiking route 14556415 · name Stradina Chateau de Quart - Croce di Fana · ref 1 · from Stradina Chateau de Quart · to Croce di Fana · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-reno-superiore-alpe-della-portia": {
+      "url": "https://www.openstreetmap.org/relation/7622404",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Reno Superiore – Alpe della Portia",
+      "quote": "OpenStreetMap hiking route 7622404 · ref 567 · from Reno Superiore · to Bivio 109-567, Colle della Portia · source survey:CAI · RPE/REI code ETOS5670 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-cendraro-monte-bocchetta-di-lezzeno": {
+      "url": "https://www.openstreetmap.org/relation/14929626",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Cendraro Monte – Bocchetta di Lezzeno",
+      "quote": "OpenStreetMap hiking route 14929626 · ref 438 · from Cendraro (Lezzeno) · to Pietra Lentina · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-bossoneis-bassa-delle-sette": {
+      "url": "https://www.openstreetmap.org/relation/14295576",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Anello Ceronda - Tappa 4",
+      "quote": "OpenStreetMap hiking route 14295576 · name Anello Ceronda - Tappa 4 · ref AC · from Borgata Bussoneis, Val della Torre · to Cascina San Lorenzo · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-riva-alpe-faut": {
+      "url": "https://www.openstreetmap.org/relation/15908216",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Riva – Alpe Faut",
+      "quote": "OpenStreetMap hiking route 15908216 · ref 525 · from Fobello, frazione Belvedere, bivio VCA525-VCA504 · to Bannio Anzino, Colle Dorchetta, bivio VCA525-VBAB13 · source survey:CAI · RPE/REI code EVCA5250 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-chignolo-arnosto": {
+      "url": "https://www.openstreetmap.org/relation/10736424",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Chignolo – Arnosto",
+      "quote": "OpenStreetMap hiking route 10736424 · ref 579 · from Chignolo · to Bocca del Grassello · operator CAI Valle Imagna · source survey:CAI · RPE/REI code DBGA5790 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-segheria-casarolo": {
+      "url": "https://www.openstreetmap.org/relation/15898409",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Segheria – Casarolo",
+      "quote": "OpenStreetMap hiking route 15898409 · ref 367 · from Strada Rimasco-Ferrate · to Cima Castello · source survey:CAI · RPE/REI code EVCA3670 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-giogo-della-presolana-rifugio-carlo-medici-ai-cassinelli": {
+      "url": "https://www.openstreetmap.org/relation/7480387",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Giogo della Presolana – Rifugio Carlo Medici ai Cassinelli",
+      "quote": "OpenStreetMap hiking route 7480387 · ref 316 · from Passo della Presolana · to Monte Visolo · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA3160 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-grumello-de-zanchi-la-passata": {
+      "url": "https://www.openstreetmap.org/relation/9975188",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Grumello de' Zanchi – La Passata",
+      "quote": "OpenStreetMap hiking route 9975188 · ref 514 · from Selvino · to Zogno · operator Club Alpino Italiano - Bergamo · source survey:CAI · RPE/REI code DBGA5140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-villette-oratorio-della-sacra-famiglia": {
+      "url": "https://www.openstreetmap.org/relation/11102718",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "M37 - Villette - Bocchetta di Sant'Antonio",
+      "quote": "OpenStreetMap hiking route 11102718 · name M37 - Villette - Bocchetta di Sant'Antonio · ref M37 · from Villette loc. Londrago bivio M00b · to Bocchetta di Sant'Antonio · source survey:CAI · RPE/REI code EVBAM370 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-shirouza-grangia-chaplet": {
+      "url": "https://www.openstreetmap.org/relation/13694650",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Shirouza – Grangia Chaplet",
+      "quote": "OpenStreetMap hiking route 13694650 · ref 748 · from Bivio TOS748-TOS742 presso Oulme · to Miniera di ferro, pozzo del Seguret · source survey:CAI · RPE/REI code ETOS7480 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-fulminato-passo-del-cammello": {
+      "url": "https://www.openstreetmap.org/relation/14598553",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero del Passo del Cammello",
+      "quote": "OpenStreetMap hiking route 14598553 · name Sentiero del Passo del Cammello · ref 918 · from Bonacina · to Piani d'Erna · source survey:CAI · RPE/REI code DLCA9180 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cossogno-grup-dal-todum": {
+      "url": "https://www.openstreetmap.org/relation/6808861",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "P02 - Cossogno - Pizzo Pernice",
+      "quote": "OpenStreetMap hiking route 6808861 · name P02 - Cossogno - Pizzo Pernice · ref P02 · from Cossogno · to Pizzo Pernice · source survey:CAI · RPE/REI code EVBAP020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-orasso-rifugio-monte-vecchio": {
+      "url": "https://www.openstreetmap.org/relation/11186565",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "S14 Orasso - Alpe Pluni",
+      "quote": "OpenStreetMap hiking route 11186565 · name S14 Orasso - Alpe Pluni · ref S14 · from Orasso bivio S00 ( m 730) · to Alpe Pluni bivio S18 (m 1454) · source survey:CAI · RPE/REI code EVBAS140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-valdarmella-piano-dei-boari": {
+      "url": "https://www.openstreetmap.org/relation/12204301",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Valdarmella – Piano dei Boari",
+      "quote": "OpenStreetMap hiking route 12204301 · ref A09 · from Ormea, presso frazione Valdarmella, bivio CNAA09, CNAA34 · to Ormea, Colla dei Termini, bivio CNAA09, CNAA18, CNAC03, CNAE12 · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ECNAA090 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-guggiate-paum": {
+      "url": "https://www.openstreetmap.org/relation/2061210",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Dorsale del Triangolo Lariano",
+      "quote": "OpenStreetMap hiking route 2061210 · name Dorsale del Triangolo Lariano · from Brunate · to Bellagio · operator Comunità Montana Triangolo Lariano;Club Alpino Italiano · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-san-bernardo-oriaccia": {
+      "url": "https://www.openstreetmap.org/relation/7670026",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "San Bernardo – Oriaccia",
+      "quote": "OpenStreetMap hiking route 7670026 · ref SI · from Rifugio Alpe Laghetto · to Rifugio San Bernardo · source survey:CAI · cai_scale E · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-varzo-alpe-nava": {
+      "url": "https://www.openstreetmap.org/relation/9529681",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "F08 - Varzo - Alpe Coatè",
+      "quote": "OpenStreetMap hiking route 9529681 · name F08 - Varzo - Alpe Coatè · ref F08 · from Varzo bivio F00 · to Alpe Coatè · source survey:CAI · RPE/REI code EVBAF080 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-trontano-rifugio-alpe-parpinasca": {
+      "url": "https://www.openstreetmap.org/relation/10477331",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "A16 - Trontano - Passo del Ragozzale",
+      "quote": "OpenStreetMap hiking route 10477331 · name A16 - Trontano - Passo del Ragozzale · ref A16 · from Trontano (stazione ferrovia) · to Passo del Ragozzale · source survey:CAI · RPE/REI code EVBAA160 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cantone-pecciola": {
+      "url": "https://www.openstreetmap.org/relation/9184106",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "B00 - Stra Granda tappa 1",
+      "quote": "OpenStreetMap hiking route 9184106 · name B00 - Stra Granda tappa 1 · ref B001 · from Piedimulera · to Pontegrande · source survey:CAI · RPE/REI code EVBAB001 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-govine-passo-croce-di-zone": {
+      "url": "https://www.openstreetmap.org/relation/2388705",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Gòvine – Passo Croce di Zone",
+      "quote": "OpenStreetMap hiking route 2388705 · ref 205 · from Pisogne · to Corna Trentapassi · operator CAI Pisogne · source survey:CAI · RPE/REI code DBSN2050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-stimianico-chiesetta-di-san-carlo": {
+      "url": "https://www.openstreetmap.org/relation/1967726",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Stimianico – Chiesetta di San Carlo",
+      "quote": "OpenStreetMap hiking route 1967726 · ref VML1 · from Cernobbio · to San Fedele Intelvi · operator Comunità montana \"Lario Intelvese\", Club Alpino Italiano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-briotti-lago-di-s-stefano-di-sotto": {
+      "url": "https://www.openstreetmap.org/relation/14690454",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Briotti – Lago di S. Stefano di Sotto",
+      "quote": "OpenStreetMap hiking route 14690454 · ref 265 · from Innesto Sentiero 267 · to Innesto Sentiero 268 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-dos-de-la-cesa-dosso-di-selz": {
+      "url": "https://www.openstreetmap.org/relation/9255335",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Dos de la Cesa – Dosso di Selz",
+      "quote": "OpenStreetMap hiking route 9255335 · ref 735 · from Esine · to Rosello di Sopra · operator Club Alpino Italiano · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-porcirette-soprane-rifugio-valcaira-ezio-arduino": {
+      "url": "https://www.openstreetmap.org/relation/12167477",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Porcirette soprane – Rifugio Valcaira - Ezio Arduino",
+      "quote": "OpenStreetMap hiking route 12167477 · ref A17 · from Ormea, Colla di Chionea, bivio CNAA17, CNAA34 · to Ormea, Colla del Pizzo, bivio CNAA17, CNAA18, CNAE06, CNAE06A · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ECNAA170 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-stazzona-mazzuchi": {
+      "url": "https://www.openstreetmap.org/relation/14698176",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Stazzona – Mazzuchi",
+      "quote": "OpenStreetMap hiking route 14698176 · ref 321 · from Innesto Sentiero 410 · to Incrocio Sentiero 349 - Sentiero 349 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-baracat-ad-l-asu-rifugio-alpe-pianetti": {
+      "url": "https://www.openstreetmap.org/relation/1714640",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Baracat ad l'Asu – Rifugio Alpe Pianetti",
+      "quote": "OpenStreetMap hiking route 1714640 · ref B04 · from Campiglie, bivio BIAB04-BIAB07 · to Alpe Buscajun, bivio BIAB04-BIAC01 · operator C.A.I. · source survey:CAI · RPE/REI code EBIAB040 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-graniga-lago-arza": {
+      "url": "https://www.openstreetmap.org/relation/12706082",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "D00 - Terza sezione: Passo di Monscera - Graniga",
+      "quote": "OpenStreetMap hiking route 12706082 · name D00 - Terza sezione: Passo di Monscera - Graniga · ref D003 · from Passo di Monscera · to Graniga · source survey:CAI · RPE/REI code EVBAD003 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-marasino-croce-di-pezzolo": {
+      "url": "https://www.openstreetmap.org/relation/17494304",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Marasino – Croce di Pezzolo",
+      "quote": "OpenStreetMap hiking route 17494304 · ref 237A · from Marasino · to Punta Almana · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-mazzunno-colle": {
+      "url": "https://www.openstreetmap.org/relation/14987710",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Mazzunno – Colle",
+      "quote": "OpenStreetMap hiking route 14987710 · ref 126 · from Mazzunno · to Prave · source survey:CAI · RPE/REI code DBSN1260 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-bocchiardi-piano-friera": {
+      "url": "https://www.openstreetmap.org/relation/13623880",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Bocchiardi – Piano Friera",
+      "quote": "OpenStreetMap hiking route 13623880 · ref 305 · from Pramollo, Frazione Bocchiardi, bivio TON305-TON306 · to Gran Truc, bivio TOS206-TOS305 · source survey:CAI · RPE/REI code ETOS3050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-corgnolaz-alpe-cleva-bella": {
+      "url": "https://www.openstreetmap.org/relation/5655987",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Corgnolaz – Alpe Cleva Bella",
+      "quote": "OpenStreetMap hiking route 5655987 · ref 4 · from Chamois · to Col de Nannaz · operator Comune di Chamois · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-san-defendente-neraissa-inferiore": {
+      "url": "https://www.openstreetmap.org/relation/13579900",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "San Defendente – Neraissa Inferiore",
+      "quote": "OpenStreetMap hiking route 13579900 · ref P06 · from Vinadio, Via Neghino, bivio CNAP06-CNAP67 · to Sambuco, bivio CNAP06-CNAP55 · source survey:CAI · RPE/REI code ECNAP060 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-vittine-alpe-stofful-superiore": {
+      "url": "https://www.openstreetmap.org/relation/13799530",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Alpe Vittine – Alpe Stofful Superiore",
+      "quote": "OpenStreetMap hiking route 13799530 · ref 205F · from Bivio 205-205F, presso alpe Vittine · to Corno d'Olen · source survey:CAI · RPE/REI code EVCA205F · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-zogno-g-e-s-p-rifugio-monte-zucco": {
+      "url": "https://www.openstreetmap.org/relation/11784559",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Zogno – G.E.S.P. Rifugio Monte Zucco",
+      "quote": "OpenStreetMap hiking route 11784559 · ref 505 · from Zogno · to S. Antonio Abbandonato · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA5050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-torretta-cappella-maria-immacolata": {
+      "url": "https://www.openstreetmap.org/relation/1905177",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Torretta – Cappella Maria Immacolata",
+      "quote": "OpenStreetMap hiking route 1905177 · ref 569 · from Condove · to Bivio 569-573, Colle Colombardo · source survey:CAI · RPE/REI code ETOS5690 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-moredina-zeda": {
+      "url": "https://www.openstreetmap.org/relation/14636148",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Garzeno - Marnotto",
+      "quote": "OpenStreetMap hiking route 14636148 · name Garzeno - Marnotto · from Garzeno · to Marnotto · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-pregno-monte-bianco": {
+      "url": "https://www.openstreetmap.org/relation/2707130",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Pregno – Monte Bianco",
+      "quote": "OpenStreetMap hiking route 2707130 · ref 376 · from Villa Carcina (Pregno) · to Monte Palosso · operator Club Alpino Italiano - Sezione di Villa Carcina · source survey:CAI · RPE/REI code DBSN3760 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-tetti-san-bernardo": {
+      "url": "https://www.openstreetmap.org/relation/15880536",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Tetti – San Bernardo",
+      "quote": "OpenStreetMap hiking route 15880536 · ref 278 · from Località Tetti (Campertogno) · to Punta Ciciozza o Sivella · source survey:CAI · RPE/REI code EVCA2780 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ronco-alpe-venghi": {
+      "url": "https://www.openstreetmap.org/relation/15847739",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Ronco – Alpe Venghi",
+      "quote": "OpenStreetMap hiking route 15847739 · ref 208 · from Alagna Valsesia, frazione Pedemonte, bivio VCA208-VCA209 · to Colle Mud · source survey:CAI · RPE/REI code EVCA2080 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-baita-pracolet-baita-boero": {
+      "url": "https://www.openstreetmap.org/relation/14744905",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Baita Pracolet – Baita Boero",
+      "quote": "OpenStreetMap hiking route 14744905 · ref 521 · from Innesto Sentiero 540 · to Innesto Sentiero 518 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-vigino-val-segnara": {
+      "url": "https://www.openstreetmap.org/relation/9220577",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Vigino – Val Segnara",
+      "quote": "OpenStreetMap hiking route 9220577 · ref SI · from Alpe Lago · to Madonna della Gurva (Molini di Calasca) · source survey:CAI · cai_scale E · network nwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-sambughetto-alpe-campo": {
+      "url": "https://www.openstreetmap.org/relation/9691142",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Z05 - Sambughetto - Massa del Turlo",
+      "quote": "OpenStreetMap hiking route 9691142 · name Z05 - Sambughetto - Massa del Turlo · ref Z05 · from Sambughetto · to Massa del Turlo · source survey:CAI · RPE/REI code EVBAZ050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-beaulard-rifugio-guido-rey": {
+      "url": "https://www.openstreetmap.org/relation/13680872",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Beaulard – Rifugio Guido Rey",
+      "quote": "OpenStreetMap hiking route 13680872 · ref 702 · from Bivio TOS702-TOS703 · to Passo delll'Orso · source survey:CAI · RPE/REI code ETOS7020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-albosaggia-briciera": {
+      "url": "https://www.openstreetmap.org/relation/14677783",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Albosaggia – Briciera",
+      "quote": "OpenStreetMap hiking route 14677783 · ref 220 · from Innesto Sentiero 216 · to Innesto Sentiero 201 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-dossi-ranina": {
+      "url": "https://www.openstreetmap.org/relation/15005549",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Dossi – Ranina",
+      "quote": "OpenStreetMap hiking route 15005549 · ref 755 · from Ponte Grigna · to Lazzaretto di Berzo · operator Club Alpino Italiano · source survey:CAI;REL · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-ru-gias-lavasse": {
+      "url": "https://www.openstreetmap.org/relation/7549539",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Ru – Gias Lavasse",
+      "quote": "OpenStreetMap hiking route 7549539 · ref 329 · from Bergognesco · to Bivio 329-332A, Colle Gavietta · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON3290 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-calde-casone-pianizze": {
+      "url": "https://www.openstreetmap.org/relation/14462527",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Caldè – Casone Pianizze",
+      "quote": "OpenStreetMap hiking route 14462527 · ref 225B · from Caldè · to Rifugio Adamoli · source survey:CAI · RPE/REI code DVAA225B · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi": {
+      "url": "https://www.openstreetmap.org/relation/11267302",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Oro della Lamma – Alpe Piana dei Lavaggi",
+      "quote": "OpenStreetMap hiking route 11267302 · ref F06 · from Bivio BIAF02-BIAF06, Oro della Lamma · to Bivio BIAF06-BIAF24, Bocchetta dei Fornei · source Provincia di Biella;survey:CAI · RPE/REI code EBIAF060 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-almese-pilone-della-costa": {
+      "url": "https://www.openstreetmap.org/relation/13658399",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Almese – Pilone della Costa",
+      "quote": "OpenStreetMap hiking route 13658399 · ref 578 · from Almese, centro paese · to Pian ed la Sisterna, bivio TOS574-TOS578 · source survey:CAI · RPE/REI code ETOS5780 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-coppi-alpe-violetti": {
+      "url": "https://www.openstreetmap.org/relation/13618092",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Coppi – Alpe Violetti",
+      "quote": "OpenStreetMap hiking route 13618092 · ref 214 · from Salza di Pinerolo, Borgata Didiero, bivio TOS200-TOS214 · to Prali, bivio TOS213-TOS214 · source survey:CAI · RPE/REI code ETOS2140 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-colico-monte-piazzo": {
+      "url": "https://www.openstreetmap.org/relation/15799010",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Colico – Monte Piazzo",
+      "quote": "OpenStreetMap hiking route 15799010 · ref 617 · from Colico (stazione FS) · to Tremenico · source survey:CAI;REL;survey:CAIOSM · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-nava-cappella-di-san-domenico": {
+      "url": "https://www.openstreetmap.org/relation/11214895",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "F10 - Alpe Nava - Alpe Veglia",
+      "quote": "OpenStreetMap hiking route 11214895 · name F10 - Alpe Nava - Alpe Veglia · ref F10 · from Alpe Nava 1100 mt (bivio F8) · to Alpe Veglia loc. Cornù 1755 mt · source survey:CAI · RPE/REI code EVBAF100 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-somaina-monte-di-carate": {
+      "url": "https://www.openstreetmap.org/relation/1964234",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Somaina – Monte di Carate",
+      "quote": "OpenStreetMap hiking route 1964234 · ref 31 · from Carate Urio · to Rifugio Murelli · operator Comunità montana Lario Intelvese, Club Alpino Italiano · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-glassier-places-damon": {
+      "url": "https://www.openstreetmap.org/relation/14639681",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Glassier – Places-Damon",
+      "quote": "OpenStreetMap hiking route 14639681 · ref 6 · from Glacier · to Bivacco Regondi · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-carolo-san-gregorio": {
+      "url": "https://www.openstreetmap.org/relation/14690455",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Carolo – San Gregorio",
+      "quote": "OpenStreetMap hiking route 14690455 · ref 264 · from Innesto Sentiero 203 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-tesanuova-rifugio-c-a-i-valtrompia": {
+      "url": "https://www.openstreetmap.org/relation/3342956",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Tesanuova – Rifugio C.A.I. Valtrompia",
+      "quote": "OpenStreetMap hiking route 3342956 · ref 325 · from Tavernole sul Mella (Pezzoro) · to Monte Guglielmo · operator Club Alpino Italiano - Sezione di Gardone Val Trompia · source survey:CAI · RPE/REI code DBSN3250 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-fondovalle-alpe-stavello": {
+      "url": "https://www.openstreetmap.org/relation/13941104",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "G98 - Fondovalle - Guriner Furggu",
+      "quote": "OpenStreetMap hiking route 13941104 · name G98 - Fondovalle - Guriner Furggu · ref G98 · from Fondovalle · to Guriner Furggu (Passo di Bosco) · source survey:CAI · RPE/REI code EVBAG980 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-eyo-rifugio-jutz": {
+      "url": "https://www.openstreetmap.org/relation/14666517",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Eyo – Rifugio Jutz",
+      "quote": "OpenStreetMap hiking route 14666517 · ref 9 · from Gressoney-la-Trinité · to Colle Bettaforca · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-balmalcore-alpe-bogo": {
+      "url": "https://www.openstreetmap.org/relation/14184145",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "H02 - Cresta - La Pizzetta",
+      "quote": "OpenStreetMap hiking route 14184145 · name H02 - Cresta - La Pizzetta · ref H02 · from Cappella della Posa sotto loc. Cresta · to Alpe Forno sotto La Pizzetta · source survey:CAI · RPE/REI code EVBAH020 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vigino-val-segnara",
+  "distanceKm": 5.5,
+  "ascentM": 355,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 472
+    },
+    {
+      "km": 0.1,
+      "elev": 457
+    },
+    {
+      "km": 0.4,
+      "elev": 483
+    },
+    {
+      "km": 0.8,
+      "elev": 559
+    },
+    {
+      "km": 1.2,
+      "elev": 581
+    },
+    {
+      "km": 1.7,
+      "elev": 642
+    },
+    {
+      "km": 2.1,
+      "elev": 647
+    },
+    {
+      "km": 2.5,
+      "elev": 732
+    },
+    {
+      "km": 2.8,
+      "elev": 716
+    },
+    {
+      "km": 3,
+      "elev": 734
+    },
+    {
+      "km": 3.3,
+      "elev": 692
+    },
+    {
+      "km": 3.7,
+      "elev": 682
+    },
+    {
+      "km": 4.1,
+      "elev": 585
+    },
+    {
+      "km": 4.5,
+      "elev": 562
+    },
+    {
+      "km": 4.9,
+      "elev": 484
+    },
+    {
+      "km": 5.3,
+      "elev": 459
+    },
+    {
+      "km": 5.5,
+      "elev": 472
+    }
+  ]
+}
