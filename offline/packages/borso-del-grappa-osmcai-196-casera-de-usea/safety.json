@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "borso-del-grappa-osmcai-196-casera-de-usea",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.822923,
     "lng": 11.799149,
-    "label": "The car park at Nei Pressi della Chiesa"
+    "label": "The car park at Viei"
   },
   "waypoints": [],
   "cautions": [
@@ -37,13 +37,13 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-19",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Casera de Usea from Nei Pressi della Chiesa": "Casera de Usea da Nei Pressi della Chiesa",
-    "The car park at Nei Pressi della Chiesa": "Il parcheggio di Nei Pressi della Chiesa",
+    "Casera de Usea from Viei": "Casera de Usea da Viei",
+    "The car park at Viei": "Il parcheggio di Viei",
     "Borso del Grappa asks for dogs on a lead in public places, and a muzzle on large dogs.": "Borso del Grappa chiede i cani al guinzaglio nei luoghi pubblici, e la museruola per i cani di grossa taglia.",
     "About 4.0 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,0 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "About 896 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 896 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-quirico-mulino-del-monti",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,12 +30,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-17"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-19",
       "licence": "ODbL"
     }
   ],

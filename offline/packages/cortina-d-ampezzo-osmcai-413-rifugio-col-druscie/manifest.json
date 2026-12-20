@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-413-rifugio-col-druscie",
-  "name": "Rifugio Col Drusciè from San R. 48",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:14:15.462Z",
+  "name": "Rifugio Col Drusciè from Ronco",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:45:51.920Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439355,
+  "packageBytes": 439323,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.53837,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rifugio Col Drusciè from San R. 48 OSM offline map",
+      "label": "Rifugio Col Drusciè from Ronco OSM offline map",
       "url": "map.svg",
-      "bytes": 178320,
-      "sha256": "d331ca8fd7bd19d26a0fb6e99d3343792e83e1e36ee1b8351098c1267af64afe"
+      "bytes": 178312,
+      "sha256": "996c798ca2cbc1aaa2d61592eda8e74f3e56c2db4221c9aeabb9868b14f52d28"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rifugio Col Drusciè from San R. 48 route",
+      "label": "Rifugio Col Drusciè from Ronco route",
       "url": "route.geojson",
-      "bytes": 21720,
-      "sha256": "c2b3fab6813b4bb6985b3470d2f34331d701bb3cd97df6a4df75c19118c52f2c"
+      "bytes": 21716,
+      "sha256": "ec0102a17805010187b7b298c7f6c7d728fc2e46e71e4b43935f27eba154c194"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rifugio Col Drusciè from San R. 48 routable footpath corridor",
+      "label": "Rifugio Col Drusciè from Ronco routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 114788,
-      "sha256": "e9cc6bf289586092521954bdb1f128a21d1c68f42589b74de665cbabeccaf4b7"
+      "sha256": "c041e6eda3f6a65a5e40bfaf4943f016c5c81a3d42030098dfd57873605da87a"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rifugio Col Drusciè from San R. 48 stored route elevation profile",
+      "label": "Rifugio Col Drusciè from Ronco stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 961,
       "sha256": "b4a1cff204a73bdde2cdd9104e3f77568dc6170abac0e0dfc5ad0c160a67faed"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Rifugio Col Drusciè from San R. 48 safety information",
+      "label": "Rifugio Col Drusciè from Ronco safety information",
       "url": "safety.json",
-      "bytes": 2333,
-      "sha256": "513d3b4f80872bc08668f57f3bcb9ddf66bdc441e79c05fc1bd408bb92103d31"
+      "bytes": 2313,
+      "sha256": "08de5e6e239c76b58ea55943edfc0d003993f6ecfc362f248067ea2b45a22a0a"
     }
   ]
 }
