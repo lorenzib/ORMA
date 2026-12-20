@@ -279,7 +279,7 @@
    }
   },
   "Arvier": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -1542,7 +1542,7 @@
    }
   },
   "Grosio": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -1638,7 +1638,7 @@
    }
   },
   "Sondalo": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -2284,7 +2284,7 @@
    }
   },
   "Sernio": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -4538,7 +4538,7 @@
    "src": "Research 16 Dec: apkappa transparency portal now opens; Atti generali lists ~30 regulations incl. 'Regolamento di polizia urbana e rurale' (D.C.C. n. 3 of 18/03/2003, https://trasparenza.apkappa.it/parzanica/index.php?option=com_attachments&task=download&id=31; 7-page scan read by OCR). Art. 16 'Custodia di animali': owners must keep animals so they cannot escape and endanger passers-by or traffic, no lead or muzzle rule; Art. 13 c. 6: pick up dog fouling on the public road. No other dog regulation in the list."
   },
   "Borgo di Terzo": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -4547,10 +4547,7 @@
    "verdict": "none-found",
    "en": "",
    "it": "",
-   "link": {
-    "label": "",
-    "url": ""
-   }
+   "link": null
   },
   "Piateda": {
    "verdict": "muzzle",
@@ -5153,7 +5150,7 @@
    }
   },
   "Dernice": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -6131,7 +6128,7 @@
    }
   },
   "Luzzana": {
-   "verdict": "unconfirmed",
+   "verdict": "none-found",
    "en": "",
    "it": "",
    "link": null
@@ -6263,10 +6260,13 @@
    }
   },
   "Cene": {
-   "verdict": "unconfirmed",
-   "en": "",
-   "it": "",
-   "link": null
+   "verdict": "lead",
+   "en": "Comune di Cene, Regolamento di Polizia Urbana (D.C.C. n. 18 of 31/07/2025), Art. 10 c. 1 b: in public places and places open to the public, including municipal green areas, parks and cycle paths, dogs of any size must always be on a lead of at most 1.5 m (“I cani di qualsiasi taglia o razza devono essere sempre condotti al guinzaglio”); owners of medium and large dogs carry a muzzle.",
+   "it": "Comune di Cene, Regolamento di Polizia Urbana (D.C.C. n. 18 del 31/07/2025), Art. 10 c. 1 b: nei luoghi pubblici e aperti al pubblico, comprese aree verdi, parchi e piste ciclopedonali, i cani di qualsiasi taglia devono essere sempre condotti al guinzaglio, a non più di 1,5 metri dal conduttore; chi conduce cani di taglia media e grossa porta con sé una museruola.",
+   "link": {
+    "label": "Comune di Cene – Regolamento di Polizia Urbana (Albo Pretorio 2025/356)",
+    "url": "https://cene.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3751027"
+   }
   },
   "Dervio": {
    "verdict": "lead",

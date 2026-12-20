@@ -1,0 +1,16 @@
+// piedmont-saccona-rocca-turi in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 413 from Saccona up through woods and clearings past Santissima Trinità, Goffi, Grange Prarosso and Rocca Frigerola to Rocca Turi, and back the same way": "il sentiero CAI 413 da Saccona tra boschi e radure passando per Santissima Trinità, Goffi, Grange Prarosso e Rocca Frigerola fino alla Rocca Turi, e ritorno per la stessa via",
+  "CAI path 413 from Saccona up through woods and clearings past Santissima Trinità, Goffi, Grange Prarosso and Rocca Frigerola to Rocca Turi, and back the same way: 7.3 km there and back with 809 m of climb, about 5 h 15.": "Il sentiero CAI 413 da Saccona tra boschi e radure passando per Santissima Trinità, Goffi, Grange Prarosso e Rocca Frigerola fino alla Rocca Turi, e ritorno per la stessa via: 7,3 km andata e ritorno con 809 m di dislivello, circa 5 h 15.",
+  "Start at Saccona: 3.6 km and about 809 m up to Rocca Turi, then the same way back, about 5 h 15 in all, measured by ORMA. The top is at about 1,697 m, where snow lies late: a walk for summer and early autumn.": "Parti da Saccona: 3,6 km e circa 809 m di salita fino alla Rocca Turi, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurati da ORMA. Il punto più alto è a circa 1.697 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Saccona, Coassolo Torinese, where CAI path 413 starts": "Saccona, Coassolo Torinese, dove parte il sentiero CAI 413",
+  "Route map of Rocca Turi from Saccona: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saccona alla Rocca Turi: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Saccona (Coassolo Torinese), at about 888 m. The red and white signs for CAI path 413 start here.": "Parti da Saccona (Coassolo Torinese), a circa 888 m. Qui partono i segnavia bianco-rossi del sentiero CAI 413.",
+  "Follow the signs for CAI path 413 past Santissima Trinità, Goffi, Grange Prarosso and Rocca Frigerola to Rocca Turi. Come back the same way.": "Segui i segnavia del sentiero CAI 413 passando per Santissima Trinità, Goffi, Grange Prarosso e Rocca Frigerola fino alla Rocca Turi. Torna per la stessa via.",
+  "CAI path 413 signs at Saccona; Santissima Trinità; Goffi; Grange Prarosso; Rocca Frigerola; Rocca Turi; back the same way.": "Segnavia del sentiero CAI 413 a Saccona; Santissima Trinità; Goffi; Grange Prarosso; Rocca Frigerola; Rocca Turi; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

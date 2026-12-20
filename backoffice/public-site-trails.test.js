@@ -1041,8 +1041,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3707 and 3705 with more walks in Provence & Côte d’Azur: the
     // cork-oak hills of the Maures and the wild capes of the Saint-Tropez
     // peninsula.
-    expect(catalogue).toHaveLength(3707);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3705);
+    // Then 3767 and 3765 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 25).
+    expect(catalogue).toHaveLength(3767);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3765);
   });
 
   test('requires the artwork the public trail page needs',()=>{
