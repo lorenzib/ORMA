@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-plan-david-dobet",
+  "distanceKm": 6.4,
+  "ascentM": 665,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 728
+    },
+    {
+      "km": 0.5,
+      "elev": 841
+    },
+    {
+      "km": 1,
+      "elev": 950
+    },
+    {
+      "km": 1.5,
+      "elev": 1006
+    },
+    {
+      "km": 2,
+      "elev": 1105
+    },
+    {
+      "km": 2.4,
+      "elev": 1211
+    },
+    {
+      "km": 2.9,
+      "elev": 1333
+    },
+    {
+      "km": 3.2,
+      "elev": 1411
+    },
+    {
+      "km": 3.3,
+      "elev": 1384
+    },
+    {
+      "km": 3.8,
+      "elev": 1248
+    },
+    {
+      "km": 4.3,
+      "elev": 1118
+    },
+    {
+      "km": 4.8,
+      "elev": 1032
+    },
+    {
+      "km": 5.3,
+      "elev": 947
+    },
+    {
+      "km": 5.8,
+      "elev": 896
+    },
+    {
+      "km": 6.3,
+      "elev": 758
+    },
+    {
+      "km": 6.4,
+      "elev": 728
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-usseaux-cerogne",
+  "distanceKm": 7.5,
+  "ascentM": 426,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1460
+    },
+    {
+      "km": 0.6,
+      "elev": 1498
+    },
+    {
+      "km": 1.2,
+      "elev": 1545
+    },
+    {
+      "km": 1.7,
+      "elev": 1624
+    },
+    {
+      "km": 2.3,
+      "elev": 1716
+    },
+    {
+      "km": 2.9,
+      "elev": 1738
+    },
+    {
+      "km": 3.4,
+      "elev": 1750
+    },
+    {
+      "km": 3.9,
+      "elev": 1759
+    },
+    {
+      "km": 4.4,
+      "elev": 1769
+    },
+    {
+      "km": 4.5,
+      "elev": 1745
+    },
+    {
+      "km": 5.1,
+      "elev": 1734
+    },
+    {
+      "km": 5.6,
+      "elev": 1656
+    },
+    {
+      "km": 6.2,
+      "elev": 1571
+    },
+    {
+      "km": 6.8,
+      "elev": 1488
+    },
+    {
+      "km": 7.4,
+      "elev": 1454
+    },
+    {
+      "km": 7.5,
+      "elev": 1460
+    }
+  ]
+}
