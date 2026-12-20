@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chiesa di San Rocco, Quarona, where waymarked path 737 starts": "Chiesa di San Rocco, Quarona, dove parte il sentiero 737",
-  "Route map of Monte San Grato from Chiesa di San Rocco: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di San Rocco al Monte San Grato: il tracciato e la salita, disegnati da ORMA",
+  "A small white church with a deep porch on a grassy rise, under a deep blue sky": "Una piccola chiesa bianca con un profondo portico su un'altura erbosa, sotto un cielo blu intenso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Chiesa di San Rocco (Quarona), at about 422 m; there is a car park. The red and white signs for waymarked path 737 start here.": "Parti dalla Chiesa di San Rocco (Quarona), a circa 422 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 737.",
   "Follow the signs for waymarked path 737 past Chiesa di Sant'Andrea and Chiesa di San Grato to Monte San Grato. Come back the same way.": "Segui i segnavia del sentiero 737 passando per Chiesa di Sant'Andrea e Chiesa di San Grato fino al Monte San Grato. Torna per la stessa via.",
   "Waymarked path 737 signs at Chiesa di San Rocco; Chiesa di Sant'Andrea; Chiesa di San Grato; Monte San Grato; back the same way.": "Segnavia del sentiero 737 alla Chiesa di San Rocco; Chiesa di Sant'Andrea; Chiesa di San Grato; Monte San Grato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Grato above Quarona": "La chiesa di San Grato sopra Quarona"
 });
