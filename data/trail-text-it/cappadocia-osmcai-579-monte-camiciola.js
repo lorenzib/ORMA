@@ -1,0 +1,17 @@
+// cappadocia-osmcai-579-monte-camiciola in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 579 from Croce Trinità in the Marsica, along through woods and clearings, past Osservatorio, to Monte Camiciola, and back the same way": "il sentiero CAI 579 dalla Croce Trinità nella Marsica, tra boschi e radure, oltre l'Osservatorio, fino al Monte Camiciola, e ritorno per la stessa via",
+  "CAI path 579 from Croce Trinità through woods and clearings, past Osservatorio, to Monte Camiciola at about 1,424 m: 6.9 km there and back with 540 m of climb, about 3 h 45.": "Il sentiero CAI 579 dalla Croce Trinità tra boschi e radure, oltre l'Osservatorio, fino al Monte Camiciola a circa 1.424 m: 6,9 km andata e ritorno con 540 m di dislivello, circa 3 h 45.",
+  "Start at Croce Trinità: 3.5 km and about 276 m of climbing to Monte Camiciola, then the same way back, about 3 h 45 in all, measured by ORMA.": "Parti dalla Croce Trinità: 3,5 km e circa 276 m di salita fino al Monte Camiciola, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "About 374 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 374 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
+  "Croce Trinità, where CAI path 579 begins": "La Croce Trinità, dove inizia il sentiero CAI 579",
+  "Route map of Monte Camiciola from Croce Trinità: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Camiciola da Croce Trinità: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at Croce Trinità (about 1,407 m), where CAI path 579 begins by the road; park with care where parking is allowed.": "Parti dalla Croce Trinità (circa 1.407 m), dove il sentiero CAI 579 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 579 towards Monte Camiciola. On the way the path passes Osservatorio after about 1.6 km. It reaches Monte Camiciola (about 1,424 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 579 in direzione del Monte Camiciola. Lungo il percorso il sentiero passa per l'Osservatorio dopo circa 1,6 km. Arriva al Monte Camiciola (circa 1.424 m) dopo 3,5 km. Torna per la stessa via.",
+  "CAI 579 signs from Croce Trinità; past Osservatorio; on to Monte Camiciola; back the same way.": "Segnavia CAI 579 dalla Croce Trinità; oltre l'Osservatorio; fino al Monte Camiciola; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

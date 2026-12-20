@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-san-vitale-casa-nuova-pianello-331",
+  "distanceKm": 8.2,
+  "ascentM": 291,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 519
+    },
+    {
+      "km": 0.2,
+      "elev": 492
+    },
+    {
+      "km": 0.6,
+      "elev": 527
+    },
+    {
+      "km": 1.2,
+      "elev": 530
+    },
+    {
+      "km": 1.9,
+      "elev": 548
+    },
+    {
+      "km": 2.5,
+      "elev": 580
+    },
+    {
+      "km": 3.1,
+      "elev": 593
+    },
+    {
+      "km": 3.7,
+      "elev": 579
+    },
+    {
+      "km": 4.1,
+      "elev": 632
+    },
+    {
+      "km": 4.3,
+      "elev": 609
+    },
+    {
+      "km": 4.9,
+      "elev": 608
+    },
+    {
+      "km": 5.5,
+      "elev": 556
+    },
+    {
+      "km": 6.1,
+      "elev": 574
+    },
+    {
+      "km": 6.8,
+      "elev": 516
+    },
+    {
+      "km": 7.4,
+      "elev": 547
+    },
+    {
+      "km": 8,
+      "elev": 492
+    },
+    {
+      "km": 8.2,
+      "elev": 519
+    }
+  ]
+}

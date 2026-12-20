@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-camoglieres-grange-rubbio",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 635,
+    "highestPointM": 1336,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.503053,
+    "lng": 7.196751,
+    "label": "Camoglieres, Macra, where waymarked path T03 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "A short steep pitch of about 30 m is graded T3 in OSM: take it slowly and keep your dog close.",
+    "About 8.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grange Rubbio from Camoglieres": "Da Camoglieres alle Grange Rubbio",
+    "Camoglieres, Macra, where waymarked path T03 starts": "Camoglieres, Macra, dove parte il sentiero T03",
+    "A short steep pitch of about 30 m is graded T3 in OSM: take it slowly and keep your dog close.": "Un breve tratto ripido di circa 30 m è classificato T3 in OSM: affrontalo con calma e tieni il cane vicino.",
+    "About 8.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 8,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

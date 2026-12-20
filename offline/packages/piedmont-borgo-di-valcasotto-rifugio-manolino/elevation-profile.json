@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borgo-di-valcasotto-rifugio-manolino",
+  "distanceKm": 12,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 973
+    },
+    {
+      "km": 0.8,
+      "elev": 960
+    },
+    {
+      "km": 0.9,
+      "elev": 989
+    },
+    {
+      "km": 1.8,
+      "elev": 1056
+    },
+    {
+      "km": 2.8,
+      "elev": 1170
+    },
+    {
+      "km": 3.7,
+      "elev": 1283
+    },
+    {
+      "km": 4.6,
+      "elev": 1419
+    },
+    {
+      "km": 5.5,
+      "elev": 1543
+    },
+    {
+      "km": 6,
+      "elev": 1628
+    },
+    {
+      "km": 6.2,
+      "elev": 1578
+    },
+    {
+      "km": 7.2,
+      "elev": 1438
+    },
+    {
+      "km": 8.1,
+      "elev": 1328
+    },
+    {
+      "km": 9,
+      "elev": 1198
+    },
+    {
+      "km": 9.9,
+      "elev": 1093
+    },
+    {
+      "km": 10.8,
+      "elev": 1003
+    },
+    {
+      "km": 11.7,
+      "elev": 979
+    },
+    {
+      "km": 12,
+      "elev": 973
+    }
+  ]
+}

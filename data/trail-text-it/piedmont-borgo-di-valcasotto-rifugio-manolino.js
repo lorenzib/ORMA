@@ -1,0 +1,17 @@
+// piedmont-borgo-di-valcasotto-rifugio-manolino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path C01 from Borgo di Valcasotto up through woods and clearings past Cappella di San Rocco and Pian Marta to Rifugio Manolino, and back the same way": "il sentiero C01 dal Borgo di Valcasotto tra boschi e radure passando per Cappella di San Rocco e Pian Marta fino al Rifugio Manolino, e ritorno per la stessa via",
+  "Waymarked path C01 from Borgo di Valcasotto up through woods and clearings past Cappella di San Rocco and Pian Marta to Rifugio Manolino, and back the same way: 12.0 km there and back with 656 m of climb, about 5 h.": "Il sentiero C01 dal Borgo di Valcasotto tra boschi e radure passando per Cappella di San Rocco e Pian Marta fino al Rifugio Manolino, e ritorno per la stessa via: 12,0 km andata e ritorno con 656 m di dislivello, circa 5 h.",
+  "Start at Borgo di Valcasotto: 6.0 km and about 656 m up to Rifugio Manolino, then the same way back, about 5 h in all, measured by ORMA. The top is at about 1,628 m, where snow lies late: a walk for summer and early autumn.": "Parti dal Borgo di Valcasotto: 6,0 km e circa 656 m di salita fino al Rifugio Manolino, poi ritorno per la stessa via, circa 5 h in tutto, misurati da ORMA. Il punto più alto è a circa 1.628 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Borgo di Valcasotto, Pamparato, where waymarked path C01 starts": "Borgo di Valcasotto, Pamparato, dove parte il sentiero C01",
+  "Route map of Rifugio Manolino from Borgo di Valcasotto: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Borgo di Valcasotto al Rifugio Manolino: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Borgo di Valcasotto (Pamparato), at about 972 m. The red and white signs for waymarked path C01 start here.": "Parti dal Borgo di Valcasotto (Pamparato), a circa 972 m. Qui partono i segnavia bianco-rossi del sentiero C01.",
+  "Follow the signs for waymarked path C01 past Cappella di San Rocco and Pian Marta to Rifugio Manolino. Come back the same way.": "Segui i segnavia del sentiero C01 passando per Cappella di San Rocco e Pian Marta fino al Rifugio Manolino. Torna per la stessa via.",
+  "Waymarked path C01 signs at Borgo di Valcasotto; Cappella di San Rocco; Pian Marta; Rifugio Manolino; back the same way.": "Segnavia del sentiero C01 al Borgo di Valcasotto; Cappella di San Rocco; Pian Marta; Rifugio Manolino; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

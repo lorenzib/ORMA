@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "santi-cosma-e-damiano-osmcai-976-monte-maio",
+  "distanceKm": 13.2,
+  "ascentM": 727,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 264
+    },
+    {
+      "km": 1,
+      "elev": 396
+    },
+    {
+      "km": 2,
+      "elev": 489
+    },
+    {
+      "km": 3,
+      "elev": 507
+    },
+    {
+      "km": 4,
+      "elev": 609
+    },
+    {
+      "km": 5,
+      "elev": 747
+    },
+    {
+      "km": 6,
+      "elev": 824
+    },
+    {
+      "km": 6.5,
+      "elev": 909
+    },
+    {
+      "km": 6.8,
+      "elev": 891
+    },
+    {
+      "km": 7.8,
+      "elev": 818
+    },
+    {
+      "km": 8.8,
+      "elev": 647
+    },
+    {
+      "km": 9.8,
+      "elev": 525
+    },
+    {
+      "km": 10.8,
+      "elev": 512
+    },
+    {
+      "km": 11.8,
+      "elev": 417
+    },
+    {
+      "km": 12.8,
+      "elev": 284
+    },
+    {
+      "km": 13.2,
+      "elev": 264
+    }
+  ]
+}

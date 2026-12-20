@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rucher-de-blay-moulin-de-blanche-la-garde-freinet",
+  "distanceKm": 4.1,
+  "ascentM": 180,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 195
+    },
+    {
+      "km": 0.3,
+      "elev": 216
+    },
+    {
+      "km": 0.6,
+      "elev": 225
+    },
+    {
+      "km": 1,
+      "elev": 246
+    },
+    {
+      "km": 1.3,
+      "elev": 275
+    },
+    {
+      "km": 1.6,
+      "elev": 308
+    },
+    {
+      "km": 1.9,
+      "elev": 335
+    },
+    {
+      "km": 2.1,
+      "elev": 347
+    },
+    {
+      "km": 2.2,
+      "elev": 342
+    },
+    {
+      "km": 2.5,
+      "elev": 322
+    },
+    {
+      "km": 2.8,
+      "elev": 288
+    },
+    {
+      "km": 3.1,
+      "elev": 259
+    },
+    {
+      "km": 3.4,
+      "elev": 213
+    },
+    {
+      "km": 3.7,
+      "elev": 222
+    },
+    {
+      "km": 4,
+      "elev": 212
+    },
+    {
+      "km": 4.1,
+      "elev": 195
+    }
+  ]
+}

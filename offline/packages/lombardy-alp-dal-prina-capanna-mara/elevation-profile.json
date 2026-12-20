@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alp-dal-prina-capanna-mara",
+  "distanceKm": 6.2,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 605
+    },
+    {
+      "km": 0.5,
+      "elev": 704
+    },
+    {
+      "km": 1,
+      "elev": 816
+    },
+    {
+      "km": 1.4,
+      "elev": 906
+    },
+    {
+      "km": 1.9,
+      "elev": 977
+    },
+    {
+      "km": 2.4,
+      "elev": 1082
+    },
+    {
+      "km": 2.9,
+      "elev": 1113
+    },
+    {
+      "km": 3.1,
+      "elev": 1121
+    },
+    {
+      "km": 3.3,
+      "elev": 1108
+    },
+    {
+      "km": 3.7,
+      "elev": 1092
+    },
+    {
+      "km": 4.2,
+      "elev": 1023
+    },
+    {
+      "km": 4.7,
+      "elev": 937
+    },
+    {
+      "km": 5.1,
+      "elev": 830
+    },
+    {
+      "km": 5.6,
+      "elev": 744
+    },
+    {
+      "km": 6.1,
+      "elev": 626
+    },
+    {
+      "km": 6.2,
+      "elev": 605
+    }
+  ]
+}

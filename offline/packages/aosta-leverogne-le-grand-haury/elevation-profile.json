@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-leverogne-le-grand-haury",
+  "distanceKm": 7.1,
+  "ascentM": 542,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 733
+    },
+    {
+      "km": 0.6,
+      "elev": 874
+    },
+    {
+      "km": 1.1,
+      "elev": 932
+    },
+    {
+      "km": 1.7,
+      "elev": 1052
+    },
+    {
+      "km": 2.2,
+      "elev": 1092
+    },
+    {
+      "km": 2.7,
+      "elev": 1092
+    },
+    {
+      "km": 3.3,
+      "elev": 1152
+    },
+    {
+      "km": 3.6,
+      "elev": 1169
+    },
+    {
+      "km": 3.7,
+      "elev": 1162
+    },
+    {
+      "km": 4.2,
+      "elev": 1069
+    },
+    {
+      "km": 4.8,
+      "elev": 1082
+    },
+    {
+      "km": 5.3,
+      "elev": 1076
+    },
+    {
+      "km": 5.9,
+      "elev": 965
+    },
+    {
+      "km": 6.4,
+      "elev": 892
+    },
+    {
+      "km": 7,
+      "elev": 796
+    },
+    {
+      "km": 7.1,
+      "elev": 733
+    }
+  ]
+}

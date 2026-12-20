@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castel-san-vincenzo-osmcai-m6-rifugio-del-falco",
+  "distanceKm": 13.6,
+  "ascentM": 599,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 916
+    },
+    {
+      "km": 0.3,
+      "elev": 889
+    },
+    {
+      "km": 1,
+      "elev": 931
+    },
+    {
+      "km": 2.1,
+      "elev": 1080
+    },
+    {
+      "km": 3.1,
+      "elev": 1217
+    },
+    {
+      "km": 4.1,
+      "elev": 1260
+    },
+    {
+      "km": 5.2,
+      "elev": 1279
+    },
+    {
+      "km": 6.2,
+      "elev": 1311
+    },
+    {
+      "km": 6.9,
+      "elev": 1400
+    },
+    {
+      "km": 7.1,
+      "elev": 1392
+    },
+    {
+      "km": 8.1,
+      "elev": 1254
+    },
+    {
+      "km": 9.1,
+      "elev": 1259
+    },
+    {
+      "km": 10.2,
+      "elev": 1224
+    },
+    {
+      "km": 11.3,
+      "elev": 1126
+    },
+    {
+      "km": 12.2,
+      "elev": 958
+    },
+    {
+      "km": 13.3,
+      "elev": 892
+    },
+    {
+      "km": 13.6,
+      "elev": 916
+    }
+  ]
+}

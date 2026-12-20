@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lesachtal-obergail-steineckenalm",
+  "distanceKm": 4.9,
+  "ascentM": 105,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1171
+    },
+    {
+      "km": 0.4,
+      "elev": 1163
+    },
+    {
+      "km": 0.7,
+      "elev": 1195
+    },
+    {
+      "km": 1.2,
+      "elev": 1159
+    },
+    {
+      "km": 1.5,
+      "elev": 1189
+    },
+    {
+      "km": 1.9,
+      "elev": 1178
+    },
+    {
+      "km": 2.2,
+      "elev": 1151
+    },
+    {
+      "km": 2.5,
+      "elev": 1161
+    },
+    {
+      "km": 2.8,
+      "elev": 1143
+    },
+    {
+      "km": 3,
+      "elev": 1158
+    },
+    {
+      "km": 3.3,
+      "elev": 1179
+    },
+    {
+      "km": 3.7,
+      "elev": 1172
+    },
+    {
+      "km": 4,
+      "elev": 1184
+    },
+    {
+      "km": 4.4,
+      "elev": 1163
+    },
+    {
+      "km": 4.8,
+      "elev": 1180
+    },
+    {
+      "km": 4.9,
+      "elev": 1171
+    }
+  ]
+}

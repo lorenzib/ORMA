@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-re-alpe-pluni",
+  "distanceKm": 6.2,
+  "ascentM": 797,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 710
+    },
+    {
+      "km": 0.5,
+      "elev": 663
+    },
+    {
+      "km": 1,
+      "elev": 755
+    },
+    {
+      "km": 1.4,
+      "elev": 844
+    },
+    {
+      "km": 1.9,
+      "elev": 917
+    },
+    {
+      "km": 2.4,
+      "elev": 1118
+    },
+    {
+      "km": 2.8,
+      "elev": 1326
+    },
+    {
+      "km": 3.1,
+      "elev": 1402
+    },
+    {
+      "km": 3.2,
+      "elev": 1349
+    },
+    {
+      "km": 3.7,
+      "elev": 1190
+    },
+    {
+      "km": 4.2,
+      "elev": 959
+    },
+    {
+      "km": 4.6,
+      "elev": 866
+    },
+    {
+      "km": 5.1,
+      "elev": 774
+    },
+    {
+      "km": 5.7,
+      "elev": 663
+    },
+    {
+      "km": 5.8,
+      "elev": 662
+    },
+    {
+      "km": 6,
+      "elev": 696
+    },
+    {
+      "km": 6.2,
+      "elev": 710
+    }
+  ]
+}

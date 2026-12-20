@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-pioru-piccolo-mombello",
+  "distanceKm": 11.8,
+  "ascentM": 446,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 860
+    },
+    {
+      "km": 0.9,
+      "elev": 750
+    },
+    {
+      "km": 1.8,
+      "elev": 736
+    },
+    {
+      "km": 2.7,
+      "elev": 768
+    },
+    {
+      "km": 3.6,
+      "elev": 789
+    },
+    {
+      "km": 4.2,
+      "elev": 705
+    },
+    {
+      "km": 4.5,
+      "elev": 722
+    },
+    {
+      "km": 5.4,
+      "elev": 764
+    },
+    {
+      "km": 6.1,
+      "elev": 787
+    },
+    {
+      "km": 7,
+      "elev": 716
+    },
+    {
+      "km": 7.9,
+      "elev": 747
+    },
+    {
+      "km": 8.9,
+      "elev": 783
+    },
+    {
+      "km": 9.7,
+      "elev": 748
+    },
+    {
+      "km": 10.6,
+      "elev": 729
+    },
+    {
+      "km": 11.5,
+      "elev": 837
+    },
+    {
+      "km": 11.7,
+      "elev": 860
+    },
+    {
+      "km": 11.8,
+      "elev": 860
+    }
+  ]
+}

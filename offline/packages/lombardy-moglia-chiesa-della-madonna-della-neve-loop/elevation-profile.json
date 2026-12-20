@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-moglia-chiesa-della-madonna-della-neve-loop",
+  "distanceKm": 7.6,
+  "ascentM": 389,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 508
+    },
+    {
+      "km": 0.6,
+      "elev": 563
+    },
+    {
+      "km": 1.2,
+      "elev": 623
+    },
+    {
+      "km": 1.7,
+      "elev": 705
+    },
+    {
+      "km": 2.3,
+      "elev": 789
+    },
+    {
+      "km": 2.9,
+      "elev": 770
+    },
+    {
+      "km": 3.5,
+      "elev": 796
+    },
+    {
+      "km": 4.1,
+      "elev": 810
+    },
+    {
+      "km": 4.6,
+      "elev": 815
+    },
+    {
+      "km": 4.7,
+      "elev": 808
+    },
+    {
+      "km": 5.1,
+      "elev": 773
+    },
+    {
+      "km": 5.7,
+      "elev": 699
+    },
+    {
+      "km": 6.3,
+      "elev": 649
+    },
+    {
+      "km": 6.9,
+      "elev": 612
+    },
+    {
+      "km": 7.5,
+      "elev": 520
+    },
+    {
+      "km": 7.6,
+      "elev": 508
+    }
+  ]
+}

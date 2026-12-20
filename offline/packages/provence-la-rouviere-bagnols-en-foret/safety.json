@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-la-rouviere-bagnols-en-foret",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 20,
+    "highestPointM": 323,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.540295,
+    "lng": 6.713599,
+    "label": "The free car park at the hairpin on the Route du Plan Pinet, before the bridge (Bagnols-en-Forêt), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "The start and the last stretch back are on the Plan Pinet road and the Chemin du Plan Pinet: keep your dog close and on the edge where cars pass.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot tarmac.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Rouvière woodland loop from the Plan Pinet road, Bagnols-en-Forêt": "Anello nel bosco della Rouvière dalla strada del Plan Pinet, Bagnols-en-Forêt",
+    "The free car park at the hairpin on the Route du Plan Pinet, before the bridge (Bagnols-en-Forêt), the published start": "Il parcheggio gratuito al tornante della Route du Plan Pinet, prima del ponte (Bagnols-en-Forêt), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "The start and the last stretch back are on the Plan Pinet road and the Chemin du Plan Pinet: keep your dog close and on the edge where cars pass.": "La partenza e l’ultimo tratto sono sulla strada del Plan Pinet e sul Chemin du Plan Pinet: tieni il cane vicino e sul bordo dove passano le auto.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano dall’asfalto rovente."
+  }
+}

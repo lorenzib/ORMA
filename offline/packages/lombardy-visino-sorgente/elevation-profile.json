@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-visino-sorgente",
+  "distanceKm": 4.1,
+  "ascentM": 302,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 489
+    },
+    {
+      "km": 0.3,
+      "elev": 545
+    },
+    {
+      "km": 0.6,
+      "elev": 600
+    },
+    {
+      "km": 0.9,
+      "elev": 650
+    },
+    {
+      "km": 1.2,
+      "elev": 692
+    },
+    {
+      "km": 1.6,
+      "elev": 715
+    },
+    {
+      "km": 1.9,
+      "elev": 740
+    },
+    {
+      "km": 2,
+      "elev": 798
+    },
+    {
+      "km": 2.1,
+      "elev": 766
+    },
+    {
+      "km": 2.4,
+      "elev": 712
+    },
+    {
+      "km": 2.7,
+      "elev": 696
+    },
+    {
+      "km": 3,
+      "elev": 654
+    },
+    {
+      "km": 3.3,
+      "elev": 603
+    },
+    {
+      "km": 3.6,
+      "elev": 558
+    },
+    {
+      "km": 4,
+      "elev": 503
+    },
+    {
+      "km": 4.1,
+      "elev": 489
+    }
+  ]
+}

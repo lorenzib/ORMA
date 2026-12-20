@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-deux-sommets-de-la-pigne-seillans",
+  "distanceKm": 3.5,
+  "ascentM": 130,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 665
+    },
+    {
+      "km": 0.1,
+      "elev": 658
+    },
+    {
+      "km": 0.3,
+      "elev": 664
+    },
+    {
+      "km": 0.5,
+      "elev": 707
+    },
+    {
+      "km": 0.8,
+      "elev": 727
+    },
+    {
+      "km": 1.1,
+      "elev": 737
+    },
+    {
+      "km": 1.3,
+      "elev": 751
+    },
+    {
+      "km": 1.5,
+      "elev": 739
+    },
+    {
+      "km": 1.8,
+      "elev": 759
+    },
+    {
+      "km": 2,
+      "elev": 765
+    },
+    {
+      "km": 2.1,
+      "elev": 762
+    },
+    {
+      "km": 2.3,
+      "elev": 749
+    },
+    {
+      "km": 2.6,
+      "elev": 726
+    },
+    {
+      "km": 2.9,
+      "elev": 705
+    },
+    {
+      "km": 3.1,
+      "elev": 669
+    },
+    {
+      "km": 3.4,
+      "elev": 658
+    },
+    {
+      "km": 3.5,
+      "elev": 665
+    }
+  ]
+}
