@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-gottschaunalm-forstweg",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 541,
+    "highestPointM": 2017,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 55
+  },
+  "trailhead": {
+    "lat": 47.011498,
+    "lng": 12.44789,
+    "label": "Marin car park (1,450 m), above Obermauern"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze round the Gottschaunalm in summer: keep your dog on a short lead there and give the herd room.",
+    "The forest road is the alm’s access road: the odd farm vehicle may come by.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gottschaunalm from the Marin car park": "Gottschaunalm dal parcheggio Marin",
+    "Marin car park (1,450 m), above Obermauern": "Parcheggio Marin (1.450 m), sopra Obermauern",
+    "Cattle graze round the Gottschaunalm in summer: keep your dog on a short lead there and give the herd room.": "D’estate le mucche pascolano intorno alla Gottschaunalm: tieni il cane al guinzaglio corto e lascia spazio alla mandria.",
+    "The forest road is the alm’s access road: the odd farm vehicle may come by.": "La strada forestale è l’accesso alla malga: può passare qualche mezzo agricolo."
+  }
+}

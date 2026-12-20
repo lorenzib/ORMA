@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-582-cappadocia-largo-vittorio-veneto",
+  "distanceKm": 4.5,
+  "ascentM": 261,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1101
+    },
+    {
+      "km": 0.4,
+      "elev": 1104
+    },
+    {
+      "km": 0.7,
+      "elev": 1084
+    },
+    {
+      "km": 1.1,
+      "elev": 1106
+    },
+    {
+      "km": 1.4,
+      "elev": 1122
+    },
+    {
+      "km": 1.7,
+      "elev": 1137
+    },
+    {
+      "km": 2.1,
+      "elev": 1068
+    },
+    {
+      "km": 2.4,
+      "elev": 1047
+    },
+    {
+      "km": 2.8,
+      "elev": 1006
+    },
+    {
+      "km": 3.1,
+      "elev": 952
+    },
+    {
+      "km": 3.5,
+      "elev": 916
+    },
+    {
+      "km": 3.8,
+      "elev": 996
+    },
+    {
+      "km": 4.2,
+      "elev": 1044
+    },
+    {
+      "km": 4.5,
+      "elev": 1094
+    }
+  ]
+}

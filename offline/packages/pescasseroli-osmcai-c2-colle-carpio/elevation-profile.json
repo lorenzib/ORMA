@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescasseroli-osmcai-c2-colle-carpio",
+  "distanceKm": 7.3,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1154
+    },
+    {
+      "km": 0.6,
+      "elev": 1231
+    },
+    {
+      "km": 1.1,
+      "elev": 1300
+    },
+    {
+      "km": 1.7,
+      "elev": 1329
+    },
+    {
+      "km": 2.3,
+      "elev": 1324
+    },
+    {
+      "km": 2.8,
+      "elev": 1334
+    },
+    {
+      "km": 3.3,
+      "elev": 1313
+    },
+    {
+      "km": 3.9,
+      "elev": 1309
+    },
+    {
+      "km": 4.4,
+      "elev": 1334
+    },
+    {
+      "km": 4.7,
+      "elev": 1338
+    },
+    {
+      "km": 5,
+      "elev": 1320
+    },
+    {
+      "km": 5.5,
+      "elev": 1334
+    },
+    {
+      "km": 6.1,
+      "elev": 1309
+    },
+    {
+      "km": 6.6,
+      "elev": 1241
+    },
+    {
+      "km": 7.2,
+      "elev": 1159
+    },
+    {
+      "km": 7.3,
+      "elev": 1154
+    }
+  ]
+}

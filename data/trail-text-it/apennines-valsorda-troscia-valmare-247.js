@@ -1,0 +1,15 @@
+// apennines-valsorda-troscia-valmare-247 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 247 from Valsorda along across open slopes and pastures past Grotta della Caciera, Rifugio CAI Monte Maggio and Grotta delle Condotte to Troscia Valmare, and back the same way": "il sentiero CAI 247 da Valsorda su pendii aperti e pascoli passando per Grotta della Caciera, Rifugio CAI Monte Maggio e Grotta delle Condotte fino a Troscia Valmare, e ritorno per la stessa via",
+  "CAI path 247 from Valsorda along across open slopes and pastures past Grotta della Caciera, Rifugio CAI Monte Maggio and Grotta delle Condotte to Troscia Valmare, and back the same way: 9.4 km there and back with 394 m of climb, about 3 h 25.": "Il sentiero CAI 247 da Valsorda su pendii aperti e pascoli passando per Grotta della Caciera, Rifugio CAI Monte Maggio e Grotta delle Condotte fino a Troscia Valmare, e ritorno per la stessa via: 9,4 km andata e ritorno con 394 m di dislivello, circa 3 h 25.",
+  "Start at Valsorda: 4.7 km and about 200 m up to Troscia Valmare, then the same way back, about 3 h 25 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Valsorda: 4,7 km e circa 200 m di salita fino a Troscia Valmare, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 7.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Valsorda, Gualdo Tadino, where CAI path 247 starts": "Valsorda, Gualdo Tadino, dove parte il sentiero CAI 247",
+  "Route map of Troscia Valmare from Valsorda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valsorda a Troscia Valmare: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Valsorda (Gualdo Tadino), at about 1,005 m. The red and white signs for CAI path 247 start here.": "Parti da Valsorda (Gualdo Tadino), a circa 1.005 m. Qui partono i segnavia bianco-rossi del sentiero CAI 247.",
+  "Follow the signs for CAI path 247 past Grotta della Caciera, Rifugio CAI Monte Maggio and Grotta delle Condotte to Troscia Valmare. Come back the same way.": "Segui i segnavia del sentiero CAI 247 passando per Grotta della Caciera, Rifugio CAI Monte Maggio e Grotta delle Condotte fino a Troscia Valmare. Torna per la stessa via.",
+  "CAI path 247 signs at Valsorda; Grotta della Caciera; Rifugio CAI Monte Maggio; Grotta delle Condotte; Troscia Valmare; back the same way.": "Segnavia del sentiero CAI 247 a Valsorda; Grotta della Caciera; Rifugio CAI Monte Maggio; Grotta delle Condotte; Troscia Valmare; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
