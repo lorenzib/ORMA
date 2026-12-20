@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "engadin-gravatscha-innauen",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.1,
+    "ascentM": 8,
+    "highestPointM": 1701,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 46.55182,
+    "lng": 9.902723,
+    "label": "The Isellas car park at Bever, by the information board on the Innauen project, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From 15 May to 30 September dogs may not enter the meadows and pastures of Bever and Samedan: keep your dog on the path across the floodplain.",
+    "The Inn and its side channels run fast after rain and in the snowmelt: keep your dog out of the river.",
+    "The loop passes the lane by the Samedan airfield and the Via Isellas back to the car park: keep your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gravatscha floodplain loop from Bever": "Anello di Gravatscha nelle golene dell’Inn a Bever",
+    "The Isellas car park at Bever, by the information board on the Innauen project, the published start": "Il parcheggio Isellas a Bever, presso il pannello informativo sul progetto Innauen, la partenza ufficiale",
+    "From 15 May to 30 September dogs may not enter the meadows and pastures of Bever and Samedan: keep your dog on the path across the floodplain.": "Dal 15 maggio al 30 settembre i cani non possono entrare nei prati e nei pascoli di Bever e Samedan: tieni il cane sul sentiero attraverso la piana.",
+    "The Inn and its side channels run fast after rain and in the snowmelt: keep your dog out of the river.": "L’Inn e i suoi bracci laterali scorrono veloci dopo la pioggia e durante il disgelo: tieni il cane fuori dal fiume.",
+    "The loop passes the lane by the Samedan airfield and the Via Isellas back to the car park: keep your dog on a lead there.": "L’anello passa sulla stradina presso l’aerodromo di Samedan e sulla Via Isellas fino al parcheggio: lì tieni il cane al guinzaglio."
+  }
+}

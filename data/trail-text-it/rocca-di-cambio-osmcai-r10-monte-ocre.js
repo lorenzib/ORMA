@@ -1,0 +1,20 @@
+// rocca-di-cambio-osmcai-r10-monte-ocre in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path R10 from La Cona in the Altopiano delle Rocche, up over open pastures and slopes, past Settacque, to Monte Ocre, and back the same way": "il sentiero CAI R10 da La Cona sull’Altopiano delle Rocche, su su pascoli e pendii aperti, oltre Settacque, fino al Monte Ocre, e ritorno per la stessa via",
+  "CAI path R10 from La Cona over open pastures and slopes, past Settacque, to Monte Ocre at about 2,092 m: 15.1 km there and back with 773 m of climb, about 6 h.": "Il sentiero CAI R10 da La Cona su pascoli e pendii aperti, oltre Settacque, fino al Monte Ocre a circa 2.092 m: 15,1 km andata e ritorno con 773 m di dislivello, circa 6 h.",
+  "Start at La Cona: 7.5 km and about 762 m of climbing to Monte Ocre, then the same way back, about 6 h in all, measured by ORMA.": "Parti da La Cona: 7,5 km e circa 762 m di salita fino al Monte Ocre, poi ritorno per la stessa via, circa 6 h in tutto, misurate da ORMA.",
+  "Lucoli asks for dogs on a lead on streets and in areas open to the public": "Lucoli chiede i cani al guinzaglio sulle strade e nelle aree aperte al pubblico",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 4,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 3,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path over open pastures and slopes, with stretches of quiet lane": "Sentiero di montagna su pascoli e pendii aperti, con tratti di stradina tranquilla",
+  "La Cona, where CAI path R10 begins": "La Cona, dove inizia il sentiero CAI R10",
+  "Route map of Monte Ocre from La Cona: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Ocre da La Cona: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
+  "Start at La Cona (about 1,342 m), where CAI path R10 begins by the road; park with care where parking is allowed.": "Parti da La Cona (circa 1.342 m), dove il sentiero CAI R10 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path R10 towards Monte Ocre. On the way the path passes Settacque after about 5.9 km. It reaches Monte Ocre (about 2,092 m) after 7.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI R10 in direzione del Monte Ocre. Lungo il percorso il sentiero passa per Settacque dopo circa 5,9 km. Arriva al Monte Ocre (circa 2.092 m) dopo 7,5 km. Torna per la stessa via.",
+  "CAI R10 signs from La Cona; past Settacque; on to Monte Ocre; back the same way.": "Segnavia CAI R10 da La Cona; oltre Settacque; fino al Monte Ocre; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

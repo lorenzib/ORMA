@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tagliacozzo-osmcai-540c-madonnina-delle-nevi",
+  "distanceKm": 6.4,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1029
+    },
+    {
+      "km": 0.5,
+      "elev": 1087
+    },
+    {
+      "km": 1,
+      "elev": 1135
+    },
+    {
+      "km": 1.5,
+      "elev": 1154
+    },
+    {
+      "km": 1.9,
+      "elev": 1155
+    },
+    {
+      "km": 2.1,
+      "elev": 1182
+    },
+    {
+      "km": 2.5,
+      "elev": 1135
+    },
+    {
+      "km": 3,
+      "elev": 1077
+    },
+    {
+      "km": 3.4,
+      "elev": 1077
+    },
+    {
+      "km": 3.9,
+      "elev": 1135
+    },
+    {
+      "km": 4.4,
+      "elev": 1163
+    },
+    {
+      "km": 4.9,
+      "elev": 1164
+    },
+    {
+      "km": 5.4,
+      "elev": 1145
+    },
+    {
+      "km": 5.8,
+      "elev": 1088
+    },
+    {
+      "km": 6.3,
+      "elev": 1029
+    },
+    {
+      "km": 6.4,
+      "elev": 1029
+    }
+  ]
+}

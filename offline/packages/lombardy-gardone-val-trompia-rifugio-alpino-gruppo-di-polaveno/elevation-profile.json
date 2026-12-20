@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gardone-val-trompia-rifugio-alpino-gruppo-di-polaveno",
+  "distanceKm": 12.3,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 354
+    },
+    {
+      "km": 0.9,
+      "elev": 557
+    },
+    {
+      "km": 1.9,
+      "elev": 719
+    },
+    {
+      "km": 2.8,
+      "elev": 799
+    },
+    {
+      "km": 3.7,
+      "elev": 860
+    },
+    {
+      "km": 4.7,
+      "elev": 902
+    },
+    {
+      "km": 5.6,
+      "elev": 925
+    },
+    {
+      "km": 6.1,
+      "elev": 956
+    },
+    {
+      "km": 6.4,
+      "elev": 924
+    },
+    {
+      "km": 7.3,
+      "elev": 919
+    },
+    {
+      "km": 8.2,
+      "elev": 898
+    },
+    {
+      "km": 9.2,
+      "elev": 829
+    },
+    {
+      "km": 10.1,
+      "elev": 780
+    },
+    {
+      "km": 11.1,
+      "elev": 604
+    },
+    {
+      "km": 12,
+      "elev": 393
+    },
+    {
+      "km": 12.3,
+      "elev": 354
+    }
+  ]
+}

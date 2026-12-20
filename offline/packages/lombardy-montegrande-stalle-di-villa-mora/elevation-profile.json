@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-montegrande-stalle-di-villa-mora",
+  "distanceKm": 4,
+  "ascentM": 139,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 822
+    },
+    {
+      "km": 0.3,
+      "elev": 831
+    },
+    {
+      "km": 0.6,
+      "elev": 811
+    },
+    {
+      "km": 0.9,
+      "elev": 850
+    },
+    {
+      "km": 1.2,
+      "elev": 834
+    },
+    {
+      "km": 1.5,
+      "elev": 827
+    },
+    {
+      "km": 1.8,
+      "elev": 809
+    },
+    {
+      "km": 2.1,
+      "elev": 814
+    },
+    {
+      "km": 2.4,
+      "elev": 838
+    },
+    {
+      "km": 2.7,
+      "elev": 825
+    },
+    {
+      "km": 3,
+      "elev": 853
+    },
+    {
+      "km": 3.3,
+      "elev": 812
+    },
+    {
+      "km": 3.6,
+      "elev": 827
+    },
+    {
+      "km": 3.9,
+      "elev": 828
+    },
+    {
+      "km": 4,
+      "elev": 822
+    }
+  ]
+}

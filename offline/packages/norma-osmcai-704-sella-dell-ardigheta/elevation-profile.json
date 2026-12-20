@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "norma-osmcai-704-sella-dell-ardigheta",
+  "distanceKm": 11.2,
+  "ascentM": 668,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 604
+    },
+    {
+      "km": 0.9,
+      "elev": 674
+    },
+    {
+      "km": 1.7,
+      "elev": 730
+    },
+    {
+      "km": 2.6,
+      "elev": 800
+    },
+    {
+      "km": 3.4,
+      "elev": 877
+    },
+    {
+      "km": 4.3,
+      "elev": 942
+    },
+    {
+      "km": 5.1,
+      "elev": 1108
+    },
+    {
+      "km": 5.6,
+      "elev": 1249
+    },
+    {
+      "km": 5.8,
+      "elev": 1219
+    },
+    {
+      "km": 6.7,
+      "elev": 958
+    },
+    {
+      "km": 7.5,
+      "elev": 910
+    },
+    {
+      "km": 8.4,
+      "elev": 832
+    },
+    {
+      "km": 9.2,
+      "elev": 744
+    },
+    {
+      "km": 10.1,
+      "elev": 709
+    },
+    {
+      "km": 10.9,
+      "elev": 621
+    },
+    {
+      "km": 11.1,
+      "elev": 602
+    },
+    {
+      "km": 11.2,
+      "elev": 604
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bernezzo-rinerme",
+  "distanceKm": 7.4,
+  "ascentM": 517,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 585
+    },
+    {
+      "km": 0.6,
+      "elev": 642
+    },
+    {
+      "km": 1.1,
+      "elev": 745
+    },
+    {
+      "km": 1.7,
+      "elev": 830
+    },
+    {
+      "km": 2.3,
+      "elev": 912
+    },
+    {
+      "km": 2.9,
+      "elev": 1012
+    },
+    {
+      "km": 3.4,
+      "elev": 1072
+    },
+    {
+      "km": 3.8,
+      "elev": 1101
+    },
+    {
+      "km": 3.9,
+      "elev": 1087
+    },
+    {
+      "km": 4.4,
+      "elev": 1031
+    },
+    {
+      "km": 5,
+      "elev": 942
+    },
+    {
+      "km": 5.5,
+      "elev": 849
+    },
+    {
+      "km": 6.1,
+      "elev": 764
+    },
+    {
+      "km": 6.7,
+      "elev": 683
+    },
+    {
+      "km": 7.2,
+      "elev": 593
+    },
+    {
+      "km": 7.4,
+      "elev": 585
+    }
+  ]
+}

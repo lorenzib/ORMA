@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pra-de-sciaga-garavatti",
+  "distanceKm": 4.6,
+  "ascentM": 288,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1376
+    },
+    {
+      "km": 0.4,
+      "elev": 1430
+    },
+    {
+      "km": 0.7,
+      "elev": 1478
+    },
+    {
+      "km": 1.1,
+      "elev": 1551
+    },
+    {
+      "km": 1.4,
+      "elev": 1616
+    },
+    {
+      "km": 1.8,
+      "elev": 1596
+    },
+    {
+      "km": 2.1,
+      "elev": 1570
+    },
+    {
+      "km": 2.4,
+      "elev": 1559
+    },
+    {
+      "km": 2.8,
+      "elev": 1592
+    },
+    {
+      "km": 3,
+      "elev": 1626
+    },
+    {
+      "km": 3.1,
+      "elev": 1617
+    },
+    {
+      "km": 3.5,
+      "elev": 1546
+    },
+    {
+      "km": 3.8,
+      "elev": 1486
+    },
+    {
+      "km": 4.2,
+      "elev": 1430
+    },
+    {
+      "km": 4.5,
+      "elev": 1371
+    },
+    {
+      "km": 4.6,
+      "elev": 1376
+    }
+  ]
+}

@@ -37,13 +37,14 @@
       }
     },
     "Châtillon": {
-      "verdict": "none-found",
+      "verdict": "custody",
       "en": "",
       "it": "",
       "link": {
-        "label": "",
-        "url": ""
-      }
+        "label": "Comune di Châtillon, Regolamento di polizia urbana (PDF)",
+        "url": "https://trasparenza.partout.it/content/contenuti/29/35/121647-regolamento%20di%20polizia%20urbana.pdf"
+      },
+      "src": "Research 16 Dec: found the commune's regulations list on the VdA transparency portal (trasparenza.partout.it/enti/Chatillon > Atti generali > 'Atti amministrativi generali - regolamenti comunali in vigore', ~50 regulations) and read the full 'Regolamento di polizia urbana' (D.C.C. n. 19 of 19/06/2024, https://trasparenza.partout.it/content/contenuti/29/35/121647-regolamento%20di%20polizia%20urbana.pdf). Art. 26 (Animali da affezione): keepers must ensure welfare and take every precaution to avoid danger, harm or disturbance to others (c. 2); dogs may run free on private land only if fenced (c. 3); bags/water for fouling in built-up areas (c. 4); for dogs' access to gardens, parks and public areas it refers to regional law (c. 8). No lead or muzzle obligation in the commune's own text. No separate animal or rural police regulation in the list."
     },
     "Valgrisenche": {
       "verdict": "none-found",
@@ -199,13 +200,10 @@
       }
     },
     "Rhêmes-Saint-Georges": {
-      "verdict": "none-found",
+      "verdict": "ban-areas",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Gaby": {
       "verdict": "none-found",
@@ -235,13 +233,12 @@
       }
     },
     "Gressoney-Saint-Jean": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "verdict": "village-only",
+      "en": "Comune di Gressoney-Saint-Jean, Regolamento per l'utilizzo dei parchi giochi comunali (D.G.C. n. 62 of 23/06/2022), Art. 5 c. 1: animals in the municipal play parks must wear a muzzle and be on a lead.",
+      "it": "Comune di Gressoney-Saint-Jean, Regolamento per l'utilizzo dei parchi giochi comunali (D.G.C. n. 62 del 23/06/2022), art. 5 c. 1: gli animali nei parchi giochi comunali devono avere museruola e guinzaglio.",
+      "link": null,
+      "scopeEn": "in its play parks",
+      "scopeIt": "nei parchi gioco"
     },
     "Saint-Oyen": {
       "verdict": "none-found",
@@ -253,13 +250,15 @@
       }
     },
     "Saint-Vincent": {
-      "verdict": "other",
+      "verdict": "village-only",
       "en": "Comune di Saint-Vincent, Regolamento di polizia urbana e rurale (DCC 16/2013), Art. 52: in public avenues and gardens dogs on a lead and muzzled (“dovranno sempre essere tenuti al guinzaglio e con museruola”); no animals in playgrounds.",
       "it": "Comune di Saint-Vincent, Regolamento di polizia urbana e rurale (DCC 16/2013), Art. 52: nei viali e giardini pubblici cani al guinzaglio e con museruola (“dovranno sempre essere tenuti al guinzaglio e con museruola”); vietato introdurre animali nei parchi gioco.",
       "link": {
         "label": "Comune di Saint-Vincent – Regolamento di polizia urbana e rurale (PDF)",
         "url": "https://www.comune.saint-vincent.ao.it/storage/app/uploads/public/638/541/394/6385413941ecf075975108.pdf"
-      }
+      },
+      "scopeEn": "in public avenues and gardens",
+      "scopeIt": "nei viali e nei giardini pubblici"
     },
     "Issogne": {
       "verdict": "none-found",
@@ -283,10 +282,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Saint-Pierre": {
       "verdict": "none-found",
@@ -346,10 +342,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Charvensod": {
       "verdict": "lead",
@@ -1552,10 +1545,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Vione": {
       "verdict": "lead",
@@ -1651,10 +1641,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "San Nazzaro Val Cavargna": {
       "verdict": "none-found",
@@ -1828,13 +1815,15 @@
       }
     },
     "Mazzo di Valtellina": {
-      "verdict": "other",
+      "verdict": "village-only",
       "en": "Comune di Mazzo di Valtellina publishes the Comunità Montana Valtellina di Tirano “Norme di comportamento per accesso e transito sul Sentiero Valtellina”, rule 8: on the Sentiero Valtellina cycle-footpath only, “I cani, di qualsiasi taglia, devono essere sempre condotti al guinzaglio”, with a muzzle if dangerous.",
       "it": "Il Comune di Mazzo di Valtellina pubblica le “Norme di comportamento per accesso e transito sul Sentiero Valtellina” della Comunità Montana Valtellina di Tirano, punto 8: solo sulla ciclopedonale Sentiero Valtellina “I cani, di qualsiasi taglia, devono essere sempre condotti al guinzaglio”, con museruola se pericolosi.",
       "link": {
         "label": "Norme di comportamento per accesso e transito sul Sentiero Valtellina",
         "url": "https://www.halleyweb.com/c014040/zf/index.php/atti-generali/index/dettaglio-voce/atto/16/voce/39"
-      }
+      },
+      "scopeEn": "on the Sentiero Valtellina valley-floor cycle path",
+      "scopeIt": "sul Sentiero Valtellina, la ciclopedonale di fondovalle"
     },
     "Marone": {
       "verdict": "lead",
@@ -1900,22 +1889,19 @@
       }
     },
     "Schilpario": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comunità Montana di Scalve (covering Azzone, Colere, Schilpario and Vilminore di Scalve), Regolamento per la tutela del benessere degli animali e disciplina della convivenza tra l'uomo e l'animale (Assembly resolution n. 16 of 29/07/2016, amended by n. 6 of 11/03/2026), Art. 6 c. 2: dogs on a lead or wearing a muzzle in public areas and private areas in public use (“non potranno circolare in area pubblica e/o privata ad uso pubblico senza essere tenuti al guinzaglio o essere dotati di museruola”).",
+      "it": "Comunità Montana di Scalve (per i Comuni di Azzone, Colere, Schilpario e Vilminore di Scalve), Regolamento per la tutela del benessere degli animali e disciplina della convivenza tra l'uomo e l'animale (delibera di Assemblea n. 16 del 29/07/2016, modificata con delibera n. 6 dell'11/03/2026), Art. 6 c. 2: cani al guinzaglio o con museruola nelle aree pubbliche e private ad uso pubblico (“non potranno circolare in area pubblica e/o privata ad uso pubblico senza essere tenuti al guinzaglio o essere dotati di museruola”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comunità Montana di Scalve – Regolamento tutela benessere animali (Amministrazione trasparente, Atti amministrativi generali)",
+        "url": "https://www.cmscalve.bg.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_8.html"
       }
     },
     "Morterone": {
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Lecco": {
       "verdict": "lead",
@@ -2206,13 +2192,15 @@
       }
     },
     "Villa di Tirano": {
-      "verdict": "other",
+      "verdict": "village-only",
       "en": "Comune di Villa di Tirano, Regolamento recante norme di comportamento per accesso e transito sul Sentiero Valtellina (C.C. 16 of 22 Apr 2008), point 10: on the Sentiero Valtellina cycle-footpath dogs of any size “devono essere sempre condotti al guinzaglio”, muzzled if dangerous.",
       "it": "Comune di Villa di Tirano, Regolamento recante norme di comportamento per accesso e transito sul Sentiero Valtellina (Del. C.C. n. 16 del 22/04/2008), punto 10: sul Sentiero Valtellina i cani di qualsiasi taglia “devono essere sempre condotti al guinzaglio” e, se pericolosi, muniti di museruola.",
       "link": {
         "label": "Regolamenti Comunali – Sentiero Valtellina regulation",
         "url": "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n200020&NodoSel=83"
-      }
+      },
+      "scopeEn": "on the Sentiero Valtellina valley-floor cycle path",
+      "scopeIt": "sul Sentiero Valtellina, la ciclopedonale di fondovalle"
     },
     "Malonno": {
       "verdict": "none-found",
@@ -2299,10 +2287,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Tremezzina": {
       "verdict": "lead",
@@ -2335,19 +2320,13 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Bagolino": {
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Oltressenda Alta": {
       "verdict": "none-found",
@@ -2575,12 +2554,12 @@
       }
     },
     "Valle Cannobina": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Valle Cannobina, Regolamento di polizia urbana (D.C.C. n. 20 of 30/09/2020), Art. 41: in public places or places open to the public dogs must be on a lead and not left free to roam (“Nei luoghi pubblici o aperti al pubblico ... i cani o altri animali debbono essere tenuti al guinzaglio e non lasciati liberi di vagare”).",
+      "it": "Comune di Valle Cannobina, Regolamento di polizia urbana (D.C.C. n. 20 del 30/09/2020), Art. 41: nei luoghi pubblici o aperti al pubblico i cani devono essere tenuti al guinzaglio e non lasciati liberi di vagare (“Nei luoghi pubblici o aperti al pubblico ... i cani o altri animali debbono essere tenuti al guinzaglio e non lasciati liberi di vagare”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Valle Cannobina – Regolamento comunale di polizia urbana (PDF, Amministrazione trasparente)",
+        "url": "https://trasparenza.apkappa.it/vallecannobina/index.php?option=com_attachments&task=download&id=62"
       }
     },
     "Giaveno": {
@@ -3620,10 +3599,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Lozio": {
       "verdict": "other",
@@ -3692,10 +3668,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Crandola Valsassina": {
       "verdict": "lead",
@@ -3878,13 +3851,15 @@
       }
     },
     "Bellagio": {
-      "verdict": "other",
+      "verdict": "village-only",
       "en": "Comune di Bellagio, Regolamento di Polizia Urbana (C.C. 7 of 8 April 2024, amended), Art. 4 and 5: dogs on a lead only in the Borgo, the listed hamlets, on Lungolago Europa and in the public parks (“al guinzaglio”).",
       "it": "Comune di Bellagio, Regolamento di Polizia Urbana (C.C. n. 7 dell’8 aprile 2024, modificato), artt. 4 e 5: cani “al guinzaglio” solo nel Borgo, nelle frazioni elencate, sul Lungolago Europa e nei parchi pubblici.",
       "link": {
         "label": "Regolamento di polizia urbana",
         "url": "https://www.comune.bellagio.co.it/amministrazione/documenti_e_dati/atti_normativi/documento_185.html"
-      }
+      },
+      "scopeEn": "in the Borgo, the listed hamlets, on the Lungolago Europa and in the public parks",
+      "scopeIt": "nel Borgo, nelle frazioni elencate, sul Lungolago Europa e nei parchi pubblici"
     },
     "Magreglio": {
       "verdict": "lead",
@@ -3905,9 +3880,9 @@
       }
     },
     "Gardone Val Trompia": {
-      "verdict": "other",
-      "en": "Comune di Gardone Val Trompia, Regolamento d’uso delle aree verdi (C.C. 21 of 20 February 2006), Art. 9 c. 3: in the commune’s green spaces dog keepers “sono tenuti a condurli al guinzaglio negli spazi pubblici”; Art. 8: no dogs in children’s play areas.",
-      "it": "Comune di Gardone Val Trompia, Regolamento d’uso delle aree verdi (C.C. n. 21 del 20 febbraio 2006), art. 9 c. 3: nelle aree verdi comunali i custodi dei cani “sono tenuti a condurli al guinzaglio negli spazi pubblici”; art. 8: divieto di cani nelle aree gioco.",
+      "verdict": "lead",
+      "en": "Comune di Gardone Val Trompia, Regolamento d’uso delle aree verdi (C.C. 21 of 20 February 2006), Art. 9 c. 3: in the commune’s green spaces, which Art. 1 says include the widespread vegetation of the countryside, dog keepers “sono tenuti a condurli al guinzaglio negli spazi pubblici”; Art. 8: no dogs in children’s play areas.",
+      "it": "Comune di Gardone Val Trompia, Regolamento d’uso delle aree verdi (C.C. n. 21 del 20 febbraio 2006), art. 9 c. 3: nelle aree verdi comunali, che l’art. 1 estende alla vegetazione diffusa nel territorio extraurbano, i custodi dei cani “sono tenuti a condurli al guinzaglio negli spazi pubblici”; art. 8: divieto di cani nelle aree gioco.",
       "link": {
         "label": "Regolamento d’uso delle aree verdi",
         "url": "https://comune.gardonevaltrompia.bs.it/documenti/3383049/regolamento-d-uso-aree-verdi"
@@ -4007,10 +3982,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Cernobbio": {
       "verdict": "none-found",
@@ -4259,10 +4231,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Dorio": {
       "verdict": "lead",
@@ -4292,12 +4261,12 @@
       }
     },
     "Vigolo": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Vigolo, Regolamento comunale di polizia urbana (D.C.C. n. 7 of 01/04/2014), Art. 38 c. 1: dogs must be on a lead on public land; large dogs always on a lead in any public place, with a muzzle carried (“Sul suolo pubblico i cani devono essere condotti al guinzaglio”).",
+      "it": "Comune di Vigolo, Regolamento comunale di polizia urbana (D.C.C. n. 7 del 01/04/2014), Art. 38 c. 1: sul suolo pubblico i cani devono essere condotti al guinzaglio; per i cani di grossa taglia il guinzaglio è sempre obbligatorio in qualunque luogo pubblico, con museruola al seguito (“Sul suolo pubblico i cani devono essere condotti al guinzaglio”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Vigolo – Regolamento comunale di polizia urbana 2014 (PDF, Amministrazione trasparente)",
+        "url": "https://trasparenza.apkappa.it/vigolo/index.php?option=com_attachments&task=download&id=36"
       }
     },
     "Moltrasio": {
@@ -4337,22 +4306,19 @@
       }
     },
     "Vobarno": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Vobarno, Regolamento di polizia urbana (D.C.C. n. 22 of 06/07/2015, tariffs updated by D.G.C. n. 21 of 28/02/2025), Art. 45 c. 2: dogs must always be on a lead, except in places set aside for them, and large dogs of biting temperament also muzzled (“i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio”).",
+      "it": "Comune di Vobarno, Regolamento di polizia urbana (D.C.C. n. 22 del 06/07/2015, tariffe aggiornate con D.G.C. n. 21 del 28/02/2025), Art. 45 c. 2: i cani devono sempre essere condotti al guinzaglio, salvo nei luoghi loro espressamente destinati, e se di taglia grossa e di indole mordace anche muniti di museruola (“i cani devono sempre essere condotti, salvo nei luoghi loro espressamente destinati, al guinzaglio”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Vobarno – Regolamento di polizia urbana (PDF, Amministrazione trasparente)",
+        "url": "https://vobarno.etrasparenza.it/moduli/downloadFile.php?file=oggetto_allegati/2634310592121241090O__Oregolamento_di_polizia_urbana_del_cc_n21_2015_aggiornato_tariffe_del_gc_n_21_2025.pdf"
       }
     },
     "Treviso Bresciano": {
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Dosso del Liro": {
       "verdict": "none-found",
@@ -4436,12 +4402,12 @@
       }
     },
     "Erba": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Erba, Regolamento di polizia urbana (D.C.C. n. 63 of 05/07/2010, amended by D.C.C. n. 76 of 29/09/2014 and n. 72 of 28/07/2016), Art. 63 c. 1: dogs must always be on a lead no longer than 1.5 m, except in areas set aside for them (“I cani, a tutela della incolumità pubblica, devono sempre essere condotti, salvo nelle aree loro espressamente destinate, al guinzaglio”).",
+      "it": "Comune di Erba, Regolamento di polizia urbana (D.C.C. n. 63 del 05/07/2010, modificato con D.C.C. n. 76 del 29/09/2014 e n. 72 del 28/07/2016), Art. 63 c. 1: i cani devono essere sempre condotti al guinzaglio, di lunghezza non superiore a 1,5 metri, salvo nelle aree loro espressamente destinate (“I cani, a tutela della incolumità pubblica, devono sempre essere condotti, salvo nelle aree loro espressamente destinate, al guinzaglio”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Erba – Amministrazione trasparente, Atti generali: Regolamento polizia urbana (PDF allegato)",
+        "url": "https://erba.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/3122722"
       }
     },
     "Caslino d'Erba": {
@@ -4490,9 +4456,9 @@
       }
     },
     "Faggeto Lario": {
-      "verdict": "ban-areas",
-      "en": "Comune di Faggeto Lario, Regolamento di accesso all’Orrido di Riva di Molina (C.C. 15 of 30 July 2025), Art. 5: animals are not admitted to the gorge (“Non è consentito l’accesso agli animali”) unless otherwise indicated, and then only if used to steps and gratings and always on a lead.",
-      "it": "Comune di Faggeto Lario, Regolamento di accesso all’Orrido di Riva di Molina (C.C. n. 15 del 30.07.2025), art. 5: “Non è consentito l’accesso agli animali”, salvo diversa indicazione e solo se abituati a scale e grigliati e sempre al guinzaglio.",
+      "verdict": "lead",
+      "en": "Unione dei Comuni Lario e Monti, Regolamento di polizia urbana (Assemblea 17 of 29 Oct 2007), Art. 27, cited for Faggeto Lario: outside the owner’s home dogs must be on a lead; and the Comune di Faggeto Lario’s rules for the Orrido di Riva di Molina (C.C. 15 of 30 July 2025, Art. 5) admit no animals to the gorge (“Non è consentito l’accesso agli animali”).",
+      "it": "Unione dei Comuni Lario e Monti, Regolamento di polizia urbana (Assemblea n. 17 del 29/10/2007), art. 27, citato per Faggeto Lario: fuori dall’abitazione del proprietario i cani vanno tenuti al guinzaglio; il regolamento del Comune di Faggeto Lario per l’Orrido di Riva di Molina (C.C. n. 15 del 30/07/2025, art. 5) non ammette animali nella forra (“Non è consentito l’accesso agli animali”).",
       "link": {
         "label": "Regolamento di accesso all’Orrido di Riva di Molina",
         "url": "https://www.halleyweb.com/c013098/zf/index.php/atti-generali/index/download-file/voce/112"
@@ -4562,31 +4528,26 @@
       }
     },
     "Parzanica": {
-      "verdict": "none-found",
+      "verdict": "custody",
       "en": "",
       "it": "",
       "link": {
-        "label": "",
-        "url": ""
-      }
+        "label": "Comune di Parzanica, Regolamento di polizia urbana e rurale",
+        "url": "https://trasparenza.apkappa.it/parzanica/index.php?option=com_attachments&task=download&id=31"
+      },
+      "src": "Research 16 Dec: apkappa transparency portal now opens; Atti generali lists ~30 regulations incl. 'Regolamento di polizia urbana e rurale' (D.C.C. n. 3 of 18/03/2003, https://trasparenza.apkappa.it/parzanica/index.php?option=com_attachments&task=download&id=31; 7-page scan read by OCR). Art. 16 'Custodia di animali': owners must keep animals so they cannot escape and endanger passers-by or traffic, no lead or muzzle rule; Art. 13 c. 6: pick up dog fouling on the public road. No other dog regulation in the list."
     },
     "Borgo di Terzo": {
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Vigano San Martino": {
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Piateda": {
       "verdict": "muzzle",
@@ -4637,10 +4598,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Adrara San Martino": {
       "verdict": "none-found",
@@ -4688,9 +4646,9 @@
       }
     },
     "Valbrona": {
-      "verdict": "ban-areas",
-      "en": "Comune di Valbrona, Regolamento di Polizia Urbana (C.C. 18 of 28 July 2025), Art. 24 c. 1 a: no dogs on the beach area at the Lago del Liscione; Art. 13 c. 3 e: it is forbidden to go about outside private property “con cani non tenuti al guinzaglio”.",
-      "it": "Comune di Valbrona, Regolamento di Polizia Urbana (C.C. n. 18 del 28 luglio 2025), art. 24 c. 1 lett. a: divieto di accedere con i cani alla spiaggia del Lago del Liscione; art. 13 c. 3 lett. e: vietato circolare fuori dalle proprietà private “con cani non tenuti al guinzaglio”.",
+      "verdict": "lead",
+      "en": "Comune di Valbrona, Regolamento di Polizia Urbana (C.C. 18 of 28 July 2025), Art. 13 c. 3 e: outside private property dogs must be on a lead (it is forbidden to go about “con cani non tenuti al guinzaglio”); Art. 24: no dogs on the Lago del Liscione beach.",
+      "it": "Comune di Valbrona, Regolamento di Polizia Urbana (C.C. n. 18 del 28 luglio 2025), art. 13 c. 3 lett. e: fuori dalle proprietà private è vietato circolare “con cani non tenuti al guinzaglio”; art. 24: cani vietati sulla spiaggia del Lago del Liscione.",
       "link": {
         "label": "Nuovo Regolamento di Polizia Urbana",
         "url": "https://www.halleyweb.com/c013229/zf/index.php/atti-generali/index/dettaglio-voce/atto/67/voce/81"
@@ -5102,9 +5060,9 @@
       }
     },
     "Villadossola": {
-      "verdict": "other",
-      "en": "Comune di Villadossola, Regolamento comunale per la tutela degli animali (DCC 27 of 12 Apr 2006), Art. 16: in public areas small dogs must be on a lead; larger dogs need a lead and muzzle only at crowded events such as markets and fairs (“ad avere i cani di piccola taglia, al guinzaglio”).",
-      "it": "Comune di Villadossola, Regolamento comunale per la tutela degli animali (DCC 27 del 12/04/2006), Art. 16: nelle aree pubbliche cani di piccola taglia al guinzaglio; cani più grandi al guinzaglio e con museruola solo in occasione di affollamento come mercati e feste (“ad avere i cani di piccola taglia, al guinzaglio”).",
+      "verdict": "lead",
+      "en": "Comune di Villadossola, Regolamento comunale per la tutela degli animali (DCC 27 of 12 Apr 2006), Art. 16: small dogs must be on a lead in public areas (“ad avere i cani di piccola taglia, al guinzaglio”); larger dogs need a lead and muzzle at crowded events.",
+      "it": "Comune di Villadossola, Regolamento comunale per la tutela degli animali (DCC 27 del 12/04/2006), art. 16: nelle aree pubbliche i cani di piccola taglia vanno tenuti al guinzaglio (“ad avere i cani di piccola taglia, al guinzaglio”); i cani più grandi al guinzaglio e con museruola in caso di affollamento.",
       "link": {
         "label": "Regolamento comunale per la tutela degli animali (PDF)",
         "url": "https://www.comune.villadossola.vb.it/it-it/download/tutela-degli-animali-pdf-611-5-246-6e39677dd0363b723e0db75b880fc1ed"
@@ -5195,10 +5153,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Sordevolo": {
       "verdict": "none-found",
@@ -5786,12 +5741,12 @@
       }
     },
     "Provaglio Val Sabbia": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Provaglio Val Sabbia, Regolamento per la detenzione di cani (D.C.C. n. 16 of 30/07/2024), Art. 4: on public land and in places used by or open to the public, dogs, even small ones, on a lead or wearing a muzzle (“Nelle aree pubbliche ed in quelle di uso pubblico o aperte al pubblico ... di avere l'animale, anche se di piccola taglia, al guinzaglio o munito di idonea museruola”).",
+      "it": "Comune di Provaglio Val Sabbia, Regolamento per la detenzione di cani (D.C.C. n. 16 del 30/07/2024), Art. 4: nelle aree pubbliche e in quelle di uso pubblico o aperte al pubblico i cani, anche di piccola taglia, vanno tenuti al guinzaglio o muniti di museruola (“Nelle aree pubbliche ed in quelle di uso pubblico o aperte al pubblico ... di avere l'animale, anche se di piccola taglia, al guinzaglio o munito di idonea museruola”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Provaglio Val Sabbia – Regolamento per la detenzione di cani (PDF)",
+        "url": "https://trasparenza.comune.provagliovalsabbia.bs.it/archiviofile/provaglio/Provaglio%20Regolamento%20cani%20rev.02%20def.pdf"
       }
     },
     "Como": {
@@ -5867,12 +5822,12 @@
       }
     },
     "Idro": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Idro, Regolamento di polizia urbana (D.C.C. n. 38 of 28/11/2008, amended by D.C.C. n. 23 of 29/07/2020), Art. 36 c. 1: dogs, even small ones, on a lead or wearing a muzzle on public land and any place used by or open to the public, unless signed otherwise (“sulle aree pubbliche, di uso pubblico e/o comunque aperte al pubblico, salvo diversa indicazione, i cani anche se di piccola taglia, devono essere condotti al guinzaglio o muniti di idonea museruola”).",
+      "it": "Comune di Idro, Regolamento di polizia urbana (D.C.C. n. 38 del 28/11/2008, modificato con D.C.C. n. 23 del 29/07/2020), Art. 36 c. 1: sulle aree pubbliche, di uso pubblico o comunque aperte al pubblico, salvo diversa indicazione, i cani anche di piccola taglia devono essere condotti al guinzaglio o muniti di museruola (“sulle aree pubbliche, di uso pubblico e/o comunque aperte al pubblico, salvo diversa indicazione, i cani anche se di piccola taglia, devono essere condotti al guinzaglio o muniti di idonea museruola”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Idro – Regolamento di polizia urbana (PDF, Amministrazione trasparente)",
+        "url": "https://trasparenza.comune.idro.bs.it/moduli/downloadFile.php?file=oggetto_allegati/202151115040O__ORegolamentoPoliziaUrbana.pdf"
       }
     },
     "Brione": {
@@ -5894,12 +5849,12 @@
       }
     },
     "Villanuova sul Clisi": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Villanuova sul Clisi, Regolamento di polizia urbana (D.C.C. n. 28 of 13/11/2025), Art. 40 lett. e): outside private property dogs must always be on a lead, and muzzled where needed (“al di fuori delle proprietà private i cani dovranno sempre essere tenuti al guinzaglio e ove necessario muniti di museruola”).",
+      "it": "Comune di Villanuova sul Clisi, Regolamento di polizia urbana (D.C.C. n. 28 del 13/11/2025), Art. 40 lett. e): al di fuori delle proprietà private i cani devono essere sempre tenuti al guinzaglio e, ove necessario, muniti di museruola (“al di fuori delle proprietà private i cani dovranno sempre essere tenuti al guinzaglio e ove necessario muniti di museruola”).",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Villanuova sul Clisi – Regolamento di polizia urbana 2025 (PDF, Amministrazione trasparente)",
+        "url": "https://trasparenza.comune.villanuova-sul-clisi.bs.it/archiviofile/villanuovasulclisi/REGOLAMENTOPOLIZIAURBANA091225.pdf"
       }
     },
     "Caprino Bergamasco": {
@@ -6176,10 +6131,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Bedero Valcuvia": {
       "verdict": "none-found",
@@ -6308,12 +6260,12 @@
       }
     },
     "Cene": {
-      "verdict": "none-found",
-      "en": "",
-      "it": "",
+      "verdict": "lead",
+      "en": "Comune di Cene, Regolamento di Polizia Urbana (D.C.C. n. 18 of 31/07/2025), Art. 10 c. 1 b: in public places and places open to the public, including municipal green areas, parks and cycle paths, dogs of any size must always be on a lead of at most 1.5 m (“I cani di qualsiasi taglia o razza devono essere sempre condotti al guinzaglio”); owners of medium and large dogs carry a muzzle.",
+      "it": "Comune di Cene, Regolamento di Polizia Urbana (D.C.C. n. 18 del 31/07/2025), Art. 10 c. 1 b: nei luoghi pubblici e aperti al pubblico, comprese aree verdi, parchi e piste ciclopedonali, i cani di qualsiasi taglia devono essere sempre condotti al guinzaglio, a non più di 1,5 metri dal conduttore; chi conduce cani di taglia media e grossa porta con sé una museruola.",
       "link": {
-        "label": "",
-        "url": ""
+        "label": "Comune di Cene – Regolamento di Polizia Urbana (Albo Pretorio 2025/356)",
+        "url": "https://cene.trasparenza-valutazione-merito.it/web/trasparenza/papca-ap/-/papca/display/3751027"
       }
     },
     "Dervio": {
@@ -6563,10 +6515,7 @@
       "verdict": "none-found",
       "en": "",
       "it": "",
-      "link": {
-        "label": "",
-        "url": ""
-      }
+      "link": null
     },
     "Olgiate Molgora": {
       "verdict": "lead",

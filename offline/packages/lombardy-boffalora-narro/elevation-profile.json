@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-boffalora-narro",
+  "distanceKm": 13,
+  "ascentM": 804,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1228
+    },
+    {
+      "km": 1,
+      "elev": 1310
+    },
+    {
+      "km": 2,
+      "elev": 1302
+    },
+    {
+      "km": 3,
+      "elev": 1316
+    },
+    {
+      "km": 3.9,
+      "elev": 1177
+    },
+    {
+      "km": 4.9,
+      "elev": 1080
+    },
+    {
+      "km": 5.9,
+      "elev": 950
+    },
+    {
+      "km": 6.6,
+      "elev": 930
+    },
+    {
+      "km": 6.7,
+      "elev": 941
+    },
+    {
+      "km": 7.7,
+      "elev": 1049
+    },
+    {
+      "km": 8.7,
+      "elev": 1151
+    },
+    {
+      "km": 9.7,
+      "elev": 1261
+    },
+    {
+      "km": 10.5,
+      "elev": 1356
+    },
+    {
+      "km": 10.7,
+      "elev": 1330
+    },
+    {
+      "km": 11.7,
+      "elev": 1295
+    },
+    {
+      "km": 12.7,
+      "elev": 1223
+    },
+    {
+      "km": 13,
+      "elev": 1228
+    }
+  ]
+}

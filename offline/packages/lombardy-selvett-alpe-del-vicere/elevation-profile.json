@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-selvett-alpe-del-vicere",
+  "distanceKm": 3.8,
+  "ascentM": 239,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 664
+    },
+    {
+      "km": 0.3,
+      "elev": 709
+    },
+    {
+      "km": 0.7,
+      "elev": 744
+    },
+    {
+      "km": 0.9,
+      "elev": 764
+    },
+    {
+      "km": 1.2,
+      "elev": 799
+    },
+    {
+      "km": 1.5,
+      "elev": 850
+    },
+    {
+      "km": 1.8,
+      "elev": 885
+    },
+    {
+      "km": 1.9,
+      "elev": 903
+    },
+    {
+      "km": 2.1,
+      "elev": 885
+    },
+    {
+      "km": 2.4,
+      "elev": 850
+    },
+    {
+      "km": 2.7,
+      "elev": 803
+    },
+    {
+      "km": 2.9,
+      "elev": 766
+    },
+    {
+      "km": 3.3,
+      "elev": 721
+    },
+    {
+      "km": 3.5,
+      "elev": 709
+    },
+    {
+      "km": 3.8,
+      "elev": 668
+    }
+  ]
+}

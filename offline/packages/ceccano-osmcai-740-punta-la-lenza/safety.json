@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ceccano-osmcai-740-punta-la-lenza",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 586,
+    "highestPointM": 762,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 41.542092,
+    "lng": 13.327409,
+    "label": "The car park at La Badia"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 462 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Punta la Lenza from La Badia": "Punta la Lenza da La Badia",
+    "The car park at La Badia": "Il parcheggio di La Badia",
+    "About 462 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 462 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

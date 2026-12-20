@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emberger-alm-nassfeldriegel",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 500,
+    "highestPointM": 2226,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 46.775167,
+    "lng": 13.158005,
+    "label": "Emberger Alm walkers’ start, above Berg im Drautal"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.6 km of the path along the ridge is a mountain path (T2 on OSM), steep in places: keep your dog close, and wear sturdy boots, as the board asks.",
+    "Above the tree line there is no shelter and strong sun: bring sun protection and turn back if a storm builds.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Emberger Alm up the Naßfeldriegel": "Dalla Emberger Alm al Naßfeldriegel",
+    "Emberger Alm walkers’ start, above Berg im Drautal": "Partenza escursionistica della Emberger Alm, sopra Berg im Drautal",
+    "About 3.6 km of the path along the ridge is a mountain path (T2 on OSM), steep in places: keep your dog close, and wear sturdy boots, as the board asks.": "Circa 3,6 km del sentiero lungo la dorsale è sentiero di montagna (T2 su OSM), ripido in alcuni punti: tieni il cane vicino e metti scarponi robusti, come chiede l’ente.",
+    "Above the tree line there is no shelter and strong sun: bring sun protection and turn back if a storm builds.": "Sopra il limite del bosco non ci sono ripari e il sole è forte: porta protezione dal sole e torna indietro se arriva un temporale.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}
