@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-frais-al-valoun",
+  "distanceKm": 5,
+  "ascentM": 448,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1490
+    },
+    {
+      "km": 0.4,
+      "elev": 1542
+    },
+    {
+      "km": 0.8,
+      "elev": 1615
+    },
+    {
+      "km": 1.2,
+      "elev": 1682
+    },
+    {
+      "km": 1.5,
+      "elev": 1722
+    },
+    {
+      "km": 1.9,
+      "elev": 1808
+    },
+    {
+      "km": 2.3,
+      "elev": 1916
+    },
+    {
+      "km": 2.5,
+      "elev": 1944
+    },
+    {
+      "km": 2.6,
+      "elev": 1938
+    },
+    {
+      "km": 3,
+      "elev": 1837
+    },
+    {
+      "km": 3.4,
+      "elev": 1743
+    },
+    {
+      "km": 3.8,
+      "elev": 1695
+    },
+    {
+      "km": 4.1,
+      "elev": 1636
+    },
+    {
+      "km": 4.5,
+      "elev": 1560
+    },
+    {
+      "km": 4.9,
+      "elev": 1498
+    },
+    {
+      "km": 5,
+      "elev": 1490
+    }
+  ]
+}

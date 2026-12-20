@@ -1,0 +1,15 @@
+// lombardy-maisano-alpe-di-piano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 371V from Maisano up across open slopes and pastures past Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino and Alpe di Monte to Alpe di Piano, and back the same way": "il sentiero 371V da Maisano su pendii aperti e pascoli passando per Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino e Alpe di Monte fino all’Alpe di Piano, e ritorno per la stessa via",
+  "Waymarked path 371V from Maisano up across open slopes and pastures past Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino and Alpe di Monte to Alpe di Piano, and back the same way: 6.7 km there and back with 459 m of climb, about 3 h 15.": "Il sentiero 371V da Maisano su pendii aperti e pascoli passando per Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino e Alpe di Monte fino all’Alpe di Piano, e ritorno per la stessa via: 6,7 km andata e ritorno con 459 m di dislivello, circa 3 h 15.",
+  "Start at Maisano: 3.3 km and about 447 m up to Alpe di Piano, then the same way back, about 3 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Maisano: 3,3 km e circa 447 m di salita fino all’Alpe di Piano, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Maisano, Valbrona, where waymarked path 371V starts": "Maisano, Valbrona, dove parte il sentiero 371V",
+  "Route map of Alpe di Piano from Maisano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Maisano all’Alpe di Piano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Maisano (Valbrona), at about 487 m. The red and white signs for waymarked path 371V start here.": "Parti da Maisano (Valbrona), a circa 487 m. Qui partono i segnavia bianco-rossi del sentiero 371V.",
+  "Follow the signs for waymarked path 371V past Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino and Alpe di Monte to Alpe di Piano. Come back the same way.": "Segui i segnavia del sentiero 371V passando per Oratorio di San Rocco, Madonna del Ponte, Alpe di Prezzapino e Alpe di Monte fino all’Alpe di Piano. Torna per la stessa via.",
+  "Waymarked path 371V signs at Maisano; Oratorio di San Rocco; Madonna del Ponte; Alpe di Prezzapino; Alpe di Monte; Alpe di Piano; back the same way.": "Segnavia del sentiero 371V a Maisano; Oratorio di San Rocco; Madonna del Ponte; Alpe di Prezzapino; Alpe di Monte; Alpe di Piano; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

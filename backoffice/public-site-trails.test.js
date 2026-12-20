@@ -1027,8 +1027,22 @@ describe('the existing-site verification boundary',()=>{
     // Then 3556 and 3554 with more walks in Provence & Côte d’Azur: the red
     // rocks of the Estérel above the sea, and the lakes and oak woods of
     // the Pays de Fayence.
-    expect(catalogue).toHaveLength(3556);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3554);
+    // Then 3558 and 3556 with two photo-held Upper Engadin walks built with
+    // their route map (holds-leftovers-1): the Gravatscha floodplain loop
+    // at Bever and the La Punt – Madulain forest nature trail.
+    // Then 3576 and 3574 with 18 walks on waymarked OSM/CAI paths in the
+    // Umbria–Marche Apennines (Apennines OSM batch 3).
+    // Then 3582 and 3580 with walks on the CAI paths of the Tuscan
+    // Apennines and foothills.
+    // Then 3642 and 3640 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 20).
+    // Then 3702 and 3700 with 60 walks on waymarked OSM/CAI paths in
+    // Piedmont and Lombardy (OSM west lane, batch 21).
+    // Then 3707 and 3705 with more walks in Provence & Côte d’Azur: the
+    // cork-oak hills of the Maures and the wild capes of the Saint-Tropez
+    // peninsula.
+    expect(catalogue).toHaveLength(3707);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3705);
   });
 
   test('requires the artwork the public trail page needs',()=>{

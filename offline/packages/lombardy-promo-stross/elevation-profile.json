@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-promo-stross",
+  "distanceKm": 13,
+  "ascentM": 803,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 393
+    },
+    {
+      "km": 1,
+      "elev": 510
+    },
+    {
+      "km": 2,
+      "elev": 719
+    },
+    {
+      "km": 3,
+      "elev": 908
+    },
+    {
+      "km": 4,
+      "elev": 1003
+    },
+    {
+      "km": 5,
+      "elev": 979
+    },
+    {
+      "km": 5.9,
+      "elev": 1036
+    },
+    {
+      "km": 6.8,
+      "elev": 1046
+    },
+    {
+      "km": 6.9,
+      "elev": 1061
+    },
+    {
+      "km": 7.7,
+      "elev": 967
+    },
+    {
+      "km": 8.8,
+      "elev": 983
+    },
+    {
+      "km": 9.7,
+      "elev": 937
+    },
+    {
+      "km": 10.7,
+      "elev": 860
+    },
+    {
+      "km": 11.7,
+      "elev": 569
+    },
+    {
+      "km": 12.7,
+      "elev": 411
+    },
+    {
+      "km": 13,
+      "elev": 393
+    }
+  ]
+}

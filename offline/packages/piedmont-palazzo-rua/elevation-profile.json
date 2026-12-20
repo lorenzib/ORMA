@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-palazzo-rua",
+  "distanceKm": 5.6,
+  "ascentM": 542,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.4,
+      "elev": 1081
+    },
+    {
+      "km": 0.9,
+      "elev": 1170
+    },
+    {
+      "km": 1.3,
+      "elev": 1258
+    },
+    {
+      "km": 1.7,
+      "elev": 1353
+    },
+    {
+      "km": 2.1,
+      "elev": 1415
+    },
+    {
+      "km": 2.6,
+      "elev": 1491
+    },
+    {
+      "km": 2.8,
+      "elev": 1533
+    },
+    {
+      "km": 2.9,
+      "elev": 1513
+    },
+    {
+      "km": 3.4,
+      "elev": 1434
+    },
+    {
+      "km": 3.8,
+      "elev": 1371
+    },
+    {
+      "km": 4.2,
+      "elev": 1274
+    },
+    {
+      "km": 4.6,
+      "elev": 1198
+    },
+    {
+      "km": 5,
+      "elev": 1109
+    },
+    {
+      "km": 5.5,
+      "elev": 1014
+    },
+    {
+      "km": 5.6,
+      "elev": 991
+    }
+  ]
+}

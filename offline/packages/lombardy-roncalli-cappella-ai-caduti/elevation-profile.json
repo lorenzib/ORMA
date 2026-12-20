@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-roncalli-cappella-ai-caduti",
+  "distanceKm": 11.1,
+  "ascentM": 483,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 671
+    },
+    {
+      "km": 0.8,
+      "elev": 701
+    },
+    {
+      "km": 1.7,
+      "elev": 732
+    },
+    {
+      "km": 2.5,
+      "elev": 794
+    },
+    {
+      "km": 3.4,
+      "elev": 898
+    },
+    {
+      "km": 4.2,
+      "elev": 931
+    },
+    {
+      "km": 5.1,
+      "elev": 1001
+    },
+    {
+      "km": 5.6,
+      "elev": 1058
+    },
+    {
+      "km": 5.7,
+      "elev": 1045
+    },
+    {
+      "km": 6.6,
+      "elev": 936
+    },
+    {
+      "km": 7.4,
+      "elev": 892
+    },
+    {
+      "km": 8.3,
+      "elev": 855
+    },
+    {
+      "km": 9.1,
+      "elev": 740
+    },
+    {
+      "km": 10,
+      "elev": 710
+    },
+    {
+      "km": 10.8,
+      "elev": 691
+    },
+    {
+      "km": 11.1,
+      "elev": 671
+    }
+  ]
+}
