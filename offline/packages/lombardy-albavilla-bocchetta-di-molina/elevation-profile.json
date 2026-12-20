@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-albavilla-bocchetta-di-molina",
+  "distanceKm": 11,
+  "ascentM": 579,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 534
+    },
+    {
+      "km": 0.8,
+      "elev": 616
+    },
+    {
+      "km": 1.7,
+      "elev": 762
+    },
+    {
+      "km": 2.5,
+      "elev": 845
+    },
+    {
+      "km": 3.4,
+      "elev": 947
+    },
+    {
+      "km": 4.2,
+      "elev": 1005
+    },
+    {
+      "km": 5,
+      "elev": 1091
+    },
+    {
+      "km": 5.3,
+      "elev": 1107
+    },
+    {
+      "km": 5.7,
+      "elev": 1106
+    },
+    {
+      "km": 6.5,
+      "elev": 1031
+    },
+    {
+      "km": 7.4,
+      "elev": 962
+    },
+    {
+      "km": 8.2,
+      "elev": 881
+    },
+    {
+      "km": 9,
+      "elev": 798
+    },
+    {
+      "km": 9.9,
+      "elev": 647
+    },
+    {
+      "km": 10.7,
+      "elev": 582
+    },
+    {
+      "km": 11,
+      "elev": 534
+    }
+  ]
+}

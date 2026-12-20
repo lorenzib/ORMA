@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castagneti-cappelletta",
+  "distanceKm": 3.9,
+  "ascentM": 209,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 842
+    },
+    {
+      "km": 0.3,
+      "elev": 903
+    },
+    {
+      "km": 0.6,
+      "elev": 967
+    },
+    {
+      "km": 0.9,
+      "elev": 990
+    },
+    {
+      "km": 1.2,
+      "elev": 964
+    },
+    {
+      "km": 1.5,
+      "elev": 971
+    },
+    {
+      "km": 1.8,
+      "elev": 960
+    },
+    {
+      "km": 2.1,
+      "elev": 956
+    },
+    {
+      "km": 2.4,
+      "elev": 971
+    },
+    {
+      "km": 2.7,
+      "elev": 966
+    },
+    {
+      "km": 3,
+      "elev": 989
+    },
+    {
+      "km": 3.1,
+      "elev": 993
+    },
+    {
+      "km": 3.3,
+      "elev": 966
+    },
+    {
+      "km": 3.6,
+      "elev": 912
+    },
+    {
+      "km": 3.9,
+      "elev": 852
+    }
+  ]
+}

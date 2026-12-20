@@ -1,0 +1,20 @@
+// aosta-bourg-cappella-di-messelod in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 3 from Bourg up across open slopes and pastures past Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara and Oratorio Notre Dame de Tout Pouvoir to Cappella di Messelod, and back the same way": "il sentiero 3 da Bourg su pendii aperti e pascoli passando per Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara e Oratorio Notre Dame de Tout Pouvoir fino alla Cappella di Messelod, e ritorno per la stessa via",
+  "Waymarked path 3 from Bourg up across open slopes and pastures past Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara and Oratorio Notre Dame de Tout Pouvoir to Cappella di Messelod, and back the same way: 6.6 km there and back with 522 m of climb, about 3 h 35.": "Il sentiero 3 da Bourg su pendii aperti e pascoli passando per Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara e Oratorio Notre Dame de Tout Pouvoir fino alla Cappella di Messelod, e ritorno per la stessa via: 6,6 km andata e ritorno con 522 m di dislivello, circa 3 h 35.",
+  "Start at Bourg: 3.3 km and about 522 m up to Cappella di Messelod, then the same way back, about 3 h 35 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Bourg: 3,3 km e circa 522 m di salita fino alla Cappella di Messelod, poi ritorno per la stessa via, circa 3 h 35 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 3.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 38% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 38% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Bourg, Antey-Saint-André, where waymarked path 3 starts": "Bourg, Antey-Saint-André, dove parte il sentiero 3",
+  "Route map of Cappella di Messelod from Bourg: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bourg alla Cappella di Messelod: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Bourg (Antey-Saint-André), at about 1,076 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Bourg (Antey-Saint-André), a circa 1.076 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
+  "Follow the signs for waymarked path 3 past Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara and Oratorio Notre Dame de Tout Pouvoir to Cappella di Messelod. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Chiesa di Sant'Andrea, Avout, Cappella di Santa Barbara e Oratorio Notre Dame de Tout Pouvoir fino alla Cappella di Messelod. Torna per la stessa via.",
+  "Waymarked path 3 signs at Bourg; Chiesa di Sant'Andrea; Avout; Cappella di Santa Barbara; Oratorio Notre Dame de Tout Pouvoir; Cappella di Messelod; back the same way.": "Segnavia del sentiero 3 a Bourg; Chiesa di Sant'Andrea; Avout; Cappella di Santa Barbara; Oratorio Notre Dame de Tout Pouvoir; Cappella di Messelod; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "Fontana Hérin": "Fontana Hérin",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

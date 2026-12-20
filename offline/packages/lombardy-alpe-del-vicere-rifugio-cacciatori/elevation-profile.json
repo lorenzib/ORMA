@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-del-vicere-rifugio-cacciatori",
+  "distanceKm": 4.8,
+  "ascentM": 333,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 932
+    },
+    {
+      "km": 0.4,
+      "elev": 877
+    },
+    {
+      "km": 0.7,
+      "elev": 777
+    },
+    {
+      "km": 1.1,
+      "elev": 786
+    },
+    {
+      "km": 1.5,
+      "elev": 781
+    },
+    {
+      "km": 1.8,
+      "elev": 779
+    },
+    {
+      "km": 2.2,
+      "elev": 713
+    },
+    {
+      "km": 2.4,
+      "elev": 659
+    },
+    {
+      "km": 2.6,
+      "elev": 703
+    },
+    {
+      "km": 3,
+      "elev": 767
+    },
+    {
+      "km": 3.3,
+      "elev": 787
+    },
+    {
+      "km": 3.7,
+      "elev": 783
+    },
+    {
+      "km": 4.1,
+      "elev": 762
+    },
+    {
+      "km": 4.4,
+      "elev": 867
+    },
+    {
+      "km": 4.8,
+      "elev": 907
+    }
+  ]
+}
