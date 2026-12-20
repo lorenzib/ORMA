@@ -15551,7 +15551,7 @@
     "tuscany-osm-grezzano-passo-del-giogo": {
       "name": "Grezzano to Passo del Giogo",
       "slug": "grezzano-to-passo-del-giogo",
-      "gloss": "path 338 from Grezzano up through the woods and open slopes of the Mugello to Passo del Giogo, and back the same way"
+      "gloss": "path 340 from Grezzano up through the woods and open slopes of the Mugello to Passo del Giogo, and back the same way"
     },
     "tuscany-osm-ponte-della-valle-monte-caibano": {
       "name": "Ponte della Valle to Monte Caibano",
@@ -18012,6 +18012,161 @@
       "name": "Rucher de Blay and Moulin de Blanche from La Garde-Freinet",
       "slug": "rucher-de-blay-and-moulin-de-blanche-from-la-garde-freinet",
       "gloss": "a there-and-back walk from the Saint-Joseph car park in La Garde-Freinet down a valley past a dam, across a ford to a 17th-century apiary and on to the ruins of a watermill"
+    },
+    "tuscany-osm-alpe-di-cavarzano-loop": {
+      "name": "Alpe di Cavarzano loop",
+      "slug": "alpe-di-cavarzano-loop",
+      "gloss": "a loop on path 425 from Alpe di Cavarzano, through the woods and open slopes of the Prato hills and the Val di Bisenzio"
+    },
+    "tuscany-osm-fonte-del-vecciolino-selletta": {
+      "name": "Fonte del Vecciolino to Selletta",
+      "slug": "fonte-del-vecciolino-to-selletta",
+      "gloss": "path 611 from Fonte del Vecciolino up through the woods and open slopes of Monte Morello and the hills above Florence to Selletta, and back the same way"
+    },
+    "tuscany-osm-parcheggio-sestaione-lago-nero": {
+      "name": "Parcheggio Sestaione to Lago Nero",
+      "slug": "parcheggio-sestaione-to-lago-nero",
+      "gloss": "path 504 from Parcheggio Sestaione up through the woods and open slopes of the Pistoia mountains to Lago Nero, and back the same way"
+    },
+    "tuscany-osm-lozzole-casetto-di-lozzole": {
+      "name": "Lozzole to Casetto di Lozzole",
+      "slug": "lozzole-to-casetto-di-lozzole",
+      "gloss": "path 529 from Lozzole up through the woods and open slopes of the Alto Mugello to Casetto di Lozzole, and back the same way"
+    },
+    "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
+      "name": "Sorgenti di Firenze Trekking loop",
+      "slug": "sorgenti-di-firenze-trekking-loop",
+      "gloss": "a loop on path SOFT 15 from Sorgenti di Firenze Trekking, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-il-melo-localita-casetta-monte-lancino": {
+      "name": "Il Melo (Località Casetta) to Monte Lancino",
+      "slug": "il-melo-localita-casetta-to-monte-lancino",
+      "gloss": "path 288 from Il Melo (Località Casetta) up through the woods and open slopes of the Pistoia mountains to Monte Lancino, and back the same way"
+    },
+    "tuscany-osm-faldello-monte-gomito": {
+      "name": "Faldello to Monte Gomito",
+      "slug": "faldello-to-monte-gomito",
+      "gloss": "path 503 from Faldello up through the woods and open slopes of the Pistoia mountains to Monte Gomito, and back the same way"
+    },
+    "tuscany-osm-abetone-pian-della-sprella": {
+      "name": "Abetone to Pian della Sprella",
+      "slug": "abetone-to-pian-della-sprella",
+      "gloss": "path 501 from Abetone up through the woods and open slopes of the Pistoia mountains to Pian della Sprella, and back the same way"
+    },
+    "tuscany-osm-farfareta-capanna-del-partigiano": {
+      "name": "Farfareta to Capanna del Partigiano",
+      "slug": "farfareta-to-capanna-del-partigiano",
+      "gloss": "path 533A from Farfareta up through the woods and open slopes of the Alto Mugello to Capanna del Partigiano, and back the same way"
+    },
+    "tuscany-osm-dogana-lago-piatto": {
+      "name": "Dogana to Lago Piatto",
+      "slug": "dogana-to-lago-piatto",
+      "gloss": "path 505 from Dogana up through the woods and open slopes of the Pistoia mountains to Lago Piatto, and back the same way"
+    },
+    "tuscany-osm-farfareta-porcellecchi": {
+      "name": "Farfareta to Porcellecchi",
+      "slug": "farfareta-to-porcellecchi",
+      "gloss": "path 541 from Farfareta up through the woods and open slopes of the Mugello to Porcellecchi, and back the same way"
+    },
+    "tuscany-osm-collina-via-di-isola": {
+      "name": "Collina to Via di Isola",
+      "slug": "collina-to-via-di-isola",
+      "gloss": "path 601B from Collina down through the woods and open slopes of Monte Morello and the hills above Florence to Via di Isola, and back the same way"
+    },
+    "tuscany-osm-bicchiere-di-sotto-la-verginetta": {
+      "name": "Bicchiere di Sotto to La Verginetta",
+      "slug": "bicchiere-di-sotto-to-la-verginetta",
+      "gloss": "path 82 from Bicchiere di Sotto up through the woods and open slopes of the Pistoia mountains to La Verginetta, and back the same way"
+    },
+    "tuscany-osm-salutio-loop": {
+      "name": "Salutio loop",
+      "slug": "salutio-loop",
+      "gloss": "a loop on path 934 from Salutio, through the woods and open slopes of the Casentino"
+    },
+    "tuscany-osm-serra-molino-della-ripa": {
+      "name": "Serra to Molino della Ripa",
+      "slug": "serra-to-molino-della-ripa",
+      "gloss": "path 069 from Serra down through the woods and open slopes of the Casentino to Molino della Ripa, and back the same way"
+    },
+    "tuscany-osm-canove-loop": {
+      "name": "Canove loop",
+      "slug": "canove-loop",
+      "gloss": "a loop on path 555A from Canove, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-radicata-alpe-di-poti": {
+      "name": "Radicata to Alpe di Poti",
+      "slug": "radicata-to-alpe-di-poti",
+      "gloss": "path 148 from Radicata up through the woods and open slopes of the Valtiberina and the Arezzo hills to Alpe di Poti, and back the same way"
+    },
+    "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
+      "name": "Pian delle Capanne to Monte dei Frati",
+      "slug": "pian-delle-capanne-to-monte-dei-frati",
+      "gloss": "path 808A from Pian delle Capanne up through the woods and open slopes of the upper Valtiberina to Monte dei Frati, and back the same way"
+    },
+    "tuscany-osm-pian-delle-capanne-poggio-delle-coste": {
+      "name": "Pian delle Capanne to Poggio delle Coste",
+      "slug": "pian-delle-capanne-to-poggio-delle-coste",
+      "gloss": "path 808B from Pian delle Capanne across through the woods and open slopes of the upper Valtiberina to Poggio delle Coste, and back the same way"
+    },
+    "tuscany-osm-cirignone-poggio-tre-vescovi": {
+      "name": "Cirignone to Poggio Tre Vescovi",
+      "slug": "cirignone-to-poggio-tre-vescovi",
+      "gloss": "path 093 from Cirignone up through the woods and open slopes of the upper Valtiberina to Poggio Tre Vescovi, and back the same way"
+    },
+    "tuscany-osm-case-barboni-casa-del-re": {
+      "name": "Case Barboni to Casa del Re",
+      "slug": "case-barboni-to-casa-del-re",
+      "gloss": "path 861C from Case Barboni down through the woods and open slopes of the upper Valtiberina to Casa del Re, and back the same way"
+    },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "name": "Azzano loop",
+      "slug": "azzano-loop",
+      "gloss": "a loop on path 142 from Azzano, through the woods and open slopes of the Alta Versilia"
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "name": "Capriglia to Sant’Anna di Stazzema",
+      "slug": "capriglia-to-sant-anna-di-stazzema",
+      "gloss": "path SAV T11 from Capriglia up through the woods and open slopes of the Alta Versilia to Sant’Anna di Stazzema, and back the same way"
+    },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "name": "Fivizzano loop",
+      "slug": "fivizzano-loop",
+      "gloss": "a loop on path 184 from Fivizzano, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "name": "Giucano loop",
+      "slug": "giucano-loop",
+      "gloss": "a loop on path 283 from Giucano, through the woods and open slopes of the Lunigiana hills above the Magra"
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "name": "Gragnola to Equi Terme",
+      "slug": "gragnola-to-equi-terme",
+      "gloss": "the waymarked path from Gragnola up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Equi Terme, and back the same way"
+    },
+    "apuane-osm-san-terenzo-cecina": {
+      "name": "San Terenzo to Cecina",
+      "slug": "san-terenzo-to-cecina",
+      "gloss": "the waymarked path from San Terenzo up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Cecina, and back the same way"
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "name": "San Terenzo loop",
+      "slug": "san-terenzo-loop",
+      "gloss": "a loop on the waymarked path from San Terenzo, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-piagna-loop": {
+      "name": "Piagna loop",
+      "slug": "piagna-loop",
+      "gloss": "a loop on the waymarked path from Piagna, through the woods and open slopes of the Lunigiana"
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "name": "Treschietto to Monte Lavacchio",
+      "slug": "treschietto-to-monte-lavacchio",
+      "gloss": "path 118A from Treschietto up through the woods and open slopes of the Lunigiana to Monte Lavacchio, and back the same way"
+    },
+    "apuane-osm-capoli-cortia": {
+      "name": "Capoli to Cortia",
+      "slug": "capoli-to-cortia",
+      "gloss": "path VP from Capoli down through the woods and open slopes of the upper Garfagnana to Cortia, and back the same way"
     }
   }
 }

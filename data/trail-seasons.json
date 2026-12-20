@@ -4224,6 +4224,18 @@
         "highPoint": 951
       }
     },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "highPoint": 1114,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1114
+      }
+    },
     "apuane-osm-basati-minazzana": {
       "highPoint": 564,
       "snow": {
@@ -4246,6 +4258,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 534
+      }
+    },
+    "apuane-osm-capoli-cortia": {
+      "highPoint": 782,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 782
+      }
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "highPoint": 761,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 761
       }
     },
     "apuane-osm-colle-della-tecchia-passo-della-greppia": {
@@ -4296,6 +4332,18 @@
         "highPoint": 866
       }
     },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "highPoint": 598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 598
+      }
+    },
     "apuane-osm-fornovolasco-foce-di-valli": {
       "highPoint": 1246,
       "snow": {
@@ -4330,6 +4378,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1145
+      }
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "highPoint": 546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 546
+      }
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "highPoint": 459,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 459
       }
     },
     "apuane-osm-gramolazzo-poggio-baldozzana": {
@@ -4416,6 +4488,18 @@
         "highPoint": 957
       }
     },
+    "apuane-osm-piagna-loop": {
+      "highPoint": 950,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 950
+      }
+    },
     "apuane-osm-pizzorno-piglionico": {
       "highPoint": 1097,
       "snow": {
@@ -4464,6 +4548,30 @@
         "highPoint": 767
       }
     },
+    "apuane-osm-san-terenzo-cecina": {
+      "highPoint": 436,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 436
+      }
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "highPoint": 289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 289
+      }
+    },
     "apuane-osm-stazzema-alpe-della-grotta": {
       "highPoint": 925,
       "snow": {
@@ -4498,6 +4606,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 584
+      }
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
       }
     },
     "apuane-osm-turlago-fivizzano": {
@@ -45817,6 +45937,18 @@
         "highPoint": 281
       }
     },
+    "tuscany-osm-abetone-pian-della-sprella": {
+      "highPoint": 1501,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1501
+      }
+    },
     "tuscany-osm-acqua-zolfina-balze": {
       "highPoint": 288,
       "snow": {
@@ -45851,6 +45983,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 489
+      }
+    },
+    "tuscany-osm-alpe-di-cavarzano-loop": {
+      "highPoint": 996,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 996
       }
     },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
@@ -45923,6 +46067,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1091
+      }
+    },
+    "tuscany-osm-bicchiere-di-sotto-la-verginetta": {
+      "highPoint": 1492,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1492
       }
     },
     "tuscany-osm-biforco-ponte-di-camurano": {
@@ -46009,6 +46165,18 @@
         "highPoint": 1048
       }
     },
+    "tuscany-osm-canove-loop": {
+      "highPoint": 994,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 994
+      }
+    },
     "tuscany-osm-cantagallo-cerliano": {
       "highPoint": 824,
       "snow": {
@@ -46079,6 +46247,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1123
+      }
+    },
+    "tuscany-osm-case-barboni-casa-del-re": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
       }
     },
     "tuscany-osm-case-lavacchini-rombiciaio": {
@@ -46225,6 +46405,30 @@
         "highPoint": 1151
       }
     },
+    "tuscany-osm-cirignone-poggio-tre-vescovi": {
+      "highPoint": 1165,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1165
+      }
+    },
+    "tuscany-osm-collina-via-di-isola": {
+      "highPoint": 331,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 331
+      }
+    },
     "tuscany-osm-colonnata-carmignanello": {
       "highPoint": 334,
       "snow": {
@@ -46285,6 +46489,20 @@
         "highPoint": 183
       }
     },
+    "tuscany-osm-dogana-lago-piatto": {
+      "highPoint": 1791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1791
+      }
+    },
     "tuscany-osm-faggiotto-sasso-di-castro": {
       "highPoint": 1252,
       "snow": {
@@ -46295,6 +46513,45 @@
         ],
         "likelihood": "possible",
         "highPoint": 1252
+      }
+    },
+    "tuscany-osm-faldello-monte-gomito": {
+      "highPoint": 1871,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1871
+      }
+    },
+    "tuscany-osm-farfareta-capanna-del-partigiano": {
+      "highPoint": 1201,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1201
+      }
+    },
+    "tuscany-osm-farfareta-porcellecchi": {
+      "highPoint": 991,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 991
       }
     },
     "tuscany-osm-farfareta-sella-di-monte-lavane": {
@@ -46355,6 +46612,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1386
+      }
+    },
+    "tuscany-osm-fonte-del-vecciolino-selletta": {
+      "highPoint": 872,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 872
       }
     },
     "tuscany-osm-galceti-passo-della-collina": {
@@ -46501,6 +46770,20 @@
         "highPoint": 835
       }
     },
+    "tuscany-osm-il-melo-localita-casetta-monte-lancino": {
+      "highPoint": 1667,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1667
+      }
+    },
     "tuscany-osm-la-cassiana-collina": {
       "highPoint": 286,
       "snow": {
@@ -46573,6 +46856,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 722
+      }
+    },
+    "tuscany-osm-lozzole-casetto-di-lozzole": {
+      "highPoint": 794,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 794
       }
     },
     "tuscany-osm-lucciana-passo-delle-pescine": {
@@ -46827,6 +47122,44 @@
         ],
         "likelihood": "occasional",
         "highPoint": 383
+      }
+    },
+    "tuscany-osm-parcheggio-sestaione-lago-nero": {
+      "highPoint": 1731,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1731
+      }
+    },
+    "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
+      "highPoint": 1378,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1378
+      }
+    },
+    "tuscany-osm-pian-delle-capanne-poggio-delle-coste": {
+      "highPoint": 1093,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1093
       }
     },
     "tuscany-osm-pianacci-fossato": {
@@ -47093,6 +47426,18 @@
         "highPoint": 693
       }
     },
+    "tuscany-osm-radicata-alpe-di-poti": {
+      "highPoint": 959,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 959
+      }
+    },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
       "highPoint": 1299,
       "snow": {
@@ -47163,6 +47508,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 302
+      }
+    },
+    "tuscany-osm-salutio-loop": {
+      "highPoint": 888,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 888
       }
     },
     "tuscany-osm-san-cresci-in-valcava-monte-giovi": {
@@ -47369,6 +47726,18 @@
         "highPoint": 1201
       }
     },
+    "tuscany-osm-serra-molino-della-ripa": {
+      "highPoint": 823,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 823
+      }
+    },
     "tuscany-osm-sigliola-passo-dell-osteria-bruciata": {
       "highPoint": 912,
       "snow": {
@@ -47391,6 +47760,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 878
+      }
+    },
+    "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
+      "highPoint": 997,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 997
       }
     },
     "tuscany-osm-tabernacolo-della-tavoletta-gavigno": {
