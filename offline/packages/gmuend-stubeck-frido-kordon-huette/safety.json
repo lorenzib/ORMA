@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gmuend-stubeck-frido-kordon-huette",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8,
+    "ascentM": 708,
+    "highestPointM": 2356,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 46.961177,
+    "lng": 13.541663,
+    "label": "Car park at the Frido-Kordon-Hütte, above Gmünd"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.2 km of path 558 is a mountain path (T2 on OSM), steep in places on the ridge: keep your dog close and take care on the way down.",
+    "Above the tree line there is no shelter: turn back if a storm builds, and bring a layer even in summer.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From the Frido-Kordon-Hütte up the Stubeck": "Dalla Frido-Kordon-Hütte allo Stubeck",
+    "Car park at the Frido-Kordon-Hütte, above Gmünd": "Parcheggio della Frido-Kordon-Hütte, sopra Gmünd",
+    "About 3.2 km of path 558 is a mountain path (T2 on OSM), steep in places on the ridge: keep your dog close and take care on the way down.": "Circa 3,2 km del sentiero 558 è sentiero di montagna (T2 su OSM), ripido in alcuni punti sulla dorsale: tieni il cane vicino e fai attenzione in discesa.",
+    "Above the tree line there is no shelter: turn back if a storm builds, and bring a layer even in summer.": "Sopra il limite del bosco non ci sono ripari: torna indietro se arriva un temporale e porta uno strato in più anche d’estate.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

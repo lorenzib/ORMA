@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "alpbach-farmkehralm",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 506,
+    "highestPointM": 1506,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 47.373841,
+    "lng": 11.95983,
+    "label": "Inneralpbach car park, Alpbach (bus stop Inneralpbach)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.4 km of the hunters’ path up to the Stettauer Almen is a mountain path (T2 on OSM), narrow and steep in places: keep your dog close, and take care when it is wet.",
+    "The first 300 m follow a quiet lane past the Galtenberg Resort: keep your dog on a short lead where cars pass.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Inneralpbach to the Farmkehralm": "Da Inneralpbach alla Farmkehralm",
+    "Inneralpbach car park, Alpbach (bus stop Inneralpbach)": "Parcheggio di Inneralpbach, Alpbach (fermata Inneralpbach)",
+    "About 1.4 km of the hunters’ path up to the Stettauer Almen is a mountain path (T2 on OSM), narrow and steep in places: keep your dog close, and take care when it is wet.": "Circa 1,4 km del sentiero dei cacciatori verso le Stettauer Almen è sentiero di montagna (T2 su OSM), stretto e ripido in alcuni punti: tieni il cane vicino e fai attenzione col bagnato.",
+    "The first 300 m follow a quiet lane past the Galtenberg Resort: keep your dog on a short lead where cars pass.": "I primi 300 m seguono una stradina tranquilla oltre il Galtenberg Resort: tieni il cane al guinzaglio corto dove passano le auto.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-panicale-col-di-cincia",
+  "distanceKm": 6.8,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 220
+    },
+    {
+      "km": 0.5,
+      "elev": 276
+    },
+    {
+      "km": 1.1,
+      "elev": 261
+    },
+    {
+      "km": 1.6,
+      "elev": 287
+    },
+    {
+      "km": 2.1,
+      "elev": 313
+    },
+    {
+      "km": 2.6,
+      "elev": 353
+    },
+    {
+      "km": 3.1,
+      "elev": 359
+    },
+    {
+      "km": 3.6,
+      "elev": 353
+    },
+    {
+      "km": 3.9,
+      "elev": 383
+    },
+    {
+      "km": 4.1,
+      "elev": 365
+    },
+    {
+      "km": 4.7,
+      "elev": 312
+    },
+    {
+      "km": 5.2,
+      "elev": 285
+    },
+    {
+      "km": 5.7,
+      "elev": 263
+    },
+    {
+      "km": 6.2,
+      "elev": 275
+    },
+    {
+      "km": 6.7,
+      "elev": 220
+    },
+    {
+      "km": 6.8,
+      "elev": 220
+    }
+  ]
+}

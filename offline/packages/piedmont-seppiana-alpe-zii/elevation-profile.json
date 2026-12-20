@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-seppiana-alpe-zii",
+  "distanceKm": 4.2,
+  "ascentM": 488,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 554
+    },
+    {
+      "km": 0.3,
+      "elev": 487
+    },
+    {
+      "km": 0.6,
+      "elev": 542
+    },
+    {
+      "km": 0.9,
+      "elev": 656
+    },
+    {
+      "km": 1.3,
+      "elev": 720
+    },
+    {
+      "km": 1.6,
+      "elev": 809
+    },
+    {
+      "km": 1.9,
+      "elev": 892
+    },
+    {
+      "km": 2.1,
+      "elev": 931
+    },
+    {
+      "km": 2.2,
+      "elev": 910
+    },
+    {
+      "km": 2.5,
+      "elev": 830
+    },
+    {
+      "km": 2.8,
+      "elev": 749
+    },
+    {
+      "km": 3.1,
+      "elev": 674
+    },
+    {
+      "km": 3.4,
+      "elev": 577
+    },
+    {
+      "km": 3.7,
+      "elev": 490
+    },
+    {
+      "km": 3.8,
+      "elev": 487
+    },
+    {
+      "km": 4.1,
+      "elev": 530
+    },
+    {
+      "km": 4.2,
+      "elev": 554
+    }
+  ]
+}

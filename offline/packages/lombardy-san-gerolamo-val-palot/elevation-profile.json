@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-gerolamo-val-palot",
+  "distanceKm": 14.1,
+  "ascentM": 794,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 407
+    },
+    {
+      "km": 1.1,
+      "elev": 502
+    },
+    {
+      "km": 2.2,
+      "elev": 602
+    },
+    {
+      "km": 3.3,
+      "elev": 676
+    },
+    {
+      "km": 4.3,
+      "elev": 825
+    },
+    {
+      "km": 5.4,
+      "elev": 1015
+    },
+    {
+      "km": 6.4,
+      "elev": 1038
+    },
+    {
+      "km": 7,
+      "elev": 1057
+    },
+    {
+      "km": 7.3,
+      "elev": 1036
+    },
+    {
+      "km": 8.4,
+      "elev": 1012
+    },
+    {
+      "km": 9.4,
+      "elev": 871
+    },
+    {
+      "km": 10.5,
+      "elev": 724
+    },
+    {
+      "km": 11.6,
+      "elev": 615
+    },
+    {
+      "km": 12.6,
+      "elev": 549
+    },
+    {
+      "km": 13.7,
+      "elev": 423
+    },
+    {
+      "km": 14.1,
+      "elev": 407
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gazzaniga-passo-di-coldre",
+  "distanceKm": 9.4,
+  "ascentM": 665,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 400
+    },
+    {
+      "km": 0.7,
+      "elev": 477
+    },
+    {
+      "km": 1.4,
+      "elev": 562
+    },
+    {
+      "km": 2.2,
+      "elev": 718
+    },
+    {
+      "km": 2.9,
+      "elev": 774
+    },
+    {
+      "km": 3.6,
+      "elev": 898
+    },
+    {
+      "km": 4.3,
+      "elev": 1039
+    },
+    {
+      "km": 4.7,
+      "elev": 1071
+    },
+    {
+      "km": 4.9,
+      "elev": 1054
+    },
+    {
+      "km": 5.6,
+      "elev": 943
+    },
+    {
+      "km": 6.3,
+      "elev": 808
+    },
+    {
+      "km": 7.1,
+      "elev": 744
+    },
+    {
+      "km": 7.8,
+      "elev": 616
+    },
+    {
+      "km": 8.5,
+      "elev": 494
+    },
+    {
+      "km": 9.2,
+      "elev": 437
+    },
+    {
+      "km": 9.4,
+      "elev": 400
+    }
+  ]
+}

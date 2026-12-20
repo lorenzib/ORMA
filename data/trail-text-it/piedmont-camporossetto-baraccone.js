@@ -1,0 +1,15 @@
+// piedmont-camporossetto-baraccone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 548 from Camporossetto up through the woods past Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano and Case Croce to Baraccone, and back the same way": "il sentiero CAI 548 da Camporossetto nel bosco passando per Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano e Case Croce fino a Baraccone, e ritorno per la stessa via",
+  "CAI path 548 from Camporossetto up through the woods past Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano and Case Croce to Baraccone, and back the same way: 13.2 km there and back with 673 m of climb, about 5 h 15.": "Il sentiero CAI 548 da Camporossetto nel bosco passando per Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano e Case Croce fino a Baraccone, e ritorno per la stessa via: 13,2 km andata e ritorno con 673 m di dislivello, circa 5 h 15.",
+  "Start at Camporossetto: 6.6 km and about 399 m up to Baraccone, then the same way back, about 5 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Camporossetto: 6,6 km e circa 399 m di salita fino a Baraccone, poi ritorno per la stessa via, circa 5 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Camporossetto, Condove, where CAI path 548 starts": "Camporossetto, Condove, dove parte il sentiero CAI 548",
+  "Route map of Baraccone from Camporossetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camporossetto a Baraccone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Camporossetto (Condove), at about 1,047 m. The red and white signs for CAI path 548 start here.": "Parti da Camporossetto (Condove), a circa 1.047 m. Qui partono i segnavia bianco-rossi del sentiero CAI 548.",
+  "Follow the signs for CAI path 548 past Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano and Case Croce to Baraccone. Come back the same way.": "Segui i segnavia del sentiero CAI 548 passando per Cappella San Martino, Madonna delle Grazie, Parrocchia Santo Stefano e Case Croce fino a Baraccone. Torna per la stessa via.",
+  "CAI path 548 signs at Camporossetto; Cappella San Martino; Madonna delle Grazie; Parrocchia Santo Stefano; Case Croce; Baraccone; back the same way.": "Segnavia del sentiero CAI 548 a Camporossetto; Cappella San Martino; Madonna delle Grazie; Parrocchia Santo Stefano; Case Croce; Baraccone; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

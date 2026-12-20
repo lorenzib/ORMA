@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-calci-campo-di-croce",
+  "distanceKm": 9.3,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 47
+    },
+    {
+      "km": 0.7,
+      "elev": 157
+    },
+    {
+      "km": 1.4,
+      "elev": 255
+    },
+    {
+      "km": 2.1,
+      "elev": 369
+    },
+    {
+      "km": 2.9,
+      "elev": 461
+    },
+    {
+      "km": 3.6,
+      "elev": 496
+    },
+    {
+      "km": 4.2,
+      "elev": 533
+    },
+    {
+      "km": 4.6,
+      "elev": 614
+    },
+    {
+      "km": 4.8,
+      "elev": 582
+    },
+    {
+      "km": 5.6,
+      "elev": 514
+    },
+    {
+      "km": 6.2,
+      "elev": 478
+    },
+    {
+      "km": 6.9,
+      "elev": 421
+    },
+    {
+      "km": 7.7,
+      "elev": 251
+    },
+    {
+      "km": 8.4,
+      "elev": 177
+    },
+    {
+      "km": 9.1,
+      "elev": 72
+    },
+    {
+      "km": 9.3,
+      "elev": 47
+    }
+  ]
+}

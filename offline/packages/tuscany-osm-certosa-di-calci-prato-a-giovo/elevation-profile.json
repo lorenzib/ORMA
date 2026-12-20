@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-certosa-di-calci-prato-a-giovo",
+  "distanceKm": 7.9,
+  "ascentM": 582,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 41
+    },
+    {
+      "km": 0.6,
+      "elev": 82
+    },
+    {
+      "km": 1.2,
+      "elev": 137
+    },
+    {
+      "km": 1.8,
+      "elev": 187
+    },
+    {
+      "km": 2.4,
+      "elev": 311
+    },
+    {
+      "km": 3.1,
+      "elev": 429
+    },
+    {
+      "km": 3.6,
+      "elev": 561
+    },
+    {
+      "km": 3.9,
+      "elev": 616
+    },
+    {
+      "km": 4.1,
+      "elev": 605
+    },
+    {
+      "km": 4.7,
+      "elev": 475
+    },
+    {
+      "km": 5.3,
+      "elev": 332
+    },
+    {
+      "km": 5.9,
+      "elev": 230
+    },
+    {
+      "km": 6.5,
+      "elev": 144
+    },
+    {
+      "km": 7.1,
+      "elev": 101
+    },
+    {
+      "km": 7.8,
+      "elev": 56
+    },
+    {
+      "km": 7.9,
+      "elev": 41
+    }
+  ]
+}

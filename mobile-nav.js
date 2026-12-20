@@ -881,7 +881,7 @@
       menu.appendChild(phoneNews);
       // Saved and Offline maps are not repeated here (owner, 16 Dec 2026):
       // Saved is in the top bar, and it holds the offline maps.
-      menu.appendChild(menuItem(copy('footer.record', 'Record a walk'), 'walk.html', 'footer.record'));
+      // No Record a walk here (owner, 18 Dec 2026): recording is in the app.
       menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
       // desktop header. Shown only when there is something in it.

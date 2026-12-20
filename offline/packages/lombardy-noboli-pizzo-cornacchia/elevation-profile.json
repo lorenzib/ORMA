@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-noboli-pizzo-cornacchia",
+  "distanceKm": 9.3,
+  "ascentM": 670,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 300
+    },
+    {
+      "km": 0.7,
+      "elev": 458
+    },
+    {
+      "km": 1.4,
+      "elev": 561
+    },
+    {
+      "km": 2.1,
+      "elev": 747
+    },
+    {
+      "km": 2.8,
+      "elev": 817
+    },
+    {
+      "km": 3.4,
+      "elev": 844
+    },
+    {
+      "km": 4.1,
+      "elev": 919
+    },
+    {
+      "km": 4.8,
+      "elev": 949
+    },
+    {
+      "km": 4.9,
+      "elev": 951
+    },
+    {
+      "km": 5.6,
+      "elev": 874
+    },
+    {
+      "km": 6.2,
+      "elev": 832
+    },
+    {
+      "km": 6.9,
+      "elev": 781
+    },
+    {
+      "km": 7.6,
+      "elev": 582
+    },
+    {
+      "km": 8.3,
+      "elev": 525
+    },
+    {
+      "km": 9.1,
+      "elev": 337
+    },
+    {
+      "km": 9.3,
+      "elev": 300
+    }
+  ]
+}
