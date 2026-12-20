@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-rio-vitoschio-colluccio-230",
+  "distanceKm": 10.5,
+  "ascentM": 594,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 360
+    },
+    {
+      "km": 0.8,
+      "elev": 398
+    },
+    {
+      "km": 1.6,
+      "elev": 534
+    },
+    {
+      "km": 2.4,
+      "elev": 632
+    },
+    {
+      "km": 2.9,
+      "elev": 783
+    },
+    {
+      "km": 3.2,
+      "elev": 752
+    },
+    {
+      "km": 4,
+      "elev": 728
+    },
+    {
+      "km": 4.8,
+      "elev": 742
+    },
+    {
+      "km": 5.5,
+      "elev": 748
+    },
+    {
+      "km": 6.3,
+      "elev": 748
+    },
+    {
+      "km": 7.1,
+      "elev": 708
+    },
+    {
+      "km": 7.9,
+      "elev": 713
+    },
+    {
+      "km": 8.6,
+      "elev": 580
+    },
+    {
+      "km": 9.4,
+      "elev": 399
+    },
+    {
+      "km": 10.2,
+      "elev": 373
+    },
+    {
+      "km": 10.5,
+      "elev": 360
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-oratorio-del-carmine-monte-del-picchio-465",
+  "distanceKm": 10.6,
+  "ascentM": 451,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 274
+    },
+    {
+      "km": 0.8,
+      "elev": 309
+    },
+    {
+      "km": 1.6,
+      "elev": 331
+    },
+    {
+      "km": 2.5,
+      "elev": 384
+    },
+    {
+      "km": 3.3,
+      "elev": 513
+    },
+    {
+      "km": 4,
+      "elev": 548
+    },
+    {
+      "km": 4.9,
+      "elev": 645
+    },
+    {
+      "km": 5.2,
+      "elev": 689
+    },
+    {
+      "km": 5.5,
+      "elev": 667
+    },
+    {
+      "km": 6.3,
+      "elev": 558
+    },
+    {
+      "km": 7.2,
+      "elev": 539
+    },
+    {
+      "km": 8,
+      "elev": 408
+    },
+    {
+      "km": 8.7,
+      "elev": 353
+    },
+    {
+      "km": 9.6,
+      "elev": 316
+    },
+    {
+      "km": 10.4,
+      "elev": 286
+    },
+    {
+      "km": 10.6,
+      "elev": 274
+    }
+  ]
+}
