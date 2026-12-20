@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cimate-di-rave-serra-sant-abbondio-vp",
+  "distanceKm": 15.1,
+  "ascentM": 660,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 810
+    },
+    {
+      "km": 1.2,
+      "elev": 867
+    },
+    {
+      "km": 2.3,
+      "elev": 802
+    },
+    {
+      "km": 3.5,
+      "elev": 874
+    },
+    {
+      "km": 4.6,
+      "elev": 695
+    },
+    {
+      "km": 5.8,
+      "elev": 569
+    },
+    {
+      "km": 6.9,
+      "elev": 596
+    },
+    {
+      "km": 7.5,
+      "elev": 528
+    },
+    {
+      "km": 7.9,
+      "elev": 543
+    },
+    {
+      "km": 9,
+      "elev": 564
+    },
+    {
+      "km": 10.2,
+      "elev": 648
+    },
+    {
+      "km": 11.3,
+      "elev": 840
+    },
+    {
+      "km": 11.5,
+      "elev": 882
+    },
+    {
+      "km": 12.5,
+      "elev": 785
+    },
+    {
+      "km": 13.6,
+      "elev": 843
+    },
+    {
+      "km": 14.8,
+      "elev": 859
+    },
+    {
+      "km": 15.1,
+      "elev": 810
+    }
+  ]
+}

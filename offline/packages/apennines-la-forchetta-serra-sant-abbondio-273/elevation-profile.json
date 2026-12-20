@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-la-forchetta-serra-sant-abbondio-273",
+  "distanceKm": 12.5,
+  "ascentM": 624,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 777
+    },
+    {
+      "km": 1,
+      "elev": 857
+    },
+    {
+      "km": 1.6,
+      "elev": 942
+    },
+    {
+      "km": 1.9,
+      "elev": 930
+    },
+    {
+      "km": 2.9,
+      "elev": 844
+    },
+    {
+      "km": 3.8,
+      "elev": 785
+    },
+    {
+      "km": 4.8,
+      "elev": 717
+    },
+    {
+      "km": 5.7,
+      "elev": 628
+    },
+    {
+      "km": 6.2,
+      "elev": 499
+    },
+    {
+      "km": 6.5,
+      "elev": 538
+    },
+    {
+      "km": 7.5,
+      "elev": 703
+    },
+    {
+      "km": 8.4,
+      "elev": 769
+    },
+    {
+      "km": 9.3,
+      "elev": 811
+    },
+    {
+      "km": 10.3,
+      "elev": 935
+    },
+    {
+      "km": 11.3,
+      "elev": 869
+    },
+    {
+      "km": 12.2,
+      "elev": 808
+    },
+    {
+      "km": 12.5,
+      "elev": 777
+    }
+  ]
+}
