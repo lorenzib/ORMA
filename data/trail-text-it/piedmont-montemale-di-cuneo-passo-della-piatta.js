@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Montemale di Cuneo, where waymarked path R37 starts": "Montemale di Cuneo, dove parte il sentiero R37",
-  "Route map of Passo della Piatta from Montemale di Cuneo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montemale di Cuneo al Passo della Piatta: il tracciato e la salita, disegnati da ORMA",
+  "The houses of Montemale di Cuneo on a green hillside, with the wooded hill of the church and castle above": "Le case di Montemale di Cuneo su un pendio verde, con sopra la collina boscosa della chiesa e del castello",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Montemale di Cuneo, at about 912 m. The red and white signs for waymarked path R37 start here.": "Parti da Montemale di Cuneo, a circa 912 m. Qui partono i segnavia bianco-rossi del sentiero R37.",
   "Follow the signs for waymarked path R37 past Biotto to Passo della Piatta. Come back the same way.": "Segui i segnavia del sentiero R37 passando per Biotto fino al Passo della Piatta. Torna per la stessa via.",
   "Waymarked path R37 signs at Montemale di Cuneo; Biotto; Passo della Piatta; back the same way.": "Segnavia del sentiero R37 a Montemale di Cuneo; Biotto; Passo della Piatta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montemale and its hill": "Montemale e la sua collina"
 });

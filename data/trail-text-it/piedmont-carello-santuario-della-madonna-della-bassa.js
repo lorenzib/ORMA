@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Carello, Rubiana, where CAI path 580 starts": "Carello, Rubiana, dove parte il sentiero CAI 580",
-  "Route map of Santuario della Madonna della Bassa from Carello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carello al Santuario della Madonna della Bassa: il tracciato e la salita, disegnati da ORMA",
+  "A small dry-stone votive pillar in the grass at the edge of a wood": "Un piccolo pilone votivo in pietra a secco nell’erba, al margine di un bosco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Carello (Rubiana), at about 1,160 m. The red and white signs for CAI path 580 start here.": "Parti da Carello (Rubiana), a circa 1.160 m. Qui partono i segnavia bianco-rossi del sentiero CAI 580.",
   "Follow the signs for CAI path 580 past Goglio, Costa d'la Soma and Mulà d'la Soma to Santuario della Madonna della Bassa. Come back the same way.": "Segui i segnavia del sentiero CAI 580 passando per Goglio, Costa d'la Soma e Mulà d'la Soma fino al Santuario della Madonna della Bassa. Torna per la stessa via.",
   "CAI path 580 signs at Carello; Goglio; Costa d'la Soma; Mulà d'la Soma; Santuario della Madonna della Bassa; back the same way.": "Segnavia del sentiero CAI 580 a Carello; Goglio; Costa d'la Soma; Mulà d'la Soma; Santuario della Madonna della Bassa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A votive pillar on the way to the sanctuary": "Un pilone votivo sulla via del santuario"
 });

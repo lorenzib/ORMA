@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "The car park at Ristorante Campel": "Il parcheggio di Ristorante Campel",
-  "Route map of Sella di Val Mistai from Ristorante Campel: its line and its climb, drawn by ORMA": "Mappa del percorso Sella di Val Mistai da Ristorante Campel: il tracciato e la salita, disegnati da ORMA",
+  "View from the Campel hut over the Adige valley and Trento, with wooded mountains all around": "Vista dal rifugio Campel sulla valle dell’Adige e su Trento, con montagne boscose tutt’intorno",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Ristorante Campel (about 742 m), where SAT path 403A begins.": "Parti dal parcheggio di Ristorante Campel (circa 742 m), dove inizia il sentiero SAT 403A.",
   "Follow the red and white signs for SAT path 403A towards Sella di Val Mistai. On the way the path passes Madonina da l'ociolin after about 1.5 km and Stoi Bassi after about 2.2 km. It reaches Sella di Val Mistai (about 1,038 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 403A in direzione della Sella di Val Mistai. Lungo il percorso il sentiero passa per Madonina da l'ociolin dopo circa 1,5 km e per Stoi Bassi dopo circa 2,2 km. Arriva alla Sella di Val Mistai (circa 1.038 m) dopo 3,2 km. Torna per la stessa via.",
   "SAT 403A signs from Ristorante Campel; past Madonina da l'ociolin; past Stoi Bassi; on to Sella di Val Mistai; back the same way.": "Segnavia SAT 403A da Ristorante Campel; oltre Madonina da l'ociolin; oltre Stoi Bassi; fino alla Sella di Val Mistai; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Trento from Campel": "Trento dal Campel"
 });

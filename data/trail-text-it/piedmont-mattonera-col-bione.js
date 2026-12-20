@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Mattonera, Coazze, where waymarked path 425 starts": "Mattonera, Coazze, dove parte il sentiero 425",
-  "Route map of Col Bione from Mattonera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mattonera al Col Bione: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel in a green meadow at the edge of a larch and beech wood": "Una piccola cappella in pietra in un prato verde al margine di un bosco di larici e faggi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Mattonera (Coazze), at about 1,093 m. The red and white signs for waymarked path 425 start here.": "Parti da Mattonera (Coazze), a circa 1.093 m. Qui partono i segnavia bianco-rossi del sentiero 425.",
   "Follow the signs for waymarked path 425 past Pianiermo and Cappella Madonna della Neve to Col Bione. Come back the same way.": "Segui i segnavia del sentiero 425 passando per Pianiermo e Cappella Madonna della Neve fino al Col Bione. Torna per la stessa via.",
   "Waymarked path 425 signs at Mattonera; Pianiermo; Cappella Madonna della Neve; Col Bione; back the same way.": "Segnavia del sentiero 425 a Mattonera; Pianiermo; Cappella Madonna della Neve; Col Bione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A stone chapel in the meadows above Coazze": "Una cappella in pietra nei prati sopra Coazze"
 });

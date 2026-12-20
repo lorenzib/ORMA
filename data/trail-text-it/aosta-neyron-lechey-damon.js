@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Neyron, Courmayeur, where waymarked path 30 starts": "Neyron, Courmayeur, dove parte il sentiero 30",
-  "Route map of Lechey Damon from Neyron: its line and its climb, drawn by ORMA": "Mappa del percorso Da Neyron a Lechey Damon: il tracciato e la salita, disegnati da ORMA",
+  "A narrow path across green alpine slopes in Val Ferret, facing the snowy Mont Blanc range": "Uno stretto sentiero sui pendii alpini verdi della Val Ferret, di fronte al massiccio innevato del Monte Bianco",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Neyron (Courmayeur), at about 1,614 m. The red and white signs for waymarked path 30 start here.": "Parti da Neyron (Courmayeur), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero 30.",
   "Follow the signs for waymarked path 30 to Lechey Damon. Come back the same way.": "Segui i segnavia del sentiero 30 fino a Lechey Damon. Torna per la stessa via.",
   "Waymarked path 30 signs at Neyron; Lechey Damon; back the same way.": "Segnavia del sentiero 30 a Neyron; Lechey Damon; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The high path in Val Ferret": "Il sentiero alto in Val Ferret"
 });
