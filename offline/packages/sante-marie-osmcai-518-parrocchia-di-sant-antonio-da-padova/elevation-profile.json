@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova",
+  "distanceKm": 10.4,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 987
+    },
+    {
+      "km": 0.8,
+      "elev": 1054
+    },
+    {
+      "km": 1.6,
+      "elev": 1116
+    },
+    {
+      "km": 2.4,
+      "elev": 1185
+    },
+    {
+      "km": 2.8,
+      "elev": 1208
+    },
+    {
+      "km": 3.1,
+      "elev": 1201
+    },
+    {
+      "km": 3.9,
+      "elev": 1136
+    },
+    {
+      "km": 4.7,
+      "elev": 1142
+    },
+    {
+      "km": 5.4,
+      "elev": 1117
+    },
+    {
+      "km": 6.2,
+      "elev": 1132
+    },
+    {
+      "km": 7,
+      "elev": 1173
+    },
+    {
+      "km": 7.8,
+      "elev": 1192
+    },
+    {
+      "km": 8.6,
+      "elev": 1149
+    },
+    {
+      "km": 9.4,
+      "elev": 1079
+    },
+    {
+      "km": 10.2,
+      "elev": 1008
+    },
+    {
+      "km": 10.4,
+      "elev": 987
+    }
+  ]
+}

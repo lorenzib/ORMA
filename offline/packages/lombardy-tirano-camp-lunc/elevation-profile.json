@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-tirano-camp-lunc",
+  "distanceKm": 7.8,
+  "ascentM": 709,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 428
+    },
+    {
+      "km": 0.6,
+      "elev": 442
+    },
+    {
+      "km": 1.2,
+      "elev": 518
+    },
+    {
+      "km": 1.8,
+      "elev": 668
+    },
+    {
+      "km": 2.4,
+      "elev": 794
+    },
+    {
+      "km": 3,
+      "elev": 972
+    },
+    {
+      "km": 3.6,
+      "elev": 1048
+    },
+    {
+      "km": 4,
+      "elev": 1083
+    },
+    {
+      "km": 4.1,
+      "elev": 1079
+    },
+    {
+      "km": 4.7,
+      "elev": 1003
+    },
+    {
+      "km": 5.3,
+      "elev": 870
+    },
+    {
+      "km": 5.8,
+      "elev": 720
+    },
+    {
+      "km": 6.4,
+      "elev": 572
+    },
+    {
+      "km": 7,
+      "elev": 455
+    },
+    {
+      "km": 7.6,
+      "elev": 433
+    },
+    {
+      "km": 7.8,
+      "elev": 428
+    }
+  ]
+}

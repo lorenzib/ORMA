@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-liano-parrochiale-san-pietro",
+  "distanceKm": 7.4,
+  "ascentM": 409,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 246
+    },
+    {
+      "km": 0.6,
+      "elev": 252
+    },
+    {
+      "km": 1,
+      "elev": 238
+    },
+    {
+      "km": 1.1,
+      "elev": 241
+    },
+    {
+      "km": 1.7,
+      "elev": 335
+    },
+    {
+      "km": 2.3,
+      "elev": 434
+    },
+    {
+      "km": 2.8,
+      "elev": 526
+    },
+    {
+      "km": 3.4,
+      "elev": 594
+    },
+    {
+      "km": 3.8,
+      "elev": 630
+    },
+    {
+      "km": 4,
+      "elev": 594
+    },
+    {
+      "km": 4.5,
+      "elev": 531
+    },
+    {
+      "km": 5.1,
+      "elev": 436
+    },
+    {
+      "km": 5.6,
+      "elev": 364
+    },
+    {
+      "km": 6.2,
+      "elev": 247
+    },
+    {
+      "km": 6.8,
+      "elev": 251
+    },
+    {
+      "km": 7.3,
+      "elev": 244
+    },
+    {
+      "km": 7.4,
+      "elev": 246
+    }
+  ]
+}

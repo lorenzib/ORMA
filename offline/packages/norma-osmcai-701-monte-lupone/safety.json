@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "norma-osmcai-701-monte-lupone",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.5,
+    "ascentM": 767,
+    "highestPointM": 1366,
+    "expectedDuration": "5 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 41.61196,
+    "lng": 12.963544,
+    "label": "Selva di Cori, where CAI path 701 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Norma asks for dogs on a lead in all public areas.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Lupone from Selva di Cori": "Monte Lupone da Selva di Cori",
+    "Selva di Cori, where CAI path 701 begins": "Selva di Cori, dove inizia il sentiero CAI 701",
+    "Norma asks for dogs on a lead in all public areas.": "Norma chiede i cani al guinzaglio in tutte le aree pubbliche.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

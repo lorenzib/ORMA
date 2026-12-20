@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roc-dou-pat-rifugio-salvin",
+  "distanceKm": 10.6,
+  "ascentM": 611,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1310
+    },
+    {
+      "km": 0.8,
+      "elev": 1451
+    },
+    {
+      "km": 1.6,
+      "elev": 1498
+    },
+    {
+      "km": 2.4,
+      "elev": 1577
+    },
+    {
+      "km": 3.2,
+      "elev": 1604
+    },
+    {
+      "km": 4,
+      "elev": 1648
+    },
+    {
+      "km": 4.1,
+      "elev": 1654
+    },
+    {
+      "km": 4.7,
+      "elev": 1560
+    },
+    {
+      "km": 5.5,
+      "elev": 1571
+    },
+    {
+      "km": 6.3,
+      "elev": 1595
+    },
+    {
+      "km": 7.1,
+      "elev": 1631
+    },
+    {
+      "km": 7.9,
+      "elev": 1604
+    },
+    {
+      "km": 8.7,
+      "elev": 1530
+    },
+    {
+      "km": 9.5,
+      "elev": 1470
+    },
+    {
+      "km": 10.3,
+      "elev": 1373
+    },
+    {
+      "km": 10.6,
+      "elev": 1310
+    }
+  ]
+}

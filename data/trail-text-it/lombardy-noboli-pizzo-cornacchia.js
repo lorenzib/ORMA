@@ -1,0 +1,15 @@
+// lombardy-noboli-pizzo-cornacchia in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 307 from Noboli up across open slopes and pastures past Chiesa di San Bernardino, Stalla, Colmetta and Uccellanda della Colmetta to Pizzo Cornacchia, and back the same way": "il sentiero 307 da Noboli su pendii aperti e pascoli passando per Chiesa di San Bernardino, Stalla, Colmetta e Uccellanda della Colmetta fino al Pizzo Cornacchia, e ritorno per la stessa via",
+  "Waymarked path 307 from Noboli up across open slopes and pastures past Chiesa di San Bernardino, Stalla, Colmetta and Uccellanda della Colmetta to Pizzo Cornacchia, and back the same way: 9.3 km there and back with 670 m of climb, about 4 h 45.": "Il sentiero 307 da Noboli su pendii aperti e pascoli passando per Chiesa di San Bernardino, Stalla, Colmetta e Uccellanda della Colmetta fino al Pizzo Cornacchia, e ritorno per la stessa via: 9,3 km andata e ritorno con 670 m di dislivello, circa 4 h 45.",
+  "Start at Noboli: 4.6 km and about 659 m up to Pizzo Cornacchia, then the same way back, about 4 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Noboli: 4,6 km e circa 659 m di salita fino al Pizzo Cornacchia, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Noboli, Sarezzo, where waymarked path 307 starts": "Noboli, Sarezzo, dove parte il sentiero 307",
+  "Route map of Pizzo Cornacchia from Noboli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Noboli al Pizzo Cornacchia: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Noboli (Sarezzo), at about 295 m. The red and white signs for waymarked path 307 start here.": "Parti da Noboli (Sarezzo), a circa 295 m. Qui partono i segnavia bianco-rossi del sentiero 307.",
+  "Follow the signs for waymarked path 307 past Chiesa di San Bernardino, Stalla, Colmetta and Uccellanda della Colmetta to Pizzo Cornacchia. Come back the same way.": "Segui i segnavia del sentiero 307 passando per Chiesa di San Bernardino, Stalla, Colmetta e Uccellanda della Colmetta fino al Pizzo Cornacchia. Torna per la stessa via.",
+  "Waymarked path 307 signs at Noboli; Chiesa di San Bernardino; Stalla; Colmetta; Uccellanda della Colmetta; Pizzo Cornacchia; back the same way.": "Segnavia del sentiero 307 a Noboli; Chiesa di San Bernardino; Stalla; Colmetta; Uccellanda della Colmetta; Pizzo Cornacchia; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

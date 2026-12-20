@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte",
+  "distanceKm": 4,
+  "ascentM": 303,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 311
+    },
+    {
+      "km": 0.3,
+      "elev": 386
+    },
+    {
+      "km": 0.6,
+      "elev": 395
+    },
+    {
+      "km": 0.9,
+      "elev": 436
+    },
+    {
+      "km": 1.2,
+      "elev": 484
+    },
+    {
+      "km": 1.5,
+      "elev": 433
+    },
+    {
+      "km": 1.8,
+      "elev": 385
+    },
+    {
+      "km": 2.1,
+      "elev": 368
+    },
+    {
+      "km": 2.4,
+      "elev": 422
+    },
+    {
+      "km": 2.7,
+      "elev": 467
+    },
+    {
+      "km": 3,
+      "elev": 442
+    },
+    {
+      "km": 3.3,
+      "elev": 394
+    },
+    {
+      "km": 3.6,
+      "elev": 398
+    },
+    {
+      "km": 3.9,
+      "elev": 332
+    },
+    {
+      "km": 4,
+      "elev": 311
+    }
+  ]
+}

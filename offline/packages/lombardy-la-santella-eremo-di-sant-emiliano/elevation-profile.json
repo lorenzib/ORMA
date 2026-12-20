@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-santella-eremo-di-sant-emiliano",
+  "distanceKm": 6.4,
+  "ascentM": 704,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 389
+    },
+    {
+      "km": 0.5,
+      "elev": 455
+    },
+    {
+      "km": 1,
+      "elev": 592
+    },
+    {
+      "km": 1.5,
+      "elev": 698
+    },
+    {
+      "km": 1.9,
+      "elev": 795
+    },
+    {
+      "km": 2.4,
+      "elev": 893
+    },
+    {
+      "km": 2.9,
+      "elev": 1034
+    },
+    {
+      "km": 3.1,
+      "elev": 1084
+    },
+    {
+      "km": 3.3,
+      "elev": 1070
+    },
+    {
+      "km": 3.8,
+      "elev": 926
+    },
+    {
+      "km": 4.3,
+      "elev": 817
+    },
+    {
+      "km": 4.8,
+      "elev": 729
+    },
+    {
+      "km": 5.3,
+      "elev": 624
+    },
+    {
+      "km": 5.7,
+      "elev": 501
+    },
+    {
+      "km": 6.2,
+      "elev": 405
+    },
+    {
+      "km": 6.4,
+      "elev": 389
+    }
+  ]
+}

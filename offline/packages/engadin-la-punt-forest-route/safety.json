@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "engadin-la-punt-forest-route",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 146,
+    "highestPointM": 1823,
+    "expectedDuration": "50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 46.576922,
+    "lng": 9.940476,
+    "label": "The edge of the forest at the south-east end of La Punt Chamues-ch, towards Madulain, the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The loop runs in the wildlife rest zone God Ars, God sur Sassella, closed to walkers from 20 December to 30 April: walk it only from May to October.",
+    "Forestry vehicles may use the forest roads: keep your dog close when one comes.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Punt – Madulain forest nature trail": "Sentiero didattico del bosco tra La Punt e Madulain",
+    "The edge of the forest at the south-east end of La Punt Chamues-ch, towards Madulain, the published start": "Il margine del bosco all’estremità sud-orientale di La Punt Chamues-ch, verso Madulain, la partenza ufficiale",
+    "The loop runs in the wildlife rest zone God Ars, God sur Sassella, closed to walkers from 20 December to 30 April: walk it only from May to October.": "L’anello attraversa la zona di tranquillità per la fauna God Ars, God sur Sassella, chiusa agli escursionisti dal 20 dicembre al 30 aprile: percorrilo solo da maggio a ottobre.",
+    "Forestry vehicles may use the forest roads: keep your dog close when one comes.": "Sulle strade forestali possono passare mezzi forestali: tieni il cane vicino quando ne arriva uno."
+  }
+}

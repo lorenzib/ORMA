@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ovindoli-osmcai-11-bivacco-naturale-la-serra",
+  "distanceKm": 10.9,
+  "ascentM": 493,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1377
+    },
+    {
+      "km": 0.9,
+      "elev": 1407
+    },
+    {
+      "km": 1.7,
+      "elev": 1470
+    },
+    {
+      "km": 2.5,
+      "elev": 1545
+    },
+    {
+      "km": 3.3,
+      "elev": 1607
+    },
+    {
+      "km": 4.2,
+      "elev": 1725
+    },
+    {
+      "km": 5,
+      "elev": 1845
+    },
+    {
+      "km": 5.4,
+      "elev": 1878
+    },
+    {
+      "km": 5.6,
+      "elev": 1870
+    },
+    {
+      "km": 6.5,
+      "elev": 1770
+    },
+    {
+      "km": 7.3,
+      "elev": 1644
+    },
+    {
+      "km": 8.1,
+      "elev": 1539
+    },
+    {
+      "km": 8.9,
+      "elev": 1488
+    },
+    {
+      "km": 9.8,
+      "elev": 1411
+    },
+    {
+      "km": 10.6,
+      "elev": 1396
+    },
+    {
+      "km": 10.9,
+      "elev": 1377
+    }
+  ]
+}

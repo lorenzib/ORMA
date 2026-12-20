@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-santella-santella-dei-giori",
+  "distanceKm": 3,
+  "ascentM": 411,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 389
+    },
+    {
+      "km": 0.2,
+      "elev": 432
+    },
+    {
+      "km": 0.5,
+      "elev": 509
+    },
+    {
+      "km": 0.7,
+      "elev": 569
+    },
+    {
+      "km": 0.9,
+      "elev": 643
+    },
+    {
+      "km": 1.1,
+      "elev": 702
+    },
+    {
+      "km": 1.4,
+      "elev": 776
+    },
+    {
+      "km": 1.5,
+      "elev": 798
+    },
+    {
+      "km": 1.6,
+      "elev": 788
+    },
+    {
+      "km": 1.8,
+      "elev": 726
+    },
+    {
+      "km": 2,
+      "elev": 658
+    },
+    {
+      "km": 2.2,
+      "elev": 583
+    },
+    {
+      "km": 2.5,
+      "elev": 530
+    },
+    {
+      "km": 2.7,
+      "elev": 454
+    },
+    {
+      "km": 2.9,
+      "elev": 395
+    },
+    {
+      "km": 3,
+      "elev": 389
+    }
+  ]
+}

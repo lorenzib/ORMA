@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "amatrice-osmcai-381f-eremo-della-croce",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.3,
+    "ascentM": 78,
+    "highestPointM": 945,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 42.634381,
+    "lng": 13.283424,
+    "label": "Casale Gentile, where CAI path 381F begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 308 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Eremo della Croce from Casale Gentile": "Eremo della Croce da Casale Gentile",
+    "Casale Gentile, where CAI path 381F begins": "Casale Gentile, dove inizia il sentiero CAI 381F",
+    "About 308 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 308 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

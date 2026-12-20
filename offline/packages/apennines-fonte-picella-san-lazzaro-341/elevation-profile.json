@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-fonte-picella-san-lazzaro-341",
+  "distanceKm": 6.1,
+  "ascentM": 491,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 640
+    },
+    {
+      "km": 0.5,
+      "elev": 604
+    },
+    {
+      "km": 0.9,
+      "elev": 562
+    },
+    {
+      "km": 1.4,
+      "elev": 475
+    },
+    {
+      "km": 1.9,
+      "elev": 357
+    },
+    {
+      "km": 2.4,
+      "elev": 299
+    },
+    {
+      "km": 2.8,
+      "elev": 203
+    },
+    {
+      "km": 3,
+      "elev": 151
+    },
+    {
+      "km": 3.2,
+      "elev": 176
+    },
+    {
+      "km": 3.6,
+      "elev": 270
+    },
+    {
+      "km": 4.1,
+      "elev": 345
+    },
+    {
+      "km": 4.6,
+      "elev": 456
+    },
+    {
+      "km": 5,
+      "elev": 532
+    },
+    {
+      "km": 5.5,
+      "elev": 580
+    },
+    {
+      "km": 6,
+      "elev": 634
+    },
+    {
+      "km": 6.1,
+      "elev": 640
+    }
+  ]
+}

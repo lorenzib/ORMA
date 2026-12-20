@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alp-dal-prina-capanna-mara",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 555,
+    "highestPointM": 1121,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.847486,
+    "lng": 9.212944,
+    "label": "Alp dal Prina, Caslino d'Erba, where waymarked path 348 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Capanna Mara from Alp dal Prina": "Da Alp dal Prina alla Capanna Mara",
+    "Alp dal Prina, Caslino d'Erba, where waymarked path 348 starts": "Alp dal Prina, Caslino d'Erba, dove parte il sentiero 348",
+    "About 5.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

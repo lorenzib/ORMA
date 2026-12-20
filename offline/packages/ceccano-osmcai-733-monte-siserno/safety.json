@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ceccano-osmcai-733-monte-siserno",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 580,
+    "highestPointM": 780,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 41.54869,
+    "lng": 13.304863,
+    "label": "Fontana del Gatto, where CAI path 733 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Siserno from Fontana del Gatto": "Monte Siserno da Fontana del Gatto",
+    "Fontana del Gatto, where CAI path 733 begins": "La Fontana del Gatto, dove inizia il sentiero CAI 733",
+    "About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 190 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-le-baracche-forcella-sud-monte-barilaro",
+  "distanceKm": 10.3,
+  "ascentM": 701,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 366
+    },
+    {
+      "km": 0.8,
+      "elev": 573
+    },
+    {
+      "km": 1.6,
+      "elev": 727
+    },
+    {
+      "km": 2.3,
+      "elev": 755
+    },
+    {
+      "km": 3.1,
+      "elev": 861
+    },
+    {
+      "km": 3.9,
+      "elev": 817
+    },
+    {
+      "km": 4.7,
+      "elev": 764
+    },
+    {
+      "km": 5.3,
+      "elev": 743
+    },
+    {
+      "km": 6.1,
+      "elev": 771
+    },
+    {
+      "km": 6.9,
+      "elev": 860
+    },
+    {
+      "km": 7.2,
+      "elev": 863
+    },
+    {
+      "km": 7.7,
+      "elev": 819
+    },
+    {
+      "km": 8.4,
+      "elev": 734
+    },
+    {
+      "km": 9.3,
+      "elev": 624
+    },
+    {
+      "km": 10,
+      "elev": 420
+    },
+    {
+      "km": 10.3,
+      "elev": 366
+    }
+  ]
+}

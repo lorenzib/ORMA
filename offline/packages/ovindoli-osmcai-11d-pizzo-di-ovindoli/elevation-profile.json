@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ovindoli-osmcai-11d-pizzo-di-ovindoli",
+  "distanceKm": 4.7,
+  "ascentM": 405,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1122
+    },
+    {
+      "km": 0.4,
+      "elev": 1175
+    },
+    {
+      "km": 0.7,
+      "elev": 1284
+    },
+    {
+      "km": 1.1,
+      "elev": 1336
+    },
+    {
+      "km": 1.4,
+      "elev": 1447
+    },
+    {
+      "km": 1.7,
+      "elev": 1529
+    },
+    {
+      "km": 1.8,
+      "elev": 1515
+    },
+    {
+      "km": 2.2,
+      "elev": 1421
+    },
+    {
+      "km": 2.5,
+      "elev": 1394
+    },
+    {
+      "km": 2.9,
+      "elev": 1359
+    },
+    {
+      "km": 3.2,
+      "elev": 1311
+    },
+    {
+      "km": 3.5,
+      "elev": 1252
+    },
+    {
+      "km": 3.9,
+      "elev": 1189
+    },
+    {
+      "km": 4.3,
+      "elev": 1155
+    },
+    {
+      "km": 4.6,
+      "elev": 1116
+    },
+    {
+      "km": 4.7,
+      "elev": 1097
+    }
+  ]
+}

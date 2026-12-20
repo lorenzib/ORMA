@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-civenna-villa-mora",
+  "distanceKm": 4,
+  "ascentM": 231,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 642
+    },
+    {
+      "km": 0.3,
+      "elev": 692
+    },
+    {
+      "km": 0.6,
+      "elev": 747
+    },
+    {
+      "km": 0.9,
+      "elev": 795
+    },
+    {
+      "km": 1.2,
+      "elev": 809
+    },
+    {
+      "km": 1.5,
+      "elev": 759
+    },
+    {
+      "km": 1.8,
+      "elev": 740
+    },
+    {
+      "km": 2.1,
+      "elev": 738
+    },
+    {
+      "km": 2.4,
+      "elev": 748
+    },
+    {
+      "km": 2.7,
+      "elev": 799
+    },
+    {
+      "km": 2.8,
+      "elev": 813
+    },
+    {
+      "km": 3,
+      "elev": 804
+    },
+    {
+      "km": 3.3,
+      "elev": 766
+    },
+    {
+      "km": 3.6,
+      "elev": 711
+    },
+    {
+      "km": 3.9,
+      "elev": 647
+    },
+    {
+      "km": 4,
+      "elev": 642
+    }
+  ]
+}

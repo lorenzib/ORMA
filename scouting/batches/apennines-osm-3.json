@@ -1,0 +1,1143 @@
+[
+ {
+  "rel": 1538657,
+  "ref": "405",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Le Valcelle",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Chiesa di Sant'Antonio",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 7570
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 80,
+  "t2m": 4475,
+  "t3m": 0,
+  "lanePct": 7,
+  "mainm": 75,
+  "trackPct": 5,
+  "communes": [
+   "Piobbico"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.56,
+  "km1": 9.56,
+  "up": 558,
+  "up1": 558,
+  "timeMin": 250,
+  "emin": 320,
+  "emax": 743,
+  "e0": 332,
+  "e1": 332,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-le-valcelle-round-405",
+  "slug": "le-valcelle-round",
+  "area": "Le Valcelle (Piobbico)"
+ },
+ {
+  "rel": 1538728,
+  "ref": "225",
+  "osmName": null,
+  "from_": "Pieia",
+  "to": "Serravalle di Carda",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Serravalle di Carda",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Luca",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cascata della Cornacchia",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 940
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 57,
+  "t2m": 2275,
+  "t3m": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 40,
+  "communes": [
+   "Apecchio",
+   "Cagli"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.63,
+  "km1": 4.32,
+  "up": 335,
+  "up1": 139,
+  "timeMin": 183,
+  "emin": 666,
+  "emax": 807,
+  "e0": 725,
+  "e1": 666,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-serravalle-di-carda-chiesa-di-san-luca-225",
+  "slug": "chiesa-di-san-luca-from-serravalle-di-carda",
+  "area": "Serravalle di Carda – Chiesa di San Luca (Apecchio)"
+ },
+ {
+  "rel": 1538759,
+  "ref": "228",
+  "osmName": null,
+  "from_": "Col Lungo",
+  "to": "Prato del Conte",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Col Lungo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Prato del Conte",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 2250,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Apecchio"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.45,
+  "km1": 2.23,
+  "up": 330,
+  "up1": 197,
+  "timeMin": 139,
+  "emin": 1002,
+  "emax": 1138,
+  "e0": 1002,
+  "e1": 1063,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-col-lungo-prato-del-conte-228",
+  "slug": "prato-del-conte-from-col-lungo",
+  "area": "Col Lungo – Prato del Conte (Apecchio)"
+ },
+ {
+  "rel": 1539935,
+  "ref": "230",
+  "osmName": null,
+  "from_": "Le Porte (Rio Vitoschio)",
+  "to": "Colluccio",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rio Vitoschio",
+   "parking": true
+  },
+  "dest": {
+   "name": "Colluccio",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta del Pennato",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3300
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 87,
+  "t2m": 4475,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 8,
+  "communes": [
+   "Piobbico",
+   "Apecchio"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.52,
+  "km1": 5.26,
+  "up": 594,
+  "up1": 491,
+  "timeMin": 269,
+  "emin": 362,
+  "emax": 784,
+  "e0": 362,
+  "e1": 752,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rio-vitoschio-colluccio-230",
+  "slug": "colluccio-from-rio-vitoschio",
+  "area": "Rio Vitoschio – Colluccio (Piobbico)"
+ },
+ {
+  "rel": 2797097,
+  "ref": "333",
+  "osmName": null,
+  "from_": "Casa Nuova del Pianello",
+  "to": "Casa Crescentini",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pian del Monte",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casa Crescentini",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 31,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 63,
+  "communes": [
+   "Urbino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 7.74,
+  "km1": 3.87,
+  "up": 293,
+  "up1": 36,
+  "timeMin": 163,
+  "emin": 320,
+  "emax": 545,
+  "e0": 545,
+  "e1": 324,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-pian-del-monte-casa-crescentini-333",
+  "slug": "casa-crescentini-from-pian-del-monte",
+  "area": "Pian del Monte – Casa Crescentini (Urbino)"
+ },
+ {
+  "rel": 3225017,
+  "ref": "331",
+  "osmName": null,
+  "from_": "rudere Casa Crescentini",
+  "to": "Loc Casa Nuova Pianello",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Vitale",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casa Nuova Pianello",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Colla Romana",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3410
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 7,
+  "t2m": 1300,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 12,
+  "communes": [
+   "Urbino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.25,
+  "km1": 4.13,
+  "up": 291,
+  "up1": 204,
+  "timeMin": 170,
+  "emin": 498,
+  "emax": 630,
+  "e0": 515,
+  "e1": 630,
+  "n2k": null,
+  "pool": "catria",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-vitale-casa-nuova-pianello-331",
+  "slug": "san-vitale-casa-nuova-pianello",
+  "area": "San Vitale – Casa Nuova Pianello (Urbino)"
+ },
+ {
+  "rel": 3834419,
+  "ref": "341",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Fonte Picella",
+   "parking": false
+  },
+  "dest": {
+   "name": "San Lazzaro",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 1,
+  "t2m": 1300,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 51,
+  "communes": [
+   "Fossombrone"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.1,
+  "km1": 3.05,
+  "up": 491,
+  "up1": 0,
+  "timeMin": 203,
+  "emin": 138,
+  "emax": 637,
+  "e0": 637,
+  "e1": 138,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-fonte-picella-san-lazzaro-341",
+  "slug": "fonte-picella-san-lazzaro",
+  "area": "Fonte Picella – San Lazzaro (Fossombrone)"
+ },
+ {
+  "rel": 3837600,
+  "ref": "342",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cesana Bassa",
+   "parking": true
+  },
+  "dest": {
+   "name": "San Lazzaro",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Sorgente Acquasanta",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 1200,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 22,
+  "communes": [
+   "Fossombrone"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 14,
+  "km": 5.76,
+  "km1": 2.88,
+  "up": 415,
+  "up1": 0,
+  "timeMin": 176,
+  "emin": 138,
+  "emax": 553,
+  "e0": 553,
+  "e1": 138,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cesana-bassa-san-lazzaro-342",
+  "slug": "san-lazzaro-from-cesana-bassa",
+  "area": "Cesana Bassa – San Lazzaro (Fossombrone)"
+ },
+ {
+  "rel": 5423252,
+  "ref": "136B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Cai Fabriano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Piaggiasecca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo Porraia",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 87,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 96,
+  "communes": [
+   "Sassoferrato"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.5,
+  "km1": 2.75,
+  "up": 337,
+  "up1": 308,
+  "timeMin": 149,
+  "emin": 644,
+  "emax": 930,
+  "e0": 644,
+  "e1": 930,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-piaggiasecca-passo-porraia-136b",
+  "slug": "passo-porraia-from-piaggiasecca",
+  "area": "Piaggiasecca – Passo Porraia (Sassoferrato)"
+ },
+ {
+  "rel": 7411150,
+  "ref": "273",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Forchetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Serra Sant'Abbondio",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Monte Val Canale",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2350
+   },
+   {
+    "name": "Rifugio della Gingualdese",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 3410
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 38,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 27,
+  "communes": [
+   "Serra Sant'Abbondio"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 12.49,
+  "km1": 6.25,
+  "up": 624,
+  "up1": 177,
+  "timeMin": 293,
+  "emin": 499,
+  "emax": 941,
+  "e0": 777,
+  "e1": 499,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-forchetta-serra-sant-abbondio-273",
+  "slug": "serra-sant-abbondio-from-la-forchetta",
+  "area": "La Forchetta – Serra Sant'Abbondio (Serra Sant'Abbondio)"
+ },
+ {
+  "rel": 7411291,
+  "ref": "VP",
+  "osmName": "Via dei Pastori",
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cimate di Rave",
+   "parking": false
+  },
+  "dest": {
+   "name": "Serra Sant'Abbondio",
+   "kind": "place=village",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio della Gingualdese",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 2250
+   },
+   {
+    "name": "Monte Mura",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3540
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 51,
+  "t2m": 4200,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 25,
+  "communes": [
+   "Frontone",
+   "Serra Sant'Abbondio"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 11,
+  "km": 15.19,
+  "km1": 7.59,
+  "up": 660,
+  "up1": 186,
+  "timeMin": 333,
+  "emin": 522,
+  "emax": 882,
+  "e0": 810,
+  "e1": 522,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cimate-di-rave-serra-sant-abbondio-vp",
+  "slug": "serra-sant-abbondio-from-cimate-di-rave",
+  "area": "Cimate di Rave – Serra Sant'Abbondio (Frontone)"
+ },
+ {
+  "rel": 7413501,
+  "ref": "181B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Edicola dei Reduci",
+   "parking": true
+  },
+  "dest": {
+   "name": "Pian dell'Angelo",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 44,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 74,
+  "communes": [
+   "Sassoferrato"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.62,
+  "km1": 2.31,
+  "up": 176,
+  "up1": 163,
+  "timeMin": 97,
+  "emin": 460,
+  "emax": 610,
+  "e0": 462,
+  "e1": 610,
+  "n2k": null,
+  "pool": "catria",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-edicola-dei-reduci-pian-dell-angelo-181b",
+  "slug": "edicola-dei-reduci-pian-dell-angelo",
+  "area": "Edicola dei Reduci – Pian dell'Angelo (Sassoferrato)"
+ },
+ {
+  "rel": 7413505,
+  "ref": "182",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Edicola dei Reduci",
+   "parking": true
+  },
+  "dest": {
+   "name": "Poggio le Pratelle",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 80,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 79,
+  "communes": [
+   "Sassoferrato"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 5.03,
+  "km1": 2.52,
+  "up": 287,
+  "up1": 287,
+  "timeMin": 130,
+  "emin": 455,
+  "emax": 749,
+  "e0": 462,
+  "e1": 749,
+  "n2k": null,
+  "pool": "catria",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-edicola-dei-reduci-poggio-le-pratelle-182",
+  "slug": "edicola-dei-reduci-poggio-le-pratelle",
+  "area": "Edicola dei Reduci – Poggio le Pratelle (Sassoferrato)"
+ },
+ {
+  "rel": 7428738,
+  "ref": "257",
+  "osmName": "Monte Ingino",
+  "from_": "Intersezione percorso 251",
+  "to": "Intersezione percorso 251",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Prima Cappelluccia",
+   "parking": true
+  },
+  "dest": {
+   "name": "Sant'Ubaldo",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Terza Cappelluccia",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 740
+   },
+   {
+    "name": "Basilica di Sant'Ubaldo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1410
+   },
+   {
+    "name": "Rocca del Monte Ingino",
+    "it": null,
+    "kind": "historic=castle",
+    "at": 1750
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fonte di Sant'Ubaldo",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 45,
+  "communes": [
+   "Gubbio"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.02,
+  "km1": 3.01,
+  "up": 350,
+  "up1": 233,
+  "timeMin": 157,
+  "emin": 639,
+  "emax": 870,
+  "e0": 639,
+  "e1": 755,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-prima-cappelluccia-sant-ubaldo-257",
+  "slug": "sant-ubaldo-from-prima-cappelluccia",
+  "area": "Prima Cappelluccia – Sant'Ubaldo (Gubbio)"
+ },
+ {
+  "rel": 7462142,
+  "ref": "SI",
+  "osmName": null,
+  "from_": "Pianello",
+  "to": "Pieia",
+  "op": null,
+  "sc": "E",
+  "network": "nwn",
+  "loop": false,
+  "start": {
+   "name": "Pianello",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di San Luca",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Arco di Fondarca",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 4740
+   },
+   {
+    "name": "Fondarca",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 4740
+   },
+   {
+    "name": "Grotta delle Nottole",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 4790
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 60,
+  "t2m": 3550,
+  "t3m": 0,
+  "lanePct": 26,
+  "mainm": 0,
+  "trackPct": 7,
+  "communes": [
+   "Cagli"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 10.73,
+  "km1": 5.37,
+  "up": 721,
+  "up1": 488,
+  "timeMin": 311,
+  "emin": 413,
+  "emax": 770,
+  "e0": 415,
+  "e1": 666,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-pianello-chiesa-di-san-luca-si",
+  "slug": "chiesa-di-san-luca-from-pianello",
+  "area": "Pianello – Chiesa di San Luca (Cagli)"
+ },
+ {
+  "rel": 9396359,
+  "ref": "461",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Oratorio del Carmine",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valle di Cacciata",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 32,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 6,
+  "mainm": 0,
+  "trackPct": 73,
+  "communes": [
+   "Urbania"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 12.83,
+  "km1": 6.41,
+  "up": 522,
+  "up1": 502,
+  "timeMin": 276,
+  "emin": 267,
+  "emax": 757,
+  "e0": 277,
+  "e1": 757,
+  "n2k": null,
+  "pool": "catria",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-oratorio-del-carmine-valle-di-cacciata-461",
+  "slug": "valle-di-cacciata-from-oratorio-del-carmine",
+  "area": "Oratorio del Carmine – Valle di Cacciata (Urbania)"
+ },
+ {
+  "rel": 9406328,
+  "ref": "465",
+  "osmName": null,
+  "from_": "Urbania",
+  "to": "Monte del Picchio",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Oratorio del Carmine",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte del Picchio",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 19,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 40,
+  "mainm": 0,
+  "trackPct": 60,
+  "communes": [
+   "Urbania"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 10.62,
+  "km1": 5.31,
+  "up": 451,
+  "up1": 429,
+  "timeMin": 231,
+  "emin": 274,
+  "emax": 691,
+  "e0": 274,
+  "e1": 691,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-oratorio-del-carmine-monte-del-picchio-465",
+  "slug": "monte-del-picchio-from-oratorio-del-carmine",
+  "area": "Oratorio del Carmine – Monte del Picchio (Urbania)"
+ },
+ {
+  "rel": 13715477,
+  "ref": "113",
+  "osmName": null,
+  "from_": "Col Celone",
+  "to": "Candeleto",
+  "op": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Col Celone",
+   "parking": false
+  },
+  "dest": {
+   "name": "Candeleto",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 67,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Pietralunga"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.45,
+  "km1": 5.73,
+  "up": 535,
+  "up1": 278,
+  "timeMin": 257,
+  "emin": 411,
+  "emax": 693,
+  "e0": 633,
+  "e1": 656,
+  "n2k": null,
+  "pool": "catria",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-col-celone-candeleto-113",
+  "slug": "candeleto-from-col-celone",
+  "area": "Col Celone – Candeleto (Pietralunga)"
+ }
+]

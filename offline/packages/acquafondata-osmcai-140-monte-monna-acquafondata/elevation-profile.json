@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "acquafondata-osmcai-140-monte-monna-acquafondata",
+  "distanceKm": 6.4,
+  "ascentM": 368,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 936
+    },
+    {
+      "km": 0.5,
+      "elev": 946
+    },
+    {
+      "km": 1,
+      "elev": 956
+    },
+    {
+      "km": 1.5,
+      "elev": 978
+    },
+    {
+      "km": 2,
+      "elev": 1024
+    },
+    {
+      "km": 2.5,
+      "elev": 1141
+    },
+    {
+      "km": 2.9,
+      "elev": 1229
+    },
+    {
+      "km": 3.2,
+      "elev": 1304
+    },
+    {
+      "km": 3.4,
+      "elev": 1272
+    },
+    {
+      "km": 3.8,
+      "elev": 1170
+    },
+    {
+      "km": 4.3,
+      "elev": 1053
+    },
+    {
+      "km": 4.8,
+      "elev": 983
+    },
+    {
+      "km": 5.3,
+      "elev": 959
+    },
+    {
+      "km": 5.8,
+      "elev": 946
+    },
+    {
+      "km": 6.3,
+      "elev": 938
+    },
+    {
+      "km": 6.4,
+      "elev": 929
+    }
+  ]
+}

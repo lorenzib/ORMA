@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "acciano-osmcai-22-chiesa-di-sant-erasmo",
+  "distanceKm": 6.5,
+  "ascentM": 520,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 626
+    },
+    {
+      "km": 0.5,
+      "elev": 737
+    },
+    {
+      "km": 1,
+      "elev": 844
+    },
+    {
+      "km": 1.5,
+      "elev": 901
+    },
+    {
+      "km": 2,
+      "elev": 989
+    },
+    {
+      "km": 2.5,
+      "elev": 1083
+    },
+    {
+      "km": 3,
+      "elev": 1139
+    },
+    {
+      "km": 3.2,
+      "elev": 1153
+    },
+    {
+      "km": 3.4,
+      "elev": 1146
+    },
+    {
+      "km": 3.9,
+      "elev": 1097
+    },
+    {
+      "km": 4.4,
+      "elev": 997
+    },
+    {
+      "km": 4.9,
+      "elev": 917
+    },
+    {
+      "km": 5.3,
+      "elev": 851
+    },
+    {
+      "km": 5.8,
+      "elev": 761
+    },
+    {
+      "km": 6.3,
+      "elev": 652
+    },
+    {
+      "km": 6.5,
+      "elev": 626
+    }
+  ]
+}

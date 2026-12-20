@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-oratorio-del-carmine-valle-di-cacciata-461",
+  "distanceKm": 12.8,
+  "ascentM": 522,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 277
+    },
+    {
+      "km": 1,
+      "elev": 296
+    },
+    {
+      "km": 2,
+      "elev": 310
+    },
+    {
+      "km": 2.9,
+      "elev": 350
+    },
+    {
+      "km": 3.9,
+      "elev": 415
+    },
+    {
+      "km": 4.9,
+      "elev": 470
+    },
+    {
+      "km": 5.8,
+      "elev": 680
+    },
+    {
+      "km": 6.4,
+      "elev": 755
+    },
+    {
+      "km": 6.7,
+      "elev": 693
+    },
+    {
+      "km": 7.6,
+      "elev": 526
+    },
+    {
+      "km": 8.6,
+      "elev": 447
+    },
+    {
+      "km": 9.6,
+      "elev": 372
+    },
+    {
+      "km": 10.6,
+      "elev": 324
+    },
+    {
+      "km": 11.6,
+      "elev": 307
+    },
+    {
+      "km": 12.2,
+      "elev": 267
+    },
+    {
+      "km": 12.5,
+      "elev": 275
+    },
+    {
+      "km": 12.8,
+      "elev": 277
+    }
+  ]
+}
