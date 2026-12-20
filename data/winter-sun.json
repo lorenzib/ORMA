@@ -13891,6 +13891,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "provence-lac-du-trapan-bormes": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-lac-perrin-roquebrune-sur-argens": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -13943,6 +13948,11 @@
     },
     "provence-les-terriers-les-arcs": {
       "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-les-tournels-cuers": {
+      "hours": 7.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -14050,6 +14060,11 @@
       "hours": 8.1,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-notre-dame-de-constance-bormes": {
+      "hours": 8.5,
+      "noSunShare": 0,
+      "points": 17
     },
     "provence-ocres-des-blaces": {
       "hours": 7.5,
@@ -14216,6 +14231,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "provence-rouay-de-la-cabre-la-londe": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-saint-amas-viens": {
       "hours": 7.7,
       "noSunShare": 0,
@@ -14230,6 +14250,11 @@
       "hours": 7,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-sainte-christine-cuers": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 11
     },
     "provence-saut-du-moine-simiane-la-rotonde": {
       "hours": 7.2,
@@ -14278,6 +14303,11 @@
     },
     "provence-sentier-geologique-cabrieres-d-aigues": {
       "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-sentier-littoral-miramar-vieux-salins": {
+      "hours": 8.8,
       "noSunShare": 0,
       "points": 20
     },

@@ -38041,6 +38041,18 @@
         "highPoint": 307
       }
     },
+    "provence-lac-du-trapan-bormes": {
+      "highPoint": 137,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 137
+      }
+    },
     "provence-lac-perrin-roquebrune-sur-argens": {
       "highPoint": 12,
       "snow": {
@@ -38171,6 +38183,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 332
+      }
+    },
+    "provence-les-tournels-cuers": {
+      "highPoint": 426,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 426
       }
     },
     "provence-mairise-libre": {
@@ -38429,6 +38453,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 361
+      }
+    },
+    "provence-notre-dame-de-constance-bormes": {
+      "highPoint": 314,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 314
       }
     },
     "provence-ocres-des-blaces": {
@@ -38833,6 +38869,18 @@
         "highPoint": 563
       }
     },
+    "provence-rouay-de-la-cabre-la-londe": {
+      "highPoint": 239,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 239
+      }
+    },
     "provence-saint-amas-viens": {
       "highPoint": 688,
       "snow": {
@@ -38867,6 +38915,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 788
+      }
+    },
+    "provence-sainte-christine-cuers": {
+      "highPoint": 300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 300
       }
     },
     "provence-saut-du-moine-simiane-la-rotonde": {
@@ -38987,6 +39047,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 644
+      }
+    },
+    "provence-sentier-littoral-miramar-vieux-salins": {
+      "highPoint": 6,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 6
       }
     },
     "provence-sommet-des-monges-bayons": {

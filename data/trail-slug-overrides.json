@@ -17257,6 +17257,36 @@
       "name": "Forêt du Défens loop from La Lieutenante",
       "slug": "foret-du-defens-loop-from-la-lieutenante",
       "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
+    },
+    "provence-notre-dame-de-constance-bormes": {
+      "name": "Notre-Dame de Constance loop from Bormes-les-Mimosas village",
+      "slug": "notre-dame-de-constance-loop-from-bormes-les-mimosas-village",
+      "gloss": "a short loop from the Place Saint-François car park in Bormes-les-Mimosas up past the oratories to the chapel of Notre-Dame de Constance, with views over the bay of Bormes and the Îles d’Hyères"
+    },
+    "provence-lac-du-trapan-bormes": {
+      "name": "Lac du Trapan loop from the dam car park, Bormes-les-Mimosas",
+      "slug": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
+      "gloss": "a short loop from the Trapan dam car park near Bormes-les-Mimosas along the reservoir lined with mimosas and round the lake on waymarked route 8, with views of the sea"
+    },
+    "provence-rouay-de-la-cabre-la-londe": {
+      "name": "Rouay de la Cabre loop from the Vallon de Tamary, La Londe-les-Maures",
+      "slug": "rouay-de-la-cabre-loop-from-the-vallon-de-tamary-la-londe-les-maures",
+      "gloss": "a loop from the Vallon de Tamary on the Valcros road up the B98 fire track along a stream, by a steep stony path to the B51 near the Dolmen de Gaoutabry and back down the B104 La Valletane track round the Signal du Favanquet"
+    },
+    "provence-les-tournels-cuers": {
+      "name": "Les Tournels loop below the Barres de Cuers from Cuers cemetery",
+      "slug": "les-tournels-loop-below-the-barres-de-cuers-from-cuers-cemetery",
+      "gloss": "a loop from Cuers cemetery under the Aqueduc des Cinq-Ponts and up a zigzag track to the Pérussier crossing below the Barres de Cuers, then down the Vallon du Réal and back on the rural lanes"
+    },
+    "provence-sainte-christine-cuers": {
+      "name": "Sainte-Christine loop from the chapels car park, Cuers",
+      "slug": "sainte-christine-loop-from-the-chapels-car-park-cuers",
+      "gloss": "a short loop from the two Sainte-Christine chapels on the Cuers–Solliès-Pont boundary down through the garrigue to a shady woodland path and back up past an oratory"
+    },
+    "provence-sentier-littoral-miramar-vieux-salins": {
+      "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
+      "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
+      "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
     }
   }
 }

@@ -42826,6 +42826,21 @@
       }
     },
     {
+      "id": "provence-lac-du-trapan-bormes",
+      "approvedReviewId": "orma-route-map-provence-lac-du-trapan-bormes",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-lac-du-trapan-bormes-route-map.jpg",
+        "heroImage": "images/trails/provence-lac-du-trapan-bormes-route-map.jpg",
+        "imageAlt": "Route map of Lac du Trapan loop from the dam car park, Bormes-les-Mimosas: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-lac-perrin-roquebrune-sur-argens",
       "approvedReviewId": "orma-route-map-provence-lac-perrin-roquebrune-sur-argens",
       "approvedAt": "2026-12-16T23:00:00.000Z",
@@ -42983,6 +42998,21 @@
         "imageIcon": "images/trails/provence-les-terriers-les-arcs-route-map.jpg",
         "heroImage": "images/trails/provence-les-terriers-les-arcs-route-map.jpg",
         "imageAlt": "Route map of Les Terriers loop from the Tournavelle car park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-les-tournels-cuers",
+      "approvedReviewId": "orma-route-map-provence-les-tournels-cuers",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-les-tournels-cuers-route-map.jpg",
+        "heroImage": "images/trails/provence-les-tournels-cuers-route-map.jpg",
+        "imageAlt": "Route map of Les Tournels loop below the Barres de Cuers from Cuers cemetery: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -43298,6 +43328,21 @@
         "imageIcon": "images/trails/provence-notre-dame-de-consolation-jouques-route-map.jpg",
         "heroImage": "images/trails/provence-notre-dame-de-consolation-jouques-route-map.jpg",
         "imageAlt": "Route map of Notre-Dame-de-Consolation chapel and the Chemin des Bourgades from Jouques: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-notre-dame-de-constance-bormes",
+      "approvedReviewId": "orma-route-map-provence-notre-dame-de-constance-bormes",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-notre-dame-de-constance-bormes-route-map.jpg",
+        "heroImage": "images/trails/provence-notre-dame-de-constance-bormes-route-map.jpg",
+        "imageAlt": "Route map of Notre-Dame de Constance loop from Bormes-les-Mimosas village: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -43801,6 +43846,21 @@
       }
     },
     {
+      "id": "provence-rouay-de-la-cabre-la-londe",
+      "approvedReviewId": "orma-route-map-provence-rouay-de-la-cabre-la-londe",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-rouay-de-la-cabre-la-londe-route-map.jpg",
+        "heroImage": "images/trails/provence-rouay-de-la-cabre-la-londe-route-map.jpg",
+        "imageAlt": "Route map of Rouay de la Cabre loop from the Vallon de Tamary, La Londe-les-Maures: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-saint-amas-viens",
       "approvedReviewId": "orma-route-map-provence-saint-amas-viens",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -43838,6 +43898,21 @@
         "imageIcon": "images/trails/provence-saint-pierre-l-escale-route-map.jpg",
         "heroImage": "images/trails/provence-saint-pierre-l-escale-route-map.jpg",
         "imageAlt": "Route map of Saint-Pierre loop from L’Escale: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sainte-christine-cuers",
+      "approvedReviewId": "orma-route-map-provence-sainte-christine-cuers",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sainte-christine-cuers-route-map.jpg",
+        "heroImage": "images/trails/provence-sainte-christine-cuers-route-map.jpg",
+        "imageAlt": "Route map of Sainte-Christine loop from the chapels car park, Cuers: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -43988,6 +44063,21 @@
         "imageIcon": "images/trails/provence-sentier-geologique-cabrieres-d-aigues-route-map.jpg",
         "heroImage": "images/trails/provence-sentier-geologique-cabrieres-d-aigues-route-map.jpg",
         "imageAlt": "Route map of Sentier géologique loop from Cabrières-d’Aigues: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-sentier-littoral-miramar-vieux-salins",
+      "approvedReviewId": "orma-route-map-provence-sentier-littoral-miramar-vieux-salins",
+      "approvedAt": "2026-12-19T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sentier-littoral-miramar-vieux-salins-route-map.jpg",
+        "heroImage": "images/trails/provence-sentier-littoral-miramar-vieux-salins-route-map.jpg",
+        "imageAlt": "Route map of Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

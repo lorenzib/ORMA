@@ -28257,6 +28257,54 @@
       "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-notre-dame-de-constance-bormes": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-notre-dame-de-constance/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Randonnée – Notre-Dame de Constance",
+      "quote": "Départ : Parking de la Place Saint-François · Boucle · Distance : 3,9 km · Dénivelé : 205 m · Durée : 2 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-lac-du-trapan-bormes": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-autour-du-lac-du-trapan/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Randonnée – Autour du Lac du Trapan",
+      "quote": "Départ : Parking du barrage (au bord de la RN98) · Boucle · Distance : 5,9 km · Dénivelé : 190 m · Durée : 2 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-rouay-de-la-cabre-la-londe": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/le-rouay-de-la-cabre/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Le Rouay de la Cabre",
+      "quote": "Départ : Parking à l’entrée du Vallon de Tamary, route de Valcros · Boucle · Distance : 9,2 km · Dénivelé : 208 m · Durée : 3 h 15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-les-tournels-cuers": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/les-tournels/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Les Tournels",
+      "quote": "Départ : parking du cimetière de Cuers · Boucle · Distance : 10,1 km · Dénivelé : 279 m · Durée : 3 h 40",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-sainte-christine-cuers": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sainte-christine/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Sainte Christine",
+      "quote": "Départ : parking en contrebas des chapelles Sainte-Christine · Boucle · Distance : 2,5 km · Dénivelé : 120 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-sentier-littoral-miramar-vieux-salins": {
+      "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sentier-du-littoral-plage-miramar-les-salins-dhyeres/",
+      "publisher": "Méditerranée Porte des Maures tourist office",
+      "name": "Sentier du littoral : Plage Miramar / Les salins d’Hyères",
+      "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:00:00.000Z"
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T13:59:29.958Z",
+  "generatedAt": "2026-12-20T11:31:05.195Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -3338,8 +3338,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 209,
-      "trails": "data/regions/provence-trails.js?v=1c2ab73c78c5",
+      "trailCount": 215,
+      "trails": "data/regions/provence-trails.js?v=87e98a68d165",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -3549,7 +3549,13 @@
         "provence-cap-dramont-saint-raphael": "data/trail-details/provence-cap-dramont-saint-raphael.js?v=52bf2ec494f6",
         "provence-grand-defens-dramont-saint-raphael": "data/trail-details/provence-grand-defens-dramont-saint-raphael.js?v=dc3868261535",
         "provence-grand-tour-de-lours-saint-raphael": "data/trail-details/provence-grand-tour-de-lours-saint-raphael.js?v=695f344bc629",
-        "provence-mont-vinaigre-testanier-frejus": "data/trail-details/provence-mont-vinaigre-testanier-frejus.js?v=d18bb4b5860b"
+        "provence-mont-vinaigre-testanier-frejus": "data/trail-details/provence-mont-vinaigre-testanier-frejus.js?v=d18bb4b5860b",
+        "provence-notre-dame-de-constance-bormes": "data/trail-details/provence-notre-dame-de-constance-bormes.js?v=16d7e31432eb",
+        "provence-rouay-de-la-cabre-la-londe": "data/trail-details/provence-rouay-de-la-cabre-la-londe.js?v=f28ec9c4f036",
+        "provence-les-tournels-cuers": "data/trail-details/provence-les-tournels-cuers.js?v=0a8af2ea1671",
+        "provence-sentier-littoral-miramar-vieux-salins": "data/trail-details/provence-sentier-littoral-miramar-vieux-salins.js?v=05e23490e501",
+        "provence-lac-du-trapan-bormes": "data/trail-details/provence-lac-du-trapan-bormes.js?v=c5c23eb303fc",
+        "provence-sainte-christine-cuers": "data/trail-details/provence-sainte-christine-cuers.js?v=5bbb5fab9a50"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -7124,6 +7130,12 @@
     "provence-grand-defens-dramont-saint-raphael": "provence",
     "provence-grand-tour-de-lours-saint-raphael": "provence",
     "provence-mont-vinaigre-testanier-frejus": "provence",
+    "provence-notre-dame-de-constance-bormes": "provence",
+    "provence-rouay-de-la-cabre-la-londe": "provence",
+    "provence-les-tournels-cuers": "provence",
+    "provence-sentier-littoral-miramar-vieux-salins": "provence",
+    "provence-lac-du-trapan-bormes": "provence",
+    "provence-sainte-christine-cuers": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -10813,6 +10825,12 @@
     "provence-grand-defens-dramont-saint-raphael": "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael",
     "provence-grand-tour-de-lours-saint-raphael": "pic-de-lours-and-dent-de-lours-loop-from-le-trayas",
     "provence-mont-vinaigre-testanier-frejus": "mont-vinaigre-from-the-col-du-testanier",
+    "provence-notre-dame-de-constance-bormes": "notre-dame-de-constance-loop-from-bormes-les-mimosas-village",
+    "provence-rouay-de-la-cabre-la-londe": "rouay-de-la-cabre-loop-from-the-vallon-de-tamary-la-londe-les-maures",
+    "provence-les-tournels-cuers": "les-tournels-loop-below-the-barres-de-cuers-from-cuers-cemetery",
+    "provence-sentier-littoral-miramar-vieux-salins": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
+    "provence-lac-du-trapan-bormes": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
+    "provence-sainte-christine-cuers": "sainte-christine-loop-from-the-chapels-car-park-cuers",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -14371,6 +14389,12 @@
     "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael": "provence-grand-defens-dramont-saint-raphael",
     "pic-de-lours-and-dent-de-lours-loop-from-le-trayas": "provence-grand-tour-de-lours-saint-raphael",
     "mont-vinaigre-from-the-col-du-testanier": "provence-mont-vinaigre-testanier-frejus",
+    "notre-dame-de-constance-loop-from-bormes-les-mimosas-village": "provence-notre-dame-de-constance-bormes",
+    "rouay-de-la-cabre-loop-from-the-vallon-de-tamary-la-londe-les-maures": "provence-rouay-de-la-cabre-la-londe",
+    "les-tournels-loop-below-the-barres-de-cuers-from-cuers-cemetery": "provence-les-tournels-cuers",
+    "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures": "provence-sentier-littoral-miramar-vieux-salins",
+    "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas": "provence-lac-du-trapan-bormes",
+    "sainte-christine-loop-from-the-chapels-car-park-cuers": "provence-sainte-christine-cuers",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

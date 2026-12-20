@@ -1027,8 +1027,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3556 and 3554 with more walks in Provence & Côte d’Azur: the red
     // rocks of the Estérel above the sea, and the lakes and oak woods of
     // the Pays de Fayence.
-    expect(catalogue).toHaveLength(3556);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3554);
+    // Then 3562 and 3560 with more walks in Provence & Côte d’Azur: the
+    // fire tracks and chestnut woods of the Maures above the Hyères
+    // islands.
+    expect(catalogue).toHaveLength(3562);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3560);
   });
 
   test('requires the artwork the public trail page needs',()=>{

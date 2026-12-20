@@ -284638,6 +284638,399 @@
       ],
       startPoint: { lat: 43.497076, lng: 6.696091, label: "The Aire Guy Manganelli opposite the entrance to the Domaine de la Lieutenante (Puget-sur-Argens), the published start" },
       desc: "A loop from La Lieutenante near Puget-sur-Argens on forest tracks and narrow rocky paths through the forest of the Défens, with views over the Argens valley: 7.5 km, about 2 h 15 at walking pace on the Estérel Côte d’Azur trail course."
+    },
+    'provence-notre-dame-de-constance-bormes': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Randonnée – Notre-Dame de Constance”, drawn on 24 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX): a waymarked loop (“Boucle”, “BALISE”), the “circuit des Oratoires”, from the Place Saint-François car park in Bormes-les-Mimosas up to the chapel of Notre-Dame de Constance (324 m on the page) and back to the village. The page has no step list; the guidance is built from the places it names. The page gives 3.9 km, 205 m and 2 h; measured on the board’s GPX 3.91 km and 188 m, so the page’s figures are used. No colour grade; ORMA level from the ground: a short steady climb on country paths, which the page calls accessible to walkers of all ages. Commune: Bormes-les-Mimosas (Var), in the Port-Cros national park’s partner zone (no park rules). Roads, as the page gives them: none named; the start is a car park in the village, so expect a short bit of village street before the path; no D-road walked. The page warns the walk can be closed when fire risk is high on the Corniche des Maures. Dogs: the page has no dog sentence, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Place Saint-François – oratoires – Notre-Dame de Constance (Bormes-les-Mimosas)",
+      distance: 3.9,
+      elevation: 205,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop from the village up to the chapel of Notre-Dame de Constance and back down by another path, as the board publishes it (3.9 km, 205 m, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park on the Place Saint-François in the village of Bormes-les-Mimosas.",
+        "sequence": "From the car park, follow the waymarks of the circuit des Oratoires out of the village and up the hillside, past the wayside oratories, to the chapel of Notre-Dame de Constance at 324 m, an old place of pilgrimage. Stop at the viewpoint by the chapel for the bay of Bormes, the Îles d’Hyères and the Maures. Carry on along the waymarked loop, which comes back down the other side of the hill with views over the village roofs, to the Place Saint-François.",
+        "switches": "Waymarked circuit des Oratoires out of the village; up past the oratories to Notre-Dame de Constance (324 m); viewpoint over the bay and the islands; down the other side of the loop to the Place Saint-François.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Randonnée – Notre-Dame de Constance (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-notre-dame-de-constance/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the chapel of Notre-Dame de Constance above Bormes-les-Mimosas with the bay and the Îles d’Hyères behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.9 km from The Place Saint-François car park (Bormes-les-Mimosas), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 24 OSM ways along the published line, 3.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Place Saint-François car park, follow the waymarked circuit des Oratoires up past the oratories to the chapel of Notre-Dame de Constance, then down the other side of the loop back to the village, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.9 km loop, 205 m of climb, 2 h, between 123 m and 313 m on the GPX (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). Measured on the board’s GPX: 3.91 km and 188 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Randonnée – Notre-Dame de Constance” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Randonnée – Notre-Dame de Constance» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (24 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The walk starts and ends in the village of Bormes-les-Mimosas: keep your dog close in the streets near the car park","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Country paths up a wooded hillside",
+      shadeDescription: "The page gives no detail on shade; the views over the bay suggest open stretches near the chapel.",
+      terrainDescription: "A short climb on country paths above the old village of Bormes-les-Mimosas, through lush Mediterranean vegetation and past the oratories, to the chapel of Notre-Dame de Constance. From the top the view runs over the bay of Bormes, the Îles d’Hyères and the Maures hills.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A short climb that suits most dogs; keep your dog close in the village streets at the start and the end.",
+      tips: "Park free on the Place Saint-François in Bormes-les-Mimosas: 3.9 km, 205 m of climb, 2 h as the tourist office lists. Good all year; in summer go early, and check the fire-risk map first.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Randonnée – Notre-Dame de Constance", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-notre-dame-de-constance/" },
+        { label: "Méditerranée Porte des Maures: Randonnée – Notre-Dame de Constance", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-notre-dame-de-constance/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.151899, lng: 6.343094, label: "The Place Saint-François car park (Bormes-les-Mimosas), the published start" },
+      desc: "A short loop from the village of Bormes-les-Mimosas up past the oratories to the chapel of Notre-Dame de Constance, with views over the bay and the Îles d’Hyères: 3.9 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-lac-du-trapan-bormes': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Randonnée – Autour du Lac du Trapan”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX): a waymarked loop (“Boucle”, “BALISE”, waymarking no. 8) round the Lac du Trapan, a reservoir above Bormes-les-Mimosas, from the dam car park beside the RN98, starting along the dam road by the lake. The page gives only the first step and the waymark number; the guidance follows the lake round on route 8 as the GPX draws it. The page gives 5.9 km, 190 m and 2 h; measured on the board’s GPX 5.8 km and 121 m (climbs on this coast read low on the DEM), so the page’s figures are used. No colour grade; ORMA level from the ground: an easy lakeside walk with short climbs. Commune: Bormes-les-Mimosas (Var), in the Port-Cros national park’s partner zone (no park rules). Roads, as the page gives them: the car park is beside the RN98 (not walked); the walk starts on the “route du barrage” along the lake, whose surface the page does not give; the rest is waymarked path. High point 136 m on the GPX, with sea views: a small hill walk round a reservoir, not farmland. The page warns the walk can be closed when fire risk is high on the Corniche des Maures. Dogs: the page has no dog sentence, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Barrage du Trapan – Lac du Trapan (Bormes-les-Mimosas)",
+      distance: 5.9,
+      elevation: 190,
+      hours: '2',
+      routeShape: 'loop',
+      routeShapeNote: "A loop round the Lac du Trapan from the dam, as the board publishes it (5.9 km, 190 m, 2 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park of the Trapan dam, beside the RN98 west of Bormes-les-Mimosas.",
+        "sequence": "From the car park, take the dam road that runs along the reservoir, lined with mimosas. Follow the waymarks of route 8 round the Lac du Trapan, on the slopes above the water, with views over the lake and out to the Mediterranean. Stay on route 8 all the way round the lake and back to the dam and the car park.",
+        "switches": "Dam road along the reservoir under the mimosas; waymarked route 8 round the lake, with sea views; back to the dam and the car park.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Randonnée – Autour du Lac du Trapan (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-autour-du-lac-du-trapan/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Lac du Trapan with mimosas in flower along the dam road and the sea beyond): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The Trapan dam car park beside the RN98 (Bormes-les-Mimosas), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 17 OSM ways along the published line, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Trapan dam car park, walk along the dam road by the reservoir, then follow waymarked route 8 round the lake and back to the dam, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 5.9 km loop, 190 m of climb, 2 h, between 37 m and 136 m on the GPX (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). Measured on the board’s GPX: 5.8 km and 121 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Randonnée – Autour du Lac du Trapan” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Randonnée – Autour du Lac du Trapan» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The car park is beside the busy RN98: keep your dog on a short lead getting in and out of the car","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Dam road, then waymarked paths round the lake",
+      shadeDescription: "The page gives no detail on shade; the mimosas line the dam road, the slopes round the lake are more open.",
+      terrainDescription: "A small reservoir in the hills above Bormes-les-Mimosas, with mimosas along the dam road that flower in late winter. The waymarked path goes round the lake on its slopes, with views over the water and out to the Mediterranean.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy lakeside loop; keep your dog on a short lead at the car park by the RN98.",
+      tips: "Park at the Trapan dam beside the RN98: 5.9 km, 190 m of climb, 2 h as the tourist office lists. Best in late winter when the mimosas flower; in summer go early.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Randonnée – Autour du Lac du Trapan", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-autour-du-lac-du-trapan/" },
+        { label: "Méditerranée Porte des Maures: Randonnée – Autour du Lac du Trapan", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/randonnee-autour-du-lac-du-trapan/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":0.78,"note":"the short there-and-back down to the shore of the Lac du Trapan"}],
+      startPoint: { lat: 43.1496, lng: 6.293845, label: "The Trapan dam car park beside the RN98 (Bormes-les-Mimosas), the published start" },
+      desc: "A short loop round the Lac du Trapan above Bormes-les-Mimosas, along the dam road lined with mimosas and on waymarked route 8, with views of the sea: 5.9 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-rouay-de-la-cabre-la-londe': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Le Rouay de la Cabre”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX): a waymarked walking and mountain-bike loop (“Boucle”, “BALISE”) from the car park at the entrance of the Vallon de Tamary on the Valcros road, through a gate onto the B98 DFCI track along the stream past the Tamary wine estate (cattle grid, bridge), past the red-and-white fire barrier, up a wider track past water tank LMS11, then a steep stony path to an open junction with the B51 Notre-Dame-des-Maures track and water tank LMS12, sharp left down the steep B104 La Valletane track round the Signal du Favanquet, past a pond and water tank LMS03 and down to the Valcros road and the car park, past a wood planted by La Londe schoolchildren in 1986. The page gives 9.2 km, 208 m and 3 h 15 on foot; measured on the board’s GPX 9.22 km and 209 m, so the page’s figures are used. No colour grade; ORMA level from the ground: a moderate walk on earth tracks with one steep stony climb (“La pente est raide”) and a steep track down. Commune: La Londe-les-Maures (Var), in the Port-Cros national park’s partner zone (no park rules). Roads, as the page gives them: the car park is on the Valcros road and the last track comes down to it; the rest is DFCI tracks and a path; no D-road walked. The page mentions the short side path to the Dolmen de Gaoutabry at the B51 junction as an optional visit; it is not part of the built line. The page’s “troupeaux” are the flocks that once used the valley (“troupeaux disparus”), so no patou line. Shared with mountain bikes. Dogs: the page has no dog sentence, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vallon de Tamary – piste B98 – piste B51 – piste B104 La Valletane – Signal du Favanquet (La Londe-les-Maures)",
+      distance: 9.2,
+      elevation: 208,
+      hours: '3.25',
+      routeShape: 'loop',
+      routeShapeNote: "A loop up the Tamary valley on the B98 and back down the B104 La Valletane track round the Signal du Favanquet, as the board publishes it (9.2 km, 208 m, 3 h 15).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the entrance of the Vallon de Tamary, on the road to Valcros north of La Londe-les-Maures.",
+        "sequence": "From the car park, go through the gate and follow the B98 track, leaving the B104 on your left (it is the way back). Walk along the stream, on your right by the Tamary wine estate, over a cattle grid, then cross a bridge with the stream now on your left, to a junction. Opposite stand a building and a “Tamary B98” sign. Ignore the track on the right and follow the track slightly left past the red-and-white barrier, which must be up: if it is down, the massif is closed, so turn back. Carry on until you cross the stream again and start climbing on a wider track. In a sharp left bend, note water tank LMS11 on the right. At the next right bend, 40 m on, leave the wide track and take the stony path straight ahead. At the first crossing, ignore the side path and keep climbing straight on, steeply, to a junction at the top among tree heather, cistus, rosemary and asphodels. On the open area, turn left onto the B51 Notre-Dame-des-Maures track; on your right are the “Dolmen de Gaoutabry” sign and water tank LMS12. Leave the B51 going on ahead and turn sharp left onto the steep B104 La Valletane track. It skirts the rocky top of the Signal du Favanquet on its left. At the next junction, ignore the track on the right, pass a pond on your right and go straight on. Near water tank LMS03 on your left, take the track on the left down towards the Valcros road and the car park, past a wood planted by La Londe schoolchildren in 1986.",
+        "switches": "Through the gate onto the B98, leaving the B104 on the left; along the stream past Tamary, over the cattle grid and the bridge; slightly left past the red-and-white barrier (turn back if it is down); across the stream and up the wider track past tank LMS11; at the next right bend, straight on up the steep stony path; straight on at the first crossing to the top; left on the B51 by tank LMS12; sharp left on the steep B104 La Valletane round the Signal du Favanquet; straight on past a pond; left at tank LMS03 down to the Valcros road and the car park.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Le Rouay de la Cabre (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/le-rouay-de-la-cabre/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the B104 La Valletane track in the maquis below the rocks of the Signal du Favanquet, with the sea at sunset): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.2 km from The car park at the entrance of the Vallon de Tamary on the Valcros road (La Londe-les-Maures), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 7 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Vallon de Tamary car park, follow the B98 track up the stream past the Tamary estate, then the steep stony path up to the B51 by tank LMS12, and down the B104 La Valletane track back to the start, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9.2 km loop, 208 m of climb, 3 h 15 on foot, between 41 m and 239 m on the GPX (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). Measured on the board’s GPX: 9.22 km and 209 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Le Rouay de la Cabre” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Le Rouay de la Cabre» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go; if the red-and-white barrier on the B98 is down, the massif is closed: turn back","The climb from the wide track to the B51 is a steep stony path, and the B104 starts with a steep descent: let your dog take them slowly","Near the Tamary estate the track crosses a cattle grid: carry your dog or guide it across so its paws do not slip between the bars","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Earth fire tracks and a steep stony path",
+      shadeDescription: "The page gives no detail on shade; the valley track follows a stream, the tracks higher up cross open maquis.",
+      terrainDescription: "The Rouay de la Cabre, the “valley of the goat”, was once a way for goats and sheep; vineyards and olive trees have taken the place of the flocks. Fire tracks follow the Tamary stream, then a stony path climbs through tree heather, cistus, rosemary and asphodels to the ridge, where the La Valletane track circles below the rocks of the Signal du Favanquet with views towards the sea.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A varied loop on fire tracks; watch for bikes on the descents and help your dog over the cattle grid near Tamary.",
+      tips: "Park at the entrance of the Vallon de Tamary on the road to Valcros: 9.2 km, 208 m of climb, 3 h 15 as the tourist office lists. Good from autumn to spring; bring sun cream and water, as the page says.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Le Rouay de la Cabre", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/le-rouay-de-la-cabre/" },
+        { label: "Méditerranée Porte des Maures: Le Rouay de la Cabre", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/le-rouay-de-la-cabre/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.158884, lng: 6.256099, label: "The car park at the entrance of the Vallon de Tamary on the Valcros road (La Londe-les-Maures), the published start" },
+      desc: "A loop from the Vallon de Tamary near La Londe-les-Maures up fire tracks along a stream, by a steep stony path to the ridge near the Dolmen de Gaoutabry and back round the Signal du Favanquet: 9.2 km, 3 h 15 as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-les-tournels-cuers': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Les Tournels”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX), walking and mountain-bike loop: from the free car park at Cuers cemetery along the route de Valcros under the Aqueduc des Cinq-Ponts, right on the chemin de Saint-Eutrope and right again on the chemin Les Regagnades, then up the zigzags of the “grand chemin” to the Pérussier crossing (view of the Barres de Cuers), on to the water-tank crossroads, down the Vallon du Réal and back by the CR de Belgentier and the CR des Veys. The page gives 10.1 km, 279 m and 3 h 40 on foot (1 h 30 by bike); measured on the board’s GPX 10.06 km and 274 m, so the page’s figures are used. No colour grade; ORMA level from the ground: moderate, one steady climb on a wide track. Commune: Cuers (Var). Roads, as the page gives them: the route de Valcros at the start, the chemin de Saint-Eutrope and chemin Les Regagnades before the climb, and at the end the CR de Belgentier and “la route CR des Veys” back to the start; no D-road is named and the page lists the surface as “Terre” only. On the GPX the straight stretches near Cuers (about the first 1.5 km and the last 2.5–3 km) look like lanes: under half the walk, but not checked against road data. Hill walk on the slopes below the Barres de Cuers with views over the plain and the Maures; high point 426 m. Dogs: the page has no dog sentence, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cimetière de Cuers – Aqueduc des Cinq-Ponts – croisement du Pérussier – carrefour de la citerne – Vallon du Réal (Cuers)",
+      distance: 10.1,
+      elevation: 279,
+      hours: '3.67',
+      routeShape: 'loop',
+      routeShapeNote: "A loop up the slopes below the Barres de Cuers and back down the Vallon du Réal, as the board publishes it (10.1 km, 279 m, 3 h 40).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park at the cemetery of Cuers.",
+        "sequence": "From the car park, turn left onto the route de Valcros and walk under the arches of the Aqueduc des Cinq-Ponts. Then turn right onto the chemin de Saint-Eutrope, and right again onto the chemin Les Regagnades. Keep climbing on the wide track as it zigzags up the hillside. At the Pérussier crossing, turn right: from here you look across to the cliffs of the Barres de Cuers. Carry on to the crossroads with the water tank. In front of the tank, take the small path on the right and go down into the Vallon du Réal. At the fork, take the left-hand way, the CR de Belgentier, and carry on along the CR des Veys back to the cemetery car park.",
+        "switches": "Left on the route de Valcros under the aqueduct; right on the chemin de Saint-Eutrope; right on the chemin Les Regagnades; up the zigzag track; right at the Pérussier crossing; on to the water-tank crossroads; right on the small path down the Vallon du Réal; left at the fork on the CR de Belgentier; along the CR des Veys back to the car park.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Les Tournels (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/les-tournels/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the wide track above Cuers at the Pérussier crossing, with the limestone cliffs of the Barres de Cuers behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.1 km from The free car park at Cuers cemetery (Cuers), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 13 OSM ways along the published line, 10.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the cemetery car park in Cuers, go along the route de Valcros under the aqueduct, then up the chemin Les Regagnades and the zigzag track to the Pérussier crossing, on to the water tank, down the Vallon du Réal and back by the CR de Belgentier and CR des Veys, following the waymarks as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10.1 km loop, 279 m of climb, 3 h 40 on foot, between 152 m and 426 m (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). Measured on the board’s GPX: 10.06 km and 274 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Les Tournels” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Les Tournels» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The first and last stretches near Cuers are on the route de Valcros and rural lanes: keep your dog on a short lead and on the edge where cars pass","The loop is also a mountain-bike route: keep your dog close on the descents, where bikes come down fast","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Rural lanes, then a wide track and paths",
+      shadeDescription: "The page asks walkers to bring sun cream and water; expect little shade on the climb.",
+      terrainDescription: "From the edge of Cuers the walk passes under the old Aqueduc des Cinq-Ponts and climbs on a wide track in zigzags up the hills below the Barres de Cuers, a line of limestone cliffs, with views over the plain and the Maures hills. A small path then drops into the Vallon du Réal and rural lanes lead back to the town.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A steady climb on a wide track with long views; near Cuers at the start and end keep your dog on a lead on the lanes.",
+      tips: "Park free at Cuers cemetery: 10.1 km, 279 m of climb, 3 h 40 as the tourist office lists. Best from autumn to spring; in summer go early and check the fire map.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Les Tournels", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/les-tournels/" },
+        { label: "Méditerranée Porte des Maures: Les Tournels", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/les-tournels/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.240781, lng: 6.066768, label: "The free car park at Cuers cemetery (Cuers), the published start" },
+      desc: "A loop from Cuers cemetery under the Aqueduc des Cinq-Ponts and up a zigzag track to views of the Barres de Cuers, back down the Vallon du Réal: 10.1 km, 3 h 40 as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-sainte-christine-cuers': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Sainte Christine”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX): a family loop in the Espace naturel sensible de Sainte-Christine, from the car park below the two chapels that mark the boundary between Cuers and Solliès-Pont, west on a winding garrigue path towards “Le Verger”, right along a shady woodland path past a small ruin with picnic tables, across an area of rock slabs and on towards the oratory, along a track for a short way and back to the chapels by a path round the oratory. The page gives 2.5 km and 120 m up (101 m down) and no time; measured on the board’s GPX 2.49 km and 72 m (climbs on this coast read low), so the page’s km and climb are used with the measured time 0:45. The page offers two short cuts back to the car park along the way; they are only part of the loop, not a variant, and the full loop by the oratory is built. Yellow waymarks. No colour grade; ORMA level from the ground: easy, with a short descent the page calls steep in places. Communes: Cuers and Solliès-Pont (Var). Roads, as the page gives them: access by road from Solliès-Pont; the walk itself is on paths, with a short stretch of track before the oratory; no road walked. The page says flocks graze here and protection dogs may be present (patou line). Dogs: the page’s pastoral advice says “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où leur présence est autorisée)”, so a lead line is given; no other dog rule found for the Espace naturel sensible. High point 299 m, garrigue and woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chapelles Sainte-Christine – Le Verger – oratoire (Cuers, Solliès-Pont)",
+      distance: 2.5,
+      elevation: 120,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop down through the garrigue and back past the oratory, as the board publishes it (2.5 km, 120 m); the page gives no time, so the measured 0:45 is used.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park just below the two Sainte-Christine chapels. From Solliès-Pont, head towards Solliès-Toucas, turn right at the roundabout just after the bakery and follow the signs to Sainte-Christine as far as the natural area.",
+        "sequence": "From the car park, go through the wooden barrier and take the path slightly to the left, heading west. A signpost marks the start: follow the direction “Le Verger”, 1,050 m away, on yellow waymarks. The path winds down through the garrigue; some parts of the descent are steep, so take care. At the bottom of the descent, turn right onto a cool, shady path through the woods. After 500 m you pass a small ruin with a few picnic tables. Carry on 100 m, past a path on the right that is a short cut back to the car park, and keep straight on for 300 m. In an area of rock slabs, take the path on your right; 20 m further, leave a second short cut on the right and keep straight on towards the oratory. At the end of this path you meet a track: turn left along it for 20 m, leave the path on the right and carry on along the track towards the oratory. 20 m before the barrier on the track, take the path on the right that goes round the oratory, where a signpost points back to the chapels. This path brings you back to the start.",
+        "switches": "Through the wooden barrier, path slightly left heading west; signpost “Le Verger”, yellow waymarks; down through the garrigue (steep in places); right at the bottom on the woodland path; past the ruin with picnic tables; straight on past the first short cut; right at the rock slabs, then straight on towards the oratory; left on the track for 20 m, then straight on along it; right 20 m before the barrier round the oratory; signpost back to the chapels.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Sainte Christine (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sainte-christine/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the two Sainte-Christine chapels on their hilltop with the path into the garrigue below, or the view over Solliès-Toucas): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 2.5 km from The car park below the Sainte-Christine chapels (Cuers / Solliès-Pont), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 11 OSM ways along the published line, 2.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park below the Sainte-Christine chapels, go west on the yellow-waymarked path towards “Le Verger”, down through the garrigue, then right along the woodland path, on to the oratory and back to the chapels, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 2.5 km loop, 120 m of climb (101 m of descent), no time given, between 220 m and 299 m (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). Measured on the board’s GPX: 2.49 km, 72 m, 0:45. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Sainte Christine” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Sainte Christine» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "Méditerranée Porte des Maures tourist office, walk page «Sainte Christine», advice on flocks and protection dogs: “Tenez votre chien en laisse (si vous vous trouvez dans un endroit où leur présence est autorisée)”",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","Parts of the descent through the garrigue are steep, as the page warns: wear good shoes and keep your dog close","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Garrigue paths and a short stretch of track",
+      shadeDescription: "Open garrigue at the start; the page calls the woodland path at the bottom cool and shady.",
+      terrainDescription: "A family walk in the Sainte-Christine natural area, around the hill of the two chapels that mark the boundary between Cuers and Solliès-Pont. A winding path drops through the garrigue to a shady woodland path, past a small ruin with picnic tables and an area of rock slabs, then climbs back past an oratory, with a view over Solliès-Toucas and the hills around.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead: the tourist office page asks walkers to keep their dog on a lead (“Tenez votre chien en laisse”) on these paths, where flocks graze. The picnic tables by the small ruin are a good place for a rest.",
+      tips: "Park below the Sainte-Christine chapels, reached from Solliès-Pont: 2.5 km, 120 m of climb as the tourist office lists, about 45 minutes. Good all year; in summer go early.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Sainte Christine", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sainte-christine/" },
+        { label: "Méditerranée Porte des Maures: Sainte Christine", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sainte-christine/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.42,"note":"the short there-and-back to the oratory"}],
+      startPoint: { lat: 43.217541, lng: 6.042586, label: "The car park below the Sainte-Christine chapels (Cuers / Solliès-Pont), the published start" },
+      desc: "A short loop from the Sainte-Christine chapels through the garrigue and a shady wood, past a small ruin and back by an oratory: 2.5 km, 120 m of climb as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-sentier-littoral-miramar-vieux-salins': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 15, Massif des Maures, Provence & Côte d’Azur).
+      // Méditerranée Porte des Maures tourist office, itinéraires et circuits: “Sentier du littoral : Plage Miramar / Les salins d’Hyères”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // Méditerranée Porte des Maures tourist office walk page on ot-lelavandou.fr (Apidae GPX, a Cirkwi circuit): an easy coast path from the west end of Plage Miramar, on yellow waymarks, along the edge of the protected Espace naturel des Vieux Salins d’Hyères, a refuge for water birds, with views of Porquerolles and Port-Cros; back the same way. The page gives 7.0 km and 2 h for the “Aller retour” and no climb, so its km is the round trip. The board’s GPX draws the way out only (3.50 km); the walk is built as a there-and-back on the same path, measured 6.99 km and flat, within the tolerances, so the page’s km and time are used. No colour grade; ORMA level from the ground: easy and flat. Commune: La Londe-les-Maures (Var). Roads, as the page gives them: none; the surface is listed as earth and sand (“Terre, Sable”, fit for all-terrain buggies) and the path is closed to bikes; a natural seaside path, not a promenade or street. Parking: parking Baie des Isles. Port-Cros national park partner zone (aire d’adhésion): no park rules. Dogs: the page has no dog sentence, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Plage Miramar – Espace naturel des Vieux Salins d’Hyères (La Londe-les-Maures)",
+      distance: 7,
+      elevation: 0,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A flat there-and-back on the same coast path along the Vieux Salins d’Hyères, as the board publishes it (7.0 km, 2 h); the board’s GPX draws the way out only.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Park at the Baie des Isles car park and walk to the west end of Plage Miramar, where the path starts.",
+        "sequence": "From the west end of Plage Miramar, follow the yellow waymarks along the coast path. It runs on earth and sand along the edge of the protected Vieux Salins d’Hyères, where you may see flamingos, stilts, terns and other migrating birds among the samphire, with Porquerolles and Port-Cros offshore. Walk as far as the drawn line goes, about 3.5 km, then come back to Plage Miramar the same way.",
+        "switches": "West end of Plage Miramar; yellow waymarks along the coast; along the edge of the Vieux Salins for about 3.5 km; back the same way.",
+        "sources": [
+          {
+            "label": "Méditerranée Porte des Maures tourist office, Sentier du littoral : Plage Miramar / Les salins d’Hyères (GPX from the walk page)",
+            "url": "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sentier-du-littoral-plage-miramar-les-salins-dhyeres/",
+            "authority": "Méditerranée Porte des Maures tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the coast path beside the Vieux Salins d’Hyères, with the salt ponds or flamingos on one side and Porquerolles across the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), as Méditerranée Porte des Maures tourist office, itinéraires et circuits publishes it; the stored line is drawn on 13 OSM ways along the published line, 7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the west end of Plage Miramar, follow the yellow waymarks west along the coast path beside the Vieux Salins d’Hyères for about 3.5 km and then back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7.0 km there and back, 2 h, no climb given, at sea level (Méditerranée Porte des Maures tourist office, walk page on ot-lelavandou.fr). The board’s GPX draws the way out only (3.50 km); measured as a there-and-back on the same path: 6.99 km, flat. The stored line follows the board’s own GPX out and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Méditerranée Porte des Maures tourist office, “Sentier du littoral : Plage Miramar / Les salins d’Hyères” (walk page on ot-lelavandou.fr)",
+          "Méditerranée Porte des Maures tourist office, walk page «Sentier du littoral : Plage Miramar / Les salins d’Hyères» on ot-lelavandou.fr: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The path skirts a protected refuge for water birds: keep your dog on a lead and out of the salt ponds and the reed beds","There is no shade on this seaside path: in summer walk early in the morning, carry plenty of water for your dog and keep it off hot sand"],
+      terrainType: "Flat earth and sand coast path",
+      shadeDescription: "No shade: an open seaside path.",
+      terrainDescription: "A flat path of earth and sand runs along the coast beside the Vieux Salins d’Hyères, old salt pans that are now a protected natural area where flamingos, stilts, terns and other migrating birds stop among the samphire. Out to sea you look across to the islands of Porquerolles and Port-Cros.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy, flat walk by the sea; keep your dog close beside the salt pans, where water birds feed and nest.",
+      tips: "Park at the Baie des Isles car park and start at the west end of Plage Miramar: 7.0 km there and back, 2 h as the tourist office lists. Best from autumn to spring, when the beach is quiet and the birds are many; bikes are not allowed on the path.",
+      sourceLinks: [
+        { label: "Méditerranée Porte des Maures: Sentier du littoral : Plage Miramar / Les salins d’Hyères", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sentier-du-littoral-plage-miramar-les-salins-dhyeres/" },
+        { label: "Méditerranée Porte des Maures: Sentier du littoral : Plage Miramar / Les salins d’Hyères", url: "https://www.ot-lelavandou.fr/itineraires-circuits-lelavandou/sentier-du-littoral-plage-miramar-les-salins-dhyeres/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.115793, lng: 6.244894, label: "The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), the published start" },
+      desc: "A flat there-and-back on the coast path from Plage Miramar along the Vieux Salins d’Hyères, with flamingos in the salt pans and views of Porquerolles: 7.0 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
     }
   };
 
