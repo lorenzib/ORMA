@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sondalo-bonasc",
+  "distanceKm": 10.1,
+  "ascentM": 805,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 878
+    },
+    {
+      "km": 0.8,
+      "elev": 945
+    },
+    {
+      "km": 1.5,
+      "elev": 1013
+    },
+    {
+      "km": 2.3,
+      "elev": 1117
+    },
+    {
+      "km": 3.1,
+      "elev": 1201
+    },
+    {
+      "km": 3.8,
+      "elev": 1260
+    },
+    {
+      "km": 4.6,
+      "elev": 1491
+    },
+    {
+      "km": 5.1,
+      "elev": 1619
+    },
+    {
+      "km": 5.3,
+      "elev": 1568
+    },
+    {
+      "km": 6.1,
+      "elev": 1342
+    },
+    {
+      "km": 6.8,
+      "elev": 1219
+    },
+    {
+      "km": 7.6,
+      "elev": 1163
+    },
+    {
+      "km": 8.4,
+      "elev": 1050
+    },
+    {
+      "km": 9.2,
+      "elev": 965
+    },
+    {
+      "km": 9.9,
+      "elev": 884
+    },
+    {
+      "km": 10.1,
+      "elev": 878
+    }
+  ]
+}

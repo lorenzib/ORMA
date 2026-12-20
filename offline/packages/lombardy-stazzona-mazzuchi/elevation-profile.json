@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-stazzona-mazzuchi",
+  "distanceKm": 7.7,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 481
+    },
+    {
+      "km": 0.6,
+      "elev": 574
+    },
+    {
+      "km": 1.2,
+      "elev": 699
+    },
+    {
+      "km": 1.8,
+      "elev": 760
+    },
+    {
+      "km": 2.3,
+      "elev": 879
+    },
+    {
+      "km": 2.9,
+      "elev": 1000
+    },
+    {
+      "km": 3.5,
+      "elev": 1141
+    },
+    {
+      "km": 3.8,
+      "elev": 1188
+    },
+    {
+      "km": 4,
+      "elev": 1170
+    },
+    {
+      "km": 4.6,
+      "elev": 1045
+    },
+    {
+      "km": 5.2,
+      "elev": 913
+    },
+    {
+      "km": 5.7,
+      "elev": 797
+    },
+    {
+      "km": 6.3,
+      "elev": 724
+    },
+    {
+      "km": 6.9,
+      "elev": 600
+    },
+    {
+      "km": 7.5,
+      "elev": 501
+    },
+    {
+      "km": 7.7,
+      "elev": 481
+    }
+  ]
+}

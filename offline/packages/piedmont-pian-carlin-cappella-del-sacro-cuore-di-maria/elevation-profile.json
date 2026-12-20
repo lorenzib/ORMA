@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pian-carlin-cappella-del-sacro-cuore-di-maria",
+  "distanceKm": 9.8,
+  "ascentM": 709,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 383
+    },
+    {
+      "km": 0.8,
+      "elev": 464
+    },
+    {
+      "km": 1.5,
+      "elev": 605
+    },
+    {
+      "km": 2.2,
+      "elev": 819
+    },
+    {
+      "km": 3,
+      "elev": 926
+    },
+    {
+      "km": 3.7,
+      "elev": 977
+    },
+    {
+      "km": 4.5,
+      "elev": 998
+    },
+    {
+      "km": 4.9,
+      "elev": 1069
+    },
+    {
+      "km": 5.1,
+      "elev": 1045
+    },
+    {
+      "km": 5.8,
+      "elev": 968
+    },
+    {
+      "km": 6.6,
+      "elev": 935
+    },
+    {
+      "km": 7.3,
+      "elev": 849
+    },
+    {
+      "km": 8,
+      "elev": 678
+    },
+    {
+      "km": 8.8,
+      "elev": 499
+    },
+    {
+      "km": 9.5,
+      "elev": 401
+    },
+    {
+      "km": 9.6,
+      "elev": 381
+    },
+    {
+      "km": 9.8,
+      "elev": 383
+    }
+  ]
+}
