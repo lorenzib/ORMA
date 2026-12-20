@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-grand-moulin-poutaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 226,
+    "highestPointM": 1159,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 45.805212,
+    "lng": 7.587688,
+    "label": "Grand Moulin, Antey-Saint-André, where waymarked path 7 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.803991,
+      "lng": 7.5883363,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8040041,
+      "lng": 7.5883856,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8111009,
+      "lng": 7.5880555,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Poutaz from Grand Moulin": "Da Grand Moulin a Poutaz",
+    "Grand Moulin, Antey-Saint-André, where waymarked path 7 starts": "Grand Moulin, Antey-Saint-André, dove parte il sentiero 7",
+    "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

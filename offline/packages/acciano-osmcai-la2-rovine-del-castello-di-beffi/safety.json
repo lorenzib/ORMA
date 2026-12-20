@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "acciano-osmcai-la2-rovine-del-castello-di-beffi",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 145,
+    "highestPointM": 616,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 42.176849,
+    "lng": 13.711316,
+    "label": "Stazione di Acciano, where CAI path LA2 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rovine del Castello di Beffi from Stazione di Acciano": "Rovine del Castello di Beffi da Stazione di Acciano",
+    "Stazione di Acciano, where CAI path LA2 begins": "La Stazione di Acciano, dove inizia il sentiero CAI LA2",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 190 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 190 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

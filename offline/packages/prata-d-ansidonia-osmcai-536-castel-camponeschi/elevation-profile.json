@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "prata-d-ansidonia-osmcai-536-castel-camponeschi",
+  "distanceKm": 10.2,
+  "ascentM": 122,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 849
+    },
+    {
+      "km": 0.8,
+      "elev": 858
+    },
+    {
+      "km": 1.6,
+      "elev": 877
+    },
+    {
+      "km": 2.4,
+      "elev": 900
+    },
+    {
+      "km": 3.1,
+      "elev": 887
+    },
+    {
+      "km": 3.7,
+      "elev": 898
+    },
+    {
+      "km": 4.5,
+      "elev": 858
+    },
+    {
+      "km": 5.3,
+      "elev": 862
+    },
+    {
+      "km": 6.1,
+      "elev": 882
+    },
+    {
+      "km": 6.8,
+      "elev": 891
+    },
+    {
+      "km": 7.6,
+      "elev": 885
+    },
+    {
+      "km": 7.9,
+      "elev": 903
+    },
+    {
+      "km": 8.4,
+      "elev": 884
+    },
+    {
+      "km": 8.9,
+      "elev": 844
+    },
+    {
+      "km": 9.2,
+      "elev": 860
+    },
+    {
+      "km": 10,
+      "elev": 851
+    },
+    {
+      "km": 10.2,
+      "elev": 849
+    }
+  ]
+}

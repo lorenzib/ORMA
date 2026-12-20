@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sabbia-alpe-corti",
+  "distanceKm": 7.6,
+  "ascentM": 629,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 763
+    },
+    {
+      "km": 0.6,
+      "elev": 833
+    },
+    {
+      "km": 1.2,
+      "elev": 842
+    },
+    {
+      "km": 1.7,
+      "elev": 837
+    },
+    {
+      "km": 2.3,
+      "elev": 828
+    },
+    {
+      "km": 2.9,
+      "elev": 837
+    },
+    {
+      "km": 3.4,
+      "elev": 978
+    },
+    {
+      "km": 3.8,
+      "elev": 1100
+    },
+    {
+      "km": 3.9,
+      "elev": 1045
+    },
+    {
+      "km": 4.5,
+      "elev": 880
+    },
+    {
+      "km": 5.1,
+      "elev": 805
+    },
+    {
+      "km": 5.7,
+      "elev": 819
+    },
+    {
+      "km": 6.2,
+      "elev": 841
+    },
+    {
+      "km": 6.8,
+      "elev": 804
+    },
+    {
+      "km": 7.4,
+      "elev": 791
+    },
+    {
+      "km": 7.6,
+      "elev": 763
+    }
+  ]
+}

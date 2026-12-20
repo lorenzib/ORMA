@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-574a-camporotondo",
+  "distanceKm": 2,
+  "ascentM": 45,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1427
+    },
+    {
+      "km": 0.1,
+      "elev": 1423
+    },
+    {
+      "km": 0.2,
+      "elev": 1426
+    },
+    {
+      "km": 0.3,
+      "elev": 1434
+    },
+    {
+      "km": 0.5,
+      "elev": 1452
+    },
+    {
+      "km": 0.6,
+      "elev": 1465
+    },
+    {
+      "km": 0.7,
+      "elev": 1469
+    },
+    {
+      "km": 1,
+      "elev": 1478
+    },
+    {
+      "km": 1.3,
+      "elev": 1469
+    },
+    {
+      "km": 1.5,
+      "elev": 1465
+    },
+    {
+      "km": 1.7,
+      "elev": 1434
+    },
+    {
+      "km": 1.9,
+      "elev": 1426
+    },
+    {
+      "km": 2,
+      "elev": 1427
+    }
+  ]
+}

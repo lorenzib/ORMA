@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli",
+  "distanceKm": 6,
+  "ascentM": 587,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 91
+    },
+    {
+      "km": 0.5,
+      "elev": 137
+    },
+    {
+      "km": 0.9,
+      "elev": 255
+    },
+    {
+      "km": 1.4,
+      "elev": 413
+    },
+    {
+      "km": 1.8,
+      "elev": 519
+    },
+    {
+      "km": 2.3,
+      "elev": 452
+    },
+    {
+      "km": 2.7,
+      "elev": 385
+    },
+    {
+      "km": 3.1,
+      "elev": 382
+    },
+    {
+      "km": 3.6,
+      "elev": 437
+    },
+    {
+      "km": 4,
+      "elev": 512
+    },
+    {
+      "km": 4.1,
+      "elev": 520
+    },
+    {
+      "km": 4.5,
+      "elev": 454
+    },
+    {
+      "km": 4.9,
+      "elev": 289
+    },
+    {
+      "km": 5.4,
+      "elev": 191
+    },
+    {
+      "km": 5.8,
+      "elev": 109
+    },
+    {
+      "km": 6,
+      "elev": 91
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-579-monte-camiciola",
+  "distanceKm": 6.9,
+  "ascentM": 540,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1407
+    },
+    {
+      "km": 0.5,
+      "elev": 1527
+    },
+    {
+      "km": 1.1,
+      "elev": 1580
+    },
+    {
+      "km": 1.6,
+      "elev": 1687
+    },
+    {
+      "km": 2.1,
+      "elev": 1643
+    },
+    {
+      "km": 2.6,
+      "elev": 1608
+    },
+    {
+      "km": 3.1,
+      "elev": 1482
+    },
+    {
+      "km": 3.6,
+      "elev": 1455
+    },
+    {
+      "km": 4.1,
+      "elev": 1577
+    },
+    {
+      "km": 4.6,
+      "elev": 1651
+    },
+    {
+      "km": 5.1,
+      "elev": 1680
+    },
+    {
+      "km": 5.4,
+      "elev": 1691
+    },
+    {
+      "km": 5.7,
+      "elev": 1638
+    },
+    {
+      "km": 6.2,
+      "elev": 1538
+    },
+    {
+      "km": 6.7,
+      "elev": 1439
+    },
+    {
+      "km": 6.9,
+      "elev": 1407
+    }
+  ]
+}

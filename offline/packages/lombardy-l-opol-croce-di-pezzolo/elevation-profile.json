@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-l-opol-croce-di-pezzolo",
+  "distanceKm": 6.7,
+  "ascentM": 507,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1103
+    },
+    {
+      "km": 0.5,
+      "elev": 956
+    },
+    {
+      "km": 1,
+      "elev": 851
+    },
+    {
+      "km": 1.6,
+      "elev": 756
+    },
+    {
+      "km": 2.1,
+      "elev": 773
+    },
+    {
+      "km": 2.6,
+      "elev": 808
+    },
+    {
+      "km": 3.1,
+      "elev": 878
+    },
+    {
+      "km": 3.6,
+      "elev": 896
+    },
+    {
+      "km": 4.1,
+      "elev": 802
+    },
+    {
+      "km": 4.6,
+      "elev": 790
+    },
+    {
+      "km": 5.2,
+      "elev": 755
+    },
+    {
+      "km": 5.6,
+      "elev": 840
+    },
+    {
+      "km": 6.1,
+      "elev": 937
+    },
+    {
+      "km": 6.7,
+      "elev": 1094
+    }
+  ]
+}

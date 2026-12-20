@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sessere-monte-guglielmo",
+  "distanceKm": 8.2,
+  "ascentM": 765,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1167
+    },
+    {
+      "km": 0.6,
+      "elev": 1305
+    },
+    {
+      "km": 1.3,
+      "elev": 1397
+    },
+    {
+      "km": 1.9,
+      "elev": 1571
+    },
+    {
+      "km": 2.5,
+      "elev": 1683
+    },
+    {
+      "km": 3.2,
+      "elev": 1774
+    },
+    {
+      "km": 3.8,
+      "elev": 1883
+    },
+    {
+      "km": 4.1,
+      "elev": 1903
+    },
+    {
+      "km": 4.4,
+      "elev": 1887
+    },
+    {
+      "km": 5,
+      "elev": 1789
+    },
+    {
+      "km": 5.6,
+      "elev": 1705
+    },
+    {
+      "km": 6.3,
+      "elev": 1577
+    },
+    {
+      "km": 6.9,
+      "elev": 1414
+    },
+    {
+      "km": 7.5,
+      "elev": 1316
+    },
+    {
+      "km": 8.1,
+      "elev": 1188
+    },
+    {
+      "km": 8.2,
+      "elev": 1167
+    }
+  ]
+}

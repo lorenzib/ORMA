@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-wuerfelehuette-virgen",
+  "distanceKm": 4.1,
+  "ascentM": 285,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1091
+    },
+    {
+      "km": 0.3,
+      "elev": 1134
+    },
+    {
+      "km": 0.6,
+      "elev": 1163
+    },
+    {
+      "km": 0.9,
+      "elev": 1226
+    },
+    {
+      "km": 1.2,
+      "elev": 1226
+    },
+    {
+      "km": 1.6,
+      "elev": 1253
+    },
+    {
+      "km": 1.9,
+      "elev": 1327
+    },
+    {
+      "km": 2,
+      "elev": 1368
+    },
+    {
+      "km": 2.1,
+      "elev": 1368
+    },
+    {
+      "km": 2.4,
+      "elev": 1305
+    },
+    {
+      "km": 2.8,
+      "elev": 1274
+    },
+    {
+      "km": 3.1,
+      "elev": 1221
+    },
+    {
+      "km": 3.4,
+      "elev": 1157
+    },
+    {
+      "km": 3.7,
+      "elev": 1105
+    },
+    {
+      "km": 4,
+      "elev": 1091
+    },
+    {
+      "km": 4.1,
+      "elev": 1091
+    }
+  ]
+}

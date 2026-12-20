@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kreuth-koenigsalm",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 439,
+    "highestPointM": 1145,
+    "expectedDuration": "3 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 47.62298,
+    "lng": 11.734772,
+    "label": "Siebenhütten/Gernberg car park, Kreuth (bus stop Gernberg bridge)"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Paths 615 and 615a are mountain paths (T2 on OSM) for much of the way, narrow and rooty in places, and it crosses the stream in the Klammgraben: keep your dog close, and take care when it is wet.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away. The Duchess Helene in Bayern’s horses also graze round the Königsalm.",
+    "The forest road down from the Königsalm is the alm’s access road: the odd vehicle may come by.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "From Siebenhütten to the Geißalm and the Königsalm": "Da Siebenhütten alla Geißalm e alla Königsalm",
+    "Siebenhütten/Gernberg car park, Kreuth (bus stop Gernberg bridge)": "Parcheggio Siebenhütten/Gernberg, Kreuth (fermata ponte di Gernberg)",
+    "Paths 615 and 615a are mountain paths (T2 on OSM) for much of the way, narrow and rooty in places, and it crosses the stream in the Klammgraben: keep your dog close, and take care when it is wet.": "I sentieri 615 e 615a sono per buona parte sentieri di montagna (T2 su OSM), stretti e con radici in alcuni punti, e attraversano il torrente nel Klammgraben: tieni il cane vicino e fai attenzione col bagnato.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away. The Duchess Helene in Bayern’s horses also graze round the Königsalm.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati. Intorno alla Königsalm pascolano anche i cavalli della duchessa Helene in Baviera.",
+    "The forest road down from the Königsalm is the alm’s access road: the odd vehicle may come by.": "La strada forestale che scende dalla Königsalm è l’accesso alla malga: può passare qualche veicolo."
+  }
+}

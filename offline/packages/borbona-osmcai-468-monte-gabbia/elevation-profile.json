@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borbona-osmcai-468-monte-gabbia",
+  "distanceKm": 8.4,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1002
+    },
+    {
+      "km": 0.2,
+      "elev": 996
+    },
+    {
+      "km": 0.7,
+      "elev": 1066
+    },
+    {
+      "km": 1.3,
+      "elev": 1131
+    },
+    {
+      "km": 1.9,
+      "elev": 1201
+    },
+    {
+      "km": 2.6,
+      "elev": 1327
+    },
+    {
+      "km": 3.3,
+      "elev": 1438
+    },
+    {
+      "km": 3.8,
+      "elev": 1475
+    },
+    {
+      "km": 4.4,
+      "elev": 1470
+    },
+    {
+      "km": 4.8,
+      "elev": 1486
+    },
+    {
+      "km": 5.1,
+      "elev": 1444
+    },
+    {
+      "km": 5.7,
+      "elev": 1352
+    },
+    {
+      "km": 6.3,
+      "elev": 1248
+    },
+    {
+      "km": 6.9,
+      "elev": 1165
+    },
+    {
+      "km": 7.6,
+      "elev": 1091
+    },
+    {
+      "km": 8.2,
+      "elev": 998
+    },
+    {
+      "km": 8.4,
+      "elev": 1002
+    }
+  ]
+}
