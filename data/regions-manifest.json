@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:24:42.989Z",
+  "generatedAt": "2026-12-20T20:32:38.732Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -2771,8 +2771,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 200,
-      "trails": "data/regions/liguria-trails.js?v=a42ed1607815",
+      "trailCount": 201,
+      "trails": "data/regions/liguria-trails.js?v=3c680fae7d7d",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -2973,7 +2973,8 @@
         "liguria-cinque-terre-termine-cigoletta": "data/trail-details/liguria-cinque-terre-termine-cigoletta.js?v=6642e20cc00f",
         "liguria-san-romolo-monte-bignone": "data/trail-details/liguria-san-romolo-monte-bignone.js?v=883c01516b39",
         "apennines-levaglie-tarsogno-localita-la-breva-853a": "data/trail-details/apennines-levaglie-tarsogno-localita-la-breva-853a.js?v=df39663dbdfd",
-        "apennines-casone-vaserdi-albareto-846": "data/trail-details/apennines-casone-vaserdi-albareto-846.js?v=f2f16a751aa7"
+        "apennines-casone-vaserdi-albareto-846": "data/trail-details/apennines-casone-vaserdi-albareto-846.js?v=f2f16a751aa7",
+        "apuane-osm-piagna-loop": "data/trail-details/apuane-osm-piagna-loop.js?v=f28a2abfe897"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -3131,8 +3132,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 475,
-      "trails": "data/regions/apennines-trails.js?v=9a8f91556bd1",
+      "trailCount": 484,
+      "trails": "data/regions/apennines-trails.js?v=4db6d5b8a54c",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3608,7 +3609,16 @@
         "apennines-poggio-san-vicino-vigne-178b": "data/trail-details/apennines-poggio-san-vicino-vigne-178b.js?v=72c3f0a37c4b",
         "apennines-varano-round-svc": "data/trail-details/apennines-varano-round-svc.js?v=c2d9622b83fa",
         "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": "data/trail-details/apennines-chiesa-madonna-del-monte-madonna-della-neve-206a.js?v=4da00202f4cb",
-        "apennines-san-pacifico-buca-del-terremoto-206": "data/trail-details/apennines-san-pacifico-buca-del-terremoto-206.js?v=f191fc04b294"
+        "apennines-san-pacifico-buca-del-terremoto-206": "data/trail-details/apennines-san-pacifico-buca-del-terremoto-206.js?v=f191fc04b294",
+        "apuane-osm-azzano-cava-delle-cervaiole": "data/trail-details/apuane-osm-azzano-cava-delle-cervaiole.js?v=9e6ee2896d1d",
+        "apuane-osm-capriglia-sant-anna-di-stazzema": "data/trail-details/apuane-osm-capriglia-sant-anna-di-stazzema.js?v=09aac69a39e2",
+        "apuane-osm-fivizzano-chiesina-tergagliana": "data/trail-details/apuane-osm-fivizzano-chiesina-tergagliana.js?v=d48c3598811e",
+        "apuane-osm-giucano-localita-la-vagina": "data/trail-details/apuane-osm-giucano-localita-la-vagina.js?v=ef7ba432358e",
+        "apuane-osm-gragnola-equi-terme": "data/trail-details/apuane-osm-gragnola-equi-terme.js?v=bdc7c2f34a85",
+        "apuane-osm-san-terenzo-cecina": "data/trail-details/apuane-osm-san-terenzo-cecina.js?v=ea61961ee440",
+        "apuane-osm-san-terenzo-loop": "data/trail-details/apuane-osm-san-terenzo-loop.js?v=23c200334c2a",
+        "apuane-osm-treschietto-monte-lavacchio": "data/trail-details/apuane-osm-treschietto-monte-lavacchio.js?v=83ca5a94926a",
+        "apuane-osm-capoli-cortia": "data/trail-details/apuane-osm-capoli-cortia.js?v=d771385a2ebf"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -6882,6 +6892,7 @@
     "liguria-san-romolo-monte-bignone": "liguria",
     "apennines-levaglie-tarsogno-localita-la-breva-853a": "liguria",
     "apennines-casone-vaserdi-albareto-846": "liguria",
+    "apuane-osm-piagna-loop": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -7487,6 +7498,15 @@
     "apennines-varano-round-svc": "apennines",
     "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": "apennines",
     "apennines-san-pacifico-buca-del-terremoto-206": "apennines",
+    "apuane-osm-azzano-cava-delle-cervaiole": "apennines",
+    "apuane-osm-capriglia-sant-anna-di-stazzema": "apennines",
+    "apuane-osm-fivizzano-chiesina-tergagliana": "apennines",
+    "apuane-osm-giucano-localita-la-vagina": "apennines",
+    "apuane-osm-gragnola-equi-terme": "apennines",
+    "apuane-osm-san-terenzo-cecina": "apennines",
+    "apuane-osm-san-terenzo-loop": "apennines",
+    "apuane-osm-treschietto-monte-lavacchio": "apennines",
+    "apuane-osm-capoli-cortia": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -11695,6 +11715,16 @@
     "provence-sentier-littoral-miramar-vieux-salins": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
     "provence-lac-du-trapan-bormes": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
     "provence-sainte-christine-cuers": "sainte-christine-loop-from-the-chapels-car-park-cuers",
+    "apuane-osm-azzano-cava-delle-cervaiole": "azzano-loop",
+    "apuane-osm-capriglia-sant-anna-di-stazzema": "capriglia-to-sant-anna-di-stazzema",
+    "apuane-osm-fivizzano-chiesina-tergagliana": "fivizzano-loop",
+    "apuane-osm-giucano-localita-la-vagina": "giucano-loop",
+    "apuane-osm-gragnola-equi-terme": "gragnola-to-equi-terme",
+    "apuane-osm-san-terenzo-cecina": "san-terenzo-to-cecina",
+    "apuane-osm-san-terenzo-loop": "san-terenzo-loop",
+    "apuane-osm-piagna-loop": "piagna-loop",
+    "apuane-osm-treschietto-monte-lavacchio": "treschietto-to-monte-lavacchio",
+    "apuane-osm-capoli-cortia": "capoli-to-cortia",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -15547,6 +15577,16 @@
     "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures": "provence-sentier-littoral-miramar-vieux-salins",
     "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas": "provence-lac-du-trapan-bormes",
     "sainte-christine-loop-from-the-chapels-car-park-cuers": "provence-sainte-christine-cuers",
+    "azzano-loop": "apuane-osm-azzano-cava-delle-cervaiole",
+    "capriglia-to-sant-anna-di-stazzema": "apuane-osm-capriglia-sant-anna-di-stazzema",
+    "fivizzano-loop": "apuane-osm-fivizzano-chiesina-tergagliana",
+    "giucano-loop": "apuane-osm-giucano-localita-la-vagina",
+    "gragnola-to-equi-terme": "apuane-osm-gragnola-equi-terme",
+    "san-terenzo-to-cecina": "apuane-osm-san-terenzo-cecina",
+    "san-terenzo-loop": "apuane-osm-san-terenzo-loop",
+    "piagna-loop": "apuane-osm-piagna-loop",
+    "treschietto-to-monte-lavacchio": "apuane-osm-treschietto-monte-lavacchio",
+    "capoli-to-cortia": "apuane-osm-capoli-cortia",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

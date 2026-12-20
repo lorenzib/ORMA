@@ -30609,6 +30609,86 @@
       "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "url": "https://www.openstreetmap.org/relation/6642130",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "142: Azzano – Cava delle Cervaiole",
+      "quote": "142 · Azzano – Cava delle Cervaiole · difficoltà E · codice LLUA1420",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "url": "https://www.openstreetmap.org/relation/6451380",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "SAV T11: Capriglia – Sant’Anna di Stazzema",
+      "quote": "SAV T11 · Capriglia – Sant’Anna di Stazzema · difficoltà E · salita 120 m · tempo 2:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "url": "https://www.openstreetmap.org/relation/13434396",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "184: Fivizzano – Chiesina Tergagliana",
+      "quote": "184 · Fivizzano – Chiesina Tergagliana · difficoltà E · codice LMSN1840",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "url": "https://www.openstreetmap.org/relation/11188593",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "283: Giucano – Località La Vagina",
+      "quote": "283 · Giucano – Località La Vagina · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "url": "https://www.openstreetmap.org/relation/13432596",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "Gragnola – Equi Terme",
+      "quote": "Gragnola – Equi Terme · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-san-terenzo-cecina": {
+      "url": "https://www.openstreetmap.org/relation/13442684",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "Cecina – San Terenzo",
+      "quote": "Cecina – San Terenzo · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "url": "https://www.openstreetmap.org/relation/13442685",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "San Terenzo – San Terenzo",
+      "quote": "San Terenzo – San Terenzo · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-piagna-loop": {
+      "url": "https://www.openstreetmap.org/relation/11687548",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "Piagna – Piagna",
+      "quote": "Piagna – Piagna · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "url": "https://www.openstreetmap.org/relation/21000890",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "118A: Treschietto – Percorso 118",
+      "quote": "118A · Treschietto – Percorso 118 · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "apuane-osm-capoli-cortia": {
+      "url": "https://www.openstreetmap.org/relation/19628397",
+      "publisher": "CAI waymarked paths of the Apuan Alps (Rete Escursionistica Toscana), kept by the CAI sections of Massa, Carrara, Lucca, Pietrasanta and Castelnuovo di Garfagnana, as mapped on OpenStreetMap",
+      "name": "VP: Capoli – Cortia",
+      "quote": "VP · Capoli – Cortia · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
     }
   }
 }

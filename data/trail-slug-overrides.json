@@ -18727,6 +18727,56 @@
       "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
+    },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "name": "Azzano loop",
+      "slug": "azzano-loop",
+      "gloss": "a loop on path 142 from Azzano, through the woods and open slopes of the Alta Versilia"
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "name": "Capriglia to Sant’Anna di Stazzema",
+      "slug": "capriglia-to-sant-anna-di-stazzema",
+      "gloss": "path SAV T11 from Capriglia up through the woods and open slopes of the Alta Versilia to Sant’Anna di Stazzema, and back the same way"
+    },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "name": "Fivizzano loop",
+      "slug": "fivizzano-loop",
+      "gloss": "a loop on path 184 from Fivizzano, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "name": "Giucano loop",
+      "slug": "giucano-loop",
+      "gloss": "a loop on path 283 from Giucano, through the woods and open slopes of the Lunigiana hills above the Magra"
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "name": "Gragnola to Equi Terme",
+      "slug": "gragnola-to-equi-terme",
+      "gloss": "the waymarked path from Gragnola up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Equi Terme, and back the same way"
+    },
+    "apuane-osm-san-terenzo-cecina": {
+      "name": "San Terenzo to Cecina",
+      "slug": "san-terenzo-to-cecina",
+      "gloss": "the waymarked path from San Terenzo up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Cecina, and back the same way"
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "name": "San Terenzo loop",
+      "slug": "san-terenzo-loop",
+      "gloss": "a loop on the waymarked path from San Terenzo, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-piagna-loop": {
+      "name": "Piagna loop",
+      "slug": "piagna-loop",
+      "gloss": "a loop on the waymarked path from Piagna, through the woods and open slopes of the Lunigiana"
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "name": "Treschietto to Monte Lavacchio",
+      "slug": "treschietto-to-monte-lavacchio",
+      "gloss": "path 118A from Treschietto up through the woods and open slopes of the Lunigiana to Monte Lavacchio, and back the same way"
+    },
+    "apuane-osm-capoli-cortia": {
+      "name": "Capoli to Cortia",
+      "slug": "capoli-to-cortia",
+      "gloss": "path VP from Capoli down through the woods and open slopes of the upper Garfagnana to Cortia, and back the same way"
     }
   }
 }

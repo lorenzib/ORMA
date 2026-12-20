@@ -4833,6 +4833,18 @@
         "highPoint": 865
       }
     },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "highPoint": 1114,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1114
+      }
+    },
     "apuane-osm-basati-minazzana": {
       "highPoint": 564,
       "snow": {
@@ -4855,6 +4867,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 534
+      }
+    },
+    "apuane-osm-capoli-cortia": {
+      "highPoint": 782,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 782
+      }
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "highPoint": 761,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 761
       }
     },
     "apuane-osm-colle-della-tecchia-passo-della-greppia": {
@@ -4905,6 +4941,18 @@
         "highPoint": 866
       }
     },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "highPoint": 598,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 598
+      }
+    },
     "apuane-osm-fornovolasco-foce-di-valli": {
       "highPoint": 1246,
       "snow": {
@@ -4939,6 +4987,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1145
+      }
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "highPoint": 546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 546
+      }
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "highPoint": 459,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 459
       }
     },
     "apuane-osm-gramolazzo-poggio-baldozzana": {
@@ -5025,6 +5097,18 @@
         "highPoint": 957
       }
     },
+    "apuane-osm-piagna-loop": {
+      "highPoint": 950,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 950
+      }
+    },
     "apuane-osm-pizzorno-piglionico": {
       "highPoint": 1097,
       "snow": {
@@ -5073,6 +5157,30 @@
         "highPoint": 767
       }
     },
+    "apuane-osm-san-terenzo-cecina": {
+      "highPoint": 436,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 436
+      }
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "highPoint": 289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 289
+      }
+    },
     "apuane-osm-stazzema-alpe-della-grotta": {
       "highPoint": 925,
       "snow": {
@@ -5107,6 +5215,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 584
+      }
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
       }
     },
     "apuane-osm-turlago-fivizzano": {
