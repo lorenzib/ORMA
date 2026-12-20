@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-579-monte-camiciola",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 540,
+    "highestPointM": 1691,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 41.982133,
+    "lng": 13.276614,
+    "label": "Croce Trinità, where CAI path 579 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 374 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Camiciola from Croce Trinità": "Monte Camiciola da Croce Trinità",
+    "Croce Trinità, where CAI path 579 begins": "La Croce Trinità, dove inizia il sentiero CAI 579",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 374 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 374 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

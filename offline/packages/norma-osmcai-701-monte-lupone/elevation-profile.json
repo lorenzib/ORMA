@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "norma-osmcai-701-monte-lupone",
+  "distanceKm": 10.4,
+  "ascentM": 767,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 632
+    },
+    {
+      "km": 0.8,
+      "elev": 754
+    },
+    {
+      "km": 1.6,
+      "elev": 864
+    },
+    {
+      "km": 2.4,
+      "elev": 892
+    },
+    {
+      "km": 3.2,
+      "elev": 1181
+    },
+    {
+      "km": 4,
+      "elev": 1228
+    },
+    {
+      "km": 4.8,
+      "elev": 1315
+    },
+    {
+      "km": 5.2,
+      "elev": 1366
+    },
+    {
+      "km": 5.4,
+      "elev": 1332
+    },
+    {
+      "km": 6.2,
+      "elev": 1239
+    },
+    {
+      "km": 7,
+      "elev": 1171
+    },
+    {
+      "km": 7.8,
+      "elev": 962
+    },
+    {
+      "km": 8.6,
+      "elev": 871
+    },
+    {
+      "km": 9.4,
+      "elev": 791
+    },
+    {
+      "km": 10.2,
+      "elev": 702
+    },
+    {
+      "km": 10.4,
+      "elev": 632
+    }
+  ]
+}

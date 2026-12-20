@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-577a-rifugio-pratalata",
+  "distanceKm": 4.9,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1427
+    },
+    {
+      "km": 0.4,
+      "elev": 1455
+    },
+    {
+      "km": 0.7,
+      "elev": 1463
+    },
+    {
+      "km": 1.1,
+      "elev": 1482
+    },
+    {
+      "km": 1.5,
+      "elev": 1474
+    },
+    {
+      "km": 1.9,
+      "elev": 1491
+    },
+    {
+      "km": 2.2,
+      "elev": 1417
+    },
+    {
+      "km": 2.4,
+      "elev": 1350
+    },
+    {
+      "km": 2.5,
+      "elev": 1379
+    },
+    {
+      "km": 2.9,
+      "elev": 1487
+    },
+    {
+      "km": 3.1,
+      "elev": 1506
+    },
+    {
+      "km": 3.3,
+      "elev": 1482
+    },
+    {
+      "km": 3.6,
+      "elev": 1488
+    },
+    {
+      "km": 4,
+      "elev": 1469
+    },
+    {
+      "km": 4.4,
+      "elev": 1458
+    },
+    {
+      "km": 4.7,
+      "elev": 1435
+    },
+    {
+      "km": 4.9,
+      "elev": 1427
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+// terelle-osmcai-825-monte-obachelle in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 825 from Terelle around Cassino, above the Liri valley, up over open ground, past Rifugio Otraturo, to Monte Obachelle, and back the same way": "il sentiero CAI 825 da Terelle sopra Cassino e la Valle del Liri, su su terreno aperto, oltre il Rifugio Otraturo, fino al Monte Obachelle, e ritorno per la stessa via",
+  "CAI path 825 from Terelle over open ground, past Rifugio Otraturo, to Monte Obachelle at about 1,450 m: 13.5 km there and back with 595 m of climb, about 5 h.": "Il sentiero CAI 825 da Terelle su terreno aperto, oltre il Rifugio Otraturo, fino al Monte Obachelle a circa 1.450 m: 13,5 km andata e ritorno con 595 m di dislivello, circa 5 h.",
+  "Start at Terelle: 6.8 km and about 554 m of climbing to Monte Obachelle, then the same way back, about 5 h in all, measured by ORMA.": "Parti da Terelle: 6,8 km e circa 554 m di salita fino al Monte Obachelle, poi ritorno per la stessa via, circa 5 h in tutto, misurate da ORMA.",
+  "About 0.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 0,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 356 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 356 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "The car park at Terelle": "Il parcheggio di Terelle",
+  "Route map of Monte Obachelle from Terelle: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Obachelle da Terelle: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
+  "Start at the car park at Terelle (about 932 m), where CAI path 825 begins.": "Parti dal parcheggio di Terelle (circa 932 m), dove inizia il sentiero CAI 825.",
+  "Follow the red and white signs for CAI path 825 towards Monte Obachelle. On the way the path passes Rifugio Otraturo after about 3.3 km. It reaches Monte Obachelle (about 1,450 m) after 6.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 825 in direzione del Monte Obachelle. Lungo il percorso il sentiero passa per il Rifugio Otraturo dopo circa 3,3 km. Arriva al Monte Obachelle (circa 1.450 m) dopo 6,8 km. Torna per la stessa via.",
+  "CAI 825 signs from Terelle; past Rifugio Otraturo; on to Monte Obachelle; back the same way.": "Segnavia CAI 825 da Terelle; oltre il Rifugio Otraturo; fino al Monte Obachelle; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

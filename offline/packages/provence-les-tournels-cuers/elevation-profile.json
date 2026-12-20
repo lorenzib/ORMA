@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-les-tournels-cuers",
+  "distanceKm": 10.1,
+  "ascentM": 279,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 152
+    },
+    {
+      "km": 0.8,
+      "elev": 189
+    },
+    {
+      "km": 1.5,
+      "elev": 252
+    },
+    {
+      "km": 2.3,
+      "elev": 286
+    },
+    {
+      "km": 3.1,
+      "elev": 338
+    },
+    {
+      "km": 3.8,
+      "elev": 392
+    },
+    {
+      "km": 4.2,
+      "elev": 426
+    },
+    {
+      "km": 4.6,
+      "elev": 422
+    },
+    {
+      "km": 5.2,
+      "elev": 395
+    },
+    {
+      "km": 6,
+      "elev": 320
+    },
+    {
+      "km": 6.8,
+      "elev": 257
+    },
+    {
+      "km": 7.5,
+      "elev": 232
+    },
+    {
+      "km": 8.3,
+      "elev": 203
+    },
+    {
+      "km": 9.1,
+      "elev": 177
+    },
+    {
+      "km": 9.8,
+      "elev": 155
+    },
+    {
+      "km": 10.1,
+      "elev": 152
+    }
+  ]
+}

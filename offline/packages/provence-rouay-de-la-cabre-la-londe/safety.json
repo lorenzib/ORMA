@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rouay-de-la-cabre-la-londe",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 208,
+    "highestPointM": 239,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.158884,
+    "lng": 6.256099,
+    "label": "The car park at the entrance of the Vallon de Tamary on the Valcros road (La Londe-les-Maures), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go; if the red-and-white barrier on the B98 is down, the massif is closed: turn back.",
+    "The climb from the wide track to the B51 is a steep stony path, and the B104 starts with a steep descent: let your dog take them slowly.",
+    "Near the Tamary estate the track crosses a cattle grid: carry your dog or guide it across so its paws do not slip between the bars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rouay de la Cabre loop from the Vallon de Tamary, La Londe-les-Maures": "Anello del Rouay de la Cabre dal Vallon de Tamary, La Londe-les-Maures",
+    "The car park at the entrance of the Vallon de Tamary on the Valcros road (La Londe-les-Maures), the published start": "Il parcheggio all’ingresso del Vallon de Tamary sulla strada per Valcros (La Londe-les-Maures), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go; if the red-and-white barrier on the B98 is down, the massif is closed: turn back.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire; se la sbarra bianca e rossa sulla B98 è abbassata il massiccio è chiuso: torna indietro.",
+    "The climb from the wide track to the B51 is a steep stony path, and the B104 starts with a steep descent: let your dog take them slowly.": "La salita dalla pista larga alla B51 è un sentiero ripido e sassoso, e la B104 comincia con una discesa ripida: lascia che il cane li affronti con calma.",
+    "Near the Tamary estate the track crosses a cattle grid: carry your dog or guide it across so its paws do not slip between the bars.": "Vicino alla tenuta di Tamary la pista attraversa una griglia per il bestiame: prendi in braccio il cane o guidalo perché le zampe non scivolino tra le sbarre."
+  }
+}

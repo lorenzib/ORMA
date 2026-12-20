@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-col-lungo-prato-del-conte-228",
+  "distanceKm": 4.4,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1018
+    },
+    {
+      "km": 0.3,
+      "elev": 993
+    },
+    {
+      "km": 0.4,
+      "elev": 1021
+    },
+    {
+      "km": 0.7,
+      "elev": 1068
+    },
+    {
+      "km": 1,
+      "elev": 1104
+    },
+    {
+      "km": 1.4,
+      "elev": 1067
+    },
+    {
+      "km": 1.7,
+      "elev": 1063
+    },
+    {
+      "km": 2,
+      "elev": 1052
+    },
+    {
+      "km": 2.3,
+      "elev": 1046
+    },
+    {
+      "km": 2.6,
+      "elev": 1082
+    },
+    {
+      "km": 3,
+      "elev": 1052
+    },
+    {
+      "km": 3.3,
+      "elev": 1018
+    },
+    {
+      "km": 3.4,
+      "elev": 1137
+    },
+    {
+      "km": 3.6,
+      "elev": 1083
+    },
+    {
+      "km": 4,
+      "elev": 1040
+    },
+    {
+      "km": 4.3,
+      "elev": 1018
+    },
+    {
+      "km": 4.4,
+      "elev": 1018
+    }
+  ]
+}

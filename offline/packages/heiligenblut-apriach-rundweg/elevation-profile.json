@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heiligenblut-apriach-rundweg",
+  "distanceKm": 11.3,
+  "ascentM": 425,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1430
+    },
+    {
+      "km": 0.1,
+      "elev": 1417
+    },
+    {
+      "km": 0.9,
+      "elev": 1525
+    },
+    {
+      "km": 1.7,
+      "elev": 1603
+    },
+    {
+      "km": 2.6,
+      "elev": 1670
+    },
+    {
+      "km": 3.4,
+      "elev": 1745
+    },
+    {
+      "km": 4.3,
+      "elev": 1783
+    },
+    {
+      "km": 5.2,
+      "elev": 1840
+    },
+    {
+      "km": 5.3,
+      "elev": 1855
+    },
+    {
+      "km": 5.9,
+      "elev": 1833
+    },
+    {
+      "km": 6.7,
+      "elev": 1791
+    },
+    {
+      "km": 7.6,
+      "elev": 1720
+    },
+    {
+      "km": 8.5,
+      "elev": 1652
+    },
+    {
+      "km": 9.3,
+      "elev": 1575
+    },
+    {
+      "km": 10.1,
+      "elev": 1509
+    },
+    {
+      "km": 11,
+      "elev": 1421
+    },
+    {
+      "km": 11.3,
+      "elev": 1430
+    }
+  ]
+}

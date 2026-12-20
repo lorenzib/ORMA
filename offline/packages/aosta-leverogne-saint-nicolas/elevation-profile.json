@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-leverogne-saint-nicolas",
+  "distanceKm": 6.4,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 731
+    },
+    {
+      "km": 0.5,
+      "elev": 721
+    },
+    {
+      "km": 1,
+      "elev": 852
+    },
+    {
+      "km": 1.5,
+      "elev": 1023
+    },
+    {
+      "km": 1.9,
+      "elev": 1136
+    },
+    {
+      "km": 2.4,
+      "elev": 1187
+    },
+    {
+      "km": 2.8,
+      "elev": 1212
+    },
+    {
+      "km": 2.9,
+      "elev": 1211
+    },
+    {
+      "km": 3.3,
+      "elev": 1199
+    },
+    {
+      "km": 3.8,
+      "elev": 1199
+    },
+    {
+      "km": 4.3,
+      "elev": 1158
+    },
+    {
+      "km": 4.8,
+      "elev": 1041
+    },
+    {
+      "km": 5.2,
+      "elev": 895
+    },
+    {
+      "km": 5.7,
+      "elev": 760
+    },
+    {
+      "km": 6.2,
+      "elev": 725
+    },
+    {
+      "km": 6.4,
+      "elev": 731
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-boazzo-piani-d-erna",
+  "distanceKm": 6.2,
+  "ascentM": 457,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 847
+    },
+    {
+      "km": 0.5,
+      "elev": 966
+    },
+    {
+      "km": 1,
+      "elev": 1033
+    },
+    {
+      "km": 1.4,
+      "elev": 1150
+    },
+    {
+      "km": 1.9,
+      "elev": 1187
+    },
+    {
+      "km": 2.5,
+      "elev": 1267
+    },
+    {
+      "km": 2.8,
+      "elev": 1299
+    },
+    {
+      "km": 3,
+      "elev": 1313
+    },
+    {
+      "km": 3.3,
+      "elev": 1310
+    },
+    {
+      "km": 3.7,
+      "elev": 1270
+    },
+    {
+      "km": 4.2,
+      "elev": 1207
+    },
+    {
+      "km": 4.7,
+      "elev": 1156
+    },
+    {
+      "km": 5.1,
+      "elev": 1076
+    },
+    {
+      "km": 5.6,
+      "elev": 972
+    },
+    {
+      "km": 6.1,
+      "elev": 863
+    },
+    {
+      "km": 6.2,
+      "elev": 847
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "amaseno-osmcai-535-monte-delle-fate",
+  "distanceKm": 7.7,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 465
+    },
+    {
+      "km": 0.6,
+      "elev": 514
+    },
+    {
+      "km": 1.2,
+      "elev": 545
+    },
+    {
+      "km": 1.8,
+      "elev": 659
+    },
+    {
+      "km": 2.3,
+      "elev": 781
+    },
+    {
+      "km": 2.9,
+      "elev": 853
+    },
+    {
+      "km": 3.5,
+      "elev": 989
+    },
+    {
+      "km": 3.9,
+      "elev": 1055
+    },
+    {
+      "km": 4,
+      "elev": 1013
+    },
+    {
+      "km": 4.6,
+      "elev": 875
+    },
+    {
+      "km": 5.2,
+      "elev": 794
+    },
+    {
+      "km": 5.8,
+      "elev": 702
+    },
+    {
+      "km": 6.3,
+      "elev": 572
+    },
+    {
+      "km": 6.9,
+      "elev": 522
+    },
+    {
+      "km": 7.5,
+      "elev": 490
+    },
+    {
+      "km": 7.7,
+      "elev": 465
+    }
+  ]
+}

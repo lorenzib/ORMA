@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "patrica-osmcai-726-monte-cacume",
+  "distanceKm": 7.1,
+  "ascentM": 617,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 434
+    },
+    {
+      "km": 0.5,
+      "elev": 532
+    },
+    {
+      "km": 1.1,
+      "elev": 618
+    },
+    {
+      "km": 1.6,
+      "elev": 720
+    },
+    {
+      "km": 2.2,
+      "elev": 837
+    },
+    {
+      "km": 2.7,
+      "elev": 909
+    },
+    {
+      "km": 3.2,
+      "elev": 988
+    },
+    {
+      "km": 3.4,
+      "elev": 1051
+    },
+    {
+      "km": 3.7,
+      "elev": 1050
+    },
+    {
+      "km": 4.2,
+      "elev": 947
+    },
+    {
+      "km": 4.8,
+      "elev": 860
+    },
+    {
+      "km": 5.3,
+      "elev": 768
+    },
+    {
+      "km": 5.8,
+      "elev": 666
+    },
+    {
+      "km": 6.4,
+      "elev": 589
+    },
+    {
+      "km": 6.9,
+      "elev": 453
+    },
+    {
+      "km": 7.1,
+      "elev": 434
+    }
+  ]
+}

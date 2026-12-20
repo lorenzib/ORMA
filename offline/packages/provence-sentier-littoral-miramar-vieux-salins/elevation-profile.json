@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sentier-littoral-miramar-vieux-salins",
+  "distanceKm": 7,
+  "ascentM": 0,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 5
+    },
+    {
+      "km": 0.6,
+      "elev": 2
+    },
+    {
+      "km": 1.1,
+      "elev": 3
+    },
+    {
+      "km": 1.6,
+      "elev": 3
+    },
+    {
+      "km": 2.1,
+      "elev": 2
+    },
+    {
+      "km": 2.7,
+      "elev": -1
+    },
+    {
+      "km": 3.2,
+      "elev": 0
+    },
+    {
+      "km": 3.6,
+      "elev": 0
+    },
+    {
+      "km": 4.2,
+      "elev": 0
+    },
+    {
+      "km": 4.3,
+      "elev": -2
+    },
+    {
+      "km": 4.7,
+      "elev": 3
+    },
+    {
+      "km": 5.3,
+      "elev": 5
+    },
+    {
+      "km": 5.8,
+      "elev": 5
+    },
+    {
+      "km": 6.3,
+      "elev": 3
+    },
+    {
+      "km": 6.8,
+      "elev": 4
+    },
+    {
+      "km": 7,
+      "elev": 6
+    }
+  ]
+}
