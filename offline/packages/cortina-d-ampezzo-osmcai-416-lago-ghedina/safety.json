@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-416-lago-ghedina",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-20T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.559059,
     "lng": 12.126078,
-    "label": "Verso Lago Ghedina, where CAI path 416 begins"
+    "label": "Brite de Val, where CAI path 416 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -36,13 +36,13 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-20",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Lago Ghedina from Verso Lago Ghedina": "Lago Ghedina da Verso Lago Ghedina",
-    "Verso Lago Ghedina, where CAI path 416 begins": "Verso Lago Ghedina, dove inizia il sentiero CAI 416",
+    "Lago Ghedina from Brite de Val": "Lago Ghedina da Brite de Val",
+    "Brite de Val, where CAI path 416 begins": "Brite de Val, dove inizia il sentiero CAI 416",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

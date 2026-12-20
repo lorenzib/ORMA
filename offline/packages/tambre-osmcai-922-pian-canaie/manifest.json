@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tambre-osmcai-922-pian-canaie",
-  "name": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:09:45.767Z",
+  "name": "Pian Canaie from Malga di Col Indes",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:44:09.274Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 349739,
+  "packageBytes": 349483,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10748,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923 OSM offline map",
+      "label": "Pian Canaie from Malga di Col Indes OSM offline map",
       "url": "map.svg",
-      "bytes": 117657,
-      "sha256": "625a2e9fc77102a9801ffa6e7e3ef413dc25048a881235deb5c30106fc0d4811"
+      "bytes": 117593,
+      "sha256": "56e53d605fe2f94cc4ffe38f2f48cebbde21667046ced14ada2b42f8dbe60cb9"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923 route",
+      "label": "Pian Canaie from Malga di Col Indes route",
       "url": "route.geojson",
-      "bytes": 17009,
-      "sha256": "04116c588d50af4826ad775e6f56e606c7deca2e036e654b5af116cc48b6d468"
+      "bytes": 16977,
+      "sha256": "89542c8734e34a951985a96a9d730defe6b2433a690ddaebcf6ed43cf4b7bf18"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923 routable footpath corridor",
+      "label": "Pian Canaie from Malga di Col Indes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 90175,
-      "sha256": "7c5335e3a04b1119d81c88e1baf031f29c0bbfb7ada44a5efb2b0ddcd8abada4"
+      "sha256": "b54a4212bd24472e1dbe9cdff8a90a3de21f627ac34266378707fcd5597d3fa7"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923 stored route elevation profile",
+      "label": "Pian Canaie from Malga di Col Indes stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 891,
       "sha256": "c44505e2daaaaf56b1a1d036c628509a0cc94fb1b7beca5cf5541bec78042edd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pian Canaie from Alta Val di Piera-Sasso della Madonna-inn.sent.923 safety information",
+      "label": "Pian Canaie from Malga di Col Indes safety information",
       "url": "safety.json",
-      "bytes": 2774,
-      "sha256": "b917c3d2c412b13c9d2f8685343bf6e67c910d20c18b49ed2e1aa888b883a287"
+      "bytes": 2614,
+      "sha256": "0d2713c3eb9456857fbe3a7f0460a47ae7f9afa3e9f6e2fdb36b9531fc46bbc5"
     }
   ]
 }
