@@ -47639,6 +47639,18 @@
         "highPoint": 740
       }
     },
+    "tuscany-osm-belvedere-la-verginetta": {
+      "highPoint": 1492,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1492
+      }
+    },
     "tuscany-osm-biagioni-casoni": {
       "highPoint": 1091,
       "snow": {
@@ -48325,6 +48337,18 @@
         "highPoint": 752
       }
     },
+    "tuscany-osm-madonna-del-camicione-macinaie": {
+      "highPoint": 1383,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1383
+      }
+    },
     "tuscany-osm-madonna-del-sasso-il-giogo": {
       "highPoint": 870,
       "snow": {
@@ -48553,6 +48577,20 @@
         ],
         "likelihood": "occasional",
         "highPoint": 383
+      }
+    },
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": {
+      "highPoint": 1721,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1721
       }
     },
     "tuscany-osm-pianacci-fossato": {
@@ -48817,6 +48855,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 693
+      }
+    },
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": {
+      "highPoint": 1284,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1284
+      }
+    },
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": {
+      "highPoint": 1432,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1432
       }
     },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {

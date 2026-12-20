@@ -53841,6 +53841,21 @@
       }
     },
     {
+      "id": "tuscany-osm-belvedere-la-verginetta",
+      "approvedReviewId": "orma-route-map-tuscany-osm-belvedere-la-verginetta",
+      "approvedAt": "2026-12-20T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-belvedere-la-verginetta-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-belvedere-la-verginetta-route-map.jpg",
+        "imageAlt": "Route map of Belvedere to La Verginetta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-biagioni-casoni",
       "approvedReviewId": "orma-route-map-tuscany-osm-biagioni-casoni",
       "approvedAt": "2026-12-16T09:00:00.000Z",
@@ -54696,6 +54711,21 @@
       }
     },
     {
+      "id": "tuscany-osm-madonna-del-camicione-macinaie",
+      "approvedReviewId": "orma-route-map-tuscany-osm-madonna-del-camicione-macinaie",
+      "approvedAt": "2026-12-20T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-madonna-del-camicione-macinaie-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-madonna-del-camicione-macinaie-route-map.jpg",
+        "imageAlt": "Route map of Madonna del Camicione to Macinaie: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "tuscany-osm-madonna-del-sasso-il-giogo",
       "approvedReviewId": "orma-route-map-tuscany-osm-madonna-del-sasso-il-giogo",
       "approvedAt": "2026-12-17T18:00:00.000Z",
@@ -54973,6 +55003,21 @@
         "imageIcon": "images/trails/tuscany-osm-panicale-col-di-cincia-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-panicale-col-di-cincia-route-map.jpg",
         "imageAlt": "Route map of Panicale to Col di Cincia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+      "approvedReviewId": "orma-route-map-tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+      "approvedAt": "2026-12-20T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-passo-della-doganaccia-passo-della-calanca-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-passo-della-doganaccia-passo-della-calanca-route-map.jpg",
+        "imageAlt": "Route map of Passo della Doganaccia to Passo della Calanca: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -55303,6 +55348,36 @@
         "imageIcon": "images/trails/tuscany-osm-querciola-poggio-pratone-route-map.jpg",
         "heroImage": "images/trails/tuscany-osm-querciola-poggio-pratone-route-map.jpg",
         "imageAlt": "Route map of Querciola to Poggio Pratone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-rifugio-amiatino-pozzo-della-stella",
+      "approvedReviewId": "orma-route-map-tuscany-osm-rifugio-amiatino-pozzo-della-stella",
+      "approvedAt": "2026-12-20T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-rifugio-amiatino-pozzo-della-stella-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-rifugio-amiatino-pozzo-della-stella-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Amiatino to Pozzo della Stella: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
+      "approvedReviewId": "orma-route-map-tuscany-osm-rifugio-cantore-vivo-d-orcia",
+      "approvedAt": "2026-12-20T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/tuscany-osm-rifugio-cantore-vivo-d-orcia-route-map.jpg",
+        "heroImage": "images/trails/tuscany-osm-rifugio-cantore-vivo-d-orcia-route-map.jpg",
+        "imageAlt": "Route map of Rifugio Cantore to Vivo d’Orcia: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -17431,6 +17431,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "tuscany-osm-belvedere-la-verginetta": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-biagioni-casoni": {
       "hours": 4.8,
       "noSunShare": 0,
@@ -17716,6 +17721,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-madonna-del-camicione-macinaie": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 10
+    },
     "tuscany-osm-madonna-del-sasso-il-giogo": {
       "hours": 8,
       "noSunShare": 0,
@@ -17810,6 +17820,11 @@
       "hours": 5.7,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 19
     },
     "tuscany-osm-pianacci-fossato": {
       "hours": 5.7,
@@ -17918,6 +17933,16 @@
     },
     "tuscany-osm-querciola-poggio-pratone": {
       "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },

@@ -18727,6 +18727,31 @@
       "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
+    },
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": {
+      "name": "Passo della Doganaccia to Passo della Calanca",
+      "slug": "passo-della-doganaccia-to-passo-della-calanca",
+      "gloss": "path 276 from Passo della Doganaccia up through the woods and open slopes of the Pistoia mountains to Passo della Calanca, and back the same way"
+    },
+    "tuscany-osm-belvedere-la-verginetta": {
+      "name": "Belvedere to La Verginetta",
+      "slug": "belvedere-to-la-verginetta",
+      "gloss": "path 280 from Belvedere up through the woods and open slopes of the Pistoia mountains to La Verginetta, and back the same way"
+    },
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": {
+      "name": "Rifugio Cantore to Vivo d’Orcia",
+      "slug": "rifugio-cantore-to-vivo-d-orcia",
+      "gloss": "path 682 from Rifugio Cantore down through the woods and open slopes of Monte Amiata to Vivo d’Orcia, and back the same way"
+    },
+    "tuscany-osm-madonna-del-camicione-macinaie": {
+      "name": "Madonna del Camicione to Macinaie",
+      "slug": "madonna-del-camicione-to-macinaie",
+      "gloss": "path 647 from Madonna del Camicione up through the woods and open slopes of Monte Amiata to Macinaie, and back the same way"
+    },
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": {
+      "name": "Rifugio Amiatino to Pozzo della Stella",
+      "slug": "rifugio-amiatino-to-pozzo-della-stella",
+      "gloss": "path 659 from Rifugio Amiatino down through the woods and open slopes of Monte Amiata to Pozzo della Stella, and back the same way"
     }
   }
 }

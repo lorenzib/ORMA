@@ -30609,6 +30609,46 @@
       "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": {
+      "url": "https://www.openstreetmap.org/relation/357957",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Pistoia mountains and Monte Amiata, as mapped on OpenStreetMap",
+      "name": "276: Passo della Doganaccia – Passo della Calanca",
+      "quote": "276 · Passo della Doganaccia – Passo della Calanca · difficoltà E · 2.6 km · tempo 1:20 · codice LPTN2760",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T15:00:00.000Z"
+    },
+    "tuscany-osm-belvedere-la-verginetta": {
+      "url": "https://www.openstreetmap.org/relation/2695182",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Pistoia mountains and Monte Amiata, as mapped on OpenStreetMap",
+      "name": "280: Percorso 502 – Foce delle Verginette",
+      "quote": "280 · Percorso 502 – Foce delle Verginette · difficoltà E · 4.58 km · tempo 1:50 · codice LPTN2800",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T15:00:00.000Z"
+    },
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": {
+      "url": "https://www.openstreetmap.org/relation/13909182",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Pistoia mountains and Monte Amiata, as mapped on OpenStreetMap",
+      "name": "682: Rifugio Cantore – Vivo d’Orcia",
+      "quote": "682 · Rifugio Cantore – Vivo d’Orcia · difficoltà E · codice LSIS6820",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T15:00:00.000Z"
+    },
+    "tuscany-osm-madonna-del-camicione-macinaie": {
+      "url": "https://www.openstreetmap.org/relation/13909142",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Pistoia mountains and Monte Amiata, as mapped on OpenStreetMap",
+      "name": "647: Madonna del Camicione – Macinaie",
+      "quote": "647 · Madonna del Camicione – Macinaie · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T15:00:00.000Z"
+    },
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": {
+      "url": "https://www.openstreetmap.org/relation/15016153",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Pistoia mountains and Monte Amiata, as mapped on OpenStreetMap",
+      "name": "659: Rifugio Amiatino – Pozzo della Stella",
+      "quote": "659 · Rifugio Amiatino – Pozzo della Stella · difficoltà E · codice LSIS6590",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T15:00:00.000Z"
     }
   }
 }

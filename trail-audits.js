@@ -305118,6 +305118,345 @@
       ],
       startPoint: { lat: 43.115793, lng: 6.244894, label: "The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), the published start" },
       desc: "A flat there-and-back on the coast path from Plage Miramar along the Vieux Salins d’Hyères, with flamingos in the salt pans and views of Porquerolles: 7.0 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'tuscany-osm-passo-della-doganaccia-passo-della-calanca': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “276: Passo della Doganaccia – Passo della Calanca”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: San Marcello Piteglio, Abetone Cutigliano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 276 (relation 357957, register code LPTN2760, kept by the Club Alpino Italiano (CAI)), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1550 to 1720 m; DIN 33466). No overlap with any ORMA walk. Shade 11%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo della Doganaccia – Passo della Calanca (San Marcello Piteglio, Abetone Cutigliano)",
+      distance: 4.51,
+      elevation: 174,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 276 runs one way, from Passo della Doganaccia to Passo della Calanca (2.3 km). ORMA walks it there and back on the same path: 4.5 km with 174 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo della Doganaccia. Path 276 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 276 to Passo della Calanca. Come back the same way.",
+        "switches": "Path 276 waymarks from Passo della Doganaccia; Passo della Calanca; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 276 (relation 357957), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/357957",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.3 km from Passo della Doganaccia, where path 276 starts, as the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 276 from Passo della Doganaccia to Passo della Calanca, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 276 one way: 2.3 km from Passo della Doganaccia (about 1550 m) to Passo della Calanca (about 1720 m), grade E. There and back on the same path: 4.5 km with 174 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.6 km, 1:20 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 276 (relation 357957), 276: Passo della Doganaccia – Passo della Calanca",
+          "Comune di Abetone Cutigliano: Regolamento di Polizia Urbana, Del. Commissario Prefettizio n. 23 of 01/06/2017, Art. 66 Animali pericolosi e Cani: “I cani, di qualunque razza o taglia, non possono circolare od essere introdotti in luoghi aperti al pubblico senza essere al guinzaglio”.",
+          "No commune dog rule found online for San Marcello Piteglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km of path 276 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist","African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2)"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "Path and forest track on path 276, waymarked by the Club Alpino Italiano (CAI), grade E: from Passo della Doganaccia (about 1550 m) to Passo della Calanca (about 1720 m), between 1550 m and 1720 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Abetone Cutigliano’s Regolamento di Polizia Urbana requires a lead in places open to the public.",
+      tips: "Start at Passo della Doganaccia: 2.3 km and about 170 m up to Passo della Calanca, then the same way back, about 1 h 35 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 276: 276: Passo della Doganaccia – Passo della Calanca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/357957" },
+        { label: "Comune di Abetone Cutigliano: Regolamento di Polizia Urbana", url: "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201855a&NodoSel=3" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 276 (relation 357957), the waymarked line", url: "https://www.openstreetmap.org/relation/357957" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.12409, lng: 10.777634, label: "Passo della Doganaccia, where path 276 starts" },
+      desc: "Path 276 from Passo della Doganaccia to Passo della Calanca, through the woods and open slopes of the Pistoia mountains: 4.5 km there and back with 174 m of climb, about 1 h 35."
+    },
+    'tuscany-osm-belvedere-la-verginetta': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “280: Percorso 502 – Foce delle Verginette”, drawn there and back on 63 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Abetone Cutigliano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 80 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.3 km of quiet lanes (7%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 280 (relation 2695182, register code LPTN2800, kept by the Club Alpino Italiano (CAI)), 4.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1310 to 1490 m; DIN 33466). No overlap with any ORMA walk. Shade 97%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Belvedere – La Verginetta (Abetone Cutigliano)",
+      distance: 9.21,
+      elevation: 357,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 280 runs one way, from Belvedere to La Verginetta (4.6 km). ORMA walks it there and back on the same path: 9.2 km with 357 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Belvedere. Path 280 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 280 to La Verginetta. Come back the same way.",
+        "switches": "Path 280 waymarks from Belvedere; La Verginetta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 280 (relation 2695182), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/2695182",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from Belvedere, where path 280 starts, as the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 63 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 280 from Belvedere to La Verginetta, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 280 one way: 4.6 km from Belvedere (about 1380 m) to La Verginetta (about 1490 m), grade E. There and back on the same path: 9.2 km with 357 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.58 km, 1:50 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 280 (relation 2695182), 280: Percorso 502 – Foce delle Verginette",
+          "Comune di Abetone Cutigliano: Regolamento di Polizia Urbana, Del. Commissario Prefettizio n. 23 of 01/06/2017, Art. 66 Animali pericolosi e Cani: “I cani, di qualunque razza o taglia, non possono circolare od essere introdotti in luoghi aperti al pubblico senza essere al guinzaglio”.",
+          "OpenStreetMap ways along the board’s line (63 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there","African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2)"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 280, waymarked by the Club Alpino Italiano (CAI), grade E: from Belvedere (about 1380 m) to La Verginetta (about 1490 m), between 1310 m and 1490 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Abetone Cutigliano’s Regolamento di Polizia Urbana requires a lead in places open to the public.",
+      tips: "Start at Belvedere: 4.6 km and about 230 m up to La Verginetta, then the same way back, about 3 h 15 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 280: 280: Percorso 502 – Foce delle Verginette (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2695182" },
+        { label: "Comune di Abetone Cutigliano: Regolamento di Polizia Urbana", url: "https://cloud.urbi.it/urbi/progs/urp/ur1UR033.sto?DB_NAME=n1201855a&NodoSel=3" },
+        { label: "OpenStreetMap hiking route 280 (relation 2695182), the waymarked line", url: "https://www.openstreetmap.org/relation/2695182" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.130121, lng: 10.679854, label: "Belvedere, where path 280 starts" },
+      desc: "Path 280 from Belvedere to La Verginetta, through the woods and open slopes of the Pistoia mountains: 9.2 km there and back with 357 m of climb, about 3 h 15."
+    },
+    'tuscany-osm-rifugio-cantore-vivo-d-orcia': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “682: Rifugio Cantore – Vivo d’Orcia”, drawn there and back on 73 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Castiglione d’Orcia, Abbadia San Salvatore (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 682 (relation 13909182, register code LSIS6820, kept by the Club Alpino Italiano (CAI)), 6.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 890 to 1430 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Cantore – Vivo d’Orcia (Castiglione d'Orcia, Abbadia San Salvatore)",
+      distance: 12.09,
+      elevation: 569,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 682 runs one way, from Rifugio Cantore to Vivo d’Orcia (6.1 km). ORMA walks it there and back on the same path: 12.1 km with 569 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rifugio Cantore. Path 682 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 682 to Vivo d’Orcia. Come back the same way.",
+        "switches": "Path 682 waymarks from Rifugio Cantore; Vivo d’Orcia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 682 (relation 13909182), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13909182",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.1 km from Rifugio Cantore, where path 682 starts, as the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 73 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 682 from Rifugio Cantore to Vivo d’Orcia, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 682 one way: 6.1 km from Rifugio Cantore (about 1430 m) to Vivo d’Orcia (about 890 m), grade E. There and back on the same path: 12.1 km with 569 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 682 (relation 13909182), 682: Rifugio Cantore – Vivo d’Orcia",
+          "Comune di Castiglione d’Orcia: Regolamento di Polizia Urbana, C.C. n. 49 del 23/09/2005, Art. 31 c.1 (Museruole e guinzagli): gli accompagnatori negli spazi ed aree pubbliche “sono sempre tenuti: a) ad avere i cani, anche se di piccola taglia, al guinzaglio o muniti di idonea museruola”",
+          "No commune dog rule found online for Abbadia San Salvatore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Comune di Abbadia San Salvatore: commune regulation not readable online (Regolamento di Polizia Urbana, 2022)",
+          "OpenStreetMap ways along the board’s line (73 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km of path 682 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 682, waymarked by the Club Alpino Italiano (CAI), grade E: from Rifugio Cantore (about 1430 m) to Vivo d’Orcia (about 890 m), between 890 m and 1430 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Castiglione d’Orcia’s Regolamento di Polizia Urbana requires one or the other in all public spaces, paths included, and both where it is crowded.",
+      tips: "Start at Rifugio Cantore: 6.1 km and about 10 m down to Vivo d’Orcia, then the same way back, about 4 h 35 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 682: 682: Rifugio Cantore – Vivo d’Orcia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13909182" },
+        { label: "Comune di Castiglione d’Orcia: Regolamento di Polizia Urbana (Art. 31)", url: "https://www.comune.castiglionedorcia.siena.it/s3/1796/allegati/regolamenti/area-tecnica-urbanistica-edilizia/2005_regolamento-di-polizia-urbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 682 (relation 13909182), the waymarked line", url: "https://www.openstreetmap.org/relation/13909182" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.898275, lng: 11.628028, label: "Rifugio Cantore, where path 682 starts" },
+      desc: "Path 682 from Rifugio Cantore to Vivo d’Orcia, through the woods and open slopes of Monte Amiata: 12.1 km there and back with 569 m of climb, about 4 h 35."
+    },
+    'tuscany-osm-madonna-del-camicione-macinaie': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “647: Madonna del Camicione – Macinaie”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Castel del Piano (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 647 (relation 13909142, kept by the Club Alpino Italiano (CAI)), 1.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1270 to 1380 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Madonna del Camicione – Macinaie (Castel del Piano)",
+      distance: 2.12,
+      elevation: 110,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 647 runs one way, from Madonna del Camicione to Macinaie (1.1 km). ORMA walks it there and back on the same path: 2.1 km with 110 m of climb, about 50 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Madonna del Camicione. Path 647 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 647 to Macinaie. Come back the same way.",
+        "switches": "Path 647 waymarks from Madonna del Camicione; Macinaie; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 647 (relation 13909142), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13909142",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.1 km from Madonna del Camicione, where path 647 starts, as the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 647 from Madonna del Camicione to Macinaie, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 647 one way: 1.1 km from Madonna del Camicione (about 1270 m) to Macinaie (about 1380 m), grade E. There and back on the same path: 2.1 km with 110 m of climb in all, about 50 min, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 647 (relation 13909142), 647: Madonna del Camicione – Macinaie",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 647, waymarked by the Club Alpino Italiano (CAI), grade E: from Madonna del Camicione (about 1270 m) to Macinaie (about 1380 m), between 1270 m and 1380 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Madonna del Camicione: 1.1 km and about 110 m up to Macinaie, then the same way back, about 50 min in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 647: 647: Madonna del Camicione – Macinaie (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13909142" },
+        { label: "OpenStreetMap hiking route 647 (relation 13909142), the waymarked line", url: "https://www.openstreetmap.org/relation/13909142" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.890052, lng: 11.592476, label: "Madonna del Camicione, where path 647 starts" },
+      desc: "Path 647 from Madonna del Camicione to Macinaie, through the woods and open slopes of Monte Amiata: 2.1 km there and back with 110 m of climb, about 50 min."
+    },
+    'tuscany-osm-rifugio-amiatino-pozzo-della-stella': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “659: Rifugio Amiatino – Pozzo della Stella”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Abbadia San Salvatore (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 659 (relation 15016153, register code LSIS6590, kept by the Club Alpino Italiano (CAI)), 1.1 km one way, chained with no gaps and drawn from the other end, so it starts at Rifugio Amiatino; figures measured by ORMA (EU-DEM 25 m: 1220 to 1280 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Amiatino – Pozzo della Stella (Abbadia San Salvatore)",
+      distance: 2.28,
+      elevation: 63,
+      hours: '0.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 659 runs one way, from Rifugio Amiatino to Pozzo della Stella (1.1 km). ORMA walks it there and back on the same path: 2.3 km with 63 m of climb, about 45 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rifugio Amiatino. Path 659 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 659 to Pozzo della Stella. Come back the same way.",
+        "switches": "Path 659 waymarks from Rifugio Amiatino; Pozzo della Stella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 659 (relation 15016153), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15016153",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.1 km from Rifugio Amiatino, where path 659 starts, as the waymarked path network kept by the CAI sections of Pistoia, Maresca and the Amiata, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 659 from Rifugio Amiatino to Pozzo della Stella, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 659 one way: 1.1 km from Rifugio Amiatino (about 1280 m) to Pozzo della Stella (about 1220 m), grade E. There and back on the same path: 2.3 km with 63 m of climb in all, about 45 min, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 659 (relation 15016153), 659: Rifugio Amiatino – Pozzo della Stella",
+          "No commune dog rule found online for Abbadia San Salvatore, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Comune di Abbadia San Salvatore: commune regulation not readable online (Regolamento di Polizia Urbana, 2022)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 659, waymarked by the Club Alpino Italiano (CAI), grade E: from Rifugio Amiatino (about 1280 m) to Pozzo della Stella (about 1220 m), between 1220 m and 1280 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Abbadia San Salvatore publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Rifugio Amiatino: 1.1 km and about 0 m down to Pozzo della Stella, then the same way back, about 45 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 659: 659: Rifugio Amiatino – Pozzo della Stella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15016153" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 659 (relation 15016153), the waymarked line", url: "https://www.openstreetmap.org/relation/15016153" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.9039, lng: 11.634494, label: "Rifugio Amiatino, where path 659 starts" },
+      desc: "Path 659 from Rifugio Amiatino to Pozzo della Stella, through the woods and open slopes of Monte Amiata: 2.3 km there and back with 63 m of climb, about 45 min."
     }
   };
 

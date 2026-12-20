@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:41:09.495Z",
+  "generatedAt": "2026-12-20T21:41:25.814Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -3131,8 +3131,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 475,
-      "trails": "data/regions/apennines-trails.js?v=9a8f91556bd1",
+      "trailCount": 480,
+      "trails": "data/regions/apennines-trails.js?v=3dae9559db34",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3608,7 +3608,12 @@
         "apennines-poggio-san-vicino-vigne-178b": "data/trail-details/apennines-poggio-san-vicino-vigne-178b.js?v=72c3f0a37c4b",
         "apennines-varano-round-svc": "data/trail-details/apennines-varano-round-svc.js?v=c2d9622b83fa",
         "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": "data/trail-details/apennines-chiesa-madonna-del-monte-madonna-della-neve-206a.js?v=4da00202f4cb",
-        "apennines-san-pacifico-buca-del-terremoto-206": "data/trail-details/apennines-san-pacifico-buca-del-terremoto-206.js?v=f191fc04b294"
+        "apennines-san-pacifico-buca-del-terremoto-206": "data/trail-details/apennines-san-pacifico-buca-del-terremoto-206.js?v=f191fc04b294",
+        "tuscany-osm-passo-della-doganaccia-passo-della-calanca": "data/trail-details/tuscany-osm-passo-della-doganaccia-passo-della-calanca.js?v=d517e43b3558",
+        "tuscany-osm-belvedere-la-verginetta": "data/trail-details/tuscany-osm-belvedere-la-verginetta.js?v=f56e0f68f66a",
+        "tuscany-osm-rifugio-cantore-vivo-d-orcia": "data/trail-details/tuscany-osm-rifugio-cantore-vivo-d-orcia.js?v=6f7163e8bf30",
+        "tuscany-osm-madonna-del-camicione-macinaie": "data/trail-details/tuscany-osm-madonna-del-camicione-macinaie.js?v=2f313c9c8ce4",
+        "tuscany-osm-rifugio-amiatino-pozzo-della-stella": "data/trail-details/tuscany-osm-rifugio-amiatino-pozzo-della-stella.js?v=09680696b9a4"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -7487,6 +7492,11 @@
     "apennines-varano-round-svc": "apennines",
     "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": "apennines",
     "apennines-san-pacifico-buca-del-terremoto-206": "apennines",
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": "apennines",
+    "tuscany-osm-belvedere-la-verginetta": "apennines",
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": "apennines",
+    "tuscany-osm-madonna-del-camicione-macinaie": "apennines",
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -11695,6 +11705,11 @@
     "provence-sentier-littoral-miramar-vieux-salins": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
     "provence-lac-du-trapan-bormes": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
     "provence-sainte-christine-cuers": "sainte-christine-loop-from-the-chapels-car-park-cuers",
+    "tuscany-osm-passo-della-doganaccia-passo-della-calanca": "passo-della-doganaccia-to-passo-della-calanca",
+    "tuscany-osm-belvedere-la-verginetta": "belvedere-to-la-verginetta",
+    "tuscany-osm-rifugio-cantore-vivo-d-orcia": "rifugio-cantore-to-vivo-d-orcia",
+    "tuscany-osm-madonna-del-camicione-macinaie": "madonna-del-camicione-to-macinaie",
+    "tuscany-osm-rifugio-amiatino-pozzo-della-stella": "rifugio-amiatino-to-pozzo-della-stella",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -15547,6 +15562,11 @@
     "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures": "provence-sentier-littoral-miramar-vieux-salins",
     "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas": "provence-lac-du-trapan-bormes",
     "sainte-christine-loop-from-the-chapels-car-park-cuers": "provence-sainte-christine-cuers",
+    "passo-della-doganaccia-to-passo-della-calanca": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+    "belvedere-to-la-verginetta": "tuscany-osm-belvedere-la-verginetta",
+    "rifugio-cantore-to-vivo-d-orcia": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
+    "madonna-del-camicione-to-macinaie": "tuscany-osm-madonna-del-camicione-macinaie",
+    "rifugio-amiatino-to-pozzo-della-stella": "tuscany-osm-rifugio-amiatino-pozzo-della-stella",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

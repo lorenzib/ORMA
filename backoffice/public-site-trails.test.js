@@ -1058,8 +1058,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
     // fire tracks and chestnut woods of the Maures above the Hyères
     // islands.
-    expect(catalogue).toHaveLength(3850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3848);
+    // Then 3855 and 3853 with walks on the CAI paths of the Tuscan
+    // mountains.
+    expect(catalogue).toHaveLength(3855);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3853);
   });
 
   test('requires the artwork the public trail page needs',()=>{
