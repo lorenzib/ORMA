@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
-  "name": "Sotto Passo Posporcora from A Monte Lago Ghedina",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:11:26.806Z",
+  "name": "Sotto Passo Posporcora from Cadin di Sopra",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:44:09.413Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 503973,
+  "packageBytes": 503925,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55052,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sotto Passo Posporcora from A Monte Lago Ghedina OSM offline map",
+      "label": "Sotto Passo Posporcora from Cadin di Sopra OSM offline map",
       "url": "map.svg",
-      "bytes": 222042,
-      "sha256": "c2bd0592d637d89dd39a0699a9b59901f2d71a0141e30a1a3aa15ee6036309cf"
+      "bytes": 222030,
+      "sha256": "10cd9d4df6185481ab04f46b66b786acb6f9137234879699983d6cf144e30e68"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sotto Passo Posporcora from A Monte Lago Ghedina route",
+      "label": "Sotto Passo Posporcora from Cadin di Sopra route",
       "url": "route.geojson",
-      "bytes": 61479,
-      "sha256": "00628734803a9866768519abf2ba893679b6f5f4599a02e6fc9d7f08013a6f39"
+      "bytes": 61473,
+      "sha256": "5f1b599eabfebdd5e0a986c2ab8c862582e7e0752a1a57091108d27a42987455"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sotto Passo Posporcora from A Monte Lago Ghedina routable footpath corridor",
+      "label": "Sotto Passo Posporcora from Cadin di Sopra routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 96176,
-      "sha256": "c98e023136438172f2ba415b5b89ea35bf645f726d45e1cdc2756cbddd337d1a"
+      "sha256": "324ee68b4ef284b6b8cfbcc280aec2eca0a209d256ecbf77673c81cd1a4472b6"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sotto Passo Posporcora from A Monte Lago Ghedina stored route elevation profile",
+      "label": "Sotto Passo Posporcora from Cadin di Sopra stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 970,
       "sha256": "f223e3fc919a0ac35553bd59815687ccbac63d2a6ff5857607bcf5078b5e8de3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sotto Passo Posporcora from A Monte Lago Ghedina safety information",
+      "label": "Sotto Passo Posporcora from Cadin di Sopra safety information",
       "url": "safety.json",
-      "bytes": 2073,
-      "sha256": "2e125899ce7ed0ee4d62a2accb4c5da6e9e5811a29b4798d42fa4d8f528d90d5"
+      "bytes": 2043,
+      "sha256": "b80dd9056b6918ef6621ccf617f468bd64f4f5346b9a40bf82b3c7d199660245"
     }
   ]
 }

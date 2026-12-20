@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-macchino-vellano",
   "name": "Macchino loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:21.328Z",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:44:08.749Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 511812,
@@ -217,7 +217,7 @@
       "label": "Macchino loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 128767,
-      "sha256": "27412c00bde475080d4a69797faa5b8708b6ec3c7ccb3830678aef0a7aaf80f5"
+      "sha256": "f713a4a53f3d7cd5a9616570f2052f292741527221f90a4711ce352c1b3a584e"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "Macchino loop safety information",
       "url": "safety.json",
       "bytes": 1858,
-      "sha256": "5e532ee02d23dc92c29275fa2f839d507b36322c3f5d7df758f3f67ce2cabe83"
+      "sha256": "5e9c08c3a9d51a38a23855d8f65c82f9cf8ad337f36bacb9d49c62c97df64e23"
     }
   ]
 }
