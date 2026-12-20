@@ -28257,6 +28257,286 @@
       "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "apennines-gola-della-rossa-valico-colle-di-cupi-107a": {
+      "url": "https://www.openstreetmap.org/relation/1920521",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Gola della Rossa – Valico Colle di Cupi",
+      "quote": "OpenStreetMap hiking route 1920521 · ref 107A · to Valico Colle di Cupi · operator Parco Gola della Rossa e Frasassi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-falaschier-valico-di-castelletta-108": {
+      "url": "https://www.openstreetmap.org/relation/1955726",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Falaschier – Valico di Castelletta",
+      "quote": "OpenStreetMap hiking route 1955726 · ref 108 · to Valico di Castelletta · operator Parco Gola della Rossa e Frasassi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-avacelli-case-brega-141": {
+      "url": "https://www.openstreetmap.org/relation/1958126",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Avacelli – Case Brega",
+      "quote": "OpenStreetMap hiking route 1958126 · ref 141 · operator Parco Gola della Rossa e Frasassi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-genga-passo-di-monte-frasassi-121": {
+      "url": "https://www.openstreetmap.org/relation/3730363",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Genga – Passo di Monte Frasassi",
+      "quote": "OpenStreetMap hiking route 3730363 · ref 121 · to Valico Monte Frasassi · operator Parco Gola della Rossa e Frasassi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-campodiegoli-passo-croce-d-appennino-126": {
+      "url": "https://www.openstreetmap.org/relation/7393037",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Campodiegoli – Passo Croce d'Appennino",
+      "quote": "OpenStreetMap hiking route 7393037 · ref 126 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-san-cassiano-sella-monte-pratiozzo-127a": {
+      "url": "https://www.openstreetmap.org/relation/7393051",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "San Cassiano – Sella Monte Pratiozzo",
+      "quote": "OpenStreetMap hiking route 7393051 · ref 127A · to Tenuta San Cassiano · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-sorgente-di-valleremita-piano-marruga-100b": {
+      "url": "https://www.openstreetmap.org/relation/7394874",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Sorgente di Valleremita – Piano Marruga",
+      "quote": "OpenStreetMap hiking route 7394874 · ref 100B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-castiglioni-collepaganello-134": {
+      "url": "https://www.openstreetmap.org/relation/7394883",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Castiglioni – Collepaganello",
+      "quote": "OpenStreetMap hiking route 7394883 · ref 134 · to 100,100A, Collepaganello · operator Club Alpino Italiano · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-rifugio-chiesetta-eremo-di-serrasanta-207": {
+      "url": "https://www.openstreetmap.org/relation/7396986",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Costa dei Quarti",
+      "quote": "OpenStreetMap hiking route 7396986 · name Costa dei Quarti · ref 207 · to Eremo di Serrasanta · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-monumento-ai-caduti-monte-maggio-124": {
+      "url": "https://www.openstreetmap.org/relation/7397032",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Monumento ai Caduti – Monte Maggio",
+      "quote": "OpenStreetMap hiking route 7397032 · ref 124 · to Cacciano · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-cacciano-monte-maggio-125": {
+      "url": "https://www.openstreetmap.org/relation/7397063",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Cacciano – Monte Maggio",
+      "quote": "OpenStreetMap hiking route 7397063 · ref 125 · to Monte Maggio · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-pian-delle-vescole-campodonico-135": {
+      "url": "https://www.openstreetmap.org/relation/7397077",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Pian delle Vescole – Campodonico",
+      "quote": "OpenStreetMap hiking route 7397077 · ref 135 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-campodonico-val-del-pero-135a": {
+      "url": "https://www.openstreetmap.org/relation/7397087",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Campodonico – Val del Pero",
+      "quote": "OpenStreetMap hiking route 7397087 · ref 135A · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-stele-del-soldato-ripetitore-vvf-212": {
+      "url": "https://www.openstreetmap.org/relation/7397275",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Strada dei Renacci",
+      "quote": "OpenStreetMap hiking route 7397275 · name Strada dei Renacci · ref 212 · to Intersezione percorso 210 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-valsorda-troscia-valmare-247": {
+      "url": "https://www.openstreetmap.org/relation/7397960",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Valsorda – Troscia Valmare",
+      "quote": "OpenStreetMap hiking route 7397960 · ref 247 · to Troscia Valmare · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-monumento-ai-caduti-valle-di-campolungo-220a": {
+      "url": "https://www.openstreetmap.org/relation/7398042",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Monumento ai Caduti – Valle di Campolungo",
+      "quote": "OpenStreetMap hiking route 7398042 · ref 220A · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-castagna-chiesa-di-santa-maria-assunta-273a": {
+      "url": "https://www.openstreetmap.org/relation/7403203",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Castagna – Chiesa di Santa Maria Assunta",
+      "quote": "OpenStreetMap hiking route 7403203 · ref 273A · operator Club Alpino Italiano · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-la-morca-prato-pero-274b": {
+      "url": "https://www.openstreetmap.org/relation/7403237",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "La Morca – Prato Pero",
+      "quote": "OpenStreetMap hiking route 7403237 · ref 274B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-eremo-della-madonna-di-valcora-spindoli-272": {
+      "url": "https://www.openstreetmap.org/relation/7403313",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Eremo della Madonna di Valcora – Spindoli",
+      "quote": "OpenStreetMap hiking route 7403313 · ref 272 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-localita-bussi-grotta-dei-fucili-269": {
+      "url": "https://www.openstreetmap.org/relation/7403614",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Località Bussi – Grotta dei Fucili",
+      "quote": "OpenStreetMap hiking route 7403614 · ref 269 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-chiesa-del-santissimo-crocifisso-caspucce-242e": {
+      "url": "https://www.openstreetmap.org/relation/7405520",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Chiesa del Santissimo Crocifisso – Caspucce",
+      "quote": "OpenStreetMap hiking route 7405520 · ref 242E · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-rifugio-valle-scurosa-forra-lu-bottaone-214": {
+      "url": "https://www.openstreetmap.org/relation/7407801",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Rifugio Valle Scurosa – Forra Lu Bottaone",
+      "quote": "OpenStreetMap hiking route 7407801 · ref 214 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-forcatura-round-216": {
+      "url": "https://www.openstreetmap.org/relation/7407891",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Forcatura – Forcatura",
+      "quote": "OpenStreetMap hiking route 7407891 · ref 216 · operator Club Alpino Italiano · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-casarocco-piano-del-sasso-270c": {
+      "url": "https://www.openstreetmap.org/relation/7407915",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Casarocco – Piano del Sasso",
+      "quote": "OpenStreetMap hiking route 7407915 · ref 270C · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-valrapara-borgo-tufico-157": {
+      "url": "https://www.openstreetmap.org/relation/7423065",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Valrapara – Borgo Tufico",
+      "quote": "OpenStreetMap hiking route 7423065 · ref 157 · to Borgo Tufico · operator Parco Gola della Rossa e Frasassi · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-moscano-baracca-147a": {
+      "url": "https://www.openstreetmap.org/relation/7423229",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Moscano – Baracca",
+      "quote": "OpenStreetMap hiking route 7423229 · ref 147A · to Moscano · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-caprareccia-round-116": {
+      "url": "https://www.openstreetmap.org/relation/7423501",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Caprareccia – Caprareccia",
+      "quote": "OpenStreetMap hiking route 7423501 · ref 116 · to Caprareccia · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-casetta-castagneto-115": {
+      "url": "https://www.openstreetmap.org/relation/7423502",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Casetta – Castagneto",
+      "quote": "OpenStreetMap hiking route 7423502 · ref 115 · to Casetta bivio 111, 116A · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-vinano-rastia-163": {
+      "url": "https://www.openstreetmap.org/relation/7426214",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Vinano – Rastia",
+      "quote": "OpenStreetMap hiking route 7426214 · ref 163 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-aie-di-macciano-forra-bocca-de-pecu-172": {
+      "url": "https://www.openstreetmap.org/relation/7426928",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Aie di Macciano – Forra Bocca de Pecu",
+      "quote": "OpenStreetMap hiking route 7426928 · ref 172 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-pian-dell-elmo-frattucce-177": {
+      "url": "https://www.openstreetmap.org/relation/7427013",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Pian dell'Elmo – Frattucce",
+      "quote": "OpenStreetMap hiking route 7427013 · ref 177 · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-poggio-san-vicino-vigne-178b": {
+      "url": "https://www.openstreetmap.org/relation/7427572",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Poggio San Vicino – Vigne",
+      "quote": "OpenStreetMap hiking route 7427572 · ref 178B · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-varano-round-svc": {
+      "url": "https://www.openstreetmap.org/relation/10004403",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Varano – Varano",
+      "quote": "OpenStreetMap hiking route 10004403 · ref SVC · to Campodiegoli · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": {
+      "url": "https://www.openstreetmap.org/relation/16810278",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "Chiesa Madonna del Monte – Madonna della Neve",
+      "quote": "OpenStreetMap hiking route 16810278 · ref 206A · to Crossodromo di San Severino Marche · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
+    },
+    "apennines-san-pacifico-buca-del-terremoto-206": {
+      "url": "https://www.openstreetmap.org/relation/16810331",
+      "publisher": "Club Alpino Italiano (CAI) and the Marche and Umbria path networks, as mapped on OpenStreetMap",
+      "name": "San Pacifico – Buca del Terremoto",
+      "quote": "OpenStreetMap hiking route 16810331 · ref 206 · to Buca del Terremoto · operator Club Alpino Italiano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T18:09:20Z"
     }
   }
 }

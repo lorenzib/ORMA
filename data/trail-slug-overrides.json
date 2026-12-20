@@ -17257,6 +17257,181 @@
       "name": "Forêt du Défens loop from La Lieutenante",
       "slug": "foret-du-defens-loop-from-la-lieutenante",
       "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
+    },
+    "apennines-gola-della-rossa-valico-colle-di-cupi-107a": {
+      "name": "Valico Colle di Cupi from Gola della Rossa",
+      "slug": "valico-colle-di-cupi-from-gola-della-rossa",
+      "gloss": "waymarked path 107A from Gola della Rossa up through the woods past Rifugio Morettini to Valico Colle di Cupi, and back the same way"
+    },
+    "apennines-falaschier-valico-di-castelletta-108": {
+      "name": "Valico di Castelletta from Falaschier",
+      "slug": "valico-di-castelletta-from-falaschier",
+      "gloss": "waymarked path 108 from Falaschier down through the woods past Eremo di Grottafucile to Valico di Castelletta, and back the same way"
+    },
+    "apennines-avacelli-case-brega-141": {
+      "name": "Case Brega from Avacelli",
+      "slug": "case-brega-from-avacelli",
+      "gloss": "waymarked path 141 from Avacelli up through the woods past Chiesa di Sant'Ansovino to Case Brega, and back the same way"
+    },
+    "apennines-genga-passo-di-monte-frasassi-121": {
+      "name": "Passo di Monte Frasassi from Genga",
+      "slug": "passo-di-monte-frasassi-from-genga",
+      "gloss": "waymarked path 121 from Genga up across open slopes and pastures past Chiesa Di San Cristoforo A Vallemania to Passo di Monte Frasassi, and back the same way"
+    },
+    "apennines-campodiegoli-passo-croce-d-appennino-126": {
+      "name": "Passo Croce d'Appennino from Campodiegoli",
+      "slug": "passo-croce-d-appennino-from-campodiegoli",
+      "gloss": "CAI path 126 from Campodiegoli up through the woods to Passo Croce d'Appennino, and back the same way"
+    },
+    "apennines-san-cassiano-sella-monte-pratiozzo-127a": {
+      "name": "Sella Monte Pratiozzo from San Cassiano",
+      "slug": "sella-monte-pratiozzo-from-san-cassiano",
+      "gloss": "CAI path 127A from San Cassiano up across open slopes and pastures past La Sforcatura to Sella Monte Pratiozzo, and back the same way"
+    },
+    "apennines-sorgente-di-valleremita-piano-marruga-100b": {
+      "name": "Piano Marruga from Sorgente di Valleremita",
+      "slug": "piano-marruga-from-sorgente-di-valleremita",
+      "gloss": "CAI path 100B from Sorgente di Valleremita up through the woods to Piano Marruga, and back the same way"
+    },
+    "apennines-castiglioni-collepaganello-134": {
+      "name": "Collepaganello from Castiglioni",
+      "slug": "collepaganello-from-castiglioni",
+      "gloss": "CAI path 134 from Castiglioni up through the woods past Chiesa di San Giovanni Decollato (nuova) to Collepaganello, and back the same way"
+    },
+    "apennines-rifugio-chiesetta-eremo-di-serrasanta-207": {
+      "name": "Eremo di Serrasanta from Rifugio Chiesetta",
+      "slug": "eremo-di-serrasanta-from-rifugio-chiesetta",
+      "gloss": "CAI path 207 from Rifugio Chiesetta up through the woods past Madonnina, Monte Serra Santa - Cima Nord and Monte Serra Santa to Eremo di Serrasanta, and back the same way"
+    },
+    "apennines-monumento-ai-caduti-monte-maggio-124": {
+      "name": "Monte Maggio from Monumento ai Caduti",
+      "slug": "monte-maggio-from-monumento-ai-caduti",
+      "gloss": "CAI path 124 from Monumento ai Caduti up through woods and clearings to Monte Maggio, and back the same way"
+    },
+    "apennines-cacciano-monte-maggio-125": {
+      "name": "Monte Maggio from Cacciano",
+      "slug": "monte-maggio-from-cacciano",
+      "gloss": "CAI path 125 from Cacciano up through the woods past Sforcatura di Cacciano to Monte Maggio, and back the same way"
+    },
+    "apennines-pian-delle-vescole-campodonico-135": {
+      "name": "Campodonico from Pian delle Vescole",
+      "slug": "campodonico-from-pian-delle-vescole",
+      "gloss": "CAI path 135 from Pian delle Vescole down through woods and clearings past Cascata Bassa to Campodonico, and back the same way"
+    },
+    "apennines-campodonico-val-del-pero-135a": {
+      "name": "Val del Pero from Campodonico",
+      "slug": "val-del-pero-from-campodonico",
+      "gloss": "CAI path 135A from Campodonico up through the woods to Val del Pero, and back the same way"
+    },
+    "apennines-stele-del-soldato-ripetitore-vvf-212": {
+      "name": "Ripetitore VVF from Stele del Soldato",
+      "slug": "ripetitore-vvf-from-stele-del-soldato",
+      "gloss": "CAI path 212 from Stele del Soldato up through the woods past Grotta della Miniera, Ruderi and Complesso Cava del Ferro (ingresso) to Ripetitore VVF, and back the same way"
+    },
+    "apennines-valsorda-troscia-valmare-247": {
+      "name": "Troscia Valmare from Valsorda",
+      "slug": "troscia-valmare-from-valsorda",
+      "gloss": "CAI path 247 from Valsorda along across open slopes and pastures past Grotta della Caciera, Rifugio CAI Monte Maggio and Grotta delle Condotte to Troscia Valmare, and back the same way"
+    },
+    "apennines-monumento-ai-caduti-valle-di-campolungo-220a": {
+      "name": "Valle di Campolungo from Monumento ai Caduti",
+      "slug": "valle-di-campolungo-from-monumento-ai-caduti",
+      "gloss": "CAI path 220A from Monumento ai Caduti up through woods and clearings to Valle di Campolungo, and back the same way"
+    },
+    "apennines-castagna-chiesa-di-santa-maria-assunta-273a": {
+      "name": "Chiesa di Santa Maria Assunta from Castagna",
+      "slug": "chiesa-di-santa-maria-assunta-from-castagna",
+      "gloss": "CAI path 273A from Castagna along through the woods to Chiesa di Santa Maria Assunta, and back the same way"
+    },
+    "apennines-la-morca-prato-pero-274b": {
+      "name": "Prato Pero from La Morca",
+      "slug": "prato-pero-from-la-morca",
+      "gloss": "CAI path 274B from La Morca up through the woods past Corneto to Prato Pero, and back the same way"
+    },
+    "apennines-eremo-della-madonna-di-valcora-spindoli-272": {
+      "name": "Spindoli from Eremo della Madonna di Valcora",
+      "slug": "spindoli-from-eremo-della-madonna-di-valcora",
+      "gloss": "CAI path 272 from Eremo della Madonna di Valcora along through the woods to Spindoli, and back the same way"
+    },
+    "apennines-localita-bussi-grotta-dei-fucili-269": {
+      "name": "Grotta dei Fucili from Località Bussi",
+      "slug": "grotta-dei-fucili-from-localita-bussi",
+      "gloss": "CAI path 269 from Località Bussi up through the woods to Grotta dei Fucili, and back the same way"
+    },
+    "apennines-chiesa-del-santissimo-crocifisso-caspucce-242e": {
+      "name": "Caspucce from Chiesa del Santissimo Crocifisso",
+      "slug": "caspucce-from-chiesa-del-santissimo-crocifisso",
+      "gloss": "CAI path 242E from Chiesa del Santissimo Crocifisso up through woods and clearings past Chiesa di San Severo to Caspucce, and back the same way"
+    },
+    "apennines-rifugio-valle-scurosa-forra-lu-bottaone-214": {
+      "name": "Forra Lu Bottaone from Rifugio Valle Scurosa",
+      "slug": "forra-lu-bottaone-from-rifugio-valle-scurosa",
+      "gloss": "CAI path 214 from Rifugio Valle Scurosa up through the woods to Forra Lu Bottaone, and back the same way"
+    },
+    "apennines-forcatura-round-216": {
+      "name": "Forcatura round",
+      "slug": "forcatura-round",
+      "gloss": "CAI path 216, a waymarked loop from Forcatura through woods and clearings, back to the start"
+    },
+    "apennines-casarocco-piano-del-sasso-270c": {
+      "name": "Piano del Sasso from Casarocco",
+      "slug": "piano-del-sasso-from-casarocco",
+      "gloss": "CAI path 270C from Casarocco up through the woods past Rocca di Santa Lucia to Piano del Sasso, and back the same way"
+    },
+    "apennines-valrapara-borgo-tufico-157": {
+      "name": "Borgo Tufico from Valrapara",
+      "slug": "borgo-tufico-from-valrapara",
+      "gloss": "waymarked path 157 from Valrapara along across open slopes and pastures to Borgo Tufico, and back the same way"
+    },
+    "apennines-moscano-baracca-147a": {
+      "name": "Baracca from Moscano",
+      "slug": "baracca-from-moscano",
+      "gloss": "CAI path 147A from Moscano up across open slopes and pastures to Baracca, and back the same way"
+    },
+    "apennines-caprareccia-round-116": {
+      "name": "Caprareccia round",
+      "slug": "caprareccia-round",
+      "gloss": "CAI path 116, a waymarked loop from Caprareccia across open slopes and pastures past Eremo Dell'Acquarella, Antro del Cavolo and Riparo Naturale, back to the start"
+    },
+    "apennines-casetta-castagneto-115": {
+      "name": "Castagneto from Casetta",
+      "slug": "castagneto-from-casetta",
+      "gloss": "CAI path 115 from Casetta down through the woods to Castagneto, and back the same way"
+    },
+    "apennines-vinano-rastia-163": {
+      "name": "Rastia from Vinano",
+      "slug": "rastia-from-vinano",
+      "gloss": "CAI path 163 from Vinano along across open slopes and pastures past Madonna degli Scout and Chiesa di San Fortunato al Colle to Rastia, and back the same way"
+    },
+    "apennines-aie-di-macciano-forra-bocca-de-pecu-172": {
+      "name": "Forra Bocca de Pecu from Aie di Macciano",
+      "slug": "forra-bocca-de-pecu-from-aie-di-macciano",
+      "gloss": "CAI path 172 from Aie di Macciano down across open slopes and pastures to Forra Bocca de Pecu, and back the same way"
+    },
+    "apennines-pian-dell-elmo-frattucce-177": {
+      "name": "Frattucce from Pian dell'Elmo",
+      "slug": "frattucce-from-pian-dell-elmo",
+      "gloss": "CAI path 177 from Pian dell'Elmo down through the woods to Frattucce, and back the same way"
+    },
+    "apennines-poggio-san-vicino-vigne-178b": {
+      "name": "Vigne from Poggio San Vicino",
+      "slug": "vigne-from-poggio-san-vicino",
+      "gloss": "CAI path 178B from Poggio San Vicino up through the woods past Collina to Vigne, and back the same way"
+    },
+    "apennines-varano-round-svc": {
+      "name": "Varano round",
+      "slug": "varano-round",
+      "gloss": "waymarked path SVC, a waymarked loop from Varano through woods and clearings past Cimetta, back to the start"
+    },
+    "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a": {
+      "name": "Madonna della Neve from Chiesa Madonna del Monte",
+      "slug": "madonna-della-neve-from-chiesa-madonna-del-monte",
+      "gloss": "CAI path 206A from Chiesa Madonna del Monte up through the woods to Madonna della Neve, and back the same way"
+    },
+    "apennines-san-pacifico-buca-del-terremoto-206": {
+      "name": "Buca del Terremoto from San Pacifico",
+      "slug": "buca-del-terremoto-from-san-pacifico",
+      "gloss": "CAI path 206 from San Pacifico up through the woods to Buca del Terremoto, and back the same way"
     }
   }
 }

@@ -1027,8 +1027,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 3556 and 3554 with more walks in Provence & Côte d’Azur: the red
     // rocks of the Estérel above the sea, and the lakes and oak woods of
     // the Pays de Fayence.
-    expect(catalogue).toHaveLength(3556);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3554);
+    // Then 3591 and 3589 with 35 walks on waymarked OSM/CAI paths in the
+    // Umbria–Marche Apennines (San Vicino, Frasassi, Fabriano) (Apennines
+    // OSM batch 4).
+    expect(catalogue).toHaveLength(3591);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3589);
   });
 
   test('requires the artwork the public trail page needs',()=>{
