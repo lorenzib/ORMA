@@ -1,0 +1,15 @@
+// piedmont-chiosso-superiore-alpeggio-gias-vecchio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T05 from Chiosso Superiore up across open slopes and pastures past Grange Costabella to Alpeggio Gias Vecchio, and back the same way": "il sentiero T05 da Chiosso Superiore su pendii aperti e pascoli passando per Grange Costabella fino all’Alpeggio Gias Vecchio, e ritorno per la stessa via",
+  "Waymarked path T05 from Chiosso Superiore up across open slopes and pastures past Grange Costabella to Alpeggio Gias Vecchio, and back the same way: 5.6 km there and back with 559 m of climb, about 3 h 40.": "Il sentiero T05 da Chiosso Superiore su pendii aperti e pascoli passando per Grange Costabella fino all’Alpeggio Gias Vecchio, e ritorno per la stessa via: 5,6 km andata e ritorno con 559 m di dislivello, circa 3 h 40.",
+  "Start at Chiosso Superiore: 2.8 km and about 559 m up to Alpeggio Gias Vecchio, then the same way back, about 3 h 40 in all, measured by ORMA. The top is at about 2,257 m, where snow lies late: a walk for summer and early autumn.": "Parti da Chiosso Superiore: 2,8 km e circa 559 m di salita fino all’Alpeggio Gias Vecchio, poi ritorno per la stessa via, circa 3 h 40 in tutto, misurati da ORMA. Il punto più alto è a circa 2.257 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Chiosso Superiore, Elva, where waymarked path T05 starts": "Chiosso Superiore, Elva, dove parte il sentiero T05",
+  "Route map of Alpeggio Gias Vecchio from Chiosso Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiosso Superiore all’Alpeggio Gias Vecchio: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Chiosso Superiore (Elva), at about 1,694 m. The red and white signs for waymarked path T05 start here.": "Parti da Chiosso Superiore (Elva), a circa 1.694 m. Qui partono i segnavia bianco-rossi del sentiero T05.",
+  "Follow the signs for waymarked path T05 past Grange Costabella to Alpeggio Gias Vecchio. Come back the same way.": "Segui i segnavia del sentiero T05 passando per Grange Costabella fino all’Alpeggio Gias Vecchio. Torna per la stessa via.",
+  "Waymarked path T05 signs at Chiosso Superiore; Grange Costabella; Alpeggio Gias Vecchio; back the same way.": "Segnavia del sentiero T05 a Chiosso Superiore; Grange Costabella; Alpeggio Gias Vecchio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

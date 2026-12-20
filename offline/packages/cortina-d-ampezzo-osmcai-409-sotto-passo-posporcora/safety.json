@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.555276,
     "lng": 12.113143,
-    "label": "The car park at A Monte Lago Ghedina"
+    "label": "The car park at Cadin di Sopra"
   },
   "waypoints": [
     {
@@ -45,13 +45,13 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-19",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Sotto Passo Posporcora from A Monte Lago Ghedina": "Sotto Passo Posporcora da A Monte Lago Ghedina",
-    "The car park at A Monte Lago Ghedina": "Il parcheggio di A Monte Lago Ghedina",
+    "Sotto Passo Posporcora from Cadin di Sopra": "Sotto Passo Posporcora da Cadin di Sopra",
+    "The car park at Cadin di Sopra": "Il parcheggio di Cadin di Sopra",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park.": "Il Parco delle Dolomiti d’Ampezzo chiede i cani al guinzaglio in tutto il parco."
   }

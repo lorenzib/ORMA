@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-hameau-de-la-mourre-les-cabrettes-la-garde-freinet",
+  "distanceKm": 9.4,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 322
+    },
+    {
+      "km": 0.7,
+      "elev": 332
+    },
+    {
+      "km": 1.2,
+      "elev": 363
+    },
+    {
+      "km": 1.4,
+      "elev": 345
+    },
+    {
+      "km": 2.2,
+      "elev": 315
+    },
+    {
+      "km": 2.9,
+      "elev": 276
+    },
+    {
+      "km": 3.6,
+      "elev": 252
+    },
+    {
+      "km": 4.3,
+      "elev": 281
+    },
+    {
+      "km": 5,
+      "elev": 274
+    },
+    {
+      "km": 5.6,
+      "elev": 252
+    },
+    {
+      "km": 6.3,
+      "elev": 188
+    },
+    {
+      "km": 7,
+      "elev": 158
+    },
+    {
+      "km": 7.3,
+      "elev": 155
+    },
+    {
+      "km": 7.7,
+      "elev": 204
+    },
+    {
+      "km": 8.4,
+      "elev": 262
+    },
+    {
+      "km": 9.2,
+      "elev": 318
+    },
+    {
+      "km": 9.4,
+      "elev": 322
+    }
+  ]
+}

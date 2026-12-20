@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bardonecchia-alpeggio-pian-delle-stelle",
+  "distanceKm": 10,
+  "ascentM": 794,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1317
+    },
+    {
+      "km": 0.8,
+      "elev": 1415
+    },
+    {
+      "km": 1.5,
+      "elev": 1577
+    },
+    {
+      "km": 2.3,
+      "elev": 1696
+    },
+    {
+      "km": 3.1,
+      "elev": 1811
+    },
+    {
+      "km": 3.8,
+      "elev": 1925
+    },
+    {
+      "km": 4.6,
+      "elev": 2060
+    },
+    {
+      "km": 5,
+      "elev": 2120
+    },
+    {
+      "km": 5.2,
+      "elev": 2097
+    },
+    {
+      "km": 6,
+      "elev": 1950
+    },
+    {
+      "km": 6.7,
+      "elev": 1870
+    },
+    {
+      "km": 7.5,
+      "elev": 1723
+    },
+    {
+      "km": 8.3,
+      "elev": 1610
+    },
+    {
+      "km": 9,
+      "elev": 1463
+    },
+    {
+      "km": 9.8,
+      "elev": 1327
+    },
+    {
+      "km": 10,
+      "elev": 1317
+    }
+  ]
+}

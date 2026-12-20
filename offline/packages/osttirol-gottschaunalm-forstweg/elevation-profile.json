@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-gottschaunalm-forstweg",
+  "distanceKm": 10.1,
+  "ascentM": 541,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1419
+    },
+    {
+      "km": 0.8,
+      "elev": 1518
+    },
+    {
+      "km": 1.5,
+      "elev": 1597
+    },
+    {
+      "km": 2.3,
+      "elev": 1679
+    },
+    {
+      "km": 3.1,
+      "elev": 1737
+    },
+    {
+      "km": 3.8,
+      "elev": 1839
+    },
+    {
+      "km": 4.6,
+      "elev": 1997
+    },
+    {
+      "km": 4.7,
+      "elev": 2017
+    },
+    {
+      "km": 5.4,
+      "elev": 2017
+    },
+    {
+      "km": 6.1,
+      "elev": 1889
+    },
+    {
+      "km": 6.9,
+      "elev": 1785
+    },
+    {
+      "km": 7.7,
+      "elev": 1707
+    },
+    {
+      "km": 8.4,
+      "elev": 1621
+    },
+    {
+      "km": 9.2,
+      "elev": 1581
+    },
+    {
+      "km": 10,
+      "elev": 1443
+    },
+    {
+      "km": 10.1,
+      "elev": 1419
+    }
+  ]
+}

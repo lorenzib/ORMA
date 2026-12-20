@@ -49,7 +49,7 @@ describe('the dog tab', () => {
     expect(page.querySelector('[data-dog-save]').textContent).toBe('Save Pippy’s profile');
     // No walks yet: the empty card, and no week strip saying it again.
     expect(page.querySelector('.dg-week')).toBeNull();
-    expect(page.querySelector('.dg-walk--empty').getAttribute('href')).toBe('walk.html');
+    expect(page.querySelector('.dg-walk--empty').getAttribute('href')).toBe('journal.html');
     expect([...page.querySelectorAll('.dg-row')].map(a => a.getAttribute('href'))).toEqual(['safety-guide.html', 'settings.html', 'about.html']);
   });
 

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-peracque-villanuova-sul-clisi-peracque-madonna-della-neve-sel",
+  "distanceKm": 6.3,
+  "ascentM": 445,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 518
+    },
+    {
+      "km": 0.5,
+      "elev": 594
+    },
+    {
+      "km": 1,
+      "elev": 704
+    },
+    {
+      "km": 1.4,
+      "elev": 824
+    },
+    {
+      "km": 1.9,
+      "elev": 842
+    },
+    {
+      "km": 2.4,
+      "elev": 897
+    },
+    {
+      "km": 2.7,
+      "elev": 942
+    },
+    {
+      "km": 2.9,
+      "elev": 927
+    },
+    {
+      "km": 3.4,
+      "elev": 890
+    },
+    {
+      "km": 3.8,
+      "elev": 856
+    },
+    {
+      "km": 4.3,
+      "elev": 802
+    },
+    {
+      "km": 4.8,
+      "elev": 707
+    },
+    {
+      "km": 5.3,
+      "elev": 622
+    },
+    {
+      "km": 5.7,
+      "elev": 578
+    },
+    {
+      "km": 6.2,
+      "elev": 533
+    },
+    {
+      "km": 6.3,
+      "elev": 518
+    }
+  ]
+}

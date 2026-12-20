@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "borso-del-grappa-osmcai-196-casera-de-usea",
-  "name": "Casera de Usea from Nei Pressi della Chiesa",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:07:57.022Z",
+  "name": "Casera de Usea from Viei",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:44:09.188Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 535653,
+  "packageBytes": 535501,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81933,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casera de Usea from Nei Pressi della Chiesa OSM offline map",
+      "label": "Casera de Usea from Viei OSM offline map",
       "url": "map.svg",
-      "bytes": 304061,
-      "sha256": "12588ef583efefb99b2b29fdac3a3e6f07a23895118140b8591cd3189dfa0d4c"
+      "bytes": 304023,
+      "sha256": "3c9cb03de27ba94d3e4c1d176c9eb6f0e4895fca448fa2dcfc2df5f8f1885efa"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casera de Usea from Nei Pressi della Chiesa route",
+      "label": "Casera de Usea from Viei route",
       "url": "route.geojson",
-      "bytes": 25252,
-      "sha256": "77a2ff42a8e34cf3cc8f01e23de4b624e00b5fc81668acca121178256e959c16"
+      "bytes": 25233,
+      "sha256": "4097b7143da591ea89a41bacb44416ab3533af1d8a2b81051d5f0fa2acbc90f1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casera de Usea from Nei Pressi della Chiesa routable footpath corridor",
+      "label": "Casera de Usea from Viei routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 81597,
-      "sha256": "7b03f6adad3f211b3b05ebcc5f6f4ca2812a6fb43ffb6fb9fc3e9bae3ad481a9"
+      "sha256": "28a1960d99c4288a253465210f1c6ea0deeca9ba3772eb983fa4157be6e2895b"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casera de Usea from Nei Pressi della Chiesa stored route elevation profile",
+      "label": "Casera de Usea from Viei stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 935,
       "sha256": "f99bab6487e58c244c7d465131f7d6b84b5126915740efee0357c26bc4d5e82f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casera de Usea from Nei Pressi della Chiesa safety information",
+      "label": "Casera de Usea from Viei safety information",
       "url": "safety.json",
-      "bytes": 2575,
-      "sha256": "e0edfcdf3774a6497037eac22dff44054967b4228abdc1d80c73ec8ae1c9c47a"
+      "bytes": 2480,
+      "sha256": "728bb1991127aa3752d9254343f2fba2cddce74daccbcd030b3d86e9ca11d402"
     }
   ]
 }

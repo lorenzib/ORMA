@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-416-lago-ghedina",
-  "name": "Lago Ghedina from Verso Lago Ghedina",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:12:16.426Z",
+  "name": "Lago Ghedina from Brite de Val",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:45:49.791Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 288304,
+  "packageBytes": 288256,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.55159,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lago Ghedina from Verso Lago Ghedina OSM offline map",
+      "label": "Lago Ghedina from Brite de Val OSM offline map",
       "url": "map.svg",
-      "bytes": 123265,
-      "sha256": "2c62988a40a796eb616036594d74797663283dc2729f38444274c93a1519b3cc"
+      "bytes": 123253,
+      "sha256": "87ff252aa4f521a40c36089127e9823cd6f1c9417ef7ef0ede7d297ee792e55e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lago Ghedina from Verso Lago Ghedina route",
+      "label": "Lago Ghedina from Brite de Val route",
       "url": "route.geojson",
-      "bytes": 13852,
-      "sha256": "733dc37b694e894b5e9088243011b8d46ab69c04ca1fac526853cfbb5585ccde"
+      "bytes": 13846,
+      "sha256": "496599149da2bebb28d6938755de385dca1460fc2725a9f1b134f554c4ca6d5a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lago Ghedina from Verso Lago Ghedina routable footpath corridor",
+      "label": "Lago Ghedina from Brite de Val routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27260,
-      "sha256": "2073c8e31f19987646d0df7137da6bbc75f7d2434b985e78c09955417e6d9afc"
+      "sha256": "ae2d9916776e175549010b51cbff8627e226d3314d08dfa710ef8d6fcdc4df0f"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lago Ghedina from Verso Lago Ghedina stored route elevation profile",
+      "label": "Lago Ghedina from Brite de Val stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 903,
       "sha256": "b180178d1b3d49a2508e3e0d25d95b3107f0f0b5c5a586fb5204da9e9fcb8e1b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lago Ghedina from Verso Lago Ghedina safety information",
+      "label": "Lago Ghedina from Brite de Val safety information",
       "url": "safety.json",
-      "bytes": 1791,
-      "sha256": "46ed0ff27fdb7018df1b7ce1d507c251caa9275495d4134766203b575ea5234f"
+      "bytes": 1761,
+      "sha256": "2d848191525cbda4257dd1cc74df83c190c3e7cc31aa84b2768bd9e65cfccc4f"
     }
   ]
 }

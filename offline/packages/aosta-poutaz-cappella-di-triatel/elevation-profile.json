@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-poutaz-cappella-di-triatel",
+  "distanceKm": 2.9,
+  "ascentM": 523,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1046
+    },
+    {
+      "km": 0.2,
+      "elev": 1134
+    },
+    {
+      "km": 0.5,
+      "elev": 1209
+    },
+    {
+      "km": 0.7,
+      "elev": 1298
+    },
+    {
+      "km": 0.9,
+      "elev": 1376
+    },
+    {
+      "km": 1.1,
+      "elev": 1487
+    },
+    {
+      "km": 1.3,
+      "elev": 1556
+    },
+    {
+      "km": 1.4,
+      "elev": 1578
+    },
+    {
+      "km": 1.5,
+      "elev": 1566
+    },
+    {
+      "km": 1.7,
+      "elev": 1513
+    },
+    {
+      "km": 2,
+      "elev": 1395
+    },
+    {
+      "km": 2.2,
+      "elev": 1309
+    },
+    {
+      "km": 2.4,
+      "elev": 1223
+    },
+    {
+      "km": 2.6,
+      "elev": 1153
+    },
+    {
+      "km": 2.8,
+      "elev": 1067
+    },
+    {
+      "km": 2.9,
+      "elev": 1046
+    }
+  ]
+}

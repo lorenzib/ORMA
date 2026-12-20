@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-fornalei-alpe-forcola",
+  "distanceKm": 5.4,
+  "ascentM": 725,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1080
+    },
+    {
+      "km": 0.4,
+      "elev": 1142
+    },
+    {
+      "km": 0.8,
+      "elev": 1240
+    },
+    {
+      "km": 1.2,
+      "elev": 1344
+    },
+    {
+      "km": 1.6,
+      "elev": 1457
+    },
+    {
+      "km": 2,
+      "elev": 1606
+    },
+    {
+      "km": 2.5,
+      "elev": 1718
+    },
+    {
+      "km": 2.7,
+      "elev": 1781
+    },
+    {
+      "km": 2.8,
+      "elev": 1748
+    },
+    {
+      "km": 3.2,
+      "elev": 1632
+    },
+    {
+      "km": 3.6,
+      "elev": 1501
+    },
+    {
+      "km": 4,
+      "elev": 1399
+    },
+    {
+      "km": 4.4,
+      "elev": 1261
+    },
+    {
+      "km": 4.8,
+      "elev": 1152
+    },
+    {
+      "km": 5.3,
+      "elev": 1087
+    },
+    {
+      "km": 5.4,
+      "elev": 1080
+    }
+  ]
+}

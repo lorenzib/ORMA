@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monti-pratini-rifugio-monte-vecchio",
+  "distanceKm": 2.8,
+  "ascentM": 186,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 903
+    },
+    {
+      "km": 0.2,
+      "elev": 917
+    },
+    {
+      "km": 0.4,
+      "elev": 950
+    },
+    {
+      "km": 0.5,
+      "elev": 960
+    },
+    {
+      "km": 0.9,
+      "elev": 1022
+    },
+    {
+      "km": 1.2,
+      "elev": 1084
+    },
+    {
+      "km": 1.4,
+      "elev": 1108
+    },
+    {
+      "km": 1.6,
+      "elev": 1084
+    },
+    {
+      "km": 1.9,
+      "elev": 1022
+    },
+    {
+      "km": 2.4,
+      "elev": 960
+    },
+    {
+      "km": 2.5,
+      "elev": 950
+    },
+    {
+      "km": 2.6,
+      "elev": 917
+    },
+    {
+      "km": 2.8,
+      "elev": 903
+    }
+  ]
+}

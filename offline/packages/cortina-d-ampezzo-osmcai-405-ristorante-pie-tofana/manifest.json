@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
-  "name": "Ristorante Piè Tofana loop from Ristorante Piè Tofana",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:15:36.143Z",
+  "name": "Piè Tofana loop",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:45:52.009Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 373613,
+  "packageBytes": 373457,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.52375,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ristorante Piè Tofana loop from Ristorante Piè Tofana OSM offline map",
+      "label": "Piè Tofana loop OSM offline map",
       "url": "map.svg",
-      "bytes": 146414,
-      "sha256": "5df8bb41506cc94c7ff39dfc6319a2f90ce5e3e6c15f5678d596f573ff0dfd80"
+      "bytes": 146336,
+      "sha256": "f2bf1ad1a407f56c7c5754c8a38bd4ad54695329c0fb9ba5169a19dabfc7264f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ristorante Piè Tofana loop from Ristorante Piè Tofana route",
+      "label": "Piè Tofana loop route",
       "url": "route.geojson",
-      "bytes": 23117,
-      "sha256": "5bc742eae117de485bfd62eadd591d064c5601da8e9815186df0a7410b3eda26"
+      "bytes": 23078,
+      "sha256": "0ad2344c7eac5dc181bc6fb29af314f0b975290d3b1e3eb3f61dc2e8a4be73c8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ristorante Piè Tofana loop from Ristorante Piè Tofana routable footpath corridor",
+      "label": "Piè Tofana loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 79134,
-      "sha256": "7eaf991e20200d4162e3f611f4cf21f99064f00f574696797f7e6a2945d5387b"
+      "sha256": "86ca873217faad1b062438234b21a47eef9d4920a36ac1f293b272166ffac777"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ristorante Piè Tofana loop from Ristorante Piè Tofana stored route elevation profile",
+      "label": "Piè Tofana loop stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1012,
       "sha256": "fc50ed297d3a00413f7d6bd4924d8d1525462afff5207abbe957df0a3c705d48"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ristorante Piè Tofana loop from Ristorante Piè Tofana safety information",
+      "label": "Piè Tofana loop safety information",
       "url": "safety.json",
-      "bytes": 2703,
-      "sha256": "00ce349acc82735d2b09f09b0fb2b3f7fd6da3004cb63631399cd50a92c1a62b"
+      "bytes": 2664,
+      "sha256": "8cd5731b454e4da394cf66511bf01eb9c848a7d6b157997239b431e1de09dd19"
     }
   ]
 }

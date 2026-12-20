@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-luzzogno-alpe-tranio",
+  "distanceKm": 5.1,
+  "ascentM": 675,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 746
+    },
+    {
+      "km": 0.4,
+      "elev": 857
+    },
+    {
+      "km": 0.8,
+      "elev": 933
+    },
+    {
+      "km": 1.2,
+      "elev": 1033
+    },
+    {
+      "km": 1.5,
+      "elev": 1169
+    },
+    {
+      "km": 1.9,
+      "elev": 1236
+    },
+    {
+      "km": 2.3,
+      "elev": 1341
+    },
+    {
+      "km": 2.5,
+      "elev": 1393
+    },
+    {
+      "km": 2.6,
+      "elev": 1368
+    },
+    {
+      "km": 3,
+      "elev": 1290
+    },
+    {
+      "km": 3.4,
+      "elev": 1197
+    },
+    {
+      "km": 3.8,
+      "elev": 1065
+    },
+    {
+      "km": 4.2,
+      "elev": 979
+    },
+    {
+      "km": 4.5,
+      "elev": 839
+    },
+    {
+      "km": 4.9,
+      "elev": 773
+    },
+    {
+      "km": 5.1,
+      "elev": 746
+    }
+  ]
+}

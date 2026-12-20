@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-font-del-cars-monte-pigna",
+  "distanceKm": 10.6,
+  "ascentM": 642,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1510
+    },
+    {
+      "km": 0.8,
+      "elev": 1649
+    },
+    {
+      "km": 1.6,
+      "elev": 1841
+    },
+    {
+      "km": 2.4,
+      "elev": 1810
+    },
+    {
+      "km": 3.2,
+      "elev": 1812
+    },
+    {
+      "km": 4.1,
+      "elev": 1812
+    },
+    {
+      "km": 4.9,
+      "elev": 1725
+    },
+    {
+      "km": 5.5,
+      "elev": 1735
+    },
+    {
+      "km": 6.4,
+      "elev": 1784
+    },
+    {
+      "km": 6.9,
+      "elev": 1863
+    },
+    {
+      "km": 7.1,
+      "elev": 1847
+    },
+    {
+      "km": 7.9,
+      "elev": 1789
+    },
+    {
+      "km": 8.8,
+      "elev": 1826
+    },
+    {
+      "km": 9.5,
+      "elev": 1725
+    },
+    {
+      "km": 10.3,
+      "elev": 1571
+    },
+    {
+      "km": 10.6,
+      "elev": 1510
+    }
+  ]
+}

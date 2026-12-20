@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fondi-passo-del-giovetto",
+  "distanceKm": 11.7,
+  "ascentM": 509,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1373
+    },
+    {
+      "km": 0.2,
+      "elev": 1372
+    },
+    {
+      "km": 0.9,
+      "elev": 1426
+    },
+    {
+      "km": 1.8,
+      "elev": 1575
+    },
+    {
+      "km": 2.7,
+      "elev": 1608
+    },
+    {
+      "km": 3.6,
+      "elev": 1689
+    },
+    {
+      "km": 4.5,
+      "elev": 1795
+    },
+    {
+      "km": 5.2,
+      "elev": 1835
+    },
+    {
+      "km": 5.7,
+      "elev": 1850
+    },
+    {
+      "km": 6.1,
+      "elev": 1843
+    },
+    {
+      "km": 7,
+      "elev": 1820
+    },
+    {
+      "km": 7.9,
+      "elev": 1721
+    },
+    {
+      "km": 8.8,
+      "elev": 1624
+    },
+    {
+      "km": 9.7,
+      "elev": 1572
+    },
+    {
+      "km": 10.6,
+      "elev": 1472
+    },
+    {
+      "km": 11.5,
+      "elev": 1378
+    },
+    {
+      "km": 11.7,
+      "elev": 1373
+    }
+  ]
+}

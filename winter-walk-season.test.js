@@ -46,13 +46,16 @@ describe('winter walks are offered only in winter', () => {
     expect(trails.map(trail => trail.id).sort()).toEqual([
       'winter-carezza-baita-haeusler-sam',
       'winter-carezza-passeggiata-elisabetta',
+      'winter-fischbachau-tregleralm',
       'winter-kreuth-schwarzentenn',
       'winter-maranza-valle-altafossa',
       'winter-neukirchen-rechtegg-steineralm',
       'winter-neukirchen-siggen-hopffeldboden',
       'winter-pozza-canto-acqua',
+      'winter-sautens-forchetrunde-411',
       'winter-steinegg-osservatorio',
       'winter-voels-voelser-weiher',
+      'winter-wipptal-waldraster-joechl',
     ]);
     trails.forEach(trail => {
       const entry = entries[trail.id];

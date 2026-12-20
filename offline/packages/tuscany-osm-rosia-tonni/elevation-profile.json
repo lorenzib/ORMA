@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rosia-tonni",
+  "distanceKm": 9,
+  "ascentM": 290,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 220
+    },
+    {
+      "km": 0.7,
+      "elev": 308
+    },
+    {
+      "km": 1.4,
+      "elev": 398
+    },
+    {
+      "km": 2.1,
+      "elev": 419
+    },
+    {
+      "km": 2.7,
+      "elev": 366
+    },
+    {
+      "km": 3.5,
+      "elev": 435
+    },
+    {
+      "km": 4.1,
+      "elev": 408
+    },
+    {
+      "km": 4.7,
+      "elev": 410
+    },
+    {
+      "km": 5.4,
+      "elev": 421
+    },
+    {
+      "km": 5.7,
+      "elev": 436
+    },
+    {
+      "km": 6.1,
+      "elev": 396
+    },
+    {
+      "km": 6.8,
+      "elev": 409
+    },
+    {
+      "km": 7.4,
+      "elev": 417
+    },
+    {
+      "km": 8.1,
+      "elev": 334
+    },
+    {
+      "km": 8.8,
+      "elev": 236
+    },
+    {
+      "km": 9,
+      "elev": 220
+    }
+  ]
+}

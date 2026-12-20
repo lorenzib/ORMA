@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-osmcai-405-ristorante-pie-tofana",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-19T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -45,12 +45,12 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-19",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Ristorante Piè Tofana loop from Ristorante Piè Tofana": "Anello Ristorante Piè Tofana da Ristorante Piè Tofana",
+    "Piè Tofana loop": "Anello Ristorante Piè Tofana da Ristorante Piè Tofana",
     "The car park at Ristorante Piè Tofana": "Il parcheggio di Ristorante Piè Tofana",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",

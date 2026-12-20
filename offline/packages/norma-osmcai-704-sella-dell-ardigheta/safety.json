@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "norma-osmcai-704-sella-dell-ardigheta",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 668,
+    "highestPointM": 1249,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 46
+  },
+  "trailhead": {
+    "lat": 41.61905,
+    "lng": 12.988673,
+    "label": "Ospedaletto, where CAI path 704 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Norma asks for dogs on a lead in all public areas.",
+    "About 3.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella dell'Ardigheta from Ospedaletto": "Sella dell'Ardigheta da Ospedaletto",
+    "Ospedaletto, where CAI path 704 begins": "Ospedaletto, dove inizia il sentiero CAI 704",
+    "Norma asks for dogs on a lead in all public areas.": "Norma chiede i cani al guinzaglio in tutte le aree pubbliche.",
+    "About 3.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 3,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

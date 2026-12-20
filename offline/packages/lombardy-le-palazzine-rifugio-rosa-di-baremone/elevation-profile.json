@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-le-palazzine-rifugio-rosa-di-baremone",
+  "distanceKm": 10.7,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1420
+    },
+    {
+      "km": 0.8,
+      "elev": 1465
+    },
+    {
+      "km": 1.4,
+      "elev": 1496
+    },
+    {
+      "km": 1.6,
+      "elev": 1476
+    },
+    {
+      "km": 2.5,
+      "elev": 1422
+    },
+    {
+      "km": 3.3,
+      "elev": 1412
+    },
+    {
+      "km": 4.1,
+      "elev": 1234
+    },
+    {
+      "km": 4.9,
+      "elev": 1087
+    },
+    {
+      "km": 5.4,
+      "elev": 1005
+    },
+    {
+      "km": 5.6,
+      "elev": 1032
+    },
+    {
+      "km": 6.4,
+      "elev": 1193
+    },
+    {
+      "km": 7.2,
+      "elev": 1406
+    },
+    {
+      "km": 8,
+      "elev": 1461
+    },
+    {
+      "km": 8.8,
+      "elev": 1462
+    },
+    {
+      "km": 9.6,
+      "elev": 1467
+    },
+    {
+      "km": 10.5,
+      "elev": 1427
+    },
+    {
+      "km": 10.7,
+      "elev": 1420
+    }
+  ]
+}
