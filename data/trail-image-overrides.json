@@ -1079,17 +1079,19 @@
     },
     {
       "id": "aosta-champagnole-pont-dael",
-      "approvedReviewId": "orma-route-map-aosta-champagnole-pont-dael",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-aosta-champagnole-pont-dael-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/aosta-champagnole-pont-dael-route-map.jpg",
-        "heroImage": "images/trails/aosta-champagnole-pont-dael-route-map.jpg",
-        "imageAlt": "Route map of Pont d’Ael from Champagnole: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/aosta-champagnole-pont-dael-pont-dael.jpg",
+        "heroImage": "images/trails/aosta-champagnole-pont-dael-pont-dael.jpg",
+        "imageAlt": "The great stone wall of the Roman aqueduct bridge at Pont d'Ael, with the hamlet's houses on the wooded slope above",
+        "imageCredit": "The Roman aqueduct bridge of Pont d'Ael",
+        "imageCreditText": "The Roman aqueduct bridge of Pont d'Ael by Enrico Robetto",
+        "imageCreator": "Enrico Robetto",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ponte_Acquedotto_Romano,_seconda_vista.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -1456,17 +1458,19 @@
     },
     {
       "id": "aosta-l-outre-pont-lyveroulaz",
-      "approvedReviewId": "orma-route-map-aosta-l-outre-pont-lyveroulaz",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-aosta-l-outre-pont-lyveroulaz-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/aosta-l-outre-pont-lyveroulaz-route-map.jpg",
-        "heroImage": "images/trails/aosta-l-outre-pont-lyveroulaz-route-map.jpg",
-        "imageAlt": "Route map of Lyveroulaz from L'Outre-Pont: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/aosta-l-outre-pont-lyveroulaz-villeneuve-chapel.jpg",
+        "heroImage": "images/trails/aosta-l-outre-pont-lyveroulaz-villeneuve-chapel.jpg",
+        "imageAlt": "A small pink chapel beside autumn vineyards, with the mountains of the Aosta valley behind",
+        "imageCredit": "A little church above Villeneuve",
+        "imageCreditText": "A little church above Villeneuve by Walk60",
+        "imageCreator": "Walk60",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:CH-Villeneuve-01.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -17144,17 +17148,19 @@
     },
     {
       "id": "lecco-curone-sant-ambrogio-al-monte",
-      "approvedReviewId": "orma-route-map-lecco-curone-sant-ambrogio-al-monte",
-      "approvedAt": "2026-12-11T20:00:00.000Z",
+      "approvedReviewId": "commons-lecco-curone-sant-ambrogio-al-monte-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lecco-curone-sant-ambrogio-al-monte-route-map.jpg",
-        "heroImage": "images/trails/lecco-curone-sant-ambrogio-al-monte-route-map.jpg",
-        "imageAlt": "Route map of Valle del Curone loop from Sant’Ambrogio al Monte: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lecco-curone-sant-ambrogio-al-monte-monte-hamlet-view.jpg",
+        "heroImage": "images/trails/lecco-curone-sant-ambrogio-al-monte-monte-hamlet-view.jpg",
+        "imageAlt": "Autumn woods above the hamlet of Monte and its church, with the wooded hills of Brianza rolling behind",
+        "imageCredit": "The hamlet of Monte above the Curone valley",
+        "imageCreditText": "The hamlet of Monte above the Curone valley by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panoramic_view_on_Monte_(La_Valletta_Brianza).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -20879,17 +20885,19 @@
     },
     {
       "id": "lombardy-algua-pradai",
-      "approvedReviewId": "orma-route-map-lombardy-algua-pradai",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-algua-pradai-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-algua-pradai-route-map.jpg",
-        "heroImage": "images/trails/lombardy-algua-pradai-route-map.jpg",
-        "imageAlt": "Route map of Pradai from Algua: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-algua-pradai-grassy-path-algua.jpg",
+        "heroImage": "images/trails/lombardy-algua-pradai-grassy-path-algua.jpg",
+        "imageAlt": "A grassy path through tall green grass and young trees, with a small sign",
+        "imageCredit": "The path to Pradai",
+        "imageCreditText": "The path to Pradai by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20240622-ambria_spino-092.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -20954,47 +20962,53 @@
     },
     {
       "id": "lombardy-alpe-di-crinco-rifugio-prabello",
-      "approvedReviewId": "orma-route-map-lombardy-alpe-di-crinco-rifugio-prabello",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-alpe-di-crinco-rifugio-prabello-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-route-map.jpg",
-        "heroImage": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-route-map.jpg",
-        "imageAlt": "Route map of Rifugio Prabello from Alpe di Crinco: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-sentiero-delle-espressioni.jpg",
+        "heroImage": "images/trails/lombardy-alpe-di-crinco-rifugio-prabello-sentiero-delle-espressioni.jpg",
+        "imageAlt": "A stone-paved path through the woods, with a carved wooden figure beside it",
+        "imageCredit": "A wood carving on the Sentiero delle Espressioni",
+        "imageCreditText": "A wood carving on the Sentiero delle Espressioni by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:El_pap%C3%A0_l%27%C3%A8_turn%C3%A0_a_c%C3%A0_-_2.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
       "id": "lombardy-alpe-erba-alpe-logone",
-      "approvedReviewId": "orma-route-map-lombardy-alpe-erba-alpe-logone",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-alpe-erba-alpe-logone-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-alpe-erba-alpe-logone-route-map.jpg",
-        "heroImage": "images/trails/lombardy-alpe-erba-alpe-logone-route-map.jpg",
-        "imageAlt": "Route map of Alpe Logone from Alpe Erba: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-alpe-erba-alpe-logone-val-sanagra-track.jpg",
+        "heroImage": "images/trails/lombardy-alpe-erba-alpe-logone-val-sanagra-track.jpg",
+        "imageAlt": "A track curving across a grassy slope with a bench, above the wooded Val Sanagra",
+        "imageCredit": "The forest road above Alpe Erba",
+        "imageCreditText": "The forest road above Alpe Erba by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_on_road_Val_Sanagra_from_Alpe_Erba.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
       "id": "lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
-      "approvedReviewId": "orma-route-map-lombardy-alpe-giumello-alpe-ortighera-san-ulderico",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-alpe-giumello-alpe-ortighera-san-ulderico-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-route-map.jpg",
-        "heroImage": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-route-map.jpg",
-        "imageAlt": "Route map of Alpe Ortighera - San Ulderico from Alpe Giumello: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-giumello-meadows.jpg",
+        "heroImage": "images/trails/lombardy-alpe-giumello-alpe-ortighera-san-ulderico-giumello-meadows.jpg",
+        "imageAlt": "A grassy path climbing open meadows towards a wooded hilltop under a blue sky",
+        "imageCredit": "The path from Pian di Giumello",
+        "imageCreditText": "The path from Pian di Giumello by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Salita_al_Monte_Muggio_da_Pian_di_Giumello.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -21044,17 +21058,19 @@
     },
     {
       "id": "lombardy-alpe-premur-cappella-di-san-rocco",
-      "approvedReviewId": "orma-route-map-lombardy-alpe-premur-cappella-di-san-rocco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-lombardy-alpe-premur-cappella-di-san-rocco-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-alpe-premur-cappella-di-san-rocco-route-map.jpg",
-        "heroImage": "images/trails/lombardy-alpe-premur-cappella-di-san-rocco-route-map.jpg",
-        "imageAlt": "Route map of Cappella di San Rocco from Alpe Premur: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-alpe-premur-cappella-di-san-rocco-val-premur-path.jpg",
+        "heroImage": "images/trails/lombardy-alpe-premur-cappella-di-san-rocco-val-premur-path.jpg",
+        "imageAlt": "A path running beside a stream past stacked firewood and a small house, in a green valley",
+        "imageCredit": "The path beside the stream below Alpe Premur",
+        "imageCreditText": "The path beside the stream below Alpe Premur by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=479003299822868",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -21224,17 +21240,19 @@
     },
     {
       "id": "lombardy-ballabio-sass-quader",
-      "approvedReviewId": "orma-route-map-lombardy-ballabio-sass-quader",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-ballabio-sass-quader-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-ballabio-sass-quader-route-map.jpg",
-        "heroImage": "images/trails/lombardy-ballabio-sass-quader-route-map.jpg",
-        "imageAlt": "Route map of Sass Quader from Ballabio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-ballabio-sass-quader-grigna-meridionale.jpg",
+        "heroImage": "images/trails/lombardy-ballabio-sass-quader-grigna-meridionale.jpg",
+        "imageAlt": "The pale rocky peak of the Grigna Meridionale above green wooded slopes, under white clouds",
+        "imageCredit": "The Grigna Meridionale from Monte Melma",
+        "imageCreditText": "The Grigna Meridionale from Monte Melma by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:View_on_Grigna_Meridionale,_from_Sentiero_Casati,_on_Monte_Melma.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -21809,17 +21827,19 @@
     },
     {
       "id": "lombardy-carenno-pertus",
-      "approvedReviewId": "orma-route-map-lombardy-carenno-pertus",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-carenno-pertus-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-carenno-pertus-route-map.jpg",
-        "heroImage": "images/trails/lombardy-carenno-pertus-route-map.jpg",
-        "imageAlt": "Route map of Pertüs from Carenno: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-carenno-pertus-madonna-del-rosario-chapel.jpg",
+        "heroImage": "images/trails/lombardy-carenno-pertus-madonna-del-rosario-chapel.jpg",
+        "imageAlt": "A small chapel at the top of stone steps in a lane of Carenno, with mountains behind",
+        "imageCredit": "The chapel of the Madonna del Rosario at Carenno",
+        "imageCreditText": "The chapel of the Madonna del Rosario at Carenno by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Madonna_del_Rosario_(Carenno)_01.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22094,17 +22114,19 @@
     },
     {
       "id": "lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
-      "approvedReviewId": "orma-route-map-lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-castello-di-caspoggio-chiesa-in-valmalenco-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-route-map.jpg",
-        "heroImage": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-route-map.jpg",
-        "imageAlt": "Route map of Chiesa in Valmalenco from Castello di Caspoggio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-valmalenco-slopes.jpg",
+        "heroImage": "images/trails/lombardy-castello-di-caspoggio-chiesa-in-valmalenco-valmalenco-slopes.jpg",
+        "imageAlt": "Steep larch and spruce woods with a few huts, under the rocky screes of Valmalenco",
+        "imageCredit": "The wooded slopes above Chiesa in Valmalenco",
+        "imageCreditText": "The wooded slopes above Chiesa in Valmalenco by Gaggi Luca 76",
+        "imageCreator": "Gaggi Luca 76",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:%22IUI%22_CAVE_ESTRAZIONE_PIETRA_OLLARE_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22124,17 +22146,19 @@
     },
     {
       "id": "lombardy-caversano-laghetto-del-pertus",
-      "approvedReviewId": "orma-route-map-lombardy-caversano-laghetto-del-pertus",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-caversano-laghetto-del-pertus-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-caversano-laghetto-del-pertus-route-map.jpg",
-        "heroImage": "images/trails/lombardy-caversano-laghetto-del-pertus-route-map.jpg",
-        "imageAlt": "Route map of Laghetto del Pertüs from Caversano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-caversano-laghetto-del-pertus-madonna-della-cintura.jpg",
+        "heroImage": "images/trails/lombardy-caversano-laghetto-del-pertus-madonna-della-cintura.jpg",
+        "imageAlt": "The small white church of the Madonna della Cintura beside an old stone barn, on a grassy slope",
+        "imageCredit": "The church of the Madonna della Cintura",
+        "imageCreditText": "The church of the Madonna della Cintura by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Madonna_della_Cintura_(Carenno)_07.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22214,17 +22238,19 @@
     },
     {
       "id": "lombardy-chi-de-aca-chiesa",
-      "approvedReviewId": "orma-route-map-lombardy-chi-de-aca-chiesa",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-chi-de-aca-chiesa-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-chi-de-aca-chiesa-route-map.jpg",
-        "heroImage": "images/trails/lombardy-chi-de-aca-chiesa-route-map.jpg",
-        "imageAlt": "Route map of Chiesa from Chi Dé Aca: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-chi-de-aca-chiesa-val-brembilla-shrine.jpg",
+        "heroImage": "images/trails/lombardy-chi-de-aca-chiesa-val-brembilla-shrine.jpg",
+        "imageAlt": "A small cream-coloured shrine with a glazed niche on a stone base, among green trees",
+        "imageCredit": "A shrine near Chi Dé Aca",
+        "imageCreditText": "A shrine near Chi Dé Aca by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210723-pizzo_cerro_hard-113.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22784,17 +22810,19 @@
     },
     {
       "id": "lombardy-fael-rifugio-sec-marisa-consigliere",
-      "approvedReviewId": "orma-route-map-lombardy-fael-rifugio-sec-marisa-consigliere",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-fael-rifugio-sec-marisa-consigliere-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-route-map.jpg",
-        "heroImage": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-route-map.jpg",
-        "imageAlt": "Route map of Rifugio SEC Marisa Consigliere from Fael: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-lake-annone-view.jpg",
+        "heroImage": "images/trails/lombardy-fael-rifugio-sec-marisa-consigliere-lake-annone-view.jpg",
+        "imageAlt": "A wide view over Lake Annone and its villages, with green hills and mountains around",
+        "imageCredit": "Lake Annone from above Civate",
+        "imageCreditText": "Lake Annone from above Civate by Cruccone",
+        "imageCreator": "Cruccone",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Lago_Annone_panorama.JPG",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22949,17 +22977,19 @@
     },
     {
       "id": "lombardy-fraine-chiesa-di-san-michele",
-      "approvedReviewId": "orma-route-map-lombardy-fraine-chiesa-di-san-michele",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-fraine-chiesa-di-san-michele-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-fraine-chiesa-di-san-michele-route-map.jpg",
-        "heroImage": "images/trails/lombardy-fraine-chiesa-di-san-michele-route-map.jpg",
-        "imageAlt": "Route map of Chiesa di San Michele from Fraine: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-fraine-chiesa-di-san-michele-grignaghe-pine-wood.jpg",
+        "heroImage": "images/trails/lombardy-fraine-chiesa-di-san-michele-grignaghe-pine-wood.jpg",
+        "imageAlt": "Tall straight pine trunks over a carpet of needles and mossy stones",
+        "imageCredit": "The pine wood of Grignaghe",
+        "imageCreditText": "The pine wood of Grignaghe by pacj",
+        "imageCreator": "pacj",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pineta_di_Grignaghe(Pisogne)_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -22994,17 +23024,19 @@
     },
     {
       "id": "lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno",
-      "approvedReviewId": "orma-route-map-lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno-route-map.jpg",
-        "heroImage": "images/trails/lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno-route-map.jpg",
-        "imageAlt": "Route map of Rifugio Alpino Gruppo di Polaveno from Gabbiato: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno-polaveno-madonna.jpg",
+        "heroImage": "images/trails/lombardy-gabbiato-rifugio-alpino-gruppo-di-polaveno-polaveno-madonna.jpg",
+        "imageAlt": "A white statue of the Madonna on a stone base in a fenced meadow, with trees around",
+        "imageCredit": "The Madonna statue near Rifugio Gruppo di Polaveno",
+        "imageCreditText": "The Madonna statue near Rifugio Gruppo di Polaveno by xlyz",
+        "imageCreator": "xlyz",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=991874391953428",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -23204,17 +23236,19 @@
     },
     {
       "id": "lombardy-la-forcella-alpe-agoredo",
-      "approvedReviewId": "orma-route-map-lombardy-la-forcella-alpe-agoredo",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-lombardy-la-forcella-alpe-agoredo-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-la-forcella-alpe-agoredo-route-map.jpg",
-        "heroImage": "images/trails/lombardy-la-forcella-alpe-agoredo-route-map.jpg",
-        "imageAlt": "Route map of Alpe Agoredo from La Forcella: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-la-forcella-alpe-agoredo-grassy-ridge-path.jpg",
+        "heroImage": "images/trails/lombardy-la-forcella-alpe-agoredo-grassy-ridge-path.jpg",
+        "imageAlt": "A narrow path along a steep green grassy ridge, with a signpost and clouds above",
+        "imageCredit": "The ridge path near Alpe Agoredo",
+        "imageCreditText": "The ridge path near Alpe Agoredo by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=347245210200338",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -23279,17 +23313,19 @@
     },
     {
       "id": "lombardy-la-rovinata-monte-magnodeno",
-      "approvedReviewId": "orma-route-map-lombardy-la-rovinata-monte-magnodeno",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-la-rovinata-monte-magnodeno-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-la-rovinata-monte-magnodeno-route-map.jpg",
-        "heroImage": "images/trails/lombardy-la-rovinata-monte-magnodeno-route-map.jpg",
-        "imageAlt": "Route map of Monte Magnodeno from La Rovinata: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-la-rovinata-monte-magnodeno-magnodeno-woods.jpg",
+        "heroImage": "images/trails/lombardy-la-rovinata-monte-magnodeno-magnodeno-woods.jpg",
+        "imageAlt": "A path junction in a bright green spring wood",
+        "imageCredit": "The woods on the way to Monte Magnodeno",
+        "imageCreditText": "The woods on the way to Monte Magnodeno by Febelsss",
+        "imageCreator": "Febelsss",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Incrocio_25a.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -23309,17 +23345,19 @@
     },
     {
       "id": "lombardy-laghetto-passo-del-pertus",
-      "approvedReviewId": "orma-route-map-lombardy-laghetto-passo-del-pertus",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-laghetto-passo-del-pertus-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-laghetto-passo-del-pertus-route-map.jpg",
-        "heroImage": "images/trails/lombardy-laghetto-passo-del-pertus-route-map.jpg",
-        "imageAlt": "Route map of Passo del Pertüs from Laghetto: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-laghetto-passo-del-pertus-pertus-footbridge.jpg",
+        "heroImage": "images/trails/lombardy-laghetto-passo-del-pertus-pertus-footbridge.jpg",
+        "imageAlt": "A small wooden footbridge on the path through a green wood",
+        "imageCredit": "The footbridge below Passo del Pertüs",
+        "imageCreditText": "The footbridge below Passo del Pertüs by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210630-pertus_explo-66.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -23384,17 +23422,19 @@
     },
     {
       "id": "lombardy-laorca-monte-melma",
-      "approvedReviewId": "orma-route-map-lombardy-laorca-monte-melma",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-laorca-monte-melma-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-laorca-monte-melma-route-map.jpg",
-        "heroImage": "images/trails/lombardy-laorca-monte-melma-route-map.jpg",
-        "imageAlt": "Route map of Monte Melma from Laorca: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-laorca-monte-melma-lecco-lakes-from-melma.jpg",
+        "heroImage": "images/trails/lombardy-laorca-monte-melma-lecco-lakes-from-melma.jpg",
+        "imageAlt": "Green bushes in the foreground and a wide view over Lake Como, Lake Garlate and the mountains around Lecco",
+        "imageCredit": "The lakes of Lecco from Monte Melma",
+        "imageCreditText": "The lakes of Lecco from Monte Melma by Mario Falcetti",
+        "imageCreator": "Mario Falcetti",
+        "imageLicence": "CC BY 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ballabio_-_Lago_di_Como_dx_e_di_Garlate_sx_dal_Monte_Melma.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -23669,17 +23709,19 @@
     },
     {
       "id": "lombardy-monno-sambucc",
-      "approvedReviewId": "orma-route-map-lombardy-monno-sambucc",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-monno-sambucc-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-monno-sambucc-route-map.jpg",
-        "heroImage": "images/trails/lombardy-monno-sambucc-route-map.jpg",
-        "imageAlt": "Route map of Sambùcc: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-monno-sambucc-monno-view.jpg",
+        "heroImage": "images/trails/lombardy-monno-sambucc-monno-view.jpg",
+        "imageAlt": "The village of Monno and its church on a green slope among woods turning to autumn",
+        "imageCredit": "Monno on its sunny slope",
+        "imageCreditText": "Monno on its sunny slope by Laverominelli",
+        "imageCreator": "Laverominelli",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monno_-_Chiesa_dei_Santi_Pietro_e_Paolo_-_2025-09-29_17-46-26_002.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -24809,17 +24851,19 @@
     },
     {
       "id": "lombardy-passabocche-monte-agolo",
-      "approvedReviewId": "orma-route-map-lombardy-passabocche-monte-agolo",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-passabocche-monte-agolo-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-passabocche-monte-agolo-route-map.jpg",
-        "heroImage": "images/trails/lombardy-passabocche-monte-agolo-route-map.jpg",
-        "imageAlt": "Route map of Monte Agolo from Passabocche: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-passabocche-monte-agolo-passabocche-autumn.jpg",
+        "heroImage": "images/trails/lombardy-passabocche-monte-agolo-passabocche-autumn.jpg",
+        "imageAlt": "Wooded hills and green pastures in warm autumn light under a few clouds",
+        "imageCredit": "Autumn at Passabocche",
+        "imageCreditText": "Autumn at Passabocche by pacj",
+        "imageCreator": "pacj",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Autunno_in_Passabocche_di_Pisogne_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -24869,32 +24913,36 @@
     },
     {
       "id": "lombardy-pianella-bocchetta-d-orimento",
-      "approvedReviewId": "orma-route-map-lombardy-pianella-bocchetta-d-orimento",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-pianella-bocchetta-d-orimento-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-pianella-bocchetta-d-orimento-route-map.jpg",
-        "heroImage": "images/trails/lombardy-pianella-bocchetta-d-orimento-route-map.jpg",
-        "imageAlt": "Route map of Bocchetta d'Orimento from Pianella: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-pianella-bocchetta-d-orimento-erbonne-church.jpg",
+        "heroImage": "images/trails/lombardy-pianella-bocchetta-d-orimento-erbonne-church.jpg",
+        "imageAlt": "The tall stone bell tower and small church of San Giuseppe at Erbonne under a blue sky",
+        "imageCredit": "The church of San Giuseppe at Erbonne",
+        "imageCreditText": "The church of San Giuseppe at Erbonne by Aconcagua",
+        "imageCreator": "Aconcagua",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Centro_Valle_Intelvi_(CO)_-_frazione_Erbonne_-_chiesa_di_San_Giuseppe_-_campanile.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
       "id": "lombardy-piani-d-erna-capanna-alpinisti-monzesi",
-      "approvedReviewId": "orma-route-map-lombardy-piani-d-erna-capanna-alpinisti-monzesi",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-piani-d-erna-capanna-alpinisti-monzesi-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-route-map.jpg",
-        "heroImage": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-route-map.jpg",
-        "imageAlt": "Route map of Capanna Alpinisti Monzesi from Piani d'Erna: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-piano-fieno-hut.jpg",
+        "heroImage": "images/trails/lombardy-piani-d-erna-capanna-alpinisti-monzesi-piano-fieno-hut.jpg",
+        "imageAlt": "A small stone hut with a wooden roof among green trees at Piano Fieno",
+        "imageCredit": "The little hut at Piano Fieno",
+        "imageCreditText": "The little hut at Piano Fieno by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Piano_Fieno_-_Baitello_Piano-Fieno_02.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25079,17 +25127,19 @@
     },
     {
       "id": "lombardy-piazzolo-dalco",
-      "approvedReviewId": "orma-route-map-lombardy-piazzolo-dalco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-lombardy-piazzolo-dalco-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-piazzolo-dalco-route-map.jpg",
-        "heroImage": "images/trails/lombardy-piazzolo-dalco-route-map.jpg",
-        "imageAlt": "Route map of Dalco from Piazzolo: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-piazzolo-dalco-stone-fountain.jpg",
+        "heroImage": "images/trails/lombardy-piazzolo-dalco-stone-fountain.jpg",
+        "imageAlt": "An old stone fountain with a trough under a small stone roof, surrounded by ferns",
+        "imageCredit": "An old fountain on the way to Dalco",
+        "imageCreditText": "An old fountain on the way to Dalco by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=2971011843188139",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25289,17 +25339,19 @@
     },
     {
       "id": "lombardy-portec-forcella-di-bura",
-      "approvedReviewId": "orma-route-map-lombardy-portec-forcella-di-bura",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-portec-forcella-di-bura-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-portec-forcella-di-bura-route-map.jpg",
-        "heroImage": "images/trails/lombardy-portec-forcella-di-bura-route-map.jpg",
-        "imageAlt": "Route map of Forcella di Bura from Portec: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-portec-forcella-di-bura-wooden-shrine.jpg",
+        "heroImage": "images/trails/lombardy-portec-forcella-di-bura-wooden-shrine.jpg",
+        "imageAlt": "A small wooden shrine with flowers beside a fenced meadow, among green bushes",
+        "imageCredit": "A wooden shrine near Portec",
+        "imageCreditText": "A wooden shrine near Portec by Amadvance",
+        "imageCreator": "Amadvance",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:20210807-foldone_sonardello-95.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -25514,17 +25566,19 @@
     },
     {
       "id": "lombardy-quaj-domand",
-      "approvedReviewId": "orma-route-map-lombardy-quaj-domand",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-lombardy-quaj-domand-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-quaj-domand-route-map.jpg",
-        "heroImage": "images/trails/lombardy-quaj-domand-route-map.jpg",
-        "imageAlt": "Route map of Domànd from Quaj: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-quaj-domand-premana-meadow-path.jpg",
+        "heroImage": "images/trails/lombardy-quaj-domand-premana-meadow-path.jpg",
+        "imageAlt": "A narrow stony path along freshly mown meadows, facing the mountains above Premana",
+        "imageCredit": "The path through the meadows near Quaj",
+        "imageCreditText": "The path through the meadows near Quaj by kaitu",
+        "imageCreator": "kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=791872837977518",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -26399,17 +26453,19 @@
     },
     {
       "id": "lombardy-torno-montepiatto",
-      "approvedReviewId": "orma-route-map-lombardy-torno-montepiatto",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-lombardy-torno-montepiatto-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/lombardy-torno-montepiatto-route-map.jpg",
-        "heroImage": "images/trails/lombardy-torno-montepiatto-route-map.jpg",
-        "imageAlt": "Route map of Montepiatto from Torno: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/lombardy-torno-montepiatto-montepiatto-path.jpg",
+        "heroImage": "images/trails/lombardy-torno-montepiatto-montepiatto-path.jpg",
+        "imageAlt": "A paved path winding through a green deciduous wood",
+        "imageCredit": "The old path from Montepiatto to Piazzaga",
+        "imageCreditText": "The old path from Montepiatto to Piazzaga by Kaitu",
+        "imageCreator": "Kaitu",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Strada_Montepiatto_-_Piazzaga.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -31753,17 +31809,19 @@
     },
     {
       "id": "piedmont-alpe-casavei-alpe-del-pastore",
-      "approvedReviewId": "orma-route-map-piedmont-alpe-casavei-alpe-del-pastore",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-piedmont-alpe-casavei-alpe-del-pastore-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-alpe-casavei-alpe-del-pastore-route-map.jpg",
-        "heroImage": "images/trails/piedmont-alpe-casavei-alpe-del-pastore-route-map.jpg",
-        "imageAlt": "Route map of Alpe del Pastore from Alpe Casavei: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-alpe-casavei-alpe-del-pastore-casavei-woodland.jpg",
+        "heroImage": "images/trails/piedmont-alpe-casavei-alpe-del-pastore-casavei-woodland.jpg",
+        "imageAlt": "A grassy track through an open wood of tall trees and long grass",
+        "imageCredit": "The woods near Alpe Casavei",
+        "imageCreditText": "The woods near Alpe Casavei by mikki65",
+        "imageCreator": "mikki65",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=3762071927235091",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -31843,17 +31901,19 @@
     },
     {
       "id": "piedmont-alpe-farfossa-colle-di-cortano",
-      "approvedReviewId": "orma-route-map-piedmont-alpe-farfossa-colle-di-cortano",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-alpe-farfossa-colle-di-cortano-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-route-map.jpg",
-        "heroImage": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-route-map.jpg",
-        "imageAlt": "Route map of Colle di Cortano from Alpe Farfossa: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-san-bernardo-cortano.jpg",
+        "heroImage": "images/trails/piedmont-alpe-farfossa-colle-di-cortano-san-bernardo-cortano.jpg",
+        "imageAlt": "The chapel of San Bernardo with its covered porch and benches, among green trees",
+        "imageCredit": "The chapel of San Bernardo at Cortano",
+        "imageCreditText": "The chapel of San Bernardo at Cortano by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Armeno_Cappella_di_San_Bernardo_a_Cortano.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -31918,17 +31978,19 @@
     },
     {
       "id": "piedmont-alpe-piana-lago-di-antrona",
-      "approvedReviewId": "orma-route-map-piedmont-alpe-piana-lago-di-antrona",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-alpe-piana-lago-di-antrona-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-alpe-piana-lago-di-antrona-route-map.jpg",
-        "heroImage": "images/trails/piedmont-alpe-piana-lago-di-antrona-route-map.jpg",
-        "imageAlt": "Route map of Lago di Antrona from Alpe Piana: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-alpe-piana-lago-di-antrona-lago-di-antrona.jpg",
+        "heroImage": "images/trails/piedmont-alpe-piana-lago-di-antrona-lago-di-antrona.jpg",
+        "imageAlt": "The calm green water of Lago di Antrona, edged by forest and mountains under a summer sky",
+        "imageCredit": "Lago di Antrona",
+        "imageCreditText": "Lago di Antrona by 19Davide90",
+        "imageCreator": "19Davide90",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Antrona_lake.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -33163,17 +33225,19 @@
     },
     {
       "id": "piedmont-cabella-ligure-piuzzo",
-      "approvedReviewId": "orma-route-map-piedmont-cabella-ligure-piuzzo",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-cabella-ligure-piuzzo-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-cabella-ligure-piuzzo-route-map.jpg",
-        "heroImage": "images/trails/piedmont-cabella-ligure-piuzzo-route-map.jpg",
-        "imageAlt": "Route map of Piuzzo from Cabella Ligure: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-cabella-ligure-piuzzo-teo-village.jpg",
+        "heroImage": "images/trails/piedmont-cabella-ligure-piuzzo-teo-village.jpg",
+        "imageAlt": "The stone houses of Teo on a wooded hillside, with green ridges behind",
+        "imageCredit": "The village of Teo in the upper Borbera valley",
+        "imageCreditText": "The village of Teo in the upper Borbera valley by Luensu1959",
+        "imageCreator": "Luensu1959",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panoramma_de_Teio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -33253,17 +33317,19 @@
     },
     {
       "id": "piedmont-calco-superiore-colle-dell-arbolone",
-      "approvedReviewId": "orma-route-map-piedmont-calco-superiore-colle-dell-arbolone",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-calco-superiore-colle-dell-arbolone-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-route-map.jpg",
-        "heroImage": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-route-map.jpg",
-        "imageAlt": "Route map of Colle dell'Arbolone from Calco Superiore: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-san-biagio-chapel.jpg",
+        "heroImage": "images/trails/piedmont-calco-superiore-colle-dell-arbolone-san-biagio-chapel.jpg",
+        "imageAlt": "A small chapel with a wooden-grilled doorway in a grassy clearing among trees",
+        "imageCredit": "The chapel of San Biagio at Calco",
+        "imageCreditText": "The chapel of San Biagio at Calco by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Calco_Cappella_di_San_Biagio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -33838,17 +33904,19 @@
     },
     {
       "id": "piedmont-case-ravoira-di-sotto-pian-suffi",
-      "approvedReviewId": "orma-route-map-piedmont-case-ravoira-di-sotto-pian-suffi",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-case-ravoira-di-sotto-pian-suffi-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-case-ravoira-di-sotto-pian-suffi-route-map.jpg",
-        "heroImage": "images/trails/piedmont-case-ravoira-di-sotto-pian-suffi-route-map.jpg",
-        "imageAlt": "Route map of Pian Suffi from Case Ravoira di sotto: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-case-ravoira-di-sotto-pian-suffi-case-busignera.jpg",
+        "heroImage": "images/trails/piedmont-case-ravoira-di-sotto-pian-suffi-case-busignera.jpg",
+        "imageAlt": "The stone houses and small chapel of Case Busignera above a mossy stone wall and green grass",
+        "imageCredit": "Case Busignera",
+        "imageCreditText": "Case Busignera by Martj9",
+        "imageCreator": "Martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Case_Busignera_-_Giaglione.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -34513,17 +34581,19 @@
     },
     {
       "id": "piedmont-driagno-cascina-selletto",
-      "approvedReviewId": "orma-route-map-piedmont-driagno-cascina-selletto",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-piedmont-driagno-cascina-selletto-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-driagno-cascina-selletto-route-map.jpg",
-        "heroImage": "images/trails/piedmont-driagno-cascina-selletto-route-map.jpg",
-        "imageAlt": "Route map of Cascina Selletto from Driagno: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-driagno-cascina-selletto-campiglia-cervo-view.jpg",
+        "heroImage": "images/trails/piedmont-driagno-cascina-selletto-campiglia-cervo-view.jpg",
+        "imageAlt": "Green trees in front of the houses of the Cervo valley, with wooded mountains behind",
+        "imageCredit": "The houses of the Cervo valley",
+        "imageCreditText": "The houses of the Cervo valley by mapfool",
+        "imageCreator": "mapfool",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=1759182435425549",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -34843,17 +34913,19 @@
     },
     {
       "id": "piedmont-fountaneto-breida",
-      "approvedReviewId": "orma-route-map-piedmont-fountaneto-breida",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "mapillary-piedmont-fountaneto-breida-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-fountaneto-breida-route-map.jpg",
-        "heroImage": "images/trails/piedmont-fountaneto-breida-route-map.jpg",
-        "imageAlt": "Route map of Brèida from Fountanetò: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-fountaneto-breida-giaglione-path.jpg",
+        "heroImage": "images/trails/piedmont-fountaneto-breida-giaglione-path.jpg",
+        "imageAlt": "A dry dirt path among bushes and grass, looking down the Susa valley",
+        "imageCredit": "The path near Brèida",
+        "imageCreditText": "The path near Brèida by martj9",
+        "imageCreator": "martj9",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://www.mapillary.com/app/?pKey=134629215327732",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -36388,32 +36460,36 @@
     },
     {
       "id": "piedmont-monastero-santa-brigida",
-      "approvedReviewId": "orma-route-map-piedmont-monastero-santa-brigida",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-monastero-santa-brigida-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-monastero-santa-brigida-route-map.jpg",
-        "heroImage": "images/trails/piedmont-monastero-santa-brigida-route-map.jpg",
-        "imageAlt": "Route map of Santa Brigida from Monastero: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-monastero-santa-brigida-monastero-tower.jpg",
+        "heroImage": "images/trails/piedmont-monastero-santa-brigida-monastero-tower.jpg",
+        "imageAlt": "An old round stone tower among trees and green fields, with mountains and sunbeams behind",
+        "imageCredit": "The old tower at Monastero",
+        "imageCreditText": "The old tower at Monastero by Francians",
+        "imageCreator": "Francians",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torrazza_di_Monastero.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
       "id": "piedmont-moncolombone-cappella-di-san-rocco",
-      "approvedReviewId": "orma-route-map-piedmont-moncolombone-cappella-di-san-rocco",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-moncolombone-cappella-di-san-rocco-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-moncolombone-cappella-di-san-rocco-route-map.jpg",
-        "heroImage": "images/trails/piedmont-moncolombone-cappella-di-san-rocco-route-map.jpg",
-        "imageAlt": "Route map of Cappella di San Rocco from Moncolombone: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-moncolombone-cappella-di-san-rocco-ivy-shrine.jpg",
+        "heroImage": "images/trails/piedmont-moncolombone-cappella-di-san-rocco-ivy-shrine.jpg",
+        "imageAlt": "A votive pillar almost hidden under ivy and climbing plants, with pink hydrangeas",
+        "imageCredit": "An ivy-covered votive pillar at Varisella",
+        "imageCreditText": "An ivy-covered votive pillar at Varisella by Jrachi",
+        "imageCreator": "Jrachi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:PV_Varisella_021.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -37558,17 +37634,19 @@
     },
     {
       "id": "piedmont-ponte-di-barmafredda-bagnau",
-      "approvedReviewId": "orma-route-map-piedmont-ponte-di-barmafredda-bagnau",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-ponte-di-barmafredda-bagnau-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-ponte-di-barmafredda-bagnau-route-map.jpg",
-        "heroImage": "images/trails/piedmont-ponte-di-barmafredda-bagnau-route-map.jpg",
-        "imageAlt": "Route map of Bagnau from Ponte di Barmafredda: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-ponte-di-barmafredda-bagnau-pradeltorno-temple.jpg",
+        "heroImage": "images/trails/piedmont-ponte-di-barmafredda-bagnau-pradeltorno-temple.jpg",
+        "imageAlt": "The white Waldensian church at Pradeltorno with its pointed windows, above green trees",
+        "imageCredit": "The Waldensian church at Pradeltorno",
+        "imageCreditText": "The Waldensian church at Pradeltorno by Heinrich Stürzl",
+        "imageCreator": "Heinrich Stürzl",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Angrogna_Pradeltorno_Waldensian_Church_(01).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -37618,17 +37696,19 @@
     },
     {
       "id": "piedmont-ponte-trebbia-albergate",
-      "approvedReviewId": "orma-route-map-piedmont-ponte-trebbia-albergate",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-ponte-trebbia-albergate-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-ponte-trebbia-albergate-route-map.jpg",
-        "heroImage": "images/trails/piedmont-ponte-trebbia-albergate-route-map.jpg",
-        "imageAlt": "Route map of Albergate from Ponte Trebbia: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-ponte-trebbia-albergate-trebbia-oratory.jpg",
+        "heroImage": "images/trails/piedmont-ponte-trebbia-albergate-trebbia-oratory.jpg",
+        "imageAlt": "A small old oratory with a brick bell turret on a grassy slope, with wooded hills behind",
+        "imageCredit": "The oratory of the Madonna di Caravaggio at Trebbia",
+        "imageCreditText": "The oratory of the Madonna di Caravaggio at Trebbia by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Trebbia_Oratorio_della_Madonna_di_Caravaggio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -39135,17 +39215,19 @@
     },
     {
       "id": "piedmont-tapone-chiesa-vecchia",
-      "approvedReviewId": "orma-route-map-piedmont-tapone-chiesa-vecchia",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-tapone-chiesa-vecchia-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-tapone-chiesa-vecchia-route-map.jpg",
-        "heroImage": "images/trails/piedmont-tapone-chiesa-vecchia-route-map.jpg",
-        "imageAlt": "Route map of Chiesa Vecchia from Tapone: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-tapone-chiesa-vecchia-campello-monti.jpg",
+        "heroImage": "images/trails/piedmont-tapone-chiesa-vecchia-campello-monti.jpg",
+        "imageAlt": "Stone and white houses of Campello Monti above a rocky stream bed, under wooded slopes",
+        "imageCredit": "The houses of Campello Monti",
+        "imageCreditText": "The houses of Campello Monti by Carlo.benini",
+        "imageCreator": "Carlo.benini",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Campello_Monti_-_Via_Zamponi_vista_dal_ponte_(orizzontale).jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -39758,17 +39840,19 @@
     },
     {
       "id": "piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo",
-      "approvedReviewId": "orma-route-map-piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo-route-map.jpg",
-        "heroImage": "images/trails/piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo-route-map.jpg",
-        "imageAlt": "Route map of Chiesa parrocchiale di San Lorenzo from Valmaggiore: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo-ferruta-church.jpg",
+        "heroImage": "images/trails/piedmont-valmaggiore-chiesa-parrocchiale-di-san-lorenzo-ferruta-church.jpg",
+        "imageAlt": "The church of Sant'Antonio Abate with its arched porch and bell tower, at the end of a paved path among trees",
+        "imageCredit": "The church of Sant'Antonio Abate at Ferruta",
+        "imageCreditText": "The church of Sant'Antonio Abate at Ferruta by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ferruta_Chiesa_di_Sant%27Antonio_Abate.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -39818,17 +39902,19 @@
     },
     {
       "id": "piedmont-varalletto-castellaccio-vallaccia",
-      "approvedReviewId": "orma-route-map-piedmont-varalletto-castellaccio-vallaccia",
-      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "approvedReviewId": "commons-piedmont-varalletto-castellaccio-vallaccia-on-route",
+      "approvedAt": "2026-12-20T12:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/piedmont-varalletto-castellaccio-vallaccia-route-map.jpg",
-        "heroImage": "images/trails/piedmont-varalletto-castellaccio-vallaccia-route-map.jpg",
-        "imageAlt": "Route map of Vallaccia from Varalletto Castellaccio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
+        "imageIcon": "images/trails/piedmont-varalletto-castellaccio-vallaccia-varallo-wash-house.jpg",
+        "heroImage": "images/trails/piedmont-varalletto-castellaccio-vallaccia-varallo-wash-house.jpg",
+        "imageAlt": "An old stone wash-house under a wooden roof, with green mountains behind",
+        "imageCredit": "The old wash-house at Varallo",
+        "imageCreditText": "The old wash-house at Varallo by Francoerbi",
+        "imageCreator": "Francoerbi",
+        "imageLicence": "CC0",
+        "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Varallo_Antico_lavatoio.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
