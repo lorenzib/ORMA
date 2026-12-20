@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 49% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 49% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Ampaillan, Charvensod, where waymarked path 14M starts": "Ampaillan, Charvensod, dove parte il sentiero 14M",
-  "Route map of Sainte-Colombe from Ampaillan: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ampaillan a Sainte-Colombe: il tracciato e la salita, disegnati da ORMA",
+  "The houses of Charvensod spread on a green slope, with wooded mountainsides rising behind": "Le case di Charvensod sparse su un pendio verde, con versanti boscosi che salgono alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ampaillan (Charvensod), at about 735 m. The red and white signs for waymarked path 14M start here.": "Parti da Ampaillan (Charvensod), a circa 735 m. Qui partono i segnavia bianco-rossi del sentiero 14M.",
   "Follow the signs for waymarked path 14M to Sainte-Colombe. Come back the same way.": "Segui i segnavia del sentiero 14M fino a Sainte-Colombe. Torna per la stessa via.",
   "Waymarked path 14M signs at Ampaillan; Sainte-Colombe; back the same way.": "Segnavia del sentiero 14M ad Ampaillan; Sainte-Colombe; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Charvensod on its slope": "Charvensod sul suo versante"
 });

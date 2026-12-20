@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Montroz, Cogne, where waymarked path 9 starts": "Montroz, Cogne, dove parte il sentiero 9",
-  "Route map of Colonna from Montroz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montroz a Colonna: il tracciato e la salita, disegnati da ORMA",
+  "Cogne and the flat Sant'Orso meadow far below, with the Gran Paradiso glaciers on the horizon": "Cogne e il prato di Sant'Orso molto più in basso, con i ghiacciai del Gran Paradiso all'orizzonte",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Montroz (Cogne), at about 1,686 m. The red and white signs for waymarked path 9 start here.": "Parti da Montroz (Cogne), a circa 1.686 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 past Cappella di Montroz and Costa del Pino to Colonna. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Cappella di Montroz e Costa del Pino fino a Colonna. Torna per la stessa via.",
   "Waymarked path 9 signs at Montroz; Cappella di Montroz; Costa del Pino; Colonna; back the same way.": "Segnavia del sentiero 9 a Montroz; Cappella di Montroz; Costa del Pino; Colonna; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cogne and its valley from the path to Colonna": "Cogne e la sua valle dal sentiero per Colonna"
 });
