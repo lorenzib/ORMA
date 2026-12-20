@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The forest road is the access to the alm: the odd farm vehicle may come by, so keep your dog close": "La strada forestale è l’accesso alla malga: può passare qualche mezzo agricolo, quindi tieni il cane vicino",
   "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati",
   "Gravel forest road": "Strada forestale sterrata",
-  "Hofschenke Mühlenstüberl, Obergail (Lesachtal)": "Locanda Mühlenstüberl a Obergail (Lesachtal)",
+  "Hofschenke Mühlenstüberl, Obergail (Lesachtal)": "Hofschenke Mühlenstüberl, Obergail (Lesachtal)",
   "Route map of From Obergail to the Steineckenalm: its line and its climb, drawn by ORMA": "Mappa del percorso Da Obergail alla Steineckenalm: il tracciato e la salita, disegnati da ORMA",
   "Mostly in the forest of the Obergail valley; open round the Steineckenalm.": "Quasi tutto nel bosco della valle di Obergail; scoperto intorno alla Steineckenalm.",
   "Start at the Hofschenke Mühlenstüberl farm inn in Obergail, reached from Liesing towards Klebas and then the Obergail turn off the B111, where the TVB Lesachtal starts the walk. Park at the Mühlenstüberl (for guests) or at the Lesachtal bee trail just up the valley.": "Parti dalla Hofschenke Mühlenstüberl a Obergail, raggiungibile da Liesing verso Klebas e poi con la deviazione per Obergail dalla B111, dove il TVB Lesachtal fa partire il percorso. Parcheggia al Mühlenstüberl (per gli ospiti) o al sentiero delle api poco più su nella valle.",
