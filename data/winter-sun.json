@@ -2121,6 +2121,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "bassano-in-teverina-osmcai-134-santa-maria-dei-lumi": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bayrischzell-bayrischzeller-hoehenweg": {
       "hours": 3.2,
       "noSunShare": 0.25,
@@ -2236,10 +2246,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "blera-osmcai-130-necropoli-san-giovenale": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "blera-osmcai-141-chiesa-di-san-giovanni-battista": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "bocenago-cascata-masanel": {
       "hours": 3.7,
       "noSunShare": 0,
       "points": 11
+    },
+    "bomarzo-osmcai-195a-mugnano": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
     },
     "bondone-viote-bocca-dei-vaioni": {
       "hours": 7.1,
@@ -2413,6 +2438,11 @@
     },
     "cadore-zoppe-cai-471-rifugio-venezia": {
       "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "calcata-osmcai-13-cerasolo": {
+      "hours": 6.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -3970,6 +4000,11 @@
       "hours": 5.2,
       "noSunShare": 0,
       "points": 20
+    },
+    "formello-osmcai-207f-formello": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 10
     },
     "fornace-giro-degli-gnomi": {
       "hours": 6.8,
@@ -9751,6 +9786,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "magliano-romano-osmcai-211-casali": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "majella-a3-bolognano-musellaro": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -9845,6 +9885,16 @@
       "hours": 6.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "mazzano-romano-osmcai-1-mola-di-monte-gelato": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "mazzano-romano-osmcai-9-santa-maria-di-castelvecchio": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 10
     },
     "meran-da-malga-taser-a-malga-streitweide-sino-al-maso-haashof": {
       "hours": 3.1,
@@ -9984,6 +10034,11 @@
     "monferrato-treville-balcone-sulle-alpi": {
       "hours": 7.6,
       "noSunShare": 0,
+      "points": 20
+    },
+    "monte-san-biagio-osmcai-536-mandra-di-riccitiello": {
+      "hours": 6.8,
+      "noSunShare": 0.05,
       "points": 20
     },
     "monterovere-rio-torto": {
@@ -14431,6 +14486,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "pratola-peligna-osmcai-r1-colle-delle-vacche": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "predaia-sat-o530-malga-vecchia-di-coredo": {
       "hours": 5.3,
       "noSunShare": 0.1,
@@ -14448,6 +14508,11 @@
     },
     "pregasina-punta-larici": {
       "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza": {
+      "hours": 5,
       "noSunShare": 0,
       "points": 20
     },
@@ -15876,6 +15941,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "roccaraso-osmcai-n1-quarto-del-barone": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "roero-sentiero-del-gioco": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -16026,6 +16096,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "salle-osmcai-a1-salle": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -16080,6 +16155,11 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 11
+    },
+    "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 12
     },
     "santa-colomba-sentiero-delle-canope": {
       "hours": 7.5,
@@ -16831,6 +16911,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "serramonacesca-osmcai-d3-roccamontepiano": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "setteville-osmcai-839-forcella-d-avien": {
       "hours": 2.4,
       "noSunShare": 0.3,
@@ -17083,6 +17168,11 @@
     },
     "terelle-osmcai-825-monte-obachelle": {
       "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "terracina-osmcai-541-cimitero-di-terracina": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -18911,6 +19001,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "vetralla-osmcai-126-vetralla": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "viamala-lueschersee-glaspass": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -19005,6 +19100,11 @@
       "hours": 4.5,
       "noSunShare": 0,
       "points": 20
+    },
+    "vitorchiano-osmcai-125a-sant-amanzio": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 19
     },
     "vodo-di-cadore-cai-bl478-forti-di-monte-rite": {
       "hours": 3.5,

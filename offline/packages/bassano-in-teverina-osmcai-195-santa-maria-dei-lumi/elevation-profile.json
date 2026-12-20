@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi",
+  "distanceKm": 10,
+  "ascentM": 142,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 250
+    },
+    {
+      "km": 0.8,
+      "elev": 273
+    },
+    {
+      "km": 1.5,
+      "elev": 306
+    },
+    {
+      "km": 2.3,
+      "elev": 316
+    },
+    {
+      "km": 3,
+      "elev": 327
+    },
+    {
+      "km": 3.8,
+      "elev": 312
+    },
+    {
+      "km": 4.6,
+      "elev": 304
+    },
+    {
+      "km": 5.2,
+      "elev": 291
+    },
+    {
+      "km": 6,
+      "elev": 298
+    },
+    {
+      "km": 6.7,
+      "elev": 315
+    },
+    {
+      "km": 6.9,
+      "elev": 327
+    },
+    {
+      "km": 7.5,
+      "elev": 319
+    },
+    {
+      "km": 8.2,
+      "elev": 315
+    },
+    {
+      "km": 9,
+      "elev": 267
+    },
+    {
+      "km": 9.7,
+      "elev": 290
+    },
+    {
+      "km": 10,
+      "elev": 250
+    }
+  ]
+}

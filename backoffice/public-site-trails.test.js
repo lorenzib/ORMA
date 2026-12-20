@@ -1058,8 +1058,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
     // fire tracks and chestnut woods of the Maures above the Hyères
     // islands.
-    expect(catalogue).toHaveLength(3850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3848);
+    // Then 3870 and 3868 with 20 walks on CAI waymarked paths in Lazio and
+    // the Majella, measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(3870);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3868);
   });
 
   test('requires the artwork the public trail page needs',()=>{

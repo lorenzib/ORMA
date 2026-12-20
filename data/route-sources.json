@@ -30609,6 +30609,166 @@
       "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "formello-osmcai-207f-formello": {
+      "url": "https://www.openstreetmap.org/relation/14029864",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fosso della Mola di Formello – Formello",
+      "quote": "Ente Regionale Parco di Veio · sentiero 207F · Fosso della Mola di Formello – Formello",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "blera-osmcai-130-necropoli-san-giovenale": {
+      "url": "https://www.openstreetmap.org/relation/11357608",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Blera – Necropoli San Giovenale",
+      "quote": "Club Alpino Italiano · sentiero 130 · Blera – Necropoli San Giovenale",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "blera-osmcai-141-chiesa-di-san-giovanni-battista": {
+      "url": "https://www.openstreetmap.org/relation/11983205",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Villa San Giovanni in Tuscia – Chiesa di San Giovanni Battista",
+      "quote": "Club Alpino Italiano · sentiero 141 · Villa San Giovanni in Tuscia – Blera",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "vetralla-osmcai-126-vetralla": {
+      "url": "https://www.openstreetmap.org/relation/11986759",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Dogane – Vetralla",
+      "quote": "Club Alpino Italiano · sentiero 126 · Vetralla – Dogane",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "mazzano-romano-osmcai-1-mola-di-monte-gelato": {
+      "url": "https://www.openstreetmap.org/relation/7251840",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mazzano Romano – Mola di Monte Gelato",
+      "quote": "Parco Valle del Treja · sentiero 1 · Fossi della Mola di Monte Gelato",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "calcata-osmcai-13-cerasolo": {
+      "url": "https://www.openstreetmap.org/relation/9083361",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Calcata – Cerasolo",
+      "quote": "Parco Valle del Treja · sentiero 13 · Ceciuli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "mazzano-romano-osmcai-9-santa-maria-di-castelvecchio": {
+      "url": "https://www.openstreetmap.org/relation/9083564",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Calcata – Santa Maria di Castelvecchio",
+      "quote": "Parco Valle del Treja · sentiero 9 · Calcata – Santa Maria di Castelvecchio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "vitorchiano-osmcai-125a-sant-amanzio": {
+      "url": "https://www.openstreetmap.org/relation/11782865",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campitella – Sant'Amanzio",
+      "quote": "Club Alpino Italiano · sentiero 125A · Vitorchiano – Campitella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi": {
+      "url": "https://www.openstreetmap.org/relation/11783933",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bomarzo – Santa Maria dei Lumi",
+      "quote": "Club Alpino Italiano · sentiero 195 · Bassano in Teverina – Bomarzo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "bassano-in-teverina-osmcai-134-santa-maria-dei-lumi": {
+      "url": "https://www.openstreetmap.org/relation/11783935",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mugnano – Santa Maria dei Lumi",
+      "quote": "Club Alpino Italiano · sentiero 134 · Bassano in Teverina – Mugnano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "bomarzo-osmcai-195a-mugnano": {
+      "url": "https://www.openstreetmap.org/relation/11783988",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bomarzo – Mugnano",
+      "quote": "Club Alpino Italiano · sentiero 195A · Mugnano-Bomarzo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "magliano-romano-osmcai-211-casali": {
+      "url": "https://www.openstreetmap.org/relation/12117390",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Magliano Romano – Casali",
+      "quote": "Ente Regionale Parco di Veio · sentiero 211 · Magliano Romano - Casali",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
+      "url": "https://www.openstreetmap.org/relation/12969328",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sant'Oreste – Santa Romana",
+      "quote": "Riserva Naturale Monte Soratte · sentiero 203 · Santa Romana e dei Meri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "terracina-osmcai-541-cimitero-di-terracina": {
+      "url": "https://www.openstreetmap.org/relation/11612466",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cimitero di Terracina",
+      "quote": "Sezione CAI Latina · sentiero 541 · Sentiero Emilio Selvaggi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "monte-san-biagio-osmcai-536-mandra-di-riccitiello": {
+      "url": "https://www.openstreetmap.org/relation/12163529",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Mandra di Riccitiello",
+      "quote": "Sezione CAI Latina · sentiero 536 · Anello Mandra di Riccitiello - Jo Caturo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "pratola-peligna-osmcai-r1-colle-delle-vacche": {
+      "url": "https://www.openstreetmap.org/relation/9819984",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Le Casette – Colle delle Vacche",
+      "quote": "Club Alpino Italiano · sentiero R1 · Le Casette – Colle delle Vacche",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "serramonacesca-osmcai-d3-roccamontepiano": {
+      "url": "https://www.openstreetmap.org/relation/9842818",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Abbazia San Liberatore – Roccamontepiano",
+      "quote": "Club Alpino Italiano · sentiero D3 · Abbazia San Liberatore – Roccamontepiano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza": {
+      "url": "https://www.openstreetmap.org/relation/9804261",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Piana del Calvario – Chiesa della Madonna della Mazza",
+      "quote": "Club Alpino Italiano · sentiero E4 · Piana del Calvario – Madonna della Mazza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "roccaraso-osmcai-n1-quarto-del-barone": {
+      "url": "https://www.openstreetmap.org/relation/9814613",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pietransieri – Quarto del Barone",
+      "quote": "Club Alpino Italiano · sentiero N1 · Quarto del Barone – Pietransieri",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
+    },
+    "salle-osmcai-a1-salle": {
+      "url": "https://www.openstreetmap.org/relation/9800357",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Caramanico Terme – Salle",
+      "quote": "Parco Nazionale della Maiella · sentiero A1 · Salle – Caramanico Terme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T20:41:00.000Z"
     }
   }
 }

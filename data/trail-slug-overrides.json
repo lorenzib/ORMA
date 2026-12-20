@@ -18727,6 +18727,106 @@
       "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
+    },
+    "formello-osmcai-207f-formello": {
+      "name": "Formello from Fosso della Mola di Formello",
+      "slug": "formello-fosso-della-mola-di-formello",
+      "gloss": "CAI path 207F from Fosso della Mola di Formello in the Sabina hills, down through woods and clearings to Formello, and back the same way"
+    },
+    "blera-osmcai-130-necropoli-san-giovenale": {
+      "name": "Necropoli San Giovenale from Blera",
+      "slug": "necropoli-san-giovenale-blera",
+      "gloss": "CAI path 130 from Blera in the Sabina hills, along through woods and open meadows to Necropoli San Giovenale, and back the same way"
+    },
+    "blera-osmcai-141-chiesa-di-san-giovanni-battista": {
+      "name": "Chiesa di San Giovanni Battista from Villa San Giovanni in Tuscia",
+      "slug": "chiesa-di-san-giovanni-battista-villa-san-giovanni-in-tuscia",
+      "gloss": "CAI path 141 from Villa San Giovanni in Tuscia in the Sabina hills, up through woods and open meadows to Chiesa di San Giovanni Battista, and back the same way"
+    },
+    "vetralla-osmcai-126-vetralla": {
+      "name": "Vetralla from Dogane",
+      "slug": "vetralla-dogane",
+      "gloss": "CAI path 126 from Dogane in the Sabina hills, up through woods and clearings to Vetralla, and back the same way"
+    },
+    "mazzano-romano-osmcai-1-mola-di-monte-gelato": {
+      "name": "Mola di Monte Gelato from Mazzano Romano",
+      "slug": "mola-di-monte-gelato-mazzano-romano",
+      "gloss": "CAI path 1 from Mazzano Romano in the Sabina hills, along through the woods, past san Nicola di Bari, to Mola di Monte Gelato, and back the same way"
+    },
+    "calcata-osmcai-13-cerasolo": {
+      "name": "Cerasolo from Calcata",
+      "slug": "cerasolo-calcata",
+      "gloss": "CAI path 13 from Calcata in the Sabina hills, down through the woods, past Ceciuli, to Cerasolo, and back the same way"
+    },
+    "mazzano-romano-osmcai-9-santa-maria-di-castelvecchio": {
+      "name": "Santa Maria di Castelvecchio from Calcata",
+      "slug": "santa-maria-di-castelvecchio-calcata",
+      "gloss": "CAI path 9 from Calcata in the Sabina hills, down through woods and clearings, past Chiesa di S. Maria, to Santa Maria di Castelvecchio, and back the same way"
+    },
+    "vitorchiano-osmcai-125a-sant-amanzio": {
+      "name": "Sant'Amanzio from Campitella",
+      "slug": "sant-amanzio-campitella",
+      "gloss": "CAI path 125A from Campitella in the Sabina hills, along over open ground, past San Michele Arcangelo and Cimitero comunale di Vitorchiano, to Sant'Amanzio, and back the same way"
+    },
+    "bassano-in-teverina-osmcai-195-santa-maria-dei-lumi": {
+      "name": "Santa Maria dei Lumi from Bomarzo",
+      "slug": "santa-maria-dei-lumi-bomarzo",
+      "gloss": "CAI path 195 from Bomarzo in the Sabina hills, along through woods and open meadows to Santa Maria dei Lumi, and back the same way"
+    },
+    "bassano-in-teverina-osmcai-134-santa-maria-dei-lumi": {
+      "name": "Santa Maria dei Lumi from Mugnano",
+      "slug": "santa-maria-dei-lumi-mugnano",
+      "gloss": "CAI path 134 from Mugnano in the Monti Reatini, up through the woods to Santa Maria dei Lumi, and back the same way"
+    },
+    "bomarzo-osmcai-195a-mugnano": {
+      "name": "Mugnano from Bomarzo",
+      "slug": "mugnano-bomarzo",
+      "gloss": "CAI path 195A from Bomarzo in the Monti Reatini, up through woods and clearings, past Poggio Rocchette and Iscrizione latina, to Mugnano, and back the same way"
+    },
+    "magliano-romano-osmcai-211-casali": {
+      "name": "Casali from Magliano Romano",
+      "slug": "casali-magliano-romano",
+      "gloss": "CAI path 211 from Magliano Romano in the Sabina hills, along through woods and open meadows, past Costa Grigia, to Casali, and back the same way"
+    },
+    "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana": {
+      "name": "Santa Romana from Sant'Oreste",
+      "slug": "santa-romana-sant-oreste",
+      "gloss": "CAI path 203 from Sant'Oreste in the Sabina hills, down through the woods to Santa Romana, and back the same way"
+    },
+    "terracina-osmcai-541-cimitero-di-terracina": {
+      "name": "Sentiero Emilio Selvaggi loop from Cimitero di Terracina",
+      "slug": "cimitero-di-terracina-cimitero-di-terracina",
+      "gloss": "CAI path 541, a loop from Cimitero di Terracina through woods and clearings, past Pozzo del Cimitero and Mammolini, and back to the start"
+    },
+    "monte-san-biagio-osmcai-536-mandra-di-riccitiello": {
+      "name": "Jo Caturo from Mandra di Riccitiello",
+      "slug": "jo-caturo-mandra-di-riccitiello",
+      "gloss": "CAI path 536, a loop from Mandra di Riccitiello over open ground, past Jo Caturo and Pozzo delle Cutine, and back to the start"
+    },
+    "pratola-peligna-osmcai-r1-colle-delle-vacche": {
+      "name": "Colle delle Vacche from Le Casette",
+      "slug": "colle-delle-vacche-le-casette",
+      "gloss": "CAI path R1 from Le Casette on the Morrone, in the Majella, up through woods and clearings to Colle delle Vacche, and back the same way"
+    },
+    "serramonacesca-osmcai-d3-roccamontepiano": {
+      "name": "Roccamontepiano from Abbazia San Liberatore",
+      "slug": "roccamontepiano-abbazia-san-liberatore",
+      "gloss": "CAI path D3 from Abbazia San Liberatore in the Majella – Guardiagrele, up through the woods, past Emergency shelter, to Roccamontepiano, and back the same way"
+    },
+    "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza": {
+      "name": "Chiesa della Madonna della Mazza from Piana del Calvario",
+      "slug": "chiesa-della-madonna-della-mazza-piana-del-calvario",
+      "gloss": "CAI path E4 from Piana del Calvario in the Majella – Guardiagrele, up through woods and clearings to Chiesa della Madonna della Mazza, and back the same way"
+    },
+    "roccaraso-osmcai-n1-quarto-del-barone": {
+      "name": "Quarto del Barone from Pietransieri",
+      "slug": "quarto-del-barone-pietransieri",
+      "gloss": "CAI path N1 from Pietransieri in the Altopiani Maggiori d'Abruzzo, up through woods and open meadows, past Rifugio Posta Grossa, to Quarto del Barone, and back the same way"
+    },
+    "salle-osmcai-a1-salle": {
+      "name": "Salle from Caramanico Terme",
+      "slug": "salle-caramanico-terme",
+      "gloss": "CAI path A1 from Caramanico Terme in the Majella – Caramanico, along through woods and clearings, past Area pic-nic \"Il Fratino\", to Salle, and back the same way"
     }
   }
 }
