@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T13:59:29.958Z",
+  "generatedAt": "2026-12-19T19:51:17.808Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -3338,8 +3338,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 209,
-      "trails": "data/regions/provence-trails.js?v=1c2ab73c78c5",
+      "trailCount": 212,
+      "trails": "data/regions/provence-trails.js?v=f539f9dd090d",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -3549,7 +3549,10 @@
         "provence-cap-dramont-saint-raphael": "data/trail-details/provence-cap-dramont-saint-raphael.js?v=52bf2ec494f6",
         "provence-grand-defens-dramont-saint-raphael": "data/trail-details/provence-grand-defens-dramont-saint-raphael.js?v=dc3868261535",
         "provence-grand-tour-de-lours-saint-raphael": "data/trail-details/provence-grand-tour-de-lours-saint-raphael.js?v=695f344bc629",
-        "provence-mont-vinaigre-testanier-frejus": "data/trail-details/provence-mont-vinaigre-testanier-frejus.js?v=d18bb4b5860b"
+        "provence-mont-vinaigre-testanier-frejus": "data/trail-details/provence-mont-vinaigre-testanier-frejus.js?v=d18bb4b5860b",
+        "provence-la-rouviere-bagnols-en-foret": "data/trail-details/provence-la-rouviere-bagnols-en-foret.js?v=6629836ccd92",
+        "provence-grange-vieille-lac-de-saint-cassien": "data/trail-details/provence-grange-vieille-lac-de-saint-cassien.js?v=bd6ba703e38e",
+        "provence-deux-sommets-de-la-pigne-seillans": "data/trail-details/provence-deux-sommets-de-la-pigne-seillans.js?v=d67e280a30d3"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -7124,6 +7127,9 @@
     "provence-grand-defens-dramont-saint-raphael": "provence",
     "provence-grand-tour-de-lours-saint-raphael": "provence",
     "provence-mont-vinaigre-testanier-frejus": "provence",
+    "provence-la-rouviere-bagnols-en-foret": "provence",
+    "provence-grange-vieille-lac-de-saint-cassien": "provence",
+    "provence-deux-sommets-de-la-pigne-seillans": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -10813,6 +10819,9 @@
     "provence-grand-defens-dramont-saint-raphael": "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael",
     "provence-grand-tour-de-lours-saint-raphael": "pic-de-lours-and-dent-de-lours-loop-from-le-trayas",
     "provence-mont-vinaigre-testanier-frejus": "mont-vinaigre-from-the-col-du-testanier",
+    "provence-la-rouviere-bagnols-en-foret": "la-rouviere-woodland-loop-from-the-plan-pinet-road-bagnols-en-foret",
+    "provence-grange-vieille-lac-de-saint-cassien": "la-grange-vieille-and-the-lac-de-saint-cassien-dam-view-from-belluny-tanneron",
+    "provence-deux-sommets-de-la-pigne-seillans": "the-two-summits-of-la-pigne-from-the-chapelle-saint-arnoux-seillans",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -14371,6 +14380,9 @@
     "grand-defens-and-the-dramont-belvedere-loop-from-saint-raphael": "provence-grand-defens-dramont-saint-raphael",
     "pic-de-lours-and-dent-de-lours-loop-from-le-trayas": "provence-grand-tour-de-lours-saint-raphael",
     "mont-vinaigre-from-the-col-du-testanier": "provence-mont-vinaigre-testanier-frejus",
+    "la-rouviere-woodland-loop-from-the-plan-pinet-road-bagnols-en-foret": "provence-la-rouviere-bagnols-en-foret",
+    "la-grange-vieille-and-the-lac-de-saint-cassien-dam-view-from-belluny-tanneron": "provence-grange-vieille-lac-de-saint-cassien",
+    "the-two-summits-of-la-pigne-from-the-chapelle-saint-arnoux-seillans": "provence-deux-sommets-de-la-pigne-seillans",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

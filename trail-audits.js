@@ -284638,6 +284638,202 @@
       ],
       startPoint: { lat: 43.497076, lng: 6.696091, label: "The Aire Guy Manganelli opposite the entrance to the Domaine de la Lieutenante (Puget-sur-Argens), the published start" },
       desc: "A loop from La Lieutenante near Puget-sur-Argens on forest tracks and narrow rocky paths through the forest of the Défens, with views over the Argens valley: 7.5 km, about 2 h 15 at walking pace on the Estérel Côte d’Azur trail course."
+    },
+    'provence-la-rouviere-bagnols-en-foret': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 14, Pays de Fayence, Provence & Côte d’Azur).
+      // Pays de Fayence tourist office, itinéraires: “Promenade : La Rouvière – Bagnols-en-forêt”, drawn on 4 OSM ways along its published line (data/board-line-routes.geojson).
+      // Pays de Fayence tourist office walk page on paysdefayence.com (Apidae GPX): a short loop from the hairpin on the Route du Plan Pinet, 1.5 km from Bagnols-en-Forêt along the D4 towards Fayence, up a path through the woods to a long track and back on the Chemin du Plan Pinet. The page gives 3 km, 20 m and 1 h; measured on the board’s GPX 2.96 km and 31 m, so the page’s km, climb and time are used. No colour grade on the page; ORMA level from the ground: an easy woodland walk. Commune: Bagnols-en-Forêt (Var). Roads, as the page gives them: a few metres of the Plan Pinet road at the start, a tarmac road crossed at the top of the climb, a short link past the Impasse de la Forêt to the road and the Chemin du Plan Pinet back to the car park (roughly the last kilometre on the GPX); the 1.6 km middle stretch is a track (“piste”); no D-road walked. Woodland walk (pines, oaks, olive trees) with a view of the sea, Saint-Raphaël and the Estérel half-way; high point 324 m. Dogs: the page lists “Animaux acceptés” only, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Route du Plan Pinet – La Rouvière – Impasse de la Forêt (Bagnols-en-Forêt)",
+      distance: 3,
+      elevation: 20,
+      hours: '1',
+      routeShape: 'loop',
+      routeShapeNote: "A short loop up through the woods and back along the Chemin du Plan Pinet, as the board publishes it (3 km, 20 m, 1 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free car park in the hairpin bend of the Route du Plan Pinet, just before the bridge, 1.5 km from Bagnols-en-Forêt on the D4 towards Fayence.",
+        "sequence": "From the car park, walk a few metres left along the road towards Plan Pinet. Right after the speed-limit sign, take the small path climbing on the right. At the fork keep right and carry on up until you reach a tarmac road. At that junction turn left onto the track and follow it for about 1.6 km through the woods, with a view of the sea, Saint-Raphaël and the Estérel half-way. At the junction with the Impasse de la Forêt, turn right to reach the road a little further on. There, turn left onto the Chemin du Plan Pinet and stay on it, bearing left, back to the car park.",
+        "switches": "Left along the road a few metres; right up the small path after the speed-limit sign; right at the fork, up to a tarmac road; left on the track for 1.6 km; right at the Impasse de la Forêt to the road; left on the Chemin du Plan Pinet back to the car park.",
+        "sources": [
+          {
+            "label": "Pays de Fayence tourist office, Promenade : La Rouvière – Bagnols-en-forêt (GPX from the walk page)",
+            "url": "https://www.paysdefayence.com/itineraires/randonnee-la-rouviere/",
+            "authority": "Pays de Fayence tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the woodland track above Bagnols-en-Forêt among pines and cork oaks, with the view towards the sea and the Estérel): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3 km from The free car park at the hairpin on the Route du Plan Pinet, before the bridge (Bagnols-en-Forêt), as Pays de Fayence tourist office, itinéraires publishes it; the stored line is drawn on 4 OSM ways along the published line, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Route du Plan Pinet, go a few metres along the road, then up the small path on the right to the tarmac road, left along the woodland track for 1.6 km and back down by the Chemin du Plan Pinet, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3 km loop, 20 m of climb, 1 h, between 302 m and 324 m (Pays de Fayence tourist office, walk page on paysdefayence.com). Measured on the board’s GPX: 2.96 km and 31 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Pays de Fayence tourist office, “Promenade : La Rouvière – Bagnols-en-forêt” (walk page on paysdefayence.com)",
+          "Pays de Fayence tourist office, walk page «Promenade : La Rouvière – Bagnols-en-forêt» on paysdefayence.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (4 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","The start and the last stretch back are on the Plan Pinet road and the Chemin du Plan Pinet: keep your dog close and on the edge where cars pass","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot tarmac"],
+      terrainType: "Woodland path and track, then a quiet lane",
+      shadeDescription: "The page calls it a walk under the trees; the way back on the Chemin du Plan Pinet is more open.",
+      terrainDescription: "A small path climbs from the Plan Pinet road into woods of tall pines, oaks and a few olive trees, then a long track runs through the forest with a view half-way over the sea, Saint-Raphaël and the Estérel. Cistus flowers in spring and heather in autumn; the walk ends on a lane back to the car park.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy walk with almost no climb; on the way back along the Chemin du Plan Pinet keep your dog on the edge of the lane.",
+      tips: "Park free at the hairpin on the Route du Plan Pinet, 1.5 km from Bagnols-en-Forêt on the D4: 3 km, 20 m of climb, 1 h as the tourist office lists. Good all year outside the hottest summer hours; cistus in spring.",
+      sourceLinks: [
+        { label: "Pays de Fayence: Promenade : La Rouvière – Bagnols-en-forêt", url: "https://www.paysdefayence.com/itineraires/randonnee-la-rouviere/" },
+        { label: "Pays de Fayence: Promenade : La Rouvière – Bagnols-en-forêt", url: "https://www.paysdefayence.com/itineraires/randonnee-la-rouviere/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.540295, lng: 6.713599, label: "The free car park at the hairpin on the Route du Plan Pinet, before the bridge (Bagnols-en-Forêt), the published start" },
+      desc: "A short loop from the Plan Pinet road near Bagnols-en-Forêt through pine and oak woods, with a view of the sea and the Estérel half-way: 3 km, 1 h as the Pays de Fayence tourist office lists."
+    },
+    'provence-deux-sommets-de-la-pigne-seillans': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 14, Pays de Fayence, Provence & Côte d’Azur).
+      // Pays de Fayence tourist office, itinéraires: “Promenade: Les Deux sommets de la Pigne – Seillans”, drawn on 12 OSM ways along its published line (data/board-line-routes.geojson).
+      // Pays de Fayence tourist office walk page on paysdefayence.com (Apidae GPX): from the car park above the Chapelle Saint-Arnoux, 6 km from Seillans on the D19 towards Bargemon, across the D19 and up the Piste de la Pigne to the col with the water tank, a 400 m there-and-back to the west summit (762 m, fire lookout), then on past a second tank to the calvary on the second summit and round back to the climbing track and down the same way. The page gives 3.8 km, 130 m and 1 h 30; measured on the board’s GPX 3.65 km and 112 m, within the tolerances, so the page’s figures are used. No colour grade; ORMA level from the ground: a gentle-to-moderate climb on tracks with a short rocky pitch. Commune: Seillans (Var). Roads, as the page gives them: the D19 is only crossed at the start; the rest is the Pigne track and paths. The page names a short rocky climb (“passage rocheux”) up to the calvary; nothing hands-on or exposed is named. The lookout ladder on the west summit is the firemen’s, not on the route. Dogs: the page lists “Animaux acceptés” only, no rule line.
+      // The stored line follows the board’s own line, 97% and 100%.
+      area: "Chapelle Saint-Arnoux – sommet ouest de la Pigne – calvaire (Seillans)",
+      distance: 3.8,
+      elevation: 130,
+      hours: '1.5',
+      routeShape: 'lollipop',
+      routeShapeNote: "A small loop over the two summits of La Pigne on a stem walked both ways from the Chapelle Saint-Arnoux, with a short there-and-back to the west summit, as the board publishes it (3.8 km, 130 m, 1 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park above the Chapelle Saint-Arnoux, 6 km from Seillans on the D19 towards Bargemon.",
+        "sequence": "From the car park, walk back down to the D19. Cross straight over and take the Piste de la Pigne going off to the left. Climb for about half an hour to the col, with a water tank on your right. At the tank, turn right towards the summit: a sign shows the west summit (762 m) on the right, 400 m there and back. Enjoy the view over the sea, the Estérel, the Maures, Bargemon, the Col du Bel Homme and the Fayence plain, then come back down to the tank. At the tank, leave the wide track going straight down; bear slightly left and take the path climbing on the right. It becomes a track that passes a second water tank, then drops; about 20 m on you reach a small junction. There, take the path on the right for a short climb among the rocks to the calvary and its view north and east over the Fayence plain and the perched villages. Come back down the same way to the junction, carry on to the right, follow the track round the left bend to the climbing track you came up, and turn right to walk back down to the chapel.",
+        "switches": "Back down to the D19 and straight across; left on the Piste de la Pigne, up for about 30 min to the col and tank; right to the west summit (762 m), 400 m there and back; back at the tank, slightly left, then right up the path past a second tank; right at the small junction, short rocky climb to the calvary; back to the junction, right, round the left bend to the climbing track; right and down to the chapel.",
+        "sources": [
+          {
+            "label": "Pays de Fayence tourist office, Promenade: Les Deux sommets de la Pigne – Seillans (GPX from the walk page)",
+            "url": "https://www.paysdefayence.com/itineraires/randonnee-les-deux-sommets-de-la-pigne/",
+            "authority": "Pays de Fayence tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the west summit of La Pigne over the Fayence plain to the Estérel and the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.8 km from The car park above the Chapelle Saint-Arnoux on the D19 (Seillans), as Pays de Fayence tourist office, itinéraires publishes it; the stored line is drawn on 12 OSM ways along the published line, 3.5 km, with 97% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chapelle Saint-Arnoux, cross the D19 and go up the Piste de la Pigne to the col with the water tank, then right to the west summit and back, on past the second tank up to the calvary and back down the same track, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.8 km loop, 130 m of climb, 1 h 30, between 658 m and 765 m (Pays de Fayence tourist office, walk page on paysdefayence.com). Measured on the board’s GPX: 3.65 km and 112 m. The stored line follows the board’s own GPX."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Pays de Fayence tourist office, “Promenade: Les Deux sommets de la Pigne – Seillans” (walk page on paysdefayence.com)",
+          "Pays de Fayence tourist office, walk page «Promenade: Les Deux sommets de la Pigne – Seillans» on paysdefayence.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (12 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","At the start you cross the D19: keep your dog on a short lead and cross carefully","The last bit up to the calvary is a short rocky climb: let your dog take it slowly and come back down the same way","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest track, paths and a short rocky pitch",
+      shadeDescription: "The page gives no detail on shade; the summits are open, with wide views.",
+      terrainDescription: "A forest track climbs from the Chapelle Saint-Arnoux to a col on the Pigne, where a short spur leads to the west summit and its small fire lookout. A second path and track run past another water tank to a short rocky climb up to the calvary, with views from Toulon to Cannes, the Estérel and, to the north, the perched villages and the Préalpes.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy summit walk on tracks; the only rough bit is the short rocky climb to the calvary.",
+      tips: "Park above the Chapelle Saint-Arnoux, 6 km from Seillans on the D19: 3.8 km, 130 m of climb, 1 h 30 as the tourist office lists. Best on a clear day from autumn to spring for the views.",
+      sourceLinks: [
+        { label: "Pays de Fayence: Promenade: Les Deux sommets de la Pigne – Seillans", url: "https://www.paysdefayence.com/itineraires/randonnee-les-deux-sommets-de-la-pigne/" },
+        { label: "Pays de Fayence: Promenade: Les Deux sommets de la Pigne – Seillans", url: "https://www.paysdefayence.com/itineraires/randonnee-les-deux-sommets-de-la-pigne/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      sideTrips: [{"km":1.3,"note":"there and back to the west summit of the Pigne (762 m) and its fire lookout"}],
+      startPoint: { lat: 43.628263, lng: 6.608899, label: "The car park above the Chapelle Saint-Arnoux on the D19 (Seillans), the published start" },
+      desc: "A short walk from the Chapelle Saint-Arnoux above Seillans up the Pigne track to its two summits, with views to the sea, the Estérel and the perched villages: 3.8 km, 1 h 30 as the Pays de Fayence tourist office lists."
+    },
+    'provence-grange-vieille-lac-de-saint-cassien': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Provence batch 14, Pays de Fayence, Provence & Côte d’Azur).
+      // Pays de Fayence tourist office, itinéraires: “Promenade : La Grange Vieille – Tanneron”, drawn on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // Pays de Fayence tourist office walk page on paysdefayence.com (Apidae GPX): from the car park at water tank RN07 on the D94 (Belluny quarter), across the road and along the H14 Grange Vieille track by the Lac de Saint-Cassien, past ruins and down a woodland path to the point facing the dam, then back the same way. The board’s GPX draws the way out only (1.52 km); the walk is built as a there-and-back on the same path, measured 3.04 km and 89 m up and down. The page gives 3.2 km and 1 h 30 for the round trip and no climb; the measured km is within 15%, so the page’s km and time are used with the measured climb. No colour grade; ORMA level from the ground: easy. Commune: Tanneron (Var). Roads, as the page gives them: the D94 is only crossed at the start; the rest is the H14 track and paths. The page says the point facing the dam is a sensitive site with bird nesting areas, where swimming and fishing are banned and dangerous. Dogs: the page lists “Animaux acceptés” only, no rule line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Citerne RN07 (D94) – piste H14 Grange Vieille – pointe face au barrage (Tanneron)",
+      distance: 3.2,
+      elevation: 89,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back walk on the same path from the D94 along the H14 track to the lake shore facing the dam, as the board publishes it (3.2 km, 1 h 30); the board’s GPX draws the way out only.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at water tank RN07 on the D94, towards the Belluny quarter, by the lake’s information board.",
+        "sequence": "From the car park, at the lake’s information board, cross the road and take the H14 Grange Vieille track opposite. It runs along the Lac de Saint-Cassien and later reaches some ruins. At the ruins, take the path on the left through more ruins to a fork. At the fork, leave the path climbing on the left and go straight on. At the next fork, straight after, take the small path going down to the right into the woods. In the right-hand bend, take the small path on the left down to the lake shore, facing the dam. Come back to the car park the same way.",
+        "switches": "Across the D94; H14 Grange Vieille track along the lake to the ruins; left through more ruins to a fork; straight on (not up left); right at once down into the woods; left in the right-hand bend to the shore facing the dam; back the same way.",
+        "sources": [
+          {
+            "label": "Pays de Fayence tourist office, Promenade : La Grange Vieille – Tanneron (GPX from the walk page)",
+            "url": "https://www.paysdefayence.com/itineraires/randonnee-la-grange-vieille/",
+            "authority": "Pays de Fayence tourist office",
+            "tag": "tourism agency walk",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the shore of the Lac de Saint-Cassien at the end of the walk, facing the dam): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 3.2 km from The car park at water tank RN07 on the D94, Belluny quarter (Tanneron), as Pays de Fayence tourist office, itinéraires publishes it; the stored line is drawn on 3 OSM ways along the published line, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at water tank RN07 on the D94, cross the road and follow the H14 Grange Vieille track along the lake to the ruins, then down through the woods to the shore facing the dam and back the same way, as the tourist office describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 3.2 km there and back, 1 h 30, no climb given, between 146 m and 180 m (Pays de Fayence tourist office, walk page on paysdefayence.com). The board’s GPX draws the way out only (1.52 km); measured as a there-and-back on the same path: 3.04 km and 89 m up and down. The stored line follows the board’s own GPX out and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Pays de Fayence tourist office, “Promenade : La Grange Vieille – Tanneron” (walk page on paysdefayence.com)",
+          "Pays de Fayence tourist office, walk page «Promenade : La Grange Vieille – Tanneron» on paysdefayence.com: route, figures, directions and GPX (Apidae)",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","At the start you cross the D94: keep your dog on a short lead and cross carefully","The point facing the dam is a sensitive site with bird nesting areas, where swimming is banned and dangerous: keep your dog close and out of the water there","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Lakeside track and woodland paths",
+      shadeDescription: "The page gives no detail on shade; the last part goes down through the woods.",
+      terrainDescription: "A track runs along the Lac de Saint-Cassien, a reservoir on the Biançon, past the ruins of La Grange Vieille, with views over the water and the dam. Small paths then drop through the woods to the shore at a point facing the dam.",
+      waterDescription: "No water point is given by the tourist office on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "An easy lakeside walk; at the point facing the dam birds nest and swimming is banned, so keep your dog close and out of the water.",
+      tips: "Park at water tank RN07 on the D94 (Belluny): 3.2 km there and back, 1 h 30 as the tourist office lists. Good all year; in summer go early.",
+      sourceLinks: [
+        { label: "Pays de Fayence: Promenade : La Grange Vieille – Tanneron", url: "https://www.paysdefayence.com/itineraires/randonnee-la-grange-vieille/" },
+        { label: "Pays de Fayence: Promenade : La Grange Vieille – Tanneron", url: "https://www.paysdefayence.com/itineraires/randonnee-la-grange-vieille/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.60888, lng: 6.827637, label: "The car park at water tank RN07 on the D94, Belluny quarter (Tanneron), the published start" },
+      desc: "A there-and-back walk from the D94 at Belluny along the Lac de Saint-Cassien, past old ruins and down through the woods to the shore facing the dam: 3.2 km, 1 h 30 as the Pays de Fayence tourist office lists."
     }
   };
 

@@ -28257,6 +28257,30 @@
       "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "provence-la-rouviere-bagnols-en-foret": {
+      "url": "https://www.paysdefayence.com/itineraires/randonnee-la-rouviere/",
+      "publisher": "Pays de Fayence tourist office",
+      "name": "Promenade : La Rouvière – Bagnols-en-forêt",
+      "quote": "Départ : Route du Plan Pinet, avant le pont dans un virage en épingle · Boucle · Distance : 3 km · Dénivelé : 20 m · Durée : 1 h",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "provence-deux-sommets-de-la-pigne-seillans": {
+      "url": "https://www.paysdefayence.com/itineraires/randonnee-les-deux-sommets-de-la-pigne/",
+      "publisher": "Pays de Fayence tourist office",
+      "name": "Promenade: Les Deux sommets de la Pigne – Seillans",
+      "quote": "Départ : Chapelle Saint-Arnoux · Boucle · Distance : 3,8 km · Dénivelé : 130 m · Durée : 1 h 30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
+    },
+    "provence-grange-vieille-lac-de-saint-cassien": {
+      "url": "https://www.paysdefayence.com/itineraires/randonnee-la-grange-vieille/",
+      "publisher": "Pays de Fayence tourist office",
+      "name": "Promenade : La Grange Vieille – Tanneron",
+      "quote": "Départ : Parking de la citerne n°RN07 sur la D94, direction quartier Belluny · Aller-retour · Distance : 3,2 km · Durée : 1 h 30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T12:00:00.000Z"
     }
   }
 }

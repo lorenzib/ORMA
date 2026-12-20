@@ -13696,6 +13696,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-deux-sommets-de-la-pigne-seillans": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 15
+    },
     "provence-elephant-de-pierre-siou-blanc": {
       "hours": 8.5,
       "noSunShare": 0,
@@ -13811,6 +13816,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-grange-vieille-lac-de-saint-cassien": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 13
+    },
     "provence-gros-cerveau-sanary": {
       "hours": 7.8,
       "noSunShare": 0.05,
@@ -13860,6 +13870,11 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "provence-la-rouviere-bagnols-en-foret": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 13
     },
     "provence-la-salette-montclar": {
       "hours": 7,

@@ -17257,6 +17257,21 @@
       "name": "Forêt du Défens loop from La Lieutenante",
       "slug": "foret-du-defens-loop-from-la-lieutenante",
       "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
+    },
+    "provence-la-rouviere-bagnols-en-foret": {
+      "name": "La Rouvière woodland loop from the Plan Pinet road, Bagnols-en-Forêt",
+      "slug": "la-rouviere-woodland-loop-from-the-plan-pinet-road-bagnols-en-foret",
+      "gloss": "a short loop from the Plan Pinet road near Bagnols-en-Forêt up through pine and oak woods to a track with a view of the sea and the Estérel"
+    },
+    "provence-deux-sommets-de-la-pigne-seillans": {
+      "name": "The two summits of La Pigne from the Chapelle Saint-Arnoux, Seillans",
+      "slug": "the-two-summits-of-la-pigne-from-the-chapelle-saint-arnoux-seillans",
+      "gloss": "a short walk from the Chapelle Saint-Arnoux above Seillans up the Pigne track to its west summit with the fire lookout and to the calvary on the second summit"
+    },
+    "provence-grange-vieille-lac-de-saint-cassien": {
+      "name": "La Grange Vieille and the Lac de Saint-Cassien dam view from Belluny, Tanneron",
+      "slug": "la-grange-vieille-and-the-lac-de-saint-cassien-dam-view-from-belluny-tanneron",
+      "gloss": "a there-and-back walk from the D94 at Belluny along the H14 track by the Lac de Saint-Cassien, past old ruins and down through the woods to the shore facing the dam"
     }
   }
 }

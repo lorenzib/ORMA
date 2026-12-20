@@ -42241,6 +42241,21 @@
       }
     },
     {
+      "id": "provence-deux-sommets-de-la-pigne-seillans",
+      "approvedReviewId": "orma-route-map-provence-deux-sommets-de-la-pigne-seillans",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-deux-sommets-de-la-pigne-seillans-route-map.jpg",
+        "heroImage": "images/trails/provence-deux-sommets-de-la-pigne-seillans-route-map.jpg",
+        "imageAlt": "Route map of The two summits of La Pigne from the Chapelle Saint-Arnoux, Seillans: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-elephant-de-pierre-siou-blanc",
       "approvedReviewId": "orma-route-map-provence-elephant-de-pierre-siou-blanc",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -42586,6 +42601,21 @@
       }
     },
     {
+      "id": "provence-grange-vieille-lac-de-saint-cassien",
+      "approvedReviewId": "orma-route-map-provence-grange-vieille-lac-de-saint-cassien",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-grange-vieille-lac-de-saint-cassien-route-map.jpg",
+        "heroImage": "images/trails/provence-grange-vieille-lac-de-saint-cassien-route-map.jpg",
+        "imageAlt": "Route map of La Grange Vieille and the Lac de Saint-Cassien dam view from Belluny, Tanneron: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-gros-cerveau-sanary",
       "approvedReviewId": "orma-route-map-provence-gros-cerveau-sanary",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -42728,6 +42758,21 @@
         "imageIcon": "images/trails/provence-la-rouerie-l-escale-route-map.jpg",
         "heroImage": "images/trails/provence-la-rouerie-l-escale-route-map.jpg",
         "imageAlt": "Route map of La Rouerie loop from L’Escale: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-la-rouviere-bagnols-en-foret",
+      "approvedReviewId": "orma-route-map-provence-la-rouviere-bagnols-en-foret",
+      "approvedAt": "2026-12-19T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-la-rouviere-bagnols-en-foret-route-map.jpg",
+        "heroImage": "images/trails/provence-la-rouviere-bagnols-en-foret-route-map.jpg",
+        "imageAlt": "Route map of La Rouvière woodland loop from the Plan Pinet road, Bagnols-en-Forêt: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

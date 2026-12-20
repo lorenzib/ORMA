@@ -37567,6 +37567,18 @@
         "highPoint": 986
       }
     },
+    "provence-deux-sommets-de-la-pigne-seillans": {
+      "highPoint": 765,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 765
+      }
+    },
     "provence-elephant-de-pierre-siou-blanc": {
       "highPoint": 692,
       "snow": {
@@ -37847,6 +37859,18 @@
         "highPoint": 224
       }
     },
+    "provence-grange-vieille-lac-de-saint-cassien": {
+      "highPoint": 181,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 181
+      }
+    },
     "provence-gros-cerveau-sanary": {
       "highPoint": 427,
       "snow": {
@@ -37967,6 +37991,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1060
+      }
+    },
+    "provence-la-rouviere-bagnols-en-foret": {
+      "highPoint": 323,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 323
       }
     },
     "provence-la-salette-montclar": {
