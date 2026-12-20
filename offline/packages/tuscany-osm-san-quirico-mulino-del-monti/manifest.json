@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-quirico-mulino-del-monti",
   "name": "San Quirico to Mulino del Monti",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:16.091Z",
+  "version": "2026.12.20-beta.2",
+  "generatedAt": "2026-12-20T04:44:09.061Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 368572,
@@ -217,7 +217,7 @@
       "label": "San Quirico to Mulino del Monti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 80846,
-      "sha256": "646337a567cfb0473505339fb0a73e41f92cf845544aa7b368a26d64870e9b2d"
+      "sha256": "c7639d4a36c24d3230681c01743f4acca8445996770d587d6f330b0355e19190"
     },
     {
       "role": "elevation-profile",
@@ -233,7 +233,7 @@
       "label": "San Quirico to Mulino del Monti safety information",
       "url": "safety.json",
       "bytes": 1601,
-      "sha256": "0a0fa6a81e4a8723112a9c7e6307e69fe492982cc5e66876ef05aebf35521351"
+      "sha256": "25b6b1bd8f5ad1a22123a972a457d1ebdc2ad94d96325f42d969c13ed1390076"
     }
   ]
 }

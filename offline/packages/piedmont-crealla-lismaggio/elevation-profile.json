@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crealla-lismaggio",
+  "distanceKm": 3.5,
+  "ascentM": 346,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 640
+    },
+    {
+      "km": 0.3,
+      "elev": 685
+    },
+    {
+      "km": 0.5,
+      "elev": 722
+    },
+    {
+      "km": 0.8,
+      "elev": 724
+    },
+    {
+      "km": 1.1,
+      "elev": 814
+    },
+    {
+      "km": 1.4,
+      "elev": 850
+    },
+    {
+      "km": 1.6,
+      "elev": 964
+    },
+    {
+      "km": 1.9,
+      "elev": 964
+    },
+    {
+      "km": 2.1,
+      "elev": 850
+    },
+    {
+      "km": 2.4,
+      "elev": 818
+    },
+    {
+      "km": 2.7,
+      "elev": 726
+    },
+    {
+      "km": 3,
+      "elev": 722
+    },
+    {
+      "km": 3.2,
+      "elev": 685
+    },
+    {
+      "km": 3.5,
+      "elev": 640
+    }
+  ]
+}

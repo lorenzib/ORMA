@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-lac-de-meaulx-saint-paul-en-foret",
+  "distanceKm": 7.4,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 213
+    },
+    {
+      "km": 0.6,
+      "elev": 201
+    },
+    {
+      "km": 1.1,
+      "elev": 217
+    },
+    {
+      "km": 1.7,
+      "elev": 208
+    },
+    {
+      "km": 2.3,
+      "elev": 209
+    },
+    {
+      "km": 2.8,
+      "elev": 195
+    },
+    {
+      "km": 3.4,
+      "elev": 195
+    },
+    {
+      "km": 4,
+      "elev": 207
+    },
+    {
+      "km": 4.4,
+      "elev": 211
+    },
+    {
+      "km": 4.5,
+      "elev": 219
+    },
+    {
+      "km": 5,
+      "elev": 202
+    },
+    {
+      "km": 5.6,
+      "elev": 193
+    },
+    {
+      "km": 5.9,
+      "elev": 192
+    },
+    {
+      "km": 6.1,
+      "elev": 195
+    },
+    {
+      "km": 6.7,
+      "elev": 199
+    },
+    {
+      "km": 7.3,
+      "elev": 217
+    },
+    {
+      "km": 7.4,
+      "elev": 213
+    }
+  ]
+}

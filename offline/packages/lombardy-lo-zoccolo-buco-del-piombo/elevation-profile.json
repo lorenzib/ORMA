@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-lo-zoccolo-buco-del-piombo",
+  "distanceKm": 4.4,
+  "ascentM": 281,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 482
+    },
+    {
+      "km": 0.3,
+      "elev": 538
+    },
+    {
+      "km": 0.7,
+      "elev": 618
+    },
+    {
+      "km": 1,
+      "elev": 642
+    },
+    {
+      "km": 1.4,
+      "elev": 669
+    },
+    {
+      "km": 1.7,
+      "elev": 659
+    },
+    {
+      "km": 2,
+      "elev": 692
+    },
+    {
+      "km": 2.2,
+      "elev": 704
+    },
+    {
+      "km": 2.3,
+      "elev": 700
+    },
+    {
+      "km": 2.7,
+      "elev": 657
+    },
+    {
+      "km": 3,
+      "elev": 669
+    },
+    {
+      "km": 3.3,
+      "elev": 637
+    },
+    {
+      "km": 3.6,
+      "elev": 631
+    },
+    {
+      "km": 3.9,
+      "elev": 558
+    },
+    {
+      "km": 4.3,
+      "elev": 495
+    },
+    {
+      "km": 4.4,
+      "elev": 482
+    }
+  ]
+}

@@ -88,7 +88,6 @@ exclude:
   - app-trail-data.js
   - app-shell.css
   - app-tabbar.js
-  - app-saved.js
   - app-trail.js
   - app-you.js
   - app-walk-done.js

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rossa-cristo-dell-alpe",
+  "distanceKm": 4,
+  "ascentM": 521,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 846
+    },
+    {
+      "km": 0.3,
+      "elev": 914
+    },
+    {
+      "km": 0.6,
+      "elev": 1027
+    },
+    {
+      "km": 0.9,
+      "elev": 1113
+    },
+    {
+      "km": 1.2,
+      "elev": 1209
+    },
+    {
+      "km": 1.5,
+      "elev": 1260
+    },
+    {
+      "km": 1.8,
+      "elev": 1325
+    },
+    {
+      "km": 2,
+      "elev": 1367
+    },
+    {
+      "km": 2.1,
+      "elev": 1338
+    },
+    {
+      "km": 2.4,
+      "elev": 1279
+    },
+    {
+      "km": 2.7,
+      "elev": 1228
+    },
+    {
+      "km": 3,
+      "elev": 1116
+    },
+    {
+      "km": 3.3,
+      "elev": 1042
+    },
+    {
+      "km": 3.6,
+      "elev": 948
+    },
+    {
+      "km": 3.9,
+      "elev": 857
+    },
+    {
+      "km": 4,
+      "elev": 846
+    }
+  ]
+}

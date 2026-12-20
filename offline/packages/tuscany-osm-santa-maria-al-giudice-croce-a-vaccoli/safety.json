@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 587,
+    "highestPointM": 520,
+    "expectedDuration": "3 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.78302,
+    "lng": 10.459217,
+    "label": "Santa Maria al Giudice, where path 116 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.7 km of path 116 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Maria al Giudice to Croce a Vaccoli": "Da Santa Maria al Giudice alla Croce a Vaccoli",
+    "Santa Maria al Giudice, where path 116 starts": "Santa Maria al Giudice, dove parte il sentiero 116",
+    "About 1.7 km of path 116 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,7 km del sentiero 116 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

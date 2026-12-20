@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-civenna-regina-pacis",
+  "distanceKm": 7.5,
+  "ascentM": 177,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 632
+    },
+    {
+      "km": 0.6,
+      "elev": 607
+    },
+    {
+      "km": 1,
+      "elev": 587
+    },
+    {
+      "km": 1.1,
+      "elev": 603
+    },
+    {
+      "km": 1.7,
+      "elev": 634
+    },
+    {
+      "km": 2.3,
+      "elev": 669
+    },
+    {
+      "km": 2.9,
+      "elev": 686
+    },
+    {
+      "km": 3.4,
+      "elev": 691
+    },
+    {
+      "km": 3.7,
+      "elev": 708
+    },
+    {
+      "km": 3.9,
+      "elev": 698
+    },
+    {
+      "km": 4.5,
+      "elev": 680
+    },
+    {
+      "km": 5.1,
+      "elev": 687
+    },
+    {
+      "km": 5.6,
+      "elev": 644
+    },
+    {
+      "km": 6.2,
+      "elev": 607
+    },
+    {
+      "km": 6.8,
+      "elev": 605
+    },
+    {
+      "km": 7.4,
+      "elev": 628
+    },
+    {
+      "km": 7.5,
+      "elev": 632
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-santicolo-fienili-lezzola",
+  "distanceKm": 6.2,
+  "ascentM": 480,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 914
+    },
+    {
+      "km": 0.5,
+      "elev": 995
+    },
+    {
+      "km": 0.9,
+      "elev": 1058
+    },
+    {
+      "km": 1.4,
+      "elev": 1080
+    },
+    {
+      "km": 1.9,
+      "elev": 1184
+    },
+    {
+      "km": 2.4,
+      "elev": 1268
+    },
+    {
+      "km": 2.8,
+      "elev": 1326
+    },
+    {
+      "km": 3,
+      "elev": 1349
+    },
+    {
+      "km": 3.3,
+      "elev": 1341
+    },
+    {
+      "km": 3.7,
+      "elev": 1269
+    },
+    {
+      "km": 4.2,
+      "elev": 1206
+    },
+    {
+      "km": 4.7,
+      "elev": 1107
+    },
+    {
+      "km": 5.1,
+      "elev": 1074
+    },
+    {
+      "km": 5.6,
+      "elev": 999
+    },
+    {
+      "km": 6.1,
+      "elev": 928
+    },
+    {
+      "km": 6.2,
+      "elev": 914
+    }
+  ]
+}

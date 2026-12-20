@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "osttirol-wuerfelehuette-virgen",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 285,
+    "highestPointM": 1368,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 75
+  },
+  "trailhead": {
+    "lat": 46.996584,
+    "lng": 12.453796,
+    "label": "Würfelehütte car park, above Virgen"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The forest track is the hut’s access road: the odd hut vehicle may come by, so keep your dog close.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Würfelehütte above Virgen": "Würfelehütte sopra Virgen",
+    "Würfelehütte car park, above Virgen": "Parcheggio della Würfelehütte, sopra Virgen",
+    "The forest track is the hut’s access road: the odd hut vehicle may come by, so keep your dog close.": "La strada forestale è l’accesso al rifugio: può passare qualche veicolo del rifugio, quindi tieni il cane vicino."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-barrage-de-malpasset-frejus",
+  "distanceKm": 4.6,
+  "ascentM": 140,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 41
+    },
+    {
+      "km": 0.1,
+      "elev": 39
+    },
+    {
+      "km": 0.4,
+      "elev": 53
+    },
+    {
+      "km": 0.7,
+      "elev": 49
+    },
+    {
+      "km": 1.1,
+      "elev": 57
+    },
+    {
+      "km": 1.4,
+      "elev": 63
+    },
+    {
+      "km": 1.7,
+      "elev": 56
+    },
+    {
+      "km": 2.1,
+      "elev": 71
+    },
+    {
+      "km": 2.4,
+      "elev": 118
+    },
+    {
+      "km": 2.7,
+      "elev": 141
+    },
+    {
+      "km": 3.1,
+      "elev": 132
+    },
+    {
+      "km": 3.5,
+      "elev": 121
+    },
+    {
+      "km": 3.8,
+      "elev": 68
+    },
+    {
+      "km": 4.2,
+      "elev": 56
+    },
+    {
+      "km": 4.5,
+      "elev": 40
+    },
+    {
+      "km": 4.6,
+      "elev": 41
+    }
+  ]
+}

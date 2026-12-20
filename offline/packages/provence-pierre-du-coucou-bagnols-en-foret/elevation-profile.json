@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pierre-du-coucou-bagnols-en-foret",
+  "distanceKm": 6.5,
+  "ascentM": 150,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 261
+    },
+    {
+      "km": 0.6,
+      "elev": 284
+    },
+    {
+      "km": 1,
+      "elev": 306
+    },
+    {
+      "km": 1.5,
+      "elev": 349
+    },
+    {
+      "km": 2,
+      "elev": 405
+    },
+    {
+      "km": 2.5,
+      "elev": 410
+    },
+    {
+      "km": 2.6,
+      "elev": 413
+    },
+    {
+      "km": 2.9,
+      "elev": 401
+    },
+    {
+      "km": 3.5,
+      "elev": 389
+    },
+    {
+      "km": 3.9,
+      "elev": 393
+    },
+    {
+      "km": 4.4,
+      "elev": 373
+    },
+    {
+      "km": 4.9,
+      "elev": 305
+    },
+    {
+      "km": 5.4,
+      "elev": 282
+    },
+    {
+      "km": 5.9,
+      "elev": 263
+    },
+    {
+      "km": 6.4,
+      "elev": 261
+    },
+    {
+      "km": 6.5,
+      "elev": 261
+    }
+  ]
+}

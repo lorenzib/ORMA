@@ -1,0 +1,15 @@
+// piedmont-graziani-civalleri-meire-cassart in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path U32 from Graziani-Civalleri up through the woods past Meira Roina, Bell'Occhio and Serre di Raie to Meire Cassart, and back the same way": "il sentiero U32 da Graziani-Civalleri nel bosco passando per Meira Roina, Bell'Occhio e Serre di Raie fino a Meire Cassart, e ritorno per la stessa via",
+  "Waymarked path U32 from Graziani-Civalleri up through the woods past Meira Roina, Bell'Occhio and Serre di Raie to Meire Cassart, and back the same way: 11.5 km there and back with 783 m of climb, about 5 h 35.": "Il sentiero U32 da Graziani-Civalleri nel bosco passando per Meira Roina, Bell'Occhio e Serre di Raie fino a Meire Cassart, e ritorno per la stessa via: 11,5 km andata e ritorno con 783 m di dislivello, circa 5 h 35.",
+  "Start at Graziani-Civalleri: 5.8 km and about 628 m up to Meire Cassart, then the same way back, about 5 h 35 in all, measured by ORMA. The top is at about 1,825 m, where snow lies late: a walk for summer and early autumn.": "Parti da Graziani-Civalleri: 5,8 km e circa 628 m di salita fino a Meire Cassart, poi ritorno per la stessa via, circa 5 h 35 in tutto, misurati da ORMA. Il punto più alto è a circa 1.825 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Graziani-Civalleri, Sampeyre, where waymarked path U32 starts": "Graziani-Civalleri, Sampeyre, dove parte il sentiero U32",
+  "Route map of Meire Cassart from Graziani-Civalleri: its line and its climb, drawn by ORMA": "Mappa del percorso Da Graziani-Civalleri a Meire Cassart: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Graziani-Civalleri (Sampeyre), at about 1,351 m. The red and white signs for waymarked path U32 start here.": "Parti da Graziani-Civalleri (Sampeyre), a circa 1.351 m. Qui partono i segnavia bianco-rossi del sentiero U32.",
+  "Follow the signs for waymarked path U32 past Meira Roina, Bell'Occhio and Serre di Raie to Meire Cassart. Come back the same way.": "Segui i segnavia del sentiero U32 passando per Meira Roina, Bell'Occhio e Serre di Raie fino a Meire Cassart. Torna per la stessa via.",
+  "Waymarked path U32 signs at Graziani-Civalleri; Meira Roina; Bell'Occhio; Serre di Raie; Meire Cassart; back the same way.": "Segnavia del sentiero U32 a Graziani-Civalleri; Meira Roina; Bell'Occhio; Serre di Raie; Meire Cassart; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

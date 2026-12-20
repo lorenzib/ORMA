@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pieve-vecchia-passo-di-costa-verde",
+  "distanceKm": 6.6,
+  "ascentM": 624,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 387
+    },
+    {
+      "km": 0.5,
+      "elev": 497
+    },
+    {
+      "km": 1,
+      "elev": 671
+    },
+    {
+      "km": 1.5,
+      "elev": 759
+    },
+    {
+      "km": 2,
+      "elev": 867
+    },
+    {
+      "km": 2.6,
+      "elev": 955
+    },
+    {
+      "km": 3,
+      "elev": 920
+    },
+    {
+      "km": 3.5,
+      "elev": 896
+    },
+    {
+      "km": 4,
+      "elev": 936
+    },
+    {
+      "km": 4.5,
+      "elev": 897
+    },
+    {
+      "km": 5,
+      "elev": 779
+    },
+    {
+      "km": 5.5,
+      "elev": 688
+    },
+    {
+      "km": 6,
+      "elev": 520
+    },
+    {
+      "km": 6.5,
+      "elev": 415
+    },
+    {
+      "km": 6.6,
+      "elev": 387
+    }
+  ]
+}

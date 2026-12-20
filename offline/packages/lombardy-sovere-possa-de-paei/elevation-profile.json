@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sovere-possa-de-paei",
+  "distanceKm": 8,
+  "ascentM": 692,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 376
+    },
+    {
+      "km": 0.6,
+      "elev": 486
+    },
+    {
+      "km": 1.2,
+      "elev": 619
+    },
+    {
+      "km": 1.9,
+      "elev": 743
+    },
+    {
+      "km": 2.5,
+      "elev": 871
+    },
+    {
+      "km": 3.1,
+      "elev": 946
+    },
+    {
+      "km": 3.7,
+      "elev": 1012
+    },
+    {
+      "km": 4,
+      "elev": 1069
+    },
+    {
+      "km": 4.2,
+      "elev": 1033
+    },
+    {
+      "km": 4.8,
+      "elev": 962
+    },
+    {
+      "km": 5.4,
+      "elev": 884
+    },
+    {
+      "km": 6,
+      "elev": 787
+    },
+    {
+      "km": 6.6,
+      "elev": 666
+    },
+    {
+      "km": 7.2,
+      "elev": 534
+    },
+    {
+      "km": 7.8,
+      "elev": 420
+    },
+    {
+      "km": 8,
+      "elev": 376
+    }
+  ]
+}

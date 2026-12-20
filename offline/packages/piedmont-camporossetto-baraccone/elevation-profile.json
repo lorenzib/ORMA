@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-camporossetto-baraccone",
+  "distanceKm": 13.2,
+  "ascentM": 673,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1047
+    },
+    {
+      "km": 1,
+      "elev": 906
+    },
+    {
+      "km": 2,
+      "elev": 798
+    },
+    {
+      "km": 2.9,
+      "elev": 785
+    },
+    {
+      "km": 3,
+      "elev": 813
+    },
+    {
+      "km": 4,
+      "elev": 967
+    },
+    {
+      "km": 5,
+      "elev": 1109
+    },
+    {
+      "km": 6,
+      "elev": 1148
+    },
+    {
+      "km": 6.6,
+      "elev": 1171
+    },
+    {
+      "km": 6.9,
+      "elev": 1155
+    },
+    {
+      "km": 7.9,
+      "elev": 1139
+    },
+    {
+      "km": 8.9,
+      "elev": 1012
+    },
+    {
+      "km": 9.9,
+      "elev": 873
+    },
+    {
+      "km": 10.9,
+      "elev": 797
+    },
+    {
+      "km": 11.9,
+      "elev": 870
+    },
+    {
+      "km": 12.9,
+      "elev": 993
+    },
+    {
+      "km": 13.2,
+      "elev": 1047
+    }
+  ]
+}

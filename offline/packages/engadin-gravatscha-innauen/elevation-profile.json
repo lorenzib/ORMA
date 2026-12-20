@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "engadin-gravatscha-innauen",
+  "distanceKm": 3.1,
+  "ascentM": 8,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1693
+    },
+    {
+      "km": 0.2,
+      "elev": 1696
+    },
+    {
+      "km": 0.5,
+      "elev": 1701
+    },
+    {
+      "km": 0.7,
+      "elev": 1696
+    },
+    {
+      "km": 1,
+      "elev": 1698
+    },
+    {
+      "km": 1.2,
+      "elev": 1698
+    },
+    {
+      "km": 1.4,
+      "elev": 1697
+    },
+    {
+      "km": 1.6,
+      "elev": 1698
+    },
+    {
+      "km": 1.9,
+      "elev": 1698
+    },
+    {
+      "km": 2.1,
+      "elev": 1696
+    },
+    {
+      "km": 2.3,
+      "elev": 1696
+    },
+    {
+      "km": 2.6,
+      "elev": 1695
+    },
+    {
+      "km": 2.8,
+      "elev": 1694
+    },
+    {
+      "km": 3,
+      "elev": 1692
+    },
+    {
+      "km": 3.1,
+      "elev": 1693
+    }
+  ]
+}

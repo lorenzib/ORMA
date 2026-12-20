@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-grand-moulin-poutaz",
+  "distanceKm": 3.9,
+  "ascentM": 226,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1033
+    },
+    {
+      "km": 0.3,
+      "elev": 1047
+    },
+    {
+      "km": 0.6,
+      "elev": 1067
+    },
+    {
+      "km": 0.9,
+      "elev": 1097
+    },
+    {
+      "km": 1.2,
+      "elev": 1121
+    },
+    {
+      "km": 1.5,
+      "elev": 1139
+    },
+    {
+      "km": 1.7,
+      "elev": 1159
+    },
+    {
+      "km": 1.8,
+      "elev": 1122
+    },
+    {
+      "km": 2.1,
+      "elev": 1108
+    },
+    {
+      "km": 2.4,
+      "elev": 1139
+    },
+    {
+      "km": 2.7,
+      "elev": 1121
+    },
+    {
+      "km": 3,
+      "elev": 1097
+    },
+    {
+      "km": 3.3,
+      "elev": 1067
+    },
+    {
+      "km": 3.5,
+      "elev": 1052
+    },
+    {
+      "km": 3.7,
+      "elev": 1026
+    },
+    {
+      "km": 3.8,
+      "elev": 1030
+    },
+    {
+      "km": 3.9,
+      "elev": 1033
+    }
+  ]
+}
