@@ -10,11 +10,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Masi d'Imer, where SAT path 346 begins": "I Masi d'Imer, dove inizia il sentiero SAT 346",
-  "Route map of Chiesa di San Gottardo from Masi d'Imer: its line and its climb, drawn by ORMA": "Mappa del percorso Chiesa di San Gottardo da Masi d'Imer: il tracciato e la salita, disegnati da ORMA",
+  "The Primiero valley seen from the slope by the church of San Silvestro, with the Pale di San Martino on the horizon": "La valle di Primiero vista dal pendio presso la chiesa di San Silvestro, con le Pale di San Martino all’orizzonte",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Masi d'Imer (about 628 m), where SAT path 346 begins by the road; park with care where parking is allowed.": "Parti dai Masi d'Imer (circa 628 m), dove il sentiero SAT 346 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 346 towards Chiesa di San Gottardo. On the way the path passes Chiesetta di San Silvestro after about 2.2 km. It reaches Chiesa di San Gottardo (about 1,000 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 346 in direzione della Chiesa di San Gottardo. Lungo il percorso il sentiero passa per la Chiesetta di San Silvestro dopo circa 2,2 km. Arriva alla Chiesa di San Gottardo (circa 1.000 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 346 signs from Masi d'Imer; past Chiesetta di San Silvestro; on to Chiesa di San Gottardo; back the same way.": "Segnavia SAT 346 dai Masi d'Imer; oltre la Chiesetta di San Silvestro; fino alla Chiesa di San Gottardo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Primiero valley from San Silvestro": "La valle di Primiero da San Silvestro"
 });

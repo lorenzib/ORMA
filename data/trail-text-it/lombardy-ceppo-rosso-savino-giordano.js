@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ceppo Rosso, Canzo, where waymarked path 325 starts": "Ceppo Rosso, Canzo, dove parte il sentiero 325",
-  "Route map of Savino Giordano from Ceppo Rosso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ceppo Rosso a Savino Giordano: il tracciato e la salita, disegnati da ORMA",
+  "A stone fountain with a carved face beside the path in a spring wood": "Una fontanella in pietra con un volto scolpito accanto al sentiero in un bosco primaverile",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ceppo Rosso (Canzo), at about 446 m. The red and white signs for waymarked path 325 start here.": "Parti da Ceppo Rosso (Canzo), a circa 446 m. Qui partono i segnavia bianco-rossi del sentiero 325.",
   "Follow the signs for waymarked path 325 past Cappella di San Michele to Savino Giordano. Come back the same way.": "Segui i segnavia del sentiero 325 passando per Cappella di San Michele fino a Savino Giordano. Torna per la stessa via.",
   "Waymarked path 325 signs at Ceppo Rosso; Cappella di San Michele; Savino Giordano; back the same way.": "Segnavia del sentiero 325 a Ceppo Rosso; Cappella di San Michele; Savino Giordano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The fountain by the Pesora stream": "La fontanella presso il torrente Pesora"
 });

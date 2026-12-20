@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Roncalli, Vedeseta, where waymarked path 569B starts": "Roncalli, Vedeseta, dove parte il sentiero 569B",
-  "Route map of Bocca del Grassello from Roncalli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roncalli a Bocca del Grassello: il tracciato e la salita, disegnati da ORMA",
+  "The village of Olda among green woods and meadows, under the rocky peaks of Val Taleggio": "Il paese di Olda tra boschi e prati verdi, sotto le cime rocciose della Val Taleggio",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Roncalli (Vedeseta), at about 680 m. The red and white signs for waymarked path 569B start here.": "Parti da Roncalli (Vedeseta), a circa 680 m. Qui partono i segnavia bianco-rossi del sentiero 569B.",
   "Follow the signs for waymarked path 569B to Bocca del Grassello. Come back the same way.": "Segui i segnavia del sentiero 569B fino a Bocca del Grassello. Torna per la stessa via.",
   "Waymarked path 569B signs at Roncalli; Bocca del Grassello; back the same way.": "Segnavia del sentiero 569B a Roncalli; Bocca del Grassello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Olda in Val Taleggio": "Olda in Val Taleggio"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Fontàne, Premana, where waymarked path 632C starts": "Fontàne, Premana, dove parte il sentiero 632C",
-  "Route map of I Püzz from Fontàne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fontàne ai Püzz: il tracciato e la salita, disegnati da ORMA",
+  "A paved stone mule track climbing a grassy slope beside a wall, towards the peaks above Premana": "Una mulattiera lastricata che sale un pendio erboso lungo un muro, verso le cime sopra Premana",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Fontàne (Premana), at about 989 m; there is a car park. The red and white signs for waymarked path 632C start here.": "Parti da Fontàne (Premana), a circa 989 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 632C.",
   "Follow the signs for waymarked path 632C past Chiesa della Madonna, Roncàal de sót, Biànden and Alpe Solino to I Püzz. Come back the same way.": "Segui i segnavia del sentiero 632C passando per Chiesa della Madonna, Roncàal de sót, Biànden e Alpe Solino fino ai Püzz. Torna per la stessa via.",
   "Waymarked path 632C signs at Fontàne; Chiesa della Madonna; Roncàal de sót; Biànden; Alpe Solino; I Püzz; back the same way.": "Segnavia del sentiero 632C a Fontàne; Chiesa della Madonna; Roncàal de sót; Biànden; Alpe Solino; I Püzz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old mule track above Premana": "La vecchia mulattiera sopra Premana"
 });

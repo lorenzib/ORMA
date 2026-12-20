@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Sopravilla, Blevio, where waymarked path 369 starts": "Sopravilla, Blevio, dove parte il sentiero 369",
-  "Route map of Chiesa di San Maurizio from Sopravilla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sopravilla alla Chiesa di San Maurizio: il tracciato e la salita, disegnati da ORMA",
+  "Lake Como far below between wooded mountains, with Como at the end of the lake": "Il Lago di Como molto più in basso tra montagne boscose, con Como in fondo al lago",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sopravilla (Blevio), at about 290 m. The red and white signs for waymarked path 369 start here.": "Parti da Sopravilla (Blevio), a circa 290 m. Qui partono i segnavia bianco-rossi del sentiero 369.",
   "Follow the signs for waymarked path 369 past Cappellina della Madonna, Cappellina di Sopravilla, Barch and Baita del Ghiro to Chiesa di San Maurizio. Come back the same way.": "Segui i segnavia del sentiero 369 passando per Cappellina della Madonna, Cappellina di Sopravilla, Barch e Baita del Ghiro fino alla Chiesa di San Maurizio. Torna per la stessa via.",
   "Waymarked path 369 signs at Sopravilla; Cappellina della Madonna; Cappellina di Sopravilla; Barch; Baita del Ghiro; Chiesa di San Maurizio; back the same way.": "Segnavia del sentiero 369 a Sopravilla; Cappellina della Madonna; Cappellina di Sopravilla; Barch; Baita del Ghiro; Chiesa di San Maurizio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como from above Blevio": "Il Lago di Como sopra Blevio"
 });

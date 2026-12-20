@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Boggioni, Tremezzina, where waymarked path 872B starts": "Alpe Boggioni, Tremezzina, dove parte il sentiero 872B",
-  "Route map of Rifugio Alp de Volt from Alpe Boggioni: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Boggioni al Rifugio Alp de Volt: il tracciato e la salita, disegnati da ORMA",
+  "A track running along a grassy ridge under a wide sky, with far hills fading in the haze": "Una traccia che corre lungo un crinale erboso sotto un cielo ampio, con colline lontane che sfumano nella foschia",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Boggioni (Tremezzina), at about 1,563 m; there is a car park. The red and white signs for waymarked path 872B start here.": "Parti dall’Alpe Boggioni (Tremezzina), a circa 1.563 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 872B.",
   "Follow the signs for waymarked path 872B past Selletta del Monte Calbiga, Rifugio Venini and Alpe Bene di Sopra to Rifugio Alp de Volt. Come back the same way.": "Segui i segnavia del sentiero 872B passando per Selletta del Monte Calbiga, Rifugio Venini e Alpe Bene di Sopra fino al Rifugio Alp de Volt. Torna per la stessa via.",
   "Waymarked path 872B signs at Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; back the same way.": "Segnavia del sentiero 872B all’Alpe Boggioni; Selletta del Monte Calbiga; Rifugio Venini; Alpe Bene di Sopra; Rifugio Alp de Volt; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy ridge above Alpe Boggioni": "Il crinale erboso sopra l'Alpe Boggioni"
 });

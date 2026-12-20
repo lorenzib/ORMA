@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 60 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 60 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lyveroulaz, Saint-Nicolas, where waymarked path 14A - 14 starts": "Lyveroulaz, Saint-Nicolas, dove parte il sentiero 14A - 14",
-  "Route map of Chaillod from Lyveroulaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lyveroulaz a Chaillod: il tracciato e la salita, disegnati da ORMA",
+  "The chapel of Santa Barbara with its little bell tower among old stone houses, under green wooded slopes": "La cappella di Santa Barbara con il suo campaniletto tra vecchie case in pietra, sotto versanti verdi e boscosi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Lyveroulaz (Saint-Nicolas), at about 980 m. The red and white signs for waymarked path 14A - 14 start here.": "Parti da Lyveroulaz (Saint-Nicolas), a circa 980 m. Qui partono i segnavia bianco-rossi del sentiero 14A - 14.",
   "Follow the signs for waymarked path 14A - 14 past Gratillon to Chaillod. Come back the same way.": "Segui i segnavia del sentiero 14A - 14 passando per Gratillon fino a Chaillod. Torna per la stessa via.",
   "Waymarked path 14A - 14 signs at Lyveroulaz; Gratillon; Chaillod; back the same way.": "Segnavia del sentiero 14A - 14 a Lyveroulaz; Gratillon; Chaillod; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Santa Barbara at Lyveroulaz": "La cappella di Santa Barbara a Lyveroulaz"
 });

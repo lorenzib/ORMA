@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cavallaro, Castello dell'Acqua, where waymarked path 275 starts": "Cavallaro, Castello dell'Acqua, dove parte il sentiero 275",
-  "Route map of Piazz from Cavallaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cavallaro a Piazz: il tracciato e la salita, disegnati da ORMA",
+  "The old stone forge with its wooden water channel and mossy stream, under trees": "La vecchia fucina in pietra con il suo canale di legno e il ruscello coperto di muschio, sotto gli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cavallaro (Castello dell'Acqua), at about 391 m. The red and white signs for waymarked path 275 start here.": "Parti da Cavallaro (Castello dell'Acqua), a circa 391 m. Qui partono i segnavia bianco-rossi del sentiero 275.",
   "Follow the signs for waymarked path 275 past Cortivo to Piazz. Come back the same way.": "Segui i segnavia del sentiero 275 passando per Cortivo fino a Piazz. Torna per la stessa via.",
   "Waymarked path 275 signs at Cavallaro; Cortivo; Piazz; back the same way.": "Segnavia del sentiero 275 a Cavallaro; Cortivo; Piazz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old forge at Cavallaro": "La vecchia fucina di Cavallaro"
 });

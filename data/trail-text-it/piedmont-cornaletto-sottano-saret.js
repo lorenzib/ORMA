@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cornaletto Sottano, Demonte, where waymarked path P02B starts": "Cornaletto Sottano, Demonte, dove parte il sentiero P02B",
-  "Route map of Saret from Cornaletto Sottano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cornaletto Sottano a Saret: il tracciato e la salita, disegnati da ORMA",
+  "A tall waterfall spilling down between green trees into a rocky pool": "Un'alta cascata che scende tra alberi verdi in una pozza rocciosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cornaletto Sottano (Demonte), at about 828 m. The red and white signs for waymarked path P02B start here.": "Parti da Cornaletto Sottano (Demonte), a circa 828 m. Qui partono i segnavia bianco-rossi del sentiero P02B.",
   "Follow the signs for waymarked path P02B past San Giuseppe, Cornaletto Soprano and Cascata del Piscias to Saret. Come back the same way.": "Segui i segnavia del sentiero P02B passando per San Giuseppe, Cornaletto Soprano e Cascata del Piscias fino a Saret. Torna per la stessa via.",
   "Waymarked path P02B signs at Cornaletto Sottano; San Giuseppe; Cornaletto Soprano; Cascata del Piscias; Saret; back the same way.": "Segnavia del sentiero P02B a Cornaletto Sottano; San Giuseppe; Cornaletto Soprano; Cascata del Piscias; Saret; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Pisciai waterfall": "La cascata del Pisciai"
 });
