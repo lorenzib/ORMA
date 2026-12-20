@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "coreno-ausonio-osmcai-974-localita-colle-vallicella",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 170,
+    "highestPointM": 238,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 41.332959,
+    "lng": 13.762037,
+    "label": "Piedi di Serra, where CAI path 974 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle Vallicella from Piedi di Serra": "Colle Vallicella da Piedi di Serra",
+    "Piedi di Serra, where CAI path 974 begins": "La Piedi di Serra, dove inizia il sentiero CAI 974",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

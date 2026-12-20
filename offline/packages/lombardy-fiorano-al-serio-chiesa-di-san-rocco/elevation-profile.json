@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fiorano-al-serio-chiesa-di-san-rocco",
+  "distanceKm": 9.7,
+  "ascentM": 427,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 397
+    },
+    {
+      "km": 0.7,
+      "elev": 494
+    },
+    {
+      "km": 1.5,
+      "elev": 502
+    },
+    {
+      "km": 2.2,
+      "elev": 560
+    },
+    {
+      "km": 2.9,
+      "elev": 632
+    },
+    {
+      "km": 3.6,
+      "elev": 680
+    },
+    {
+      "km": 3.7,
+      "elev": 674
+    },
+    {
+      "km": 4.4,
+      "elev": 569
+    },
+    {
+      "km": 5,
+      "elev": 541
+    },
+    {
+      "km": 5.8,
+      "elev": 655
+    },
+    {
+      "km": 6.5,
+      "elev": 660
+    },
+    {
+      "km": 7.2,
+      "elev": 588
+    },
+    {
+      "km": 8,
+      "elev": 506
+    },
+    {
+      "km": 8.7,
+      "elev": 490
+    },
+    {
+      "km": 9.4,
+      "elev": 415
+    },
+    {
+      "km": 9.7,
+      "elev": 397
+    }
+  ]
+}

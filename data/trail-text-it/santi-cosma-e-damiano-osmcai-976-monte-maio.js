@@ -1,0 +1,16 @@
+// santi-cosma-e-damiano-osmcai-976-monte-maio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 976 from Località Ventosa in the Monti Aurunci, up over open ground, past Monte Feuci, to Monte Maio, and back the same way": "il sentiero CAI 976 dalla Località Ventosa sui Monti Aurunci, su su terreno aperto, oltre il Monte Feuci, fino al Monte Maio, e ritorno per la stessa via",
+  "CAI path 976 from Località Ventosa over open ground, past Monte Feuci, to Monte Maio at about 908 m: 13.2 km there and back with 727 m of climb, about 5 h 30.": "Il sentiero CAI 976 dalla Località Ventosa su terreno aperto, oltre il Monte Feuci, fino al Monte Maio a circa 908 m: 13,2 km andata e ritorno con 727 m di dislivello, circa 5 h 30.",
+  "Start at Località Ventosa: 6.6 km and about 687 m of climbing to Monte Maio, then the same way back, about 5 h 30 in all, measured by ORMA.": "Parti dalla Località Ventosa: 6,6 km e circa 687 m di salita fino al Monte Maio, poi ritorno per la stessa via, circa 5 h 30 in tutto, misurate da ORMA.",
+  "About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "Località Ventosa, where CAI path 976 begins": "La Località Ventosa, dove inizia il sentiero CAI 976",
+  "Route map of Monte Maio from Località Ventosa: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Maio da Località Ventosa: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
+  "Start at Località Ventosa (about 264 m), where CAI path 976 begins by the road; park with care where parking is allowed.": "Parti dalla Località Ventosa (circa 264 m), dove il sentiero CAI 976 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 976 towards Monte Maio. On the way the path passes Monte Feuci after about 5.4 km. It reaches Monte Maio (about 908 m) after 6.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 976 in direzione del Monte Maio. Lungo il percorso il sentiero passa per il Monte Feuci dopo circa 5,4 km. Arriva al Monte Maio (circa 908 m) dopo 6,6 km. Torna per la stessa via.",
+  "CAI 976 signs from Località Ventosa; past Monte Feuci; on to Monte Maio; back the same way.": "Segnavia CAI 976 dalla Località Ventosa; oltre il Monte Feuci; fino al Monte Maio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

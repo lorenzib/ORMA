@@ -1,0 +1,15 @@
+// piedmont-socraggiolo-casa-parrocchiale in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path S01 from Socraggiolo up through the woods past Socraggio, Corte, Cappella di Daura and Chiesa dei Santi Pietro e Paolo to Casa Parrocchiale, and back the same way": "il sentiero S01 da Socraggiolo nel bosco passando per Socraggio, Corte, Cappella di Daura e Chiesa dei Santi Pietro e Paolo fino alla Casa Parrocchiale, e ritorno per la stessa via",
+  "Waymarked path S01 from Socraggiolo up through the woods past Socraggio, Corte, Cappella di Daura and Chiesa dei Santi Pietro e Paolo to Casa Parrocchiale, and back the same way: 9.2 km there and back with 647 m of climb, about 4 h 35.": "Il sentiero S01 da Socraggiolo nel bosco passando per Socraggio, Corte, Cappella di Daura e Chiesa dei Santi Pietro e Paolo fino alla Casa Parrocchiale, e ritorno per la stessa via: 9,2 km andata e ritorno con 647 m di dislivello, circa 4 h 35.",
+  "Start at Socraggiolo: 4.6 km and about 451 m up to Casa Parrocchiale, then the same way back, about 4 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Socraggiolo: 4,6 km e circa 451 m di salita fino alla Casa Parrocchiale, poi ritorno per la stessa via, circa 4 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Socraggiolo, Cannobio, where waymarked path S01 starts": "Socraggiolo, Cannobio, dove parte il sentiero S01",
+  "Route map of Casa Parrocchiale from Socraggiolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Socraggiolo alla Casa Parrocchiale: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Socraggiolo (Cannobio), at about 368 m. The red and white signs for waymarked path S01 start here.": "Parti da Socraggiolo (Cannobio), a circa 368 m. Qui partono i segnavia bianco-rossi del sentiero S01.",
+  "Follow the signs for waymarked path S01 past Socraggio, Corte, Cappella di Daura and Chiesa dei Santi Pietro e Paolo to Casa Parrocchiale. Come back the same way.": "Segui i segnavia del sentiero S01 passando per Socraggio, Corte, Cappella di Daura e Chiesa dei Santi Pietro e Paolo fino alla Casa Parrocchiale. Torna per la stessa via.",
+  "Waymarked path S01 signs at Socraggiolo; Socraggio; Corte; Cappella di Daura; Chiesa dei Santi Pietro e Paolo; Casa Parrocchiale; back the same way.": "Segnavia del sentiero S01 a Socraggiolo; Socraggio; Corte; Cappella di Daura; Chiesa dei Santi Pietro e Paolo; Casa Parrocchiale; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

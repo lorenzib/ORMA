@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maniglia-pra-simount",
+  "distanceKm": 4,
+  "ascentM": 489,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1126
+    },
+    {
+      "km": 0.3,
+      "elev": 1224
+    },
+    {
+      "km": 0.6,
+      "elev": 1349
+    },
+    {
+      "km": 0.9,
+      "elev": 1434
+    },
+    {
+      "km": 1.2,
+      "elev": 1499
+    },
+    {
+      "km": 1.5,
+      "elev": 1537
+    },
+    {
+      "km": 1.9,
+      "elev": 1610
+    },
+    {
+      "km": 2,
+      "elev": 1625
+    },
+    {
+      "km": 2.1,
+      "elev": 1614
+    },
+    {
+      "km": 2.4,
+      "elev": 1559
+    },
+    {
+      "km": 2.7,
+      "elev": 1514
+    },
+    {
+      "km": 3,
+      "elev": 1442
+    },
+    {
+      "km": 3.3,
+      "elev": 1375
+    },
+    {
+      "km": 3.6,
+      "elev": 1257
+    },
+    {
+      "km": 3.9,
+      "elev": 1142
+    },
+    {
+      "km": 4,
+      "elev": 1126
+    }
+  ]
+}

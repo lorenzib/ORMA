@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "esperia-osmcai-965-monte-lago",
+  "distanceKm": 3.2,
+  "ascentM": 241,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.1,
+      "elev": 500
+    },
+    {
+      "km": 0.3,
+      "elev": 565
+    },
+    {
+      "km": 0.5,
+      "elev": 628
+    },
+    {
+      "km": 0.7,
+      "elev": 607
+    },
+    {
+      "km": 1,
+      "elev": 602
+    },
+    {
+      "km": 1.2,
+      "elev": 639
+    },
+    {
+      "km": 1.5,
+      "elev": 677
+    },
+    {
+      "km": 1.6,
+      "elev": 690
+    },
+    {
+      "km": 1.7,
+      "elev": 682
+    },
+    {
+      "km": 1.9,
+      "elev": 639
+    },
+    {
+      "km": 2.2,
+      "elev": 602
+    },
+    {
+      "km": 2.4,
+      "elev": 607
+    },
+    {
+      "km": 2.7,
+      "elev": 630
+    },
+    {
+      "km": 2.9,
+      "elev": 571
+    },
+    {
+      "km": 3.1,
+      "elev": 511
+    },
+    {
+      "km": 3.2,
+      "elev": 510
+    }
+  ]
+}

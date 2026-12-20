@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chessin-villettaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 413,
+    "highestPointM": 1183,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 45.782871,
+    "lng": 7.588172,
+    "label": "Chessin, Antey-Saint-André, where waymarked path 5 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7987505,
+      "lng": 7.5850759,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Villettaz from Chessin": "Da Chessin a Villettaz",
+    "Chessin, Antey-Saint-André, where waymarked path 5 starts": "Chessin, Antey-Saint-André, dove parte il sentiero 5",
+    "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

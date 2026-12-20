@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-prato-delle-monache-chiesa-di-san-giovanni-battista-loop",
+  "distanceKm": 10.6,
+  "ascentM": 754,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 639
+    },
+    {
+      "km": 0.8,
+      "elev": 750
+    },
+    {
+      "km": 1.6,
+      "elev": 880
+    },
+    {
+      "km": 2.4,
+      "elev": 925
+    },
+    {
+      "km": 3.2,
+      "elev": 1016
+    },
+    {
+      "km": 4,
+      "elev": 1072
+    },
+    {
+      "km": 4.8,
+      "elev": 994
+    },
+    {
+      "km": 5.6,
+      "elev": 892
+    },
+    {
+      "km": 6.3,
+      "elev": 729
+    },
+    {
+      "km": 7.1,
+      "elev": 557
+    },
+    {
+      "km": 7.9,
+      "elev": 372
+    },
+    {
+      "km": 8.2,
+      "elev": 337
+    },
+    {
+      "km": 8.7,
+      "elev": 412
+    },
+    {
+      "km": 9.5,
+      "elev": 505
+    },
+    {
+      "km": 10.3,
+      "elev": 610
+    },
+    {
+      "km": 10.6,
+      "elev": 639
+    }
+  ]
+}

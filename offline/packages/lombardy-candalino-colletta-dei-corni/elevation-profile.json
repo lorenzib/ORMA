@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-candalino-colletta-dei-corni",
+  "distanceKm": 4.4,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 493
+    },
+    {
+      "km": 0.3,
+      "elev": 563
+    },
+    {
+      "km": 0.7,
+      "elev": 632
+    },
+    {
+      "km": 1,
+      "elev": 672
+    },
+    {
+      "km": 1.3,
+      "elev": 702
+    },
+    {
+      "km": 1.7,
+      "elev": 771
+    },
+    {
+      "km": 2,
+      "elev": 875
+    },
+    {
+      "km": 2.2,
+      "elev": 879
+    },
+    {
+      "km": 2.3,
+      "elev": 876
+    },
+    {
+      "km": 2.6,
+      "elev": 780
+    },
+    {
+      "km": 3,
+      "elev": 711
+    },
+    {
+      "km": 3.3,
+      "elev": 668
+    },
+    {
+      "km": 3.6,
+      "elev": 641
+    },
+    {
+      "km": 4,
+      "elev": 574
+    },
+    {
+      "km": 4.3,
+      "elev": 498
+    },
+    {
+      "km": 4.4,
+      "elev": 493
+    }
+  ]
+}
