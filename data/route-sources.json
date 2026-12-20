@@ -25523,12 +25523,12 @@
       "verifiedAt": "2026-12-16T09:00:00.000Z"
     },
     "tuscany-osm-grezzano-passo-del-giogo": {
-      "url": "https://www.openstreetmap.org/relation/2736758",
-      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
-      "name": "338: Grezzano – Passo del Giogo",
-      "quote": "338 · Grezzano – Passo del Giogo · difficoltà E · 4.2 km · salita 576 m · codice LFIE3380",
+      "url": "https://www.openstreetmap.org/relation/2736912",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "340: Grezzano – Passo del Giogo",
+      "quote": "340 · Grezzano – Passo del Giogo · difficoltà E · 5.2 km · salita 639 m · codice LFIE340B",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-16T09:00:00.000Z"
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
     },
     "tuscany-osm-ponte-della-valle-monte-caibano": {
       "url": "https://www.openstreetmap.org/relation/2877404",
@@ -28436,11 +28436,11 @@
     },
     "tuscany-osm-rosia-tonni": {
       "url": "https://www.openstreetmap.org/relation/306158",
-      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Prato hills, Monte Morello, the Mugello and the Pratomagno, as mapped on OpenStreetMap",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
       "name": "114: Rosia – Tonni",
       "quote": "114 · Rosia – Tonni · difficoltà T",
       "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-19T12:00:00.000Z"
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
     },
     "tuscany-osm-valli-piazza-ai-lecci": {
       "url": "https://www.openstreetmap.org/relation/306188",
@@ -29465,6 +29465,174 @@
       "quote": "Départ : Parking Saint-Joseph · Aller-retour · Distance : 4 km · Dénivelé : +180 m · Durée : 120 min · Niveau : bleu - Modéré",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-17T12:00:00.000Z"
+    },
+    "tuscany-osm-alpe-di-cavarzano-loop": {
+      "url": "https://www.openstreetmap.org/relation/1650470",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "425: Percorso 00 - Alpe di Cavarzano – Ca’ Fonte al Romito",
+      "quote": "425 · Percorso 00 - Alpe di Cavarzano – Ca’ Fonte al Romito · difficoltà E · codice LPON4250",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-fonte-del-vecciolino-selletta": {
+      "url": "https://www.openstreetmap.org/relation/1773140",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "611: Quota 855 sentiero 12 – Fonte del Vecciolino",
+      "quote": "611 · Quota 855 sentiero 12 – Fonte del Vecciolino · difficoltà E · salita 382 m · codice LFIC6110",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-parcheggio-sestaione-lago-nero": {
+      "url": "https://www.openstreetmap.org/relation/2629681",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "504: Parcheggio Sestaione – Lago Nero",
+      "quote": "504 · Parcheggio Sestaione – Lago Nero · difficoltà E · 2.75 km · tempo 1:40 · codice LPTN5040",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-lozzole-casetto-di-lozzole": {
+      "url": "https://www.openstreetmap.org/relation/2726462",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "529: Lozzole – S. R. 302",
+      "quote": "529 · Lozzole – S. R. 302 · difficoltà E · 3.1 km · salita 365 m · tempo 1:15 · codice LFIE5290",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
+      "url": "https://www.openstreetmap.org/relation/2736932",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "SOFT 15: Sorgenti di Firenze Trekking – Anello 15: Sui monti di Moscheta",
+      "quote": "SOFT 15 · Sorgenti di Firenze Trekking – Anello 15: Sui monti di Moscheta",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-il-melo-localita-casetta-monte-lancino": {
+      "url": "https://www.openstreetmap.org/relation/2742298",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "288: Il Melo (Località Casetta) – Monte Lancino",
+      "quote": "288 · Il Melo (Località Casetta) – Monte Lancino · difficoltà E · 3.6 km · tempo 2:45 · codice LPTN2880",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-faldello-monte-gomito": {
+      "url": "https://www.openstreetmap.org/relation/5554058",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "503: Faldello – Monte Gomito",
+      "quote": "503 · Faldello – Monte Gomito · difficoltà E · 4.0 km · salita 704 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-abetone-pian-della-sprella": {
+      "url": "https://www.openstreetmap.org/relation/5554064",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "501: Abetone – Pian della Sprella",
+      "quote": "501 · Abetone – Pian della Sprella · difficoltà E · 6.0 km · salita 133 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-farfareta-capanna-del-partigiano": {
+      "url": "https://www.openstreetmap.org/relation/5973603",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "533A: Farfareta – Capanna del Partigiano (Percorso CAI 533)",
+      "quote": "533A · Farfareta – Capanna del Partigiano (Percorso CAI 533) · difficoltà E · 3.3 km · salita 425 m · tempo 1:45 · codice LFIE533A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-dogana-lago-piatto": {
+      "url": "https://www.openstreetmap.org/relation/6653712",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "505: Dogana – Lago Piatto",
+      "quote": "505 · Dogana – Lago Piatto · difficoltà E · 5.8 km · salita 768 m · tempo 2:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-farfareta-porcellecchi": {
+      "url": "https://www.openstreetmap.org/relation/7820389",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "541: Farfareta – Percorso CAI 00 (Porcellecchi)",
+      "quote": "541 · Farfareta – Percorso CAI 00 (Porcellecchi) · difficoltà E · 6.2 km · salita 515 m · tempo 2:30 · codice LFIE5410",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-collina-via-di-isola": {
+      "url": "https://www.openstreetmap.org/relation/8308393",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "601B: Collina – Via di Isola",
+      "quote": "601B · Collina – Via di Isola · difficoltà T · salita 100 m · codice LFIC601B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-bicchiere-di-sotto-la-verginetta": {
+      "url": "https://www.openstreetmap.org/relation/14707777",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "82: Sentiero 84 – Verginetta",
+      "quote": "82 · Sentiero 84 – Verginetta · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-salutio-loop": {
+      "url": "https://www.openstreetmap.org/relation/14995428",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "934: SP59 presso Salutio – Sentiero 31 (931) presso Poggio Civitella",
+      "quote": "934 · SP59 presso Salutio – Sentiero 31 (931) presso Poggio Civitella · difficoltà E · 9.2 km · codice LARC9340",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-serra-molino-della-ripa": {
+      "url": "https://www.openstreetmap.org/relation/15060257",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "069: Sentiero 59 (099) a Serra – SP 62 presso il Molino della Ripa",
+      "quote": "069 · Sentiero 59 (099) a Serra – SP 62 presso il Molino della Ripa · difficoltà E · 4.7 km · codice LARE0690",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-canove-loop": {
+      "url": "https://www.openstreetmap.org/relation/17378093",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "555A: Percorso CAI 555 – Le Canove (P.so dell’Eremo)",
+      "quote": "555A · Percorso CAI 555 – Le Canove (P.so dell’Eremo) · difficoltà E · codice LFIE555A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-radicata-alpe-di-poti": {
+      "url": "https://www.openstreetmap.org/relation/3267613",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "148: Sentiero 146 sopra Radicata – Sentiero 50 Alpe di Poti",
+      "quote": "148 · Sentiero 146 sopra Radicata – Sentiero 50 Alpe di Poti · difficoltà T · 3.5 km · codice LARE1480",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
+      "url": "https://www.openstreetmap.org/relation/8178744",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "808A: Pian delle Capanne – Monte dei Frati",
+      "quote": "808A · Pian delle Capanne – Monte dei Frati · difficoltà E · codice LARE808A",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-pian-delle-capanne-poggio-delle-coste": {
+      "url": "https://www.openstreetmap.org/relation/8183338",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "808B: Poggio delle Coste – Pian delle Capanne",
+      "quote": "808B · Poggio delle Coste – Pian delle Capanne · difficoltà T · codice LARE808B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-cirignone-poggio-tre-vescovi": {
+      "url": "https://www.openstreetmap.org/relation/15000479",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "093: Cirignone – Sentiero 50 sotto Poggio Tre Vescovi",
+      "quote": "093 · Cirignone – Sentiero 50 sotto Poggio Tre Vescovi · difficoltà E · codice LARE0930",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
+    },
+    "tuscany-osm-case-barboni-casa-del-re": {
+      "url": "https://www.openstreetmap.org/relation/15020797",
+      "publisher": "CAI waymarked paths of the Tuscan Apennines (Rete Escursionistica Toscana), kept by the CAI sections and communes of the Pistoia mountains, the Mugello, the Casentino, the Valtiberina and the Pratomagno, as mapped on OpenStreetMap",
+      "name": "861C: Case Barboni – Casa del Re",
+      "quote": "861C · Case Barboni – Casa del Re · difficoltà E · codice LARE861C",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T20:30:00.000Z"
     }
   }
 }

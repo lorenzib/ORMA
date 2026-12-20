@@ -16706,6 +16706,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-abetone-pian-della-sprella": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-acqua-zolfina-balze": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -16720,6 +16725,11 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "tuscany-osm-alpe-di-cavarzano-loop": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 10
     },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "hours": 7.3,
@@ -16748,6 +16758,11 @@
     },
     "tuscany-osm-biagioni-casoni": {
       "hours": 4.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-bicchiere-di-sotto-la-verginetta": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -16786,6 +16801,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "tuscany-osm-canove-loop": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 8
+    },
     "tuscany-osm-cantagallo-cerliano": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -16814,6 +16834,11 @@
     "tuscany-osm-cascina-di-spedaletto-culipiana": {
       "hours": 6,
       "noSunShare": 0.12,
+      "points": 17
+    },
+    "tuscany-osm-case-barboni-casa-del-re": {
+      "hours": 8.1,
+      "noSunShare": 0,
       "points": 17
     },
     "tuscany-osm-case-lavacchini-rombiciaio": {
@@ -16876,6 +16901,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-cirignone-poggio-tre-vescovi": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-collina-via-di-isola": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 14
+    },
     "tuscany-osm-colonnata-carmignanello": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -16901,8 +16936,28 @@
       "noSunShare": 0,
       "points": 10
     },
+    "tuscany-osm-dogana-lago-piatto": {
+      "hours": 4.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-faggiotto-sasso-di-castro": {
       "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-faldello-monte-gomito": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-farfareta-capanna-del-partigiano": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-farfareta-porcellecchi": {
+      "hours": 5.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -16928,6 +16983,11 @@
     },
     "tuscany-osm-fonte-del-baregno-l-imposto": {
       "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-fonte-del-vecciolino-selletta": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -16991,6 +17051,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-il-melo-localita-casetta-monte-lancino": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-la-cassiana-collina": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -17019,6 +17084,11 @@
     "tuscany-osm-londa-pieve-vecchia": {
       "hours": 5.7,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-lozzole-casetto-di-lozzole": {
+      "hours": 7.1,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-lucciana-passo-delle-pescine": {
@@ -17124,6 +17194,21 @@
     "tuscany-osm-panicale-col-di-cincia": {
       "hours": 5.7,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "tuscany-osm-parcheggio-sestaione-lago-nero": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "tuscany-osm-pian-delle-capanne-poggio-delle-coste": {
+      "hours": 8.2,
+      "noSunShare": 0,
       "points": 20
     },
     "tuscany-osm-pianacci-fossato": {
@@ -17236,6 +17321,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-radicata-alpe-di-poti": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
       "hours": 6.3,
       "noSunShare": 0.06,
@@ -17263,6 +17353,11 @@
     },
     "tuscany-osm-rufina-mulino-dei-pesci": {
       "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-salutio-loop": {
+      "hours": 7.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -17351,6 +17446,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "tuscany-osm-serra-molino-della-ripa": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
     "tuscany-osm-sigliola-passo-dell-osteria-bruciata": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -17358,6 +17458,11 @@
     },
     "tuscany-osm-sorana-ponte-alla-torbola": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
+      "hours": 5.4,
       "noSunShare": 0,
       "points": 20
     },

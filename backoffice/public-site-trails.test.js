@@ -1041,8 +1041,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3707 and 3705 with more walks in Provence & Côte d’Azur: the
     // cork-oak hills of the Maures and the wild capes of the Saint-Tropez
     // peninsula.
-    expect(catalogue).toHaveLength(3707);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3705);
+    // Then 3728 and 3726 with walks on the CAI paths of the Tuscan
+    // Apennines.
+    expect(catalogue).toHaveLength(3728);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3726);
   });
 
   test('requires the artwork the public trail page needs',()=>{
