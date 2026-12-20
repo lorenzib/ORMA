@@ -17257,6 +17257,126 @@
       "name": "Forêt du Défens loop from La Lieutenante",
       "slug": "foret-du-defens-loop-from-la-lieutenante",
       "gloss": "a loop from the Aire Guy Manganelli at La Lieutenante near Puget-sur-Argens along the Piste des Lauriers and up narrow paths through the forest of the Défens to the foot of the Colle du Rouet, back past two small lakes"
+    },
+    "aosta-leverogne-le-grand-haury": {
+      "name": "Le Grand-Haury from Leverogne",
+      "slug": "le-grand-haury-from-leverogne",
+      "gloss": "waymarked path 1 from Leverogne up across open slopes and pastures past Le Petit-Haury to Le Grand-Haury, and back the same way"
+    },
+    "lombardy-prato-delle-monache-chiesa-di-san-giovanni-battista-loop": {
+      "name": "Chiesa di San Giovanni Battista loop from Prato delle Monache",
+      "slug": "chiesa-di-san-giovanni-battista-loop-from-prato-delle-monache",
+      "gloss": "CAI path 622, a waymarked loop from Prato delle Monache across open slopes and pastures past Chiesa di San Giovanni Battista and Vigano San Martino, back to the start"
+    },
+    "aosta-runaz-rochefort": {
+      "name": "Rochefort from Runaz",
+      "slug": "rochefort-from-runaz",
+      "gloss": "waymarked path 20 from Runaz along through the woods to Rochefort, and back the same way"
+    },
+    "aosta-chamin-boregne": {
+      "name": "Borègne from Chamin",
+      "slug": "boregne-from-chamin",
+      "gloss": "waymarked path 4A from Chamin up across open slopes and pastures to Borègne, and back the same way"
+    },
+    "piedmont-le-baracche-forcella-sud-monte-barilaro": {
+      "name": "Forcella sud monte Barilaro from Le Baracche",
+      "slug": "forcella-sud-monte-barilaro-from-le-baracche",
+      "gloss": "waymarked path 208 from Le Baracche up through the woods past Bivacco Alda e Carla Marchesotti, Rivarossa and Madonna di Rivarossa to Forcella sud monte Barilaro, and back the same way"
+    },
+    "lombardy-moglia-chiesa-della-madonna-della-neve-loop": {
+      "name": "Chiesa della Madonna della Neve loop from Moglia",
+      "slug": "chiesa-della-madonna-della-neve-loop-from-moglia",
+      "gloss": "waymarked path 498, a waymarked loop from Moglia across open slopes and pastures past Dusina, Casale, Chiesa della Madonna della Neve and Chiesa dei Santi Cornelio e Cipriano, back to the start"
+    },
+    "lombardy-carvanno-passo-del-cul-loop": {
+      "name": "Passo del Cul loop from Carvanno",
+      "slug": "passo-del-cul-loop-from-carvanno",
+      "gloss": "waymarked path 496, a waymarked loop from Carvanno across open slopes and pastures past Chiesa di San Giuseppe, Ludrio and Passo del Cul, back to the start"
+    },
+    "lombardy-sondalo-mont-bas": {
+      "name": "Mont Bas from Sondalo",
+      "slug": "mont-bas-from-sondalo",
+      "gloss": "waymarked path 267A from Sondalo up across open slopes and pastures past Piaz Martin, Piaz Vidal and Sassa to Mont Bas, and back the same way"
+    },
+    "lombardy-eno-passo-fobbia-loop": {
+      "name": "Passo Fobbia loop from Eno",
+      "slug": "passo-fobbia-loop-from-eno",
+      "gloss": "waymarked path 476, a waymarked loop from Eno across open slopes and pastures past Santuario della Madonna di Roane, Passo Fobbia, Valpegle di mezzo and Chiesa di San Zenone, back to the start"
+    },
+    "aosta-les-combes-plan-bry": {
+      "name": "Plan Bry from Les Combes",
+      "slug": "plan-bry-from-les-combes",
+      "gloss": "waymarked path 5 from Les Combes up across open slopes and pastures past Cappella delle Combes and Combientse to Plan Bry, and back the same way"
+    },
+    "lombardy-pra-de-sciaga-garavatti": {
+      "name": "Garavatti from Pra de Sciaga",
+      "slug": "garavatti-from-pra-de-sciaga",
+      "gloss": "waymarked path 281 from Pra de Sciaga up across open slopes and pastures to Garavatti, and back the same way"
+    },
+    "lombardy-fiorano-al-serio-chiesa-di-san-rocco": {
+      "name": "Chiesa di San Rocco from Fiorano al Serio",
+      "slug": "chiesa-di-san-rocco-from-fiorano-al-serio",
+      "gloss": "CAI path 517 from Fiorano al Serio up across open slopes and pastures past Tribulina dell' Addolorata and Chiesetta degli Alpini to Chiesa di San Rocco, and back the same way"
+    },
+    "aosta-le-revers-boregne": {
+      "name": "Borègne from Le Revers",
+      "slug": "boregne-from-le-revers",
+      "gloss": "waymarked path 4B from Le Revers up across open slopes and pastures to Borègne, and back the same way"
+    },
+    "lombardy-liano-parrochiale-san-pietro": {
+      "name": "Parrochiale San Pietro from Liano",
+      "slug": "parrochiale-san-pietro-from-liano",
+      "gloss": "CAI path 515 from Liano up across open slopes and pastures past Santuario della Madonna del Brizzo, Sentiero dei Pastori, Campiano and Bocchetta Canali to Parrochiale San Pietro, and back the same way"
+    },
+    "lombardy-montegrande-stalle-di-villa-mora": {
+      "name": "Stalle di Villa Mora from Montegrande",
+      "slug": "stalle-di-villa-mora-from-montegrande",
+      "gloss": "waymarked path 413V from Montegrande along across open slopes and pastures to Stalle di Villa Mora, and back the same way"
+    },
+    "lombardy-bolladore-sommalogna": {
+      "name": "Sommalogna from Bolladore",
+      "slug": "sommalogna-from-bolladore",
+      "gloss": "waymarked path 275 from Bolladore along across open slopes and pastures to Sommalogna, and back the same way"
+    },
+    "lombardy-boazzo-piani-d-erna": {
+      "name": "Piani d'Erna from Boazzo",
+      "slug": "piani-d-erna-from-boazzo",
+      "gloss": "waymarked path 923 from Boazzo up across open slopes and pastures past Baite Ospitale, Rifugio Marchett and Bocca d'Erna to Piani d'Erna, and back the same way"
+    },
+    "piedmont-alpe-pianale-alpe-corticcio": {
+      "name": "Alpe Corticcio from Alpe Pianale",
+      "slug": "alpe-corticcio-from-alpe-pianale",
+      "gloss": "waymarked path A53 from Alpe Pianale up across open slopes and pastures past Paset Cesar, Paset Carlin, Cesa and Bacino to Alpe Corticcio, and back the same way"
+    },
+    "aosta-leverogne-saint-nicolas": {
+      "name": "Saint-Nicolas from Leverogne",
+      "slug": "saint-nicolas-from-leverogne",
+      "gloss": "waymarked path 24 from Leverogne up through woods and clearings to Saint-Nicolas, and back the same way"
+    },
+    "lombardy-fondi-malga-gaffione": {
+      "name": "Malga Gaffione from Fondi",
+      "slug": "malga-gaffione-from-fondi",
+      "gloss": "CAI path 427 from Fondi up across open slopes and pastures to Malga Gaffione, and back the same way"
+    },
+    "lombardy-degagna-sella-di-ceresola": {
+      "name": "Sella di Ceresola from Degagna",
+      "slug": "sella-di-ceresola-from-degagna",
+      "gloss": "waymarked path 287 from Degagna up across open slopes and pastures past Chiesa di San Martino and Pozza to Sella di Ceresola, and back the same way"
+    },
+    "lombardy-castagna-gobba-croce-di-pezzolo": {
+      "name": "Croce di Pezzolo from Castagna Gobba",
+      "slug": "croce-di-pezzolo-from-castagna-gobba",
+      "gloss": "CAI path 312 from Castagna Gobba up across open slopes and pastures past Bivio della Madonnina to Croce di Pezzolo, and back the same way"
+    },
+    "lombardy-spinone-al-lago-santuario-di-santa-maria-assunta-loop": {
+      "name": "Santuario di Santa Maria Assunta loop from Spinone al Lago",
+      "slug": "santuario-di-santa-maria-assunta-loop-from-spinone-al-lago",
+      "gloss": "CAI path 605, a waymarked loop from Spinone al Lago across open slopes and pastures past Santuario di Santa Maria Assunta and Chiesa di San Rocco, back to the start"
+    },
+    "lombardy-plassacu-le-roche-loop": {
+      "name": "Le Roche loop from Plassacù",
+      "slug": "le-roche-loop-from-plassacu",
+      "gloss": "waymarked path 16, a waymarked loop from Plassacù across open slopes and pastures past Le Roche, Vortighera and Glant, back to the start"
     }
   }
 }

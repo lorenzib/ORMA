@@ -397,6 +397,13 @@
       ],
       "highPoint": 2013
     },
+    "aosta-chamin-boregne": {
+      "regions": [
+        "IT-23-AO-02",
+        "IT-23-AO-16"
+      ],
+      "highPoint": 1992
+    },
     "aosta-champagnole-pont-dael": {
       "regions": [
         "IT-23-AO-02"
@@ -618,11 +625,23 @@
       ],
       "highPoint": 2104
     },
+    "aosta-le-revers-boregne": {
+      "regions": [
+        "IT-23-AO-16"
+      ],
+      "highPoint": 1998
+    },
     "aosta-le-thumel-rifugio-gian-federico-benevolo": {
       "regions": [
         "IT-23-AO-21"
       ],
       "highPoint": 2275
+    },
+    "aosta-les-combes-plan-bry": {
+      "regions": [
+        "IT-23-AO-02"
+      ],
+      "highPoint": 1922
     },
     "aosta-les-croux-parleaz": {
       "regions": [
@@ -641,6 +660,19 @@
         "IT-23-AO-19"
       ],
       "highPoint": 2267
+    },
+    "aosta-leverogne-le-grand-haury": {
+      "regions": [
+        "IT-23-AO-02"
+      ],
+      "highPoint": 1169
+    },
+    "aosta-leverogne-saint-nicolas": {
+      "regions": [
+        "IT-23-AO-01",
+        "IT-23-AO-02"
+      ],
+      "highPoint": 1212
     },
     "aosta-lexert-les-moulins": {
       "regions": [
@@ -838,6 +870,12 @@
         "IT-23-AO-07"
       ],
       "highPoint": 2008
+    },
+    "aosta-runaz-rochefort": {
+      "regions": [
+        "IT-23-AO-02"
+      ],
+      "highPoint": 982
     },
     "aosta-saint-oyen-chiesa-di-san-leonardo": {
       "regions": [
@@ -4334,6 +4372,12 @@
       ],
       "highPoint": 1315
     },
+    "lombardy-boazzo-piani-d-erna": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1313
+    },
     "lombardy-bodone-sella-di-paregna": {
       "regions": [
         "IT-25-SO-01"
@@ -4345,6 +4389,12 @@
         "IT-25-LC-01"
       ],
       "highPoint": 1277
+    },
+    "lombardy-bolladore-sommalogna": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 964
     },
     "lombardy-bondo-petello-cantul": {
       "regions": [
@@ -4544,6 +4594,12 @@
       ],
       "highPoint": 1244
     },
+    "lombardy-carvanno-passo-del-cul-loop": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 987
+    },
     "lombardy-casargo-cascata-di-pomaleccio": {
       "regions": [
         "IT-25-LC-01"
@@ -4613,6 +4669,12 @@
         "IT-25-SO-01"
       ],
       "highPoint": 1899
+    },
+    "lombardy-castagna-gobba-croce-di-pezzolo": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 930
     },
     "lombardy-castellaccio-bertola": {
       "regions": [
@@ -4810,6 +4872,12 @@
       ],
       "highPoint": 1333
     },
+    "lombardy-degagna-sella-di-ceresola": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 811
+    },
     "lombardy-deviscio-chiesa-di-san-giovanni-battista": {
       "regions": [
         "IT-25-LC-01"
@@ -4887,6 +4955,12 @@
       ],
       "highPoint": 961
     },
+    "lombardy-eno-passo-fobbia-loop": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 1156
+    },
     "lombardy-erbanno-prat-de-sura": {
       "regions": [
         "IT-25-BG-01",
@@ -4930,6 +5004,18 @@
         "IT-25-SO-04"
       ],
       "highPoint": 896
+    },
+    "lombardy-fiorano-al-serio-chiesa-di-san-rocco": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 680
+    },
+    "lombardy-fondi-malga-gaffione": {
+      "regions": [
+        "IT-25-BG-01"
+      ],
+      "highPoint": 1811
     },
     "lombardy-fontane-i-puzz": {
       "regions": [
@@ -5183,6 +5269,12 @@
       ],
       "highPoint": 891
     },
+    "lombardy-liano-parrochiale-san-pietro": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 630
+    },
     "lombardy-maicco-il-casino": {
       "regions": [
         "IT-25-BG-02"
@@ -5246,6 +5338,12 @@
       ],
       "highPoint": 2055
     },
+    "lombardy-moglia-chiesa-della-madonna-della-neve-loop": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 815
+    },
     "lombardy-molini-corone": {
       "regions": [
         "IT-25-BG-02"
@@ -5300,6 +5398,13 @@
         "IT-25-BG-02"
       ],
       "highPoint": 633
+    },
+    "lombardy-montegrande-stalle-di-villa-mora": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 853
     },
     "lombardy-monti-di-breglia-rifugio-menaggio": {
       "regions": [
@@ -5864,6 +5969,13 @@
       ],
       "highPoint": 1238
     },
+    "lombardy-plassacu-le-roche-loop": {
+      "regions": [
+        "IT-25-BS-01",
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1477
+    },
     "lombardy-ponna-superiore-bolla-del-tellero": {
       "regions": [
         "IT-25-CO-01",
@@ -5952,11 +6064,23 @@
       ],
       "highPoint": 1588
     },
+    "lombardy-pra-de-sciaga-garavatti": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1626
+    },
     "lombardy-prati-venzuoli-barchi": {
       "regions": [
         "IT-25-SO-02"
       ],
       "highPoint": 1691
+    },
+    "lombardy-prato-delle-monache-chiesa-di-san-giovanni-battista-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1072
     },
     "lombardy-prato-piavigin": {
       "regions": [
@@ -6249,6 +6373,12 @@
       ],
       "highPoint": 1000
     },
+    "lombardy-sondalo-mont-bas": {
+      "regions": [
+        "IT-25-SO-03"
+      ],
+      "highPoint": 1438
+    },
     "lombardy-sopravilla-chiesa-di-san-maurizio": {
       "regions": [
         "IT-25-LC-01"
@@ -6266,6 +6396,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 808
+    },
+    "lombardy-spinone-al-lago-santuario-di-santa-maria-assunta-loop": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 612
     },
     "lombardy-stabol-cascina-corna-blacca-alta": {
       "regions": [
@@ -8174,6 +8310,12 @@
         "IT-21-VB-01"
       ],
       "highPoint": 1166
+    },
+    "piedmont-alpe-pianale-alpe-corticcio": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 836
     },
     "piedmont-alpe-pra-pian-alpe-soliva-inferiore": {
       "regions": [

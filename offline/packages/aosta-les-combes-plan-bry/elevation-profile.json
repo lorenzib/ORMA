@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-les-combes-plan-bry",
+  "distanceKm": 8.1,
+  "ascentM": 600,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1322
+    },
+    {
+      "km": 0.6,
+      "elev": 1454
+    },
+    {
+      "km": 1.2,
+      "elev": 1566
+    },
+    {
+      "km": 1.9,
+      "elev": 1658
+    },
+    {
+      "km": 2.6,
+      "elev": 1767
+    },
+    {
+      "km": 3.1,
+      "elev": 1835
+    },
+    {
+      "km": 3.7,
+      "elev": 1909
+    },
+    {
+      "km": 3.8,
+      "elev": 1922
+    },
+    {
+      "km": 4.2,
+      "elev": 1921
+    },
+    {
+      "km": 4.8,
+      "elev": 1869
+    },
+    {
+      "km": 5.5,
+      "elev": 1771
+    },
+    {
+      "km": 6.1,
+      "elev": 1705
+    },
+    {
+      "km": 6.7,
+      "elev": 1617
+    },
+    {
+      "km": 7.3,
+      "elev": 1484
+    },
+    {
+      "km": 7.9,
+      "elev": 1343
+    },
+    {
+      "km": 8.1,
+      "elev": 1322
+    }
+  ]
+}

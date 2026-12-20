@@ -1027,8 +1027,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3556 and 3554 with more walks in Provence & Côte d’Azur: the red
     // rocks of the Estérel above the sea, and the lakes and oak woods of
     // the Pays de Fayence.
-    expect(catalogue).toHaveLength(3556);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3554);
+    // Then 3580 and 3578 with 24 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 22).
+    expect(catalogue).toHaveLength(3580);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3578);
   });
 
   test('requires the artwork the public trail page needs',()=>{

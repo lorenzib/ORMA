@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castagna-gobba-croce-di-pezzolo",
+  "distanceKm": 5.4,
+  "ascentM": 494,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 438
+    },
+    {
+      "km": 0.4,
+      "elev": 497
+    },
+    {
+      "km": 0.8,
+      "elev": 557
+    },
+    {
+      "km": 1.2,
+      "elev": 644
+    },
+    {
+      "km": 1.6,
+      "elev": 736
+    },
+    {
+      "km": 2.1,
+      "elev": 813
+    },
+    {
+      "km": 2.5,
+      "elev": 905
+    },
+    {
+      "km": 2.7,
+      "elev": 930
+    },
+    {
+      "km": 2.8,
+      "elev": 922
+    },
+    {
+      "km": 3.2,
+      "elev": 835
+    },
+    {
+      "km": 3.6,
+      "elev": 761
+    },
+    {
+      "km": 4.1,
+      "elev": 685
+    },
+    {
+      "km": 4.5,
+      "elev": 573
+    },
+    {
+      "km": 4.9,
+      "elev": 516
+    },
+    {
+      "km": 5.3,
+      "elev": 450
+    },
+    {
+      "km": 5.4,
+      "elev": 438
+    }
+  ]
+}

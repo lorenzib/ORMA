@@ -28257,6 +28257,198 @@
       "quote": "Départ : Aire Guy Manganelli · Boucle · Distance : 7,5 km · Dénivelé : +130 m · Durée : 1h00 · Difficulté : Difficile",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-16T23:00:00.000Z"
+    },
+    "aosta-leverogne-le-grand-haury": {
+      "url": "https://www.openstreetmap.org/relation/14554592",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Leverogne - Grand Haury",
+      "quote": "OpenStreetMap hiking route 14554592 · name Leverogne - Grand Haury · ref 1 · to Grand Haury · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-prato-delle-monache-chiesa-di-san-giovanni-battista-loop": {
+      "url": "https://www.openstreetmap.org/relation/12247070",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Hiking route 622 (loop)",
+      "quote": "OpenStreetMap hiking route 12247070 · ref 622 · to Vigano San Martino · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA6220 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-runaz-rochefort": {
+      "url": "https://www.openstreetmap.org/relation/14758296",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Runaz – Rochefort",
+      "quote": "OpenStreetMap hiking route 14758296 · ref 20 · to Rochefort · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-chamin-boregne": {
+      "url": "https://www.openstreetmap.org/relation/14717272",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Chamin – Borègne",
+      "quote": "OpenStreetMap hiking route 14717272 · ref 4A · to Boregne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-le-baracche-forcella-sud-monte-barilaro": {
+      "url": "https://www.openstreetmap.org/relation/6691284",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Le Baracche – Forcella sud monte Barilaro",
+      "quote": "OpenStreetMap hiking route 6691284 · ref 208 · to Monte Barillaro · source survey:CAI · RPE/REI code EALA2080 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-moglia-chiesa-della-madonna-della-neve-loop": {
+      "url": "https://www.openstreetmap.org/relation/5363988",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Hiking route 498 (loop)",
+      "quote": "OpenStreetMap hiking route 5363988 · ref 498 · to Moglia - Vobarno · source survey:CAI · RPE/REI code DBSN4980 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-carvanno-passo-del-cul-loop": {
+      "url": "https://www.openstreetmap.org/relation/5363967",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Hiking route 496 (loop)",
+      "quote": "OpenStreetMap hiking route 5363967 · ref 496 · to Carvanno · source survey:CAI · RPE/REI code DBSN4960 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-sondalo-mont-bas": {
+      "url": "https://www.openstreetmap.org/relation/14969520",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sondalo – Mont Bas",
+      "quote": "OpenStreetMap hiking route 14969520 · ref 267A · to Innesto Sentiero 268 · source survey:CAI;REL;survey:CAIOSM · RPE/REI code 267.1 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-eno-passo-fobbia-loop": {
+      "url": "https://www.openstreetmap.org/relation/7963926",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Hiking route 476 (loop)",
+      "quote": "OpenStreetMap hiking route 7963926 · ref 476 · to Eno · source survey:CAI · RPE/REI code DBSN4760 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-les-combes-plan-bry": {
+      "url": "https://www.openstreetmap.org/relation/14576672",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Les Combes – Plan Bry",
+      "quote": "OpenStreetMap hiking route 14576672 · ref 5 · to Plan Bry (confine comunale Valgrisenche) · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-pra-de-sciaga-garavatti": {
+      "url": "https://www.openstreetmap.org/relation/14482245",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Pra de Sciaga – Garavatti",
+      "quote": "OpenStreetMap hiking route 14482245 · ref 281 · to Innesto 271 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-fiorano-al-serio-chiesa-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/12246828",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Fiorano al Serio – Chiesa di San Rocco",
+      "quote": "OpenStreetMap hiking route 12246828 · ref 517 · to S. Rocco di Leffe · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA5170 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-le-revers-boregne": {
+      "url": "https://www.openstreetmap.org/relation/14600901",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Le Revers – Borègne",
+      "quote": "OpenStreetMap hiking route 14600901 · ref 4B · to Borègne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-liano-parrochiale-san-pietro": {
+      "url": "https://www.openstreetmap.org/relation/7951917",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Strada delle Guine",
+      "quote": "OpenStreetMap hiking route 7951917 · name Strada delle Guine · ref 515 · to Parrochiale San Pietro · operator CAI · source survey:CAI · RPE/REI code DBSN5150 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-montegrande-stalle-di-villa-mora": {
+      "url": "https://www.openstreetmap.org/relation/14924616",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Montegrande – Stalle di Villa Mora",
+      "quote": "OpenStreetMap hiking route 14924616 · ref 413V · to Stalle di Villa Mora (Bellagio) · source survey:CAI;REL;survey:CAIOSM · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-bolladore-sommalogna": {
+      "url": "https://www.openstreetmap.org/relation/14481438",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Bolladore – Sommalogna",
+      "quote": "OpenStreetMap hiking route 14481438 · ref 275 · to Sommalogna · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-boazzo-piani-d-erna": {
+      "url": "https://www.openstreetmap.org/relation/14598652",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Boazzo – Piani d'Erna",
+      "quote": "OpenStreetMap hiking route 14598652 · ref 923 · to Piani d'Erna, arrivo Funivia · source survey:CAI;REL · RPE/REI code DLCA9230 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-alpe-pianale-alpe-corticcio": {
+      "url": "https://www.openstreetmap.org/relation/8294365",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "A53 - Pallanzeno-Alpe Corticcio",
+      "quote": "OpenStreetMap hiking route 8294365 · name A53 - Pallanzeno-Alpe Corticcio · ref A53 · to Alpe Corticcio bivio C01 · source survey:CAI · RPE/REI code EVBAA530 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-leverogne-saint-nicolas": {
+      "url": "https://www.openstreetmap.org/relation/14556283",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Leverogne - Relais de la television - Saint-Nicolas",
+      "quote": "OpenStreetMap hiking route 14556283 · name Leverogne - Relais de la television - Saint-Nicolas · ref 24 · to Saint-Nicolas · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-fondi-malga-gaffione": {
+      "url": "https://www.openstreetmap.org/relation/8689544",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero delle Torbiere",
+      "quote": "OpenStreetMap hiking route 8689544 · name Sentiero delle Torbiere · ref 427 · to Malga Gaffione · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA4270 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-degagna-sella-di-ceresola": {
+      "url": "https://www.openstreetmap.org/relation/7951080",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Sentiero di Ceresola",
+      "quote": "OpenStreetMap hiking route 7951080 · name Sentiero di Ceresola · ref 287 · to Passo Ceresola · operator A.N.A. Degagna · source survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-castagna-gobba-croce-di-pezzolo": {
+      "url": "https://www.openstreetmap.org/relation/2615421",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Castagna Gobba – Croce di Pezzolo",
+      "quote": "OpenStreetMap hiking route 2615421 · ref 312 · to Croce di Pezzolo · operator Club Alpino Italiano - Sezione di Gardone Val Trompia · source survey:CAI · RPE/REI code DBSN3120 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-spinone-al-lago-santuario-di-santa-maria-assunta-loop": {
+      "url": "https://www.openstreetmap.org/relation/12252749",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Hiking route 605 (loop)",
+      "quote": "OpenStreetMap hiking route 12252749 · ref 605 · to Spinone al Lago · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA6050 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-plassacu-le-roche-loop": {
+      "url": "https://www.openstreetmap.org/relation/9935988",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Slaàse",
+      "quote": "OpenStreetMap hiking route 9935988 · name Slaàse · ref 16 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }
