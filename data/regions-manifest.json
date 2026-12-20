@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T13:24:42.989Z",
+  "generatedAt": "2026-12-20T20:54:39.459Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -968,8 +968,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 270,
-      "trails": "data/regions/frenchalps-trails.js?v=70b2737ddc3e",
+      "trailCount": 273,
+      "trails": "data/regions/frenchalps-trails.js?v=6f977745c1aa",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=a551eacd8a81",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=00496dbc9671",
@@ -1240,7 +1240,10 @@
         "isere-l-arselle-lac-achard": "data/trail-details/isere-l-arselle-lac-achard.js?v=f2851db4fcd8",
         "savoie-l-avalanche-les-bandets": "data/trail-details/savoie-l-avalanche-les-bandets.js?v=a7654448c231",
         "isere-roche-beranger-col-de-la-balme": "data/trail-details/isere-roche-beranger-col-de-la-balme.js?v=9f37c229b66c",
-        "isere-les-seiglieres-chamrousse-1400": "data/trail-details/isere-les-seiglieres-chamrousse-1400.js?v=917bfca7fbff"
+        "isere-les-seiglieres-chamrousse-1400": "data/trail-details/isere-les-seiglieres-chamrousse-1400.js?v=917bfca7fbff",
+        "provence-boucle-de-pelens-saint-martin-dentraunes": "data/trail-details/provence-boucle-de-pelens-saint-martin-dentraunes.js?v=d9677ce6addb",
+        "provence-circuit-de-selasse-saint-etienne-de-tinee": "data/trail-details/provence-circuit-de-selasse-saint-etienne-de-tinee.js?v=c7fe6462e651",
+        "provence-circuit-du-grand-braus-luceram": "data/trail-details/provence-circuit-du-grand-braus-luceram.js?v=e23e14089614"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -3616,8 +3619,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 223,
-      "trails": "data/regions/provence-trails.js?v=cb912ff4eb2e",
+      "trailCount": 224,
+      "trails": "data/regions/provence-trails.js?v=d0f87e4fd426",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -3841,7 +3844,8 @@
         "provence-les-tournels-cuers": "data/trail-details/provence-les-tournels-cuers.js?v=0a8af2ea1671",
         "provence-sentier-littoral-miramar-vieux-salins": "data/trail-details/provence-sentier-littoral-miramar-vieux-salins.js?v=05e23490e501",
         "provence-lac-du-trapan-bormes": "data/trail-details/provence-lac-du-trapan-bormes.js?v=c5c23eb303fc",
-        "provence-sainte-christine-cuers": "data/trail-details/provence-sainte-christine-cuers.js?v=5bbb5fab9a50"
+        "provence-sainte-christine-cuers": "data/trail-details/provence-sainte-christine-cuers.js?v=5bbb5fab9a50",
+        "provence-plateau-de-cavillore-gourdon": "data/trail-details/provence-plateau-de-cavillore-gourdon.js?v=79f4358f7895"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -5209,6 +5213,9 @@
     "savoie-l-avalanche-les-bandets": "frenchalps",
     "isere-roche-beranger-col-de-la-balme": "frenchalps",
     "isere-les-seiglieres-chamrousse-1400": "frenchalps",
+    "provence-boucle-de-pelens-saint-martin-dentraunes": "frenchalps",
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": "frenchalps",
+    "provence-circuit-du-grand-braus-luceram": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
     "lario-anello-ai-piedi-del-monte-oriolo": "lombardy",
@@ -7710,6 +7717,7 @@
     "provence-sentier-littoral-miramar-vieux-salins": "provence",
     "provence-lac-du-trapan-bormes": "provence",
     "provence-sainte-christine-cuers": "provence",
+    "provence-plateau-de-cavillore-gourdon": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -11695,6 +11703,10 @@
     "provence-sentier-littoral-miramar-vieux-salins": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
     "provence-lac-du-trapan-bormes": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
     "provence-sainte-christine-cuers": "sainte-christine-loop-from-the-chapels-car-park-cuers",
+    "provence-boucle-de-pelens-saint-martin-dentraunes": "saint-barnabe-chapel-loop-from-saint-martin-dentraunes",
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": "croix-de-selasse-and-fournels-loop-from-saint-etienne-de-tinee",
+    "provence-circuit-du-grand-braus-luceram": "grand-braus-and-col-de-lable-loop-from-luceram",
+    "provence-plateau-de-cavillore-gourdon": "plateau-de-cavillore-loop-from-gourdon",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -15547,6 +15559,10 @@
     "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures": "provence-sentier-littoral-miramar-vieux-salins",
     "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas": "provence-lac-du-trapan-bormes",
     "sainte-christine-loop-from-the-chapels-car-park-cuers": "provence-sainte-christine-cuers",
+    "saint-barnabe-chapel-loop-from-saint-martin-dentraunes": "provence-boucle-de-pelens-saint-martin-dentraunes",
+    "croix-de-selasse-and-fournels-loop-from-saint-etienne-de-tinee": "provence-circuit-de-selasse-saint-etienne-de-tinee",
+    "grand-braus-and-col-de-lable-loop-from-luceram": "provence-circuit-du-grand-braus-luceram",
+    "plateau-de-cavillore-loop-from-gourdon": "provence-plateau-de-cavillore-gourdon",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

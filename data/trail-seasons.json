@@ -40137,6 +40137,20 @@
         "highPoint": 1204
       }
     },
+    "provence-boucle-de-pelens-saint-martin-dentraunes": {
+      "highPoint": 1639,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1639
+      }
+    },
     "provence-boucle-des-bergers-allauch": {
       "highPoint": 390,
       "snow": {
@@ -40487,6 +40501,20 @@
         "highPoint": 839
       }
     },
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+      "highPoint": 1745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1745
+      }
+    },
     "provence-circuit-de-vincel-moustiers-sainte-marie": {
       "highPoint": 989,
       "snow": {
@@ -40557,6 +40585,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 785
+      }
+    },
+    "provence-circuit-du-grand-braus-luceram": {
+      "highPoint": 1250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1250
       }
     },
     "provence-circuit-du-grand-duc-mandelieu": {
@@ -41907,6 +41947,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1265
+      }
+    },
+    "provence-plateau-de-cavillore-gourdon": {
+      "highPoint": 1032,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1032
       }
     },
     "provence-plateau-de-la-palud-ubraye": {

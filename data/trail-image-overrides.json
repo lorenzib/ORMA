@@ -45256,6 +45256,21 @@
       }
     },
     {
+      "id": "provence-boucle-de-pelens-saint-martin-dentraunes",
+      "approvedReviewId": "orma-route-map-provence-boucle-de-pelens-saint-martin-dentraunes",
+      "approvedAt": "2026-12-20T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-boucle-de-pelens-saint-martin-dentraunes-route-map.jpg",
+        "heroImage": "images/trails/provence-boucle-de-pelens-saint-martin-dentraunes-route-map.jpg",
+        "imageAlt": "Route map of Saint-Barnabé chapel loop from Saint-Martin-d’Entraunes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-boucle-des-bergers-allauch",
       "approvedReviewId": "orma-route-map-provence-boucle-des-bergers-allauch",
       "approvedAt": "2026-12-11T18:00:00.000Z",
@@ -45691,6 +45706,21 @@
       }
     },
     {
+      "id": "provence-circuit-de-selasse-saint-etienne-de-tinee",
+      "approvedReviewId": "orma-route-map-provence-circuit-de-selasse-saint-etienne-de-tinee",
+      "approvedAt": "2026-12-20T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-de-selasse-saint-etienne-de-tinee-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-de-selasse-saint-etienne-de-tinee-route-map.jpg",
+        "imageAlt": "Route map of Croix de Sélasse and Fournels loop from Saint-Étienne-de-Tinée: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-circuit-de-vincel-moustiers-sainte-marie",
       "approvedReviewId": "orma-route-map-provence-circuit-de-vincel-moustiers-sainte-marie",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -45773,6 +45803,21 @@
         "imageIcon": "images/trails/provence-circuit-du-castellet-saint-jeannet-route-map.jpg",
         "heroImage": "images/trails/provence-circuit-du-castellet-saint-jeannet-route-map.jpg",
         "imageAlt": "Route map of Le Castellet loop from Saint-Jeannet: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-circuit-du-grand-braus-luceram",
+      "approvedReviewId": "orma-route-map-provence-circuit-du-grand-braus-luceram",
+      "approvedAt": "2026-12-20T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-circuit-du-grand-braus-luceram-route-map.jpg",
+        "heroImage": "images/trails/provence-circuit-du-grand-braus-luceram-route-map.jpg",
+        "imageAlt": "Route map of Grand Braus and Col de l’Ablé loop from Lucéram: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -47438,6 +47483,21 @@
         "imageIcon": "images/trails/provence-plateau-de-calern-cipieres-route-map.jpg",
         "heroImage": "images/trails/provence-plateau-de-calern-cipieres-route-map.jpg",
         "imageAlt": "Route map of Plateau de Calern loop from Cipières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-plateau-de-cavillore-gourdon",
+      "approvedReviewId": "orma-route-map-provence-plateau-de-cavillore-gourdon",
+      "approvedAt": "2026-12-20T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-plateau-de-cavillore-gourdon-route-map.jpg",
+        "heroImage": "images/trails/provence-plateau-de-cavillore-gourdon-route-map.jpg",
+        "imageAlt": "Route map of Plateau de Cavillore loop from Gourdon: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

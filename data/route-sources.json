@@ -30609,6 +30609,38 @@
       "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "provence-boucle-de-pelens-saint-martin-dentraunes": {
+      "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=32",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Boucle de Pelens",
+      "quote": "Départ : Au départ de St-Martin-d'Entraunes (1 050 m) · Distance : 9 km · Dénivelée : +680 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Avril à Octobre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T18:00:00.000Z"
+    },
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+      "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=60",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit de Sélasse",
+      "quote": "Départ : Au départ de St-Etienne-de-Tinée, pont Saint-Antoine (1 140 m) · Distance : 7 km · Dénivelée : +700 m · Durée : 4 h 30 · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Mai à Octobre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T18:00:00.000Z"
+    },
+    "provence-circuit-du-grand-braus-luceram": {
+      "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf#page=90",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Circuit du Grand Braus",
+      "quote": "Départ : Au départ de Lucéram (650 m) · Distance : 10 km · Dénivelée : +740 m · Durée : 4 h · Randonneur : Initié · Effort : Moyen · Technicité : Moyen · Période conseillée : Mars à Novembre",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T18:00:00.000Z"
+    },
+    "provence-plateau-de-cavillore-gourdon": {
+      "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf#page=74",
+      "publisher": "Département des Alpes-Maritimes",
+      "name": "Plateau de Cavillore",
+      "quote": "Départ : Au départ de Gourdon, parking d'entrée (740 m) · Distance : 6 km · Dénivelée : +300 m · Durée : 3 h · Randonneur : Débutant · Effort : Facile · Technicité : Facile · Période conseillée : Toute l’année",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T18:00:00.000Z"
     }
   }
 }

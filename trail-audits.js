@@ -305118,6 +305118,274 @@
       ],
       startPoint: { lat: 43.115793, lng: 6.244894, label: "The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), the published start" },
       desc: "A flat there-and-back on the coast path from Plage Miramar along the Vieux Salins d’Hyères, with flamingos in the salt pans and views of Porquerolles: 7.0 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'provence-boucle-de-pelens-saint-martin-dentraunes': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 16, Alpes-Maritimes back country, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Boucle de Pelens”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // Département des Alpes-Maritimes, Randoxygène guide Haut Pays (2025), walk n°5 «Boucle de Pelens», p. 32: a loop from the church of Saint-Martin-d’Entraunes (b.230) by Le Villard (b.231, 232), the Bramus forest (b.239, 238), the auberge des Aiguilles at Val Pelens, the chapel of Saint-Barnabé (1,630 m, b.237), a panoramic crest down to the RD 78 (b.236), the chapel of Saint-Jean (b.235) and a shady path back to the village (b.234, 233, 229, 228, 227). Guide figures used everywhere: 9 km, +680 m, 4 h, level Initié, effort Moyen, technicité Moyen, April to October. Line: the Département’s numbered signposts in OpenStreetMap joined on OSM paths in the guide’s order (signposts found 230, 231, 239, 237, 236, 235, 234; none missing), drawn 8.63 km; DEM 634 m up, high point 1,641 m (the chapel). Commune: Saint-Martin-d’Entraunes (Alpes-Maritimes). Protected areas: none. Roads: 129 m of D-road (the RD 78 crossings), about 1.0 km of quiet lanes (750 m unclassified, 256 m village street, 18 m service), 391 m track, the rest path (7.1 km). No cables, ladders or delicate passages named; the path crosses the rock bands of Bramus. No flocks or pastoral zone named, so no patou line. Dogs: the Département has no general lead rule; no municipal order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Église Saint-Martin – Le Villard – Val Pelens – chapelle Saint-Barnabé – chapelle Saint-Jean (Saint-Martin-d’Entraunes)",
+      distance: 9,
+      elevation: 680,
+      hours: '4',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop on a short stem walked both ways, from the village up through the Bramus forest to the chapel of Saint-Barnabé and back down past the chapel of Saint-Jean, as the guide publishes it (9 km, 680 m, 4 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the church of Saint-Martin (signpost 230) in Saint-Martin-d’Entraunes, a Romanesque church with a richly decorated interior.",
+        "sequence": "From the church (signpost 230), climb partly on the lane and partly on the path through the fields to the hamlet of Le Villard (signposts 231 and 232). Take the path that carries on north from the hamlet: it soon crosses the rock bands of Bramus and then makes a long rising traverse through the Bramus forest (signposts 239 and 238) to the auberge des Aiguilles at Val Pelens. From the inn, follow a small road and then a track through thin larch wood, by signpost 237, to the chapel of Saint-Barnabé at 1,630 m, below the Aiguilles de Pelens. Head back down along a panoramic crest (signpost 236) to the RD 78 and reach the chapel of Saint-Jean (signpost 235) quickly, cutting two bends of the road. A good shady path then drops towards Saint-Martin-d’Entraunes, crossing the road several times (signposts 234, 233, 229, 228 and 227). A short climb at the end brings you back to the village.",
+        "switches": "Church (230); lane and path to Le Villard (231, 232); north over the Bramus rock bands and through the forest (239, 238) to the auberge des Aiguilles; road and track by 237 to the chapel of Saint-Barnabé (1,630 m); crest (236) down to the RD 78 and the chapel of Saint-Jean (235); shady path down across the road (234, 233, 229, 228, 227); short climb back to the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Boucle de Pelens (signposts in OpenStreetMap)",
+            "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=32",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the chapel of Saint-Barnabé in the thin larch wood with the Aiguilles de Pelens above): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The church of Saint-Martin in Saint-Martin-d’Entraunes (1,050 m), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 34 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the church of Saint-Martin, follow the Département’s numbered signposts up past 230, 231 and 232 to Le Villard, then through the Bramus forest by 239 and 238 to Val Pelens, up by 237 to Saint-Barnabé and back down by 236, 235, 234, 233, 229, 228 and 227 to the village, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 9 km, 680 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°5). The stored line joins the Département’s numbered signposts in OpenStreetMap on the paths between them."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Boucle de Pelens” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°5 «Boucle de Pelens»: route, figures and signposts",
+          "OpenStreetMap: the Département’s numbered signposts (b.230–b.227) and the paths between them: the line",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The path crosses the rock bands of Bramus above Le Villard: keep your dog close on that stretch","On the way down the path crosses the RD 78 several times: put your dog on a lead at each crossing"],
+      terrainType: "Mountain paths, forest and a short track",
+      shadeDescription: "The way down from the chapel of Saint-Jean is on a good shady path; the larch wood near Saint-Barnabé is thin and the crest is open.",
+      terrainDescription: "A climb from the village through farmland and the hamlet of Le Villard, then a long traverse through the Bramus forest to Val Pelens, below the Aiguilles de Pelens. The old postman’s route links hamlets and chapels above Saint-Martin-d’Entraunes; in the warm months the guide names lavender, chamomile and orchids along the way.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A steady mountain climb for fit dogs; keep your dog on a lead in the village and at each road crossing on the way down.",
+      tips: "Start at the church in Saint-Martin-d’Entraunes (1,050 m): 9 km, 680 m of climb, 4 h as the Département lists. The Département advises April to October. The auberge des Aiguilles at Val Pelens is on the way.",
+      sourceLinks: [
+        { label: "Randoxygène: Boucle de Pelens", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=32" },
+        { label: "Randoxygène: Boucle de Pelens", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=32" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.142757, lng: 6.761093, label: "The church of Saint-Martin in Saint-Martin-d’Entraunes (1,050 m), the published start" },
+      desc: "A loop from Saint-Martin-d’Entraunes through the Bramus forest to the chapel of Saint-Barnabé below the Aiguilles de Pelens, back down past the chapel of Saint-Jean: 9 km, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-circuit-de-selasse-saint-etienne-de-tinee': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 16, Alpes-Maritimes back country, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit de Sélasse”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // Département des Alpes-Maritimes, Randoxygène guide Haut Pays (2025), walk n°27 «Circuit de Sélasse», p. 60: a loop from the pont Saint-Antoine over the Tinée at the upper end of Saint-Étienne-de-Tinée (b.100), up a paved path through the Dailoutre fields and hazel woods to the Duminière plateau and the Sélasse larch wood, to the Croix de Sélasse (1,710 m, b.101), left across the steep ubac of Sélasse and an irrigation channel, over the Ténibre on a footbridge, up to the highest barn of Fournels (1,742 m, b.109), then down through the old fields of Chaussavillans beside the Ténibre to the communal lavoir (b.108). Guide figures used everywhere: 7 km, +700 m, 4 h 30, level Initié, effort Moyen, technicité Moyen, May to October. Line: the Département’s numbered signposts in OpenStreetMap joined on OSM paths in the guide’s order (100, 101, 109, 108; none missing), drawn 6.54 km; DEM 664 m up, high point 1,745 m. Commune: Saint-Étienne-de-Tinée (Alpes-Maritimes). Protected areas: none. Roads: 127 m of D-road (the start at the bridge), 61 m unclassified, 14 m service, the rest path (6.3 km). The guide names a steep slope crossing and a footbridge; no cables, ladders or delicate passages. No flocks or pastoral zone named, so no patou line. Dogs: the Département has no general lead rule; no municipal order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pont Saint-Antoine – plateau de Duminière – croix de Sélasse – vallon de Ténibre – Fournels (Saint-Étienne-de-Tinée)",
+      distance: 7,
+      elevation: 700,
+      hours: '4.5',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from the village up to the Croix de Sélasse, across the Ténibre to Fournels and back down through the old fields, as the guide publishes it (7 km, 700 m, 4 h 30).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the pont Saint-Antoine (signpost 100), the bridge over the Tinée at the upper end of Saint-Étienne-de-Tinée.",
+        "sequence": "From the pont Saint-Antoine (signpost 100), take the paved path that climbs through the Dailoutre fields. A series of bends under thick hazel cover leads to the Duminière plateau, with its wide abandoned terraces and empty barns. Soon after, enter the Sélasse larch wood and climb to the Croix de Sélasse (1,710 m, signpost 101). Turn left there to cross the steep north-facing slope of Sélasse and step over an irrigation channel. Drop gently into the Ténibre valley, cross it on a footbridge and climb the other side to the Fournels quarter and its highest barn (1,742 m, signpost 109). Start the descent towards Saint-Étienne on a panoramic path that winds down through the old fields of Chaussavillans between low stone walls. Near the village the path runs beside the Ténibre torrent to a communal washhouse (signpost 108), at the edge of the village by the start.",
+        "switches": "Pont Saint-Antoine (100); paved path up through Dailoutre; hazel bends to the Duminière plateau; larch wood up to the Croix de Sélasse (1,710 m, 101); left across the steep ubac and an irrigation channel; footbridge over the Ténibre; up to the Fournels barn (1,742 m, 109); bends down through Chaussavillans; along the Ténibre to the washhouse (108) and the village.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit de Sélasse (signposts in OpenStreetMap)",
+            "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=60",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the barn of Fournels on its slope with the Tinée valley and Saint-Étienne-de-Tinée below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7 km from The pont Saint-Antoine at the upper end of Saint-Étienne-de-Tinée (1,140 m), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 17 OSM ways along the published line, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the pont Saint-Antoine, follow the Département’s numbered signposts up from 100 to the Croix de Sélasse at 101, then left across the Ténibre to 109 at Fournels and back down to 108 by the washhouse, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 7 km, 700 m of climb, 4 h 30, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Haut Pays, walk n°27). The stored line joins the Département’s numbered signposts in OpenStreetMap on the paths between them."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit de Sélasse” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Haut Pays» (2025), walk n°27 «Circuit de Sélasse»: route, figures and signposts",
+          "OpenStreetMap: the Département’s numbered signposts (b.100–b.108) and the paths between them: the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","After the Croix de Sélasse the path crosses a steep north-facing slope: keep your dog close there","The path crosses the Ténibre on a footbridge and runs beside the fast torrent near the village: keep your dog out of the water"],
+      terrainType: "Steep mountain paths through old farmland and larch",
+      shadeDescription: "The guide says the path is well shaded: hazel hedges, poplars and thin larch wood take turns to cover it.",
+      terrainDescription: "A morning walk on the sunny slope above Saint-Étienne-de-Tinée, through old farming quarters where nature is taking back the terraces, with a few still kept. From the Croix de Sélasse and the lone barn of Fournels the view runs over the Tinée, the cirque of Demandols and the Lieuson-Bercha ski area.",
+      waterDescription: "The path steps over an irrigation channel and crosses the Ténibre on a footbridge, and ends by a communal washhouse; the guide names no drinking water. Bring water and a bowl for your dog.",
+      dogNotes: "A steep climb for fit dogs; keep your dog close on the north-facing slope after the cross and by the Ténibre torrent.",
+      tips: "Start at the pont Saint-Antoine at the upper end of Saint-Étienne-de-Tinée (1,140 m): 7 km, 700 m of climb, 4 h 30 as the Département lists. The Département advises May to October. The Croix de Sélasse and the Fournels barn are good places to stop.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit de Sélasse", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=60" },
+        { label: "Randoxygène: Circuit de Sélasse", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf#page=60" },
+        { label: "Randoxygène guide Haut Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-haut-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.258614, lng: 6.9262, label: "The pont Saint-Antoine at the upper end of Saint-Étienne-de-Tinée (1,140 m), the published start" },
+      desc: "A loop from Saint-Étienne-de-Tinée up through hazel and larch to the Croix de Sélasse, over the Ténibre to the barns of Fournels and down through the old fields of Chaussavillans: 7 km, 4 h 30 as the Département des Alpes-Maritimes lists."
+    },
+    'provence-circuit-du-grand-braus-luceram': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 16, Alpes-Maritimes back country, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Circuit du Grand Braus”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // Département des Alpes-Maritimes, Randoxygène guide Moyen Pays (2025), walk n°47 «Circuit du Grand Braus», p. 90: a loop from the centre of Lucéram (b.171) down the rue de l’église and over the Paillon (604 m) on the GR 510, up the left bank to the Croix de la Plastra (977 m, b.173), by a narrow path through broom to a forest path along the south side of Mont Auri, over to the north side of the Caire de Braus at the 1,181 m point, along the path flanking the Grand Braus ridge (1,331 m) to the road pass of the Col de l’Ablé (1,149 m, b.53), back west on a track through the state forest, then down through the fields of Clapou and Clauset to the col de l’Orme path and the upper car park (b.180, 183, 184). Guide figures used everywhere: 10 km, +740 m, 4 h, level Initié, effort Moyen, technicité Moyen, March to November. Line: the Département’s numbered signposts in OpenStreetMap joined on OSM paths in the guide’s order (171, 173, 53, 180; none missing), drawn 9.68 km; DEM 744 m up, high point 1,246 m (the path flanks the ridge below the 1,331 m top, as the guide says). Commune: Lucéram (Alpes-Maritimes). Protected areas: none. Roads: 18 m of D-road (the crossing at the Col de l’Ablé), 41 m village street and service, 126 m footway and 73 m steps in the village, 944 m track, the rest path (8.5 km). Not a village visit: the guide suggests seeing the church after the walk, but the walk itself is in the forest. No cables, ladders or delicate passages; no flocks named, so no patou line. Dogs: the Département has no general lead rule; no municipal order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lucéram – croix de la Plastra – crête du Grand Braus – col de l’Ablé – Clapou (Lucéram)",
+      distance: 10,
+      elevation: 740,
+      hours: '4',
+      routeShape: 'loop',
+      routeShapeNote: "A loop from Lucéram up to the Croix de la Plastra, along the flank of the Grand Braus to the Col de l’Ablé and back through the state forest, as the guide publishes it (10 km, 740 m, 4 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the centre of Lucéram (signpost 171).",
+        "sequence": "From the centre of the village (signpost 171), take the rue de l’église and go down to cross the Paillon (604 m) on the GR 510. The path climbs the left bank at an even pace, with views through tall woods and bracken over the village gathered round its ruined keep. It brings you easily to the Croix de la Plastra (977 m, signpost 173), on a wide shoulder where several tracks meet by a water tank. Climb above a track (north-east) on a narrow path through broom to a forest path; follow it along the south side of Mont Auri, then from the 1,181 m point cross to the north side of the Caire de Braus. Follow the path that flanks the Grand Braus ridge (1,331 m) to the road pass of the Col de l’Ablé (1,149 m, signpost 53), at the head of the Roccanièra valley. Start back towards Lucéram on a track that runs west through the state forest across two side valleys. On a rounded spur, turn left and drop towards the village through the old fields of Clapou, with a fine lime tree and a small stone house, and Clauset. A wide bend brings you to the col de l’Orme path; follow it by signposts 180, 183 and 184 to the upper car park of the village.",
+        "switches": "Village centre (171); rue de l’église down to the Paillon on the GR 510; up the left bank to the Croix de la Plastra (977 m, 173); path through broom north-east to the forest path; south side of Mont Auri, then north side of the Caire de Braus; along the flank of the Grand Braus to the Col de l’Ablé (1,149 m, 53); track west through the state forest; left on the spur down through Clapou and Clauset; col de l’Orme path by 180, 183, 184 to the upper car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Circuit du Grand Braus (signposts in OpenStreetMap)",
+            "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf#page=90",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (Lucéram’s tall stone houses on their rock seen from the path above the Paillon): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The centre of Lucéram (650 m), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 25 OSM ways along the published line, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the centre of Lucéram, follow the GR 510 down over the Paillon and up to the Croix de la Plastra at signpost 173, then the path along the Grand Braus to the Col de l’Ablé at 53, and back on the forest track and down by 180, 183 and 184 to the village, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 10 km, 740 m of climb, 4 h, effort Moyen, path Moyen (Département des Alpes-Maritimes, Randoxygène guide Moyen Pays, walk n°47). The stored line joins the Département’s numbered signposts in OpenStreetMap on the paths between them."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Circuit du Grand Braus” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Moyen Pays» (2025), walk n°47 «Circuit du Grand Braus»: route, figures and signposts",
+          "OpenStreetMap: the Département’s numbered signposts (b.171–b.184) and the paths between them: the line",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk starts and ends in the steep streets and steps of Lucéram: keep your dog on a lead in the village","The loop crosses the road at the Col de l’Ablé: put your dog on a lead there"],
+      terrainType: "Forest paths and tracks on a wooded ridge",
+      shadeDescription: "Much of the climb is under tall trees and the return runs through the state forest; the path through broom above the Croix de la Plastra is open.",
+      terrainDescription: "A climb from the old village of Lucéram, perched above the gorges of the Paillon de l’Escarène below the Peïra Cava forest, through tall woods and bracken to a broad shoulder at the Croix de la Plastra. The path then runs along the wooded flanks of Mont Auri and the Grand Braus to the Col de l’Ablé, and the return crosses the state forest and old fields above the village.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A steady forest climb that suits fit dogs; keep your dog on a lead in the village streets and at the Col de l’Ablé road.",
+      tips: "Start in the centre of Lucéram (650 m): 10 km, 740 m of climb, 4 h as the Département lists. The Département advises March to November. The guide suggests a look at the church’s altarpieces after the walk.",
+      sourceLinks: [
+        { label: "Randoxygène: Circuit du Grand Braus", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf#page=90" },
+        { label: "Randoxygène: Circuit du Grand Braus", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf#page=90" },
+        { label: "Randoxygène guide Moyen Pays (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-moyen-pays.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.883768, lng: 7.362365, label: "The centre of Lucéram (650 m), the published start" },
+      desc: "A loop from Lucéram over the Paillon and up through the woods to the Croix de la Plastra, along the flank of the Grand Braus to the Col de l’Ablé and back through the state forest: 10 km, 4 h as the Département des Alpes-Maritimes lists."
+    },
+    'provence-plateau-de-cavillore-gourdon': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 16, Alpes-Maritimes back country, Provence & Côte d’Azur).
+      // Randoxygène, the walking guides of the Département des Alpes-Maritimes: “Plateau de Cavillore”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // Département des Alpes-Maritimes, Randoxygène guide Pays Côtier (2025), walk n°39 «Plateau de Cavillore», p. 74: from the entrance car park of Gourdon a few metres up the Caussols road, right on the GR 51 (b.7) to a calvary (b.8), up the small route du Colombier through a residential quarter, a path (b.9) to Colle Basse, east above a truffle farm, stacked bends up to the east col of Cavillore (1,030 m, b.10), left (west, GR 51) on a level path past two sinkholes (avens) through limestone pavement and dolines to the old Gourdon–Cipières path (b.11), left to the west col of Cavillore, down a wide path in four bends to the RD 12 (b.12), across it and down past the chapel of Saint-Vincent to a level lane (b.13), left on it back to the RD 12 at b.8 and down the same short path to the car park. Guide figures used everywhere: 6 km, +300 m, 3 h, level Débutant, effort Facile, technicité Facile, all year. Line: the Département’s numbered signposts in OpenStreetMap joined on OSM paths in the guide’s order (7, 8, 9, 10, 11, 12, 13, 8; none missing), drawn 5.52 km as a lollipop (the car park–b.8 stem walked both ways); DEM 270 m up, between 752 m and 1,030 m. Commune: Gourdon (Alpes-Maritimes). Protected areas: none in the INPN check. Roads: 35 m of D-road (the RD 12 crossing), about 0.9 km of quiet lanes (683 m unclassified incl. the level lane after b.13, 243 m residential on the route du Colombier), 281 m track, the rest path (4.3 km). Not a village visit: the walk is on the plateau; the castle and history notes are background. No cables, ladders or delicate passages; no flocks or pastoral zone named, so no patou line. High point 1,030 m, so no heat line. Dogs: the Département has no general lead rule; no municipal order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking d’entrée de Gourdon – Colle Basse – col est de Cavillore – col ouest de Cavillore – chapelle Saint-Vincent (Gourdon)",
+      distance: 6,
+      elevation: 300,
+      hours: '3',
+      routeShape: 'lollipop',
+      routeShapeNote: "A loop from Gourdon up to the east col of Cavillore, across the plateau and down past the chapel of Saint-Vincent, with the short first stretch from the car park walked both ways, as the guide publishes it (6 km, 300 m, 3 h).",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the free entrance car park of Gourdon, below the castle (740 m).",
+        "sequence": "From the entrance car park, walk a few metres up the road to Caussols and turn right on the GR 51 (signpost 7) to reach a calvary (signpost 8). Climb the small route du Colombier through a residential quarter. A good path (signpost 9) then leads to Colle Basse and crosses east above a large truffle farm. A stack of bends climbs to the east col of Cavillore (1,030 m, signpost 10), the end of the climb. Turn left (west, still the GR 51) on a small level path that passes close to two sinkholes and runs on through limestone pavement and dolines to the old path from Gourdon to Cipières (signpost 11). Go left to the west col of Cavillore and follow a wide path down in four big bends to the RD 12 (signpost 12). Cross the road and carry on below it on the path past the chapel of Saint-Vincent to a small level lane (signpost 13). Follow it left back to the RD 12 at the calvary (signpost 8), just above Gourdon, and go back down to the car park on the short path you came up.",
+        "switches": "Car park; up the Caussols road, right on the GR 51 (7); calvary (8); route du Colombier up through the houses; path (9) to Colle Basse; east above the truffle farm; bends up to the east col of Cavillore (1,030 m, 10); left (west, GR 51) past two sinkholes across the plateau to the old Cipières path (11); left to the west col; four bends down to the RD 12 (12); across, past the chapel of Saint-Vincent to the level lane (13); left to the calvary (8); same path down to the car park.",
+        "sources": [
+          {
+            "label": "Département des Alpes-Maritimes, Plateau de Cavillore (signposts in OpenStreetMap)",
+            "url": "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf#page=74",
+            "authority": "Département des Alpes-Maritimes",
+            "tag": "department walking network",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path across the limestone plateau of Cavillore with the coast far below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The entrance car park of Gourdon, below the castle (740 m), as Randoxygène, the walking guides of the Département des Alpes-Maritimes publishes it; the stored line is drawn on 19 OSM ways along the published line, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Gourdon entrance car park, follow the GR 51 up by signposts 7, 8 and 9 to Colle Basse and the east col of Cavillore at 10, then west along the GR 51 across the plateau to 11, down to the RD 12 at 12, past Saint-Vincent to 13 and back to 8 above the village, as the guide describes it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Official 6 km, 300 m of climb, 3 h, effort Facile, path Facile (Département des Alpes-Maritimes, Randoxygène guide Pays Côtier, walk n°39). The stored line joins the Département’s numbered signposts in OpenStreetMap on the paths between them."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Département des Alpes-Maritimes, “Plateau de Cavillore” (Randoxygène)",
+          "Département des Alpes-Maritimes, Randoxygène guide «Randonnées pédestres – Pays Côtier» (2025), walk n°39 «Plateau de Cavillore»: route, figures and signposts",
+          "OpenStreetMap: the Département’s numbered signposts (b.7–b.13) and the paths between them: the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The path on the plateau passes close to two sinkholes (avens) with narrow openings: keep your dog close and on the path there","The loop crosses the RD 12 twice above Gourdon: put your dog on a lead at the crossings"],
+      terrainType: "Limestone plateau paths and a short lane",
+      shadeDescription: "The limestone plateau is open, with little shade; the guide names no woods on the walk.",
+      terrainDescription: "A climb from the perched village of Gourdon to the plateau of Cavillore, a karst upland of limestone pavement, dolines and sinkholes that cavers explore. The guide calls the view over the Côte, 1,000 m below, magnificent when the fog stays away; paragliders know the plateau well, and old traces such as a Roman road and hill forts dot it.",
+      waterDescription: "No water point is given by the Département on this walk. Bring water and a bowl for your dog.",
+      dogNotes: "A short, easy climb that suits most dogs; keep your dog close by the sinkholes and on a lead in the residential quarter and at the RD 12.",
+      tips: "Start at the free entrance car park below the castle in Gourdon (740 m), reached on the RD 3 from Cagnes-sur-Mer, Vence or Grasse via Pré-du-Lac: 6 km, 300 m of climb, 3 h as the Département lists. The Département lists it for all year. On a foggy day the view over the coast can disappear.",
+      sourceLinks: [
+        { label: "Randoxygène: Plateau de Cavillore", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf#page=74" },
+        { label: "Randoxygène: Plateau de Cavillore", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf#page=74" },
+        { label: "Randoxygène guide Pays Côtier (PDF)", url: "https://randoxygene.departement06.fr/sites/randoxygene/files/media/downloads/guide-randonnees-pedestre-pays-cotier.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.721791, lng: 6.975608, label: "The entrance car park of Gourdon, below the castle (740 m), the published start" },
+      desc: "A loop from Gourdon up to the east col of Cavillore and across the limestone plateau past two sinkholes, back down past the chapel of Saint-Vincent: 6 km, 3 h as the Département des Alpes-Maritimes lists."
     }
   };
 

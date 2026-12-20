@@ -1058,8 +1058,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
     // fire tracks and chestnut woods of the Maures above the Hyères
     // islands.
-    expect(catalogue).toHaveLength(3850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3848);
+    // Then 3854 and 3852 with more walks in Provence & Côte d’Azur: the
+    // upper Var, the Tinée and the hills behind Nice.
+    expect(catalogue).toHaveLength(3854);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3852);
   });
 
   test('requires the artwork the public trail page needs',()=>{

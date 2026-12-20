@@ -14701,6 +14701,11 @@
       "noSunShare": 0.8,
       "points": 20
     },
+    "provence-boucle-de-pelens-saint-martin-dentraunes": {
+      "hours": 5.4,
+      "noSunShare": 0.05,
+      "points": 20
+    },
     "provence-boucle-des-bergers-allauch": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -14846,6 +14851,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-circuit-de-vincel-moustiers-sainte-marie": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -14873,6 +14883,11 @@
     },
     "provence-circuit-du-castellet-saint-jeannet": {
       "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-circuit-du-grand-braus-luceram": {
+      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -15428,6 +15443,11 @@
     },
     "provence-plateau-de-calern-cipieres": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "provence-plateau-de-cavillore-gourdon": {
+      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },

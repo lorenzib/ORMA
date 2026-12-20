@@ -18727,6 +18727,26 @@
       "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
+    },
+    "provence-boucle-de-pelens-saint-martin-dentraunes": {
+      "name": "Saint-Barnabé chapel loop from Saint-Martin-d’Entraunes",
+      "slug": "saint-barnabe-chapel-loop-from-saint-martin-dentraunes",
+      "gloss": "a loop from the church of Saint-Martin-d’Entraunes up through the hamlet of Le Villard and the Bramus forest to Val Pelens and the chapel of Saint-Barnabé, back down past the chapel of Saint-Jean"
+    },
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+      "name": "Croix de Sélasse and Fournels loop from Saint-Étienne-de-Tinée",
+      "slug": "croix-de-selasse-and-fournels-loop-from-saint-etienne-de-tinee",
+      "gloss": "a loop from the pont Saint-Antoine in Saint-Étienne-de-Tinée up through hazel and larch to the Croix de Sélasse, across the Ténibre to the barns of Fournels and back down through the old fields of Chaussavillans"
+    },
+    "provence-circuit-du-grand-braus-luceram": {
+      "name": "Grand Braus and Col de l’Ablé loop from Lucéram",
+      "slug": "grand-braus-and-col-de-lable-loop-from-luceram",
+      "gloss": "a loop from Lucéram across the Paillon and up the GR 510 to the Croix de la Plastra, along the flank of the Grand Braus ridge to the Col de l’Ablé and back through the state forest and the old fields of Clapou"
+    },
+    "provence-plateau-de-cavillore-gourdon": {
+      "name": "Plateau de Cavillore loop from Gourdon",
+      "slug": "plateau-de-cavillore-loop-from-gourdon",
+      "gloss": "a loop from Gourdon up the GR 51 past Colle Basse to the east col of Cavillore, across the limestone plateau past two sinkholes to the west col and down past the chapel of Saint-Vincent"
     }
   }
 }
