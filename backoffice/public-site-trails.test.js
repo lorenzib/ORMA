@@ -1058,8 +1058,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
     // fire tracks and chestnut woods of the Maures above the Hyères
     // islands.
-    expect(catalogue).toHaveLength(3850);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3848);
+    // Then 3909 and 3907 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 26).
+    expect(catalogue).toHaveLength(3909);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3907);
   });
 
   test('requires the artwork the public trail page needs',()=>{

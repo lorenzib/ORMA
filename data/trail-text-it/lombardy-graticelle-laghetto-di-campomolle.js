@@ -1,0 +1,16 @@
+// lombardy-graticelle-laghetto-di-campomolle in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 341 from Graticelle up across open slopes and pastures past Sorti, Verlasso, Forcella and Pian delle Pietre to Laghetto di Campomolle, and back the same way": "il sentiero CAI 341 da Graticelle su pendii aperti e pascoli passando per Sorti, Verlasso, Forcella e Pian delle Pietre fino a Laghetto di Campomolle, e ritorno per la stessa via",
+  "CAI path 341 from Graticelle up across open slopes and pastures past Sorti, Verlasso, Forcella and Pian delle Pietre to Laghetto di Campomolle, and back the same way: 8.6 km there and back with 605 m of climb, about 4 h 20.": "Il sentiero CAI 341 da Graticelle su pendii aperti e pascoli passando per Sorti, Verlasso, Forcella e Pian delle Pietre fino a Laghetto di Campomolle, e ritorno per la stessa via: 8,6 km andata e ritorno con 605 m di dislivello, circa 4 h 20.",
+  "Start at Graticelle: 4.3 km and about 605 m up to Laghetto di Campomolle, then the same way back, about 4 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Graticelle: 4,3 km e circa 605 m di salita fino a Laghetto di Campomolle, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Graticelle, Bovegno, where CAI path 341 starts": "Graticelle, Bovegno, dove parte il sentiero CAI 341",
+  "Route map of Laghetto di Campomolle from Graticelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Graticelle a Laghetto di Campomolle: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Graticelle (Bovegno), at about 723 m. The red and white signs for CAI path 341 start here.": "Parti da Graticelle (Bovegno), a circa 723 m. Qui partono i segnavia bianco-rossi del sentiero CAI 341.",
+  "Follow the signs for CAI path 341 past Sorti, Verlasso, Forcella and Pian delle Pietre to Laghetto di Campomolle. Come back the same way.": "Segui i segnavia del sentiero CAI 341 passando per Sorti, Verlasso, Forcella e Pian delle Pietre fino a Laghetto di Campomolle. Torna per la stessa via.",
+  "CAI path 341 signs at Graticelle; Sorti; Verlasso; Forcella; Pian delle Pietre; Laghetto di Campomolle; back the same way.": "Segnavia del sentiero CAI 341 a Graticelle; Sorti; Verlasso; Forcella; Pian delle Pietre; Laghetto di Campomolle; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
