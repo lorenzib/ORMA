@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
+  "distanceKm": 11.2,
+  "ascentM": 499,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 222
+    },
+    {
+      "km": 0.9,
+      "elev": 376
+    },
+    {
+      "km": 1.7,
+      "elev": 465
+    },
+    {
+      "km": 2.6,
+      "elev": 543
+    },
+    {
+      "km": 3.4,
+      "elev": 582
+    },
+    {
+      "km": 4.3,
+      "elev": 636
+    },
+    {
+      "km": 4.5,
+      "elev": 664
+    },
+    {
+      "km": 5.1,
+      "elev": 611
+    },
+    {
+      "km": 5.8,
+      "elev": 572
+    },
+    {
+      "km": 6.7,
+      "elev": 503
+    },
+    {
+      "km": 7.6,
+      "elev": 450
+    },
+    {
+      "km": 8.4,
+      "elev": 427
+    },
+    {
+      "km": 9.3,
+      "elev": 429
+    },
+    {
+      "km": 10.1,
+      "elev": 398
+    },
+    {
+      "km": 11,
+      "elev": 263
+    },
+    {
+      "km": 11.2,
+      "elev": 195
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chamin-boregne",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7,
+    "ascentM": 605,
+    "highestPointM": 1992,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 3
+  },
+  "trailhead": {
+    "lat": 45.672934,
+    "lng": 7.106896,
+    "label": "Chamin, Arvier, where waymarked path 4A starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6729933,
+      "lng": 7.1069439,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Borègne from Chamin": "Da Chamin a Borègne",
+    "Chamin, Arvier, where waymarked path 4A starts": "Chamin, Arvier, dove parte il sentiero 4A",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-rouay-de-la-cabre-la-londe",
+  "distanceKm": 9.2,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 41
+    },
+    {
+      "km": 0.7,
+      "elev": 75
+    },
+    {
+      "km": 1.4,
+      "elev": 161
+    },
+    {
+      "km": 2.1,
+      "elev": 181
+    },
+    {
+      "km": 2.8,
+      "elev": 166
+    },
+    {
+      "km": 3.5,
+      "elev": 188
+    },
+    {
+      "km": 4.2,
+      "elev": 235
+    },
+    {
+      "km": 4.3,
+      "elev": 239
+    },
+    {
+      "km": 4.9,
+      "elev": 183
+    },
+    {
+      "km": 5.5,
+      "elev": 145
+    },
+    {
+      "km": 6.2,
+      "elev": 89
+    },
+    {
+      "km": 6.9,
+      "elev": 76
+    },
+    {
+      "km": 7.6,
+      "elev": 60
+    },
+    {
+      "km": 8.3,
+      "elev": 53
+    },
+    {
+      "km": 9,
+      "elev": 49
+    },
+    {
+      "km": 9.2,
+      "elev": 41
+    }
+  ]
+}

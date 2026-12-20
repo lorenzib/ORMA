@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terracina-osmcai-544-sella-leano",
+  "distanceKm": 7.9,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 12
+    },
+    {
+      "km": 0.6,
+      "elev": 60
+    },
+    {
+      "km": 1.2,
+      "elev": 69
+    },
+    {
+      "km": 1.8,
+      "elev": 63
+    },
+    {
+      "km": 2.4,
+      "elev": 144
+    },
+    {
+      "km": 3,
+      "elev": 278
+    },
+    {
+      "km": 3.6,
+      "elev": 375
+    },
+    {
+      "km": 3.9,
+      "elev": 421
+    },
+    {
+      "km": 4.2,
+      "elev": 386
+    },
+    {
+      "km": 4.7,
+      "elev": 324
+    },
+    {
+      "km": 5.3,
+      "elev": 204
+    },
+    {
+      "km": 5.9,
+      "elev": 67
+    },
+    {
+      "km": 6.6,
+      "elev": 68
+    },
+    {
+      "km": 7.1,
+      "elev": 60
+    },
+    {
+      "km": 7.7,
+      "elev": 32
+    },
+    {
+      "km": 7.9,
+      "elev": 12
+    }
+  ]
+}

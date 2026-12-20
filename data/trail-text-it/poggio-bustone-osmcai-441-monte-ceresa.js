@@ -1,0 +1,16 @@
+// poggio-bustone-osmcai-441-monte-ceresa in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 441 from Poggio Bustone in the Monti Reatini, up through woods and clearings, past Colle la Forca, to Monte Ceresa, and back the same way": "il sentiero CAI 441 da Poggio Bustone sui Monti Reatini, su tra boschi e radure, oltre il Colle la Forca, fino al Monte Ceresa, e ritorno per la stessa via",
+  "CAI path 441 from Poggio Bustone through woods and clearings, past Colle la Forca, to Monte Ceresa at about 1,508 m: 11.4 km there and back with 741 m of climb, about 5 h 20.": "Il sentiero CAI 441 da Poggio Bustone tra boschi e radure, oltre il Colle la Forca, fino al Monte Ceresa a circa 1.508 m: 11,4 km andata e ritorno con 741 m di dislivello, circa 5 h 20.",
+  "Start at Poggio Bustone: 5.7 km and about 647 m of climbing to Monte Ceresa, then the same way back, about 5 h 20 in all, measured by ORMA.": "Parti da Poggio Bustone: 5,7 km e circa 647 m di salita fino al Monte Ceresa, poi ritorno per la stessa via, circa 5 h 20 in tutto, misurate da ORMA.",
+  "About 1.3 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,3 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "Poggio Bustone, where CAI path 441 begins": "Poggio Bustone, dove inizia il sentiero CAI 441",
+  "Route map of Monte Ceresa from Poggio Bustone: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Ceresa da Poggio Bustone: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at Poggio Bustone (about 959 m), where CAI path 441 begins by the road; park with care where parking is allowed.": "Parti da Poggio Bustone (circa 959 m), dove il sentiero CAI 441 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 441 towards Monte Ceresa. On the way the path passes Colle la Forca after about 2.1 km. It reaches Monte Ceresa (about 1,508 m) after 5.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 441 in direzione del Monte Ceresa. Lungo il percorso il sentiero passa per il Colle la Forca dopo circa 2,1 km. Arriva al Monte Ceresa (circa 1.508 m) dopo 5,7 km. Torna per la stessa via.",
+  "CAI 441 signs from Poggio Bustone; past Colle la Forca; on to Monte Ceresa; back the same way.": "Segnavia CAI 441 da Poggio Bustone; oltre il Colle la Forca; fino al Monte Ceresa; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

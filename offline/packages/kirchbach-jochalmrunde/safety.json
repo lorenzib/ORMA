@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kirchbach-jochalmrunde",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 50,
+    "highestPointM": 1558,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 46.666088,
+    "lng": 13.168193,
+    "label": "Jochalm car park, above Reisach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "The forest road is the alm’s access road: the odd vehicle may come by.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Jochalm round below the Reißkofel": "Il giro della Jochalm sotto il Reißkofel",
+    "Jochalm car park, above Reisach": "Parcheggio della Jochalm, sopra Reisach",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati.",
+    "The forest road is the alm’s access road: the odd vehicle may come by.": "La strada forestale è l’accesso alla malga: può passare qualche veicolo."
+  }
+}

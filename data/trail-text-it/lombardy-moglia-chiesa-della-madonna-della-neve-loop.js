@@ -1,0 +1,15 @@
+// lombardy-moglia-chiesa-della-madonna-della-neve-loop in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 498, a waymarked loop from Moglia across open slopes and pastures past Dusina, Casale, Chiesa della Madonna della Neve and Chiesa dei Santi Cornelio e Cipriano, back to the start": "il sentiero 498, un anello segnato da Moglia su pendii aperti e pascoli passando per Dusina, Casale, Chiesa della Madonna della Neve e Chiesa dei Santi Cornelio e Cipriano, fino al punto di partenza",
+  "Waymarked path 498, a waymarked loop from Moglia across open slopes and pastures past Dusina, Casale, Chiesa della Madonna della Neve and Chiesa dei Santi Cornelio e Cipriano, back to the start: 7.6 km round with 389 m of climb, about 3 h.": "Il sentiero 498, un anello segnato da Moglia su pendii aperti e pascoli passando per Dusina, Casale, Chiesa della Madonna della Neve e Chiesa dei Santi Cornelio e Cipriano, fino al punto di partenza: 7,6 km ad anello con 389 m di dislivello, circa 3 h.",
+  "Start at Moglia: 7.6 km round with about 389 m of climb, about 3 h, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Moglia: 7,6 km ad anello con circa 389 m di dislivello, circa 3 h, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Moglia, Vobarno, where waymarked path 498 starts": "Moglia, Vobarno, dove parte il sentiero 498",
+  "Route map of Chiesa della Madonna della Neve loop from Moglia: its line and its climb, drawn by ORMA": "Mappa del percorso Anello da Moglia per Chiesa della Madonna della Neve: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Moglia (Vobarno), at about 511 m. The red and white signs for waymarked path 498 start here.": "Parti da Moglia (Vobarno), a circa 511 m. Qui partono i segnavia bianco-rossi del sentiero 498.",
+  "Follow the signs for waymarked path 498 across open slopes and pastures, past Dusina, Casale, Chiesa della Madonna della Neve and Chiesa dei Santi Cornelio e Cipriano, and round back to Moglia.": "Segui i segnavia del sentiero 498 su pendii aperti e pascoli, passando per Dusina, Casale, Chiesa della Madonna della Neve e Chiesa dei Santi Cornelio e Cipriano, e torna a Moglia.",
+  "Waymarked path 498 signs at Moglia; Dusina; Casale; Chiesa della Madonna della Neve; Chiesa dei Santi Cornelio e Cipriano; back to Moglia.": "Segnavia del sentiero 498 a Moglia; Dusina; Casale; Chiesa della Madonna della Neve; Chiesa dei Santi Cornelio e Cipriano; ritorno a Moglia.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

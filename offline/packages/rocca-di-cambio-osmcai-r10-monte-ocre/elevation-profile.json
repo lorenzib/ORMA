@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-cambio-osmcai-r10-monte-ocre",
+  "distanceKm": 15.1,
+  "ascentM": 773,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1342
+    },
+    {
+      "km": 1.2,
+      "elev": 1456
+    },
+    {
+      "km": 2.3,
+      "elev": 1663
+    },
+    {
+      "km": 3.5,
+      "elev": 1843
+    },
+    {
+      "km": 4.6,
+      "elev": 1914
+    },
+    {
+      "km": 5.7,
+      "elev": 1949
+    },
+    {
+      "km": 6.7,
+      "elev": 2050
+    },
+    {
+      "km": 7.3,
+      "elev": 2094
+    },
+    {
+      "km": 7.8,
+      "elev": 2094
+    },
+    {
+      "km": 9,
+      "elev": 2006
+    },
+    {
+      "km": 10.1,
+      "elev": 1925
+    },
+    {
+      "km": 11.3,
+      "elev": 1879
+    },
+    {
+      "km": 12.4,
+      "elev": 1718
+    },
+    {
+      "km": 13.5,
+      "elev": 1508
+    },
+    {
+      "km": 14.7,
+      "elev": 1368
+    },
+    {
+      "km": 15.1,
+      "elev": 1342
+    }
+  ]
+}

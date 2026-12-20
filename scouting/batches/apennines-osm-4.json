@@ -1,0 +1,2265 @@
+[
+ {
+  "rel": 1920521,
+  "ref": "107A",
+  "osmName": null,
+  "from_": "Gola della Rossa",
+  "to": "Valico Colle di Cupi",
+  "op": "Parco Gola della Rossa e Frasassi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Gola della Rossa",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valico Colle di Cupi",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rifugio Morettini",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 870
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 84,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 28,
+  "communes": [
+   "Serra San Quirico",
+   "Genga"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 6.32,
+  "km1": 3.16,
+  "up": 505,
+  "up1": 486,
+  "timeMin": 209,
+  "emin": 184,
+  "emax": 658,
+  "e0": 184,
+  "e1": 649,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-gola-della-rossa-valico-colle-di-cupi-107a",
+  "slug": "valico-colle-di-cupi-from-gola-della-rossa",
+  "area": "Gola della Rossa – Valico Colle di Cupi (Serra San Quirico)"
+ },
+ {
+  "rel": 1955726,
+  "ref": "108",
+  "osmName": null,
+  "from_": "Gola della Rossa",
+  "to": "Valico di Castelletta",
+  "op": "Parco Gola della Rossa e Frasassi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Falaschier",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valico di Castelletta",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Eremo di Grottafucile",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 3440
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 96,
+  "t2m": 1175,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 48,
+  "communes": [
+   "Fabriano",
+   "Genga"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 9.71,
+  "km1": 4.86,
+  "up": 674,
+  "up1": 87,
+  "timeMin": 288,
+  "emin": 175,
+  "emax": 727,
+  "e0": 675,
+  "e1": 185,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-falaschier-valico-di-castelletta-108",
+  "slug": "valico-di-castelletta-from-falaschier",
+  "area": "Falaschier – Valico di Castelletta (Fabriano)"
+ },
+ {
+  "rel": 1958126,
+  "ref": "141",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Parco Gola della Rossa e Frasassi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Avacelli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Case Brega",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di Sant'Ansovino",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1220
+   }
+  ],
+  "water": [
+   {
+    "name": "Fonte della Spazina",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 62,
+  "communes": [
+   "Arcevia",
+   "Genga"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 10.67,
+  "km1": 5.33,
+  "up": 539,
+  "up1": 395,
+  "timeMin": 252,
+  "emin": 341,
+  "emax": 690,
+  "e0": 432,
+  "e1": 690,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-avacelli-case-brega-141",
+  "slug": "case-brega-from-avacelli",
+  "area": "Avacelli – Case Brega (Arcevia)"
+ },
+ {
+  "rel": 3730363,
+  "ref": "121",
+  "osmName": null,
+  "from_": "Bivio Pandolfi Genga",
+  "to": "Valico Monte Frasassi",
+  "op": "Parco Gola della Rossa e Frasassi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Genga",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo di Monte Frasassi",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa Di San Cristoforo A Vallemania",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 2430
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 4,
+  "t2m": 1225,
+  "t3m": 0,
+  "lanePct": 33,
+  "mainm": 25,
+  "trackPct": 40,
+  "communes": [
+   "Genga"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 9.13,
+  "km1": 4.56,
+  "up": 373,
+  "up1": 362,
+  "timeMin": 197,
+  "emin": 245,
+  "emax": 611,
+  "e0": 250,
+  "e1": 600,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-genga-passo-di-monte-frasassi-121",
+  "slug": "passo-di-monte-frasassi-from-genga",
+  "area": "Genga – Passo di Monte Frasassi (Genga)"
+ },
+ {
+  "rel": 7393037,
+  "ref": "126",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Campodiegoli",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passo Croce d'Appennino",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 61,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 45,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.2,
+  "km1": 2.6,
+  "up": 291,
+  "up1": 291,
+  "timeMin": 132,
+  "emin": 475,
+  "emax": 766,
+  "e0": 475,
+  "e1": 766,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-campodiegoli-passo-croce-d-appennino-126",
+  "slug": "passo-croce-d-appennino-from-campodiegoli",
+  "area": "Campodiegoli – Passo Croce d'Appennino (Fabriano)"
+ },
+ {
+  "rel": 7393051,
+  "ref": "127A",
+  "osmName": null,
+  "from_": "Sella Monte Pratiozzo",
+  "to": "Tenuta San Cassiano",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Cassiano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Sella Monte Pratiozzo",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Sforcatura",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 2590
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 8,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 68,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.8,
+  "km1": 3.4,
+  "up": 577,
+  "up1": 577,
+  "timeMin": 236,
+  "emin": 485,
+  "emax": 1071,
+  "e0": 494,
+  "e1": 1062,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-cassiano-sella-monte-pratiozzo-127a",
+  "slug": "sella-monte-pratiozzo-from-san-cassiano",
+  "area": "San Cassiano – Sella Monte Pratiozzo (Fabriano)"
+ },
+ {
+  "rel": 7394874,
+  "ref": "100B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Sorgente di Valleremita",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piano Marruga",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Sorgente di Valleremita",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 83,
+  "t2m": 3100,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 7,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.34,
+  "km1": 3.17,
+  "up": 415,
+  "up1": 307,
+  "timeMin": 180,
+  "emin": 663,
+  "emax": 932,
+  "e0": 679,
+  "e1": 879,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-sorgente-di-valleremita-piano-marruga-100b",
+  "slug": "piano-marruga-from-sorgente-di-valleremita",
+  "area": "Sorgente di Valleremita – Piano Marruga (Fabriano)"
+ },
+ {
+  "rel": 7394883,
+  "ref": "134",
+  "osmName": null,
+  "from_": "128A, Castiglioni",
+  "to": "100,100A, Collepaganello",
+  "op": "Club Alpino Italiano",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Castiglioni",
+   "parking": false
+  },
+  "dest": {
+   "name": "Collepaganello",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Giovanni Decollato (nuova)",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 450
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Fonte dei Monticelli",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 63,
+  "t2m": 1025,
+  "t3m": 0,
+  "lanePct": 37,
+  "mainm": 0,
+  "trackPct": 44,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.98,
+  "km1": 2.99,
+  "up": 262,
+  "up1": 197,
+  "timeMin": 132,
+  "emin": 372,
+  "emax": 555,
+  "e0": 387,
+  "e1": 515,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-castiglioni-collepaganello-134",
+  "slug": "collepaganello-from-castiglioni",
+  "area": "Castiglioni – Collepaganello (Fabriano)"
+ },
+ {
+  "rel": 7396986,
+  "ref": "207",
+  "osmName": "Costa dei Quarti",
+  "from_": "Valsorda",
+  "to": "Eremo di Serrasanta",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Chiesetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Eremo di Serrasanta",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Madonnina",
+    "it": null,
+    "kind": "historic=wayside_shrine",
+    "at": 2630
+   },
+   {
+    "name": "Monte Serra Santa - Cima Nord",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2630
+   },
+   {
+    "name": "Monte Serra Santa",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 2880
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 60,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 59,
+  "communes": [
+   "Gualdo Tadino"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.77,
+  "km1": 3.39,
+  "up": 453,
+  "up1": 401,
+  "timeMin": 196,
+  "emin": 1013,
+  "emax": 1418,
+  "e0": 1013,
+  "e1": 1362,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rifugio-chiesetta-eremo-di-serrasanta-207",
+  "slug": "eremo-di-serrasanta-from-rifugio-chiesetta",
+  "area": "Rifugio Chiesetta – Eremo di Serrasanta (Gualdo Tadino)"
+ },
+ {
+  "rel": 7397032,
+  "ref": "124",
+  "osmName": null,
+  "from_": "Monte Maggio",
+  "to": "Cacciano",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Monumento ai Caduti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Maggio",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte di Pirello",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 42,
+  "t2m": 4025,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 78,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.19,
+  "km1": 5.59,
+  "up": 810,
+  "up1": 810,
+  "timeMin": 343,
+  "emin": 515,
+  "emax": 1333,
+  "e0": 520,
+  "e1": 1331,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-monumento-ai-caduti-monte-maggio-124",
+  "slug": "monte-maggio-from-monumento-ai-caduti",
+  "area": "Monumento ai Caduti – Monte Maggio (Fabriano)"
+ },
+ {
+  "rel": 7397063,
+  "ref": "125",
+  "osmName": null,
+  "from_": "Cacciano",
+  "to": "Monte Maggio",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Cacciano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Maggio",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Sforcatura di Cacciano",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 2280
+   }
+  ],
+  "water": [
+   {
+    "name": "Fonte Vecchia",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 1350,
+  "t3m": 0,
+  "lanePct": 3,
+  "mainm": 0,
+  "trackPct": 30,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 8.18,
+  "km1": 4.09,
+  "up": 796,
+  "up1": 796,
+  "timeMin": 316,
+  "emin": 535,
+  "emax": 1331,
+  "e0": 535,
+  "e1": 1331,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-cacciano-monte-maggio-125",
+  "slug": "monte-maggio-from-cacciano",
+  "area": "Cacciano – Monte Maggio (Fabriano)"
+ },
+ {
+  "rel": 7397077,
+  "ref": "135",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pian delle Vescole",
+   "parking": false
+  },
+  "dest": {
+   "name": "Campodonico",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Cascata Bassa",
+    "it": null,
+    "kind": "waterway=waterfall",
+    "at": 3280
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 46,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 20,
+  "mainm": 0,
+  "trackPct": 74,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.95,
+  "km1": 5.97,
+  "up": 758,
+  "up1": 32,
+  "timeMin": 332,
+  "emin": 556,
+  "emax": 1250,
+  "e0": 1250,
+  "e1": 556,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-pian-delle-vescole-campodonico-135",
+  "slug": "campodonico-from-pian-delle-vescole",
+  "area": "Pian delle Vescole – Campodonico (Fabriano)"
+ },
+ {
+  "rel": 7397087,
+  "ref": "135A",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Campodonico",
+   "parking": false
+  },
+  "dest": {
+   "name": "Val del Pero",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte all'Oppico",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 72,
+  "t2m": 1750,
+  "t3m": 0,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 58,
+  "communes": [
+   "Fabriano",
+   "Gualdo Tadino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 11.83,
+  "km1": 5.92,
+  "up": 773,
+  "up1": 773,
+  "timeMin": 336,
+  "emin": 556,
+  "emax": 1336,
+  "e0": 556,
+  "e1": 1336,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-campodonico-val-del-pero-135a",
+  "slug": "val-del-pero-from-campodonico",
+  "area": "Campodonico – Val del Pero (Fabriano)"
+ },
+ {
+  "rel": 7397275,
+  "ref": "212",
+  "osmName": "Strada dei Renacci",
+  "from_": "Intersezione percorso 210",
+  "to": "Intersezione percorso 210",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Stele del Soldato",
+   "parking": false
+  },
+  "dest": {
+   "name": "Ripetitore VVF",
+   "kind": "man_made=tower",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta della Miniera",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3140
+   },
+   {
+    "name": "Ruderi",
+    "it": null,
+    "kind": "historic=ruins",
+    "at": 3210
+   },
+   {
+    "name": "Complesso Cava del Ferro (ingresso)",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3270
+   }
+  ],
+  "water": [
+   {
+    "name": "Fonte dei Renacci",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 0,
+  "communes": [
+   "Gualdo Tadino"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.34,
+  "km1": 4.17,
+  "up": 636,
+  "up1": 636,
+  "timeMin": 266,
+  "emin": 586,
+  "emax": 1230,
+  "e0": 586,
+  "e1": 1230,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-stele-del-soldato-ripetitore-vvf-212",
+  "slug": "ripetitore-vvf-from-stele-del-soldato",
+  "area": "Stele del Soldato – Ripetitore VVF (Gualdo Tadino)"
+ },
+ {
+  "rel": 7397960,
+  "ref": "247",
+  "osmName": null,
+  "from_": "Valsorda",
+  "to": "Troscia Valmare",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valsorda",
+   "parking": false
+  },
+  "dest": {
+   "name": "Troscia Valmare",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Grotta della Caciera",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 410
+   },
+   {
+    "name": "Rifugio CAI Monte Maggio",
+    "it": null,
+    "kind": "tourism=wilderness_hut",
+    "at": 430
+   },
+   {
+    "name": "Grotta delle Condotte",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 450
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": true,
+  "shade": 27,
+  "t2m": 3925,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 27,
+  "communes": [
+   "Gualdo Tadino"
+  ],
+  "region": "Umbria",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 5,
+  "km": 9.36,
+  "km1": 4.68,
+  "up": 394,
+  "up1": 200,
+  "timeMin": 203,
+  "emin": 1005,
+  "emax": 1206,
+  "e0": 1005,
+  "e1": 1012,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-valsorda-troscia-valmare-247",
+  "slug": "troscia-valmare-from-valsorda",
+  "area": "Valsorda – Troscia Valmare (Gualdo Tadino)"
+ },
+ {
+  "rel": 7398042,
+  "ref": "220A",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Monumento ai Caduti",
+   "parking": false
+  },
+  "dest": {
+   "name": "Valle di Campolungo",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "",
+    "kind": "amenity=fountain"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 48,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 45,
+  "mainm": 100,
+  "trackPct": 41,
+  "communes": [
+   "Pioraco"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.57,
+  "km1": 5.78,
+  "up": 325,
+  "up1": 325,
+  "timeMin": 226,
+  "emin": 444,
+  "emax": 778,
+  "e0": 452,
+  "e1": 775,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-monumento-ai-caduti-valle-di-campolungo-220a",
+  "slug": "valle-di-campolungo-from-monumento-ai-caduti",
+  "area": "Monumento ai Caduti – Valle di Campolungo (Pioraco)"
+ },
+ {
+  "rel": 7403203,
+  "ref": "273A",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "T",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Castagna",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chiesa di Santa Maria Assunta",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "t2m": 400,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 81,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.24,
+  "km1": 2.12,
+  "up": 158,
+  "up1": 58,
+  "timeMin": 89,
+  "emin": 492,
+  "emax": 609,
+  "e0": 541,
+  "e1": 492,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-castagna-chiesa-di-santa-maria-assunta-273a",
+  "slug": "chiesa-di-santa-maria-assunta-from-castagna",
+  "area": "Castagna – Chiesa di Santa Maria Assunta (Fiuminata)"
+ },
+ {
+  "rel": 7403237,
+  "ref": "274B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Morca",
+   "parking": false
+  },
+  "dest": {
+   "name": "Prato Pero",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Corneto",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 1090
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 99,
+  "t2m": 25,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 78,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.86,
+  "km1": 2.93,
+  "up": 299,
+  "up1": 236,
+  "timeMin": 140,
+  "emin": 723,
+  "emax": 919,
+  "e0": 745,
+  "e1": 919,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-la-morca-prato-pero-274b",
+  "slug": "prato-pero-from-la-morca",
+  "area": "La Morca – Prato Pero (Fiuminata)"
+ },
+ {
+  "rel": 7403313,
+  "ref": "272",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Eremo della Madonna di Valcora",
+   "parking": false
+  },
+  "dest": {
+   "name": "Spindoli",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 81,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 11,
+  "mainm": 0,
+  "trackPct": 47,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.19,
+  "km1": 2.59,
+  "up": 381,
+  "up1": 212,
+  "timeMin": 161,
+  "emin": 470,
+  "emax": 638,
+  "e0": 526,
+  "e1": 569,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-eremo-della-madonna-di-valcora-spindoli-272",
+  "slug": "spindoli-from-eremo-della-madonna-di-valcora",
+  "area": "Eremo della Madonna di Valcora – Spindoli (Fiuminata)"
+ },
+ {
+  "rel": 7403614,
+  "ref": "269",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Località Bussi",
+   "parking": false
+  },
+  "dest": {
+   "name": "Grotta dei Fucili",
+   "kind": "natural=cave_entrance",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 76,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 93,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 4.41,
+  "km1": 2.21,
+  "up": 354,
+  "up1": 354,
+  "timeMin": 146,
+  "emin": 468,
+  "emax": 836,
+  "e0": 476,
+  "e1": 832,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-localita-bussi-grotta-dei-fucili-269",
+  "slug": "grotta-dei-fucili-from-localita-bussi",
+  "area": "Località Bussi – Grotta dei Fucili (Fiuminata)"
+ },
+ {
+  "rel": 7405520,
+  "ref": "242E",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa del Santissimo Crocifisso",
+   "parking": false
+  },
+  "dest": {
+   "name": "Caspucce",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Chiesa di San Severo",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 1170
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 33,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 26,
+  "mainm": 0,
+  "trackPct": 67,
+  "communes": [
+   "Pioraco",
+   "Camerino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 6.91,
+  "km1": 3.45,
+  "up": 550,
+  "up1": 550,
+  "timeMin": 228,
+  "emin": 494,
+  "emax": 1053,
+  "e0": 494,
+  "e1": 1053,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-del-santissimo-crocifisso-caspucce-242e",
+  "slug": "caspucce-from-chiesa-del-santissimo-crocifisso",
+  "area": "Chiesa del Santissimo Crocifisso – Caspucce (Pioraco)"
+ },
+ {
+  "rel": 7407801,
+  "ref": "214",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rifugio Valle Scurosa",
+   "parking": true
+  },
+  "dest": {
+   "name": "Forra Lu Bottaone",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "Fonte La Vena",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 35,
+  "communes": [
+   "Sefro",
+   "Serravalle di Chienti"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.62,
+  "km1": 2.81,
+  "up": 586,
+  "up1": 554,
+  "timeMin": 230,
+  "emin": 594,
+  "emax": 1130,
+  "e0": 608,
+  "e1": 1127,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-rifugio-valle-scurosa-forra-lu-bottaone-214",
+  "slug": "forra-lu-bottaone-from-rifugio-valle-scurosa",
+  "area": "Rifugio Valle Scurosa – Forra Lu Bottaone (Sefro)"
+ },
+ {
+  "rel": 7407891,
+  "ref": "216",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Forcatura",
+   "parking": false
+  },
+  "dest": null,
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 36,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 25,
+  "trackPct": 100,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.07,
+  "km1": 5.07,
+  "up": 469,
+  "up1": 469,
+  "timeMin": 132,
+  "emin": 714,
+  "emax": 1185,
+  "e0": 714,
+  "e1": 1185,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-forcatura-round-216",
+  "slug": "forcatura-round",
+  "area": "Forcatura (Fiuminata)"
+ },
+ {
+  "rel": 7407915,
+  "ref": "270C",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casarocco",
+   "parking": false
+  },
+  "dest": {
+   "name": "Piano del Sasso",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Rocca di Santa Lucia",
+    "it": null,
+    "kind": "historic=castle",
+    "at": 3150
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 68,
+  "communes": [
+   "Fiuminata"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 9.42,
+  "km1": 4.71,
+  "up": 415,
+  "up1": 308,
+  "timeMin": 208,
+  "emin": 659,
+  "emax": 885,
+  "e0": 661,
+  "e1": 864,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casarocco-piano-del-sasso-270c",
+  "slug": "piano-del-sasso-from-casarocco",
+  "area": "Casarocco – Piano del Sasso (Fiuminata)"
+ },
+ {
+  "rel": 7423065,
+  "ref": "157",
+  "osmName": null,
+  "from_": "Valrapara",
+  "to": "Borgo Tufico",
+  "op": "Parco Gola della Rossa e Frasassi",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Valrapara",
+   "parking": false
+  },
+  "dest": {
+   "name": "Borgo Tufico",
+   "kind": "tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 8,
+  "t2m": 0,
+  "t3m": 25,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Fabriano",
+   "Genga"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 12.39,
+  "km1": 6.2,
+  "up": 333,
+  "up1": 156,
+  "timeMin": 239,
+  "emin": 211,
+  "emax": 380,
+  "e0": 243,
+  "e1": 215,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-valrapara-borgo-tufico-157",
+  "slug": "borgo-tufico-from-valrapara",
+  "area": "Valrapara – Borgo Tufico (Fabriano)"
+ },
+ {
+  "rel": 7423229,
+  "ref": "147A",
+  "osmName": null,
+  "from_": "incrocio con CAI 146A",
+  "to": "Moscano",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Moscano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Baracca",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 11,
+  "t2m": 825,
+  "t3m": 25,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 73,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 14.53,
+  "km1": 7.27,
+  "up": 587,
+  "up1": 481,
+  "timeMin": 312,
+  "emin": 422,
+  "emax": 865,
+  "e0": 437,
+  "e1": 808,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-moscano-baracca-147a",
+  "slug": "baracca-from-moscano",
+  "area": "Moscano – Baracca (Fabriano)"
+ },
+ {
+  "rel": 7423501,
+  "ref": "116",
+  "osmName": null,
+  "from_": "Albacina",
+  "to": "Caprareccia",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Caprareccia",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Eremo Dell'Acquarella",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 3010
+   },
+   {
+    "name": "Antro del Cavolo",
+    "it": null,
+    "kind": "natural=cave_entrance",
+    "at": 3450
+   },
+   {
+    "name": "Riparo Naturale",
+    "it": null,
+    "kind": "amenity=shelter",
+    "at": 4550
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 55,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 5.54,
+  "km1": 5.54,
+  "up": 86,
+  "up1": 86,
+  "timeMin": 147,
+  "emin": 328,
+  "emax": 981,
+  "e0": 979,
+  "e1": 328,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-caprareccia-round-116",
+  "slug": "caprareccia-round",
+  "area": "Caprareccia (Fabriano)"
+ },
+ {
+  "rel": 7423502,
+  "ref": "115",
+  "osmName": null,
+  "from_": "Valdicastro",
+  "to": "Casetta bivio 111, 116A",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Casetta",
+   "parking": false
+  },
+  "dest": {
+   "name": "Castagneto",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 65,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 29,
+  "mainm": 0,
+  "trackPct": 42,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [
+   "Parco Naturale Regionale della Gola della Rossa e di Frasassi"
+  ],
+  "parkLead": true,
+  "overlap": 0,
+  "km": 7.8,
+  "km1": 3.9,
+  "up": 370,
+  "up1": 54,
+  "timeMin": 177,
+  "emin": 654,
+  "emax": 969,
+  "e0": 914,
+  "e1": 654,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-casetta-castagneto-115",
+  "slug": "castagneto-from-casetta",
+  "area": "Casetta – Castagneto (Fabriano)"
+ },
+ {
+  "rel": 7426214,
+  "ref": "163",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Vinano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Rastia",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Madonna degli Scout",
+    "it": null,
+    "kind": "historic=wayside_shrine",
+    "at": 2140
+   },
+   {
+    "name": "Chiesa di San Fortunato al Colle",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 4700
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 21,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 29,
+  "communes": [
+   "Matelica"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.69,
+  "km1": 5.85,
+  "up": 777,
+  "up1": 335,
+  "timeMin": 336,
+  "emin": 414,
+  "emax": 864,
+  "e0": 529,
+  "e1": 414,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-vinano-rastia-163",
+  "slug": "rastia-from-vinano",
+  "area": "Vinano – Rastia (Matelica)"
+ },
+ {
+  "rel": 7426928,
+  "ref": "172",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Aie di Macciano",
+   "parking": false
+  },
+  "dest": {
+   "name": "Forra Bocca de Pecu",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "t2m": 0,
+  "t3m": 25,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 39,
+  "communes": [
+   "Matelica"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 1,
+  "km": 6.75,
+  "km1": 3.38,
+  "up": 321,
+  "up1": 66,
+  "timeMin": 153,
+  "emin": 690,
+  "emax": 906,
+  "e0": 871,
+  "e1": 690,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-aie-di-macciano-forra-bocca-de-pecu-172",
+  "slug": "forra-bocca-de-pecu-from-aie-di-macciano",
+  "area": "Aie di Macciano – Forra Bocca de Pecu (Matelica)"
+ },
+ {
+  "rel": 7427013,
+  "ref": "177",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pian dell'Elmo",
+   "parking": false
+  },
+  "dest": {
+   "name": "Frattucce",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 70,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 73,
+  "communes": [
+   "Apiro",
+   "Poggio San Vicino"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 8.42,
+  "km1": 4.21,
+  "up": 346,
+  "up1": 72,
+  "timeMin": 182,
+  "emin": 730,
+  "emax": 1005,
+  "e0": 934,
+  "e1": 730,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-pian-dell-elmo-frattucce-177",
+  "slug": "frattucce-from-pian-dell-elmo",
+  "area": "Pian dell'Elmo – Frattucce (Apiro)"
+ },
+ {
+  "rel": 7427572,
+  "ref": "178B",
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Poggio San Vicino",
+   "parking": false
+  },
+  "dest": {
+   "name": "Vigne",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Collina",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 3850
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 57,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 33,
+  "mainm": 0,
+  "trackPct": 60,
+  "communes": [
+   "Poggio San Vicino",
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 11.27,
+  "km1": 5.64,
+  "up": 426,
+  "up1": 398,
+  "timeMin": 237,
+  "emin": 382,
+  "emax": 771,
+  "e0": 382,
+  "e1": 755,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-poggio-san-vicino-vigne-178b",
+  "slug": "vigne-from-poggio-san-vicino",
+  "area": "Poggio San Vicino – Vigne (Poggio San Vicino)"
+ },
+ {
+  "rel": 10004403,
+  "ref": "SVC",
+  "osmName": null,
+  "from_": "Varano",
+  "to": "Campodiegoli",
+  "op": null,
+  "sc": "T",
+  "network": "lwn",
+  "loop": true,
+  "start": {
+   "name": "Varano",
+   "parking": false
+  },
+  "dest": null,
+  "via": [
+   {
+    "name": "Cimetta",
+    "it": null,
+    "kind": "natural=peak",
+    "at": 1990
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 47,
+  "t2m": 3175,
+  "t3m": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "communes": [
+   "Fabriano"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 5.5,
+  "km1": 5.5,
+  "up": 301,
+  "up1": 301,
+  "timeMin": 134,
+  "emin": 440,
+  "emax": 707,
+  "e0": 440,
+  "e1": 471,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-varano-round-svc",
+  "slug": "varano-round",
+  "area": "Varano (Fabriano)"
+ },
+ {
+  "rel": 16810278,
+  "ref": "206A",
+  "osmName": null,
+  "from_": "Chiesa Madonna del Monte",
+  "to": "Crossodromo di San Severino Marche",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chiesa Madonna del Monte",
+   "parking": false
+  },
+  "dest": {
+   "name": "Madonna della Neve",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 68,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 2,
+  "mainm": 0,
+  "trackPct": 77,
+  "communes": [
+   "San Severino Marche",
+   "Serrapetrona"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 0,
+  "km": 10.29,
+  "km1": 5.14,
+  "up": 403,
+  "up1": 369,
+  "timeMin": 219,
+  "emin": 445,
+  "emax": 801,
+  "e0": 445,
+  "e1": 780,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": true,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a",
+  "slug": "madonna-della-neve-from-chiesa-madonna-del-monte",
+  "area": "Chiesa Madonna del Monte – Madonna della Neve (San Severino Marche)"
+ },
+ {
+  "rel": 16810331,
+  "ref": "206",
+  "osmName": null,
+  "from_": "Monastero di San Pacifico",
+  "to": "Buca del Terremoto",
+  "op": "Club Alpino Italiano",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "San Pacifico",
+   "parking": false
+  },
+  "dest": {
+   "name": "Buca del Terremoto",
+   "kind": "natural=cave_entrance",
+   "it": null
+  },
+  "via": [],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 69,
+  "t2m": 0,
+  "t3m": 0,
+  "lanePct": 13,
+  "mainm": 0,
+  "trackPct": 70,
+  "communes": [
+   "San Severino Marche"
+  ],
+  "region": "Marche",
+  "parks": [],
+  "parkLead": false,
+  "overlap": 3,
+  "km": 6.7,
+  "km1": 3.35,
+  "up": 387,
+  "up1": 387,
+  "timeMin": 174,
+  "emin": 402,
+  "emax": 789,
+  "e0": 402,
+  "e1": 789,
+  "n2k": null,
+  "pool": "sanvicino",
+  "rev": false,
+  "checked": "14 Dec 2026",
+  "photo": null,
+  "id": "apennines-san-pacifico-buca-del-terremoto-206",
+  "slug": "buca-del-terremoto-from-san-pacifico",
+  "area": "San Pacifico – Buca del Terremoto (San Severino Marche)"
+ }
+]
