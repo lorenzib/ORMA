@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bertagnina, Valduggia, where waymarked path 796 starts": "Bertagnina, Valduggia, dove parte il sentiero 796",
-  "Route map of Sorzano from Bertagnina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bertagnina a Sorzano: il tracciato e la salita, disegnati da ORMA",
+  "An old stone hut with a steep thatched roof among green woods": "Una vecchia baita in pietra con un ripido tetto di paglia tra boschi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bertagnina (Valduggia), at about 687 m. The red and white signs for waymarked path 796 start here.": "Parti da Bertagnina (Valduggia), a circa 687 m. Qui partono i segnavia bianco-rossi del sentiero 796.",
   "Follow the signs for waymarked path 796 past Madonna, Oratorio di San Carlo and Sorzano to Sorzano. Come back the same way.": "Segui i segnavia del sentiero 796 passando per Madonna, Oratorio di San Carlo e Sorzano fino a Sorzano. Torna per la stessa via.",
   "Waymarked path 796 signs at Bertagnina; Madonna; Oratorio di San Carlo; Sorzano; Sorzano; back the same way.": "Segnavia del sentiero 796 a Bertagnina; Madonna; Oratorio di San Carlo; Sorzano; Sorzano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The thatched stone hut (taragn) at Sorzano": "Il taragn, la baita in pietra col tetto di paglia, a Sorzano"
 });

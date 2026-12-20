@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Pera de Sot": "Il parcheggio di Pera de Sot",
-  "Route map of Rifugio Ciampedìe from Pera de Sot: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Ciampedìe da Pera de Sot: il tracciato e la salita, disegnati da ORMA",
+  "A wide path across the Ciampedìe meadow towards the jagged towers of the Catinaccio": "Un ampio sentiero sul prato del Ciampedìe verso le torri frastagliate del Catinaccio",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Pera de Sot (about 1,325 m), where SAT path 543 begins.": "Parti dal parcheggio di Pera de Sot (circa 1.325 m), dove inizia il sentiero SAT 543.",
   "Follow the red and white signs for SAT path 543 towards Rifugio Ciampedìe. It reaches Rifugio Ciampedìe (about 1,983 m) after 3.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 543 in direzione del Rifugio Ciampedìe. Arriva al Rifugio Ciampedìe (circa 1.983 m) dopo 3,7 km. Torna per la stessa via.",
   "SAT 543 signs from Pera de Sot; on to Rifugio Ciampedìe; back the same way.": "Segnavia SAT 543 da Pera de Sot; fino al Rifugio Ciampedìe; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ciampedìe and the Catinaccio group": "Il Ciampedìe e il gruppo del Catinaccio"
 });
