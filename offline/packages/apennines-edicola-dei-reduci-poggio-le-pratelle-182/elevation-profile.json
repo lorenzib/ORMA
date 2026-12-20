@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-edicola-dei-reduci-poggio-le-pratelle-182",
+  "distanceKm": 5,
+  "ascentM": 287,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 462
+    },
+    {
+      "km": 0.4,
+      "elev": 467
+    },
+    {
+      "km": 0.8,
+      "elev": 542
+    },
+    {
+      "km": 1.1,
+      "elev": 610
+    },
+    {
+      "km": 1.6,
+      "elev": 650
+    },
+    {
+      "km": 1.9,
+      "elev": 679
+    },
+    {
+      "km": 2.3,
+      "elev": 744
+    },
+    {
+      "km": 2.5,
+      "elev": 748
+    },
+    {
+      "km": 2.7,
+      "elev": 744
+    },
+    {
+      "km": 3.1,
+      "elev": 688
+    },
+    {
+      "km": 3.4,
+      "elev": 650
+    },
+    {
+      "km": 3.8,
+      "elev": 620
+    },
+    {
+      "km": 4.2,
+      "elev": 551
+    },
+    {
+      "km": 4.6,
+      "elev": 475
+    },
+    {
+      "km": 4.9,
+      "elev": 455
+    },
+    {
+      "km": 5,
+      "elev": 456
+    }
+  ]
+}

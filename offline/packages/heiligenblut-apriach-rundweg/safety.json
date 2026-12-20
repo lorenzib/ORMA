@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "heiligenblut-apriach-rundweg",
+  "generatedAt": "2026-12-16T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.9,
+    "ascentM": 425,
+    "highestPointM": 1855,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 47.008866,
+    "lng": 12.885752,
+    "label": "Car park by the old primary school, Apriach"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The first stretches follow the Apriach road and hamlet lanes, about 240 m on the L20: keep your dog on a short lead where cars pass.",
+    "The forest roads are farm and forestry access: the odd vehicle may come by.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-16",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "The Apriach round above Heiligenblut": "Il giro di Apriach sopra Heiligenblut",
+    "Car park by the old primary school, Apriach": "Parcheggio presso la vecchia scuola elementare, Apriach",
+    "The first stretches follow the Apriach road and hamlet lanes, about 240 m on the L20: keep your dog on a short lead where cars pass.": "I primi tratti seguono la strada di Apriach e le stradine della frazione, circa 240 m sulla L20: tieni il cane al guinzaglio corto dove passano le auto.",
+    "The forest roads are farm and forestry access: the odd vehicle may come by.": "Le strade forestali servono le aziende agricole e il bosco: può passare qualche veicolo.",
+    "Cattle graze the alm pastures in summer: keep your dog on a short lead near them, and if cows threaten, let the dog go and move away.": "D’estate le mucche pascolano sui prati delle malghe: tieni il cane al guinzaglio corto vicino a loro, e se le mucche minacciano lascia andare il cane e allontanati."
+  }
+}

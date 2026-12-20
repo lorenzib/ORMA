@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "scanno-osmcai-y6-valico-del-campitello",
+  "distanceKm": 6.8,
+  "ascentM": 293,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1554
+    },
+    {
+      "km": 0.5,
+      "elev": 1592
+    },
+    {
+      "km": 1.1,
+      "elev": 1613
+    },
+    {
+      "km": 1.6,
+      "elev": 1677
+    },
+    {
+      "km": 2.1,
+      "elev": 1700
+    },
+    {
+      "km": 2.7,
+      "elev": 1755
+    },
+    {
+      "km": 3.2,
+      "elev": 1807
+    },
+    {
+      "km": 3.4,
+      "elev": 1830
+    },
+    {
+      "km": 3.5,
+      "elev": 1818
+    },
+    {
+      "km": 4.1,
+      "elev": 1773
+    },
+    {
+      "km": 4.6,
+      "elev": 1706
+    },
+    {
+      "km": 5.1,
+      "elev": 1714
+    },
+    {
+      "km": 5.7,
+      "elev": 1621
+    },
+    {
+      "km": 6.1,
+      "elev": 1587
+    },
+    {
+      "km": 6.6,
+      "elev": 1562
+    },
+    {
+      "km": 6.7,
+      "elev": 1550
+    },
+    {
+      "km": 6.8,
+      "elev": 1554
+    }
+  ]
+}

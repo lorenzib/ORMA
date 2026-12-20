@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cappadocia-osmcai-512-valico-la-serra",
+  "distanceKm": 9.8,
+  "ascentM": 588,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1428
+    },
+    {
+      "km": 0.8,
+      "elev": 1466
+    },
+    {
+      "km": 1.5,
+      "elev": 1449
+    },
+    {
+      "km": 2.2,
+      "elev": 1454
+    },
+    {
+      "km": 3,
+      "elev": 1522
+    },
+    {
+      "km": 3.8,
+      "elev": 1544
+    },
+    {
+      "km": 4.5,
+      "elev": 1426
+    },
+    {
+      "km": 4.9,
+      "elev": 1367
+    },
+    {
+      "km": 5.2,
+      "elev": 1409
+    },
+    {
+      "km": 5.9,
+      "elev": 1504
+    },
+    {
+      "km": 6.5,
+      "elev": 1594
+    },
+    {
+      "km": 6.7,
+      "elev": 1562
+    },
+    {
+      "km": 7.4,
+      "elev": 1472
+    },
+    {
+      "km": 8.2,
+      "elev": 1495
+    },
+    {
+      "km": 8.9,
+      "elev": 1475
+    },
+    {
+      "km": 9.6,
+      "elev": 1428
+    },
+    {
+      "km": 9.8,
+      "elev": 1428
+    }
+  ]
+}

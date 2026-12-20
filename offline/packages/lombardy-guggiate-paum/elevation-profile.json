@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-guggiate-paum",
+  "distanceKm": 13.7,
+  "ascentM": 751,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 209
+    },
+    {
+      "km": 1,
+      "elev": 355
+    },
+    {
+      "km": 2.1,
+      "elev": 569
+    },
+    {
+      "km": 3.1,
+      "elev": 666
+    },
+    {
+      "km": 4.2,
+      "elev": 733
+    },
+    {
+      "km": 5.2,
+      "elev": 834
+    },
+    {
+      "km": 6.3,
+      "elev": 944
+    },
+    {
+      "km": 6.8,
+      "elev": 962
+    },
+    {
+      "km": 7.1,
+      "elev": 944
+    },
+    {
+      "km": 8.2,
+      "elev": 872
+    },
+    {
+      "km": 9.2,
+      "elev": 748
+    },
+    {
+      "km": 10.2,
+      "elev": 720
+    },
+    {
+      "km": 11.3,
+      "elev": 591
+    },
+    {
+      "km": 12.3,
+      "elev": 419
+    },
+    {
+      "km": 13.3,
+      "elev": 246
+    },
+    {
+      "km": 13.7,
+      "elev": 209
+    }
+  ]
+}

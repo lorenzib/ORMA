@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bobbio-pellice-prapic",
+  "distanceKm": 12.1,
+  "ascentM": 759,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 745
+    },
+    {
+      "km": 0.9,
+      "elev": 954
+    },
+    {
+      "km": 1.8,
+      "elev": 1096
+    },
+    {
+      "km": 2.8,
+      "elev": 1204
+    },
+    {
+      "km": 3.7,
+      "elev": 1251
+    },
+    {
+      "km": 4.6,
+      "elev": 1309
+    },
+    {
+      "km": 4.8,
+      "elev": 1336
+    },
+    {
+      "km": 5.5,
+      "elev": 1321
+    },
+    {
+      "km": 6.3,
+      "elev": 1318
+    },
+    {
+      "km": 7.2,
+      "elev": 1307
+    },
+    {
+      "km": 8.1,
+      "elev": 1316
+    },
+    {
+      "km": 9,
+      "elev": 1219
+    },
+    {
+      "km": 10,
+      "elev": 1124
+    },
+    {
+      "km": 10.9,
+      "elev": 1006
+    },
+    {
+      "km": 11.8,
+      "elev": 790
+    },
+    {
+      "km": 12.1,
+      "elev": 745
+    }
+  ]
+}

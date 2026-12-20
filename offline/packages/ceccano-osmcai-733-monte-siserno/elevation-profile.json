@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ceccano-osmcai-733-monte-siserno",
+  "distanceKm": 7.3,
+  "ascentM": 580,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 269
+    },
+    {
+      "km": 0.1,
+      "elev": 268
+    },
+    {
+      "km": 0.6,
+      "elev": 400
+    },
+    {
+      "km": 1.2,
+      "elev": 503
+    },
+    {
+      "km": 1.7,
+      "elev": 606
+    },
+    {
+      "km": 2.2,
+      "elev": 699
+    },
+    {
+      "km": 2.8,
+      "elev": 761
+    },
+    {
+      "km": 3.3,
+      "elev": 755
+    },
+    {
+      "km": 3.6,
+      "elev": 780
+    },
+    {
+      "km": 3.8,
+      "elev": 769
+    },
+    {
+      "km": 4.4,
+      "elev": 751
+    },
+    {
+      "km": 4.9,
+      "elev": 713
+    },
+    {
+      "km": 5.5,
+      "elev": 665
+    },
+    {
+      "km": 6,
+      "elev": 509
+    },
+    {
+      "km": 6.6,
+      "elev": 433
+    },
+    {
+      "km": 7.1,
+      "elev": 276
+    },
+    {
+      "km": 7.3,
+      "elev": 269
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sainte-christine-cuers",
+  "distanceKm": 2.5,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 226
+    },
+    {
+      "km": 0.1,
+      "elev": 218
+    },
+    {
+      "km": 0.2,
+      "elev": 219
+    },
+    {
+      "km": 0.4,
+      "elev": 227
+    },
+    {
+      "km": 0.6,
+      "elev": 230
+    },
+    {
+      "km": 0.8,
+      "elev": 247
+    },
+    {
+      "km": 1,
+      "elev": 263
+    },
+    {
+      "km": 1.1,
+      "elev": 282
+    },
+    {
+      "km": 1.3,
+      "elev": 296
+    },
+    {
+      "km": 1.4,
+      "elev": 300
+    },
+    {
+      "km": 1.5,
+      "elev": 295
+    },
+    {
+      "km": 1.7,
+      "elev": 295
+    },
+    {
+      "km": 1.9,
+      "elev": 287
+    },
+    {
+      "km": 2.1,
+      "elev": 279
+    },
+    {
+      "km": 2.3,
+      "elev": 256
+    },
+    {
+      "km": 2.5,
+      "elev": 226
+    }
+  ]
+}

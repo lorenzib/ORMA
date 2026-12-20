@@ -1,0 +1,18 @@
+// acciano-osmcai-22b-colle-della-difensa in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 22B from Roccapreturo in the Valle dell’Aterno, up over open ground, past Chiesa Madonna della Valle, to Colle della Difensa, and back the same way": "il sentiero CAI 22B da Roccapreturo nella Valle dell’Aterno, su su terreno aperto, oltre la Chiesa Madonna della Valle, fino al Colle della Difensa, e ritorno per la stessa via",
+  "CAI path 22B from Roccapreturo over open ground, past Chiesa Madonna della Valle, to Colle della Difensa at about 1,100 m: 6.9 km there and back with 403 m of climb, about 3 h.": "Il sentiero CAI 22B da Roccapreturo su terreno aperto, oltre la Chiesa Madonna della Valle, fino al Colle della Difensa a circa 1.100 m: 6,9 km andata e ritorno con 403 m di dislivello, circa 3 h.",
+  "Start at Roccapreturo: 3.5 km and about 382 m of climbing to Colle della Difensa, then the same way back, about 3 h in all, measured by ORMA.": "Parti da Roccapreturo: 3,5 km e circa 382 m di salita fino al Colle della Difensa, poi ritorno per la stessa via, circa 3 h in tutto, misurate da ORMA.",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "About 344 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 344 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
+  "Roccapreturo, where CAI path 22B begins": "Roccapreturo, dove inizia il sentiero CAI 22B",
+  "Route map of Colle della Difensa from Roccapreturo: its line and its climb, drawn by ORMA": "Mappa del percorso Colle della Difensa da Roccapreturo: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
+  "Start at Roccapreturo (about 740 m), where CAI path 22B begins by the road; park with care where parking is allowed.": "Parti da Roccapreturo (circa 740 m), dove il sentiero CAI 22B inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 22B towards Colle della Difensa. On the way the path passes Chiesa Madonna della Valle after about 1.7 km. It reaches Colle della Difensa (about 1,100 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 22B in direzione del Colle della Difensa. Lungo il percorso il sentiero passa per la Chiesa Madonna della Valle dopo circa 1,7 km. Arriva al Colle della Difensa (circa 1.100 m) dopo 3,5 km. Torna per la stessa via.",
+  "CAI 22B signs from Roccapreturo; past Chiesa Madonna della Valle; on to Colle della Difensa; back the same way.": "Segnavia CAI 22B da Roccapreturo; oltre la Chiesa Madonna della Valle; fino al Colle della Difensa; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

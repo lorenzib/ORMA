@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-cimate-di-rave-serra-sant-abbondio-vp",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.2,
+    "ascentM": 660,
+    "highestPointM": 882,
+    "expectedDuration": "5 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 51
+  },
+  "trailhead": {
+    "lat": 43.479754,
+    "lng": 12.728604,
+    "label": "Cimate di Rave, Frontone, where CAI path VP starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 8.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Serra Sant'Abbondio from Cimate di Rave": "Da Cimate di Rave a Serra Sant'Abbondio",
+    "Cimate di Rave, Frontone, where CAI path VP starts": "Cimate di Rave, Frontone, dove parte il sentiero CAI VP",
+    "About 8.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 8,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

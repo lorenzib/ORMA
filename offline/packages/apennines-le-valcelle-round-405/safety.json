@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-le-valcelle-round-405",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 558,
+    "highestPointM": 767,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 43.587729,
+    "lng": 12.530738,
+    "label": "Le Valcelle, Piobbico, where CAI path 405 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "The path crosses or follows a road for about 75 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-16"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Valcelle round": "Anello di Le Valcelle",
+    "Le Valcelle, Piobbico, where CAI path 405 starts": "Le Valcelle, Piobbico, dove parte il sentiero CAI 405",
+    "About 4.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "The path crosses or follows a road for about 75 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 75 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}
