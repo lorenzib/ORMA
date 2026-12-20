@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-prati-del-cabello-alpe-entova",
+  "distanceKm": 7.5,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1442
+    },
+    {
+      "km": 0.6,
+      "elev": 1494
+    },
+    {
+      "km": 1.1,
+      "elev": 1534
+    },
+    {
+      "km": 1.7,
+      "elev": 1585
+    },
+    {
+      "km": 2.3,
+      "elev": 1746
+    },
+    {
+      "km": 2.9,
+      "elev": 1821
+    },
+    {
+      "km": 3.4,
+      "elev": 1880
+    },
+    {
+      "km": 3.8,
+      "elev": 1923
+    },
+    {
+      "km": 3.9,
+      "elev": 1903
+    },
+    {
+      "km": 4.5,
+      "elev": 1831
+    },
+    {
+      "km": 5,
+      "elev": 1764
+    },
+    {
+      "km": 5.6,
+      "elev": 1635
+    },
+    {
+      "km": 6.2,
+      "elev": 1551
+    },
+    {
+      "km": 6.8,
+      "elev": 1499
+    },
+    {
+      "km": 7.3,
+      "elev": 1454
+    },
+    {
+      "km": 7.5,
+      "elev": 1442
+    }
+  ]
+}

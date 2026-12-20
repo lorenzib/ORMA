@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-le-prese-alpe-cup",
+  "distanceKm": 5.7,
+  "ascentM": 757,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1163
+    },
+    {
+      "km": 0.4,
+      "elev": 1212
+    },
+    {
+      "km": 0.9,
+      "elev": 1364
+    },
+    {
+      "km": 1.3,
+      "elev": 1472
+    },
+    {
+      "km": 1.7,
+      "elev": 1538
+    },
+    {
+      "km": 2.2,
+      "elev": 1728
+    },
+    {
+      "km": 2.6,
+      "elev": 1824
+    },
+    {
+      "km": 2.8,
+      "elev": 1912
+    },
+    {
+      "km": 3.1,
+      "elev": 1847
+    },
+    {
+      "km": 3.5,
+      "elev": 1734
+    },
+    {
+      "km": 3.9,
+      "elev": 1548
+    },
+    {
+      "km": 4.4,
+      "elev": 1483
+    },
+    {
+      "km": 4.8,
+      "elev": 1373
+    },
+    {
+      "km": 5.2,
+      "elev": 1227
+    },
+    {
+      "km": 5.6,
+      "elev": 1160
+    },
+    {
+      "km": 5.7,
+      "elev": 1163
+    }
+  ]
+}

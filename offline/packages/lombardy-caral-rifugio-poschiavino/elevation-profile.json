@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-caral-rifugio-poschiavino",
+  "distanceKm": 7.4,
+  "ascentM": 540,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1512
+    },
+    {
+      "km": 0.6,
+      "elev": 1650
+    },
+    {
+      "km": 1.1,
+      "elev": 1790
+    },
+    {
+      "km": 1.7,
+      "elev": 1878
+    },
+    {
+      "km": 2.2,
+      "elev": 1917
+    },
+    {
+      "km": 2.8,
+      "elev": 1911
+    },
+    {
+      "km": 3.4,
+      "elev": 1941
+    },
+    {
+      "km": 3.7,
+      "elev": 1967
+    },
+    {
+      "km": 3.8,
+      "elev": 1947
+    },
+    {
+      "km": 4.4,
+      "elev": 1929
+    },
+    {
+      "km": 5,
+      "elev": 1923
+    },
+    {
+      "km": 5.5,
+      "elev": 1930
+    },
+    {
+      "km": 6.1,
+      "elev": 1838
+    },
+    {
+      "km": 6.6,
+      "elev": 1679
+    },
+    {
+      "km": 7.3,
+      "elev": 1534
+    },
+    {
+      "km": 7.4,
+      "elev": 1512
+    }
+  ]
+}

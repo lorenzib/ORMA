@@ -1,0 +1,16 @@
+// piedmont-balme-alpe-giasset in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 217 from Balme up through woods and clearings past La Gorgia, Alpe Arbosetta, Alpe Pian Gioè and Pian Gioè to Alpe Giasset, and back the same way": "il sentiero CAI 217 da Balme tra boschi e radure passando per La Gorgia, Alpe Arbosetta, Alpe Pian Gioè e Pian Gioè fino all’Alpe Giasset, e ritorno per la stessa via",
+  "CAI path 217 from Balme up through woods and clearings past La Gorgia, Alpe Arbosetta, Alpe Pian Gioè and Pian Gioè to Alpe Giasset, and back the same way: 6.5 km there and back with 747 m of climb, about 4 h 45.": "Il sentiero CAI 217 da Balme tra boschi e radure passando per La Gorgia, Alpe Arbosetta, Alpe Pian Gioè e Pian Gioè fino all’Alpe Giasset, e ritorno per la stessa via: 6,5 km andata e ritorno con 747 m di dislivello, circa 4 h 45.",
+  "Start at Balme: 3.2 km and about 747 m up to Alpe Giasset, then the same way back, about 4 h 45 in all, measured by ORMA. The top is at about 2,235 m, where snow lies late: a walk for summer and early autumn.": "Parti da Balme: 3,2 km e circa 747 m di salita fino all’Alpe Giasset, poi ritorno per la stessa via, circa 4 h 45 in tutto, misurati da ORMA. Il punto più alto è a circa 2.235 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Balme, where CAI path 217 starts": "Balme, dove parte il sentiero CAI 217",
+  "Route map of Alpe Giasset from Balme: its line and its climb, drawn by ORMA": "Mappa del percorso Da Balme all’Alpe Giasset: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Balme, at about 1,480 m. The red and white signs for CAI path 217 start here.": "Parti da Balme, a circa 1.480 m. Qui partono i segnavia bianco-rossi del sentiero CAI 217.",
+  "Follow the signs for CAI path 217 past La Gorgia, Alpe Arbosetta, Alpe Pian Gioè and Pian Gioè to Alpe Giasset. Come back the same way.": "Segui i segnavia del sentiero CAI 217 passando per La Gorgia, Alpe Arbosetta, Alpe Pian Gioè e Pian Gioè fino all’Alpe Giasset. Torna per la stessa via.",
+  "CAI path 217 signs at Balme; La Gorgia; Alpe Arbosetta; Alpe Pian Gioè; Pian Gioè; Alpe Giasset; back the same way.": "Segnavia del sentiero CAI 217 a Balme; La Gorgia; Alpe Arbosetta; Alpe Pian Gioè; Pian Gioè; Alpe Giasset; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
