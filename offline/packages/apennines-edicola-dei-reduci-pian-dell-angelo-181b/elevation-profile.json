@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-edicola-dei-reduci-pian-dell-angelo-181b",
+  "distanceKm": 4.6,
+  "ascentM": 176,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 462
+    },
+    {
+      "km": 0.1,
+      "elev": 459
+    },
+    {
+      "km": 0.4,
+      "elev": 491
+    },
+    {
+      "km": 0.7,
+      "elev": 478
+    },
+    {
+      "km": 1,
+      "elev": 500
+    },
+    {
+      "km": 1.4,
+      "elev": 506
+    },
+    {
+      "km": 1.7,
+      "elev": 515
+    },
+    {
+      "km": 2.1,
+      "elev": 589
+    },
+    {
+      "km": 2.3,
+      "elev": 610
+    },
+    {
+      "km": 2.4,
+      "elev": 602
+    },
+    {
+      "km": 2.7,
+      "elev": 528
+    },
+    {
+      "km": 3.1,
+      "elev": 511
+    },
+    {
+      "km": 3.4,
+      "elev": 501
+    },
+    {
+      "km": 3.8,
+      "elev": 481
+    },
+    {
+      "km": 4.1,
+      "elev": 484
+    },
+    {
+      "km": 4.5,
+      "elev": 460
+    },
+    {
+      "km": 4.6,
+      "elev": 462
+    }
+  ]
+}

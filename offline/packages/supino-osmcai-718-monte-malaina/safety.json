@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "supino-osmcai-718-monte-malaina",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5,
+    "ascentM": 364,
+    "highestPointM": 1469,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 45
+  },
+  "trailhead": {
+    "lat": 41.602006,
+    "lng": 13.166044,
+    "label": "The car park at Pian della Croce"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Supino asks for dogs on a lead everywhere in the commune.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Malaina from Pian della Croce": "Monte Malaina da Pian della Croce",
+    "The car park at Pian della Croce": "Il parcheggio del Pian della Croce",
+    "Supino asks for dogs on a lead everywhere in the commune.": "Supino chiede i cani al guinzaglio in tutto il comune.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

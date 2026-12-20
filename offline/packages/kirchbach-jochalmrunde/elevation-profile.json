@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kirchbach-jochalmrunde",
+  "distanceKm": 2.7,
+  "ascentM": 50,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1558
+    },
+    {
+      "km": 0.2,
+      "elev": 1551
+    },
+    {
+      "km": 0.4,
+      "elev": 1518
+    },
+    {
+      "km": 0.7,
+      "elev": 1526
+    },
+    {
+      "km": 0.8,
+      "elev": 1510
+    },
+    {
+      "km": 1.1,
+      "elev": 1526
+    },
+    {
+      "km": 1.2,
+      "elev": 1535
+    },
+    {
+      "km": 1.5,
+      "elev": 1503
+    },
+    {
+      "km": 1.6,
+      "elev": 1509
+    },
+    {
+      "km": 1.7,
+      "elev": 1489
+    },
+    {
+      "km": 1.9,
+      "elev": 1533
+    },
+    {
+      "km": 2,
+      "elev": 1541
+    },
+    {
+      "km": 2.2,
+      "elev": 1551
+    },
+    {
+      "km": 2.5,
+      "elev": 1555
+    },
+    {
+      "km": 2.7,
+      "elev": 1558
+    }
+  ]
+}

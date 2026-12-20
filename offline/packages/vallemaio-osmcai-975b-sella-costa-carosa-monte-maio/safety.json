@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vallemaio-osmcai-975b-sella-costa-carosa-monte-maio",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 389,
+    "highestPointM": 690,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 78
+  },
+  "trailhead": {
+    "lat": 41.365674,
+    "lng": 13.811553,
+    "label": "The car park at Vallemaio"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 894 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella Costa Carosa from Vallemaio": "Sella Costa Carosa da Vallemaio",
+    "The car park at Vallemaio": "Il parcheggio di Vallemaio",
+    "About 894 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 894 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

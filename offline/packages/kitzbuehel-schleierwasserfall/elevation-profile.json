@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "kitzbuehel-schleierwasserfall",
+  "distanceKm": 6.4,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 757
+    },
+    {
+      "km": 0.5,
+      "elev": 768
+    },
+    {
+      "km": 1,
+      "elev": 795
+    },
+    {
+      "km": 1.5,
+      "elev": 835
+    },
+    {
+      "km": 1.9,
+      "elev": 902
+    },
+    {
+      "km": 2.4,
+      "elev": 933
+    },
+    {
+      "km": 2.9,
+      "elev": 975
+    },
+    {
+      "km": 3.1,
+      "elev": 995
+    },
+    {
+      "km": 3.4,
+      "elev": 986
+    },
+    {
+      "km": 3.8,
+      "elev": 941
+    },
+    {
+      "km": 4.3,
+      "elev": 928
+    },
+    {
+      "km": 4.8,
+      "elev": 836
+    },
+    {
+      "km": 5.2,
+      "elev": 818
+    },
+    {
+      "km": 5.7,
+      "elev": 774
+    },
+    {
+      "km": 6.2,
+      "elev": 757
+    },
+    {
+      "km": 6.4,
+      "elev": 757
+    }
+  ]
+}

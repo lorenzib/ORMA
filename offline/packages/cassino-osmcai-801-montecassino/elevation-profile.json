@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cassino-osmcai-801-montecassino",
+  "distanceKm": 9.3,
+  "ascentM": 463,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 203
+    },
+    {
+      "km": 0.7,
+      "elev": 310
+    },
+    {
+      "km": 1.4,
+      "elev": 398
+    },
+    {
+      "km": 2.1,
+      "elev": 489
+    },
+    {
+      "km": 2.8,
+      "elev": 490
+    },
+    {
+      "km": 3.1,
+      "elev": 502
+    },
+    {
+      "km": 3.6,
+      "elev": 462
+    },
+    {
+      "km": 4.4,
+      "elev": 455
+    },
+    {
+      "km": 4.8,
+      "elev": 451
+    },
+    {
+      "km": 5.5,
+      "elev": 460
+    },
+    {
+      "km": 6.4,
+      "elev": 494
+    },
+    {
+      "km": 6.9,
+      "elev": 480
+    },
+    {
+      "km": 7.6,
+      "elev": 455
+    },
+    {
+      "km": 8.3,
+      "elev": 343
+    },
+    {
+      "km": 9.1,
+      "elev": 233
+    },
+    {
+      "km": 9.3,
+      "elev": 203
+    }
+  ]
+}
