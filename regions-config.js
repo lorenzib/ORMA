@@ -543,6 +543,11 @@
     ['Settefrati', 41.6696, 13.8500, 'Val di Comino', 'apennines', 'frosinone'],
     ['San Donato Val di Comino', 41.7089, 13.8126, 'Val di Comino', 'apennines', 'frosinone'],
     ['Campoli Appennino', 41.7379, 13.6785, 'Val di Comino', 'apennines', 'frosinone'],
+    // Molise Fortore hills and the Sangro valley (OSM south lane batch 3, 20 Dec 2026)
+    ['Macchia Valfortore', 41.5950, 14.9117, 'Valle del Fortore', 'apennines', 'campobasso'],
+    ['Pietracatella', 41.5812, 14.8737, 'Valle del Fortore', 'apennines', 'campobasso'],
+    ['Riccia', 41.4840, 14.8351, 'Valle del Fortore', 'apennines', 'campobasso'],
+    ['Colledimezzo', 41.9857, 14.3811, 'Valle del Sangro', 'apennines', 'chieti'],
     // Southern Apennines (OSM south lane, 16 Dec 2026): Monti Lepini, Ausoni, Aurunci, Cassino – Valle del Liri,
     // Mainarde, Simbruini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche, Monti Reatini, Sabina.
     ['Norma', 41.5856, 12.9710, 'Monti Lepini', 'apennines', 'latina'],

@@ -28145,6 +28145,342 @@
       "quote": "Club Alpino Italiano · sentiero 474 · Cittareale – Monte Prato",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T12:50:00.000Z"
+    },
+    "carpineto-romano-osmcai-713-loc-ciroletto": {
+      "url": "https://www.openstreetmap.org/relation/11627729",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valle della Fota – Ciroletto",
+      "quote": "Sezione CAI di Colleferro · sentiero 713 · Fontana La Fata (Carpineto)-Sorgente Rapiglio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "monte-san-biagio-osmcai-531a-santo-stefano": {
+      "url": "https://www.openstreetmap.org/relation/11612763",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sella Monte Acquasanta – Santo Stefano",
+      "quote": "Sezione CAI Latina · sentiero 531A · Via dei Cippi Variante Santo Stefano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "sonnino-osmcai-502-fontana-la-savia": {
+      "url": "https://www.openstreetmap.org/relation/15810581",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cerreto – Fontana la Savia",
+      "quote": "Associazione Brigante Gasbarrone · sentiero 502 · Cerreto-Serra Palombi-Fontana La Savia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "alfedena-osmcai-l4-campitelli": {
+      "url": "https://www.openstreetmap.org/relation/9684232",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Le Forme – Campitelli",
+      "quote": "Club Alpino Italiano · sentiero L4 · Campitelli – Le Forme",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "cassino-osmcai-801a-valle-pozzo-alvito": {
+      "url": "https://www.openstreetmap.org/relation/12227290",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Silvestro – Valle Pozzo Alvito",
+      "quote": "Sezione CAI di Cassino · sentiero 801A · Roorkee Road",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "santopadre-osmcai-sb8-le-iannole": {
+      "url": "https://www.openstreetmap.org/relation/14372007",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponte della Valle – Le Iannole",
+      "quote": "Comune di Roccasecca · sentiero SB8 · Sentieri del Brigante - SB8",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "esperia-osmcai-966a-esperia": {
+      "url": "https://www.openstreetmap.org/relation/14414844",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monte d'Oro – Esperia",
+      "quote": "CAI Esperia · sentiero 966A · Esperia – Monte D'Oro (intersezione con CAI966)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "terelle-osmcai-823-pozzacone": {
+      "url": "https://www.openstreetmap.org/relation/21167134",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "La Sbarra – Pozzacone",
+      "quote": "Sezione CAI di Cassino · sentiero 823 · La Sbarra - Pozzacone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "macchia-valfortore-osmcai-505b-pietracatella": {
+      "url": "https://www.openstreetmap.org/relation/19282701",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Macchia Valfortore – Pietracatella",
+      "quote": "Club Alpino Italiano · sentiero 505B · Pietracatella – Macchia Valfortore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "tagliacozzo-osmcai-540h-sorbo": {
+      "url": "https://www.openstreetmap.org/relation/15039043",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cennole – Sorbo",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 540H · Cammino di San Tommaso",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "castellafiume-osmcai-576-petrella-liri": {
+      "url": "https://www.openstreetmap.org/relation/16068659",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sella Girifalco – Petrella Liri",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 576 · Petrella Liri - Parcheggio – Sella Girifalco (Corcumello)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "carsoli-osmcai-516a-marsia": {
+      "url": "https://www.openstreetmap.org/relation/16618632",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cippo Giovanni Nazzaro – Marsia",
+      "quote": "Gruppo CAI Tagliacozzo · sentiero 516A · Marsia – Cippo Giovanni Nazzaro",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "sante-marie-osmcai-518a-tremonti": {
+      "url": "https://www.openstreetmap.org/relation/19133262",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sante Marie – Tremonti",
+      "quote": "Gruppo C.A.I. Tagliacozzo · sentiero 518A · Tremonti – Sante Marie",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "morino-osmcai-b-morino-vecchio": {
+      "url": "https://www.openstreetmap.org/relation/21101846",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pian Sacramento – Morino Vecchio",
+      "quote": "Club Alpino Italiano · sentiero B · Sentiero di Morino Vecchio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "pescasseroli-osmcai-d4-valle-mancina": {
+      "url": "https://www.openstreetmap.org/relation/9678398",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pescasseroli – Valle Mancina",
+      "quote": "Club Alpino Italiano · sentiero D4 · Pescasseroli – Valle Mancina",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "pescasseroli-osmcai-f7-il-coppo": {
+      "url": "https://www.openstreetmap.org/relation/9678730",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valle Fredda – Il Coppo",
+      "quote": "Club Alpino Italiano · sentiero F7 · Valle Fredda – Il Coppo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "pescasseroli-osmcai-p2-forca-d-acero": {
+      "url": "https://www.openstreetmap.org/relation/9699761",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Macchiarvana – Forca d'Acero",
+      "quote": "Club Alpino Italiano · sentiero P2 · Forca D'Acero – Macchiarvana",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi": {
+      "url": "https://www.openstreetmap.org/relation/9786888",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casalotto – Ortona dei Marsi",
+      "quote": "Club Alpino Italiano · sentiero V6 · Ortona dei Marsi – Casalotto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "gioia-dei-marsi-osmcai-z1-terraegna-di-pescasseroli": {
+      "url": "https://www.openstreetmap.org/relation/9796444",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Terraegna di Bisegna – Terraegna di Pescasseroli",
+      "quote": "Club Alpino Italiano · sentiero Z1 · Terraegna di Bisegna – Terraegna di Pescasseroli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "villavallelonga-osmcai-r3-i-morroni": {
+      "url": "https://www.openstreetmap.org/relation/9797437",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cona Rovara – I Morroni",
+      "quote": "Club Alpino Italiano · sentiero R3 · Cona Rovara – I Morroni",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "sulmona-osmcai-353-fonte-sulmontina": {
+      "url": "https://www.openstreetmap.org/relation/11985057",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cimitero di Sulmona – Fonte Sulmontina",
+      "quote": "CAI Sez. di Sulmona · sentiero 353 · Cimitero di Sulmona – Fonte Sulmontina",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "scanno-osmcai-29-jovana": {
+      "url": "https://www.openstreetmap.org/relation/13372108",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Scanno – Jovana",
+      "quote": "Club Alpino Italiano · sentiero 29 · Scanno – Jovana",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
+      "url": "https://www.openstreetmap.org/relation/13627177",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Stazione di Pettorano sul Gizio – Fonte Pacile",
+      "quote": "Club Alpino Italiano · sentiero T5 · Stazione di Pettorano sul Gizio – Fonte Pacile",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
+      "url": "https://www.openstreetmap.org/relation/14189390",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Casali d'Aschi – Fonte di Vico",
+      "quote": "CAI · sentiero 481 · Casali d'Aschi – Fonte di Vico",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "bisegna-osmcai-w5-vicenna": {
+      "url": "https://www.openstreetmap.org/relation/14533881",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "San Sebastiano – Vicenna",
+      "quote": "Club Alpino Italiano · sentiero W5 · San Sebastiano – Vicenna",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "san-donato-val-di-comino-osmcai-123-forca-d-acero": {
+      "url": "https://www.openstreetmap.org/relation/16170574",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valico Inguagnera – Forca d'Acero",
+      "quote": "Parco Nazionale d'Abruzzo Lazio e Molise · sentiero 123 · Forca d'Acero - Valico Inguagnera",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "colledimezzo-osmcai-505-casanatura-fontecampana": {
+      "url": "https://www.openstreetmap.org/relation/11734554",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Chiesa di Sant'Antonio – Casanatura Fontecampana",
+      "quote": "Comune di Colledimezzo · sentiero 505 · Chiesa di Sant'Antonio – Casanatura Fontecampana",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "montenero-sabino-osmcai-351d-forca-troila": {
+      "url": "https://www.openstreetmap.org/relation/12344134",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cima San Paolo – Forca Troila",
+      "quote": "Club Alpino Italiano · sentiero 351D · Forca Troila-Cima San Paolo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "monte-san-giovanni-in-sabina-osmcai-353-osteria-di-tancia": {
+      "url": "https://www.openstreetmap.org/relation/12470628",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vignorio – Osteria di Tancia",
+      "quote": "C.A.I. SEZ. RIETI · sentiero 353 · Osteria di Tancia-Salisano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna": {
+      "url": "https://www.openstreetmap.org/relation/12540948",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponticello Fosso di Rasciano – Fonte Cisterna",
+      "quote": "C.A.I. SEZ. RIETI · sentiero 352C · Castelnuovo di Farfa-Ponticello Fosso di Rasciano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "borbona-osmcai-467-sigillo": {
+      "url": "https://www.openstreetmap.org/relation/14326383",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vallemare – Sigillo",
+      "quote": "Club Alpino Italiano · sentiero 467 · Sigillo-Vallemare",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "roccantica-osmcai-360b-roccantica": {
+      "url": "https://www.openstreetmap.org/relation/20245288",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Colle Orselli – Roccantica",
+      "quote": "C.A.I. SEZ. RIETI · sentiero 360B · Colle Orselli - Roccantica",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "fagnano-alto-osmcai-20c-pagliare-di-fagnano": {
+      "url": "https://www.openstreetmap.org/relation/9864591",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campana – Pagliare di Fagnano",
+      "quote": "Club Alpino Italiano · sentiero 20C · Campana – Pagliare di Fagnano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "rocca-di-mezzo-osmcai-17a-valle-cordora": {
+      "url": "https://www.openstreetmap.org/relation/14965129",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rocca di Mezzo – Valle Cordora",
+      "quote": "Club Alpino Italiano · sentiero 17A · Valle Cucchiarella e Valle Cordora",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "ovindoli-osmcai-10f-vado-di-pezza": {
+      "url": "https://www.openstreetmap.org/relation/16848002",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monte Canelle – Vado di Pezza",
+      "quote": "Parco Regionale Sirente Velino · sentiero 10F · Vado di Pezza – Monte Canelle",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "rocca-di-mezzo-osmcai-16-valle-anatella": {
+      "url": "https://www.openstreetmap.org/relation/21391439",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vado della Forcella – Valle Anatella",
+      "quote": "Club Alpino Italiano · sentiero 16 · Vado della Forcella – Valle Anatella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "secinaro-osmcai-19-chiusa-della-mdonna": {
+      "url": "https://www.openstreetmap.org/relation/9856875",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Secinaro – Chiusa della Madonna",
+      "quote": "Club Alpino Italiano · sentiero 19 · Secinaro – Chiusa della Madonna",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "gagliano-aterno-osmcai-18c-madonna-del-carmine": {
+      "url": "https://www.openstreetmap.org/relation/9864459",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Capo la Piaia – Madonna del Carmine",
+      "quote": "Club Alpino Italiano · sentiero 18C · Madonna del Carmine – Capo La Piaia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "acciano-osmcai-577-san-benedetto-in-perillis": {
+      "url": "https://www.openstreetmap.org/relation/18230494",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Forcella di Acciano – San Benedetto in Perillis",
+      "quote": "Club Alpino Italiano · sentiero 577 · San Benedetto in Perillis – Forcella di Acciano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "posta-osmcai-469-borbona": {
+      "url": "https://www.openstreetmap.org/relation/14180203",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Posta – Borbona",
+      "quote": "Sezione CAI Leonessa · sentiero 469 · Posta-Borbona",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "amatrice-osmcai-381e-santa-giusta": {
+      "url": "https://www.openstreetmap.org/relation/12658847",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Conche – Santa Giusta",
+      "quote": "CAI Amatrice · sentiero 381E · Chiesa di Santa Giusta - Località Conche (381C)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
+    },
+    "accumoli-osmcai-390-rfugio-tosti": {
+      "url": "https://www.openstreetmap.org/relation/12703902",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Terracino – Rifugio Tosti",
+      "quote": "CAI Amatrice · sentiero 390 · Terracino - Rifugio Tosti",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T11:12:00.000Z"
     }
   }
 }

@@ -1010,8 +1010,10 @@ describe('the existing-site verification boundary',()=>{
     // Abruzzo and Molise, measured by ORMA on the OpenStreetMap line
     // Then 3542 and 3540 with 59 walks on CAI waymarked paths in Lazio,
     // Abruzzo and Molise, measured by ORMA on the OpenStreetMap line
-    expect(catalogue).toHaveLength(3542);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3540);
+    // Then 3584 and 3582 with 42 walks on CAI waymarked paths in Abruzzo,
+    // Lazio and Molise, measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(3584);
+    expect(currentSiteTrails(catalogue)).toHaveLength(3582);
   });
 
   test('requires the artwork the public trail page needs',()=>{

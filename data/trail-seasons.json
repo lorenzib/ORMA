@@ -46,6 +46,18 @@
         "highPoint": 1099
       }
     },
+    "acciano-osmcai-577-san-benedetto-in-perillis": {
+      "highPoint": 1138,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1138
+      }
+    },
     "acciano-osmcai-la2-rovine-del-castello-di-beffi": {
       "highPoint": 616,
       "snow": {
@@ -56,6 +68,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 616
+      }
+    },
+    "accumoli-osmcai-390-rfugio-tosti": {
+      "highPoint": 1525,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1525
       }
     },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
@@ -195,6 +219,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 948
+      }
+    },
+    "alfedena-osmcai-l4-campitelli": {
+      "highPoint": 1484,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1484
       }
     },
     "algone-forte-credata": {
@@ -735,6 +771,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1055
+      }
+    },
+    "amatrice-osmcai-381e-santa-giusta": {
+      "highPoint": 978,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 978
       }
     },
     "amatrice-osmcai-381f-eremo-della-croce": {
@@ -5107,6 +5155,18 @@
         "highPoint": 1066
       }
     },
+    "bisegna-osmcai-w5-vicenna": {
+      "highPoint": 1389,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1389
+      }
+    },
     "bocenago-cascata-masanel": {
       "highPoint": 831,
       "snow": {
@@ -5143,6 +5203,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1453
+      }
+    },
+    "borbona-osmcai-467-sigillo": {
+      "highPoint": 1030,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1030
       }
     },
     "borbona-osmcai-468-monte-gabbia": {
@@ -6286,6 +6358,30 @@
         "highPoint": 1266
       }
     },
+    "carpineto-romano-osmcai-713-loc-ciroletto": {
+      "highPoint": 994,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 994
+      }
+    },
+    "carsoli-osmcai-516a-marsia": {
+      "highPoint": 1514,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1514
+      }
+    },
     "casentino-177-gualchiere-passo-di-serra": {
       "highPoint": 1154,
       "snow": {
@@ -6466,6 +6562,18 @@
         "highPoint": 502
       }
     },
+    "cassino-osmcai-801a-valle-pozzo-alvito": {
+      "highPoint": 481,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 481
+      }
+    },
     "castel-condino-boniprati": {
       "highPoint": 1191,
       "snow": {
@@ -6519,6 +6627,18 @@
         }
       }
     },
+    "castellafiume-osmcai-576-petrella-liri": {
+      "highPoint": 1433,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1433
+      }
+    },
     "castellano-sentiero-dei-serbi": {
       "highPoint": 1684,
       "recommended": {
@@ -6566,6 +6686,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1379
+      }
+    },
+    "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna": {
+      "highPoint": 319,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 319
       }
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
@@ -7381,6 +7513,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1281
+      }
+    },
+    "colledimezzo-osmcai-505-casanatura-fontecampana": {
+      "highPoint": 723,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 723
       }
     },
     "comano-terme-sat-o410-ex-malga-lomasone": {
@@ -8971,6 +9115,18 @@
         "highPoint": 690
       }
     },
+    "esperia-osmcai-966a-esperia": {
+      "highPoint": 613,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 613
+      }
+    },
     "faak-burgarena-finkenstein": {
       "highPoint": 776,
       "recommended": {
@@ -8993,6 +9149,18 @@
           "url": "https://www.outdooractive.com/de/r/2883210",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "fagnano-alto-osmcai-20c-pagliare-di-fagnano": {
+      "highPoint": 1127,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1127
       }
     },
     "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte": {
@@ -10735,6 +10903,18 @@
         "highPoint": 316
       }
     },
+    "gagliano-aterno-osmcai-18c-madonna-del-carmine": {
+      "highPoint": 1360,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1360
+      }
+    },
     "gailtal-almkaese-sonnenalpe": {
       "highPoint": 1713,
       "snow": {
@@ -11311,6 +11491,32 @@
         ],
         "likelihood": "likely",
         "highPoint": 1929
+      }
+    },
+    "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
+      "highPoint": 1102,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1102
+      }
+    },
+    "gioia-dei-marsi-osmcai-z1-terraegna-di-pescasseroli": {
+      "highPoint": 1747,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1747
       }
     },
     "gionghi-baita-belem-belvedere": {
@@ -24242,6 +24448,18 @@
         "highPoint": 1080
       }
     },
+    "macchia-valfortore-osmcai-505b-pietracatella": {
+      "highPoint": 684,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 684
+      }
+    },
     "madruzzo-roggia-di-calavino": {
       "highPoint": 397,
       "snow": {
@@ -25055,6 +25273,42 @@
         "highPoint": 300
       }
     },
+    "monte-san-biagio-osmcai-531a-santo-stefano": {
+      "highPoint": 609,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 609
+      }
+    },
+    "monte-san-giovanni-in-sabina-osmcai-353-osteria-di-tancia": {
+      "highPoint": 878,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 878
+      }
+    },
+    "montenero-sabino-osmcai-351d-forca-troila": {
+      "highPoint": 573,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 573
+      }
+    },
     "monterovere-rio-torto": {
       "highPoint": 1255,
       "snow": {
@@ -25077,6 +25331,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 776
+      }
+    },
+    "morino-osmcai-b-morino-vecchio": {
+      "highPoint": 659,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 659
       }
     },
     "nago-monte-corno": {
@@ -25530,6 +25796,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1363
+      }
+    },
+    "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi": {
+      "highPoint": 989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 989
       }
     },
     "osm-10116283": {
@@ -28319,6 +28597,20 @@
         }
       }
     },
+    "ovindoli-osmcai-10f-vado-di-pezza": {
+      "highPoint": 1696,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1696
+      }
+    },
     "ovindoli-osmcai-11-bivacco-naturale-la-serra": {
       "highPoint": 1878,
       "snow": {
@@ -28722,6 +29014,42 @@
         "highPoint": 1338
       }
     },
+    "pescasseroli-osmcai-d4-valle-mancina": {
+      "highPoint": 1358,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1358
+      }
+    },
+    "pescasseroli-osmcai-f7-il-coppo": {
+      "highPoint": 1513,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1513
+      }
+    },
+    "pescasseroli-osmcai-p2-forca-d-acero": {
+      "highPoint": 1538,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1538
+      }
+    },
     "pescorocchiano-osmcai-478e-colle-staglino": {
       "highPoint": 1111,
       "snow": {
@@ -28732,6 +29060,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1111
+      }
+    },
+    "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
       }
     },
     "pfyn-finges-huegelweg": {
@@ -36397,6 +36737,18 @@
         "highPoint": 1095
       }
     },
+    "posta-osmcai-469-borbona": {
+      "highPoint": 889,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 889
+      }
+    },
     "prata-d-ansidonia-osmcai-536-castel-camponeschi": {
       "highPoint": 903,
       "snow": {
@@ -39838,6 +40190,42 @@
         "highPoint": 2094
       }
     },
+    "rocca-di-mezzo-osmcai-16-valle-anatella": {
+      "highPoint": 1412,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1412
+      }
+    },
+    "rocca-di-mezzo-osmcai-17a-valle-cordora": {
+      "highPoint": 1405,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1405
+      }
+    },
+    "roccantica-osmcai-360b-roccantica": {
+      "highPoint": 568,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 568
+      }
+    },
     "roero-sentiero-del-gioco": {
       "highPoint": 387,
       "snow": {
@@ -40313,6 +40701,20 @@
         "highPoint": 1061
       }
     },
+    "san-donato-val-di-comino-osmcai-123-forca-d-acero": {
+      "highPoint": 1795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1795
+      }
+    },
     "san-dorligo-della-valle-dolina-cai-28-na-ozeji": {
       "highPoint": 671,
       "snow": {
@@ -40490,6 +40892,18 @@
         "highPoint": 1208
       }
     },
+    "sante-marie-osmcai-518a-tremonti": {
+      "highPoint": 1250,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1250
+      }
+    },
     "santi-cosma-e-damiano-osmcai-976-monte-maio": {
       "highPoint": 909,
       "snow": {
@@ -40515,6 +40929,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1959
+      }
+    },
+    "santopadre-osmcai-sb8-le-iannole": {
+      "highPoint": 645,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 645
       }
     },
     "santorso-osmcai-457a-pra-minore": {
@@ -41932,6 +42358,18 @@
         "highPoint": 1216
       }
     },
+    "scanno-osmcai-29-jovana": {
+      "highPoint": 1260,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1260
+      }
+    },
     "scanno-osmcai-y6-valico-del-campitello": {
       "highPoint": 1830,
       "snow": {
@@ -42033,6 +42471,18 @@
           ]
         }
       ]
+    },
+    "secinaro-osmcai-19-chiusa-della-mdonna": {
+      "highPoint": 1204,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1204
+      }
     },
     "seeboden-sueduferweg": {
       "highPoint": 635,
@@ -42727,6 +43177,18 @@
         }
       }
     },
+    "sonnino-osmcai-502-fontana-la-savia": {
+      "highPoint": 788,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 788
+      }
+    },
     "sonnino-osmcai-503-rifugio-gasperone": {
       "highPoint": 795,
       "snow": {
@@ -42877,6 +43339,18 @@
         "highPoint": 1298
       }
     },
+    "sulmona-osmcai-353-fonte-sulmontina": {
+      "highPoint": 885,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 885
+      }
+    },
     "supino-osmcai-718-monte-malaina": {
       "highPoint": 1469,
       "snow": {
@@ -43009,6 +43483,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1182
+      }
+    },
+    "tagliacozzo-osmcai-540h-sorbo": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
       }
     },
     "taleggio-avolasio-piani-artavaggio": {
@@ -43196,6 +43682,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1024
+      }
+    },
+    "terelle-osmcai-823-pozzacone": {
+      "highPoint": 1281,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1281
       }
     },
     "terelle-osmcai-825-monte-obachelle": {
@@ -48049,6 +48547,20 @@
           "url": "https://www.outdooractive.com/de/r/55245379",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "villavallelonga-osmcai-r3-i-morroni": {
+      "highPoint": 1667,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1667
       }
     },
     "ville-d-anaunia-sat-o311-malga-tassulla": {

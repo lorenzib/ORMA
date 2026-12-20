@@ -17187,6 +17187,216 @@
       "name": "Monte Prato from Cittareale",
       "slug": "monte-prato-cittareale",
       "gloss": "CAI path 474 from Cittareale in the Monti Reatini, up over open pastures and slopes to Monte Prato, and back the same way"
+    },
+    "carpineto-romano-osmcai-713-loc-ciroletto": {
+      "name": "Ciroletto from Valle della Fota",
+      "slug": "ciroletto-valle-della-fota",
+      "gloss": "CAI path 713 from Valle della Fota in the Monti Lepini, up through woods and clearings, past Il Pratozzo, to Ciroletto, and back the same way"
+    },
+    "monte-san-biagio-osmcai-531a-santo-stefano": {
+      "name": "Santo Stefano from Sella Monte Acquasanta",
+      "slug": "santo-stefano-sella-monte-acquasanta",
+      "gloss": "CAI path 531A from Sella Monte Acquasanta in the Monti Ausoni, along through woods and clearings to Santo Stefano, and back the same way"
+    },
+    "sonnino-osmcai-502-fontana-la-savia": {
+      "name": "Fontana la Savia from Cerreto",
+      "slug": "fontana-la-savia-cerreto",
+      "gloss": "CAI path 502 from Cerreto in the Monti Ausoni, up through woods and open meadows to Fontana la Savia, and back the same way"
+    },
+    "alfedena-osmcai-l4-campitelli": {
+      "name": "Campitelli from Le Forme",
+      "slug": "campitelli-le-forme",
+      "gloss": "CAI path L4 from Le Forme in the Mainarde, along over open ground to Campitelli, and back the same way"
+    },
+    "cassino-osmcai-801a-valle-pozzo-alvito": {
+      "name": "Valle Pozzo Alvito from San Silvestro",
+      "slug": "valle-pozzo-alvito-san-silvestro",
+      "gloss": "CAI path 801A from San Silvestro around Cassino, above the Liri valley, up through the woods to Valle Pozzo Alvito, and back the same way"
+    },
+    "santopadre-osmcai-sb8-le-iannole": {
+      "name": "Le Iannole from Ponte della Valle",
+      "slug": "le-iannole-ponte-della-valle",
+      "gloss": "CAI path SB8 from Ponte della Valle around Cassino, above the Liri valley, up through woods and clearings to Le Iannole, and back the same way"
+    },
+    "esperia-osmcai-966a-esperia": {
+      "name": "Esperia from Monte d'Oro",
+      "slug": "esperia-monte-d-oro",
+      "gloss": "CAI path 966A from Monte d'Oro in the Monti Aurunci, up over open ground to Esperia, and back the same way"
+    },
+    "terelle-osmcai-823-pozzacone": {
+      "name": "Pozzacone from La Sbarra",
+      "slug": "pozzacone-la-sbarra",
+      "gloss": "CAI path 823 from La Sbarra around Cassino, above the Liri valley, up through woods and clearings to Pozzacone, and back the same way"
+    },
+    "macchia-valfortore-osmcai-505b-pietracatella": {
+      "name": "Pietracatella from Macchia Valfortore",
+      "slug": "pietracatella-macchia-valfortore",
+      "gloss": "CAI path 505B from Macchia Valfortore in the Mainarde, down over open ground to Pietracatella, and back the same way"
+    },
+    "tagliacozzo-osmcai-540h-sorbo": {
+      "name": "Sorbo from Cennole",
+      "slug": "sorbo-cennole",
+      "gloss": "CAI path 540H from Cennole in the Marsica, down over open ground to Sorbo, and back the same way"
+    },
+    "castellafiume-osmcai-576-petrella-liri": {
+      "name": "Petrella Liri from Sella Girifalco",
+      "slug": "petrella-liri-sella-girifalco",
+      "gloss": "CAI path 576 from Sella Girifalco in the Marsica, along over open ground, past Chiesa di San Giovanni and Monte Arunzo, to Petrella Liri, and back the same way"
+    },
+    "carsoli-osmcai-516a-marsia": {
+      "name": "Marsia from Cippo Giovanni Nazzaro",
+      "slug": "marsia-cippo-giovanni-nazzaro",
+      "gloss": "CAI path 516A from Cippo Giovanni Nazzaro in the Marsica, up through woods and clearings to Marsia, and back the same way"
+    },
+    "sante-marie-osmcai-518a-tremonti": {
+      "name": "Tremonti from Sante Marie",
+      "slug": "tremonti-sante-marie",
+      "gloss": "CAI path 518A from Sante Marie in the Marsica, along through the woods, past Chiesetta degli Alpini and Area Picnic, to Tremonti, and back the same way"
+    },
+    "morino-osmcai-b-morino-vecchio": {
+      "name": "Morino Vecchio from Pian Sacramento",
+      "slug": "morino-vecchio-pian-sacramento",
+      "gloss": "CAI path B from Pian Sacramento in the Monti Simbruini, down through woods and open meadows to Morino Vecchio, and back the same way"
+    },
+    "pescasseroli-osmcai-d4-valle-mancina": {
+      "name": "Valle Mancina from Pescasseroli",
+      "slug": "valle-mancina-pescasseroli",
+      "gloss": "CAI path D4 from Pescasseroli in the Alto Sangro, up through woods and open meadows to Valle Mancina, and back the same way"
+    },
+    "pescasseroli-osmcai-f7-il-coppo": {
+      "name": "Il Coppo from Valle Fredda",
+      "slug": "il-coppo-valle-fredda",
+      "gloss": "CAI path F7 from Valle Fredda in the Alto Sangro, down through the woods to Il Coppo, and back the same way"
+    },
+    "pescasseroli-osmcai-p2-forca-d-acero": {
+      "name": "Forca d'Acero from Macchiarvana",
+      "slug": "forca-d-acero-macchiarvana",
+      "gloss": "CAI path P2 from Macchiarvana in the Alto Sangro, along through the woods to Forca d'Acero, and back the same way"
+    },
+    "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi": {
+      "name": "Ortona dei Marsi from Casalotto",
+      "slug": "ortona-dei-marsi-casalotto",
+      "gloss": "CAI path V6 from Casalotto in the Marsica, along over open ground to Ortona dei Marsi, and back the same way"
+    },
+    "gioia-dei-marsi-osmcai-z1-terraegna-di-pescasseroli": {
+      "name": "Terraegna di Pescasseroli from Terraegna di Bisegna",
+      "slug": "terraegna-di-pescasseroli-terraegna-di-bisegna",
+      "gloss": "CAI path Z1 from Terraegna di Bisegna in the Marsica, up through the woods to Terraegna di Pescasseroli, and back the same way"
+    },
+    "villavallelonga-osmcai-r3-i-morroni": {
+      "name": "I Morroni from Cona Rovara",
+      "slug": "i-morroni-cona-rovara",
+      "gloss": "CAI path R3 from Cona Rovara in the Marsica, up through the woods to I Morroni, and back the same way"
+    },
+    "sulmona-osmcai-353-fonte-sulmontina": {
+      "name": "Fonte Sulmontina from Cimitero di Sulmona",
+      "slug": "fonte-sulmontina-cimitero-di-sulmona",
+      "gloss": "CAI path 353 from Cimitero di Sulmona on the Morrone, in the Majella, up over open ground to Fonte Sulmontina, and back the same way"
+    },
+    "scanno-osmcai-29-jovana": {
+      "name": "Jovana from Scanno",
+      "slug": "jovana-scanno",
+      "gloss": "CAI path 29 from Scanno around Scanno, in the Sagittario valley, up over open ground to Jovana, and back the same way"
+    },
+    "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
+      "name": "Fonte Pacile from Stazione di Pettorano sul Gizio",
+      "slug": "fonte-pacile-stazione-di-pettorano-sul-gizio",
+      "gloss": "CAI path T5 from Stazione di Pettorano sul Gizio on the Morrone, in the Majella, up over open ground to Fonte Pacile, and back the same way"
+    },
+    "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
+      "name": "Fonte di Vico from Casali d'Aschi",
+      "slug": "fonte-di-vico-casali-d-aschi",
+      "gloss": "CAI path 481 from Casali d'Aschi in the Marsica, up over open ground, past Le Grippe and Rifugio Capo Croce, to Fonte di Vico, and back the same way"
+    },
+    "bisegna-osmcai-w5-vicenna": {
+      "name": "Vicenna from San Sebastiano",
+      "slug": "vicenna-san-sebastiano",
+      "gloss": "CAI path W5 from San Sebastiano in the Marsica, up over open ground to Vicenna, and back the same way"
+    },
+    "san-donato-val-di-comino-osmcai-123-forca-d-acero": {
+      "name": "Forca d'Acero from Valico Inguagnera",
+      "slug": "forca-d-acero-valico-inguagnera",
+      "gloss": "CAI path 123 from Valico Inguagnera in the Val di Comino, up over open pastures and slopes, past Valle Inguagnera, to Forca d'Acero, and back the same way"
+    },
+    "colledimezzo-osmcai-505-casanatura-fontecampana": {
+      "name": "Casanatura Fontecampana from Chiesa di Sant'Antonio",
+      "slug": "casanatura-fontecampana-chiesa-di-sant-antonio",
+      "gloss": "CAI path 505 from Chiesa di Sant'Antonio in the Majella – Fara San Martino, up over open ground to Casanatura Fontecampana, and back the same way"
+    },
+    "montenero-sabino-osmcai-351d-forca-troila": {
+      "name": "Forca Troila from Cima San Paolo",
+      "slug": "forca-troila-cima-san-paolo",
+      "gloss": "CAI path 351D from Cima San Paolo in the Sabina hills, along through woods and clearings to Forca Troila, and back the same way"
+    },
+    "monte-san-giovanni-in-sabina-osmcai-353-osteria-di-tancia": {
+      "name": "Osteria di Tancia from Vignorio",
+      "slug": "osteria-di-tancia-vignorio",
+      "gloss": "CAI path 353 from Vignorio in the Sabina hills, up through woods and open meadows, past Sella di Fonte Lama and Forchetta di Monticchio, to Osteria di Tancia, and back the same way"
+    },
+    "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna": {
+      "name": "Fonte Cisterna from Ponticello Fosso di Rasciano",
+      "slug": "fonte-cisterna-ponticello-fosso-di-rasciano",
+      "gloss": "CAI path 352C from Ponticello Fosso di Rasciano in the Sabina hills, up through woods and clearings, past San Donato, to Fonte Cisterna, and back the same way"
+    },
+    "borbona-osmcai-467-sigillo": {
+      "name": "Sigillo from Vallemare",
+      "slug": "sigillo-vallemare",
+      "gloss": "CAI path 467 from Vallemare in the Monti Reatini, up through woods and open meadows to Sigillo, and back the same way"
+    },
+    "roccantica-osmcai-360b-roccantica": {
+      "name": "Roccantica from Colle Orselli",
+      "slug": "roccantica-colle-orselli",
+      "gloss": "CAI path 360B from Colle Orselli in the Sabina hills, up through the woods to Roccantica, and back the same way"
+    },
+    "fagnano-alto-osmcai-20c-pagliare-di-fagnano": {
+      "name": "Pagliare di Fagnano from Campana",
+      "slug": "pagliare-di-fagnano-campana",
+      "gloss": "CAI path 20C from Campana in the Valle dell’Aterno, up through woods and clearings to Pagliare di Fagnano, and back the same way"
+    },
+    "rocca-di-mezzo-osmcai-17a-valle-cordora": {
+      "name": "Valle Cordora from Rocca di Mezzo",
+      "slug": "valle-cordora-rocca-di-mezzo",
+      "gloss": "CAI path 17A from Rocca di Mezzo in the Altopiano delle Rocche, along over open ground to Valle Cordora, and back the same way"
+    },
+    "ovindoli-osmcai-10f-vado-di-pezza": {
+      "name": "Vado di Pezza from Monte Canelle",
+      "slug": "vado-di-pezza-monte-canelle",
+      "gloss": "CAI path 10F from Monte Canelle in the Altopiano delle Rocche, up over open ground to Vado di Pezza, and back the same way"
+    },
+    "rocca-di-mezzo-osmcai-16-valle-anatella": {
+      "name": "Valle Anatella from Vado della Forcella",
+      "slug": "valle-anatella-vado-della-forcella",
+      "gloss": "CAI path 16 from Vado della Forcella in the Altopiano delle Rocche, along over open ground to Valle Anatella, and back the same way"
+    },
+    "secinaro-osmcai-19-chiusa-della-mdonna": {
+      "name": "Chiusa della Madonna from Secinaro",
+      "slug": "chiusa-della-madonna-secinaro",
+      "gloss": "CAI path 19 from Secinaro in the Valle dell’Aterno, up through the woods to Chiusa della Madonna, and back the same way"
+    },
+    "gagliano-aterno-osmcai-18c-madonna-del-carmine": {
+      "name": "Madonna del Carmine from Capo la Piaia",
+      "slug": "madonna-del-carmine-capo-la-piaia",
+      "gloss": "CAI path 18C from Capo la Piaia in the Valle dell’Aterno, up through woods and clearings to Madonna del Carmine, and back the same way"
+    },
+    "acciano-osmcai-577-san-benedetto-in-perillis": {
+      "name": "San Benedetto in Perillis from Forcella di Acciano",
+      "slug": "san-benedetto-in-perillis-forcella-di-acciano",
+      "gloss": "CAI path 577 from Forcella di Acciano in the Valle dell’Aterno, up over open ground, past Colle Acquare, to San Benedetto in Perillis, and back the same way"
+    },
+    "posta-osmcai-469-borbona": {
+      "name": "Borbona from Posta",
+      "slug": "borbona-posta",
+      "gloss": "CAI path 469 from Posta in the Monti Reatini, along over open ground, past la Croce, to Borbona, and back the same way"
+    },
+    "amatrice-osmcai-381e-santa-giusta": {
+      "name": "Santa Giusta from Conche",
+      "slug": "santa-giusta-conche",
+      "gloss": "CAI path 381E from Conche in the Monti della Laga, up over open ground to Santa Giusta, and back the same way"
+    },
+    "accumoli-osmcai-390-rfugio-tosti": {
+      "name": "Rifugio Tosti from Terracino",
+      "slug": "rifugio-tosti-terracino",
+      "gloss": "CAI path 390 from Terracino in the Monti Reatini, up over open ground to Rifugio Tosti, and back the same way"
     }
   }
 }
