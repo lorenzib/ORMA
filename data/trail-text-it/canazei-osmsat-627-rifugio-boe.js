@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "The car park at Passo Pordoi": "Il parcheggio del Passo Pordoi",
-  "Route map of Rifugio Boè from Passo Pordoi: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Boè da Passo Pordoi: il tracciato e la salita, disegnati da ORMA",
+  "Pale layered rock walls and towers above a scree valley, under a summer sky": "Pareti rocciose chiare e stratificate e torri sopra una valle di ghiaioni, sotto un cielo estivo",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Passo Pordoi (about 2,237 m), where SAT path 627 begins.": "Parti dal parcheggio del Passo Pordoi (circa 2.237 m), dove inizia il sentiero SAT 627.",
   "Follow the red and white signs for SAT path 627 towards Rifugio Boè. On the way the path passes Rifugio Forcella Pordoi after about 2.3 km. It reaches Rifugio Boè (about 2,872 m) after 4.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 627 in direzione del Rifugio Boè. Lungo il percorso il sentiero passa per il Rifugio Forcella Pordoi dopo circa 2,3 km. Arriva al Rifugio Boè (circa 2.872 m) dopo 4,6 km. Torna per la stessa via.",
   "SAT 627 signs from Passo Pordoi; past Rifugio Forcella Pordoi; on to Rifugio Boè; back the same way.": "Segnavia SAT 627 dal Passo Pordoi; oltre il Rifugio Forcella Pordoi; fino al Rifugio Boè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The rock walls of the Sella group near Rifugio Boè": "Le pareti del Gruppo Sella vicino al Rifugio Boè"
 });

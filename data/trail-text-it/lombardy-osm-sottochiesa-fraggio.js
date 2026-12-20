@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 210 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 210 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Sottochiesa, where path 155 starts": "Sottochiesa, dove parte il sentiero 155",
-  "Route map of Sottochiesa to Fraggio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sottochiesa a Fraggio: il tracciato e la salita, disegnati da ORMA",
+  "An old church with a bell tower and long farm buildings on a hillside, seen from above in autumn": "Un'antica chiesa con il campanile e lunghi edifici rurali su un pendio, vista dall'alto in autunno",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Sottochiesa. Path 155 starts here: follow its red and white waymarks.": "Parti da Sottochiesa. Il sentiero 155 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 155 to Fraggio. Come back the same way.": "Segui i segnavia del sentiero 155 fino a Fraggio. Torna per la stessa via.",
   "Path 155 waymarks from Sottochiesa; Fraggio; back the same way.": "Segnavia del sentiero 155 da Sottochiesa; Fraggio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Madonna di Salzana": "Il santuario della Madonna di Salzana"
 });

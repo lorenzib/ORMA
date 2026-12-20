@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 220 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 220 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Valsecca, where path 574 starts": "Valsecca, dove parte il sentiero 574",
-  "Route map of Valsecca to Pertüs: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valsecca a Pertüs: il tracciato e la salita, disegnati da ORMA",
+  "A stone wayside shrine with a small niche, among green trees and grass": "Un'edicola votiva in pietra con una piccola nicchia, tra alberi verdi ed erba",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Valsecca. Path 574 starts here: follow its red and white waymarks.": "Parti da Valsecca. Il sentiero 574 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 574 to Pertüs. Come back the same way.": "Segui i segnavia del sentiero 574 fino a Pertüs. Torna per la stessa via.",
   "Path 574 waymarks from Valsecca; Pertüs; back the same way.": "Segnavia del sentiero 574 da Valsecca; Pertüs; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A shrine on the way from Valsecca": "Un'edicola sulla via da Valsecca"
 });
