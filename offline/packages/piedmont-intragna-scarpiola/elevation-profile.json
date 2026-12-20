@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-intragna-scarpiola",
+  "distanceKm": 6.6,
+  "ascentM": 615,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 712
+    },
+    {
+      "km": 0.5,
+      "elev": 829
+    },
+    {
+      "km": 1,
+      "elev": 947
+    },
+    {
+      "km": 1.5,
+      "elev": 1054
+    },
+    {
+      "km": 2,
+      "elev": 1150
+    },
+    {
+      "km": 2.5,
+      "elev": 1224
+    },
+    {
+      "km": 3,
+      "elev": 1283
+    },
+    {
+      "km": 3.3,
+      "elev": 1328
+    },
+    {
+      "km": 3.4,
+      "elev": 1304
+    },
+    {
+      "km": 3.9,
+      "elev": 1245
+    },
+    {
+      "km": 4.4,
+      "elev": 1158
+    },
+    {
+      "km": 4.9,
+      "elev": 1085
+    },
+    {
+      "km": 5.4,
+      "elev": 983
+    },
+    {
+      "km": 5.9,
+      "elev": 878
+    },
+    {
+      "km": 6.4,
+      "elev": 742
+    },
+    {
+      "km": 6.6,
+      "elev": 712
+    }
+  ]
+}

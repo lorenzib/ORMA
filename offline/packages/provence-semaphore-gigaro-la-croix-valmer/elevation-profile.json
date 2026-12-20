@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-semaphore-gigaro-la-croix-valmer",
+  "distanceKm": 6.2,
+  "ascentM": 341,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 7
+    },
+    {
+      "km": 0.5,
+      "elev": 9
+    },
+    {
+      "km": 1,
+      "elev": 10
+    },
+    {
+      "km": 1.3,
+      "elev": 0
+    },
+    {
+      "km": 1.4,
+      "elev": 6
+    },
+    {
+      "km": 1.9,
+      "elev": 8
+    },
+    {
+      "km": 2.4,
+      "elev": 57
+    },
+    {
+      "km": 2.9,
+      "elev": 132
+    },
+    {
+      "km": 3,
+      "elev": 135
+    },
+    {
+      "km": 3.3,
+      "elev": 111
+    },
+    {
+      "km": 3.8,
+      "elev": 62
+    },
+    {
+      "km": 4.3,
+      "elev": 21
+    },
+    {
+      "km": 4.7,
+      "elev": 38
+    },
+    {
+      "km": 5.2,
+      "elev": 44
+    },
+    {
+      "km": 5.7,
+      "elev": 36
+    },
+    {
+      "km": 6.1,
+      "elev": 8
+    },
+    {
+      "km": 6.2,
+      "elev": 7
+    }
+  ]
+}

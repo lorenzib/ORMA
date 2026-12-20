@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-monti-pratini-rifugio-monte-vecchio",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 186,
+    "highestPointM": 1108,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 46.09864,
+    "lng": 8.568286,
+    "label": "Monti Pratini, Valle Cannobina, where waymarked path S16A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Monte Vecchio from Monti Pratini": "Dai Monti Pratini al Rifugio Monte Vecchio",
+    "Monti Pratini, Valle Cannobina, where waymarked path S16A starts": "Monti Pratini, Valle Cannobina, dove parte il sentiero S16A",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-scolaro-cima-camossaro",
+  "distanceKm": 5.8,
+  "ascentM": 612,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 843
+    },
+    {
+      "km": 0.5,
+      "elev": 915
+    },
+    {
+      "km": 0.9,
+      "elev": 940
+    },
+    {
+      "km": 1.3,
+      "elev": 1084
+    },
+    {
+      "km": 1.8,
+      "elev": 1134
+    },
+    {
+      "km": 2.2,
+      "elev": 1210
+    },
+    {
+      "km": 2.7,
+      "elev": 1346
+    },
+    {
+      "km": 2.9,
+      "elev": 1421
+    },
+    {
+      "km": 3.1,
+      "elev": 1359
+    },
+    {
+      "km": 3.5,
+      "elev": 1228
+    },
+    {
+      "km": 4,
+      "elev": 1145
+    },
+    {
+      "km": 4.4,
+      "elev": 1115
+    },
+    {
+      "km": 4.9,
+      "elev": 959
+    },
+    {
+      "km": 5.3,
+      "elev": 928
+    },
+    {
+      "km": 5.7,
+      "elev": 861
+    },
+    {
+      "km": 5.8,
+      "elev": 843
+    }
+  ]
+}

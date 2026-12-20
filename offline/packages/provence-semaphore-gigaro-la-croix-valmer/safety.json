@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-semaphore-gigaro-la-croix-valmer",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 341,
+    "highestPointM": 135,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.183772,
+    "lng": 6.600543,
+    "label": "The Plage de Gigaro at the entrance of the Domaine du Cap Lardier (La Croix-Valmer), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "Some stretches of the coastal path are wet and slippery from the waves: keep your dog close there, and stay off the path in a rough sea.",
+    "A long flight of steps after the Plage des Brouis and a hard climb to the Pins Blancs: take it slowly with your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-17"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vieux Sémaphore loop from the Plage de Gigaro": "Anello del Vieux Sémaphore dalla Plage de Gigaro",
+    "The Plage de Gigaro at the entrance of the Domaine du Cap Lardier (La Croix-Valmer), the published start": "La Plage de Gigaro all’ingresso del Domaine du Cap Lardier (La Croix-Valmer), la partenza ufficiale",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "Some stretches of the coastal path are wet and slippery from the waves: keep your dog close there, and stay off the path in a rough sea.": "Alcuni tratti del sentiero costiero sono bagnati e scivolosi per le onde: lì tieni il cane vicino, e con il mare mosso non percorrere il sentiero.",
+    "A long flight of steps after the Plage des Brouis and a hard climb to the Pins Blancs: take it slowly with your dog.": "Una lunga scalinata dopo la Plage des Brouis e una salita impegnativa fino ai Pins Blancs: prendila con calma insieme al cane."
+  }
+}
