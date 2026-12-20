@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vergonese-belvedere",
+  "distanceKm": 6.3,
+  "ascentM": 401,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 299
+    },
+    {
+      "km": 0.5,
+      "elev": 426
+    },
+    {
+      "km": 1,
+      "elev": 522
+    },
+    {
+      "km": 1.5,
+      "elev": 578
+    },
+    {
+      "km": 1.9,
+      "elev": 607
+    },
+    {
+      "km": 2.4,
+      "elev": 597
+    },
+    {
+      "km": 2.9,
+      "elev": 601
+    },
+    {
+      "km": 3.4,
+      "elev": 601
+    },
+    {
+      "km": 3.6,
+      "elev": 619
+    },
+    {
+      "km": 3.9,
+      "elev": 598
+    },
+    {
+      "km": 4.3,
+      "elev": 601
+    },
+    {
+      "km": 4.8,
+      "elev": 584
+    },
+    {
+      "km": 5.3,
+      "elev": 539
+    },
+    {
+      "km": 5.8,
+      "elev": 439
+    },
+    {
+      "km": 6.3,
+      "elev": 313
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-scorgiano-casa-giubileo",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.29,
+    "ascentM": 272,
+    "highestPointM": 524,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.353824,
+    "lng": 11.162767,
+    "label": "Scorgiano, where path 103 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Scorgiano to Casa Giubileo": "Da Scorgiano alla Casa Giubileo",
+    "Scorgiano, where path 103 starts": "Scorgiano, dove parte il sentiero 103",
+    "About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-terzano-chiesa-di-san-giovanni",
+  "distanceKm": 9.1,
+  "ascentM": 762,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 442
+    },
+    {
+      "km": 0.7,
+      "elev": 477
+    },
+    {
+      "km": 1.4,
+      "elev": 556
+    },
+    {
+      "km": 2.1,
+      "elev": 639
+    },
+    {
+      "km": 2.8,
+      "elev": 826
+    },
+    {
+      "km": 3.4,
+      "elev": 950
+    },
+    {
+      "km": 4.1,
+      "elev": 1095
+    },
+    {
+      "km": 4.4,
+      "elev": 1139
+    },
+    {
+      "km": 4.7,
+      "elev": 1126
+    },
+    {
+      "km": 5.4,
+      "elev": 1009
+    },
+    {
+      "km": 6.1,
+      "elev": 887
+    },
+    {
+      "km": 6.8,
+      "elev": 699
+    },
+    {
+      "km": 7.4,
+      "elev": 583
+    },
+    {
+      "km": 8.2,
+      "elev": 511
+    },
+    {
+      "km": 8.7,
+      "elev": 440
+    },
+    {
+      "km": 8.9,
+      "elev": 444
+    },
+    {
+      "km": 9.1,
+      "elev": 442
+    }
+  ]
+}

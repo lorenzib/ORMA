@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-castelmaggiore-monte-cascetto",
+  "distanceKm": 6.7,
+  "ascentM": 705,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 194
+    },
+    {
+      "km": 0.5,
+      "elev": 266
+    },
+    {
+      "km": 1,
+      "elev": 326
+    },
+    {
+      "km": 1.6,
+      "elev": 459
+    },
+    {
+      "km": 2.1,
+      "elev": 586
+    },
+    {
+      "km": 2.6,
+      "elev": 717
+    },
+    {
+      "km": 3.1,
+      "elev": 783
+    },
+    {
+      "km": 3.3,
+      "elev": 853
+    },
+    {
+      "km": 3.6,
+      "elev": 805
+    },
+    {
+      "km": 4.1,
+      "elev": 727
+    },
+    {
+      "km": 4.6,
+      "elev": 608
+    },
+    {
+      "km": 5.1,
+      "elev": 481
+    },
+    {
+      "km": 5.7,
+      "elev": 328
+    },
+    {
+      "km": 6.1,
+      "elev": 283
+    },
+    {
+      "km": 6.7,
+      "elev": 202
+    }
+  ]
+}

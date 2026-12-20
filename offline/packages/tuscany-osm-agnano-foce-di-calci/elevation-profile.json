@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-agnano-foce-di-calci",
+  "distanceKm": 7.9,
+  "ascentM": 483,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 53
+    },
+    {
+      "km": 0.6,
+      "elev": 142
+    },
+    {
+      "km": 1.2,
+      "elev": 236
+    },
+    {
+      "km": 1.8,
+      "elev": 292
+    },
+    {
+      "km": 2.4,
+      "elev": 318
+    },
+    {
+      "km": 3,
+      "elev": 381
+    },
+    {
+      "km": 3.6,
+      "elev": 442
+    },
+    {
+      "km": 4,
+      "elev": 489
+    },
+    {
+      "km": 4.1,
+      "elev": 472
+    },
+    {
+      "km": 4.7,
+      "elev": 371
+    },
+    {
+      "km": 5.3,
+      "elev": 327
+    },
+    {
+      "km": 5.9,
+      "elev": 318
+    },
+    {
+      "km": 6.5,
+      "elev": 268
+    },
+    {
+      "km": 7.2,
+      "elev": 164
+    },
+    {
+      "km": 7.7,
+      "elev": 76
+    },
+    {
+      "km": 7.9,
+      "elev": 53
+    }
+  ]
+}

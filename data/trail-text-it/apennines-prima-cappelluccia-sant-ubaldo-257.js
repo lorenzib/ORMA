@@ -1,0 +1,15 @@
+// apennines-prima-cappelluccia-sant-ubaldo-257 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 257 from Prima Cappelluccia along through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo, and back the same way": "il sentiero CAI 257 dalla Prima Cappelluccia nel bosco passando per Terza Cappelluccia, Basilica di Sant'Ubaldo e Rocca del Monte Ingino fino a Sant'Ubaldo, e ritorno per la stessa via",
+  "CAI path 257 from Prima Cappelluccia along through the woods past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo, and back the same way: 6.0 km there and back with 350 m of climb, about 2 h 35.": "Il sentiero CAI 257 dalla Prima Cappelluccia nel bosco passando per Terza Cappelluccia, Basilica di Sant'Ubaldo e Rocca del Monte Ingino fino a Sant'Ubaldo, e ritorno per la stessa via: 6,0 km andata e ritorno con 350 m di dislivello, circa 2 h 35.",
+  "Start at Prima Cappelluccia: 3.0 km and about 233 m up to Sant'Ubaldo, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dalla Prima Cappelluccia: 3,0 km e circa 233 m di salita fino a Sant'Ubaldo, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Prima Cappelluccia, Gubbio, where CAI path 257 starts": "Prima Cappelluccia, Gubbio, dove parte il sentiero CAI 257",
+  "Route map of Sant'Ubaldo from Prima Cappelluccia: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Prima Cappelluccia a Sant'Ubaldo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Prima Cappelluccia (Gubbio), at about 639 m; there is a car park. The red and white signs for CAI path 257 start here.": "Parti dalla Prima Cappelluccia (Gubbio), a circa 639 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 257.",
+  "Follow the signs for CAI path 257 past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to Sant'Ubaldo. Come back the same way.": "Segui i segnavia del sentiero CAI 257 passando per Terza Cappelluccia, Basilica di Sant'Ubaldo e Rocca del Monte Ingino fino a Sant'Ubaldo. Torna per la stessa via.",
+  "CAI path 257 signs at Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; Sant'Ubaldo; back the same way.": "Segnavia del sentiero CAI 257 alla Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; Sant'Ubaldo; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

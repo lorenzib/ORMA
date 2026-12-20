@@ -139,13 +139,20 @@ describe('the app Saved tab', () => {
   });
 });
 
-describe('Saved is wired into the app only', () => {
-  test('ships on the app saved.html, never on the website', () => {
+describe('Saved is wired into the app and the phone website', () => {
+  // Owner, 17 Dec 2026: the phone website uses the app's Saved, so the
+  // website's saved.html loads it too and the public site publishes it.
+  test('ships on the app saved.html and on the website for a phone browser', () => {
     expect(APP_SAVED_TAG).toBe('<script src="/app-saved.js" defer></script>');
     expect(collectAppFiles().files.has('app-saved.js')).toBe(true);
     expect(read('scripts/build-app.js')).toContain("${r === 'saved.html' ? `${APP_SAVED_TAG}\\n` : ''}");
-    expect(read('_config.yml')).toMatch(/^\s+- app-saved\.js$/m);
-    expect(read('saved.html')).not.toContain('app-saved.js');
+    expect(read('_config.yml')).not.toMatch(/^\s+- app-saved\.js$/m);
+    const page = read('saved.html');
+    expect(page).toContain('<script src="app-saved.js?v=');
+    expect(page).toContain("matchMedia('(max-width:700px)').matches)d.classList.add('saved-plain')");
+    expect(page).toContain('html.saved-plain .wrap,body.app-saved-hub .wrap{display:none !important;}');
+    expect(page).toContain('html:not(.orma-app) .app-saved{display:none;}');
+    expect(source).toContain("window.matchMedia('(max-width:700px)')");
   });
 
   test('saved.html loads the verdict words and the season rule it needs', () => {

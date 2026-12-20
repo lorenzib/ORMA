@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-salzgabe-rifugio-rodolfo-zamboni-e-mario-zappa",
+  "distanceKm": 10.5,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1369
+    },
+    {
+      "km": 0.8,
+      "elev": 1421
+    },
+    {
+      "km": 1.6,
+      "elev": 1524
+    },
+    {
+      "km": 2.4,
+      "elev": 1671
+    },
+    {
+      "km": 3.2,
+      "elev": 1871
+    },
+    {
+      "km": 4,
+      "elev": 1916
+    },
+    {
+      "km": 4.8,
+      "elev": 1990
+    },
+    {
+      "km": 5.3,
+      "elev": 2050
+    },
+    {
+      "km": 5.5,
+      "elev": 2039
+    },
+    {
+      "km": 6.3,
+      "elev": 1942
+    },
+    {
+      "km": 7.1,
+      "elev": 1904
+    },
+    {
+      "km": 7.9,
+      "elev": 1724
+    },
+    {
+      "km": 8.6,
+      "elev": 1581
+    },
+    {
+      "km": 9.5,
+      "elev": 1439
+    },
+    {
+      "km": 10.3,
+      "elev": 1375
+    },
+    {
+      "km": 10.5,
+      "elev": 1369
+    }
+  ]
+}

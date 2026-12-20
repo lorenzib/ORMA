@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-promo-roccolo-rossetto",
+  "distanceKm": 5.7,
+  "ascentM": 518,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 392
+    },
+    {
+      "km": 0.1,
+      "elev": 391
+    },
+    {
+      "km": 0.5,
+      "elev": 461
+    },
+    {
+      "km": 0.9,
+      "elev": 502
+    },
+    {
+      "km": 1.3,
+      "elev": 613
+    },
+    {
+      "km": 1.7,
+      "elev": 697
+    },
+    {
+      "km": 2.2,
+      "elev": 765
+    },
+    {
+      "km": 2.6,
+      "elev": 849
+    },
+    {
+      "km": 2.8,
+      "elev": 912
+    },
+    {
+      "km": 2.9,
+      "elev": 896
+    },
+    {
+      "km": 3.4,
+      "elev": 804
+    },
+    {
+      "km": 3.8,
+      "elev": 735
+    },
+    {
+      "km": 4.2,
+      "elev": 641
+    },
+    {
+      "km": 4.7,
+      "elev": 542
+    },
+    {
+      "km": 5.1,
+      "elev": 467
+    },
+    {
+      "km": 5.5,
+      "elev": 399
+    },
+    {
+      "km": 5.7,
+      "elev": 392
+    }
+  ]
+}

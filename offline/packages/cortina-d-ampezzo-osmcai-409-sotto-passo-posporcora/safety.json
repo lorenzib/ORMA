@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.3,
+    "ascentM": 606,
+    "highestPointM": 1795,
+    "expectedDuration": "5 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 46.555276,
+    "lng": 12.113143,
+    "label": "The car park at Cadin di Sopra"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.5736199,
+      "lng": 12.1007637,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.",
+    "The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park.",
+    "The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sotto Passo Posporcora from Cadin di Sopra": "Sotto Passo Posporcora da Cadin di Sopra",
+    "The car park at Cadin di Sopra": "Il parcheggio di Cadin di Sopra",
+    "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park.": "Il Parco delle Dolomiti d’Ampezzo chiede i cani al guinzaglio in tutto il parco."
+  }
+}

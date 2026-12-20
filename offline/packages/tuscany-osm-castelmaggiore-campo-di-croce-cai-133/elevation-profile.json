@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-castelmaggiore-campo-di-croce-cai-133",
+  "distanceKm": 8.8,
+  "ascentM": 483,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 128
+    },
+    {
+      "km": 0.7,
+      "elev": 201
+    },
+    {
+      "km": 1.4,
+      "elev": 274
+    },
+    {
+      "km": 2,
+      "elev": 297
+    },
+    {
+      "km": 2.7,
+      "elev": 385
+    },
+    {
+      "km": 3.3,
+      "elev": 453
+    },
+    {
+      "km": 4,
+      "elev": 567
+    },
+    {
+      "km": 4.3,
+      "elev": 614
+    },
+    {
+      "km": 4.6,
+      "elev": 593
+    },
+    {
+      "km": 5.2,
+      "elev": 499
+    },
+    {
+      "km": 5.9,
+      "elev": 366
+    },
+    {
+      "km": 6.6,
+      "elev": 304
+    },
+    {
+      "km": 7.2,
+      "elev": 296
+    },
+    {
+      "km": 7.9,
+      "elev": 220
+    },
+    {
+      "km": 8.6,
+      "elev": 148
+    },
+    {
+      "km": 8.8,
+      "elev": 128
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-seclel-carvanno",
+  "distanceKm": 12.1,
+  "ascentM": 740,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 850
+    },
+    {
+      "km": 0.9,
+      "elev": 705
+    },
+    {
+      "km": 1.6,
+      "elev": 574
+    },
+    {
+      "km": 1.9,
+      "elev": 581
+    },
+    {
+      "km": 2.8,
+      "elev": 617
+    },
+    {
+      "km": 3.7,
+      "elev": 581
+    },
+    {
+      "km": 4.6,
+      "elev": 654
+    },
+    {
+      "km": 5.5,
+      "elev": 700
+    },
+    {
+      "km": 6.3,
+      "elev": 690
+    },
+    {
+      "km": 7.2,
+      "elev": 682
+    },
+    {
+      "km": 8.2,
+      "elev": 621
+    },
+    {
+      "km": 9.1,
+      "elev": 602
+    },
+    {
+      "km": 10,
+      "elev": 626
+    },
+    {
+      "km": 10.9,
+      "elev": 638
+    },
+    {
+      "km": 11.9,
+      "elev": 807
+    },
+    {
+      "km": 12.1,
+      "elev": 850
+    }
+  ]
+}

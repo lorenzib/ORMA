@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rassa-punto-appoggio-alpe-toso",
+  "distanceKm": 12.5,
+  "ascentM": 691,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 946
+    },
+    {
+      "km": 0.9,
+      "elev": 1067
+    },
+    {
+      "km": 1.9,
+      "elev": 1146
+    },
+    {
+      "km": 2.9,
+      "elev": 1226
+    },
+    {
+      "km": 3.8,
+      "elev": 1330
+    },
+    {
+      "km": 4.7,
+      "elev": 1444
+    },
+    {
+      "km": 5.7,
+      "elev": 1540
+    },
+    {
+      "km": 6.2,
+      "elev": 1644
+    },
+    {
+      "km": 6.5,
+      "elev": 1592
+    },
+    {
+      "km": 7.4,
+      "elev": 1500
+    },
+    {
+      "km": 8.4,
+      "elev": 1377
+    },
+    {
+      "km": 9.3,
+      "elev": 1235
+    },
+    {
+      "km": 10.3,
+      "elev": 1163
+    },
+    {
+      "km": 11.2,
+      "elev": 1098
+    },
+    {
+      "km": 12.2,
+      "elev": 975
+    },
+    {
+      "km": 12.5,
+      "elev": 946
+    }
+  ]
+}
