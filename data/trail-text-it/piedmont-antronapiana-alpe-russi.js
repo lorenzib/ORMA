@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Antronapiana, Antrona Schieranco, where waymarked path C00V starts": "Antronapiana, Antrona Schieranco, dove parte il sentiero C00V",
-  "Route map of Alpe Russi from Antronapiana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Antronapiana all’Alpe Russi: il tracciato e la salita, disegnati da ORMA",
+  "A painted Way of the Cross chapel on a green meadow, with wooded mountains behind": "Una cappella affrescata della Via Crucis su un prato verde, con montagne boscose alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Antronapiana (Antrona Schieranco), at about 907 m; there is a car park. The red and white signs for waymarked path C00V start here.": "Parti da Antronapiana (Antrona Schieranco), a circa 907 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C00V.",
   "Follow the signs for waymarked path C00V past Cappella di San Giovanni Battista and Alpe Piantsola to Alpe Russi. Come back the same way.": "Segui i segnavia del sentiero C00V passando per Cappella di San Giovanni Battista e Alpe Piantsola fino all’Alpe Russi. Torna per la stessa via.",
   "Waymarked path C00V signs at Antronapiana; Cappella di San Giovanni Battista; Alpe Piantsola; Alpe Russi; back the same way.": "Segnavia del sentiero C00V ad Antronapiana; Cappella di San Giovanni Battista; Alpe Piantsola; Alpe Russi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A Way of the Cross chapel at Antronapiana": "Una cappella della Via Crucis ad Antronapiana"
 });

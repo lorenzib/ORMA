@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Fossaz, Saint-Nicolas, where waymarked path 26 starts": "Fossaz, Saint-Nicolas, dove parte il sentiero 26",
-  "Route map of Cerlogne from Fossaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fossaz a Cerlogne: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows and the houses of Saint-Nicolas, with snow-capped peaks across the main valley": "Prati verdi e le case di Saint-Nicolas, con cime innevate oltre la valle principale",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Fossaz (Saint-Nicolas), at about 1,208 m. The red and white signs for waymarked path 26 start here.": "Parti da Fossaz (Saint-Nicolas), a circa 1.208 m. Qui partono i segnavia bianco-rossi del sentiero 26.",
   "Follow the signs for waymarked path 26 to Cerlogne. Come back the same way.": "Segui i segnavia del sentiero 26 fino a Cerlogne. Torna per la stessa via.",
   "Waymarked path 26 signs at Fossaz; Cerlogne; back the same way.": "Segnavia del sentiero 26 a Fossaz; Cerlogne; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saint-Nicolas and its meadows": "Saint-Nicolas e i suoi prati"
 });

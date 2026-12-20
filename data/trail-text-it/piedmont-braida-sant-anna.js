@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Braida, Venaus, where waymarked path 586B starts": "Braida, Venaus, dove parte il sentiero 586B",
-  "Route map of Sant'Anna from Braida: its line and its climb, drawn by ORMA": "Mappa del percorso Da Braida a Sant'Anna: il tracciato e la salita, disegnati da ORMA",
+  "The white chapel of Sant'Anna with its small bell tower among the stone houses of the hamlet, under a blue sky": "La cappella bianca di Sant'Anna con il suo piccolo campanile tra le case in pietra della borgata, sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Braida (Venaus), at about 591 m. The red and white signs for waymarked path 586B start here.": "Parti da Braida (Venaus), a circa 591 m. Qui partono i segnavia bianco-rossi del sentiero 586B.",
   "Follow the signs for waymarked path 586B past Tsàrbounieřa, Tsanfarqueut, Tařouneut and Sant'Antonio Abate to Sant'Anna. Come back the same way.": "Segui i segnavia del sentiero 586B passando per Tsàrbounieřa, Tsanfarqueut, Tařouneut e Sant'Antonio Abate fino a Sant'Anna. Torna per la stessa via.",
   "Waymarked path 586B signs at Braida; Tsàrbounieřa; Tsanfarqueut; Tařouneut; Sant'Antonio Abate; Sant'Anna; back the same way.": "Segnavia del sentiero 586B a Braida; Tsàrbounieřa; Tsanfarqueut; Tařouneut; Sant'Antonio Abate; Sant'Anna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Sant'Anna": "La cappella di Sant'Anna"
 });

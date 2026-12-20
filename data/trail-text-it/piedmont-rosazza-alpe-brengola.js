@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Rosazza, where waymarked path E31 starts": "Rosazza, dove parte il sentiero E31",
-  "Route map of Alpe Brengola from Rosazza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rosazza all’Alpe Brengola: il tracciato e la salita, disegnati da ORMA",
+  "Stone huts on a grassy ridge above Rosazza, with a long line of mountains behind": "Baite in pietra su un crinale erboso sopra Rosazza, con una lunga fila di montagne alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Rosazza, at about 937 m; there is a car park. The red and white signs for waymarked path E31 start here.": "Parti da Rosazza, a circa 937 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero E31.",
   "Follow the signs for waymarked path E31 past Balcun, Selle di Rosazza, Rifugio Madonna della Neve and Cappella della Madonna della Neve to Alpe Brengola. Come back the same way.": "Segui i segnavia del sentiero E31 passando per Balcun, Selle di Rosazza, Rifugio Madonna della Neve e Cappella della Madonna della Neve fino all’Alpe Brengola. Torna per la stessa via.",
   "Waymarked path E31 signs at Rosazza; Balcun; Selle di Rosazza; Rifugio Madonna della Neve; Cappella della Madonna della Neve; Alpe Brengola; back the same way.": "Segnavia del sentiero E31 a Rosazza; Balcun; Selle di Rosazza; Rifugio Madonna della Neve; Cappella della Madonna della Neve; Alpe Brengola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna della Neve hut above Rosazza": "Il rifugio Madonna della Neve sopra Rosazza"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte, Baceno, where waymarked path H03A starts": "Ponte, Baceno, dove parte il sentiero H03A",
-  "Route map of Esigo from Ponte: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte a Esigo: il tracciato e la salita, disegnati da ORMA",
+  "A small white wayside shrine with a painted niche, in long grass beside the path": "Una piccola edicola votiva bianca con una nicchia dipinta, nell’erba alta accanto al sentiero",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ponte (Baceno), at about 854 m. The red and white signs for waymarked path H03A start here.": "Parti dal Ponte (Baceno), a circa 854 m. Qui partono i segnavia bianco-rossi del sentiero H03A.",
   "Follow the signs for waymarked path H03A to Esigo. Come back the same way.": "Segui i segnavia del sentiero H03A fino a Esigo. Torna per la stessa via.",
   "Waymarked path H03A signs at Ponte; Esigo; back the same way.": "Segnavia del sentiero H03A al Ponte; Esigo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wayside shrine at Osso": "L’edicola votiva di Osso"
 });

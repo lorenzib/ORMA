@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Le Thumel, Rhêmes-Notre-Dame, where waymarked path 13 starts": "Le Thumel, Rhêmes-Notre-Dame, dove parte il sentiero 13",
-  "Route map of Rifugio Gian Federico Benevolo from Le Thumel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Thumel al Rifugio Gian Federico Benevolo: il tracciato e la salita, disegnati da ORMA",
+  "The Barmaverain waterfall dropping through a rocky gorge in a green valley, with the track winding past": "La cascata di Barmaverain che scende in una gola rocciosa in una valle verde, con la strada che sale accanto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Thumel (Rhêmes-Notre-Dame), at about 1,902 m. The red and white signs for waymarked path 13 start here.": "Parti da Le Thumel (Rhêmes-Notre-Dame), a circa 1.902 m. Qui partono i segnavia bianco-rossi del sentiero 13.",
   "Follow the signs for waymarked path 13 past Barmaverein and Lavassey to Rifugio Gian Federico Benevolo. Come back the same way.": "Segui i segnavia del sentiero 13 passando per Barmaverein e Lavassey fino al Rifugio Gian Federico Benevolo. Torna per la stessa via.",
   "Waymarked path 13 signs at Le Thumel; Barmaverein; Lavassey; Rifugio Gian Federico Benevolo; back the same way.": "Segnavia del sentiero 13 a Le Thumel; Barmaverein; Lavassey; Rifugio Gian Federico Benevolo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Barmaverain waterfall": "La cascata di Barmaverain"
 });

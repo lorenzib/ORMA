@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Brengon, La Magdeleine, where waymarked path 3 starts": "Brengon, La Magdeleine, dove parte il sentiero 3",
-  "Route map of Lago Pilaz from Brengon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brengon al Lago Pilaz: il tracciato e la salita, disegnati da ORMA",
+  "A sunny meadow with benches and a stone trough, edged by larch woods under a summer sky": "Un prato soleggiato con panchine e un abbeveratoio in pietra, bordato da boschi di larici sotto un cielo estivo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Brengon (La Magdeleine), at about 1,640 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Brengon (La Magdeleine), a circa 1.640 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Artaz, Croux lake, Borget and La Pilaz to Lago Pilaz. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Artaz, Lago dei Croux, Borget e La Pilaz fino al Lago Pilaz. Torna per la stessa via.",
   "Waymarked path 3 signs at Brengon; Artaz; Croux lake; Borget; La Pilaz; Lago Pilaz; back the same way.": "Segnavia del sentiero 3 a Brengon; Artaz; Lago dei Croux; Borget; La Pilaz; Lago Pilaz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pastures of La Magdeleine": "I pascoli di La Magdeleine"
 });

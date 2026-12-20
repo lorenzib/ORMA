@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Vigolo Vattaro": "Il parcheggio di Vigolo Vattaro",
-  "Route map of Rifugio Maranza from Vigolo Vattaro: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Maranza da Vigolo Vattaro: il tracciato e la salita, disegnati da ORMA",
+  "The Maranza hut at the edge of a meadow, with a gravel track leading up to it and a fir wood behind": "Il rifugio Maranza al bordo di un prato, con una strada sterrata che vi sale e un bosco di abeti alle spalle",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Vigolo Vattaro (about 722 m), where SAT path 429 begins.": "Parti dal parcheggio di Vigolo Vattaro (circa 722 m), dove inizia il sentiero SAT 429.",
   "Follow the red and white signs for SAT path 429 towards Rifugio Maranza. It reaches Rifugio Maranza (about 1,076 m) after 4.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 429 in direzione del Rifugio Maranza. Arriva al Rifugio Maranza (circa 1.076 m) dopo 4,7 km. Torna per la stessa via.",
   "SAT 429 signs from Vigolo Vattaro; on to Rifugio Maranza; back the same way.": "Segnavia SAT 429 da Vigolo Vattaro; fino al Rifugio Maranza; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Maranza hut": "Il rifugio Maranza"
 });
