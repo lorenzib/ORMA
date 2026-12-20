@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The first stretch from the bridge is short but steep: take it slowly with your dog": "Il primo tratto dal ponte è breve ma ripido: affrontalo con calma insieme al cane",
   "Alp track and meadow path": "Strada d’alpeggio e sentiero tra i prati",
   "The Mürebach bridge car park": "Il parcheggio al ponte sul Mürebach",
-  "Route map of The Chäs-Chessi path from the Mürebach bridge up to the Tannigsboden alp: its line and its climb, drawn by ORMA": "Mappa del percorso Il sentiero Chäs-Chessi dal ponte sul Mürebach all’alpe Tannigsboden: il tracciato e la salita, disegnati da ORMA",
+  "A pointed rocky peak with patches of late snow above green slopes and spruces": "Una cima rocciosa appuntita con chiazze di neve tardiva sopra pendii verdi e abeti",
   "Mostly open alp meadows, with a little forest near the start.": "Soprattutto pascoli aperti, con un po’ di bosco vicino alla partenza.",
   "Start at the car park by the Mürebach bridge, reached on a toll road from Kemmeriboden-Bad (pay for zone 1); from the Kemmeriboden bus stop it is about 30 minutes on foot.": "Parti dal parcheggio presso il ponte sul Mürebach, raggiungibile con una strada a pedaggio da Kemmeriboden-Bad (paga la zona 1); dalla fermata dell’autobus di Kemmeriboden sono circa 30 minuti a piedi.",
   "From the Mürebach bridge follow the path signed with the number 7. After a short, steep start it climbs gently through alp meadows full of flowers, past Schöniseischwand and the Pfosteregg, with boards on alp life and cheese-making along the way, to the Tannigsboden alp and its kiosk. Come back down the same way to the bridge.": "Dal ponte sul Mürebach segui il sentiero segnato con il numero 7. Dopo un inizio breve e ripido sale dolcemente tra pascoli fioriti, oltre Schöniseischwand e la Pfosteregg, con pannelli sulla vita d’alpeggio e sulla produzione del formaggio, fino all’alpe Tannigsboden e al suo chiosco. Scendi per la stessa via fino al ponte.",
   "From the Mürebach bridge on path 7 past Schöniseischwand and the Pfosteregg up to the Tannigsboden; back down the same way.": "Dal ponte sul Mürebach sul sentiero 7 oltre Schöniseischwand e la Pfosteregg fino al Tannigsboden; discesa per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tannhorn above the Tannigsboden alp": "Il Tannhorn sopra l’alpe Tannigsboden"
 });

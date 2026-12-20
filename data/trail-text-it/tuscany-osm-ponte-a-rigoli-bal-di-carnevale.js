@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Ponte a Rigoli, where path 109A starts": "Ponte a Rigoli, dove parte il sentiero 109A",
-  "Route map of Ponte a Rigoli to Bal di Carnevale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponte a Rigoli a Bal di Carnevale: il tracciato e la salita, disegnati da ORMA",
+  "A wide earth track through a bright green beech forest in spring": "Un’ampia pista di terra in una faggeta verde luminosa in primavera",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ponte a Rigoli. Path 109A starts here: follow its red and white waymarks.": "Parti dal Ponte a Rigoli. Il sentiero 109A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 109A to Bal di Carnevale. Come back the same way.": "Segui i segnavia del sentiero 109A fino a Bal di Carnevale. Torna per la stessa via.",
   "Path 109A waymarks from Ponte a Rigoli; Bal di Carnevale; back the same way.": "Segnavia del sentiero 109A dal Ponte a Rigoli; Bal di Carnevale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track through the beech forest towards Bal di Carnevale": "La pista nella faggeta verso Bal di Carnevale"
 });
