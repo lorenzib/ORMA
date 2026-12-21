@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-mendey-eteley",
+  "distanceKm": 7.2,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1560
+    },
+    {
+      "km": 0.6,
+      "elev": 1521
+    },
+    {
+      "km": 1.1,
+      "elev": 1566
+    },
+    {
+      "km": 1.6,
+      "elev": 1585
+    },
+    {
+      "km": 2.2,
+      "elev": 1604
+    },
+    {
+      "km": 2.7,
+      "elev": 1622
+    },
+    {
+      "km": 3.3,
+      "elev": 1667
+    },
+    {
+      "km": 3.6,
+      "elev": 1693
+    },
+    {
+      "km": 3.7,
+      "elev": 1685
+    },
+    {
+      "km": 4.3,
+      "elev": 1617
+    },
+    {
+      "km": 4.8,
+      "elev": 1626
+    },
+    {
+      "km": 5.4,
+      "elev": 1592
+    },
+    {
+      "km": 5.9,
+      "elev": 1572
+    },
+    {
+      "km": 6.5,
+      "elev": 1559
+    },
+    {
+      "km": 6.7,
+      "elev": 1516
+    },
+    {
+      "km": 7,
+      "elev": 1546
+    },
+    {
+      "km": 7.2,
+      "elev": 1560
+    }
+  ]
+}

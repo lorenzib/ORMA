@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fienili-sni-monte-manos",
+  "distanceKm": 10.1,
+  "ascentM": 723,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 945
+    },
+    {
+      "km": 0.8,
+      "elev": 1060
+    },
+    {
+      "km": 1.5,
+      "elev": 1194
+    },
+    {
+      "km": 2.3,
+      "elev": 1199
+    },
+    {
+      "km": 3,
+      "elev": 1272
+    },
+    {
+      "km": 3.7,
+      "elev": 1329
+    },
+    {
+      "km": 4.5,
+      "elev": 1428
+    },
+    {
+      "km": 5,
+      "elev": 1483
+    },
+    {
+      "km": 5.3,
+      "elev": 1448
+    },
+    {
+      "km": 6,
+      "elev": 1349
+    },
+    {
+      "km": 6.8,
+      "elev": 1294
+    },
+    {
+      "km": 7.6,
+      "elev": 1211
+    },
+    {
+      "km": 8.3,
+      "elev": 1180
+    },
+    {
+      "km": 9.1,
+      "elev": 1094
+    },
+    {
+      "km": 9.9,
+      "elev": 965
+    },
+    {
+      "km": 10,
+      "elev": 941
+    },
+    {
+      "km": 10.1,
+      "elev": 945
+    }
+  ]
+}

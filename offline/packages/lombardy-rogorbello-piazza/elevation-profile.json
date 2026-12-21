@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rogorbello-piazza",
+  "distanceKm": 7.8,
+  "ascentM": 654,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 517
+    },
+    {
+      "km": 0.6,
+      "elev": 520
+    },
+    {
+      "km": 1.2,
+      "elev": 555
+    },
+    {
+      "km": 1.8,
+      "elev": 641
+    },
+    {
+      "km": 2.4,
+      "elev": 751
+    },
+    {
+      "km": 3,
+      "elev": 904
+    },
+    {
+      "km": 3.6,
+      "elev": 1104
+    },
+    {
+      "km": 3.9,
+      "elev": 1181
+    },
+    {
+      "km": 4.1,
+      "elev": 1156
+    },
+    {
+      "km": 4.6,
+      "elev": 964
+    },
+    {
+      "km": 5.2,
+      "elev": 787
+    },
+    {
+      "km": 5.8,
+      "elev": 663
+    },
+    {
+      "km": 6.4,
+      "elev": 574
+    },
+    {
+      "km": 7,
+      "elev": 526
+    },
+    {
+      "km": 7.6,
+      "elev": 520
+    },
+    {
+      "km": 7.8,
+      "elev": 517
+    }
+  ]
+}

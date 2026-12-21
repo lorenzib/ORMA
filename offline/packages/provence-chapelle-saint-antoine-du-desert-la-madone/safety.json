@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-antoine-du-desert-la-madone",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 649,
+    "highestPointM": 682,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 3
+  },
+  "trailhead": {
+    "lat": 43.880226,
+    "lng": 7.232607,
+    "label": "The hamlet of La Madone (Utelle), where this stretch of the GR starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "Near the start the GR runs beside a road for about 170 m before Le Cros d’Utelle: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle Saint-Antoine du Désert from La Madone": "Chapelle Saint-Antoine du Désert da La Madone",
+    "The hamlet of La Madone (Utelle), where this stretch of the GR starts": "La frazione di La Madone (Utelle), dove inizia questo tratto del GR",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "Near the start the GR runs beside a road for about 170 m before Le Cros d’Utelle: keep your dog on a short lead there and watch for cars.": "Vicino alla partenza il GR corre accanto a una strada per circa 170 m prima di Le Cros d’Utelle: lì tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}

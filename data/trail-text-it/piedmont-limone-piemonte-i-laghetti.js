@@ -1,0 +1,16 @@
+// piedmont-limone-piemonte-i-laghetti in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L15 from Limone Piemonte up across open slopes and pastures past Casali Brick, Maire Rocca Rossa and Maire della Valletta to I laghetti, and back the same way": "il sentiero L15 da Limone Piemonte su pendii aperti e pascoli passando per Casali Brick, Maire Rocca Rossa e Maire della Valletta fino a I laghetti, e ritorno per la stessa via",
+  "Waymarked path L15 from Limone Piemonte up across open slopes and pastures past Casali Brick, Maire Rocca Rossa and Maire della Valletta to I laghetti, and back the same way: 10.0 km there and back with 570 m of climb, about 4 h 15.": "Il sentiero L15 da Limone Piemonte su pendii aperti e pascoli passando per Casali Brick, Maire Rocca Rossa e Maire della Valletta fino a I laghetti, e ritorno per la stessa via: 10,0 km andata e ritorno con 570 m di dislivello, circa 4 h 15.",
+  "Start at Limone Piemonte: 5.0 km and about 570 m up to I laghetti, then the same way back, about 4 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Limone Piemonte: 5,0 km e circa 570 m di salita fino ai laghetti, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Limone Piemonte, where waymarked path L15 starts": "Limone Piemonte, dove parte il sentiero L15",
+  "Route map of I laghetti from Limone Piemonte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Limone Piemonte ai laghetti: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Limone Piemonte, at about 1,014 m. The red and white signs for waymarked path L15 start here.": "Parti da Limone Piemonte, a circa 1.014 m. Qui partono i segnavia bianco-rossi del sentiero L15.",
+  "Follow the signs for waymarked path L15 past Casali Brick, Maire Rocca Rossa and Maire della Valletta to I laghetti. Come back the same way.": "Segui i segnavia del sentiero L15 passando per Casali Brick, Maire Rocca Rossa e Maire della Valletta fino ai laghetti. Torna per la stessa via.",
+  "Waymarked path L15 signs at Limone Piemonte; Casali Brick; Maire Rocca Rossa; Maire della Valletta; I laghetti; back the same way.": "Segnavia del sentiero L15 a Limone Piemonte; Casali Brick; Maire Rocca Rossa; Maire della Valletta; I laghetti; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

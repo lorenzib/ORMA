@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-fedio-massolo-borgata-pons",
+  "distanceKm": 4.6,
+  "ascentM": 167,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 963
+    },
+    {
+      "km": 0.4,
+      "elev": 989
+    },
+    {
+      "km": 0.7,
+      "elev": 1001
+    },
+    {
+      "km": 1,
+      "elev": 1061
+    },
+    {
+      "km": 1.4,
+      "elev": 1022
+    },
+    {
+      "km": 1.7,
+      "elev": 1018
+    },
+    {
+      "km": 2.1,
+      "elev": 1030
+    },
+    {
+      "km": 2.4,
+      "elev": 1026
+    },
+    {
+      "km": 2.8,
+      "elev": 1018
+    },
+    {
+      "km": 3.1,
+      "elev": 1012
+    },
+    {
+      "km": 3.4,
+      "elev": 1048
+    },
+    {
+      "km": 3.7,
+      "elev": 1017
+    },
+    {
+      "km": 4.1,
+      "elev": 998
+    },
+    {
+      "km": 4.4,
+      "elev": 959
+    },
+    {
+      "km": 4.6,
+      "elev": 963
+    }
+  ]
+}

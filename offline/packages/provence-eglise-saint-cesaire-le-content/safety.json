@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-eglise-saint-cesaire-le-content",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.6,
+    "ascentM": 670,
+    "highestPointM": 473,
+    "expectedDuration": "5 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 43.634886,
+    "lng": 6.828211,
+    "label": "The GR 510 about 250 m from the hamlet of Le Content (Saint-Cézaire-sur-Siagne), where this stretch starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "About 2.8 km of the walk, counting both ways, is mapped as a mountain path (T2), partly on rock, in the first 2.5 km from Le Content: keep your dog close and take the rougher stretches slowly.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Église Saint-Césaire from Le Content": "Église Saint-Césaire da Le Content",
+    "The GR 510 about 250 m from the hamlet of Le Content (Saint-Cézaire-sur-Siagne), where this stretch starts": "Il GR 510 a circa 250 m dalla frazione di Le Content (Saint-Cézaire-sur-Siagne), dove inizia questo tratto",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "About 2.8 km of the walk, counting both ways, is mapped as a mountain path (T2), partly on rock, in the first 2.5 km from Le Content: keep your dog close and take the rougher stretches slowly.": "Circa 2,8 km del percorso, tra andata e ritorno, sono un sentiero di montagna (T2), in parte su roccia, nei primi 2,5 km da Le Content: tieni il cane vicino e affronta con calma i tratti più irregolari."
+  }
+}

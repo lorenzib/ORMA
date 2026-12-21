@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-provaglio-d-iseo-pute",
+  "distanceKm": 12.9,
+  "ascentM": 595,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 214
+    },
+    {
+      "km": 1,
+      "elev": 241
+    },
+    {
+      "km": 2,
+      "elev": 358
+    },
+    {
+      "km": 3,
+      "elev": 478
+    },
+    {
+      "km": 3.9,
+      "elev": 636
+    },
+    {
+      "km": 4.9,
+      "elev": 566
+    },
+    {
+      "km": 5.9,
+      "elev": 517
+    },
+    {
+      "km": 6.7,
+      "elev": 518
+    },
+    {
+      "km": 7.7,
+      "elev": 567
+    },
+    {
+      "km": 8.7,
+      "elev": 618
+    },
+    {
+      "km": 9.2,
+      "elev": 648
+    },
+    {
+      "km": 9.6,
+      "elev": 566
+    },
+    {
+      "km": 10.6,
+      "elev": 423
+    },
+    {
+      "km": 11.6,
+      "elev": 298
+    },
+    {
+      "km": 12.6,
+      "elev": 220
+    },
+    {
+      "km": 12.9,
+      "elev": 214
+    }
+  ]
+}

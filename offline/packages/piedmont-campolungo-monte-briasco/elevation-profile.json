@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-campolungo-monte-briasco",
+  "distanceKm": 7,
+  "ascentM": 529,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.5,
+      "elev": 670
+    },
+    {
+      "km": 1.1,
+      "elev": 752
+    },
+    {
+      "km": 1.6,
+      "elev": 778
+    },
+    {
+      "km": 2.1,
+      "elev": 852
+    },
+    {
+      "km": 2.7,
+      "elev": 948
+    },
+    {
+      "km": 3.2,
+      "elev": 1032
+    },
+    {
+      "km": 3.5,
+      "elev": 1149
+    },
+    {
+      "km": 3.6,
+      "elev": 1102
+    },
+    {
+      "km": 4.2,
+      "elev": 959
+    },
+    {
+      "km": 4.7,
+      "elev": 870
+    },
+    {
+      "km": 5.3,
+      "elev": 785
+    },
+    {
+      "km": 5.8,
+      "elev": 749
+    },
+    {
+      "km": 6.3,
+      "elev": 708
+    },
+    {
+      "km": 6.6,
+      "elev": 660
+    },
+    {
+      "km": 6.9,
+      "elev": 704
+    },
+    {
+      "km": 7,
+      "elev": 719
+    }
+  ]
+}

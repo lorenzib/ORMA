@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Vallombrosa, where path 910 starts": "Vallombrosa, dove parte il sentiero 910",
-  "Route map of Vallombrosa to Secchieta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vallombrosa a Secchieta: il tracciato e la salita, disegnati da ORMA",
+  "Dark fir forest below green hillsides and a white building under a blue sky": "Abetina scura sotto colline verdi e un edificio bianco sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vallombrosa. Path 910 starts here: follow its red and white waymarks.": "Parti da Vallombrosa. Il sentiero 910 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 910 to Secchieta. Come back the same way.": "Segui i segnavia del sentiero 910 fino a Secchieta. Torna per la stessa via.",
   "Path 910 waymarks from Vallombrosa; Secchieta; back the same way.": "Segnavia del sentiero 910 da Vallombrosa; Secchieta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The forested slopes of Vallombrosa towards the Secchieta": "I versanti boscosi di Vallombrosa verso il Secchieta"
 });

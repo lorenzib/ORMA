@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monte-san-biagio-osmcai-531a-santo-stefano",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.8,
+    "ascentM": 173,
+    "highestPointM": 609,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Easy",
+    "shadePercent": 74
+  },
+  "trailhead": {
+    "lat": 41.332595,
+    "lng": 13.283069,
+    "label": "Sella Monte Acquasanta, where CAI path 531A begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Terracina asks for dogs on a lead in places open to the public.",
+    "About 606 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santo Stefano from Sella Monte Acquasanta": "Santo Stefano da Sella Monte Acquasanta",
+    "Sella Monte Acquasanta, where CAI path 531A begins": "La Sella Monte Acquasanta, dove inizia il sentiero CAI 531A",
+    "Terracina asks for dogs on a lead in places open to the public.": "Terracina chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 606 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 606 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

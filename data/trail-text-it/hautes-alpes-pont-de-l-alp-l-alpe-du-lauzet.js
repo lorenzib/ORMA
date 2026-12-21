@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pont de l'Alp, Le Monêtier-les-Bains, where the waymarked path starts": "Pont de l'Alp, Le Monêtier-les-Bains, dove parte il sentiero segnato",
-  "Route map of L'Alpe du Lauzet from Pont de l'Alp: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pont de l'Alp a L'Alpe du Lauzet: il tracciato e la salita, disegnati da ORMA",
+  "A rocky path climbing past a wooden panel, with a sunlit limestone peak and autumn larches beyond": "Un sentiero sassoso che sale accanto a un pannello di legno, con una cima calcarea al sole e larici autunnali",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pont de l'Alp (Le Monêtier-les-Bains), at about 1,712 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont de l'Alp (Le Monêtier-les-Bains), a circa 1.712 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Notre-Dame du Mont-Carmel to L'Alpe du Lauzet. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Notre-Dame du Mont-Carmel fino a L'Alpe du Lauzet. Torna per la stessa via.",
   "The waymarked path signs at Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; back the same way.": "Segnavia del sentiero segnato al Pont de l'Alp; Chapelle Notre-Dame du Mont-Carmel; L'Alpe du Lauzet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stony path up to the Alpe du Lauzet": "Il sentiero sassoso verso l’Alpe du Lauzet"
 });

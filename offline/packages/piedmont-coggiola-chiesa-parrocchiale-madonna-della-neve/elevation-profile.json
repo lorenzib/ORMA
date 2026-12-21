@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-coggiola-chiesa-parrocchiale-madonna-della-neve",
+  "distanceKm": 6.8,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 490
+    },
+    {
+      "km": 0.5,
+      "elev": 477
+    },
+    {
+      "km": 1,
+      "elev": 515
+    },
+    {
+      "km": 1.6,
+      "elev": 516
+    },
+    {
+      "km": 2.1,
+      "elev": 542
+    },
+    {
+      "km": 2.6,
+      "elev": 636
+    },
+    {
+      "km": 3.1,
+      "elev": 723
+    },
+    {
+      "km": 3.4,
+      "elev": 741
+    },
+    {
+      "km": 3.5,
+      "elev": 740
+    },
+    {
+      "km": 4,
+      "elev": 677
+    },
+    {
+      "km": 4.6,
+      "elev": 582
+    },
+    {
+      "km": 5.1,
+      "elev": 532
+    },
+    {
+      "km": 5.6,
+      "elev": 516
+    },
+    {
+      "km": 6.1,
+      "elev": 482
+    },
+    {
+      "km": 6.6,
+      "elev": 490
+    },
+    {
+      "km": 6.8,
+      "elev": 490
+    }
+  ]
+}

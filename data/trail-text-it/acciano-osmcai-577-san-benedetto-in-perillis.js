@@ -1,0 +1,17 @@
+// acciano-osmcai-577-san-benedetto-in-perillis in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 577 from Forcella di Acciano in the Valle dell’Aterno, up over open ground, past Colle Acquare, to San Benedetto in Perillis, and back the same way": "il sentiero CAI 577 dalla Forcella di Acciano nella Valle dell’Aterno, su su terreno aperto, oltre il Colle Acquare, fino a San Benedetto in Perillis, e ritorno per la stessa via",
+  "CAI path 577 from Forcella di Acciano over open ground, past Colle Acquare, to San Benedetto in Perillis at about 1,044 m: 7.0 km there and back with 356 m of climb, about 2 h 45.": "Il sentiero CAI 577 dalla Forcella di Acciano su terreno aperto, oltre il Colle Acquare, fino a San Benedetto in Perillis a circa 1.044 m: 7,0 km andata e ritorno con 356 m di dislivello, circa 2 h 45.",
+  "Start at Forcella di Acciano: 3.5 km and about 261 m of climbing to San Benedetto in Perillis, then the same way back, about 2 h 45 in all, measured by ORMA.": "Parti dalla Forcella di Acciano: 3,5 km e circa 261 m di salita fino a San Benedetto in Perillis, poi ritorno per la stessa via, circa 2 h 45 in tutto, misurate da ORMA.",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track": "Strada forestale",
+  "Forcella di Acciano, where CAI path 577 begins": "La Forcella di Acciano, dove inizia il sentiero CAI 577",
+  "Route map of San Benedetto in Perillis from Forcella di Acciano: its line and its climb, drawn by ORMA": "Mappa del percorso San Benedetto in Perillis da Forcella di Acciano: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
+  "Start at Forcella di Acciano (about 876 m), where CAI path 577 begins by the road; park with care where parking is allowed.": "Parti dalla Forcella di Acciano (circa 876 m), dove il sentiero CAI 577 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 577 towards San Benedetto in Perillis. On the way the path passes Colle Acquare after about 2.8 km. It reaches San Benedetto in Perillis (about 1,044 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 577 in direzione San Benedetto in Perillis. Lungo il percorso il sentiero passa per il Colle Acquare dopo circa 2,8 km. Arriva a San Benedetto in Perillis (circa 1.044 m) dopo 3,5 km. Torna per la stessa via.",
+  "CAI 577 signs from Forcella di Acciano; past Colle Acquare; on to San Benedetto in Perillis; back the same way.": "Segnavia CAI 577 dalla Forcella di Acciano; oltre il Colle Acquare; fino a San Benedetto in Perillis; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
