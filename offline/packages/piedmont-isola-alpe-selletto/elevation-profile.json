@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-isola-alpe-selletto",
+  "distanceKm": 8.5,
+  "ascentM": 588,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 519
+    },
+    {
+      "km": 0.6,
+      "elev": 562
+    },
+    {
+      "km": 1.3,
+      "elev": 685
+    },
+    {
+      "km": 1.9,
+      "elev": 708
+    },
+    {
+      "km": 2.6,
+      "elev": 754
+    },
+    {
+      "km": 3.2,
+      "elev": 780
+    },
+    {
+      "km": 3.9,
+      "elev": 898
+    },
+    {
+      "km": 4.2,
+      "elev": 985
+    },
+    {
+      "km": 4.4,
+      "elev": 961
+    },
+    {
+      "km": 5,
+      "elev": 793
+    },
+    {
+      "km": 5.7,
+      "elev": 760
+    },
+    {
+      "km": 6.3,
+      "elev": 751
+    },
+    {
+      "km": 7,
+      "elev": 698
+    },
+    {
+      "km": 7.6,
+      "elev": 601
+    },
+    {
+      "km": 8.3,
+      "elev": 527
+    },
+    {
+      "km": 8.4,
+      "elev": 518
+    },
+    {
+      "km": 8.5,
+      "elev": 519
+    }
+  ]
+}

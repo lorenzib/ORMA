@@ -15516,11 +15516,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-baisse-du-pape-col-de-braus": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-balade-de-l-observatoire": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -15560,16 +15555,6 @@
       "hours": 7,
       "noSunShare": 0,
       "points": 19
-    },
-    "provence-belvedere-des-chamois-roya": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-belvedere-du-chateau-valderoure": {
-      "hours": 5.3,
-      "noSunShare": 0,
-      "points": 20
     },
     "provence-bergerie-de-marignol-moustiers-sainte-marie": {
       "hours": 7.6,
@@ -15671,24 +15656,9 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-chabanas-puget-rostang": {
-      "hours": 5,
-      "noSunShare": 0.3,
-      "points": 20
-    },
-    "provence-chapelle-des-salettes-levens": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-chapelle-du-saint-pilon": {
       "hours": 4,
       "noSunShare": 0.25,
-      "points": 20
-    },
-    "provence-chapelle-notre-dame-du-plan-besseuges": {
-      "hours": 5.7,
-      "noSunShare": 0.2,
       "points": 20
     },
     "provence-chapelle-notre-dame-mezel": {
@@ -15696,33 +15666,13 @@
       "noSunShare": 0,
       "points": 13
     },
-    "provence-chapelle-saint-antoine-du-desert-la-madone": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-chapelle-saint-auxile": {
       "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
-    "provence-chapelle-saint-claude-nice": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-chapelle-saint-jean-baptiste-la-tour": {
-      "hours": 5.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "provence-chapelle-saint-jean-villars": {
       "hours": 6.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-chapelle-saint-martin-saint-vallier-de-thiey": {
-      "hours": 6,
       "noSunShare": 0,
       "points": 20
     },
@@ -15866,23 +15816,8 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-col-de-mairola-rigaud": {
-      "hours": 1.8,
-      "noSunShare": 0.6,
-      "points": 20
-    },
     "provence-col-des-cloches-barles": {
       "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-col-du-blainon-saint-etienne-de-tinee": {
-      "hours": 4,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "provence-colle-basse-le-bar-sur-loup": {
-      "hours": 6.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -15910,11 +15845,6 @@
       "hours": 7.7,
       "noSunShare": 0,
       "points": 20
-    },
-    "provence-croix-de-cabris-cabris": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 19
     },
     "provence-cucuron-vaugines-pelerinage": {
       "hours": 8.6,
@@ -15945,36 +15875,6 @@
       "hours": 7.4,
       "noSunShare": 0,
       "points": 15
-    },
-    "provence-eglise-saint-antoine-ermite-cuebris": {
-      "hours": 6.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-eglise-saint-cesaire-le-content": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-eglise-saint-michel-seranon": {
-      "hours": 8.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-eglise-saint-pierre-auvare-puget-rostang": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-eglise-saint-pierre-saint-antonin": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-eglise-sainte-rosalie-cantaron": {
-      "hours": 5.5,
-      "noSunShare": 0,
-      "points": 20
     },
     "provence-elephant-de-pierre-siou-blanc": {
       "hours": 8.5,
@@ -16286,11 +16186,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-mont-gros-roquebrune-cap-martin": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-mont-lachens-la-bastide": {
       "hours": 8,
       "noSunShare": 0,
@@ -16474,11 +16369,6 @@
     "provence-pont-des-tuves-montauroux": {
       "hours": 6.7,
       "noSunShare": 0,
-      "points": 20
-    },
-    "provence-pont-du-riolan-sallagriffon": {
-      "hours": 3.5,
-      "noSunShare": 0.1,
       "points": 20
     },
     "provence-pre-du-bois-verdaches": {
@@ -16805,11 +16695,6 @@
       "hours": 7.5,
       "noSunShare": 0,
       "points": 11
-    },
-    "provence-vue-sur-la-vallee-de-collongues-sallagriffon": {
-      "hours": 2.5,
-      "noSunShare": 0.5,
-      "points": 20
     },
     "pulfero-cai-723-chiesa-di-santandrea": {
       "hours": 5.3,

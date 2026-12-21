@@ -1,0 +1,17 @@
+// lombardy-provaglio-d-iseo-pute in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 290 from Provaglio d'Iseo up across open slopes and pastures past Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa and Imbocasso to Pute, and back the same way": "il sentiero CAI 290 da Provaglio d'Iseo su pendii aperti e pascoli passando per Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa e Imbocasso fino a Pute, e ritorno per la stessa via",
+  "CAI path 290 from Provaglio d'Iseo up across open slopes and pastures past Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa and Imbocasso to Pute, and back the same way: 12.9 km there and back with 595 m of climb, about 4 h 50.": "Il sentiero CAI 290 da Provaglio d'Iseo su pendii aperti e pascoli passando per Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa e Imbocasso fino a Pute, e ritorno per la stessa via: 12,9 km andata e ritorno con 595 m di dislivello, circa 4 h 50.",
+  "Start at Provaglio d'Iseo: 6.4 km and about 444 m up to Pute, then the same way back, about 4 h 50 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Provaglio d'Iseo: 6,4 km e circa 444 m di salita fino a Pute, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Provaglio d'Iseo, where CAI path 290 starts": "Provaglio d'Iseo, dove parte il sentiero CAI 290",
+  "Route map of Pute from Provaglio d'Iseo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Provaglio d'Iseo a Pute: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Provaglio d'Iseo, at about 216 m. The red and white signs for CAI path 290 start here.": "Parti da Provaglio d'Iseo, a circa 216 m. Qui partono i segnavia bianco-rossi del sentiero CAI 290.",
+  "Follow the signs for CAI path 290 past Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa and Imbocasso to Pute. Come back the same way.": "Segui i segnavia del sentiero CAI 290 passando per Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa e Imbocasso fino a Pute. Torna per la stessa via.",
+  "CAI path 290 signs at Provaglio d'Iseo; Chiesa di San Bernardo; Santuario della Madonna del Corno; Il Mafa; Imbocasso; Pute; back the same way.": "Segnavia del sentiero CAI 290 a Provaglio d'Iseo; Chiesa di San Bernardo; Santuario della Madonna del Corno; Il Mafa; Imbocasso; Pute; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

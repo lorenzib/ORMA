@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gorga-passo-della-purciola",
+  "distanceKm": 4.2,
+  "ascentM": 387,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 420
+    },
+    {
+      "km": 0.3,
+      "elev": 476
+    },
+    {
+      "km": 0.6,
+      "elev": 558
+    },
+    {
+      "km": 1,
+      "elev": 651
+    },
+    {
+      "km": 1.3,
+      "elev": 675
+    },
+    {
+      "km": 1.7,
+      "elev": 731
+    },
+    {
+      "km": 1.9,
+      "elev": 776
+    },
+    {
+      "km": 2,
+      "elev": 794
+    },
+    {
+      "km": 2.3,
+      "elev": 778
+    },
+    {
+      "km": 2.6,
+      "elev": 731
+    },
+    {
+      "km": 2.9,
+      "elev": 679
+    },
+    {
+      "km": 3.2,
+      "elev": 645
+    },
+    {
+      "km": 3.5,
+      "elev": 556
+    },
+    {
+      "km": 3.8,
+      "elev": 492
+    },
+    {
+      "km": 4.2,
+      "elev": 418
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+// piedmont-borella-alpe-morzone in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path L00 from Borella up through woods and clearings past Vignamaggiore, Pare, Oratorio di San Rocco and Oratorio di San Giovanni Battista to Alpe Morzone, and back the same way": "il sentiero L00 da Borella tra boschi e radure passando per Vignamaggiore, Pare, Oratorio di San Rocco e Oratorio di San Giovanni Battista fino all’Alpe Morzone, e ritorno per la stessa via",
+  "Waymarked path L00 from Borella up through woods and clearings past Vignamaggiore, Pare, Oratorio di San Rocco and Oratorio di San Giovanni Battista to Alpe Morzone, and back the same way: 9.1 km there and back with 550 m of climb, about 4 h 05.": "Il sentiero L00 da Borella tra boschi e radure passando per Vignamaggiore, Pare, Oratorio di San Rocco e Oratorio di San Giovanni Battista fino all’Alpe Morzone, e ritorno per la stessa via: 9,1 km andata e ritorno con 550 m di dislivello, circa 4 h 05.",
+  "Start at Borella: 4.5 km and about 539 m up to Alpe Morzone, then the same way back, about 4 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Borella: 4,5 km e circa 539 m di salita fino all’Alpe Morzone, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 49% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 49% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Borella, Montecrestese, where waymarked path L00 starts": "Borella, Montecrestese, dove parte il sentiero L00",
+  "Route map of Alpe Morzone from Borella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borella all’Alpe Morzone: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Borella (Montecrestese), at about 437 m. The red and white signs for waymarked path L00 start here.": "Parti da Borella (Montecrestese), a circa 437 m. Qui partono i segnavia bianco-rossi del sentiero L00.",
+  "Follow the signs for waymarked path L00 past Vignamaggiore, Pare, Oratorio di San Rocco and Oratorio di San Giovanni Battista to Alpe Morzone. Come back the same way.": "Segui i segnavia del sentiero L00 passando per Vignamaggiore, Pare, Oratorio di San Rocco e Oratorio di San Giovanni Battista fino all’Alpe Morzone. Torna per la stessa via.",
+  "Waymarked path L00 signs at Borella; Vignamaggiore; Pare; Oratorio di San Rocco; Oratorio di San Giovanni Battista; Alpe Morzone; back the same way.": "Segnavia del sentiero L00 a Borella; Vignamaggiore; Pare; Oratorio di San Rocco; Oratorio di San Giovanni Battista; Alpe Morzone; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

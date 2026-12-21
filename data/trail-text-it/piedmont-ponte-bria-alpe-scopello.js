@@ -1,0 +1,16 @@
+// piedmont-ponte-bria-alpe-scopello in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T22 from Ponte Bria up through the woods past Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao and Quarna Sotto to Alpe Scopello, and back the same way": "il sentiero T22 dal Ponte Bria nel bosco passando per Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao e Quarna Sotto fino all’Alpe Scopello, e ritorno per la stessa via",
+  "Waymarked path T22 from Ponte Bria up through the woods past Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao and Quarna Sotto to Alpe Scopello, and back the same way: 11.6 km there and back with 490 m of climb, about 4 h 10.": "Il sentiero T22 dal Ponte Bria nel bosco passando per Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao e Quarna Sotto fino all’Alpe Scopello, e ritorno per la stessa via: 11,6 km andata e ritorno con 490 m di dislivello, circa 4 h 10.",
+  "Start at Ponte Bria: 5.8 km and about 390 m up to Alpe Scopello, then the same way back, about 4 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dal Ponte Bria: 5,8 km e circa 390 m di salita fino all’Alpe Scopello, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 48% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Ponte Bria, Nonio, where waymarked path T22 starts": "Ponte Bria, Nonio, dove parte il sentiero T22",
+  "Route map of Alpe Scopello from Ponte Bria: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Bria all’Alpe Scopello: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Ponte Bria (Nonio), at about 532 m. The red and white signs for waymarked path T22 start here.": "Parti dal Ponte Bria (Nonio), a circa 532 m. Qui partono i segnavia bianco-rossi del sentiero T22.",
+  "Follow the signs for waymarked path T22 past Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao and Quarna Sotto to Alpe Scopello. Come back the same way.": "Segui i segnavia del sentiero T22 passando per Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao e Quarna Sotto fino all’Alpe Scopello. Torna per la stessa via.",
+  "Waymarked path T22 signs at Ponte Bria; Laghetti di Nonio; Vasca Vorio; Chiesa parrocchiale di San Nicolao; Quarna Sotto; Alpe Scopello; back the same way.": "Segnavia del sentiero T22 al Ponte Bria; Laghetti di Nonio; Vasca Vorio; Chiesa parrocchiale di San Nicolao; Quarna Sotto; Alpe Scopello; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

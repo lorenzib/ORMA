@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Grasso, Taleggio, where waymarked path 130B starts": "Grasso, Taleggio, dove parte il sentiero 130B",
-  "Route map of Ponte di Forcola from Grasso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Grasso al Ponte di Forcola: il tracciato e la salita, disegnati da ORMA",
+  "An arched stone fountain on a paved lane between old houses, with green hillside behind": "Una fontana in pietra ad arco su un vicolo lastricato tra case antiche, con il versante verde dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grasso (Taleggio), at about 910 m. The red and white signs for waymarked path 130B start here.": "Parti da Grasso (Taleggio), a circa 910 m. Qui partono i segnavia bianco-rossi del sentiero 130B.",
   "Follow the signs for waymarked path 130B past Oratorio di San Francesco d'Assisi, Cassinella, Ca' Corviglio and Oratorio di San Rocco to Ponte di Forcola. Come back the same way.": "Segui i segnavia del sentiero 130B passando per Oratorio di San Francesco d'Assisi, Cassinella, Ca' Corviglio e Oratorio di San Rocco fino al Ponte di Forcola. Torna per la stessa via.",
   "Waymarked path 130B signs at Grasso; Oratorio di San Francesco d'Assisi; Cassinella; Ca' Corviglio; Oratorio di San Rocco; Ponte di Forcola; back the same way.": "Segnavia del sentiero 130B a Grasso; Oratorio di San Francesco d'Assisi; Cassinella; Ca' Corviglio; Oratorio di San Rocco; Ponte di Forcola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The fountain at Grasso": "La fontana di Grasso"
 });

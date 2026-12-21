@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 27% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Alpe Premur, Casargo, where waymarked path 649A starts": "Alpe Premur, Casargo, dove parte il sentiero 649A",
-  "Route map of Cappella di San Rocco from Alpe Premur: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Premur alla Cappella di San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "A path running beside a stream past stacked firewood and a small house, in a green valley": "Un sentiero lungo un torrente accanto a cataste di legna e una casetta, in una valle verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Premur (Casargo), at about 917 m. The red and white signs for waymarked path 649A start here.": "Parti dall’Alpe Premur (Casargo), a circa 917 m. Qui partono i segnavia bianco-rossi del sentiero 649A.",
   "Follow the signs for waymarked path 649A past Piazzo, Rónk-La Fòpe, Casnèe and Roncàal to Cappella di San Rocco. Come back the same way.": "Segui i segnavia del sentiero 649A passando per Piazzo, Rónk-La Fòpe, Casnèe e Roncàal fino alla Cappella di San Rocco. Torna per la stessa via.",
   "Waymarked path 649A signs at Alpe Premur; Piazzo; Rónk-La Fòpe; Casnèe; Roncàal; Cappella di San Rocco; back the same way.": "Segnavia del sentiero 649A all’Alpe Premur; Piazzo; Rónk-La Fòpe; Casnèe; Roncàal; Cappella di San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path beside the stream below Alpe Premur": "Il sentiero lungo il torrente sotto l'Alpe Premur"
 });

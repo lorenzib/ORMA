@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "morino-osmcai-b-morino-vecchio",
+  "distanceKm": 8.3,
+  "ascentM": 232,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 647
+    },
+    {
+      "km": 0.6,
+      "elev": 659
+    },
+    {
+      "km": 1.3,
+      "elev": 587
+    },
+    {
+      "km": 1.9,
+      "elev": 592
+    },
+    {
+      "km": 2.5,
+      "elev": 585
+    },
+    {
+      "km": 3.2,
+      "elev": 581
+    },
+    {
+      "km": 3.8,
+      "elev": 511
+    },
+    {
+      "km": 4.3,
+      "elev": 511
+    },
+    {
+      "km": 4.4,
+      "elev": 505
+    },
+    {
+      "km": 5,
+      "elev": 577
+    },
+    {
+      "km": 5.6,
+      "elev": 575
+    },
+    {
+      "km": 6.2,
+      "elev": 600
+    },
+    {
+      "km": 6.8,
+      "elev": 577
+    },
+    {
+      "km": 7.5,
+      "elev": 651
+    },
+    {
+      "km": 8.1,
+      "elev": 643
+    },
+    {
+      "km": 8.3,
+      "elev": 647
+    }
+  ]
+}

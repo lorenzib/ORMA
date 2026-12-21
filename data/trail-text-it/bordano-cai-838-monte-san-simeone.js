@@ -10,10 +10,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Interneppo": "Il parcheggio di Interneppo",
-  "Route map of Monte San Simeone from Interneppo: its line and its climb, drawn by ORMA": "Mappa del percorso Monte San Simeone da Interneppo: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake in a green valley seen through an old stone doorway": "Un lago turchese in una valle verde visto attraverso una vecchia porta di pietra",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Interneppo (about 269 m), where CAI path 838 begins.": "Parti dal parcheggio di Interneppo (circa 269 m), dove inizia il sentiero CAI 838.",
   "Follow the red and white signs for CAI path 838 towards Monte San Simeone. On the way the path passes Belvedere Tucjar after about 2.3 km and Batteria permanente del Monte Festa after about 3.9 km. It reaches Monte San Simeone (about 991 m) after 4.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 838 in direzione del Monte San Simeone. Lungo il percorso il sentiero passa per il Belvedere Tucjar dopo circa 2,3 km e per Batteria permanente del Monte Festa dopo circa 3,9 km. Arriva al Monte San Simeone (circa 991 m) dopo 4,1 km. Torna per la stessa via.",
   "CAI 838 signs from Interneppo; past Belvedere Tucjar; past Batteria permanente del Monte Festa; on to Monte San Simeone; back the same way.": "Segnavia CAI 838 da Interneppo; oltre il Belvedere Tucjar; oltre Batteria permanente del Monte Festa; fino al Monte San Simeone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Cavazzo through a doorway of the Forte di Monte Festa": "Il lago di Cavazzo da una porta del Forte di Monte Festa"
 });

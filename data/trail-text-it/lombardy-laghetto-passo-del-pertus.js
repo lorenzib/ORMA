@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Laghetto, Costa Valle Imagna, where the waymarked path starts": "Laghetto, Costa Valle Imagna, dove parte il sentiero segnato",
-  "Route map of Passo del Pertüs from Laghetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laghetto al Passo del Pertüs: il tracciato e la salita, disegnati da ORMA",
+  "A small wooden footbridge on the path through a green wood": "Una piccola passerella in legno sul sentiero in un bosco verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Laghetto (Costa Valle Imagna), at about 1,301 m. The red and white signs for the waymarked path start here.": "Parti da Laghetto (Costa Valle Imagna), a circa 1.301 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Passo di Forcella Alta, Forcella Alta, Rasmi and Pertusino to Passo del Pertüs. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Passo di Forcella Alta, Forcella Alta, Rasmi e Pertusino fino al Passo del Pertüs. Torna per la stessa via.",
   "The waymarked path signs at Laghetto; Passo di Forcella Alta; Forcella Alta; Rasmi; Pertusino; Passo del Pertüs; back the same way.": "Segnavia del sentiero segnato a Laghetto; Passo di Forcella Alta; Forcella Alta; Rasmi; Pertusino; Passo del Pertüs; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The footbridge below Passo del Pertüs": "La passerella sotto il Passo del Pertüs"
 });

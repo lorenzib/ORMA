@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ossuccio-gaggio",
+  "distanceKm": 3.6,
+  "ascentM": 445,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 310
+    },
+    {
+      "km": 0.3,
+      "elev": 377
+    },
+    {
+      "km": 0.6,
+      "elev": 436
+    },
+    {
+      "km": 0.8,
+      "elev": 507
+    },
+    {
+      "km": 1.1,
+      "elev": 569
+    },
+    {
+      "km": 1.4,
+      "elev": 652
+    },
+    {
+      "km": 1.7,
+      "elev": 720
+    },
+    {
+      "km": 1.8,
+      "elev": 756
+    },
+    {
+      "km": 1.9,
+      "elev": 725
+    },
+    {
+      "km": 2.2,
+      "elev": 645
+    },
+    {
+      "km": 2.5,
+      "elev": 578
+    },
+    {
+      "km": 2.8,
+      "elev": 507
+    },
+    {
+      "km": 3,
+      "elev": 438
+    },
+    {
+      "km": 3.3,
+      "elev": 360
+    },
+    {
+      "km": 3.6,
+      "elev": 312
+    }
+  ]
+}

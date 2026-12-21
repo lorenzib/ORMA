@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-olla-inferiore-rocca-rubat",
+  "distanceKm": 7.3,
+  "ascentM": 640,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 840
+    },
+    {
+      "km": 0.6,
+      "elev": 954
+    },
+    {
+      "km": 1.1,
+      "elev": 983
+    },
+    {
+      "km": 1.7,
+      "elev": 1033
+    },
+    {
+      "km": 2.2,
+      "elev": 1148
+    },
+    {
+      "km": 2.8,
+      "elev": 1277
+    },
+    {
+      "km": 3.3,
+      "elev": 1330
+    },
+    {
+      "km": 3.6,
+      "elev": 1393
+    },
+    {
+      "km": 3.8,
+      "elev": 1381
+    },
+    {
+      "km": 4.3,
+      "elev": 1272
+    },
+    {
+      "km": 4.9,
+      "elev": 1192
+    },
+    {
+      "km": 5.5,
+      "elev": 1068
+    },
+    {
+      "km": 6,
+      "elev": 975
+    },
+    {
+      "km": 6.6,
+      "elev": 986
+    },
+    {
+      "km": 7.1,
+      "elev": 864
+    },
+    {
+      "km": 7.3,
+      "elev": 840
+    }
+  ]
+}
