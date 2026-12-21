@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-prato-piccolo-pietre-scagliose",
+  "distanceKm": 2.3,
+  "ascentM": 129,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1515
+    },
+    {
+      "km": 0.2,
+      "elev": 1529
+    },
+    {
+      "km": 0.4,
+      "elev": 1539
+    },
+    {
+      "km": 0.5,
+      "elev": 1574
+    },
+    {
+      "km": 0.7,
+      "elev": 1599
+    },
+    {
+      "km": 0.9,
+      "elev": 1628
+    },
+    {
+      "km": 1,
+      "elev": 1647
+    },
+    {
+      "km": 1.2,
+      "elev": 1649
+    },
+    {
+      "km": 1.4,
+      "elev": 1632
+    },
+    {
+      "km": 1.6,
+      "elev": 1603
+    },
+    {
+      "km": 1.8,
+      "elev": 1575
+    },
+    {
+      "km": 1.9,
+      "elev": 1543
+    },
+    {
+      "km": 2.1,
+      "elev": 1529
+    },
+    {
+      "km": 2.3,
+      "elev": 1517
+    }
+  ]
+}

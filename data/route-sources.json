@@ -32049,6 +32049,342 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "emilia-osm-prato-spilla-monte-sillara": {
+      "url": "https://www.openstreetmap.org/relation/8370439",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "705: Prato Spilla – Percorso 711C",
+      "quote": "705 · Prato Spilla – Percorso 711C · difficoltà E · 5.2 km · salita 495 m · tempo 1:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-lagoni-rocca-pumaccioletto": {
+      "url": "https://www.openstreetmap.org/relation/8370448",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "711A: Lagoni – Rocca Pumaccioletto",
+      "quote": "711A · Lagoni – Rocca Pumaccioletto · difficoltà E · 1.8 km · salita 310 m · tempo 1:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-prato-spilla-lago-verdarolo": {
+      "url": "https://www.openstreetmap.org/relation/8761922",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "701: Strada di Prato Spilla – Lago Verdarolo",
+      "quote": "701 · Strada di Prato Spilla – Lago Verdarolo · difficoltà T · 1.6 km · salita 165 m · tempo 0:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-connio-delle-cascine-monte-oramara": {
+      "url": "https://www.openstreetmap.org/relation/9901818",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "131: Connio delle Cascine – Percorso Fie Palla Gialla",
+      "quote": "131 · Connio delle Cascine – Percorso Fie Palla Gialla · difficoltà E · 3.7 km · salita 516 m · tempo 2:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-casale-le-piane": {
+      "url": "https://www.openstreetmap.org/relation/9902090",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "135A: Casale – Le Piane",
+      "quote": "135A · Casale – Le Piane · difficoltà E · 1.2 km · salita 268 m · tempo 0:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-cappelletta-di-pej-pej": {
+      "url": "https://www.openstreetmap.org/relation/9943805",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "121A: Cappelletta di Pej – Pej",
+      "quote": "121A · Cappelletta di Pej – Pej · difficoltà E · 1.3 km · salita 284 m · tempo 1:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-torrio-pietre-sorelle": {
+      "url": "https://www.openstreetmap.org/relation/9954121",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "107A: Torrio – Percorso 107",
+      "quote": "107A · Torrio – Percorso 107 · difficoltà E · 0.81 km · salita 15 m · tempo 0:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-ravezza-monte-torletto": {
+      "url": "https://www.openstreetmap.org/relation/9958012",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "855: Percorso 855A – Ravezza",
+      "quote": "855 · Percorso 855A – Ravezza · difficoltà E · 4.4 km · salita 564 m · tempo 2:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-zalloni-foce-tre-confini": {
+      "url": "https://www.openstreetmap.org/relation/9975636",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "847: Zalloni – Foce Tre Confini",
+      "quote": "847 · Zalloni – Foce Tre Confini · difficoltà E · 4.2 km · salita 682 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-case-carlinetti-monte-croce-di-ferro": {
+      "url": "https://www.openstreetmap.org/relation/10034586",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "833C: Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00)",
+      "quote": "833C · Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00) · difficoltà T · 3.4 km · salita 330 m · tempo 1:20",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-case-vighen-pian-del-lago": {
+      "url": "https://www.openstreetmap.org/relation/10034591",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "833D: Case Vighen – Pian del Lago (Percorso 833)",
+      "quote": "833D · Case Vighen – Pian del Lago (Percorso 833) · difficoltà E · 3.1 km · salita 125 m · tempo 1:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-san-pietro-il-poggio": {
+      "url": "https://www.openstreetmap.org/relation/10034794",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "851A: San Pietro (Chiesa) – Pradetto Est",
+      "quote": "851A · San Pietro (Chiesa) – Pradetto Est · difficoltà E · 4.4 km · salita 410 m · tempo 1:35",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-perotti-lago-moo": {
+      "url": "https://www.openstreetmap.org/relation/10043339",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "023: Perotti – Lago Moo",
+      "quote": "023 · Perotti – Lago Moo · difficoltà E · 6.0 km · salita 671 m · tempo 2:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-la-rocca-cerri": {
+      "url": "https://www.openstreetmap.org/relation/10043368",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "023A: La Rocca – Percorso 023",
+      "quote": "023A · La Rocca – Percorso 023 · difficoltà E · 0.78 km · salita 57 m · tempo 0:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-lagobisione-loop": {
+      "url": "https://www.openstreetmap.org/relation/10047610",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "149: Lagobisione – Lagobisione",
+      "quote": "149 · Lagobisione – Lagobisione · difficoltà E · 4.6 km · salita 553 m · tempo 2:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-teruzzi-colle-il-castellaccio": {
+      "url": "https://www.openstreetmap.org/relation/10057597",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "905: Teruzzi – Colle il Castellaccio",
+      "quote": "905 · Teruzzi – Colle il Castellaccio · difficoltà E · 2.9 km · salita 318 m · tempo 1:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-vezzolacca-monte-lucchi": {
+      "url": "https://www.openstreetmap.org/relation/10066243",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "927: Vezzolacca – Percorso 925",
+      "quote": "927 · Vezzolacca – Percorso 925 · difficoltà E · 1.5 km · salita 305 m · tempo 1:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-carpaneto-la-cala": {
+      "url": "https://www.openstreetmap.org/relation/10071918",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "833A: La Cala’ – Carpaneto (percorso 833)",
+      "quote": "833A · La Cala’ – Carpaneto (percorso 833) · difficoltà T · 6.8 km · salita 500 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-castello-di-ravarano-loop": {
+      "url": "https://www.openstreetmap.org/relation/10075546",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "770: Castello di Ravarano – Castello di Ravarano",
+      "quote": "770 · Castello di Ravarano – Castello di Ravarano · difficoltà E · 5.3 km · salita 606 m · tempo 3:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-agna-monte-caio": {
+      "url": "https://www.openstreetmap.org/relation/10080375",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "737A: Agna – Monte Caio",
+      "quote": "737A · Agna – Monte Caio · difficoltà E · 5.4 km · salita 710 m · tempo 3:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-sommogroppo-san-matteo": {
+      "url": "https://www.openstreetmap.org/relation/10080910",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "753: Sommogroppo – Percorso 737",
+      "quote": "753 · Sommogroppo – Percorso 737 · difficoltà E · 3.5 km · salita 690 m · tempo 2:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-schia-monte-caio": {
+      "url": "https://www.openstreetmap.org/relation/10081168",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "732: Monte Caio – Strada Comunale Musiara Sup. Schia",
+      "quote": "732 · Monte Caio – Strada Comunale Musiara Sup. Schia · difficoltà E · 2.8 km · salita 325 m · tempo 1:00",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-caneso-monte-orocco": {
+      "url": "https://www.openstreetmap.org/relation/11044859",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "827B: Caneso – Monte Orocco",
+      "quote": "827B · Caneso – Monte Orocco · difficoltà E · 3.4 km · salita 510 m · tempo 1:30 · codice HPRO827B",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-ferriere-lago-bino": {
+      "url": "https://www.openstreetmap.org/relation/11173669",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "021: Ferriere – Lago Bino",
+      "quote": "021 · Ferriere – Lago Bino · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia": {
+      "url": "https://www.openstreetmap.org/relation/12127411",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "923A: Percorso 923 – Strada della Bocchetta",
+      "quote": "923A · Percorso 923 – Strada della Bocchetta · difficoltà E · 0.99 km · salita 118 m · tempo 0:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-case-ughi-monte-milano": {
+      "url": "https://www.openstreetmap.org/relation/12559348",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "VLA: Case Ughi – Monte Milano",
+      "quote": "VLA · Case Ughi – Monte Milano · difficoltà E · 2.7 km · salita 260 m",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-case-gelana-carniglia": {
+      "url": "https://www.openstreetmap.org/relation/13806390",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "827C: Gelana (Percorso 827) – Carniglia",
+      "quote": "827C · Gelana (Percorso 827) – Carniglia · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-vico-scurano": {
+      "url": "https://www.openstreetmap.org/relation/13966904",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "757: Vico di Mediano – Scurano Mercato",
+      "quote": "757 · Vico di Mediano – Scurano Mercato · difficoltà T · 3.4 km · salita 300 m · tempo 1:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-pineta-di-scurano-monte-castellaro": {
+      "url": "https://www.openstreetmap.org/relation/13986752",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "762B: Pineta di Scurano – Percorso 762A",
+      "quote": "762B · Pineta di Scurano – Percorso 762A · difficoltà E · 3.8 km · salita 340 m · tempo 1:40",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-ca-caroti-borlino": {
+      "url": "https://www.openstreetmap.org/relation/13987937",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "765: Ca’ Caroti – Borlino",
+      "quote": "765 · Ca’ Caroti – Borlino · difficoltà E · 1.6 km · tempo 0:30",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-bardi-boioni": {
+      "url": "https://www.openstreetmap.org/relation/17999929",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "803H: Piazza Vittoria, Bardi – Boioni",
+      "quote": "803H · Piazza Vittoria, Bardi – Boioni · difficoltà E · 1.5 km · salita 269 m · tempo 0:55",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-selvola-rocchetta-di-selvola": {
+      "url": "https://www.openstreetmap.org/relation/18239175",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "821D: Selvola – Rocchetta di Selvola",
+      "quote": "821D · Selvola – Rocchetta di Selvola · difficoltà T · 1.4 km · salita 119 m · tempo 0:35",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-signatico-monte-montagnana": {
+      "url": "https://www.openstreetmap.org/relation/18571747",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "746: Signatico – Monte Montagnana",
+      "quote": "746 · Signatico – Monte Montagnana · difficoltà E · 3.5 km · salita 415 m · tempo 1:50",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-costa-dei-cerri-tollarolo": {
+      "url": "https://www.openstreetmap.org/relation/19399252",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "825E: Costa dei Cerri – Tollarolo",
+      "quote": "825E · Costa dei Cerri – Tollarolo · difficoltà T",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-compiano-sambuceto": {
+      "url": "https://www.openstreetmap.org/relation/19400010",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "815B: Compiano – Sambuceto",
+      "quote": "815B · Compiano – Sambuceto · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-porcigatone-costa-dei-rossi": {
+      "url": "https://www.openstreetmap.org/relation/20462214",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "840B: porcigatone chiesa – costa dei rossi",
+      "quote": "840B · porcigatone chiesa – costa dei rossi · difficoltà E · 5.2 km · salita 280 m · tempo 1:40",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-casale-di-tornolo-casoni": {
+      "url": "https://www.openstreetmap.org/relation/21141082",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "857: Casale di Tornolo – Strada delle Ferdane",
+      "quote": "857 · Casale di Tornolo – Strada delle Ferdane · difficoltà E · 1.6 km · salita 220 m · tempo 0:40",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-vanini-passo-di-pian-pintardo": {
+      "url": "https://www.openstreetmap.org/relation/21141086",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "857B: Vanini – Passo di Pian Pintardo",
+      "quote": "857B · Vanini – Passo di Pian Pintardo · difficoltà E · 3.4 km · salita 295 m · tempo 1:10",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-alpe-mulini-della-sissuola": {
+      "url": "https://www.openstreetmap.org/relation/21857946",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "827D: Alpe – mulini della Sissuola",
+      "quote": "827D · Alpe – mulini della Sissuola · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-prato-piccolo-pietre-scagliose": {
+      "url": "https://www.openstreetmap.org/relation/23124116",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "821F: Prato Piccolo (sud) – Pietre Scagliose",
+      "quote": "821F · Prato Piccolo (sud) – Pietre Scagliose · difficoltà E · 1.17 km · salita 140 m · tempo 28:35",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-fontanigorda-bosco-delle-fate": {
+      "url": "https://www.openstreetmap.org/relation/13834607",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "226: Fontanigorda – Bosco delle Fate",
+      "quote": "226 · Fontanigorda – Bosco delle Fate · difficoltà E · 1.958 km · salita 150 m · tempo 1:00 · codice GGEB22693PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
+    },
+    "emilia-osm-passo-della-forcella-passo-delle-lame": {
+      "url": "https://www.openstreetmap.org/relation/163211",
+      "publisher": "CAI waymarked paths of the Piacenza and Parma Apennines (Rete Escursionistica Emilia-Romagna), as mapped on OpenStreetMap",
+      "name": "AV32: Passo della Forcella – Passo delle Lame",
+      "quote": "AV32 · Passo della Forcella – Passo delle Lame · difficoltà E · codice GGEB39901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T15:00:00.000Z"
     }
   }
 }

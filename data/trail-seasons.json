@@ -9993,6 +9993,516 @@
         "highPoint": 953
       }
     },
+    "emilia-osm-agna-monte-caio": {
+      "highPoint": 1499,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1499
+      }
+    },
+    "emilia-osm-alpe-mulini-della-sissuola": {
+      "highPoint": 865,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 865
+      }
+    },
+    "emilia-osm-bardi-boioni": {
+      "highPoint": 858,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 858
+      }
+    },
+    "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia": {
+      "highPoint": 914,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 914
+      }
+    },
+    "emilia-osm-ca-caroti-borlino": {
+      "highPoint": 820,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 820
+      }
+    },
+    "emilia-osm-caneso-monte-orocco": {
+      "highPoint": 1352,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1352
+      }
+    },
+    "emilia-osm-cappelletta-di-pej-pej": {
+      "highPoint": 1439,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1439
+      }
+    },
+    "emilia-osm-carpaneto-la-cala": {
+      "highPoint": 1100,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1100
+      }
+    },
+    "emilia-osm-casale-di-tornolo-casoni": {
+      "highPoint": 937,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 937
+      }
+    },
+    "emilia-osm-casale-le-piane": {
+      "highPoint": 898,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 898
+      }
+    },
+    "emilia-osm-case-carlinetti-monte-croce-di-ferro": {
+      "highPoint": 1135,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1135
+      }
+    },
+    "emilia-osm-case-gelana-carniglia": {
+      "highPoint": 711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 711
+      }
+    },
+    "emilia-osm-case-ughi-monte-milano": {
+      "highPoint": 694,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 694
+      }
+    },
+    "emilia-osm-case-vighen-pian-del-lago": {
+      "highPoint": 963,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 963
+      }
+    },
+    "emilia-osm-castello-di-ravarano-loop": {
+      "highPoint": 1111,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1111
+      }
+    },
+    "emilia-osm-compiano-sambuceto": {
+      "highPoint": 790,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 790
+      }
+    },
+    "emilia-osm-connio-delle-cascine-monte-oramara": {
+      "highPoint": 1508,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1508
+      }
+    },
+    "emilia-osm-costa-dei-cerri-tollarolo": {
+      "highPoint": 621,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 621
+      }
+    },
+    "emilia-osm-ferriere-lago-bino": {
+      "highPoint": 1318,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1318
+      }
+    },
+    "emilia-osm-fontanigorda-bosco-delle-fate": {
+      "highPoint": 925,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 925
+      }
+    },
+    "emilia-osm-la-rocca-cerri": {
+      "highPoint": 843,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 843
+      }
+    },
+    "emilia-osm-lagobisione-loop": {
+      "highPoint": 937,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 937
+      }
+    },
+    "emilia-osm-lagoni-rocca-pumaccioletto": {
+      "highPoint": 1623,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1623
+      }
+    },
+    "emilia-osm-passo-della-forcella-passo-delle-lame": {
+      "highPoint": 1304,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1304
+      }
+    },
+    "emilia-osm-perotti-lago-moo": {
+      "highPoint": 1124,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1124
+      }
+    },
+    "emilia-osm-pineta-di-scurano-monte-castellaro": {
+      "highPoint": 800,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 800
+      }
+    },
+    "emilia-osm-porcigatone-costa-dei-rossi": {
+      "highPoint": 744,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 744
+      }
+    },
+    "emilia-osm-prato-piccolo-pietre-scagliose": {
+      "highPoint": 1649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1649
+      }
+    },
+    "emilia-osm-prato-spilla-lago-verdarolo": {
+      "highPoint": 1393,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1393
+      }
+    },
+    "emilia-osm-prato-spilla-monte-sillara": {
+      "highPoint": 1791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1791
+      }
+    },
+    "emilia-osm-ravezza-monte-torletto": {
+      "highPoint": 1233,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1233
+      }
+    },
+    "emilia-osm-san-pietro-il-poggio": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
+      }
+    },
+    "emilia-osm-schia-monte-caio": {
+      "highPoint": 1546,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1546
+      }
+    },
+    "emilia-osm-selvola-rocchetta-di-selvola": {
+      "highPoint": 1096,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1096
+      }
+    },
+    "emilia-osm-signatico-monte-montagnana": {
+      "highPoint": 1302,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1302
+      }
+    },
+    "emilia-osm-sommogroppo-san-matteo": {
+      "highPoint": 1420,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1420
+      }
+    },
+    "emilia-osm-teruzzi-colle-il-castellaccio": {
+      "highPoint": 1257,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1257
+      }
+    },
+    "emilia-osm-torrio-pietre-sorelle": {
+      "highPoint": 1193,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1193
+      }
+    },
+    "emilia-osm-vanini-passo-di-pian-pintardo": {
+      "highPoint": 1165,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1165
+      }
+    },
+    "emilia-osm-vezzolacca-monte-lucchi": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
+      }
+    },
+    "emilia-osm-vico-scurano": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
+    "emilia-osm-zalloni-foce-tre-confini": {
+      "highPoint": 1408,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1408
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {

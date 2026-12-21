@@ -317887,6 +317887,2831 @@
       ],
       startPoint: { lat: 46.108137, lng: 9.902491, label: "Vedello, Piateda, where waymarked path 251 starts" },
       desc: "Waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way: 11.0 km there and back with 570 m of climb, about 4 h 25."
+    },
+    'emilia-osm-prato-spilla-monte-sillara': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “705: Prato Spilla – Percorso 711C”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Monchio delle Corti (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 705 (relation 8370439, kept by the Club Alpino Italiano (CAI)), 5.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1350 to 1790 m; DIN 33466). No overlap with any ORMA walk. Shade 23%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prato Spilla – Monte Sillara (Monchio delle Corti)",
+      distance: 10.29,
+      elevation: 530,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 705 runs one way, from Prato Spilla to Monte Sillara (5.1 km). ORMA walks it there and back on the same path: 10.3 km with 530 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Prato Spilla. Path 705 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 705 to Monte Sillara. Come back the same way.",
+        "switches": "Path 705 waymarks from Prato Spilla; Monte Sillara; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 705 (relation 8370439), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8370439",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.1 km from Prato Spilla, where path 705 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 705 from Prato Spilla to Monte Sillara, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 705 one way: 5.1 km from Prato Spilla (about 1350 m) to Monte Sillara (about 1790 m), grade E. There and back on the same path: 10.3 km with 530 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.2 km, 495 m of climb, 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 705 (relation 8370439), 705: Prato Spilla – Percorso 711C",
+          "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali (DCC 11 of 12 March 2022), art. 27 c. 1: “obbligo di utilizzare sempre il guinzaglio ad una misura non superiore a mt. 1,50 per i cani condotti nelle aree urbane e nei luoghi aperti al pubblico”.",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 23,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of path 705 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist"],
+      terrainType: "Path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "Path on path 705, waymarked by the Club Alpino Italiano (CAI), grade E: from Prato Spilla (about 1350 m) to Monte Sillara (about 1790 m), between 1350 m and 1790 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Monchio delle Corti’s animal regulation requires it in built-up areas and places open to the public (art. 27).",
+      tips: "Start at Prato Spilla: 5.1 km and about 490 m up to Monte Sillara, then the same way back, about 4 h 05 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 705: 705: Prato Spilla – Percorso 711C (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8370439" },
+        { label: "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali", url: "https://servizionline.hspromilaprod.hypersicapp.net/cmsmonchiocorti/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?CP=3&CDOC=193" },
+        { label: "OpenStreetMap hiking route 705 (relation 8370439), the waymarked line", url: "https://www.openstreetmap.org/relation/8370439" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.360786, lng: 10.110475, label: "Prato Spilla, where path 705 starts" },
+      desc: "Path 705 from Prato Spilla to Monte Sillara, through the woods and open slopes of the Val Cedra: 10.3 km there and back with 530 m of climb, about 4 h 05."
+    },
+    'emilia-osm-lagoni-rocca-pumaccioletto': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “711A: Lagoni – Rocca Pumaccioletto”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Corniglio, Monchio delle Corti (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 711A (relation 8370448, kept by the Club Alpino Italiano (CAI)), 1.8 km one way, chained with no gaps and drawn from the other end, so it starts at Lagoni; figures measured by ORMA (EU-DEM 25 m: 1350 to 1620 m; DIN 33466). No overlap with any ORMA walk. Shade 93%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lagoni – Rocca Pumaccioletto (Corniglio, Monchio delle Corti)",
+      distance: 3.55,
+      elevation: 268,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 711A runs one way, from Lagoni to Rocca Pumaccioletto (1.8 km). ORMA walks it there and back on the same path: 3.6 km with 268 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lagoni. Path 711A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 711A to Rocca Pumaccioletto. Come back the same way.",
+        "switches": "Path 711A waymarks from Lagoni; Rocca Pumaccioletto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 711A (relation 8370448), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8370448",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from Lagoni, where path 711A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 711A from Lagoni to Rocca Pumaccioletto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 711A one way: 1.8 km from Lagoni (about 1350 m) to Rocca Pumaccioletto (about 1620 m), grade E. There and back on the same path: 3.6 km with 268 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.8 km, 310 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 711A (relation 8370448), 711A: Lagoni – Rocca Pumaccioletto",
+          "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali (DCC 11 of 12 March 2022), art. 27 c. 1: “obbligo di utilizzare sempre il guinzaglio ad una misura non superiore a mt. 1,50 per i cani condotti nelle aree urbane e nei luoghi aperti al pubblico”.",
+          "No commune dog rule found online for Corniglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 93,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 711A, waymarked by the Club Alpino Italiano (CAI), grade E: from Lagoni (about 1350 m) to Rocca Pumaccioletto (about 1620 m), between 1350 m and 1620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Monchio delle Corti’s animal regulation requires it in built-up areas and places open to the public (art. 27).",
+      tips: "Start at Lagoni: 1.8 km and about 270 m up to Rocca Pumaccioletto, then the same way back, about 1 h 50 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 711A: 711A: Lagoni – Rocca Pumaccioletto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8370448" },
+        { label: "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali", url: "https://servizionline.hspromilaprod.hypersicapp.net/cmsmonchiocorti/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?CP=3&CDOC=193" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 711A (relation 8370448), the waymarked line", url: "https://www.openstreetmap.org/relation/8370448" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.390746, lng: 10.047916, label: "Lagoni, where path 711A starts" },
+      desc: "Path 711A from Lagoni to Rocca Pumaccioletto, through the woods and open slopes of the upper Val Parma: 3.6 km there and back with 268 m of climb, about 1 h 50."
+    },
+    'emilia-osm-prato-spilla-lago-verdarolo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “701: Strada di Prato Spilla – Lago Verdarolo”, drawn on 2 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Monchio delle Corti (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 701 (relation 8761922, kept by the Club Alpino Italiano - Sezione di Parma - solo il tratto entro i confini del Parco Nazionale dell’Appennino Tosco Emiliano), 1.6 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1210 to 1390 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prato Spilla – Lago Verdarolo (Monchio delle Corti)",
+      distance: 1.57,
+      elevation: 178,
+      hours: '0.75',
+      routeShape: 'loop',
+      routeShapeNote: "Path 701 is a loop from Prato Spilla: 1.6 km with 178 m of climb, about 45 min, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Prato Spilla. Path 701 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 701 round the loop and back to Prato Spilla.",
+        "switches": "Path 701 waymarks from Prato Spilla; back to Prato Spilla.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 701 (relation 8761922), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/8761922",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 1.6 km from Prato Spilla, where path 701 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 2 OSM ways along the published line, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 701 round the loop from Prato Spilla and back to the start, as the Club Alpino Italiano - Sezione di Parma - solo il tratto entro i confini del Parco Nazionale dell’Appennino Tosco Emiliano numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 701, a loop from Prato Spilla: 1.6 km with 178 m of climb, between about 1210 m and 1390 m, grade T, about 45 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km, 165 m of climb, 0:45 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 701 (relation 8761922), 701: Strada di Prato Spilla – Lago Verdarolo",
+          "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali (DCC 11 of 12 March 2022), art. 27 c. 1: “obbligo di utilizzare sempre il guinzaglio ad una misura non superiore a mt. 1,50 per i cani condotti nelle aree urbane e nei luoghi aperti al pubblico”.",
+          "OpenStreetMap ways along the board’s line (2 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 701, waymarked by the Club Alpino Italiano - Sezione di Parma - solo il tratto entro i confini del Parco Nazionale dell’Appennino Tosco Emiliano, grade T: a loop from Prato Spilla (about 1210 m), between 1210 m and 1390 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m: Monchio delle Corti’s animal regulation requires it in built-up areas and places open to the public (art. 27).",
+      tips: "Start at Prato Spilla: the loop is 1.6 km with about 180 m of climb, about 45 min in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 701: 701: Strada di Prato Spilla – Lago Verdarolo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/8761922" },
+        { label: "Comune di Monchio delle Corti: Regolamento per la tutela ed il benessere degli animali", url: "https://servizionline.hspromilaprod.hypersicapp.net/cmsmonchiocorti/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?CP=3&CDOC=193" },
+        { label: "OpenStreetMap hiking route 701 (relation 8761922), the waymarked line", url: "https://www.openstreetmap.org/relation/8761922" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.368753, lng: 10.128476, label: "Prato Spilla, where path 701 starts" },
+      desc: "A loop on path 701 from Prato Spilla, through the woods and open slopes of the Val Cedra: 1.6 km with 178 m of climb, about 45 min."
+    },
+    'emilia-osm-connio-delle-cascine-monte-oramara': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “131: Connio delle Cascine – Percorso Fie Palla Gialla”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ottone, Rezzoaglio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 131 (relation 9901818, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1040 to 1510 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Connio delle Cascine – Monte Oramara (Ottone, Rezzoaglio)",
+      distance: 6.88,
+      elevation: 468,
+      hours: '3.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 131 runs one way, from Connio delle Cascine to Monte Oramara (3.4 km). ORMA walks it there and back on the same path: 6.9 km with 468 m of climb, about 3 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Connio delle Cascine. Path 131 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 131 to Monte Oramara. Come back the same way.",
+        "switches": "Path 131 waymarks from Connio delle Cascine; Monte Oramara; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 131 (relation 9901818), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9901818",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Connio delle Cascine, where path 131 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 6.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 131 from Connio delle Cascine to Monte Oramara, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 131 one way: 3.4 km from Connio delle Cascine (about 1040 m) to Monte Oramara (about 1510 m), grade E. There and back on the same path: 6.9 km with 468 m of climb in all, about 3 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.7 km, 516 m of climb, 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 131 (relation 9901818), 131: Connio delle Cascine – Percorso Fie Palla Gialla",
+          "No commune dog rule found online for Ottone and Rezzoaglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.9 km of path 131 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 131, waymarked by the Club Alpino Italiano (CAI), grade E: from Connio delle Cascine (about 1040 m) to Monte Oramara (about 1510 m), between 1040 m and 1510 m, past Monte Oramara.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ottone and Rezzoaglio publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Connio delle Cascine: 3.4 km and about 470 m up to Monte Oramara, then the same way back, about 3 h 20 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 131: 131: Connio delle Cascine – Percorso Fie Palla Gialla (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9901818" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 131 (relation 9901818), the waymarked line", url: "https://www.openstreetmap.org/relation/9901818" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.595848, lng: 9.385672, label: "Connio delle Cascine, where path 131 starts" },
+      desc: "Path 131 from Connio delle Cascine to Monte Oramara, through the woods and open slopes of the Val Trebbia: 6.9 km there and back with 468 m of climb, about 3 h 20."
+    },
+    'emilia-osm-casale-le-piane': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “135A: Casale – Le Piane”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Cerignale (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 210 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 135A (relation 9902090, kept by the Club Alpino Italiano (CAI)), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 650 to 900 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casale – Le Piane (Cerignale)",
+      distance: 2.4,
+      elevation: 255,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 135A runs one way, from Casale to Le Piane (1.2 km). ORMA walks it there and back on the same path: 2.4 km with 255 m of climb, about 1 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casale. Path 135A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 135A to Le Piane. Come back the same way.",
+        "switches": "Path 135A waymarks from Casale; Le Piane; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 135A (relation 9902090), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9902090",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from Casale, where path 135A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 135A from Casale to Le Piane, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 135A one way: 1.2 km from Casale (about 650 m) to Le Piane (about 900 m), grade E. There and back on the same path: 2.4 km with 255 m of climb in all, about 1 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.2 km, 268 m of climb, 0:45 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 135A (relation 9902090), 135A: Casale – Le Piane",
+          "No commune dog rule found online for Cerignale, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path crosses or briefly follows a road (about 210 m): keep your dog on a short lead there"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 135A, waymarked by the Club Alpino Italiano (CAI), grade E: from Casale (about 650 m) to Le Piane (about 900 m), between 650 m and 900 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Cerignale publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Casale: 1.2 km and about 260 m up to Le Piane, then the same way back, about 1 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 135A: 135A: Casale – Le Piane (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9902090" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 135A (relation 9902090), the waymarked line", url: "https://www.openstreetmap.org/relation/9902090" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.673853, lng: 9.368057, label: "Casale, where path 135A starts" },
+      desc: "Path 135A from Casale to Le Piane, through the woods and open slopes of the Val Trebbia: 2.4 km there and back with 255 m of climb, about 1 h 40."
+    },
+    'emilia-osm-cappelletta-di-pej-pej': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “121A: Cappelletta di Pej – Pej”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Zerba (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (20%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 121A (relation 9943805, kept by the Club Alpino Italiano (CAI)), 1.4 km one way, chained with no gaps and drawn from the other end, so it starts at Cappelletta di Pej; figures measured by ORMA (EU-DEM 25 m: 1180 to 1440 m; DIN 33466). No overlap with any ORMA walk. Shade 79%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cappelletta di Pej – Pej (Zerba)",
+      distance: 2.75,
+      elevation: 257,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 121A runs one way, from Cappelletta di Pej to Pej (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 257 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cappelletta di Pej. Path 121A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 121A to Pej. Come back the same way.",
+        "switches": "Path 121A waymarks from Cappelletta di Pej; Pej; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 121A (relation 9943805), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9943805",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Cappelletta di Pej, where path 121A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 121A from Cappelletta di Pej to Pej, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 121A one way: 1.4 km from Cappelletta di Pej (about 1440 m) to Pej (about 1180 m), grade E. There and back on the same path: 2.8 km with 257 m of climb in all, about 1 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.3 km, 284 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 121A (relation 9943805), 121A: Cappelletta di Pej – Pej",
+          "No commune dog rule found online for Zerba, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 79,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 121A, waymarked by the Club Alpino Italiano (CAI), grade E: from Cappelletta di Pej (about 1440 m) to Pej (about 1180 m), between 1180 m and 1440 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Zerba publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cappelletta di Pej: 1.4 km and about 0 m down to Pej, then the same way back, about 1 h 45 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 121A: 121A: Cappelletta di Pej – Pej (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9943805" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 121A (relation 9943805), the waymarked line", url: "https://www.openstreetmap.org/relation/9943805" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.682296, lng: 9.207626, label: "Cappelletta di Pej, where path 121A starts" },
+      desc: "Path 121A from Cappelletta di Pej to Pej, through the woods and open slopes of the Val Trebbia: 2.8 km there and back with 257 m of climb, about 1 h 45."
+    },
+    'emilia-osm-torrio-pietre-sorelle': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “107A: Torrio – Percorso 107”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (34%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 107A (relation 9954121, kept by the Club Alpino Italiano (CAI)), 0.8 km one way, chained with no gaps and drawn from the other end, so it starts at Torrio; figures measured by ORMA (EU-DEM 25 m: 1090 to 1190 m; DIN 33466). No overlap with any ORMA walk. Shade 88%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Torrio – Pietre Sorelle (Ferriere)",
+      distance: 1.64,
+      elevation: 109,
+      hours: '0.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 107A runs one way, from Torrio to Pietre Sorelle (0.8 km). ORMA walks it there and back on the same path: 1.6 km with 109 m of climb, about 45 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Torrio. Path 107A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 107A to Pietre Sorelle. Come back the same way.",
+        "switches": "Path 107A waymarks from Torrio; Pietre Sorelle; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 107A (relation 9954121), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9954121",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.8 km from Torrio, where path 107A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 107A from Torrio to Pietre Sorelle, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 107A one way: 0.8 km from Torrio (about 1110 m) to Pietre Sorelle (about 1190 m), grade E. There and back on the same path: 1.6 km with 109 m of climb in all, about 45 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0.81 km, 15 m of climb, 0:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 107A (relation 9954121), 107A: Torrio – Percorso 107",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 107A, waymarked by the Club Alpino Italiano (CAI), grade E: from Torrio (about 1110 m) to Pietre Sorelle (about 1190 m), between 1090 m and 1190 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Torrio: 0.8 km and about 100 m up to Pietre Sorelle, then the same way back, about 45 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 107A: 107A: Torrio – Percorso 107 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9954121" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 107A (relation 9954121), the waymarked line", url: "https://www.openstreetmap.org/relation/9954121" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.577201, lng: 9.447802, label: "Torrio, where path 107A starts" },
+      desc: "Path 107A from Torrio to Pietre Sorelle, through the woods and open slopes of the upper Val Nure: 1.6 km there and back with 109 m of climb, about 45 min."
+    },
+    'emilia-osm-ravezza-monte-torletto': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “855: Percorso 855A – Ravezza”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tornolo (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.2 km of quiet lanes (27%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 855 (relation 9958012, kept by the Club Alpino Italiano (CAI)), 4.3 km one way, chained with no gaps and drawn from the other end, so it starts at Ravezza; figures measured by ORMA (EU-DEM 25 m: 840 to 1240 m; DIN 33466). No overlap with any ORMA walk. Shade 90%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ravezza – Monte Torletto (Tornolo)",
+      distance: 8.63,
+      elevation: 464,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 855 runs one way, from Ravezza to Monte Torletto (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 464 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ravezza. Path 855 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 855 to Monte Torletto. Come back the same way.",
+        "switches": "Path 855 waymarks from Ravezza; Monte Torletto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 855 (relation 9958012), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9958012",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Ravezza, where path 855 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 855 from Ravezza to Monte Torletto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 855 one way: 4.3 km from Ravezza (about 850 m) to Monte Torletto (about 1240 m), grade E. There and back on the same path: 8.6 km with 464 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.4 km, 564 m of climb, 2:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 855 (relation 9958012), 855: Percorso 855A – Ravezza",
+          "No commune dog rule found online for Tornolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 855, waymarked by the Club Alpino Italiano (CAI), grade E: from Ravezza (about 850 m) to Monte Torletto (about 1240 m), between 840 m and 1240 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tornolo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ravezza: 4.3 km and about 430 m up to Monte Torletto, then the same way back, about 3 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 855: 855: Percorso 855A – Ravezza (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9958012" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 855 (relation 9958012), the waymarked line", url: "https://www.openstreetmap.org/relation/9958012" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.462507, lng: 9.618411, label: "Ravezza, where path 855 starts" },
+      desc: "Path 855 from Ravezza to Monte Torletto, through the woods and open slopes of the Val Taro: 8.6 km there and back with 464 m of climb, about 3 h 35."
+    },
+    'emilia-osm-zalloni-foce-tre-confini': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “847: Zalloni – Foce Tre Confini”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Albareto, Sesta Godano (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 3.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 847 (relation 9975636, kept by the Club Alpino Italiano (CAI)), 4.2 km one way, chained with no gaps and drawn from the other end, so it starts at Zalloni; figures measured by ORMA (EU-DEM 25 m: 830 to 1410 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Zalloni – Foce Tre Confini (Albareto, Sesta Godano)",
+      distance: 8.49,
+      elevation: 572,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 847 runs one way, from Zalloni to Foce Tre Confini (4.2 km). ORMA walks it there and back on the same path: 8.5 km with 572 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Zalloni. Path 847 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 847 to Foce Tre Confini. Come back the same way.",
+        "switches": "Path 847 waymarks from Zalloni; Foce Tre Confini; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 847 (relation 9975636), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9975636",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.2 km from Zalloni, where path 847 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 847 from Zalloni to Foce Tre Confini, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 847 one way: 4.2 km from Zalloni (about 830 m) to Foce Tre Confini (about 1410 m), grade E. There and back on the same path: 8.5 km with 572 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.2 km, 682 m of climb, 2:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 847 (relation 9975636), 847: Zalloni – Foce Tre Confini",
+          "No commune dog rule found online for Albareto and Sesta Godano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.7 km of path 847 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 847, waymarked by the Club Alpino Italiano (CAI), grade E: from Zalloni (about 830 m) to Foce Tre Confini (about 1410 m), between 830 m and 1410 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Albareto and Sesta Godano publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Zalloni: 4.2 km and about 570 m up to Foce Tre Confini, then the same way back, about 4 h 05 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 847: 847: Zalloni – Foce Tre Confini (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9975636" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 847 (relation 9975636), the waymarked line", url: "https://www.openstreetmap.org/relation/9975636" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.396857, lng: 9.688964, label: "Zalloni, where path 847 starts" },
+      desc: "Path 847 from Zalloni to Foce Tre Confini, through the woods and open slopes of the Val Taro: 8.5 km there and back with 572 m of climb, about 4 h 05."
+    },
+    'emilia-osm-case-carlinetti-monte-croce-di-ferro': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “833C: Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00)”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borgo Val di Taro (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (14%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 833C (relation 10034586, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 850 to 1140 m; DIN 33466). No overlap with any ORMA walk. Shade 90%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Carlinetti – Monte Croce di Ferro (Borgo Val di Taro)",
+      distance: 6.72,
+      elevation: 321,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 833C runs one way, from Case Carlinetti to Monte Croce di Ferro (3.4 km). ORMA walks it there and back on the same path: 6.7 km with 321 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Case Carlinetti. Path 833C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 833C to Monte Croce di Ferro. Come back the same way.",
+        "switches": "Path 833C waymarks from Case Carlinetti; Monte Croce di Ferro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 833C (relation 10034586), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10034586",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Case Carlinetti, where path 833C starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 833C from Case Carlinetti to Monte Croce di Ferro, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 833C one way: 3.4 km from Case Carlinetti (about 850 m) to Monte Croce di Ferro (about 1130 m), grade T. There and back on the same path: 6.7 km with 321 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 330 m of climb, 1:20 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 833C (relation 10034586), 833C: Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00)",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 833C, waymarked by the Club Alpino Italiano (CAI), grade T: from Case Carlinetti (about 850 m) to Monte Croce di Ferro (about 1130 m), between 850 m and 1140 m, past Case Vighen and Monte Croce di Ferro di sotto (Percorso 00).",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Borgo Val di Taro’s animal regulation requires one or the other in places open to the public across the commune, paths included (art. 21).",
+      tips: "Start at Case Carlinetti: 3.4 km and about 300 m up to Monte Croce di Ferro, then the same way back, about 2 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 833C: 833C: Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10034586" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "OpenStreetMap hiking route 833C (relation 10034586), the waymarked line", url: "https://www.openstreetmap.org/relation/10034586" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.479203, lng: 9.81706, label: "Case Carlinetti, where path 833C starts" },
+      desc: "Path 833C from Case Carlinetti to Monte Croce di Ferro, through the woods and open slopes of the Val Taro: 6.7 km there and back with 321 m of climb, about 2 h 35."
+    },
+    'emilia-osm-case-vighen-pian-del-lago': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “833D: Case Vighen – Pian del Lago (Percorso 833)”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borgo Val di Taro (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 833D (relation 10034591, kept by the Club Alpino Italiano (CAI)), 3.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 780 to 960 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Vighen – Pian del Lago (Borgo Val di Taro)",
+      distance: 6.18,
+      elevation: 310,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 833D runs one way, from Case Vighen to Pian del Lago (3.1 km). ORMA walks it there and back on the same path: 6.2 km with 310 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Case Vighen. Path 833D starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 833D to Pian del Lago. Come back the same way.",
+        "switches": "Path 833D waymarks from Case Vighen; Pian del Lago; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 833D (relation 10034591), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10034591",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Case Vighen, where path 833D starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 833D from Case Vighen to Pian del Lago, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 833D one way: 3.1 km from Case Vighen (about 860 m) to Pian del Lago (about 780 m), grade E. There and back on the same path: 6.2 km with 310 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.1 km, 125 m of climb, 1:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 833D (relation 10034591), 833D: Case Vighen – Pian del Lago (Percorso 833)",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 833D, waymarked by the Club Alpino Italiano (CAI), grade E: from Case Vighen (about 860 m) to Pian del Lago (about 780 m), between 780 m and 960 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Borgo Val di Taro’s animal regulation requires one or the other in places open to the public across the commune, paths included (art. 21).",
+      tips: "Start at Case Vighen: 3.1 km and about 120 m down to Pian del Lago, then the same way back, about 2 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 833D: 833D: Case Vighen – Pian del Lago (Percorso 833) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10034591" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "OpenStreetMap hiking route 833D (relation 10034591), the waymarked line", url: "https://www.openstreetmap.org/relation/10034591" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.478, lng: 9.817364, label: "Case Vighen, where path 833D starts" },
+      desc: "Path 833D from Case Vighen to Pian del Lago, through the woods and open slopes of the Val Taro: 6.2 km there and back with 310 m of climb, about 2 h 25."
+    },
+    'emilia-osm-san-pietro-il-poggio': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “851A: San Pietro (Chiesa) – Pradetto Est”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borgo Val di Taro (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.0 km of quiet lanes (22%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 851A (relation 10034794, kept by the Club Alpino Italiano (CAI)), 4.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 640 to 1020 m; DIN 33466). No overlap with any ORMA walk. Shade 84%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Pietro – Il Poggio (Borgo Val di Taro)",
+      distance: 8.73,
+      elevation: 545,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 851A runs one way, from San Pietro to Il Poggio (4.4 km). ORMA walks it there and back on the same path: 8.7 km with 545 m of climb, about 4 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Pietro. Path 851A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 851A to Il Poggio. Come back the same way.",
+        "switches": "Path 851A waymarks from San Pietro; Il Poggio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 851A (relation 10034794), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10034794",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.4 km from San Pietro, where path 851A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 8.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 851A from San Pietro to Il Poggio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 851A one way: 4.4 km from San Pietro (about 700 m) to Il Poggio (about 1020 m), grade E. There and back on the same path: 8.7 km with 545 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.4 km, 410 m of climb, 1:35 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 851A (relation 10034794), 851A: San Pietro (Chiesa) – Pradetto Est",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path, forest track and quiet lanes on path 851A, waymarked by the Club Alpino Italiano (CAI), grade E: from San Pietro (about 700 m) to Il Poggio (about 1020 m), between 640 m and 1020 m, past Caffararaccia Sud.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Borgo Val di Taro’s animal regulation requires one or the other in places open to the public across the commune, paths included (art. 21).",
+      tips: "Start at San Pietro: 4.4 km and about 430 m up to Il Poggio, then the same way back, about 4 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 851A: 851A: San Pietro (Chiesa) – Pradetto Est (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10034794" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "OpenStreetMap hiking route 851A (relation 10034794), the waymarked line", url: "https://www.openstreetmap.org/relation/10034794" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.517732, lng: 9.801317, label: "San Pietro, where path 851A starts" },
+      desc: "Path 851A from San Pietro to Il Poggio, through the woods and open slopes of the Val Taro: 8.7 km there and back with 545 m of climb, about 4 h."
+    },
+    'emilia-osm-perotti-lago-moo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “023: Perotti – Lago Moo”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 2.0 km of quiet lanes (33%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 023 (relation 10043339, kept by the Club Alpino Italiano (CAI)), 6.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 570 to 1120 m; DIN 33466). No overlap with any ORMA walk. Shade 84%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Perotti – Lago Moo (Ferriere)",
+      distance: 12.03,
+      elevation: 550,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 023 runs one way, from Perotti to Lago Moo (6.0 km). ORMA walks it there and back on the same path: 12.0 km with 550 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Perotti. Path 023 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 023 to Lago Moo. Come back the same way.",
+        "switches": "Path 023 waymarks from Perotti; Lago Moo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 023 (relation 10043339), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10043339",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Perotti, where path 023 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 023 from Perotti to Lago Moo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 023 one way: 6.0 km from Perotti (about 570 m) to Lago Moo (about 1120 m), grade E. There and back on the same path: 12.0 km with 550 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.0 km, 671 m of climb, 2:45 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 023 (relation 10043339), 023: Perotti – Lago Moo",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 023, waymarked by the Club Alpino Italiano (CAI), grade E: from Perotti (about 570 m) to Lago Moo (about 1120 m), between 570 m and 1120 m, past Rocca.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Perotti: 6.0 km and about 550 m up to Lago Moo, then the same way back, about 4 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 023: 023: Perotti – Lago Moo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10043339" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 023 (relation 10043339), the waymarked line", url: "https://www.openstreetmap.org/relation/10043339" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.654011, lng: 9.528737, label: "Perotti, where path 023 starts" },
+      desc: "Path 023 from Perotti to Lago Moo, through the woods and open slopes of the upper Val Nure: 12.0 km there and back with 550 m of climb, about 4 h 30."
+    },
+    'emilia-osm-la-rocca-cerri': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “023A: La Rocca – Percorso 023”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (22%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 023A (relation 10043368, kept by the Club Alpino Italiano (CAI)), 0.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 760 to 850 m; DIN 33466). No overlap with any ORMA walk. Shade 77%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Rocca – Cerri (Ferriere)",
+      distance: 1.54,
+      elevation: 85,
+      hours: '0.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 023A runs one way, from La Rocca to Cerri (0.8 km). ORMA walks it there and back on the same path: 1.5 km with 85 m of climb, about 40 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Rocca. Path 023A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 023A to Cerri. Come back the same way.",
+        "switches": "Path 023A waymarks from La Rocca; Cerri; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 023A (relation 10043368), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10043368",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.8 km from La Rocca, where path 023A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 1.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 023A from La Rocca to Cerri, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 023A one way: 0.8 km from La Rocca (about 760 m) to Cerri (about 850 m), grade E. There and back on the same path: 1.5 km with 85 m of climb in all, about 40 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0.78 km, 57 m of climb, 0:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 023A (relation 10043368), 023A: La Rocca – Percorso 023",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 023A, waymarked by the Club Alpino Italiano (CAI), grade E: from La Rocca (about 760 m) to Cerri (about 850 m), between 760 m and 850 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at La Rocca: 0.8 km and about 90 m up to Cerri, then the same way back, about 40 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 023A: 023A: La Rocca – Percorso 023 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10043368" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 023A (relation 10043368), the waymarked line", url: "https://www.openstreetmap.org/relation/10043368" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.644458, lng: 9.533056, label: "La Rocca, where path 023A starts" },
+      desc: "Path 023A from La Rocca to Cerri, through the woods and open slopes of the upper Val Nure: 1.5 km there and back with 85 m of climb, about 40 min."
+    },
+    'emilia-osm-lagobisione-loop': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “149: Lagobisione – Lagobisione”, drawn on 6 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Bobbio (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (16%); the rest path and track. OSM sac_scale: 1.5 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 149 (relation 10047610, kept by the Club Alpino Italiano (CAI)), 4.5 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 570 to 940 m; DIN 33466). No overlap with any ORMA walk. Shade 92%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lagobisione – Lagobisione (Bobbio)",
+      distance: 4.49,
+      elevation: 420,
+      hours: '2.17',
+      routeShape: 'loop',
+      routeShapeNote: "Path 149 is a loop from Lagobisione: 4.5 km with 420 m of climb, about 2 h 10, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lagobisione. Path 149 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 149 round the loop and back to Lagobisione.",
+        "switches": "Path 149 waymarks from Lagobisione; back to Lagobisione.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 149 (relation 10047610), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10047610",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.5 km from Lagobisione, where path 149 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 6 OSM ways along the published line, 4.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 149 round the loop from Lagobisione and back to the start, as the Club Alpino Italiano (CAI) numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 149, a loop from Lagobisione: 4.5 km with 420 m of climb, between about 570 m and 940 m, grade E, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.6 km, 553 m of climb, 2:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 149 (relation 10047610), 149: Lagobisione – Lagobisione",
+          "Comune di Bobbio: Regolamento di Polizia Urbana e Rurale e per la Convivenza Civile in Città (DCC 11 of 1 March 2018), art. 12 c. 2: “nei luoghi pubblici o liberamente accessibili, fatta eccezione per le aree di sgambamento appositamente individuate, i proprietari di cani devono obbligatoriamente condurre gli animali al guinzaglio”. Art. 26 c. 2 also keeps dogs out of the Trebbia, 8:00–20:00, May to September.",
+          "OpenStreetMap ways along the board’s line (6 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km of path 149 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.7 km of the loop is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 149, waymarked by the Club Alpino Italiano (CAI), grade E: a loop from Lagobisione (about 570 m), between 570 m and 940 m, past Pianelli and Monte Pradegna.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Bobbio’s Regolamento di Polizia Urbana e Rurale requires a lead in every public or freely accessible place, paths included (art. 12).",
+      tips: "Start at Lagobisione: the loop is 4.5 km with about 420 m of climb, about 2 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 149: 149: Lagobisione – Lagobisione (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10047610" },
+        { label: "Comune di Bobbio: Regolamento di Polizia Urbana e Rurale (2018)", url: "https://www.comune.bobbio.pc.it/amministrazione/documenti_e_dati/atti_normativi/documento_76.html" },
+        { label: "OpenStreetMap hiking route 149 (relation 10047610), the waymarked line", url: "https://www.openstreetmap.org/relation/10047610" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.804736, lng: 9.397304, label: "Lagobisione, where path 149 starts" },
+      desc: "A loop on path 149 from Lagobisione, through the woods and open slopes of the Val Trebbia: 4.5 km with 420 m of climb, about 2 h 10."
+    },
+    'emilia-osm-teruzzi-colle-il-castellaccio': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “905: Teruzzi – Colle il Castellaccio”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Morfasso (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (7%); the rest path and track. OSM sac_scale: 1.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 905 (relation 10057597, kept by the Club Alpino Italiano (CAI)), 2.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1000 to 1260 m; DIN 33466). No overlap with any ORMA walk. Shade 91%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Teruzzi – Colle il Castellaccio (Morfasso)",
+      distance: 5.84,
+      elevation: 262,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 905 runs one way, from Teruzzi to Colle il Castellaccio (2.9 km). ORMA walks it there and back on the same path: 5.8 km with 262 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Teruzzi. Path 905 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 905 to Colle il Castellaccio. Come back the same way.",
+        "switches": "Path 905 waymarks from Teruzzi; Colle il Castellaccio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 905 (relation 10057597), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10057597",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Teruzzi, where path 905 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 905 from Teruzzi to Colle il Castellaccio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 905 one way: 2.9 km from Teruzzi (about 1010 m) to Colle il Castellaccio (about 1260 m), grade E. There and back on the same path: 5.8 km with 262 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.9 km, 318 m of climb, 1:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 905 (relation 10057597), 905: Teruzzi – Colle il Castellaccio",
+          "No commune dog rule found online for Morfasso, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of path 905 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 905, waymarked by the Club Alpino Italiano (CAI), grade E: from Teruzzi (about 1010 m) to Colle il Castellaccio (about 1260 m), between 1000 m and 1260 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Morfasso publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Teruzzi: 2.9 km and about 250 m up to Colle il Castellaccio, then the same way back, about 2 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 905: 905: Teruzzi – Colle il Castellaccio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10057597" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 905 (relation 10057597), the waymarked line", url: "https://www.openstreetmap.org/relation/10057597" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.691773, lng: 9.689591, label: "Teruzzi, where path 905 starts" },
+      desc: "Path 905 from Teruzzi to Colle il Castellaccio, through the woods and open slopes of the Val d’Arda: 5.8 km there and back with 262 m of climb, about 2 h 10."
+    },
+    'emilia-osm-vezzolacca-monte-lucchi': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “927: Vezzolacca – Percorso 925”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vernasca (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (31%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 927 (relation 10066243, kept by the Club Alpino Italiano (CAI)), 1.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 620 to 890 m; DIN 33466). No overlap with any ORMA walk. Shade 73%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vezzolacca – Monte Lucchi (Vernasca)",
+      distance: 3.09,
+      elevation: 276,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 927 runs one way, from Vezzolacca to Monte Lucchi (1.5 km). ORMA walks it there and back on the same path: 3.1 km with 276 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vezzolacca. Path 927 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 927 to Monte Lucchi. Come back the same way.",
+        "switches": "Path 927 waymarks from Vezzolacca; Monte Lucchi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 927 (relation 10066243), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10066243",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from Vezzolacca, where path 927 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 927 from Vezzolacca to Monte Lucchi, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 927 one way: 1.5 km from Vezzolacca (about 620 m) to Monte Lucchi (about 890 m), grade E. There and back on the same path: 3.1 km with 276 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.5 km, 305 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 927 (relation 10066243), 927: Vezzolacca – Percorso 925",
+          "No commune dog rule found online for Vernasca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 927, waymarked by the Club Alpino Italiano (CAI), grade E: from Vezzolacca (about 620 m) to Monte Lucchi (about 890 m), between 620 m and 890 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Vernasca publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Vezzolacca: 1.5 km and about 280 m up to Monte Lucchi, then the same way back, about 1 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 927: 927: Vezzolacca – Percorso 925 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10066243" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 927 (relation 10066243), the waymarked line", url: "https://www.openstreetmap.org/relation/10066243" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.743194, lng: 9.784334, label: "Vezzolacca, where path 927 starts" },
+      desc: "Path 927 from Vezzolacca to Monte Lucchi, through the woods and open slopes of the Val d’Arda: 3.1 km there and back with 276 m of climb, about 1 h 50."
+    },
+    'emilia-osm-carpaneto-la-cala': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “833A: La Cala’ – Carpaneto (percorso 833)”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Berceto, Borgo Val di Taro (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 833A (relation 10071918, kept by the Club Alpino Italiano (CAI)), 6.8 km one way, chained with no gaps and drawn from the other end, so it starts at Carpaneto; figures measured by ORMA (EU-DEM 25 m: 760 to 1100 m; DIN 33466). No overlap with any ORMA walk. Shade 96%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Carpaneto – La Calà (Berceto, Borgo Val di Taro)",
+      distance: 13.6,
+      elevation: 523,
+      hours: '4.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 833A runs one way, from Carpaneto to La Calà (6.8 km). ORMA walks it there and back on the same path: 13.6 km with 523 m of climb, about 4 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Carpaneto. Path 833A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 833A to La Calà. Come back the same way.",
+        "switches": "Path 833A waymarks from Carpaneto; La Calà; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 833A (relation 10071918), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10071918",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from Carpaneto, where path 833A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 13.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 833A from Carpaneto to La Calà, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 833A one way: 6.8 km from Carpaneto (about 760 m) to La Calà (about 1070 m), grade T. There and back on the same path: 13.6 km with 523 m of climb in all, about 4 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.8 km, 500 m of climb, 2:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 833A (relation 10071918), 833A: La Cala’ – Carpaneto (percorso 833)",
+          "Comune di Berceto: Regolamento di Polizia Urbana e Decoro (DCC 20 of 31 May 2022), art. 2 (whole commune) and art. 30 c. 1: “in luogo pubblico o aperto al pubblico … di utilizzare sempre il guinzaglio di lunghezza non superiore a mt. 1,50”.",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 833A, waymarked by the Club Alpino Italiano (CAI), grade T: from Carpaneto (about 760 m) to La Calà (about 1070 m), between 760 m and 1100 m, past Riola and San Bernardo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m and carry a muzzle: Berceto’s Regolamento di Polizia Urbana e Decoro requires it in every public place across the commune, paths included (art. 30).",
+      tips: "Start at Carpaneto: 6.8 km and about 410 m up to La Calà, then the same way back, about 4 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 833A: 833A: La Cala’ – Carpaneto (percorso 833) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10071918" },
+        { label: "Comune di Berceto: Regolamento di Polizia Urbana e Decoro (2022)", url: "https://www.comune.berceto.pr.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_24.html" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "OpenStreetMap hiking route 833A (relation 10071918), the waymarked line", url: "https://www.openstreetmap.org/relation/10071918" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.510431, lng: 9.883719, label: "Carpaneto, where path 833A starts" },
+      desc: "Path 833A from Carpaneto to La Calà, through the woods and open slopes of the Val Taro: 13.6 km there and back with 523 m of climb, about 4 h 50."
+    },
+    'emilia-osm-castello-di-ravarano-loop': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “770: Castello di Ravarano – Castello di Ravarano”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Calestano, Berceto (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 770 (relation 10075546, kept by the Club Alpino Italiano (CAI)), 5.2 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 810 to 1110 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Castello di Ravarano – Castello di Ravarano (Calestano, Berceto)",
+      distance: 5.24,
+      elevation: 307,
+      hours: '2.25',
+      routeShape: 'loop',
+      routeShapeNote: "Path 770 is a loop from Castello di Ravarano: 5.2 km with 307 m of climb, about 2 h 15, the length, climb and time measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Castello di Ravarano. Path 770 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 770 round the loop and back to Castello di Ravarano.",
+        "switches": "Path 770 waymarks from Castello di Ravarano; back to Castello di Ravarano.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 770 (relation 10075546), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10075546",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.2 km from Castello di Ravarano, where path 770 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it; the stored line is drawn on 8 OSM ways along the published line, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 770 round the loop from Castello di Ravarano and back to the start, as the Club Alpino Italiano (CAI) numbers the path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 770, a loop from Castello di Ravarano: 5.2 km with 307 m of climb, between about 810 m and 1110 m, grade E, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.3 km, 606 m of climb, 3:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 770 (relation 10075546), 770: Castello di Ravarano – Castello di Ravarano",
+          "Comune di Berceto: Regolamento di Polizia Urbana e Decoro (DCC 20 of 31 May 2022), art. 2 (whole commune) and art. 30 c. 1: “in luogo pubblico o aperto al pubblico … di utilizzare sempre il guinzaglio di lunghezza non superiore a mt. 1,50”.",
+          "No commune dog rule found online for Calestano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 770, waymarked by the Club Alpino Italiano (CAI), grade E: a loop from Castello di Ravarano (about 810 m), between 810 m and 1110 m, past San Biagio and Monte Scaletta.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead of at most 1.5 m and carry a muzzle: Berceto’s Regolamento di Polizia Urbana e Decoro requires it in every public place across the commune, paths included (art. 30).",
+      tips: "Start at Castello di Ravarano: the loop is 5.2 km with about 310 m of climb, about 2 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 770: 770: Castello di Ravarano – Castello di Ravarano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10075546" },
+        { label: "Comune di Berceto: Regolamento di Polizia Urbana e Decoro (2022)", url: "https://www.comune.berceto.pr.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_24.html" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 770 (relation 10075546), the waymarked line", url: "https://www.openstreetmap.org/relation/10075546" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.576309, lng: 10.062409, label: "Castello di Ravarano, where path 770 starts" },
+      desc: "A loop on path 770 from Castello di Ravarano, through the woods and open slopes of the Val Baganza: 5.2 km with 307 m of climb, about 2 h 15."
+    },
+    'emilia-osm-agna-monte-caio': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “737A: Agna – Monte Caio”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Corniglio, Tizzano Val Parma (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (3%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 737A (relation 10080375, kept by the Club Alpino Italiano (CAI)), 5.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 780 to 1500 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Agna – Monte Caio (Corniglio, Tizzano Val Parma)",
+      distance: 10.85,
+      elevation: 716,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 737A runs one way, from Agna to Monte Caio (5.4 km). ORMA walks it there and back on the same path: 10.9 km with 716 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Agna. Path 737A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 737A to Monte Caio. Come back the same way.",
+        "switches": "Path 737A waymarks from Agna; Monte Caio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 737A (relation 10080375), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10080375",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.4 km from Agna, where path 737A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 737A from Agna to Monte Caio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 737A one way: 5.4 km from Agna (about 780 m) to Monte Caio (about 1500 m), grade E. There and back on the same path: 10.9 km with 716 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.4 km, 710 m of climb, 3:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 737A (relation 10080375), 737A: Agna – Monte Caio",
+          "No commune dog rule found online for Corniglio and Tizzano Val Parma, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 737A, waymarked by the Club Alpino Italiano (CAI), grade E: from Agna (about 780 m) to Monte Caio (about 1500 m), between 780 m and 1500 m, past Monte Nocellara.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Corniglio and Tizzano Val Parma publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Agna: 5.4 km and about 720 m up to Monte Caio, then the same way back, about 5 h 10 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 737A: 737A: Agna – Monte Caio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10080375" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 737A (relation 10080375), the waymarked line", url: "https://www.openstreetmap.org/relation/10080375" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.482407, lng: 10.121649, label: "Agna, where path 737A starts" },
+      desc: "Path 737A from Agna to Monte Caio, through the woods and open slopes of the upper Val Parma: 10.9 km there and back with 716 m of climb, about 5 h 10."
+    },
+    'emilia-osm-sommogroppo-san-matteo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “753: Sommogroppo – Percorso 737”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Palanzano, Corniglio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 753 (relation 10080910, kept by the Club Alpino Italiano (CAI)), 3.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 740 to 1420 m; DIN 33466). No overlap with any ORMA walk. Shade 88%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sommogroppo – San Matteo (Palanzano, Corniglio)",
+      distance: 6.97,
+      elevation: 678,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 753 runs one way, from Sommogroppo to San Matteo (3.5 km). ORMA walks it there and back on the same path: 7.0 km with 678 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sommogroppo. Path 753 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 753 to San Matteo. Come back the same way.",
+        "switches": "Path 753 waymarks from Sommogroppo; San Matteo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 753 (relation 10080910), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10080910",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Sommogroppo, where path 753 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 753 from Sommogroppo to San Matteo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 753 one way: 3.5 km from Sommogroppo (about 740 m) to San Matteo (about 1420 m), grade E. There and back on the same path: 7.0 km with 678 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.5 km, 690 m of climb, 2:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 753 (relation 10080910), 753: Sommogroppo – Percorso 737",
+          "No commune dog rule found online for Palanzano and Corniglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 753, waymarked by the Club Alpino Italiano (CAI), grade E: from Sommogroppo (about 740 m) to San Matteo (about 1420 m), between 740 m and 1420 m, past San Matteo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Palanzano and Corniglio publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Sommogroppo: 3.5 km and about 680 m up to San Matteo, then the same way back, about 4 h 30 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 753: 753: Sommogroppo – Percorso 737 (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10080910" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 753 (relation 10080910), the waymarked line", url: "https://www.openstreetmap.org/relation/10080910" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.444924, lng: 10.164838, label: "Sommogroppo, where path 753 starts" },
+      desc: "Path 753 from Sommogroppo to San Matteo, through the woods and open slopes of the Val Cedra: 7.0 km there and back with 678 m of climb, about 4 h 30."
+    },
+    'emilia-osm-schia-monte-caio': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “732: Monte Caio – Strada Comunale Musiara Sup. Schia”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tizzano Val Parma, Palanzano (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 732 (relation 10081168, kept by the Club Alpino Italiano (CAI)), 2.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1270 to 1550 m; DIN 33466). No overlap with any ORMA walk. Shade 94%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schia – Monte Caio (Tizzano Val Parma, Palanzano)",
+      distance: 5.7,
+      elevation: 277,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 732 runs one way, from Schia to Monte Caio (2.9 km). ORMA walks it there and back on the same path: 5.7 km with 277 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Schia. Path 732 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 732 to Monte Caio. Come back the same way.",
+        "switches": "Path 732 waymarks from Schia; Monte Caio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 732 (relation 10081168), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10081168",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.9 km from Schia, where path 732 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 732 from Schia to Monte Caio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 732 one way: 2.9 km from Schia (about 1270 m) to Monte Caio (about 1540 m), grade E. There and back on the same path: 5.7 km with 277 m of climb in all, about 2 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.8 km, 325 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 732 (relation 10081168), 732: Monte Caio – Strada Comunale Musiara Sup. Schia",
+          "No commune dog rule found online for Tizzano Val Parma and Palanzano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 732, waymarked by the Club Alpino Italiano (CAI), grade E: from Schia (about 1270 m) to Monte Caio (about 1540 m), between 1270 m and 1550 m, past Strada comunale Monte Caio.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tizzano Val Parma and Palanzano publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Schia: 2.9 km and about 280 m up to Monte Caio, then the same way back, about 2 h 10 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 732: 732: Monte Caio – Strada Comunale Musiara Sup. Schia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10081168" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 732 (relation 10081168), the waymarked line", url: "https://www.openstreetmap.org/relation/10081168" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.482523, lng: 10.164282, label: "Schia, where path 732 starts" },
+      desc: "Path 732 from Schia to Monte Caio, through the woods and open slopes of the upper Val Parma: 5.7 km there and back with 277 m of climb, about 2 h 10."
+    },
+    'emilia-osm-caneso-monte-orocco': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “827B: Caneso – Monte Orocco”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 827B (relation 11044859, register code HPRO827B, kept by the Club Alpino Italiano (CAI)), 3.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 820 to 1350 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Caneso – Monte Orocco (Bedonia)",
+      distance: 6.48,
+      elevation: 534,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 827B runs one way, from Caneso to Monte Orocco (3.2 km). ORMA walks it there and back on the same path: 6.5 km with 534 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Caneso. Path 827B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 827B to Monte Orocco. Come back the same way.",
+        "switches": "Path 827B waymarks from Caneso; Monte Orocco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 827B (relation 11044859), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11044859",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Caneso, where path 827B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 827B from Caneso to Monte Orocco, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 827B one way: 3.2 km from Caneso (about 820 m) to Monte Orocco (about 1350 m), grade E. There and back on the same path: 6.5 km with 534 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 510 m of climb, 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 827B (relation 11044859), 827B: Caneso – Monte Orocco",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 827B, waymarked by the Club Alpino Italiano (CAI), grade E: from Caneso (about 820 m) to Monte Orocco (about 1350 m), between 820 m and 1350 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Caneso: 3.2 km and about 530 m up to Monte Orocco, then the same way back, about 3 h 40 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 827B: 827B: Caneso – Monte Orocco (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11044859" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 827B (relation 11044859), the waymarked line", url: "https://www.openstreetmap.org/relation/11044859" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.496721, lng: 9.584634, label: "Caneso, where path 827B starts" },
+      desc: "Path 827B from Caneso to Monte Orocco, through the woods and open slopes of the Val Taro: 6.5 km there and back with 534 m of climb, about 3 h 40."
+    },
+    'emilia-osm-ferriere-lago-bino': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “021: Ferriere – Lago Bino”, drawn there and back on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.6 km of quiet lanes (21%); the rest path and track. OSM sac_scale: 1.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 021 (relation 11173669, kept by the Club Alpino Italiano (CAI)), 7.5 km one way, chained with no gaps and drawn from the other end, so it starts at Ferriere; figures measured by ORMA (EU-DEM 25 m: 630 to 1320 m; DIN 33466). No overlap with any ORMA walk. Shade 67%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ferriere – Lago Bino (Ferriere)",
+      distance: 14.9,
+      elevation: 704,
+      hours: '5.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 021 runs one way, from Ferriere to Lago Bino (7.5 km). ORMA walks it there and back on the same path: 14.9 km with 704 m of climb, about 5 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ferriere. Path 021 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 021 to Lago Bino. Come back the same way.",
+        "switches": "Path 021 waymarks from Ferriere; Lago Bino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 021 (relation 11173669), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11173669",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.5 km from Ferriere, where path 021 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 14.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 021 from Ferriere to Lago Bino, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 021 one way: 7.5 km from Ferriere (about 630 m) to Lago Bino (about 1320 m), grade E. There and back on the same path: 14.9 km with 704 m of climb in all, about 5 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 021 (relation 11173669), 021: Ferriere – Lago Bino",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 67,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.3 km of path 021 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.6 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 021, waymarked by the Club Alpino Italiano (CAI), grade E: from Ferriere (about 630 m) to Lago Bino (about 1320 m), between 630 m and 1320 m, past Canadello and Lago Moo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ferriere: 7.5 km and about 690 m up to Lago Bino, then the same way back, about 5 h 35 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 021: 021: Ferriere – Lago Bino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11173669" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 021 (relation 11173669), the waymarked line", url: "https://www.openstreetmap.org/relation/11173669" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.643468, lng: 9.49926, label: "Ferriere, where path 021 starts" },
+      desc: "Path 021 from Ferriere to Lago Bino, through the woods and open slopes of the upper Val Nure: 14.9 km there and back with 704 m of climb, about 5 h 35."
+    },
+    'emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “923A: Percorso 923 – Strada della Bocchetta”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Vernasca, Bore (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 923A (relation 12127411, kept by the Club Alpino Italiano (CAI)), 1.0 km one way, chained with no gaps and drawn from the other end, so it starts at Bocchetta di Sette Sorelle; figures measured by ORMA (EU-DEM 25 m: 810 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bocchetta di Sette Sorelle – Monte Costaccia (Vernasca, Bore)",
+      distance: 2.02,
+      elevation: 100,
+      hours: '0.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 923A runs one way, from Bocchetta di Sette Sorelle to Monte Costaccia (1.0 km). ORMA walks it there and back on the same path: 2.0 km with 100 m of climb, about 45 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bocchetta di Sette Sorelle. Path 923A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 923A to Monte Costaccia. Come back the same way.",
+        "switches": "Path 923A waymarks from Bocchetta di Sette Sorelle; Monte Costaccia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 923A (relation 12127411), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12127411",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from Bocchetta di Sette Sorelle, where path 923A starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 923A from Bocchetta di Sette Sorelle to Monte Costaccia, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 923A one way: 1.0 km from Bocchetta di Sette Sorelle (about 810 m) to Monte Costaccia (about 910 m), grade E. There and back on the same path: 2.0 km with 100 m of climb in all, about 45 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 0.99 km, 118 m of climb, 0:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 923A (relation 12127411), 923A: Percorso 923 – Strada della Bocchetta",
+          "Comune di Bore: Regolamento Comunale di Polizia Locale (in force 16 September 2019), art. 37 c. 4: “E' obbligo per i conduttori di fare uso di guinzaglio nei giardini, spazi verdi, parchi giochi, piazzole, luoghi pubblici anche non recintati”.",
+          "No commune dog rule found online for Vernasca, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 923A, waymarked by the Club Alpino Italiano (CAI), grade E: from Bocchetta di Sette Sorelle (about 810 m) to Monte Costaccia (about 910 m), between 810 m and 910 m, past Monte Costaccia.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Bore’s Regolamento di Polizia Locale requires a lead in all public places, unfenced ones included (art. 37).",
+      tips: "Start at Bocchetta di Sette Sorelle: 1.0 km and about 100 m up to Monte Costaccia, then the same way back, about 45 min in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 923A: 923A: Percorso 923 – Strada della Bocchetta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12127411" },
+        { label: "Comune di Bore: Regolamento di Polizia Locale", url: "https://www.comune.bore.pr.it/amministrazione/documenti-e-dati/regolamento-di-polizia-locale" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 923A (relation 12127411), the waymarked line", url: "https://www.openstreetmap.org/relation/12127411" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.71584, lng: 9.782137, label: "Bocchetta di Sette Sorelle, where path 923A starts" },
+      desc: "Path 923A from Bocchetta di Sette Sorelle to Monte Costaccia, through the woods and open slopes of the Val d’Arda: 2.0 km there and back with 100 m of climb, about 45 min."
+    },
+    'emilia-osm-case-ughi-monte-milano': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “VLA: Case Ughi – Monte Milano”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Langhirano, Calestano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route VLA (relation 12559348, kept by the Club Alpino Italiano (CAI)), 2.7 km one way, chained with no gaps and drawn from the other end, so it starts at Case Ughi; figures measured by ORMA (EU-DEM 25 m: 470 to 690 m; DIN 33466). No overlap with any ORMA walk. Shade 29%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Ughi – Monte Milano (Langhirano, Calestano)",
+      distance: 5.44,
+      elevation: 224,
+      hours: '1.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path VLA runs one way, from Case Ughi to Monte Milano (2.7 km). ORMA walks it there and back on the same path: 5.4 km with 224 m of climb, about 1 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Case Ughi. Path VLA starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path VLA to Monte Milano. Come back the same way.",
+        "switches": "Path VLA waymarks from Case Ughi; Monte Milano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route VLA (relation 12559348), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12559348",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.7 km from Case Ughi, where path VLA starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 5.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path VLA from Case Ughi to Monte Milano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path VLA one way: 2.7 km from Case Ughi (about 470 m) to Monte Milano (about 690 m), grade E. There and back on the same path: 5.4 km with 224 m of climb in all, about 1 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.7 km, 260 m of climb."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route VLA (relation 12559348), VLA: Case Ughi – Monte Milano",
+          "Comune di Langhirano: Regolamento di Polizia Urbana (DCC 45 of 27 July 2015), art. 1 c. 2 (all public spaces in the commune) and art. 22 c. 1: “quando frequentano aree o spazi ad uso pubblico, sono tenuti a condurli con apposito guinzaglio”.",
+          "No commune dog rule found online for Calestano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Little shade and hot in summer: walk early or late, and carry water for your dog"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "Forest track on path VLA, waymarked by the Club Alpino Italiano (CAI), grade E: from Case Ughi (about 470 m) to Monte Milano (about 690 m), between 470 m and 690 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Langhirano’s Regolamento di Polizia Urbana requires a lead in all public spaces across the commune, paths included (art. 22).",
+      tips: "Start at Case Ughi: 2.7 km and about 220 m up to Monte Milano, then the same way back, about 1 h 55 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path VLA: VLA: Case Ughi – Monte Milano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12559348" },
+        { label: "Comune di Langhirano: Regolamento di Polizia Urbana", url: "https://www.comune.langhirano.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-di-polizia-urbana" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route VLA (relation 12559348), the waymarked line", url: "https://www.openstreetmap.org/relation/12559348" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.632302, lng: 10.212906, label: "Case Ughi, where path VLA starts" },
+      desc: "Path VLA from Case Ughi to Monte Milano, through the woods and open slopes of the upper Val Parma: 5.4 km there and back with 224 m of climb, about 1 h 55."
+    },
+    'emilia-osm-case-gelana-carniglia': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “827C: Gelana (Percorso 827) – Carniglia”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (7%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 827C (relation 13806390, kept by the Club Alpino Italiano (CAI)), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 540 to 710 m; DIN 33466). No overlap with any ORMA walk. Shade 97%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Case Gelana – Carniglia (Bedonia)",
+      distance: 3.2,
+      elevation: 164,
+      hours: '1.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 827C runs one way, from Case Gelana to Carniglia (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 164 m of climb, about 1 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Case Gelana. Path 827C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 827C to Carniglia. Come back the same way.",
+        "switches": "Path 827C waymarks from Case Gelana; Carniglia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 827C (relation 13806390), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13806390",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Case Gelana, where path 827C starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 827C from Case Gelana to Carniglia, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 827C one way: 1.6 km from Case Gelana (about 540 m) to Carniglia (about 710 m), grade E. There and back on the same path: 3.2 km with 164 m of climb in all, about 1 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 827C (relation 13806390), 827C: Gelana (Percorso 827) – Carniglia",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 827C, waymarked by the Club Alpino Italiano (CAI), grade E: from Case Gelana (about 540 m) to Carniglia (about 710 m), between 540 m and 710 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Case Gelana: 1.6 km and about 160 m up to Carniglia, then the same way back, about 1 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 827C: 827C: Gelana (Percorso 827) – Carniglia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13806390" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 827C (relation 13806390), the waymarked line", url: "https://www.openstreetmap.org/relation/13806390" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.497675, lng: 9.610499, label: "Case Gelana, where path 827C starts" },
+      desc: "Path 827C from Case Gelana to Carniglia, through the woods and open slopes of the Val Taro: 3.2 km there and back with 164 m of climb, about 1 h 15."
+    },
+    'emilia-osm-vico-scurano': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “757: Vico di Mediano – Scurano Mercato”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Neviano degli Arduini (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (20%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 757 (relation 13966904, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 450 to 700 m; DIN 33466). No overlap with any ORMA walk. Shade 66%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vico – Scurano (Neviano degli Arduini)",
+      distance: 6.87,
+      elevation: 308,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 757 runs one way, from Vico to Scurano (3.4 km). ORMA walks it there and back on the same path: 6.9 km with 308 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vico. Path 757 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 757 to Scurano. Come back the same way.",
+        "switches": "Path 757 waymarks from Vico; Scurano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 757 (relation 13966904), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13966904",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.4 km from Vico, where path 757 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 757 from Vico to Scurano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 757 one way: 3.4 km from Vico (about 450 m) to Scurano (about 620 m), grade T. There and back on the same path: 6.9 km with 308 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 300 m of climb, 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 757 (relation 13966904), 757: Vico di Mediano – Scurano Mercato",
+          "No commune dog rule found online for Neviano degli Arduini, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 757, waymarked by the Club Alpino Italiano (CAI), grade T: from Vico (about 450 m) to Scurano (about 620 m), between 450 m and 700 m, past Percoro 757A and Quinzo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Neviano degli Arduini publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Vico: 3.4 km and about 240 m up to Scurano, then the same way back, about 2 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 757: 757: Vico di Mediano – Scurano Mercato (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13966904" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 757 (relation 13966904), the waymarked line", url: "https://www.openstreetmap.org/relation/13966904" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.521548, lng: 10.317836, label: "Vico, where path 757 starts" },
+      desc: "Path 757 from Vico to Scurano, through the woods and open slopes of the upper Val Parma: 6.9 km there and back with 308 m of climb, about 2 h 30."
+    },
+    'emilia-osm-pineta-di-scurano-monte-castellaro': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “762B: Pineta di Scurano – Percorso 762A”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Neviano degli Arduini, Palanzano (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.6 km of quiet lanes (15%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 762B (relation 13986752, kept by the Club Alpino Italiano (CAI)), 3.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 590 to 810 m; DIN 33466). No overlap with any ORMA walk. Shade 97%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pineta di Scurano – Monte Castellaro (Neviano degli Arduini, Palanzano)",
+      distance: 7.63,
+      elevation: 424,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 762B runs one way, from Pineta di Scurano to Monte Castellaro (3.8 km). ORMA walks it there and back on the same path: 7.6 km with 424 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pineta di Scurano. Path 762B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 762B to Monte Castellaro. Come back the same way.",
+        "switches": "Path 762B waymarks from Pineta di Scurano; Monte Castellaro; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 762B (relation 13986752), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13986752",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.8 km from Pineta di Scurano, where path 762B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 762B from Pineta di Scurano to Monte Castellaro, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 762B one way: 3.8 km from Pineta di Scurano (about 780 m) to Monte Castellaro (about 810 m), grade E. There and back on the same path: 7.6 km with 424 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.8 km, 340 m of climb, 1:40 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 762B (relation 13986752), 762B: Pineta di Scurano – Percorso 762A",
+          "No commune dog rule found online for Neviano degli Arduini and Palanzano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path, forest track and quiet lanes on path 762B, waymarked by the Club Alpino Italiano (CAI), grade E: from Pineta di Scurano (about 780 m) to Monte Castellaro (about 810 m), between 590 m and 810 m, past Case Mariani and Ruzzano.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Neviano degli Arduini and Palanzano publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pineta di Scurano: 3.8 km and about 220 m up to Monte Castellaro, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 762B: 762B: Pineta di Scurano – Percorso 762A (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13986752" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 762B (relation 13986752), the waymarked line", url: "https://www.openstreetmap.org/relation/13986752" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.488501, lng: 10.299376, label: "Pineta di Scurano, where path 762B starts" },
+      desc: "Path 762B from Pineta di Scurano to Monte Castellaro, through the woods and open slopes of the upper Val Parma: 7.6 km there and back with 424 m of climb, about 3 h 15."
+    },
+    'emilia-osm-ca-caroti-borlino': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “765: Ca’ Caroti – Borlino”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Neviano degli Arduini (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 765 (relation 13987937, kept by the Club Alpino Italiano (CAI)), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 780 to 820 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ca’ Caroti – Borlino (Neviano degli Arduini)",
+      distance: 3.15,
+      elevation: 70,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 765 runs one way, from Ca’ Caroti to Borlino (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 70 m of climb, about 1 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ca’ Caroti. Path 765 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 765 to Borlino. Come back the same way.",
+        "switches": "Path 765 waymarks from Ca’ Caroti; Borlino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 765 (relation 13987937), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13987937",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Ca’ Caroti, where path 765 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 765 from Ca’ Caroti to Borlino, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 765 one way: 1.6 km from Ca’ Caroti (about 780 m) to Borlino (about 820 m), grade E. There and back on the same path: 3.2 km with 70 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km, 0:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 765 (relation 13987937), 765: Ca’ Caroti – Borlino",
+          "No commune dog rule found online for Neviano degli Arduini, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 765, waymarked by the Club Alpino Italiano (CAI), grade E: from Ca’ Caroti (about 780 m) to Borlino (about 820 m), between 780 m and 820 m, past Percorso 765A.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Neviano degli Arduini publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ca’ Caroti: 1.6 km and about 50 m up to Borlino, then the same way back, about 1 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 765: 765: Ca’ Caroti – Borlino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13987937" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 765 (relation 13987937), the waymarked line", url: "https://www.openstreetmap.org/relation/13987937" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.504463, lng: 10.292329, label: "Ca’ Caroti, where path 765 starts" },
+      desc: "Path 765 from Ca’ Caroti to Borlino, through the woods and open slopes of the upper Val Parma: 3.2 km there and back with 70 m of climb, about 1 h."
+    },
+    'emilia-osm-bardi-boioni': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “803H: Piazza Vittoria, Bardi – Boioni”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bardi (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (16%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 803H (relation 17999929, kept by the Club Alpino Italiano (CAI)), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 610 to 860 m; DIN 33466). No overlap with any ORMA walk. Shade 84%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bardi – Boioni (Bardi)",
+      distance: 2.88,
+      elevation: 253,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 803H runs one way, from Bardi to Boioni (1.4 km). ORMA walks it there and back on the same path: 2.9 km with 253 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bardi. Path 803H starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 803H to Boioni. Come back the same way.",
+        "switches": "Path 803H waymarks from Bardi; Boioni; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 803H (relation 17999929), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17999929",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Bardi, where path 803H starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 803H from Bardi to Boioni, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 803H one way: 1.4 km from Bardi (about 610 m) to Boioni (about 860 m), grade E. There and back on the same path: 2.9 km with 253 m of climb in all, about 1 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.5 km, 269 m of climb, 0:55 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 803H (relation 17999929), 803H: Piazza Vittoria, Bardi – Boioni",
+          "Comune di Bardi: Regolamento di Polizia Urbana (DCC 30 of 10 June 2006, amended DCC 30 of 28 June 2007), art. 33: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio”; Regolamento di Polizia Rurale (2002), art. 38: dogs on a lead in public places must also be muzzled.",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 803H, waymarked by the Club Alpino Italiano (CAI), grade E: from Bardi (about 610 m) to Boioni (about 860 m), between 610 m and 860 m, past Pianelli.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead and muzzled: Bardi’s police regulations require a lead in all public spaces (Polizia Urbana art. 33) and, in the countryside, a muzzle too (Polizia Rurale art. 38).",
+      tips: "Start at Bardi: 1.4 km and about 250 m up to Boioni, then the same way back, about 1 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 803H: 803H: Piazza Vittoria, Bardi – Boioni (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17999929" },
+        { label: "Comune di Bardi: Regolamento di Polizia Urbana", url: "https://www.comune.bardi.pr.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_17.html" },
+        { label: "OpenStreetMap hiking route 803H (relation 17999929), the waymarked line", url: "https://www.openstreetmap.org/relation/17999929" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.63201, lng: 9.731199, label: "Bardi, where path 803H starts" },
+      desc: "Path 803H from Bardi to Boioni, through the woods and open slopes of the Val Ceno: 2.9 km there and back with 253 m of climb, about 1 h 45."
+    },
+    'emilia-osm-selvola-rocchetta-di-selvola': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “821D: Selvola – Rocchetta di Selvola”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.5 km of quiet lanes (32%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 821D (relation 18239175, kept by the Club Alpino Italiano (CAI)), 1.5 km one way, chained with no gaps and drawn from the other end, so it starts at Selvola; figures measured by ORMA (EU-DEM 25 m: 970 to 1100 m; DIN 33466). No overlap with any ORMA walk. Shade 81%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selvola – Rocchetta di Selvola (Bedonia)",
+      distance: 2.9,
+      elevation: 131,
+      hours: '1.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 821D runs one way, from Selvola to Rocchetta di Selvola (1.5 km). ORMA walks it there and back on the same path: 2.9 km with 131 m of climb, about 1 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Selvola. Path 821D starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 821D to Rocchetta di Selvola. Come back the same way.",
+        "switches": "Path 821D waymarks from Selvola; Rocchetta di Selvola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 821D (relation 18239175), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18239175",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from Selvola, where path 821D starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 821D from Selvola to Rocchetta di Selvola, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 821D one way: 1.5 km from Selvola (about 1000 m) to Rocchetta di Selvola (about 1100 m), grade T. There and back on the same path: 2.9 km with 131 m of climb in all, about 1 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.4 km, 119 m of climb, 0:35 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 821D (relation 18239175), 821D: Selvola – Rocchetta di Selvola",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 821D, waymarked by the Club Alpino Italiano (CAI), grade T: from Selvola (about 1000 m) to Rocchetta di Selvola (about 1100 m), between 970 m and 1100 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Selvola: 1.5 km and about 120 m up to Rocchetta di Selvola, then the same way back, about 1 h 05 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 821D: 821D: Selvola – Rocchetta di Selvola (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18239175" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 821D (relation 18239175), the waymarked line", url: "https://www.openstreetmap.org/relation/18239175" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.533087, lng: 9.534359, label: "Selvola, where path 821D starts" },
+      desc: "Path 821D from Selvola to Rocchetta di Selvola, through the woods and open slopes of the Val Taro: 2.9 km there and back with 131 m of climb, about 1 h 05."
+    },
+    'emilia-osm-signatico-monte-montagnana': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “746: Signatico – Monte Montagnana”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Corniglio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 746 (relation 18571747, kept by the Club Alpino Italiano (CAI)), 3.5 km one way, chained with no gaps and drawn from the other end, so it starts at Signatico; figures measured by ORMA (EU-DEM 25 m: 880 to 1300 m; DIN 33466). No overlap with any ORMA walk. Shade 71%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Signatico – Monte Montagnana (Corniglio)",
+      distance: 6.97,
+      elevation: 425,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 746 runs one way, from Signatico to Monte Montagnana (3.5 km). ORMA walks it there and back on the same path: 7.0 km with 425 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Signatico. Path 746 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 746 to Monte Montagnana. Come back the same way.",
+        "switches": "Path 746 waymarks from Signatico; Monte Montagnana; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 746 (relation 18571747), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18571747",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Signatico, where path 746 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 746 from Signatico to Monte Montagnana, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 746 one way: 3.5 km from Signatico (about 880 m) to Monte Montagnana (about 1300 m), grade E. There and back on the same path: 7.0 km with 425 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.5 km, 415 m of climb, 1:50 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 746 (relation 18571747), 746: Signatico – Monte Montagnana",
+          "No commune dog rule found online for Corniglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 746, waymarked by the Club Alpino Italiano (CAI), grade E: from Signatico (about 880 m) to Monte Montagnana (about 1300 m), between 880 m and 1300 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Corniglio publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Signatico: 3.5 km and about 430 m up to Monte Montagnana, then the same way back, about 3 h 10 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 746: 746: Signatico – Monte Montagnana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18571747" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 746 (relation 18571747), the waymarked line", url: "https://www.openstreetmap.org/relation/18571747" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.547649, lng: 10.131468, label: "Signatico, where path 746 starts" },
+      desc: "Path 746 from Signatico to Monte Montagnana, through the woods and open slopes of the upper Val Parma: 7.0 km there and back with 425 m of climb, about 3 h 10."
+    },
+    'emilia-osm-costa-dei-cerri-tollarolo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “825E: Costa dei Cerri – Tollarolo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (19%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 825E (relation 19399252, kept by the Club Alpino Italiano (CAI)), 1.0 km one way, chained with no gaps and drawn from the other end, so it starts at Costa dei Cerri; figures measured by ORMA (EU-DEM 25 m: 590 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 76%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Costa dei Cerri – Tollarolo (Bedonia)",
+      distance: 2.08,
+      elevation: 65,
+      hours: '0.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 825E runs one way, from Costa dei Cerri to Tollarolo (1.0 km). ORMA walks it there and back on the same path: 2.1 km with 65 m of climb, about 40 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Costa dei Cerri. Path 825E starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 825E to Tollarolo. Come back the same way.",
+        "switches": "Path 825E waymarks from Costa dei Cerri; Tollarolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 825E (relation 19399252), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19399252",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1 km from Costa dei Cerri, where path 825E starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 825E from Costa dei Cerri to Tollarolo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 825E one way: 1.0 km from Costa dei Cerri (about 610 m) to Tollarolo (about 620 m), grade T. There and back on the same path: 2.1 km with 65 m of climb in all, about 40 min, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 825E (relation 19399252), 825E: Costa dei Cerri – Tollarolo",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 76,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 825E, waymarked by the Club Alpino Italiano (CAI), grade T: from Costa dei Cerri (about 610 m) to Tollarolo (about 620 m), between 590 m and 620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Costa dei Cerri: 1.0 km and about 40 m up to Tollarolo, then the same way back, about 40 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 825E: 825E: Costa dei Cerri – Tollarolo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19399252" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 825E (relation 19399252), the waymarked line", url: "https://www.openstreetmap.org/relation/19399252" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.514295, lng: 9.653778, label: "Costa dei Cerri, where path 825E starts" },
+      desc: "Path 825E from Costa dei Cerri to Tollarolo, through the woods and open slopes of the Val Taro: 2.1 km there and back with 65 m of climb, about 40 min."
+    },
+    'emilia-osm-compiano-sambuceto': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “815B: Compiano – Sambuceto”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Compiano, Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 250 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 1.9 km of quiet lanes (40%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 815B (relation 19400010, kept by the Club Alpino Italiano (CAI)), 4.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 480 to 790 m; DIN 33466). No overlap with any ORMA walk. Shade 59%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Compiano – Sambuceto (Compiano, Bedonia)",
+      distance: 9.5,
+      elevation: 374,
+      hours: '3.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 815B runs one way, from Compiano to Sambuceto (4.8 km). ORMA walks it there and back on the same path: 9.5 km with 374 m of climb, about 3 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Compiano. Path 815B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 815B to Sambuceto. Come back the same way.",
+        "switches": "Path 815B waymarks from Compiano; Sambuceto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 815B (relation 19400010), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19400010",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from Compiano, where path 815B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 815B from Compiano to Sambuceto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 815B one way: 4.8 km from Compiano (about 510 m) to Sambuceto (about 790 m), grade E. There and back on the same path: 9.5 km with 374 m of climb in all, about 3 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 815B (relation 19400010), 815B: Compiano – Sambuceto",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "No commune dog rule found online for Compiano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.9 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Forest track and quiet lanes on path 815B, waymarked by the Club Alpino Italiano (CAI), grade E: from Compiano (about 510 m) to Sambuceto (about 790 m), between 480 m and 790 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Compiano: 4.8 km and about 320 m up to Sambuceto, then the same way back, about 3 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 815B: 815B: Compiano – Sambuceto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19400010" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 815B (relation 19400010), the waymarked line", url: "https://www.openstreetmap.org/relation/19400010" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.49666, lng: 9.661411, label: "Compiano, where path 815B starts" },
+      desc: "Path 815B from Compiano to Sambuceto, through the woods and open slopes of the Val Taro: 9.5 km there and back with 374 m of climb, about 3 h 20."
+    },
+    'emilia-osm-porcigatone-costa-dei-rossi': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “840B: porcigatone chiesa – costa dei rossi”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borgo Val di Taro, Albareto (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 2.1 km of quiet lanes (41%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 840B (relation 20462214, kept by the Club Alpino Italiano (CAI)), 5.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 540 to 750 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Porcigatone – Costa dei Rossi (Borgo Val di Taro, Albareto)",
+      distance: 10.3,
+      elevation: 259,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 840B runs one way, from Porcigatone to Costa dei Rossi (5.2 km). ORMA walks it there and back on the same path: 10.3 km with 259 m of climb, about 3 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Porcigatone. Path 840B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 840B to Costa dei Rossi. Come back the same way.",
+        "switches": "Path 840B waymarks from Porcigatone; Costa dei Rossi; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 840B (relation 20462214), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/20462214",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Porcigatone, where path 840B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 840B from Porcigatone to Costa dei Rossi, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 840B one way: 5.2 km from Porcigatone (about 540 m) to Costa dei Rossi (about 750 m), grade E. There and back on the same path: 10.3 km with 259 m of climb in all, about 3 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.2 km, 280 m of climb, 1:40 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 840B (relation 20462214), 840B: porcigatone chiesa – costa dei rossi",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "No commune dog rule found online for Albareto, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.1 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path, forest track and quiet lanes on path 840B, waymarked by the Club Alpino Italiano (CAI), grade E: from Porcigatone (about 540 m) to Costa dei Rossi (about 750 m), between 540 m and 750 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Borgo Val di Taro’s animal regulation requires one or the other in places open to the public across the commune, paths included (art. 21).",
+      tips: "Start at Porcigatone: 5.2 km and about 230 m up to Costa dei Rossi, then the same way back, about 3 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 840B: 840B: porcigatone chiesa – costa dei rossi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/20462214" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 840B (relation 20462214), the waymarked line", url: "https://www.openstreetmap.org/relation/20462214" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.49595, lng: 9.710607, label: "Porcigatone, where path 840B starts" },
+      desc: "Path 840B from Porcigatone to Costa dei Rossi, through the woods and open slopes of the Val Taro: 10.3 km there and back with 259 m of climb, about 3 h 15."
+    },
+    'emilia-osm-casale-di-tornolo-casoni': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “857: Casale di Tornolo – Strada delle Ferdane”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tornolo (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (27%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 857 (relation 21141082, kept by the Club Alpino Italiano (CAI)), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 710 to 940 m; DIN 33466). No overlap with any ORMA walk. Shade 77%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Casale di Tornolo – Casoni (Tornolo)",
+      distance: 3.21,
+      elevation: 227,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 857 runs one way, from Casale di Tornolo to Casoni (1.6 km). ORMA walks it there and back on the same path: 3.2 km with 227 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Casale di Tornolo. Path 857 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 857 to Casoni. Come back the same way.",
+        "switches": "Path 857 waymarks from Casale di Tornolo; Casoni; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 857 (relation 21141082), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21141082",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Casale di Tornolo, where path 857 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 3.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 857 from Casale di Tornolo to Casoni, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 857 one way: 1.6 km from Casale di Tornolo (about 710 m) to Casoni (about 940 m), grade E. There and back on the same path: 3.2 km with 227 m of climb in all, about 1 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.6 km, 220 m of climb, 0:40 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 857 (relation 21141082), 857: Casale di Tornolo – Strada delle Ferdane",
+          "No commune dog rule found online for Tornolo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path, forest track and quiet lanes on path 857, waymarked by the Club Alpino Italiano (CAI), grade E: from Casale di Tornolo (about 710 m) to Casoni (about 940 m), between 710 m and 940 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tornolo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Casale di Tornolo: 1.6 km and about 230 m up to Casoni, then the same way back, about 1 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 857: 857: Casale di Tornolo – Strada delle Ferdane (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21141082" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 857 (relation 21141082), the waymarked line", url: "https://www.openstreetmap.org/relation/21141082" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.453978, lng: 9.571946, label: "Casale di Tornolo, where path 857 starts" },
+      desc: "Path 857 from Casale di Tornolo to Casoni, through the woods and open slopes of the Val Taro: 3.2 km there and back with 227 m of climb, about 1 h 35."
+    },
+    'emilia-osm-vanini-passo-di-pian-pintardo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “857B: Vanini – Passo di Pian Pintardo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tornolo, Varese Ligure (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 857B (relation 21141086, kept by the Club Alpino Italiano (CAI)), 3.5 km one way, chained with no gaps and drawn from the other end, so it starts at Vanini; figures measured by ORMA (EU-DEM 25 m: 860 to 1170 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vanini – Passo di Pian Pintardo (Tornolo, Varese Ligure)",
+      distance: 6.98,
+      elevation: 417,
+      hours: '3.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 857B runs one way, from Vanini to Passo di Pian Pintardo (3.5 km). ORMA walks it there and back on the same path: 7.0 km with 417 m of climb, about 3 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vanini. Path 857B starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 857B to Passo di Pian Pintardo. Come back the same way.",
+        "switches": "Path 857B waymarks from Vanini; Passo di Pian Pintardo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 857B (relation 21141086), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21141086",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Vanini, where path 857B starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 857B from Vanini to Passo di Pian Pintardo, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 857B one way: 3.5 km from Vanini (about 860 m) to Passo di Pian Pintardo (about 1120 m), grade E. There and back on the same path: 7.0 km with 417 m of climb in all, about 3 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.4 km, 295 m of climb, 1:10 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 857B (relation 21141086), 857B: Vanini – Passo di Pian Pintardo",
+          "No commune dog rule found online for Tornolo and Varese Ligure, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 857B, waymarked by the Club Alpino Italiano (CAI), grade E: from Vanini (about 860 m) to Passo di Pian Pintardo (about 1120 m), between 860 m and 1170 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tornolo and Varese Ligure publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Vanini: 3.5 km and about 340 m up to Passo di Pian Pintardo, then the same way back, about 3 h 05 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 857B: 857B: Vanini – Passo di Pian Pintardo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21141086" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 857B (relation 21141086), the waymarked line", url: "https://www.openstreetmap.org/relation/21141086" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.450778, lng: 9.580902, label: "Vanini, where path 857B starts" },
+      desc: "Path 857B from Vanini to Passo di Pian Pintardo, through the woods and open slopes of the Val Taro: 7.0 km there and back with 417 m of climb, about 3 h 05."
+    },
+    'emilia-osm-alpe-mulini-della-sissuola': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “827D: Alpe – mulini della Sissuola”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 827D (relation 21857946, kept by the Club Alpino Italiano (CAI)), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 700 to 870 m; DIN 33466). No overlap with any ORMA walk. Shade 96%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alpe – mulini della Sissuola (Bedonia)",
+      distance: 2.48,
+      elevation: 175,
+      hours: '1.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 827D runs one way, from Alpe to mulini della Sissuola (1.2 km). ORMA walks it there and back on the same path: 2.5 km with 175 m of climb, about 1 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Alpe. Path 827D starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 827D to mulini della Sissuola. Come back the same way.",
+        "switches": "Path 827D waymarks from Alpe; mulini della Sissuola; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 827D (relation 21857946), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21857946",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from Alpe, where path 827D starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 827D from Alpe to mulini della Sissuola, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 827D one way: 1.2 km from Alpe (about 870 m) to mulini della Sissuola (about 710 m), grade E. There and back on the same path: 2.5 km with 175 m of climb in all, about 1 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 827D (relation 21857946), 827D: Alpe – mulini della Sissuola",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 827D, waymarked by the Club Alpino Italiano (CAI), grade E: from Alpe (about 870 m) to mulini della Sissuola (about 710 m), between 700 m and 870 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Alpe: 1.2 km and about 10 m down to mulini della Sissuola, then the same way back, about 1 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 827D: 827D: Alpe – mulini della Sissuola (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21857946" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 827D (relation 21857946), the waymarked line", url: "https://www.openstreetmap.org/relation/21857946" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.472911, lng: 9.560537, label: "Alpe, where path 827D starts" },
+      desc: "Path 827D from Alpe to mulini della Sissuola, through the woods and open slopes of the Val Taro: 2.5 km there and back with 175 m of climb, about 1 h 15."
+    },
+    'emilia-osm-prato-piccolo-pietre-scagliose': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “821F: Prato Piccolo (sud) – Pietre Scagliose”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Bedonia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 821F (relation 23124116, kept by the Club Alpino Italiano (CAI)), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1520 to 1650 m; DIN 33466). No overlap with any ORMA walk. Shade 94%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Prato Piccolo – Pietre Scagliose (Bedonia)",
+      distance: 2.33,
+      elevation: 129,
+      hours: '1',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 821F runs one way, from Prato Piccolo to Pietre Scagliose (1.2 km). ORMA walks it there and back on the same path: 2.3 km with 129 m of climb, about 1 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Prato Piccolo. Path 821F starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 821F to Pietre Scagliose. Come back the same way.",
+        "switches": "Path 821F waymarks from Prato Piccolo; Pietre Scagliose; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 821F (relation 23124116), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/23124116",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from Prato Piccolo, where path 821F starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 821F from Prato Piccolo to Pietre Scagliose, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 821F one way: 1.2 km from Prato Piccolo (about 1520 m) to Pietre Scagliose (about 1650 m), grade E. There and back on the same path: 2.3 km with 129 m of climb in all, about 1 h, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.17 km, 140 m of climb, 28:35 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 821F (relation 23124116), 821F: Prato Piccolo (sud) – Pietre Scagliose",
+          "Comune di Bedonia: Ordinanza sindacale n. 3183 of 20 May 2026 (in force until revoked), points 2–3: “È fatto obbligo di condurre i cani mediante guinzaglio … si applicano in tutte le aree pubbliche o aperte al pubblico del territorio comunale”.",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km of path 821F is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 821F, waymarked by the Club Alpino Italiano (CAI), grade E: from Prato Piccolo (about 1520 m) to Pietre Scagliose (about 1650 m), between 1520 m and 1650 m, past Prato Piccolo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: a Bedonia mayoral ordinance requires a lead in all public areas of the commune, paths included.",
+      tips: "Start at Prato Piccolo: 1.2 km and about 130 m up to Pietre Scagliose, then the same way back, about 1 h in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 821F: 821F: Prato Piccolo (sud) – Pietre Scagliose (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/23124116" },
+        { label: "Comune di Bedonia: ordinance on dogs (20 May 2026)", url: "https://www.comune.bedonia.pr.it/novita/avvisi/comunicazione-per-tutti-i-proprietari-di-cani" },
+        { label: "OpenStreetMap hiking route 821F (relation 23124116), the waymarked line", url: "https://www.openstreetmap.org/relation/23124116" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.549696, lng: 9.510296, label: "Prato Piccolo, where path 821F starts" },
+      desc: "Path 821F from Prato Piccolo to Pietre Scagliose, through the woods and open slopes of the Val Taro: 2.3 km there and back with 129 m of climb, about 1 h."
+    },
+    'emilia-osm-fontanigorda-bosco-delle-fate': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “226: Fontanigorda – Bosco delle Fate”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Fontanigorda (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (23%); the rest path and track. OSM sac_scale: 0.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 226 (relation 13834607, register code GGEB22693PF, kept by the Comune di Fontanigorda), 1.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 810 to 920 m; DIN 33466). No overlap with any ORMA walk. Shade 92%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontanigorda – Bosco delle Fate (Fontanigorda)",
+      distance: 3.81,
+      elevation: 174,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 226 runs one way, from Fontanigorda to Bosco delle Fate (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 174 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fontanigorda. Path 226 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 226 to Bosco delle Fate. Come back the same way.",
+        "switches": "Path 226 waymarks from Fontanigorda; Bosco delle Fate; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 226 (relation 13834607), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13834607",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from Fontanigorda, where path 226 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 226 from Fontanigorda to Bosco delle Fate, as the Comune di Fontanigorda numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 226 one way: 1.9 km from Fontanigorda (about 810 m) to Bosco delle Fate (about 870 m), grade E. There and back on the same path: 3.8 km with 174 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.958 km, 150 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 226 (relation 13834607), 226: Fontanigorda – Bosco delle Fate",
+          "No commune dog rule found online for Fontanigorda, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km of path 226 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 226, waymarked by the Comune di Fontanigorda, grade E: from Fontanigorda (about 810 m) to Bosco delle Fate (about 870 m), between 810 m and 920 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Fontanigorda publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Fontanigorda: 1.9 km and about 110 m up to Bosco delle Fate, then the same way back, about 1 h 25 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 226: 226: Fontanigorda – Bosco delle Fate (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13834607" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 226 (relation 13834607), the waymarked line", url: "https://www.openstreetmap.org/relation/13834607" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.544916, lng: 9.306276, label: "Fontanigorda, where path 226 starts" },
+      desc: "Path 226 from Fontanigorda to Bosco delle Fate, through the woods and open slopes of the Val Trebbia: 3.8 km there and back with 174 m of climb, about 1 h 25."
+    },
+    'emilia-osm-passo-della-forcella-passo-delle-lame': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Emilia, waymarked paths (OSM) batch 1).
+      // the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes): “AV32: Passo della Forcella – Passo delle Lame”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borzonasca, Rezzoaglio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 6.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route AV32 (relation 163211, register code GGEB39901PE, kept by the Club Alpino Italiano (CAI)), 6.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 880 to 1310 m; DIN 33466). No overlap with any ORMA walk. Shade 96%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo della Forcella – Passo delle Lame (Borzonasca, Rezzoaglio)",
+      distance: 13.6,
+      elevation: 675,
+      hours: '5.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV32 runs one way, from Passo della Forcella to Passo delle Lame (6.8 km). ORMA walks it there and back on the same path: 13.6 km with 675 m of climb, about 5 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo della Forcella. Path AV32 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV32 past Passo del Bozale and Passo Bisinella (Passo delle Rocche) to Passo delle Lame. Come back the same way.",
+        "switches": "Path AV32 waymarks from Passo della Forcella; Passo del Bozale; Passo Bisinella (Passo delle Rocche); Passo delle Lame; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV32 (relation 163211), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/163211",
+            "authority": "the CAI sections that number and waymark the paths of the Emilia-Romagna path network (REER) in the Piacenza and Parma Apennines",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from Passo della Forcella, where path AV32 starts, as the waymarked path network kept by the CAI sections of Piacenza, Parma and Borgo Val di Taro, which number and waymark the paths of the Emilia-Romagna path network (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 13.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV32 from Passo della Forcella to Passo delle Lame, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV32 one way: 6.8 km from Passo della Forcella (about 880 m) to Passo delle Lame (about 1310 m), grade E. There and back on the same path: 13.6 km with 675 m of climb in all, about 5 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV32 (relation 163211), AV32: Passo della Forcella – Passo delle Lame",
+          "No commune dog rule found online for Borzonasca and Rezzoaglio, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 6.8 km of path AV32 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path AV32, waymarked by the Club Alpino Italiano (CAI), grade E: from Passo della Forcella (about 880 m) to Passo delle Lame (about 1310 m), between 880 m and 1310 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Borzonasca and Rezzoaglio publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Passo della Forcella: 6.8 km and about 550 m up to Passo delle Lame, then the same way back, about 5 h 20 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path AV32: AV32: Passo della Forcella – Passo delle Lame (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/163211" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV32 (relation 163211), the waymarked line", url: "https://www.openstreetmap.org/relation/163211" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.4627, lng: 9.335275, label: "Passo della Forcella, where path AV32 starts" },
+      desc: "Path AV32 from Passo della Forcella to Passo delle Lame, through the woods and open slopes of the Val d’Aveto: 13.6 km there and back with 675 m of climb, about 5 h 20."
     }
   };
 

@@ -3611,6 +3611,216 @@
       "noSunShare": 0,
       "points": 20
     },
+    "emilia-osm-agna-monte-caio": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-alpe-mulini-della-sissuola": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "emilia-osm-bardi-boioni": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 9
+    },
+    "emilia-osm-ca-caroti-borlino": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "emilia-osm-caneso-monte-orocco": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-cappelletta-di-pej-pej": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "emilia-osm-carpaneto-la-cala": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-casale-di-tornolo-casoni": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "emilia-osm-casale-le-piane": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "emilia-osm-case-carlinetti-monte-croce-di-ferro": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-case-gelana-carniglia": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "emilia-osm-case-ughi-monte-milano": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-case-vighen-pian-del-lago": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-castello-di-ravarano-loop": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-compiano-sambuceto": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-connio-delle-cascine-monte-oramara": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-costa-dei-cerri-tollarolo": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 10
+    },
+    "emilia-osm-ferriere-lago-bino": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-fontanigorda-bosco-delle-fate": {
+      "hours": 5.1,
+      "noSunShare": 0.12,
+      "points": 17
+    },
+    "emilia-osm-la-rocca-cerri": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 7
+    },
+    "emilia-osm-lagobisione-loop": {
+      "hours": 6.1,
+      "noSunShare": 0.11,
+      "points": 19
+    },
+    "emilia-osm-lagoni-rocca-pumaccioletto": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "emilia-osm-passo-della-forcella-passo-delle-lame": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-perotti-lago-moo": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-pineta-di-scurano-monte-castellaro": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-porcigatone-costa-dei-rossi": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-prato-piccolo-pietre-scagliose": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "emilia-osm-prato-spilla-lago-verdarolo": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "emilia-osm-prato-spilla-monte-sillara": {
+      "hours": 5.3,
+      "noSunShare": 0.1,
+      "points": 20
+    },
+    "emilia-osm-ravezza-monte-torletto": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-san-pietro-il-poggio": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-schia-monte-caio": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-selvola-rocchetta-di-selvola": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "emilia-osm-signatico-monte-montagnana": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-sommogroppo-san-matteo": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-teruzzi-colle-il-castellaccio": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-torrio-pietre-sorelle": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "emilia-osm-vanini-passo-di-pian-pintardo": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-vezzolacca-monte-lucchi": {
+      "hours": 4,
+      "noSunShare": 0.14,
+      "points": 14
+    },
+    "emilia-osm-vico-scurano": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-zalloni-foce-tre-confini": {
+      "hours": 4.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "engadin-around-lake-st-moritz": {
       "hours": 4,
       "noSunShare": 0,

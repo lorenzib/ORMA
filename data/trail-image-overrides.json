@@ -11163,6 +11163,636 @@
       }
     },
     {
+      "id": "emilia-osm-agna-monte-caio",
+      "approvedReviewId": "orma-route-map-emilia-osm-agna-monte-caio",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-agna-monte-caio-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-agna-monte-caio-route-map.jpg",
+        "imageAlt": "Route map of Agna to Monte Caio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-alpe-mulini-della-sissuola",
+      "approvedReviewId": "orma-route-map-emilia-osm-alpe-mulini-della-sissuola",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-alpe-mulini-della-sissuola-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-alpe-mulini-della-sissuola-route-map.jpg",
+        "imageAlt": "Route map of Alpe to mulini della Sissuola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-bardi-boioni",
+      "approvedReviewId": "orma-route-map-emilia-osm-bardi-boioni",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-bardi-boioni-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-bardi-boioni-route-map.jpg",
+        "imageAlt": "Route map of Bardi to Boioni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia",
+      "approvedReviewId": "orma-route-map-emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia-route-map.jpg",
+        "imageAlt": "Route map of Bocchetta di Sette Sorelle to Monte Costaccia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-ca-caroti-borlino",
+      "approvedReviewId": "orma-route-map-emilia-osm-ca-caroti-borlino",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-ca-caroti-borlino-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-ca-caroti-borlino-route-map.jpg",
+        "imageAlt": "Route map of Ca’ Caroti to Borlino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-caneso-monte-orocco",
+      "approvedReviewId": "orma-route-map-emilia-osm-caneso-monte-orocco",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-caneso-monte-orocco-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-caneso-monte-orocco-route-map.jpg",
+        "imageAlt": "Route map of Caneso to Monte Orocco: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-cappelletta-di-pej-pej",
+      "approvedReviewId": "orma-route-map-emilia-osm-cappelletta-di-pej-pej",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-cappelletta-di-pej-pej-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-cappelletta-di-pej-pej-route-map.jpg",
+        "imageAlt": "Route map of Cappelletta di Pej to Pej: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-carpaneto-la-cala",
+      "approvedReviewId": "orma-route-map-emilia-osm-carpaneto-la-cala",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-carpaneto-la-cala-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-carpaneto-la-cala-route-map.jpg",
+        "imageAlt": "Route map of Carpaneto to La Calà: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-casale-di-tornolo-casoni",
+      "approvedReviewId": "orma-route-map-emilia-osm-casale-di-tornolo-casoni",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-casale-di-tornolo-casoni-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-casale-di-tornolo-casoni-route-map.jpg",
+        "imageAlt": "Route map of Casale di Tornolo to Casoni: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-casale-le-piane",
+      "approvedReviewId": "orma-route-map-emilia-osm-casale-le-piane",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-casale-le-piane-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-casale-le-piane-route-map.jpg",
+        "imageAlt": "Route map of Casale to Le Piane: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-case-carlinetti-monte-croce-di-ferro",
+      "approvedReviewId": "orma-route-map-emilia-osm-case-carlinetti-monte-croce-di-ferro",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-case-carlinetti-monte-croce-di-ferro-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-case-carlinetti-monte-croce-di-ferro-route-map.jpg",
+        "imageAlt": "Route map of Case Carlinetti to Monte Croce di Ferro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-case-gelana-carniglia",
+      "approvedReviewId": "orma-route-map-emilia-osm-case-gelana-carniglia",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-case-gelana-carniglia-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-case-gelana-carniglia-route-map.jpg",
+        "imageAlt": "Route map of Case Gelana to Carniglia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-case-ughi-monte-milano",
+      "approvedReviewId": "orma-route-map-emilia-osm-case-ughi-monte-milano",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-case-ughi-monte-milano-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-case-ughi-monte-milano-route-map.jpg",
+        "imageAlt": "Route map of Case Ughi to Monte Milano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-case-vighen-pian-del-lago",
+      "approvedReviewId": "orma-route-map-emilia-osm-case-vighen-pian-del-lago",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-case-vighen-pian-del-lago-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-case-vighen-pian-del-lago-route-map.jpg",
+        "imageAlt": "Route map of Case Vighen to Pian del Lago: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-castello-di-ravarano-loop",
+      "approvedReviewId": "orma-route-map-emilia-osm-castello-di-ravarano-loop",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-castello-di-ravarano-loop-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-castello-di-ravarano-loop-route-map.jpg",
+        "imageAlt": "Route map of Castello di Ravarano loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-compiano-sambuceto",
+      "approvedReviewId": "orma-route-map-emilia-osm-compiano-sambuceto",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-compiano-sambuceto-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-compiano-sambuceto-route-map.jpg",
+        "imageAlt": "Route map of Compiano to Sambuceto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-connio-delle-cascine-monte-oramara",
+      "approvedReviewId": "orma-route-map-emilia-osm-connio-delle-cascine-monte-oramara",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-connio-delle-cascine-monte-oramara-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-connio-delle-cascine-monte-oramara-route-map.jpg",
+        "imageAlt": "Route map of Connio delle Cascine to Monte Oramara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-costa-dei-cerri-tollarolo",
+      "approvedReviewId": "orma-route-map-emilia-osm-costa-dei-cerri-tollarolo",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-costa-dei-cerri-tollarolo-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-costa-dei-cerri-tollarolo-route-map.jpg",
+        "imageAlt": "Route map of Costa dei Cerri to Tollarolo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-ferriere-lago-bino",
+      "approvedReviewId": "orma-route-map-emilia-osm-ferriere-lago-bino",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-ferriere-lago-bino-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-ferriere-lago-bino-route-map.jpg",
+        "imageAlt": "Route map of Ferriere to Lago Bino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-fontanigorda-bosco-delle-fate",
+      "approvedReviewId": "orma-route-map-emilia-osm-fontanigorda-bosco-delle-fate",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-fontanigorda-bosco-delle-fate-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-fontanigorda-bosco-delle-fate-route-map.jpg",
+        "imageAlt": "Route map of Fontanigorda to Bosco delle Fate: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-la-rocca-cerri",
+      "approvedReviewId": "orma-route-map-emilia-osm-la-rocca-cerri",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-la-rocca-cerri-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-la-rocca-cerri-route-map.jpg",
+        "imageAlt": "Route map of La Rocca to Cerri: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-lagobisione-loop",
+      "approvedReviewId": "orma-route-map-emilia-osm-lagobisione-loop",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-lagobisione-loop-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-lagobisione-loop-route-map.jpg",
+        "imageAlt": "Route map of Lagobisione loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-lagoni-rocca-pumaccioletto",
+      "approvedReviewId": "orma-route-map-emilia-osm-lagoni-rocca-pumaccioletto",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-lagoni-rocca-pumaccioletto-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-lagoni-rocca-pumaccioletto-route-map.jpg",
+        "imageAlt": "Route map of Lagoni to Rocca Pumaccioletto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-passo-della-forcella-passo-delle-lame",
+      "approvedReviewId": "orma-route-map-emilia-osm-passo-della-forcella-passo-delle-lame",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-passo-della-forcella-passo-delle-lame-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-passo-della-forcella-passo-delle-lame-route-map.jpg",
+        "imageAlt": "Route map of Passo della Forcella to Passo delle Lame: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-perotti-lago-moo",
+      "approvedReviewId": "orma-route-map-emilia-osm-perotti-lago-moo",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-perotti-lago-moo-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-perotti-lago-moo-route-map.jpg",
+        "imageAlt": "Route map of Perotti to Lago Moo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-pineta-di-scurano-monte-castellaro",
+      "approvedReviewId": "orma-route-map-emilia-osm-pineta-di-scurano-monte-castellaro",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-pineta-di-scurano-monte-castellaro-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-pineta-di-scurano-monte-castellaro-route-map.jpg",
+        "imageAlt": "Route map of Pineta di Scurano to Monte Castellaro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-porcigatone-costa-dei-rossi",
+      "approvedReviewId": "orma-route-map-emilia-osm-porcigatone-costa-dei-rossi",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-porcigatone-costa-dei-rossi-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-porcigatone-costa-dei-rossi-route-map.jpg",
+        "imageAlt": "Route map of Porcigatone to Costa dei Rossi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-prato-piccolo-pietre-scagliose",
+      "approvedReviewId": "orma-route-map-emilia-osm-prato-piccolo-pietre-scagliose",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-prato-piccolo-pietre-scagliose-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-prato-piccolo-pietre-scagliose-route-map.jpg",
+        "imageAlt": "Route map of Prato Piccolo to Pietre Scagliose: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-prato-spilla-lago-verdarolo",
+      "approvedReviewId": "orma-route-map-emilia-osm-prato-spilla-lago-verdarolo",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-prato-spilla-lago-verdarolo-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-prato-spilla-lago-verdarolo-route-map.jpg",
+        "imageAlt": "Route map of Prato Spilla loop: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-prato-spilla-monte-sillara",
+      "approvedReviewId": "orma-route-map-emilia-osm-prato-spilla-monte-sillara",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-prato-spilla-monte-sillara-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-prato-spilla-monte-sillara-route-map.jpg",
+        "imageAlt": "Route map of Prato Spilla to Monte Sillara: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-ravezza-monte-torletto",
+      "approvedReviewId": "orma-route-map-emilia-osm-ravezza-monte-torletto",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-ravezza-monte-torletto-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-ravezza-monte-torletto-route-map.jpg",
+        "imageAlt": "Route map of Ravezza to Monte Torletto: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-san-pietro-il-poggio",
+      "approvedReviewId": "orma-route-map-emilia-osm-san-pietro-il-poggio",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-san-pietro-il-poggio-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-san-pietro-il-poggio-route-map.jpg",
+        "imageAlt": "Route map of San Pietro to Il Poggio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-schia-monte-caio",
+      "approvedReviewId": "orma-route-map-emilia-osm-schia-monte-caio",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-schia-monte-caio-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-schia-monte-caio-route-map.jpg",
+        "imageAlt": "Route map of Schia to Monte Caio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-selvola-rocchetta-di-selvola",
+      "approvedReviewId": "orma-route-map-emilia-osm-selvola-rocchetta-di-selvola",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-selvola-rocchetta-di-selvola-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-selvola-rocchetta-di-selvola-route-map.jpg",
+        "imageAlt": "Route map of Selvola to Rocchetta di Selvola: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-signatico-monte-montagnana",
+      "approvedReviewId": "orma-route-map-emilia-osm-signatico-monte-montagnana",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-signatico-monte-montagnana-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-signatico-monte-montagnana-route-map.jpg",
+        "imageAlt": "Route map of Signatico to Monte Montagnana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-sommogroppo-san-matteo",
+      "approvedReviewId": "orma-route-map-emilia-osm-sommogroppo-san-matteo",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-sommogroppo-san-matteo-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-sommogroppo-san-matteo-route-map.jpg",
+        "imageAlt": "Route map of Sommogroppo to San Matteo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-teruzzi-colle-il-castellaccio",
+      "approvedReviewId": "orma-route-map-emilia-osm-teruzzi-colle-il-castellaccio",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-teruzzi-colle-il-castellaccio-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-teruzzi-colle-il-castellaccio-route-map.jpg",
+        "imageAlt": "Route map of Teruzzi to Colle il Castellaccio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-torrio-pietre-sorelle",
+      "approvedReviewId": "orma-route-map-emilia-osm-torrio-pietre-sorelle",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-torrio-pietre-sorelle-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-torrio-pietre-sorelle-route-map.jpg",
+        "imageAlt": "Route map of Torrio to Pietre Sorelle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-vanini-passo-di-pian-pintardo",
+      "approvedReviewId": "orma-route-map-emilia-osm-vanini-passo-di-pian-pintardo",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-vanini-passo-di-pian-pintardo-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-vanini-passo-di-pian-pintardo-route-map.jpg",
+        "imageAlt": "Route map of Vanini to Passo di Pian Pintardo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-vezzolacca-monte-lucchi",
+      "approvedReviewId": "orma-route-map-emilia-osm-vezzolacca-monte-lucchi",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-vezzolacca-monte-lucchi-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-vezzolacca-monte-lucchi-route-map.jpg",
+        "imageAlt": "Route map of Vezzolacca to Monte Lucchi: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-vico-scurano",
+      "approvedReviewId": "orma-route-map-emilia-osm-vico-scurano",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-vico-scurano-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-vico-scurano-route-map.jpg",
+        "imageAlt": "Route map of Vico to Scurano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "emilia-osm-zalloni-foce-tre-confini",
+      "approvedReviewId": "orma-route-map-emilia-osm-zalloni-foce-tre-confini",
+      "approvedAt": "2026-12-21T15:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/emilia-osm-zalloni-foce-tre-confini-route-map.jpg",
+        "heroImage": "images/trails/emilia-osm-zalloni-foce-tre-confini-route-map.jpg",
+        "imageAlt": "Route map of Zalloni to Foce Tre Confini: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "engadin-around-lake-st-moritz",
       "approvedReviewId": "commons-engadin-around-lake-st-moritz-on-route",
       "approvedAt": "2026-11-03T12:00:00.000Z",

@@ -19627,6 +19627,216 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "emilia-osm-prato-spilla-monte-sillara": {
+      "name": "Prato Spilla to Monte Sillara",
+      "slug": "prato-spilla-to-monte-sillara",
+      "gloss": "path 705 from Prato Spilla up through the woods and open slopes of the Val Cedra to Monte Sillara, and back the same way"
+    },
+    "emilia-osm-lagoni-rocca-pumaccioletto": {
+      "name": "Lagoni to Rocca Pumaccioletto",
+      "slug": "lagoni-to-rocca-pumaccioletto",
+      "gloss": "path 711A from Lagoni up through the woods and open slopes of the upper Val Parma to Rocca Pumaccioletto, and back the same way"
+    },
+    "emilia-osm-prato-spilla-lago-verdarolo": {
+      "name": "Prato Spilla loop",
+      "slug": "prato-spilla-loop",
+      "gloss": "a loop on path 701 from Prato Spilla, through the woods and open slopes of the Val Cedra"
+    },
+    "emilia-osm-connio-delle-cascine-monte-oramara": {
+      "name": "Connio delle Cascine to Monte Oramara",
+      "slug": "connio-delle-cascine-to-monte-oramara",
+      "gloss": "path 131 from Connio delle Cascine up through the woods and open slopes of the Val Trebbia to Monte Oramara, past Monte Oramara, and back the same way"
+    },
+    "emilia-osm-casale-le-piane": {
+      "name": "Casale to Le Piane",
+      "slug": "casale-to-le-piane",
+      "gloss": "path 135A from Casale up through the woods and open slopes of the Val Trebbia to Le Piane, and back the same way"
+    },
+    "emilia-osm-cappelletta-di-pej-pej": {
+      "name": "Cappelletta di Pej to Pej",
+      "slug": "cappelletta-di-pej-to-pej",
+      "gloss": "path 121A from Cappelletta di Pej down through the woods and open slopes of the Val Trebbia to Pej, and back the same way"
+    },
+    "emilia-osm-torrio-pietre-sorelle": {
+      "name": "Torrio to Pietre Sorelle",
+      "slug": "torrio-to-pietre-sorelle",
+      "gloss": "path 107A from Torrio up through the woods and open slopes of the upper Val Nure to Pietre Sorelle, and back the same way"
+    },
+    "emilia-osm-ravezza-monte-torletto": {
+      "name": "Ravezza to Monte Torletto",
+      "slug": "ravezza-to-monte-torletto",
+      "gloss": "path 855 from Ravezza up through the woods and open slopes of the Val Taro to Monte Torletto, and back the same way"
+    },
+    "emilia-osm-zalloni-foce-tre-confini": {
+      "name": "Zalloni to Foce Tre Confini",
+      "slug": "zalloni-to-foce-tre-confini",
+      "gloss": "path 847 from Zalloni up through the woods and open slopes of the Val Taro to Foce Tre Confini, and back the same way"
+    },
+    "emilia-osm-case-carlinetti-monte-croce-di-ferro": {
+      "name": "Case Carlinetti to Monte Croce di Ferro",
+      "slug": "case-carlinetti-to-monte-croce-di-ferro",
+      "gloss": "path 833C from Case Carlinetti up through the woods and open slopes of the Val Taro to Monte Croce di Ferro, past Case Vighen and Monte Croce di Ferro di sotto (Percorso 00), and back the same way"
+    },
+    "emilia-osm-case-vighen-pian-del-lago": {
+      "name": "Case Vighen to Pian del Lago",
+      "slug": "case-vighen-to-pian-del-lago",
+      "gloss": "path 833D from Case Vighen down through the woods and open slopes of the Val Taro to Pian del Lago, and back the same way"
+    },
+    "emilia-osm-san-pietro-il-poggio": {
+      "name": "San Pietro to Il Poggio",
+      "slug": "san-pietro-to-il-poggio",
+      "gloss": "path 851A from San Pietro up through the woods and open slopes of the Val Taro to Il Poggio, past Caffararaccia Sud, and back the same way"
+    },
+    "emilia-osm-perotti-lago-moo": {
+      "name": "Perotti to Lago Moo",
+      "slug": "perotti-to-lago-moo",
+      "gloss": "path 023 from Perotti up through the woods and open slopes of the upper Val Nure to Lago Moo, past Rocca, and back the same way"
+    },
+    "emilia-osm-la-rocca-cerri": {
+      "name": "La Rocca to Cerri",
+      "slug": "la-rocca-to-cerri",
+      "gloss": "path 023A from La Rocca up through the woods and open slopes of the upper Val Nure to Cerri, and back the same way"
+    },
+    "emilia-osm-lagobisione-loop": {
+      "name": "Lagobisione loop",
+      "slug": "lagobisione-loop",
+      "gloss": "a loop on path 149 from Lagobisione, past Pianelli and Monte Pradegna, through the woods and open slopes of the Val Trebbia"
+    },
+    "emilia-osm-teruzzi-colle-il-castellaccio": {
+      "name": "Teruzzi to Colle il Castellaccio",
+      "slug": "teruzzi-to-colle-il-castellaccio",
+      "gloss": "path 905 from Teruzzi up through the woods and open slopes of the Val d’Arda to Colle il Castellaccio, and back the same way"
+    },
+    "emilia-osm-vezzolacca-monte-lucchi": {
+      "name": "Vezzolacca to Monte Lucchi",
+      "slug": "vezzolacca-to-monte-lucchi",
+      "gloss": "path 927 from Vezzolacca up through the woods and open slopes of the Val d’Arda to Monte Lucchi, and back the same way"
+    },
+    "emilia-osm-carpaneto-la-cala": {
+      "name": "Carpaneto to La Calà",
+      "slug": "carpaneto-to-la-cala",
+      "gloss": "path 833A from Carpaneto up through the woods and open slopes of the Val Taro to La Calà, past Riola and San Bernardo, and back the same way"
+    },
+    "emilia-osm-castello-di-ravarano-loop": {
+      "name": "Castello di Ravarano loop",
+      "slug": "castello-di-ravarano-loop",
+      "gloss": "a loop on path 770 from Castello di Ravarano, past San Biagio and Monte Scaletta, through the woods and open slopes of the Val Baganza"
+    },
+    "emilia-osm-agna-monte-caio": {
+      "name": "Agna to Monte Caio",
+      "slug": "agna-to-monte-caio",
+      "gloss": "path 737A from Agna up through the woods and open slopes of the upper Val Parma to Monte Caio, past Monte Nocellara, and back the same way"
+    },
+    "emilia-osm-sommogroppo-san-matteo": {
+      "name": "Sommogroppo to San Matteo",
+      "slug": "sommogroppo-to-san-matteo",
+      "gloss": "path 753 from Sommogroppo up through the woods and open slopes of the Val Cedra to San Matteo, past San Matteo, and back the same way"
+    },
+    "emilia-osm-schia-monte-caio": {
+      "name": "Schia to Monte Caio",
+      "slug": "schia-to-monte-caio",
+      "gloss": "path 732 from Schia up through the woods and open slopes of the upper Val Parma to Monte Caio, past Strada comunale Monte Caio, and back the same way"
+    },
+    "emilia-osm-caneso-monte-orocco": {
+      "name": "Caneso to Monte Orocco",
+      "slug": "caneso-to-monte-orocco",
+      "gloss": "path 827B from Caneso up through the woods and open slopes of the Val Taro to Monte Orocco, and back the same way"
+    },
+    "emilia-osm-ferriere-lago-bino": {
+      "name": "Ferriere to Lago Bino",
+      "slug": "ferriere-to-lago-bino",
+      "gloss": "path 021 from Ferriere up through the woods and open slopes of the upper Val Nure to Lago Bino, past Canadello and Lago Moo, and back the same way"
+    },
+    "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia": {
+      "name": "Bocchetta di Sette Sorelle to Monte Costaccia",
+      "slug": "bocchetta-di-sette-sorelle-to-monte-costaccia",
+      "gloss": "path 923A from Bocchetta di Sette Sorelle up through the woods and open slopes of the Val d’Arda to Monte Costaccia, past Monte Costaccia, and back the same way"
+    },
+    "emilia-osm-case-ughi-monte-milano": {
+      "name": "Case Ughi to Monte Milano",
+      "slug": "case-ughi-to-monte-milano",
+      "gloss": "path VLA from Case Ughi up through the woods and open slopes of the upper Val Parma to Monte Milano, and back the same way"
+    },
+    "emilia-osm-case-gelana-carniglia": {
+      "name": "Case Gelana to Carniglia",
+      "slug": "case-gelana-to-carniglia",
+      "gloss": "path 827C from Case Gelana up through the woods and open slopes of the Val Taro to Carniglia, and back the same way"
+    },
+    "emilia-osm-vico-scurano": {
+      "name": "Vico to Scurano",
+      "slug": "vico-to-scurano",
+      "gloss": "path 757 from Vico up through the woods and open slopes of the upper Val Parma to Scurano, past Percoro 757A and Quinzo, and back the same way"
+    },
+    "emilia-osm-pineta-di-scurano-monte-castellaro": {
+      "name": "Pineta di Scurano to Monte Castellaro",
+      "slug": "pineta-di-scurano-to-monte-castellaro",
+      "gloss": "path 762B from Pineta di Scurano across through the woods and open slopes of the upper Val Parma to Monte Castellaro, past Case Mariani and Ruzzano, and back the same way"
+    },
+    "emilia-osm-ca-caroti-borlino": {
+      "name": "Ca’ Caroti to Borlino",
+      "slug": "ca-caroti-to-borlino",
+      "gloss": "path 765 from Ca’ Caroti up through the woods and open slopes of the upper Val Parma to Borlino, past Percorso 765A, and back the same way"
+    },
+    "emilia-osm-bardi-boioni": {
+      "name": "Bardi to Boioni",
+      "slug": "bardi-to-boioni",
+      "gloss": "path 803H from Bardi up through the woods and open slopes of the Val Ceno to Boioni, past Pianelli, and back the same way"
+    },
+    "emilia-osm-selvola-rocchetta-di-selvola": {
+      "name": "Selvola to Rocchetta di Selvola",
+      "slug": "selvola-to-rocchetta-di-selvola",
+      "gloss": "path 821D from Selvola up through the woods and open slopes of the Val Taro to Rocchetta di Selvola, and back the same way"
+    },
+    "emilia-osm-signatico-monte-montagnana": {
+      "name": "Signatico to Monte Montagnana",
+      "slug": "signatico-to-monte-montagnana",
+      "gloss": "path 746 from Signatico up through the woods and open slopes of the upper Val Parma to Monte Montagnana, and back the same way"
+    },
+    "emilia-osm-costa-dei-cerri-tollarolo": {
+      "name": "Costa dei Cerri to Tollarolo",
+      "slug": "costa-dei-cerri-to-tollarolo",
+      "gloss": "path 825E from Costa dei Cerri across through the woods and open slopes of the Val Taro to Tollarolo, and back the same way"
+    },
+    "emilia-osm-compiano-sambuceto": {
+      "name": "Compiano to Sambuceto",
+      "slug": "compiano-to-sambuceto",
+      "gloss": "path 815B from Compiano up through the woods and open slopes of the Val Taro to Sambuceto, and back the same way"
+    },
+    "emilia-osm-porcigatone-costa-dei-rossi": {
+      "name": "Porcigatone to Costa dei Rossi",
+      "slug": "porcigatone-to-costa-dei-rossi",
+      "gloss": "path 840B from Porcigatone up through the woods and open slopes of the Val Taro to Costa dei Rossi, and back the same way"
+    },
+    "emilia-osm-casale-di-tornolo-casoni": {
+      "name": "Casale di Tornolo to Casoni",
+      "slug": "casale-di-tornolo-to-casoni",
+      "gloss": "path 857 from Casale di Tornolo up through the woods and open slopes of the Val Taro to Casoni, and back the same way"
+    },
+    "emilia-osm-vanini-passo-di-pian-pintardo": {
+      "name": "Vanini to Passo di Pian Pintardo",
+      "slug": "vanini-to-passo-di-pian-pintardo",
+      "gloss": "path 857B from Vanini up through the woods and open slopes of the Val Taro to Passo di Pian Pintardo, and back the same way"
+    },
+    "emilia-osm-alpe-mulini-della-sissuola": {
+      "name": "Alpe to mulini della Sissuola",
+      "slug": "alpe-to-mulini-della-sissuola",
+      "gloss": "path 827D from Alpe down through the woods and open slopes of the Val Taro to mulini della Sissuola, and back the same way"
+    },
+    "emilia-osm-prato-piccolo-pietre-scagliose": {
+      "name": "Prato Piccolo to Pietre Scagliose",
+      "slug": "prato-piccolo-to-pietre-scagliose",
+      "gloss": "path 821F from Prato Piccolo up through the woods and open slopes of the Val Taro to Pietre Scagliose, past Prato Piccolo, and back the same way"
+    },
+    "emilia-osm-fontanigorda-bosco-delle-fate": {
+      "name": "Fontanigorda to Bosco delle Fate",
+      "slug": "fontanigorda-to-bosco-delle-fate",
+      "gloss": "path 226 from Fontanigorda up through the woods and open slopes of the Val Trebbia to Bosco delle Fate, and back the same way"
+    },
+    "emilia-osm-passo-della-forcella-passo-delle-lame": {
+      "name": "Passo della Forcella to Passo delle Lame",
+      "slug": "passo-della-forcella-to-passo-delle-lame",
+      "gloss": "path AV32 from Passo della Forcella up through the woods and open slopes of the Val d’Aveto to Passo delle Lame, and back the same way"
     }
   }
 }
