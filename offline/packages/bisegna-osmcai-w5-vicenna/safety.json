@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bisegna-osmcai-w5-vicenna",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.1,
+    "ascentM": 322,
+    "highestPointM": 1389,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 16
+  },
+  "trailhead": {
+    "lat": 41.938137,
+    "lng": 13.75985,
+    "label": "San Sebastiano, where CAI path W5 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vicenna from San Sebastiano": "Vicenna da San Sebastiano",
+    "San Sebastiano, where CAI path W5 begins": "San Sebastiano, dove inizia il sentiero CAI W5",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

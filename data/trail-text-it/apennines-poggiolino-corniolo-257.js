@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 7.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Poggiolino, Santa Sofia, where CAI path 257 starts": "Poggiolino, Santa Sofia, dove parte il sentiero CAI 257",
-  "Route map of Corniolo from Poggiolino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Poggiolino a Corniolo: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and a clearing with pines, below a long mountain ridge": "Colline boscose e una radura con pini, sotto un lungo crinale montuoso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Poggiolino (Santa Sofia), at about 558 m. The red and white signs for CAI path 257 start here.": "Parti da Poggiolino (Santa Sofia), a circa 558 m. Qui partono i segnavia bianco-rossi del sentiero CAI 257.",
   "Follow the signs for CAI path 257 past Ronco dei Preti and Poggio Squilla to Corniolo. Come back the same way.": "Segui i segnavia del sentiero CAI 257 passando per Ronco dei Preti e Poggio Squilla fino a Corniolo. Torna per la stessa via.",
   "CAI path 257 signs at Poggiolino; Ronco dei Preti; Poggio Squilla; Corniolo; back the same way.": "Segnavia del sentiero CAI 257 a Poggiolino; Ronco dei Preti; Poggio Squilla; Corniolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wooded ridges above Corniolo from the Poggiolino": "I crinali boscosi sopra Corniolo dal Poggiolino"
 });

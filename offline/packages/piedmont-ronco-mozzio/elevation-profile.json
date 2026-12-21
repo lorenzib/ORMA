@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ronco-mozzio",
+  "distanceKm": 14.1,
+  "ascentM": 695,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 294
+    },
+    {
+      "km": 1.1,
+      "elev": 381
+    },
+    {
+      "km": 2.1,
+      "elev": 525
+    },
+    {
+      "km": 3.2,
+      "elev": 550
+    },
+    {
+      "km": 4.3,
+      "elev": 592
+    },
+    {
+      "km": 5.3,
+      "elev": 628
+    },
+    {
+      "km": 6.4,
+      "elev": 647
+    },
+    {
+      "km": 6.9,
+      "elev": 733
+    },
+    {
+      "km": 7.3,
+      "elev": 677
+    },
+    {
+      "km": 8.4,
+      "elev": 659
+    },
+    {
+      "km": 9.4,
+      "elev": 599
+    },
+    {
+      "km": 10.5,
+      "elev": 584
+    },
+    {
+      "km": 11.6,
+      "elev": 546
+    },
+    {
+      "km": 12.6,
+      "elev": 418
+    },
+    {
+      "km": 13.7,
+      "elev": 299
+    },
+    {
+      "km": 14.1,
+      "elev": 294
+    }
+  ]
+}

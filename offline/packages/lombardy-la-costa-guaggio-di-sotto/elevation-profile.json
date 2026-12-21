@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-costa-guaggio-di-sotto",
+  "distanceKm": 11.3,
+  "ascentM": 787,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 896
+    },
+    {
+      "km": 0.9,
+      "elev": 950
+    },
+    {
+      "km": 1.7,
+      "elev": 943
+    },
+    {
+      "km": 2.6,
+      "elev": 850
+    },
+    {
+      "km": 3.4,
+      "elev": 655
+    },
+    {
+      "km": 4.3,
+      "elev": 539
+    },
+    {
+      "km": 5.1,
+      "elev": 519
+    },
+    {
+      "km": 5.8,
+      "elev": 597
+    },
+    {
+      "km": 6.4,
+      "elev": 481
+    },
+    {
+      "km": 6.8,
+      "elev": 505
+    },
+    {
+      "km": 7.6,
+      "elev": 614
+    },
+    {
+      "km": 8.4,
+      "elev": 781
+    },
+    {
+      "km": 9.3,
+      "elev": 915
+    },
+    {
+      "km": 10.1,
+      "elev": 899
+    },
+    {
+      "km": 10.4,
+      "elev": 954
+    },
+    {
+      "km": 11,
+      "elev": 921
+    },
+    {
+      "km": 11.3,
+      "elev": 896
+    }
+  ]
+}

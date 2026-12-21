@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Mountain bikes and joggers use the shore track: keep your dog close": "Mountain bike e chi corre usano la strada lungo la riva: tieni il cane vicino",
   "Lakeside path and service track": "Sentiero lungo la riva e strada di servizio",
   "The car park at the Mattmark dam": "Il parcheggio alla diga di Mattmark",
-  "Route map of Round the Mattmark lake: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro del lago di Mattmark: il tracciato e la salita, disegnati da ORMA",
+  "A gravel path along a grassy slope above a pale turquoise lake between steep mountains": "Un sentiero di ghiaia lungo un pendio erboso sopra un lago turchese chiaro tra montagne ripide",
   "No shade: above the tree line all the way.": "Nessuna ombra: sopra il limite del bosco per tutto il giro.",
   "Start at the car park at the Mattmark dam at the head of the Saas valley (Postbus from Saas-Grund to Mattmark in summer).": "Parti dal parcheggio alla diga di Mattmark in fondo alla valle di Saas (d’estate Postbus da Saas-Grund fino a Mattmark).",
   "From the dam walk round the Mattmark lake on the shore path and track to the Distelalp at the far end, below the glaciers of the Monte Moro pass, and back along the other shore to the dam.": "Dalla diga fai il giro del lago di Mattmark sul sentiero e sulla strada lungo la riva fino alla Distelalp in fondo, sotto i ghiacciai del passo del Monte Moro, e torna lungo l’altra riva fino alla diga.",
   "From the dam along one shore to the Distelalp; back along the other shore to the dam.": "Dalla diga lungo una riva fino alla Distelalp; ritorno lungo l’altra riva fino alla diga.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path round the Mattmark lake": "Il sentiero attorno al lago di Mattmark"
 });

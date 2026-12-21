@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-abetone-pian-della-sprella",
+  "distanceKm": 11.2,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1393
+    },
+    {
+      "km": 0.9,
+      "elev": 1431
+    },
+    {
+      "km": 1.7,
+      "elev": 1401
+    },
+    {
+      "km": 2.6,
+      "elev": 1477
+    },
+    {
+      "km": 2.7,
+      "elev": 1501
+    },
+    {
+      "km": 3.4,
+      "elev": 1453
+    },
+    {
+      "km": 4.3,
+      "elev": 1478
+    },
+    {
+      "km": 5.1,
+      "elev": 1459
+    },
+    {
+      "km": 5.8,
+      "elev": 1471
+    },
+    {
+      "km": 6.7,
+      "elev": 1443
+    },
+    {
+      "km": 7.5,
+      "elev": 1468
+    },
+    {
+      "km": 8.4,
+      "elev": 1478
+    },
+    {
+      "km": 9.3,
+      "elev": 1400
+    },
+    {
+      "km": 10.1,
+      "elev": 1432
+    },
+    {
+      "km": 11,
+      "elev": 1406
+    },
+    {
+      "km": 11.2,
+      "elev": 1392
+    }
+  ]
+}

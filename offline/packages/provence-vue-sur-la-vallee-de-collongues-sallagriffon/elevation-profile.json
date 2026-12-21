@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-vue-sur-la-vallee-de-collongues-sallagriffon",
+  "distanceKm": 9.9,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 719
+    },
+    {
+      "km": 0.8,
+      "elev": 784
+    },
+    {
+      "km": 1.5,
+      "elev": 847
+    },
+    {
+      "km": 2.3,
+      "elev": 766
+    },
+    {
+      "km": 3.1,
+      "elev": 764
+    },
+    {
+      "km": 3.9,
+      "elev": 765
+    },
+    {
+      "km": 4.6,
+      "elev": 669
+    },
+    {
+      "km": 5.1,
+      "elev": 638
+    },
+    {
+      "km": 5.2,
+      "elev": 638
+    },
+    {
+      "km": 6,
+      "elev": 745
+    },
+    {
+      "km": 6.7,
+      "elev": 766
+    },
+    {
+      "km": 7.4,
+      "elev": 769
+    },
+    {
+      "km": 8.2,
+      "elev": 788
+    },
+    {
+      "km": 8.7,
+      "elev": 884
+    },
+    {
+      "km": 8.9,
+      "elev": 836
+    },
+    {
+      "km": 9.7,
+      "elev": 704
+    },
+    {
+      "km": 9.9,
+      "elev": 719
+    }
+  ]
+}

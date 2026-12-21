@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-seppiana-alpe-casale",
+  "distanceKm": 7,
+  "ascentM": 722,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 587
+    },
+    {
+      "km": 0.5,
+      "elev": 699
+    },
+    {
+      "km": 1.1,
+      "elev": 764
+    },
+    {
+      "km": 1.6,
+      "elev": 891
+    },
+    {
+      "km": 2.1,
+      "elev": 1025
+    },
+    {
+      "km": 2.7,
+      "elev": 1112
+    },
+    {
+      "km": 3.2,
+      "elev": 1184
+    },
+    {
+      "km": 3.5,
+      "elev": 1252
+    },
+    {
+      "km": 3.6,
+      "elev": 1237
+    },
+    {
+      "km": 4.2,
+      "elev": 1131
+    },
+    {
+      "km": 4.7,
+      "elev": 1079
+    },
+    {
+      "km": 5.2,
+      "elev": 921
+    },
+    {
+      "km": 5.8,
+      "elev": 783
+    },
+    {
+      "km": 6.3,
+      "elev": 738
+    },
+    {
+      "km": 6.8,
+      "elev": 628
+    },
+    {
+      "km": 7,
+      "elev": 587
+    }
+  ]
+}

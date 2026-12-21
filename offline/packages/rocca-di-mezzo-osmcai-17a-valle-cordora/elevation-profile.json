@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-mezzo-osmcai-17a-valle-cordora",
+  "distanceKm": 5.6,
+  "ascentM": 197,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1285
+    },
+    {
+      "km": 0.4,
+      "elev": 1286
+    },
+    {
+      "km": 0.9,
+      "elev": 1299
+    },
+    {
+      "km": 1.3,
+      "elev": 1360
+    },
+    {
+      "km": 1.7,
+      "elev": 1384
+    },
+    {
+      "km": 2.1,
+      "elev": 1390
+    },
+    {
+      "km": 2.6,
+      "elev": 1374
+    },
+    {
+      "km": 2.9,
+      "elev": 1338
+    },
+    {
+      "km": 3.3,
+      "elev": 1405
+    },
+    {
+      "km": 3.4,
+      "elev": 1400
+    },
+    {
+      "km": 3.8,
+      "elev": 1392
+    },
+    {
+      "km": 4.2,
+      "elev": 1367
+    },
+    {
+      "km": 4.6,
+      "elev": 1322
+    },
+    {
+      "km": 5,
+      "elev": 1282
+    },
+    {
+      "km": 5.1,
+      "elev": 1283
+    },
+    {
+      "km": 5.5,
+      "elev": 1286
+    },
+    {
+      "km": 5.6,
+      "elev": 1285
+    }
+  ]
+}
