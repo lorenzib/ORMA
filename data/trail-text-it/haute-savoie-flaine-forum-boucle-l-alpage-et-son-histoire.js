@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Flaine Forum, Arâches-la-Frasse, where the waymarked path starts": "Flaine Forum, Arâches-la-Frasse, dove parte il sentiero segnato",
-  "Route map of Boucle l'alpage et son histoire: its line and its climb, drawn by ORMA": "Mappa del percorso Boucle l'alpage et son histoire: il tracciato e la salita, disegnati da ORMA",
+  "A steep green alpine pasture with a red marker post below a wooded valley and white clouds": "Un ripido pascolo alpino verde con un paletto rosso sopra una valle boscosa e nuvole bianche",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Flaine Forum (Arâches-la-Frasse), at about 1,703 m. The yellow waymarks for the waymarked path start here.": "Parti da Flaine Forum (Arâches-la-Frasse), a circa 1.703 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures and round back to Flaine Forum.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli e torna a Flaine Forum.",
   "The waymarked path signs at Flaine Forum; back to Flaine Forum.": "Segnavia del sentiero segnato a Flaine Forum; ritorno a Flaine Forum.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summer pastures above Flaine": "I pascoli estivi sopra Flaine"
 });

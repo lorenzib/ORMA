@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km of path 418 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,1 km del sentiero 418 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Pannesi, where path 418 starts": "Pannesi, dove parte il sentiero 418",
-  "Route map of Pannesi to Colle del Bado: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pannesi al Colle del Bado: il tracciato e la salita, disegnati da ORMA",
+  "Red-roofed houses of a small village among lush green wooded hills": "Case dai tetti rossi di un piccolo paese tra colline boscose verdi e rigogliose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pannesi. Path 418 starts here: follow its red and white waymarks.": "Parti da Pannesi. Il sentiero 418 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 418 to Colle del Bado. Come back the same way.": "Segui i segnavia del sentiero 418 fino al Colle del Bado. Torna per la stessa via.",
   "Path 418 waymarks from Pannesi; Colle del Bado; back the same way.": "Segnavia del sentiero 418 da Pannesi; Colle del Bado; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pannesi among its green hills": "Pannesi tra le sue colline verdi"
 });
