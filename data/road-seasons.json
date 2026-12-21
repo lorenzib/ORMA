@@ -486,6 +486,11 @@
       "dogRules": [
         "reallon-alpages-summer"
       ]
+    },
+    "lombardy-san-martino-serravalle-rocca-di-serravalle": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
     }
   },
   "checked": [

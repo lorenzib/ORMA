@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-carlo-amburnero-di-sopra",
+  "distanceKm": 4.9,
+  "ascentM": 512,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1021
+    },
+    {
+      "km": 0.4,
+      "elev": 1115
+    },
+    {
+      "km": 0.8,
+      "elev": 1162
+    },
+    {
+      "km": 1.1,
+      "elev": 1214
+    },
+    {
+      "km": 1.5,
+      "elev": 1307
+    },
+    {
+      "km": 1.9,
+      "elev": 1386
+    },
+    {
+      "km": 2.3,
+      "elev": 1473
+    },
+    {
+      "km": 2.5,
+      "elev": 1533
+    },
+    {
+      "km": 2.6,
+      "elev": 1504
+    },
+    {
+      "km": 3,
+      "elev": 1414
+    },
+    {
+      "km": 3.3,
+      "elev": 1324
+    },
+    {
+      "km": 3.7,
+      "elev": 1250
+    },
+    {
+      "km": 4.1,
+      "elev": 1177
+    },
+    {
+      "km": 4.4,
+      "elev": 1128
+    },
+    {
+      "km": 4.8,
+      "elev": 1054
+    },
+    {
+      "km": 4.9,
+      "elev": 1021
+    }
+  ]
+}
