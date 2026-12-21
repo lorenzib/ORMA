@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Villair Damon, Courmayeur, where waymarked path 38 starts": "Villair Damon, Courmayeur, dove parte il sentiero 38",
-  "Route map of Trou des Romains from Villair Damon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villair Damon a Trou des Romains: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow in Val Sapin with wooded slopes, a pointed peak and the snowy dome of Mont Blanc behind": "Un prato verde in Val Sapin con versanti boscosi, una cima aguzza e la cupola innevata del Monte Bianco alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villair Damon (Courmayeur), at about 1,312 m. The red and white signs for waymarked path 38 start here.": "Parti da Villair Damon (Courmayeur), a circa 1.312 m. Qui partono i segnavia bianco-rossi del sentiero 38.",
   "Follow the signs for waymarked path 38 past Raffort, Trappa, Val Sapin and Tsapy to Trou des Romains. Come back the same way.": "Segui i segnavia del sentiero 38 passando per Raffort, Trappa, Val Sapin e Tsapy fino a Trou des Romains. Torna per la stessa via.",
   "Waymarked path 38 signs at Villair Damon; Raffort; Trappa; Val Sapin; Tsapy; Trou des Romains; back the same way.": "Segnavia del sentiero 38 a Villair Damon; Raffort; Trappa; Val Sapin; Tsapy; Trou des Romains; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Blanc from Val Sapin": "Il Monte Bianco dalla Val Sapin"
 });

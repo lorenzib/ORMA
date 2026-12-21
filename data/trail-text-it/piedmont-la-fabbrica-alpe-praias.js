@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Fabbrica, Ala di Stura, where CAI path 209A starts": "La Fabbrica, Ala di Stura, dove parte il sentiero CAI 209A",
-  "Route map of Alpe Praias from La Fabbrica: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Fabbrica all’Alpe Praias: il tracciato e la salita, disegnati da ORMA",
+  "A stone wayside pillar in a clearing under trees, with wooded slopes and high peaks beyond": "Un pilone votivo in pietra in una radura sotto gli alberi, con versanti boscosi e alte cime sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Fabbrica (Ala di Stura), at about 1,061 m. The red and white signs for CAI path 209A start here.": "Parti da La Fabbrica (Ala di Stura), a circa 1.061 m. Qui partono i segnavia bianco-rossi del sentiero CAI 209A.",
   "Follow the signs for CAI path 209A to Alpe Praias. Come back the same way.": "Segui i segnavia del sentiero CAI 209A fino all’Alpe Praias. Torna per la stessa via.",
   "CAI path 209A signs at La Fabbrica; Alpe Praias; back the same way.": "Segnavia del sentiero CAI 209A a La Fabbrica; Alpe Praias; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wayside pillar above La Fabbrica": "Un pilone votivo sopra La Fabbrica"
 });

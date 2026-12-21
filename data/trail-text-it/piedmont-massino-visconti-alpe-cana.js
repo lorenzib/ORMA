@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Massino Visconti, where waymarked path VH2 starts": "Massino Visconti, dove parte il sentiero VH2",
-  "Route map of Alpe Canà from Massino Visconti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Massino Visconti all’Alpe Canà: il tracciato e la salita, disegnati da ORMA",
+  "A small white wayside chapel beside the path in a birch and chestnut wood": "Una piccola cappella bianca lungo il sentiero in un bosco di betulle e castagni",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Massino Visconti, at about 478 m. The red and white signs for waymarked path VH2 start here.": "Parti da Massino Visconti, a circa 478 m. Qui partono i segnavia bianco-rossi del sentiero VH2.",
   "Follow the signs for waymarked path VH2 past Chiesa di San Michele (Sec. XI), Monte and Alpe Airola to Alpe Canà. Come back the same way.": "Segui i segnavia del sentiero VH2 passando per Chiesa di San Michele (Sec. XI), Monte e Alpe Airola fino all’Alpe Canà. Torna per la stessa via.",
   "Waymarked path VH2 signs at Massino Visconti; Chiesa di San Michele (Sec. XI); Monte; Alpe Airola; Alpe Canà; back the same way.": "Segnavia del sentiero VH2 a Massino Visconti; Chiesa di San Michele (Sec. XI); Monte; Alpe Airola; Alpe Canà; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel near Alpe Canà": "La cappella presso l'Alpe Canà"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Passabocche, Pisogne, where CAI path 208 starts": "Passabocche, Pisogne, dove parte il sentiero CAI 208",
-  "Route map of Monte Agolo from Passabocche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passabocche al Monte Agolo: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and green pastures in warm autumn light under a few clouds": "Colline boscose e pascoli verdi nella luce calda d'autunno sotto qualche nuvola",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Passabocche (Pisogne), at about 1,277 m. The red and white signs for CAI path 208 start here.": "Parti da Passabocche (Pisogne), a circa 1.277 m. Qui partono i segnavia bianco-rossi del sentiero CAI 208.",
   "Follow the signs for CAI path 208 past Passo di Passabocche, Casarole and Pozzette Agolo to Monte Agolo. Come back the same way.": "Segui i segnavia del sentiero CAI 208 passando per Passo di Passabocche, Casarole e Pozzette Agolo fino al Monte Agolo. Torna per la stessa via.",
   "CAI path 208 signs at Passabocche; Passo di Passabocche; Casarole; Pozzette Agolo; Monte Agolo; back the same way.": "Segnavia del sentiero CAI 208 a Passabocche; Passo di Passabocche; Casarole; Pozzette Agolo; Monte Agolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn at Passabocche": "Autunno a Passabocche"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Fusine, where CAI path 522 begins": "Fusine, dove inizia il sentiero CAI 522",
-  "Route map of Monte Forno from Fusine: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Forno da Fusine: il tracciato e la salita, disegnati da ORMA",
+  "An earth track climbing through tall spruce and fir forest with grassy banks": "Una pista di terra che sale in un bosco alto di abeti con scarpate erbose",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Fusine (about 852 m), where CAI path 522 begins by the road; park with care where parking is allowed.": "Parti da Fusine (circa 852 m), dove il sentiero CAI 522 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 522 towards Monte Forno. On the way the path passes Bivacco Senza Confini after about 4.7 km. It reaches Monte Forno (about 1,492 m) after 5.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 522 in direzione del Monte Forno. Lungo il percorso il sentiero passa per il Bivacco Senza Confini dopo circa 4,7 km. Arriva al Monte Forno (circa 1.492 m) dopo 5,7 km. Torna per la stessa via.",
   "CAI 522 signs from Fusine; past Bivacco Senza Confini; on to Monte Forno; back the same way.": "Segnavia CAI 522 da Fusine; oltre il Bivacco Senza Confini; fino al Monte Forno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The forest track up from Fusine towards Monte Forno": "La pista forestale da Fusine verso il Monte Forno"
 });

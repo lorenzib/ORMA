@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Forcella Zonia, where CAI path 462 begins": "La Forcella Zonia, dove inizia il sentiero CAI 462",
-  "Route map of Sorgenti Zonia from Forcella Zonia: its line and its climb, drawn by ORMA": "Mappa del percorso Sorgenti Zonia da Forcella Zonia: il tracciato e la salita, disegnati da ORMA",
+  "Steep green slopes with a faint path, under grey limestone peaks with clouds on top": "Ripidi pendii verdi con una traccia di sentiero, sotto cime calcaree grigie con le nuvole in cima",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Forcella Zonia (about 1,712 m), where CAI path 462 begins by the road; park with care where parking is allowed.": "Parti dalla Forcella Zonia (circa 1.712 m), dove il sentiero CAI 462 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 462 towards Sorgenti Zonia. It reaches Sorgenti Zonia (about 2,223 m) after 2.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 462 in direzione Sorgenti Zonia. Arriva a Sorgenti Zonia (circa 2.223 m) dopo 2,6 km. Torna per la stessa via.",
   "CAI 462 signs from Forcella Zonia; on to Sorgenti Zonia; back the same way.": "Segnavia CAI 462 dalla Forcella Zonia; fino a Sorgenti Zonia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The slopes below Forcella Zonia": "I pendii sotto Forcella Zonia"
 });

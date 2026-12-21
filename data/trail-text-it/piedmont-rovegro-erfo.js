@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Rovegro, San Bernardino Verbano, where waymarked path P05 starts": "Rovegro, San Bernardino Verbano, dove parte il sentiero P05",
-  "Route map of Erfo from Rovegro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rovegro a Erfo: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a stone-slab roof in a clearing among birches and chestnuts": "Una piccola cappella bianca con il tetto in lose in una radura tra betulle e castagni",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rovegro (San Bernardino Verbano), at about 359 m; there is a car park. The red and white signs for waymarked path P05 start here.": "Parti da Rovegro (San Bernardino Verbano), a circa 359 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero P05.",
   "Follow the signs for waymarked path P05 past Chiesa parrocchiale di San Gaudenzio and Alpe Monte to Erfo. Come back the same way.": "Segui i segnavia del sentiero P05 passando per Chiesa parrocchiale di San Gaudenzio e Alpe Monte fino a Erfo. Torna per la stessa via.",
   "Waymarked path P05 signs at Rovegro; Chiesa parrocchiale di San Gaudenzio; Alpe Monte; Erfo; back the same way.": "Segnavia del sentiero P05 a Rovegro; Chiesa parrocchiale di San Gaudenzio; Alpe Monte; Erfo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel at Alpe Erfo": "La cappelletta dell'Alpe Erfo"
 });

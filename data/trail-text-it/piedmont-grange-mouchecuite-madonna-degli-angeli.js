@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Grange Mouchecuite, Bardonecchia, where waymarked path 726 starts": "Grange Mouchecuite, Bardonecchia, dove parte il sentiero 726",
-  "Route map of Madonna degli Angeli from Grange Mouchecuite: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange Mouchecuite alla Madonna degli Angeli: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track climbing a grassy valley between larch-covered slopes": "Una pista sterrata che sale in una valle erbosa tra versanti coperti di larici",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grange Mouchecuite (Bardonecchia), at about 1,749 m. The red and white signs for waymarked path 726 start here.": "Parti dalle Grange Mouchecuite (Bardonecchia), a circa 1.749 m. Qui partono i segnavia bianco-rossi del sentiero 726.",
   "Follow the signs for waymarked path 726 past Lago di Rochemolles, Grangia Picreaux and Grangia Adret to Madonna degli Angeli. Come back the same way.": "Segui i segnavia del sentiero 726 passando per Lago di Rochemolles, Grangia Picreaux e Grangia Adret fino alla Madonna degli Angeli. Torna per la stessa via.",
   "Waymarked path 726 signs at Grange Mouchecuite; Lago di Rochemolles; Grangia Picreaux; Grangia Adret; Madonna degli Angeli; back the same way.": "Segnavia del sentiero 726 alle Grange Mouchecuite; Lago di Rochemolles; Grangia Picreaux; Grangia Adret; Madonna degli Angeli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track up the valley above Grange Mouchecuite": "La pista che risale la valle sopra Grange Mouchecuite"
 });

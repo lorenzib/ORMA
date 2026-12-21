@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "santopadre-osmcai-sb8-le-iannole",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.2,
+    "ascentM": 436,
+    "highestPointM": 645,
+    "expectedDuration": "2 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 41.585812,
+    "lng": 13.666055,
+    "label": "Ponte della Valle, where CAI path SB8 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Iannole from Ponte della Valle": "Le Iannole da Ponte della Valle",
+    "Ponte della Valle, where CAI path SB8 begins": "Il Ponte della Valle, dove inizia il sentiero CAI SB8"
+  }
+}

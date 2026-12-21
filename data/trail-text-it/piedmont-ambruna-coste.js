@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ambruna, Susa, where waymarked path 536 starts": "Ambruna, Susa, dove parte il sentiero 536",
-  "Route map of Coste from Ambruna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ambruna a Coste: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses half covered in ivy among autumn trees, under rocky mountainsides": "Vecchie case in pietra in parte coperte d'edera tra alberi autunnali, sotto versanti rocciosi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ambruna (Susa), at about 498 m. The red and white signs for waymarked path 536 start here.": "Parti da Ambruna (Susa), a circa 498 m. Qui partono i segnavia bianco-rossi del sentiero 536.",
   "Follow the signs for waymarked path 536 past Le Còte to Coste. Come back the same way.": "Segui i segnavia del sentiero 536 passando per Le Còte fino a Coste. Torna per la stessa via.",
   "Waymarked path 536 signs at Ambruna; Le Còte; Coste; back the same way.": "Segnavia del sentiero 536 ad Ambruna; Le Còte; Coste; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old houses of Le Còte": "Le vecchie case di Le Còte"
 });

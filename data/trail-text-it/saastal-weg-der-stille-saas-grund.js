@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The start and the end at Bidermatten are on short stretches of lane: keep your dog on a short lead there": "La partenza e l’arrivo a Bidermatten sono su brevi tratti di stradina: tieni il cane al guinzaglio corto",
   "Forest path and a ski-run track": "Sentiero nel bosco e una strada della pista",
   "The Hohsaas valley station in Saas-Grund": "La stazione a valle di Hohsaas a Saas-Grund",
-  "Route map of The Path of Silence above Saas-Grund: its line and its climb, drawn by ORMA": "Mappa del percorso Il sentiero del silenzio sopra Saas-Grund: il tracciato e la salita, disegnati da ORMA",
+  "Chalets and green meadows on the floor of a steep wooded valley under a deep blue sky": "Chalet e prati verdi sul fondo di una ripida valle boscosa sotto un cielo blu intenso",
   "Half shaded: larch forest with open stretches on the ski-run track.": "Per metà all’ombra: bosco di larici con tratti aperti sulla strada della pista.",
   "Start at the Hohsaas valley station in Saas-Grund (parking there; Postbus to Saas-Grund).": "Parti dalla stazione a valle di Hohsaas a Saas-Grund (parcheggio lì; Postbus fino a Saas-Grund).",
   "From the valley station follow the Path of Silence up to Ziebel and through the larch forest, where stations invite you to stop and listen, to the St. Antonius chapel. Then go down to the Bidermatten bus stop. Walk back the same way.": "Dalla stazione a valle segui il sentiero del silenzio fino a Ziebel e nel bosco di larici, dove delle stazioni invitano a fermarsi e ascoltare, fino alla cappella di Sant’Antonio. Poi scendi alla fermata Bidermatten. Torna per la stessa via.",
   "Hohsaas valley station; up to Ziebel; through the forest to the St. Antonius chapel; down to Bidermatten and back the same way.": "Stazione a valle di Hohsaas; su fino a Ziebel; nel bosco fino alla cappella di Sant’Antonio; giù fino a Bidermatten e ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saas-Grund from the slope above the village": "Saas-Grund dal pendio sopra il paese"
 });

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-casetti-ca-d-marco",
+  "distanceKm": 7.5,
+  "ascentM": 766,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 681
+    },
+    {
+      "km": 0.2,
+      "elev": 653
+    },
+    {
+      "km": 0.6,
+      "elev": 716
+    },
+    {
+      "km": 1.1,
+      "elev": 861
+    },
+    {
+      "km": 1.7,
+      "elev": 973
+    },
+    {
+      "km": 2.3,
+      "elev": 1110
+    },
+    {
+      "km": 2.8,
+      "elev": 1264
+    },
+    {
+      "km": 3.4,
+      "elev": 1364
+    },
+    {
+      "km": 3.7,
+      "elev": 1408
+    },
+    {
+      "km": 3.9,
+      "elev": 1388
+    },
+    {
+      "km": 4.4,
+      "elev": 1284
+    },
+    {
+      "km": 5,
+      "elev": 1160
+    },
+    {
+      "km": 5.6,
+      "elev": 1039
+    },
+    {
+      "km": 6.2,
+      "elev": 903
+    },
+    {
+      "km": 6.7,
+      "elev": 771
+    },
+    {
+      "km": 7.3,
+      "elev": 654
+    },
+    {
+      "km": 7.5,
+      "elev": 681
+    }
+  ]
+}

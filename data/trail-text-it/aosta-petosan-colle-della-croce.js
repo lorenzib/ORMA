@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Petosan, Morgex, where waymarked path 2A starts": "Petosan, Morgex, dove parte il sentiero 2A",
-  "Route map of Colle della Croce from Petosan: its line and its climb, drawn by ORMA": "Mappa del percorso Da Petosan al Colle della Croce: il tracciato e la salita, disegnati da ORMA",
+  "The stone houses of Petosan at the edge of a green meadow below a fir wood": "Le case in pietra di Petosan al bordo di un prato verde sotto un bosco di abeti",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Petosan (Morgex), at about 1,769 m. The red and white signs for waymarked path 2A start here.": "Parti da Petosan (Morgex), a circa 1.769 m. Qui partono i segnavia bianco-rossi del sentiero 2A.",
   "Follow the signs for waymarked path 2A to Colle della Croce. Come back the same way.": "Segui i segnavia del sentiero 2A fino al Colle della Croce. Torna per la stessa via.",
   "Waymarked path 2A signs at Petosan; Colle della Croce; back the same way.": "Segnavia del sentiero 2A a Petosan; Colle della Croce; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Petosan": "La frazione di Petosan"
 });

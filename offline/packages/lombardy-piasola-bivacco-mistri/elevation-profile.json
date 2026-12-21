@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piasola-bivacco-mistri",
+  "distanceKm": 6.7,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1148
+    },
+    {
+      "km": 0.5,
+      "elev": 1255
+    },
+    {
+      "km": 1,
+      "elev": 1395
+    },
+    {
+      "km": 1.6,
+      "elev": 1471
+    },
+    {
+      "km": 2,
+      "elev": 1621
+    },
+    {
+      "km": 2.6,
+      "elev": 1648
+    },
+    {
+      "km": 3.1,
+      "elev": 1759
+    },
+    {
+      "km": 3.4,
+      "elev": 1791
+    },
+    {
+      "km": 3.5,
+      "elev": 1785
+    },
+    {
+      "km": 4,
+      "elev": 1684
+    },
+    {
+      "km": 4.5,
+      "elev": 1624
+    },
+    {
+      "km": 5,
+      "elev": 1543
+    },
+    {
+      "km": 5.5,
+      "elev": 1427
+    },
+    {
+      "km": 6.1,
+      "elev": 1280
+    },
+    {
+      "km": 6.6,
+      "elev": 1168
+    },
+    {
+      "km": 6.7,
+      "elev": 1148
+    }
+  ]
+}
