@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Iselle, Trasquera, where waymarked path F34 starts": "Iselle, Trasquera, dove parte il sentiero F34",
-  "Route map of Chiesa della Beata Vergine Annunciata from Iselle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Iselle alla Chiesa della Beata Vergine Annunciata: il tracciato e la salita, disegnati da ORMA",
+  "A small white church between two white houses, with stone steps and wooded cliffs behind": "Una piccola chiesa bianca tra due case bianche, con scalini in pietra e pareti boscose alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Iselle (Trasquera), at about 673 m. The red and white signs for waymarked path F34 start here.": "Parti da Iselle (Trasquera), a circa 673 m. Qui partono i segnavia bianco-rossi del sentiero F34.",
   "Follow the signs for waymarked path F34 past Chiesa di San Giuseppe, Bogo, Chiezzo and Trasquera to Chiesa della Beata Vergine Annunciata. Come back the same way.": "Segui i segnavia del sentiero F34 passando per Chiesa di San Giuseppe, Bogo, Chiezzo e Trasquera fino alla Chiesa della Beata Vergine Annunciata. Torna per la stessa via.",
   "Waymarked path F34 signs at Iselle; Chiesa di San Giuseppe; Bogo; Chiezzo; Trasquera; Chiesa della Beata Vergine Annunciata; back the same way.": "Segnavia del sentiero F34 a Iselle; Chiesa di San Giuseppe; Bogo; Chiezzo; Trasquera; Chiesa della Beata Vergine Annunciata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Giuseppe at Iselle": "La chiesa di San Giuseppe a Iselle"
 });

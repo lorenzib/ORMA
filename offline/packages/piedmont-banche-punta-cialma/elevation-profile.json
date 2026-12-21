@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-banche-punta-cialma",
+  "distanceKm": 6.6,
+  "ascentM": 541,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 935
+    },
+    {
+      "km": 0.5,
+      "elev": 1013
+    },
+    {
+      "km": 1,
+      "elev": 1120
+    },
+    {
+      "km": 1.5,
+      "elev": 1223
+    },
+    {
+      "km": 2,
+      "elev": 1327
+    },
+    {
+      "km": 2.5,
+      "elev": 1379
+    },
+    {
+      "km": 3,
+      "elev": 1449
+    },
+    {
+      "km": 3.3,
+      "elev": 1477
+    },
+    {
+      "km": 3.4,
+      "elev": 1458
+    },
+    {
+      "km": 3.9,
+      "elev": 1413
+    },
+    {
+      "km": 4.4,
+      "elev": 1327
+    },
+    {
+      "km": 4.9,
+      "elev": 1259
+    },
+    {
+      "km": 5.4,
+      "elev": 1161
+    },
+    {
+      "km": 5.9,
+      "elev": 1045
+    },
+    {
+      "km": 6.4,
+      "elev": 971
+    },
+    {
+      "km": 6.6,
+      "elev": 935
+    }
+  ]
+}

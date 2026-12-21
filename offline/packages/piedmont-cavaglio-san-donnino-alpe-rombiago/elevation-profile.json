@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cavaglio-san-donnino-alpe-rombiago",
+  "distanceKm": 7.3,
+  "ascentM": 692,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 495
+    },
+    {
+      "km": 0.6,
+      "elev": 500
+    },
+    {
+      "km": 1.1,
+      "elev": 536
+    },
+    {
+      "km": 1.7,
+      "elev": 716
+    },
+    {
+      "km": 2.2,
+      "elev": 866
+    },
+    {
+      "km": 2.8,
+      "elev": 989
+    },
+    {
+      "km": 3.3,
+      "elev": 1125
+    },
+    {
+      "km": 3.6,
+      "elev": 1166
+    },
+    {
+      "km": 3.8,
+      "elev": 1137
+    },
+    {
+      "km": 4.3,
+      "elev": 1015
+    },
+    {
+      "km": 4.9,
+      "elev": 907
+    },
+    {
+      "km": 5.4,
+      "elev": 762
+    },
+    {
+      "km": 6,
+      "elev": 533
+    },
+    {
+      "km": 6.4,
+      "elev": 488
+    },
+    {
+      "km": 6.5,
+      "elev": 489
+    },
+    {
+      "km": 7.1,
+      "elev": 507
+    },
+    {
+      "km": 7.3,
+      "elev": 495
+    }
+  ]
+}

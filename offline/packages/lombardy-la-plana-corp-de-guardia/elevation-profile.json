@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-plana-corp-de-guardia",
+  "distanceKm": 6.9,
+  "ascentM": 641,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1404
+    },
+    {
+      "km": 0.5,
+      "elev": 1533
+    },
+    {
+      "km": 1.1,
+      "elev": 1640
+    },
+    {
+      "km": 1.6,
+      "elev": 1739
+    },
+    {
+      "km": 2.1,
+      "elev": 1826
+    },
+    {
+      "km": 2.6,
+      "elev": 1924
+    },
+    {
+      "km": 3.1,
+      "elev": 2011
+    },
+    {
+      "km": 3.4,
+      "elev": 2045
+    },
+    {
+      "km": 3.6,
+      "elev": 2030
+    },
+    {
+      "km": 4.1,
+      "elev": 1956
+    },
+    {
+      "km": 4.6,
+      "elev": 1875
+    },
+    {
+      "km": 5.2,
+      "elev": 1766
+    },
+    {
+      "km": 5.7,
+      "elev": 1676
+    },
+    {
+      "km": 6.2,
+      "elev": 1563
+    },
+    {
+      "km": 6.7,
+      "elev": 1450
+    },
+    {
+      "km": 6.9,
+      "elev": 1404
+    }
+  ]
+}

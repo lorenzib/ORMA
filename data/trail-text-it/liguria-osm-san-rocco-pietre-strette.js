@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "San Rocco, where path 103 starts": "San Rocco, dove parte il sentiero 103",
-  "Route map of San Rocco to Pietre Strette: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Rocco a Pietre Strette: il tracciato e la salita, disegnati da ORMA",
+  "A calm sea and a rocky wooded shore framed by trees in soft evening light": "Un mare calmo e una costa rocciosa boscosa incorniciati dagli alberi nella luce morbida della sera",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Rocco. Path 103 starts here: follow its red and white waymarks.": "Parti da San Rocco. Il sentiero 103 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 103 to Pietre Strette. Come back the same way.": "Segui i segnavia del sentiero 103 fino a Pietre Strette. Torna per la stessa via.",
   "Path 103 waymarks from San Rocco; Pietre Strette; back the same way.": "Segnavia del sentiero 103 da San Rocco; Pietre Strette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sea from the path near San Rocco di Camogli": "Il mare dal sentiero vicino a San Rocco di Camogli"
 });

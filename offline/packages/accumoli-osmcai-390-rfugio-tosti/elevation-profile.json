@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "accumoli-osmcai-390-rfugio-tosti",
+  "distanceKm": 7.4,
+  "ascentM": 370,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1159
+    },
+    {
+      "km": 0.6,
+      "elev": 1180
+    },
+    {
+      "km": 1.1,
+      "elev": 1187
+    },
+    {
+      "km": 1.7,
+      "elev": 1265
+    },
+    {
+      "km": 2.3,
+      "elev": 1358
+    },
+    {
+      "km": 2.8,
+      "elev": 1435
+    },
+    {
+      "km": 3.4,
+      "elev": 1465
+    },
+    {
+      "km": 3.7,
+      "elev": 1525
+    },
+    {
+      "km": 3.9,
+      "elev": 1488
+    },
+    {
+      "km": 4.5,
+      "elev": 1437
+    },
+    {
+      "km": 5,
+      "elev": 1395
+    },
+    {
+      "km": 5.6,
+      "elev": 1302
+    },
+    {
+      "km": 6.1,
+      "elev": 1191
+    },
+    {
+      "km": 6.7,
+      "elev": 1186
+    },
+    {
+      "km": 7.3,
+      "elev": 1170
+    },
+    {
+      "km": 7.4,
+      "elev": 1159
+    }
+  ]
+}

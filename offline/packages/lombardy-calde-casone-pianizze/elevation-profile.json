@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-calde-casone-pianizze",
+  "distanceKm": 9.5,
+  "ascentM": 672,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 197
+    },
+    {
+      "km": 0.8,
+      "elev": 236
+    },
+    {
+      "km": 1.5,
+      "elev": 346
+    },
+    {
+      "km": 2.2,
+      "elev": 421
+    },
+    {
+      "km": 2.9,
+      "elev": 467
+    },
+    {
+      "km": 3.6,
+      "elev": 616
+    },
+    {
+      "km": 4.4,
+      "elev": 795
+    },
+    {
+      "km": 5,
+      "elev": 836
+    },
+    {
+      "km": 5.1,
+      "elev": 824
+    },
+    {
+      "km": 5.8,
+      "elev": 653
+    },
+    {
+      "km": 6.5,
+      "elev": 487
+    },
+    {
+      "km": 7.3,
+      "elev": 432
+    },
+    {
+      "km": 8,
+      "elev": 354
+    },
+    {
+      "km": 8.7,
+      "elev": 230
+    },
+    {
+      "km": 9.4,
+      "elev": 204
+    },
+    {
+      "km": 9.5,
+      "elev": 197
+    }
+  ]
+}

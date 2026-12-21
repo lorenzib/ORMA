@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-finero-cappella-del-group",
+  "distanceKm": 6.2,
+  "ascentM": 652,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 916
+    },
+    {
+      "km": 0.5,
+      "elev": 955
+    },
+    {
+      "km": 1,
+      "elev": 1060
+    },
+    {
+      "km": 1.4,
+      "elev": 1103
+    },
+    {
+      "km": 1.9,
+      "elev": 1267
+    },
+    {
+      "km": 2.4,
+      "elev": 1404
+    },
+    {
+      "km": 2.8,
+      "elev": 1511
+    },
+    {
+      "km": 3.1,
+      "elev": 1544
+    },
+    {
+      "km": 3.2,
+      "elev": 1526
+    },
+    {
+      "km": 3.7,
+      "elev": 1445
+    },
+    {
+      "km": 4.1,
+      "elev": 1305
+    },
+    {
+      "km": 4.6,
+      "elev": 1139
+    },
+    {
+      "km": 5.1,
+      "elev": 1077
+    },
+    {
+      "km": 5.6,
+      "elev": 992
+    },
+    {
+      "km": 6,
+      "elev": 923
+    },
+    {
+      "km": 6.2,
+      "elev": 916
+    }
+  ]
+}

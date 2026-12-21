@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana",
+  "distanceKm": 2.7,
+  "ascentM": 170,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 415
+    },
+    {
+      "km": 0.2,
+      "elev": 386
+    },
+    {
+      "km": 0.4,
+      "elev": 361
+    },
+    {
+      "km": 0.6,
+      "elev": 328
+    },
+    {
+      "km": 0.9,
+      "elev": 284
+    },
+    {
+      "km": 1,
+      "elev": 259
+    },
+    {
+      "km": 1.2,
+      "elev": 249
+    },
+    {
+      "km": 1.4,
+      "elev": 249
+    },
+    {
+      "km": 1.5,
+      "elev": 246
+    },
+    {
+      "km": 1.6,
+      "elev": 255
+    },
+    {
+      "km": 1.8,
+      "elev": 284
+    },
+    {
+      "km": 2,
+      "elev": 321
+    },
+    {
+      "km": 2.2,
+      "elev": 357
+    },
+    {
+      "km": 2.4,
+      "elev": 380
+    },
+    {
+      "km": 2.6,
+      "elev": 406
+    },
+    {
+      "km": 2.7,
+      "elev": 415
+    }
+  ]
+}

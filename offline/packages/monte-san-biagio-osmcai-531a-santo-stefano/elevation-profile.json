@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monte-san-biagio-osmcai-531a-santo-stefano",
+  "distanceKm": 5.8,
+  "ascentM": 173,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 531
+    },
+    {
+      "km": 0.3,
+      "elev": 505
+    },
+    {
+      "km": 0.5,
+      "elev": 511
+    },
+    {
+      "km": 0.9,
+      "elev": 533
+    },
+    {
+      "km": 1.3,
+      "elev": 544
+    },
+    {
+      "km": 1.8,
+      "elev": 587
+    },
+    {
+      "km": 2.1,
+      "elev": 609
+    },
+    {
+      "km": 2.2,
+      "elev": 599
+    },
+    {
+      "km": 2.6,
+      "elev": 559
+    },
+    {
+      "km": 3.1,
+      "elev": 558
+    },
+    {
+      "km": 3.6,
+      "elev": 594
+    },
+    {
+      "km": 4,
+      "elev": 587
+    },
+    {
+      "km": 4.4,
+      "elev": 543
+    },
+    {
+      "km": 4.9,
+      "elev": 533
+    },
+    {
+      "km": 5.3,
+      "elev": 514
+    },
+    {
+      "km": 5.7,
+      "elev": 524
+    },
+    {
+      "km": 5.8,
+      "elev": 531
+    }
+  ]
+}

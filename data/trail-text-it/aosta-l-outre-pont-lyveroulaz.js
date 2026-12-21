@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "L'Outre-Pont, Villeneuve, where waymarked path 14 starts": "L'Outre-Pont, Villeneuve, dove parte il sentiero 14",
-  "Route map of Lyveroulaz from L'Outre-Pont: its line and its climb, drawn by ORMA": "Mappa del percorso Da L'Outre-Pont a Lyveroulaz: il tracciato e la salita, disegnati da ORMA",
+  "A small pink chapel beside autumn vineyards, with the mountains of the Aosta valley behind": "Una piccola cappella rosa accanto a vigneti autunnali, con le montagne della Valle d'Aosta alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at L'Outre-Pont (Villeneuve), at about 676 m. The red and white signs for waymarked path 14 start here.": "Parti da L'Outre-Pont (Villeneuve), a circa 676 m. Qui partono i segnavia bianco-rossi del sentiero 14.",
   "Follow the signs for waymarked path 14 past Cumiod and Presentazione della Vergine to Lyveroulaz. Come back the same way.": "Segui i segnavia del sentiero 14 passando per Cumiod e Presentazione della Vergine fino a Lyveroulaz. Torna per la stessa via.",
   "Waymarked path 14 signs at L'Outre-Pont; Cumiod; Presentazione della Vergine; Lyveroulaz; back the same way.": "Segnavia del sentiero 14 a L'Outre-Pont; Cumiod; Presentazione della Vergine; Lyveroulaz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A little church above Villeneuve": "Una chiesetta sopra Villeneuve"
 });

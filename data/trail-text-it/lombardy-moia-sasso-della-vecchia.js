@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Moia, Galbiate, where waymarked path 301 starts": "Moia, Galbiate, dove parte il sentiero 301",
-  "Route map of Sasso della Vecchia from Moia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moia al Sasso della Vecchia: il tracciato e la salita, disegnati da ORMA",
+  "A deep blue lake between steep green mountains, seen through young trees": "Un lago blu intenso tra ripide montagne verdi, visto tra alberi giovani",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Moia (Galbiate), at about 407 m. The red and white signs for waymarked path 301 start here.": "Parti da Moia (Galbiate), a circa 407 m. Qui partono i segnavia bianco-rossi del sentiero 301.",
   "Follow the signs for waymarked path 301 past Piani di Barra, Località Cappello dell'Alpino, Culcinera and Faée Alto to Sasso della Vecchia. Come back the same way.": "Segui i segnavia del sentiero 301 passando per Piani di Barra, Località Cappello dell'Alpino, Culcinera e Faée Alto fino al Sasso della Vecchia. Torna per la stessa via.",
   "Waymarked path 301 signs at Moia; Piani di Barra; Località Cappello dell'Alpino; Culcinera; Faée Alto; Sasso della Vecchia; back the same way.": "Segnavia del sentiero 301 a Moia; Piani di Barra; Località Cappello dell'Alpino; Culcinera; Faée Alto; Sasso della Vecchia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Lecco from the path to the Sasso della Vecchia": "Il lago di Lecco dal sentiero per il Sasso della Vecchia"
 });
