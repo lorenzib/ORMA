@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km of path 581 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,3 km del sentiero 581 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Cavaggio (Corna Imagna), where path 581 starts": "Cavaggio (Corna Imagna), dove parte il sentiero 581",
-  "Route map of Cavaggio (Corna Imagna) to Piazzacava: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cavaggio (Corna Imagna) a Piazzacava: il tracciato e la salita, disegnati da ORMA",
+  "A small white shrine on a stone base between two dark cypresses": "Una piccola edicola bianca su una base in pietra tra due cipressi scuri",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cavaggio (Corna Imagna). Path 581 starts here: follow its red and white waymarks.": "Parti da Cavaggio (Corna Imagna). Il sentiero 581 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 581 to Piazzacava. Come back the same way.": "Segui i segnavia del sentiero 581 fino a Piazzacava. Torna per la stessa via.",
   "Path 581 waymarks from Cavaggio (Corna Imagna); Piazzacava; back the same way.": "Segnavia del sentiero 581 da Cavaggio (Corna Imagna); Piazzacava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A shrine between cypresses near Cavaggio": "Un'edicola tra i cipressi vicino a Cavaggio"
 });

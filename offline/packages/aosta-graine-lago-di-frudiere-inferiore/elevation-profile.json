@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-graine-lago-di-frudiere-inferiore",
+  "distanceKm": 13.2,
+  "ascentM": 692,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1400
+    },
+    {
+      "km": 1,
+      "elev": 1501
+    },
+    {
+      "km": 2,
+      "elev": 1621
+    },
+    {
+      "km": 3,
+      "elev": 1715
+    },
+    {
+      "km": 4,
+      "elev": 1803
+    },
+    {
+      "km": 5,
+      "elev": 1928
+    },
+    {
+      "km": 6,
+      "elev": 2037
+    },
+    {
+      "km": 6.6,
+      "elev": 2064
+    },
+    {
+      "km": 6.9,
+      "elev": 2032
+    },
+    {
+      "km": 7.9,
+      "elev": 1979
+    },
+    {
+      "km": 8.9,
+      "elev": 1861
+    },
+    {
+      "km": 9.9,
+      "elev": 1756
+    },
+    {
+      "km": 10.9,
+      "elev": 1645
+    },
+    {
+      "km": 11.9,
+      "elev": 1524
+    },
+    {
+      "km": 12.9,
+      "elev": 1451
+    },
+    {
+      "km": 13.2,
+      "elev": 1400
+    }
+  ]
+}

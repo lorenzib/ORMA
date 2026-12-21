@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-almese-pilone-della-costa",
+  "distanceKm": 7.5,
+  "ascentM": 381,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 378
+    },
+    {
+      "km": 0.6,
+      "elev": 410
+    },
+    {
+      "km": 1.1,
+      "elev": 431
+    },
+    {
+      "km": 1.7,
+      "elev": 490
+    },
+    {
+      "km": 2.3,
+      "elev": 563
+    },
+    {
+      "km": 2.9,
+      "elev": 624
+    },
+    {
+      "km": 3.3,
+      "elev": 697
+    },
+    {
+      "km": 3.7,
+      "elev": 763
+    },
+    {
+      "km": 3.9,
+      "elev": 735
+    },
+    {
+      "km": 4.5,
+      "elev": 649
+    },
+    {
+      "km": 5.1,
+      "elev": 572
+    },
+    {
+      "km": 5.6,
+      "elev": 518
+    },
+    {
+      "km": 6.2,
+      "elev": 460
+    },
+    {
+      "km": 6.8,
+      "elev": 411
+    },
+    {
+      "km": 7.4,
+      "elev": 388
+    },
+    {
+      "km": 7.5,
+      "elev": 378
+    }
+  ]
+}

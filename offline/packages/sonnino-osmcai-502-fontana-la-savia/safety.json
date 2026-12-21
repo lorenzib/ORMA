@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sonnino-osmcai-502-fontana-la-savia",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 408,
+    "highestPointM": 788,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 41.406904,
+    "lng": 13.288365,
+    "label": "Cerreto, where CAI path 502 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 376 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fontana la Savia from Cerreto": "Fontana la Savia da Cerreto",
+    "Cerreto, where CAI path 502 begins": "Cerreto, dove inizia il sentiero CAI 502",
+    "About 376 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 376 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

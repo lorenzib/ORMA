@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valpiana-vercengio",
+  "distanceKm": 4.6,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 786
+    },
+    {
+      "km": 0.4,
+      "elev": 903
+    },
+    {
+      "km": 0.7,
+      "elev": 1007
+    },
+    {
+      "km": 1.1,
+      "elev": 1117
+    },
+    {
+      "km": 1.5,
+      "elev": 1195
+    },
+    {
+      "km": 1.7,
+      "elev": 1249
+    },
+    {
+      "km": 2.1,
+      "elev": 1302
+    },
+    {
+      "km": 2.3,
+      "elev": 1336
+    },
+    {
+      "km": 2.4,
+      "elev": 1318
+    },
+    {
+      "km": 2.7,
+      "elev": 1256
+    },
+    {
+      "km": 3.1,
+      "elev": 1195
+    },
+    {
+      "km": 3.5,
+      "elev": 1117
+    },
+    {
+      "km": 3.8,
+      "elev": 1013
+    },
+    {
+      "km": 4.1,
+      "elev": 913
+    },
+    {
+      "km": 4.5,
+      "elev": 825
+    },
+    {
+      "km": 4.6,
+      "elev": 786
+    }
+  ]
+}

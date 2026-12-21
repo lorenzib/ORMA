@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-glassier-lacs-des-thoules",
+  "distanceKm": 9.7,
+  "ascentM": 792,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1566
+    },
+    {
+      "km": 0.7,
+      "elev": 1695
+    },
+    {
+      "km": 1.5,
+      "elev": 1878
+    },
+    {
+      "km": 2.2,
+      "elev": 2010
+    },
+    {
+      "km": 2.9,
+      "elev": 2132
+    },
+    {
+      "km": 3.7,
+      "elev": 2210
+    },
+    {
+      "km": 4.4,
+      "elev": 2296
+    },
+    {
+      "km": 4.8,
+      "elev": 2340
+    },
+    {
+      "km": 5,
+      "elev": 2330
+    },
+    {
+      "km": 5.8,
+      "elev": 2224
+    },
+    {
+      "km": 6.5,
+      "elev": 2146
+    },
+    {
+      "km": 7.2,
+      "elev": 2049
+    },
+    {
+      "km": 8,
+      "elev": 1921
+    },
+    {
+      "km": 8.7,
+      "elev": 1762
+    },
+    {
+      "km": 9.4,
+      "elev": 1614
+    },
+    {
+      "km": 9.7,
+      "elev": 1566
+    }
+  ]
+}

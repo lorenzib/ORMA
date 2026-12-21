@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tremonte, Santa Maria Hoè, where waymarked path 224 starts": "Tremonte, Santa Maria Hoè, dove parte il sentiero 224",
-  "Route map of Monte di San Genesio from Tremonte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tremonte al Monte di San Genesio: il tracciato e la salita, disegnati da ORMA",
+  "A mossy stone arch bridge over a small stream in a green wood": "Un ponte ad arco in pietra coperto di muschio su un piccolo torrente in un bosco verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tremonte (Santa Maria Hoè), at about 372 m; there is a car park. The red and white signs for waymarked path 224 start here.": "Parti da Tremonte (Santa Maria Hoè), a circa 372 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 224.",
   "Follow the signs for waymarked path 224 past Chiesa di Santa Veronica, Ca' Andreino, Giovenzana and Pessina to Monte di San Genesio. Come back the same way.": "Segui i segnavia del sentiero 224 passando per Chiesa di Santa Veronica, Ca' Andreino, Giovenzana e Pessina fino al Monte di San Genesio. Torna per la stessa via.",
   "Waymarked path 224 signs at Tremonte; Chiesa di Santa Veronica; Ca' Andreino; Giovenzana; Pessina; Monte di San Genesio; back the same way.": "Segnavia del sentiero 224 a Tremonte; Chiesa di Santa Veronica; Ca' Andreino; Giovenzana; Pessina; Monte di San Genesio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old stone bridge on the path from Tremonte": "Un vecchio ponte in pietra sul sentiero da Tremonte"
 });

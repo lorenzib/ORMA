@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vieu, La Magdeleine, where waymarked path 1A starts": "Vieu, La Magdeleine, dove parte il sentiero 1A",
-  "Route map of Lago Pilaz from Vieu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vieu al Lago Pilaz: il tracciato e la salita, disegnati da ORMA",
+  "A sunny pasture with a stone trough and a wooden signboard, edged by larch woods": "Un pascolo soleggiato con un abbeveratoio in pietra e un pannello in legno, bordato da boschi di larici",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Vieu (La Magdeleine), at about 1,704 m; there is a car park. The red and white signs for waymarked path 1A start here.": "Parti da Vieu (La Magdeleine), a circa 1.704 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1A.",
   "Follow the signs for waymarked path 1A past Landasse, Piscina Alpe Valery, Valéry and La Pilaz to Lago Pilaz. Come back the same way.": "Segui i segnavia del sentiero 1A passando per Landasse, Piscina Alpe Valery, Valéry e La Pilaz fino al Lago Pilaz. Torna per la stessa via.",
   "Waymarked path 1A signs at Vieu; Landasse; Piscina Alpe Valery; Valéry; La Pilaz; Lago Pilaz; back the same way.": "Segnavia del sentiero 1A a Vieu; Landasse; Piscina Alpe Valery; Valéry; La Pilaz; Lago Pilaz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows near Lago Pilaz": "I prati vicino al Lago Pilaz"
 });

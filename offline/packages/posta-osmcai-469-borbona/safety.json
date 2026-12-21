@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "posta-osmcai-469-borbona",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.5,
+    "ascentM": 319,
+    "highestPointM": 889,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 19
+  },
+  "trailhead": {
+    "lat": 42.521701,
+    "lng": 13.098168,
+    "label": "The car park at Posta"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Borbona asks for every dog to be on a lead and muzzled in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 134 m in all): keep your dog on a short lead there.",
+    "About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Borbona from Posta": "Borbona da Posta",
+    "The car park at Posta": "Il parcheggio di Posta",
+    "Borbona asks for every dog to be on a lead and muzzled in places open to the public.": "Borbona chiede che ogni cane sia al guinzaglio e con la museruola nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 134 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 134 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Exilles, where waymarked path 814A starts": "Exilles, dove parte il sentiero 814A",
-  "Route map of Serre la Garde from Exilles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Exilles a Serre la Garde: il tracciato e la salita, disegnati da ORMA",
+  "The stone roofs of Exilles and its great fort on a grassy spur, with the mountains of the Susa valley behind": "I tetti in pietra di Exilles e il grande forte su uno sperone erboso, con le montagne della Val di Susa alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Exilles, at about 888 m; there is a car park. The red and white signs for waymarked path 814A start here.": "Parti da Exilles, a circa 888 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 814A.",
   "Follow the signs for waymarked path 814A past San Pietro Apostolo and ël Bisé to Serre la Garde. Come back the same way.": "Segui i segnavia del sentiero 814A passando per San Pietro Apostolo e ël Bisé fino a Serre la Garde. Torna per la stessa via.",
   "Waymarked path 814A signs at Exilles; San Pietro Apostolo; ël Bisé; Serre la Garde; back the same way.": "Segnavia del sentiero 814A a Exilles; San Pietro Apostolo; ël Bisé; Serre la Garde; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Exilles and its fort": "Exilles e il suo forte"
 });

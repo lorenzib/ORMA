@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Airuno, where waymarked path 204 starts": "Airuno, dove parte il sentiero 204",
-  "Route map of Monte di San Genesio from Airuno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Airuno al Monte di San Genesio: il tracciato e la salita, disegnati da ORMA",
+  "The sanctuary of Santa Maria della Pace on its wooded hilltop above Airuno, with the valley beyond": "Il santuario di Santa Maria della Pace sulla sua collina boscosa sopra Airuno, con la valle sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Airuno, at about 253 m; there is a car park. The red and white signs for waymarked path 204 start here.": "Parti da Airuno, a circa 253 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 204.",
   "Follow the signs for waymarked path 204 past Aizurro and Campiano to Monte di San Genesio. Come back the same way.": "Segui i segnavia del sentiero 204 passando per Aizurro e Campiano fino al Monte di San Genesio. Torna per la stessa via.",
   "Waymarked path 204 signs at Airuno; Aizurro; Campiano; Monte di San Genesio; back the same way.": "Segnavia del sentiero 204 ad Airuno; Aizurro; Campiano; Monte di San Genesio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Santa Maria della Pace": "Il santuario di Santa Maria della Pace"
 });

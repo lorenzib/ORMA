@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-il-melo-localita-casetta-monte-lancino",
+  "distanceKm": 6.9,
+  "ascentM": 651,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1006
+    },
+    {
+      "km": 0.5,
+      "elev": 1106
+    },
+    {
+      "km": 1.1,
+      "elev": 1210
+    },
+    {
+      "km": 1.6,
+      "elev": 1317
+    },
+    {
+      "km": 2.1,
+      "elev": 1405
+    },
+    {
+      "km": 2.6,
+      "elev": 1482
+    },
+    {
+      "km": 3.2,
+      "elev": 1590
+    },
+    {
+      "km": 3.5,
+      "elev": 1667
+    },
+    {
+      "km": 3.6,
+      "elev": 1636
+    },
+    {
+      "km": 4.1,
+      "elev": 1501
+    },
+    {
+      "km": 4.7,
+      "elev": 1437
+    },
+    {
+      "km": 5.2,
+      "elev": 1331
+    },
+    {
+      "km": 5.7,
+      "elev": 1246
+    },
+    {
+      "km": 6.3,
+      "elev": 1120
+    },
+    {
+      "km": 6.8,
+      "elev": 1033
+    },
+    {
+      "km": 6.9,
+      "elev": 1006
+    }
+  ]
+}

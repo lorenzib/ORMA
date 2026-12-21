@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-balmalcore-alpe-bogo",
+  "distanceKm": 4.6,
+  "ascentM": 701,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 747
+    },
+    {
+      "km": 0.4,
+      "elev": 794
+    },
+    {
+      "km": 0.7,
+      "elev": 874
+    },
+    {
+      "km": 1.1,
+      "elev": 958
+    },
+    {
+      "km": 1.4,
+      "elev": 1067
+    },
+    {
+      "km": 1.8,
+      "elev": 1224
+    },
+    {
+      "km": 2.1,
+      "elev": 1367
+    },
+    {
+      "km": 2.3,
+      "elev": 1448
+    },
+    {
+      "km": 2.4,
+      "elev": 1420
+    },
+    {
+      "km": 2.8,
+      "elev": 1266
+    },
+    {
+      "km": 3.1,
+      "elev": 1138
+    },
+    {
+      "km": 3.5,
+      "elev": 989
+    },
+    {
+      "km": 3.8,
+      "elev": 904
+    },
+    {
+      "km": 4.2,
+      "elev": 800
+    },
+    {
+      "km": 4.5,
+      "elev": 752
+    },
+    {
+      "km": 4.6,
+      "elev": 747
+    }
+  ]
+}

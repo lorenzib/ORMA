@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Magneronco, Rimella, where waymarked path 538 starts": "Magneronco, Rimella, dove parte il sentiero 538",
-  "Route map of Madre della divina Grazia from Magneronco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Magneronco a Madre della divina Grazia: il tracciato e la salita, disegnati da ORMA",
+  "The tall stone houses and church of Roncaccio Inferiore on a steep wooded slope": "Le alte case in pietra e la chiesa di Roncaccio Inferiore su un ripido versante boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Magneronco (Rimella), at about 1,099 m. The red and white signs for waymarked path 538 start here.": "Parti da Magneronco (Rimella), a circa 1.099 m. Qui partono i segnavia bianco-rossi del sentiero 538.",
   "Follow the signs for waymarked path 538 past Cappella della Regina degli Angeli, Roncaccio Inferiore, Rifugio Obru Huusch and Alpe Res to Madre della divina Grazia. Come back the same way.": "Segui i segnavia del sentiero 538 passando per Cappella della Regina degli Angeli, Roncaccio Inferiore, Rifugio Obru Huusch e Alpe Res fino a Madre della divina Grazia. Torna per la stessa via.",
   "Waymarked path 538 signs at Magneronco; Cappella della Regina degli Angeli; Roncaccio Inferiore; Rifugio Obru Huusch; Alpe Res; Madre della divina Grazia; back the same way.": "Segnavia del sentiero 538 a Magneronco; Cappella della Regina degli Angeli; Roncaccio Inferiore; Rifugio Obru Huusch; Alpe Res; Madre della divina Grazia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Roncaccio Inferiore": "Roncaccio Inferiore"
 });

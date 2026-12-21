@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 60 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 60 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Case Cini, Premia, where waymarked path G23 starts": "Case Cini, Premia, dove parte il sentiero G23",
-  "Route map of Oratorio di Sant'Antonio di Padova from Case Cini: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Cini all’Oratorio di Sant'Antonio di Padova: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a bell tower and a stone trough, flowers along the lane and steep green mountains behind": "Una cappella bianca con campanile e una vasca in pietra, fiori lungo la strada e ripide montagne verdi alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Case Cini (Premia), at about 849 m. The red and white signs for waymarked path G23 start here.": "Parti dalle Case Cini (Premia), a circa 849 m. Qui partono i segnavia bianco-rossi del sentiero G23.",
   "Follow the signs for waymarked path G23 past Oratorio di Sant' Antonio Abate, Rivasco and Alpe Forno to Oratorio di Sant'Antonio di Padova. Come back the same way.": "Segui i segnavia del sentiero G23 passando per Oratorio di Sant' Antonio Abate, Rivasco e Alpe Forno fino all’Oratorio di Sant'Antonio di Padova. Torna per la stessa via.",
   "Waymarked path G23 signs at Case Cini; Oratorio di Sant' Antonio Abate; Rivasco; Alpe Forno; Oratorio di Sant'Antonio di Padova; back the same way.": "Segnavia del sentiero G23 alle Case Cini; Oratorio di Sant' Antonio Abate; Rivasco; Alpe Forno; Oratorio di Sant'Antonio di Padova; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of Sant'Antonio Abate at Rivasco": "L'oratorio di Sant'Antonio Abate a Rivasco"
 });
