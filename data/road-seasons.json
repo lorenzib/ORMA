@@ -486,6 +486,11 @@
       "dogRules": [
         "reallon-alpages-summer"
       ]
+    },
+    "lombardy-zoanno-case-plazzola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
     }
   },
   "checked": [

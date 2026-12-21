@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vione-val-di-legn",
+  "distanceKm": 5.4,
+  "ascentM": 493,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 554
+    },
+    {
+      "km": 0.4,
+      "elev": 601
+    },
+    {
+      "km": 0.8,
+      "elev": 693
+    },
+    {
+      "km": 1.2,
+      "elev": 763
+    },
+    {
+      "km": 1.7,
+      "elev": 892
+    },
+    {
+      "km": 2.1,
+      "elev": 932
+    },
+    {
+      "km": 2.5,
+      "elev": 996
+    },
+    {
+      "km": 2.7,
+      "elev": 1048
+    },
+    {
+      "km": 2.8,
+      "elev": 1021
+    },
+    {
+      "km": 3.2,
+      "elev": 937
+    },
+    {
+      "km": 3.6,
+      "elev": 897
+    },
+    {
+      "km": 4,
+      "elev": 797
+    },
+    {
+      "km": 4.5,
+      "elev": 732
+    },
+    {
+      "km": 4.9,
+      "elev": 614
+    },
+    {
+      "km": 5.3,
+      "elev": 564
+    },
+    {
+      "km": 5.4,
+      "elev": 554
+    }
+  ]
+}
