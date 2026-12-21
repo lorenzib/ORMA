@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-borella-alpe-morzone",
+  "distanceKm": 9.1,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 435
+    },
+    {
+      "km": 0.7,
+      "elev": 475
+    },
+    {
+      "km": 1.4,
+      "elev": 587
+    },
+    {
+      "km": 2.1,
+      "elev": 717
+    },
+    {
+      "km": 2.8,
+      "elev": 763
+    },
+    {
+      "km": 3.5,
+      "elev": 860
+    },
+    {
+      "km": 4.2,
+      "elev": 947
+    },
+    {
+      "km": 4.6,
+      "elev": 966
+    },
+    {
+      "km": 4.7,
+      "elev": 945
+    },
+    {
+      "km": 5.4,
+      "elev": 862
+    },
+    {
+      "km": 6.1,
+      "elev": 804
+    },
+    {
+      "km": 6.8,
+      "elev": 716
+    },
+    {
+      "km": 7.5,
+      "elev": 616
+    },
+    {
+      "km": 8.2,
+      "elev": 487
+    },
+    {
+      "km": 8.9,
+      "elev": 449
+    },
+    {
+      "km": 9.1,
+      "elev": 435
+    }
+  ]
+}

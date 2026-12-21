@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Alpe di Crinco, Carate Urio, where waymarked path 939 starts": "Alpe di Crinco, Carate Urio, dove parte il sentiero 939",
-  "Route map of Rifugio Prabello from Alpe di Crinco: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Crinco al Rifugio Prabello: il tracciato e la salita, disegnati da ORMA",
+  "A stone-paved path through the woods, with a carved wooden figure beside it": "Un sentiero lastricato nel bosco, con una figura scolpita nel legno accanto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe di Crinco (Carate Urio), at about 1,188 m. The red and white signs for waymarked path 939 start here.": "Parti dall’Alpe di Crinco (Carate Urio), a circa 1.188 m. Qui partono i segnavia bianco-rossi del sentiero 939.",
   "Follow the signs for waymarked path 939 past Rifugio Murelli, Sella del Mortirolo, Colma di Binate and caserma militare del 15/18 to Rifugio Prabello. Come back the same way.": "Segui i segnavia del sentiero 939 passando per Rifugio Murelli, Sella del Mortirolo, Colma di Binate e caserma militare del 15/18 fino al Rifugio Prabello. Torna per la stessa via.",
   "Waymarked path 939 signs at Alpe di Crinco; Rifugio Murelli; Sella del Mortirolo; Colma di Binate; caserma militare del 15/18; Rifugio Prabello; back the same way.": "Segnavia del sentiero 939 all’Alpe di Crinco; Rifugio Murelli; Sella del Mortirolo; Colma di Binate; caserma militare del 15/18; Rifugio Prabello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wood carving on the Sentiero delle Espressioni": "Una scultura sul Sentiero delle Espressioni"
 });

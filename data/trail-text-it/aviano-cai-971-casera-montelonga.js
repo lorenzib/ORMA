@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Pian delle More, where CAI path 971 begins": "Il Pian delle More, dove inizia il sentiero CAI 971",
-  "Route map of Casera Montelonga from Pian delle More: its line and its climb, drawn by ORMA": "Mappa del percorso Casera Montelonga da Pian delle More: il tracciato e la salita, disegnati da ORMA",
+  "A dog trotting along a leafy path through a bright beech wood in spring": "Un cane che trotterella lungo un sentiero coperto di foglie in una faggeta luminosa in primavera",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Pian delle More (about 1,171 m), where CAI path 971 begins by the road; park with care where parking is allowed.": "Parti dal Pian delle More (circa 1.171 m), dove il sentiero CAI 971 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 971 towards Casera Montelonga. On the way the path passes Bus della Giacchettina after about 2.4 km and 8125 | CL05 after about 3.0 km. It reaches Casera Montelonga (about 1,323 m) after 6.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 971 in direzione della Casera Montelonga. Lungo il percorso il sentiero passa per il Bus della Giacchettina dopo circa 2,4 km e per 8125 | CL05 dopo circa 3,0 km. Arriva alla Casera Montelonga (circa 1.323 m) dopo 6,2 km. Torna per la stessa via.",
   "CAI 971 signs from Pian delle More; past Bus della Giacchettina; past 8125 | CL05; on to Casera Montelonga; back the same way.": "Segnavia CAI 971 dal Pian delle More; oltre il Bus della Giacchettina; oltre 8125 | CL05; fino alla Casera Montelonga; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path through the beech wood towards Casera Montelonga": "Il sentiero nella faggeta verso Casera Montelonga"
 });

@@ -1,0 +1,16 @@
+// piedmont-dissimo-alpe-rovina-di-sopra in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path M41 from Dissimo up through the woods past Oratorio di Sant'Antonio di Padova and Alpe Rovina di sotto to Alpe Rovina di sopra, and back the same way": "il sentiero M41 da Dissimo nel bosco passando per Oratorio di Sant'Antonio di Padova e Alpe Rovina di sotto fino all’Alpe Rovina di sopra, e ritorno per la stessa via",
+  "Waymarked path M41 from Dissimo up through the woods past Oratorio di Sant'Antonio di Padova and Alpe Rovina di sotto to Alpe Rovina di sopra, and back the same way: 7.7 km there and back with 661 m of climb, about 4 h 30.": "Il sentiero M41 da Dissimo nel bosco passando per Oratorio di Sant'Antonio di Padova e Alpe Rovina di sotto fino all’Alpe Rovina di sopra, e ritorno per la stessa via: 7,7 km andata e ritorno con 661 m di dislivello, circa 4 h 30.",
+  "Start at Dissimo: 3.8 km and about 643 m up to Alpe Rovina di sopra, then the same way back, about 4 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Dissimo: 3,8 km e circa 643 m di salita fino all’Alpe Rovina di sopra, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 4.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Dissimo, Re, where waymarked path M41 starts": "Dissimo, Re, dove parte il sentiero M41",
+  "Route map of Alpe Rovina di sopra from Dissimo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dissimo all’Alpe Rovina di sopra: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Dissimo (Re), at about 868 m. The red and white signs for waymarked path M41 start here.": "Parti da Dissimo (Re), a circa 868 m. Qui partono i segnavia bianco-rossi del sentiero M41.",
+  "Follow the signs for waymarked path M41 past Oratorio di Sant'Antonio di Padova and Alpe Rovina di sotto to Alpe Rovina di sopra. Come back the same way.": "Segui i segnavia del sentiero M41 passando per Oratorio di Sant'Antonio di Padova e Alpe Rovina di sotto fino all’Alpe Rovina di sopra. Torna per la stessa via.",
+  "Waymarked path M41 signs at Dissimo; Oratorio di Sant'Antonio di Padova; Alpe Rovina di sotto; Alpe Rovina di sopra; back the same way.": "Segnavia del sentiero M41 a Dissimo; Oratorio di Sant'Antonio di Padova; Alpe Rovina di sotto; Alpe Rovina di sopra; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

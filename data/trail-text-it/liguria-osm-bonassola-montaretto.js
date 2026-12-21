@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km of path 661 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,7 km del sentiero 661 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Bonassola, where path 661 starts": "Bonassola, dove parte il sentiero 661",
-  "Route map of Bonassola to Montaretto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bonassola a Montaretto: il tracciato e la salita, disegnati da ORMA",
+  "Dark green wooded hills under a soft blue sky with light clouds": "Colline boscose verde scuro sotto un cielo azzurro tenue con nuvole leggere",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Bonassola. Path 661 starts here: follow its red and white waymarks.": "Parti da Bonassola. Il sentiero 661 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 661 to Montaretto. Come back the same way.": "Segui i segnavia del sentiero 661 fino a Montaretto. Torna per la stessa via.",
   "Path 661 waymarks from Bonassola; Montaretto; back the same way.": "Segnavia del sentiero 661 da Bonassola; Montaretto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wooded hills above Bonassola towards Montaretto": "Le colline boscose sopra Bonassola verso Montaretto"
 });

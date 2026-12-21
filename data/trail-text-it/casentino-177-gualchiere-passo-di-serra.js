@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steady climb of about 600 m: go at your dog’s pace and carry water": "Una salita costante di circa 600 m: segui il ritmo del cane e porta acqua",
   "Old mule track": "Antica mulattiera",
   "The car park at Gualchiere, where CAI path 177, the Mulattiera del Granduca, starts": "Il parcheggio di Gualchiere, dove parte il sentiero CAI 177, la Mulattiera del Granduca",
-  "Route map of From Gualchiere up the Mulattiera del Granduca, CAI path 177, through the forest to the Passo di Serra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gualchiere al Passo di Serra per la Mulattiera del Granduca, sentiero CAI 177: il tracciato e la salita, disegnati da ORMA",
+  "An old stone-paved mule track running through green summer woods": "Una vecchia mulattiera lastricata in pietra che attraversa un bosco verde d’estate",
   "Shaded almost all the way in the forest.": "All’ombra della foresta quasi per tutto il percorso.",
   "Start at the car park at Gualchiere, at the end of the road in the valley below the Passo di Serra, where CAI path 177, the Mulattiera del Granduca, starts.": "Parti dal parcheggio di Gualchiere, alla fine della strada nella valle sotto il Passo di Serra, dove parte il sentiero CAI 177, la Mulattiera del Granduca.",
   "Path 177 follows the old grand-ducal mule track up from Gualchiere past the Maestà Balassini shrine, crosses the Fosso della Bura and climbs steadily through the forest past the Nasseto bivouac to the Passo di Serra, at about 1,120 m on the ridge between Tuscany and Romagna. Come back the same way.": "Il sentiero 177 segue l’antica mulattiera granducale da Gualchiere oltre la Maestà Balassini, attraversa il Fosso della Bura e sale con costanza nella foresta oltre il bivacco di Nasseto fino al Passo di Serra, a circa 1.120 m sul crinale tra Toscana e Romagna. Torna per la stessa via.",
   "CAI 177 signs at the Gualchiere car park; the Maestà Balassini; the Fosso della Bura; the Nasseto bivouac; the Passo di Serra; back the same way.": "Cartelli CAI 177 al parcheggio di Gualchiere; la Maestà Balassini; il Fosso della Bura; il bivacco di Nasseto; il Passo di Serra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The paved Mulattiera del Granduca through the forest": "La Mulattiera del Granduca lastricata nel bosco"
 });

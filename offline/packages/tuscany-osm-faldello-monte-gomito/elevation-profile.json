@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-faldello-monte-gomito",
+  "distanceKm": 8,
+  "ascentM": 711,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1192
+    },
+    {
+      "km": 0.6,
+      "elev": 1350
+    },
+    {
+      "km": 1.3,
+      "elev": 1497
+    },
+    {
+      "km": 1.9,
+      "elev": 1568
+    },
+    {
+      "km": 2.4,
+      "elev": 1657
+    },
+    {
+      "km": 3,
+      "elev": 1759
+    },
+    {
+      "km": 3.6,
+      "elev": 1832
+    },
+    {
+      "km": 4,
+      "elev": 1871
+    },
+    {
+      "km": 4.1,
+      "elev": 1840
+    },
+    {
+      "km": 4.8,
+      "elev": 1793
+    },
+    {
+      "km": 5.4,
+      "elev": 1691
+    },
+    {
+      "km": 6,
+      "elev": 1574
+    },
+    {
+      "km": 6.6,
+      "elev": 1506
+    },
+    {
+      "km": 7.2,
+      "elev": 1384
+    },
+    {
+      "km": 7.8,
+      "elev": 1240
+    },
+    {
+      "km": 8,
+      "elev": 1192
+    }
+  ]
+}

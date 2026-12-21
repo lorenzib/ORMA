@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Casera Crosetta": "Il parcheggio della Casera Crosetta",
-  "Route map of Dente di Venal from Casera Crosetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dente di Venal da Casera Crosetta: il tracciato e la salita, disegnati da ORMA",
+  "A green valley with scree and dwarf pines below pale limestone cliffs": "Una valle verde con ghiaioni e pini mughi sotto pareti calcaree chiare",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Casera Crosetta (about 1,174 m), where CAI path 934 begins.": "Parti dal parcheggio della Casera Crosetta (circa 1.174 m), dove inizia il sentiero CAI 934.",
   "Follow the red and white signs for CAI path 934 towards Dente di Venal. It reaches Dente di Venal (about 1,873 m) after 3.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 934 in direzione Dente di Venal. Arriva a Dente di Venal (circa 1.873 m) dopo 3,4 km. Torna per la stessa via.",
   "CAI 934 signs from Casera Crosetta; on to Dente di Venal; back the same way.": "Segnavia CAI 934 dalla Casera Crosetta; fino a Dente di Venal; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley below the Dente di Venal": "La valle sotto il Dente di Venal"
 });

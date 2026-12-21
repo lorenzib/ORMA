@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path": "Sentiero",
   "Passo dell’Incisa, where path 625 starts": "Passo dell’Incisa, dove parte il sentiero 625",
-  "Route map of Passo dell’Incisa to Monte Buio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Passo dell’Incisa al Monte Buio: il tracciato e la salita, disegnati da ORMA",
+  "A rounded grassy and wooded summit above a sloping meadow under a clear blue sky": "Una cima tondeggiante erbosa e boscosa sopra un prato in pendio sotto un cielo azzurro limpido",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Passo dell’Incisa. Path 625 starts here: follow its red and white waymarks.": "Parti dal Passo dell’Incisa. Il sentiero 625 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 625 to Monte Buio. Come back the same way.": "Segui i segnavia del sentiero 625 fino al Monte Buio. Torna per la stessa via.",
   "Path 625 waymarks from Passo dell’Incisa; Monte Buio; back the same way.": "Segnavia del sentiero 625 dal Passo dell’Incisa; Monte Buio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Buio from the slopes near the Passo dell’Incisa": "Il Monte Buio dai versanti vicino al Passo dell’Incisa"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-stabioli-chiesa-della-beata-vergine-della-neve",
+  "distanceKm": 3.8,
+  "ascentM": 263,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1000
+    },
+    {
+      "km": 0.3,
+      "elev": 1098
+    },
+    {
+      "km": 0.6,
+      "elev": 1125
+    },
+    {
+      "km": 0.9,
+      "elev": 1146
+    },
+    {
+      "km": 1.2,
+      "elev": 1128
+    },
+    {
+      "km": 1.4,
+      "elev": 1156
+    },
+    {
+      "km": 1.7,
+      "elev": 1170
+    },
+    {
+      "km": 1.9,
+      "elev": 1191
+    },
+    {
+      "km": 2,
+      "elev": 1178
+    },
+    {
+      "km": 2.3,
+      "elev": 1176
+    },
+    {
+      "km": 2.5,
+      "elev": 1152
+    },
+    {
+      "km": 2.8,
+      "elev": 1148
+    },
+    {
+      "km": 3.1,
+      "elev": 1135
+    },
+    {
+      "km": 3.4,
+      "elev": 1123
+    },
+    {
+      "km": 3.7,
+      "elev": 1030
+    },
+    {
+      "km": 3.8,
+      "elev": 1000
+    }
+  ]
+}

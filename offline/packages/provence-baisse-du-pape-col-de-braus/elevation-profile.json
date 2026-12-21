@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-baisse-du-pape-col-de-braus",
+  "distanceKm": 5.1,
+  "ascentM": 172,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1004
+    },
+    {
+      "km": 0.4,
+      "elev": 1007
+    },
+    {
+      "km": 0.8,
+      "elev": 1063
+    },
+    {
+      "km": 1.2,
+      "elev": 1073
+    },
+    {
+      "km": 1.5,
+      "elev": 1106
+    },
+    {
+      "km": 1.6,
+      "elev": 1103
+    },
+    {
+      "km": 2,
+      "elev": 1057
+    },
+    {
+      "km": 2.3,
+      "elev": 1039
+    },
+    {
+      "km": 2.7,
+      "elev": 1034
+    },
+    {
+      "km": 3.1,
+      "elev": 1057
+    },
+    {
+      "km": 3.5,
+      "elev": 1101
+    },
+    {
+      "km": 3.9,
+      "elev": 1075
+    },
+    {
+      "km": 4.3,
+      "elev": 1066
+    },
+    {
+      "km": 4.7,
+      "elev": 1007
+    },
+    {
+      "km": 4.9,
+      "elev": 993
+    },
+    {
+      "km": 5,
+      "elev": 1013
+    },
+    {
+      "km": 5.1,
+      "elev": 1004
+    }
+  ]
+}
