@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Névache, where the waymarked path starts": "Névache, dove parte il sentiero segnato",
-  "Route map of Pont du Rately from Névache: its line and its climb, drawn by ORMA": "Mappa del percorso Da Névache al Pont du Rately: il tracciato e la salita, disegnati da ORMA",
+  "A path through dry grass with golden autumn larches and mountains behind": "Un sentiero tra l'erba secca con larici dorati d'autunno e montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Névache, at about 1,631 m. The yellow waymarks for the waymarked path start here.": "Parti da Névache, a circa 1.631 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pont du Rately. The path climbs about 120 m to Pont du Rately, at about 1,752 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pont du Rately. Si sale di circa 120 m fino al Pont du Rately, a circa 1.752 m. Torna per la stessa via.",
   "The waymarked path signs at Névache; Pont du Rately; back the same way.": "Segnavia del sentiero segnato a Névache; Pont du Rately; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn larches on the way to Pont du Rately": "Larici d'autunno sulla via per il Pont du Rately"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Aldea, Fuipiano Valle Imagna, where CAI path 579A starts": "Aldea, Fuipiano Valle Imagna, dove parte il sentiero CAI 579A",
-  "Route map of Tre Faggi from Aldea: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aldea a Tre Faggi: il tracciato e la salita, disegnati da ORMA",
+  "A wooden wayside cross inside a log fence on a green meadow, with woods around": "Una croce votiva in legno dentro un recinto di tronchi su un prato verde, tra i boschi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Aldea (Fuipiano Valle Imagna), at about 1,170 m. The red and white signs for CAI path 579A start here.": "Parti da Aldea (Fuipiano Valle Imagna), a circa 1.170 m. Qui partono i segnavia bianco-rossi del sentiero CAI 579A.",
   "Follow the signs for CAI path 579A past Bosco la Torre to Tre Faggi. Come back the same way.": "Segui i segnavia del sentiero CAI 579A passando per Bosco la Torre fino a Tre Faggi. Torna per la stessa via.",
   "CAI path 579A signs at Aldea; Bosco la Torre; Tre Faggi; back the same way.": "Segnavia del sentiero CAI 579A ad Aldea; Bosco la Torre; Tre Faggi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden wayside cross near Aldea": "Una croce in legno vicino ad Aldea"
 });

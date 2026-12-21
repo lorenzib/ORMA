@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte Trebbia, Borgosesia, where waymarked path 741 starts": "Ponte Trebbia, Borgosesia, dove parte il sentiero 741",
-  "Route map of Albergate from Ponte Trebbia: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Trebbia ad Albergate: il tracciato e la salita, disegnati da ORMA",
+  "A small old oratory with a brick bell turret on a grassy slope, with wooded hills behind": "Un piccolo vecchio oratorio con un campaniletto in mattoni su un pendio erboso, con colline boscose dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Ponte Trebbia (Borgosesia), at about 410 m. The red and white signs for waymarked path 741 start here.": "Parti dal Ponte Trebbia (Borgosesia), a circa 410 m. Qui partono i segnavia bianco-rossi del sentiero 741.",
   "Follow the signs for waymarked path 741 past Oratorio della Madonna di Caravaggio, Trebbia, Cappella dei Caduti Partigiani and Chiesa Parrocchiale di San Bartolomeo to Albergate. Come back the same way.": "Segui i segnavia del sentiero 741 passando per Oratorio della Madonna di Caravaggio, Trebbia, Cappella dei Caduti Partigiani e Chiesa Parrocchiale di San Bartolomeo fino ad Albergate. Torna per la stessa via.",
   "Waymarked path 741 signs at Ponte Trebbia; Oratorio della Madonna di Caravaggio; Trebbia; Cappella dei Caduti Partigiani; Chiesa Parrocchiale di San Bartolomeo; Albergate; back the same way.": "Segnavia del sentiero 741 al Ponte Trebbia; Oratorio della Madonna di Caravaggio; Trebbia; Cappella dei Caduti Partigiani; Chiesa Parrocchiale di San Bartolomeo; Albergate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of the Madonna di Caravaggio at Trebbia": "L'oratorio della Madonna di Caravaggio a Trebbia"
 });

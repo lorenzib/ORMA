@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The stone path down to the gorge is steep in places (graded T2 by the board): keep your dog close": "Il sentiero lastricato verso la gola è ripido in alcuni tratti (T2 secondo l’ente turistico): tieni il cane vicino",
   "Stone path, forest track and a suspension bridge": "Sentiero lastricato, strada nel bosco e un ponte sospeso",
   "The bus terminal of Saas-Fee": "Il terminal degli autobus di Saas-Fee",
-  "Route map of The gorge round below Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro della gola sotto Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "A deep rocky gorge with larch woods and mountains behind, under a summer sky": "Una profonda gola rocciosa con boschi di larici e montagne dietro, sotto un cielo estivo",
   "Mostly shaded: larch forest in and above the gorge.": "Per lo più all’ombra: bosco di larici nella gola e sopra di essa.",
   "Start at the bus terminal of Saas-Fee.": "Parti dal terminal degli autobus di Saas-Fee.",
   "From the bus terminal go down the Kapellenweg to the chapel of the Hohe Stiege and on down to the stream. Continue past the entrance to the Gorge Alpine to the hamlet of Bodmen and its forest restaurant, then cross the Panoramabrücke, the suspension bridge high over the gorge, and walk back up to the bus terminal.": "Dal terminal degli autobus scendi per il Kapellenweg fino alla cappella della Hohe Stiege e poi giù fino al torrente. Prosegui oltre l’ingresso della Gorge Alpine fino alla frazione di Bodmen e al suo ristorante nel bosco, poi attraversa il Panoramabrücke, il ponte sospeso alto sopra la gola, e risali al terminal degli autobus.",
   "Down the Kapellenweg to the Hohe Stiege; down to the stream past the Gorge Alpine entrance; to Bodmen; over the Panoramabrücke; back up to the terminal.": "Giù per il Kapellenweg fino alla Hohe Stiege; giù fino al torrente oltre l’ingresso della Gorge Alpine; fino a Bodmen; sul Panoramabrücke; ritorno al terminal.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The gorge of the Feevispa below Saas-Fee": "La gola della Feevispa sotto Saas-Fee"
 });

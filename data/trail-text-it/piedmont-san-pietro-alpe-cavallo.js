@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "San Pietro, Antrona Schieranco, where waymarked path C16 starts": "San Pietro, Antrona Schieranco, dove parte il sentiero C16",
-  "Route map of Alpe Cavallo from San Pietro: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Pietro all’Alpe Cavallo: il tracciato e la salita, disegnati da ORMA",
+  "The small oratory of San Rocco with its bell tower among stone houses, under wooded mountains": "Il piccolo oratorio di San Rocco con il suo campanile tra case in pietra, sotto montagne boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Pietro (Antrona Schieranco), at about 663 m; there is a car park. The red and white signs for waymarked path C16 start here.": "Parti da San Pietro (Antrona Schieranco), a circa 663 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C16.",
   "Follow the signs for waymarked path C16 past Oratorio di San Rocco and Schieranco to Alpe Cavallo. Come back the same way.": "Segui i segnavia del sentiero C16 passando per Oratorio di San Rocco e Schieranco fino all’Alpe Cavallo. Torna per la stessa via.",
   "Waymarked path C16 signs at San Pietro; Oratorio di San Rocco; Schieranco; Alpe Cavallo; back the same way.": "Segnavia del sentiero C16 a San Pietro; Oratorio di San Rocco; Schieranco; Alpe Cavallo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Rocco at Schieranco": "L'oratorio di San Rocco a Schieranco"
 });

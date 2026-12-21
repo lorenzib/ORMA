@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Malga Valsolero di Sopra": "Il parcheggio della Malga Valsolero di Sopra",
-  "Route map of Malga Cadinello Alta from Malga Valsolero di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Malga Cadinello Alta da Malga Valsolero di Sopra: il tracciato e la salita, disegnati da ORMA",
+  "A small stone hut on a grassy slope below a rocky peak": "Una piccola baita in pietra su un pendio erboso sotto una cima rocciosa",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Malga Valsolero di Sopra (about 1,759 m), where SAT path 310A begins.": "Parti dal parcheggio della Malga Valsolero di Sopra (circa 1.759 m), dove inizia il sentiero SAT 310A.",
   "Follow the red and white signs for SAT path 310A towards Malga Cadinello Alta. It reaches Malga Cadinello Alta (about 1,811 m) after 4.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 310A in direzione della Malga Cadinello Alta. Arriva alla Malga Cadinello Alta (circa 1.811 m) dopo 4,0 km. Torna per la stessa via.",
   "SAT 310A signs from Malga Valsolero di Sopra; on to Malga Cadinello Alta; back the same way.": "Segnavia SAT 310A dalla Malga Valsolero di Sopra; fino alla Malga Cadinello Alta; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mangheneto hut": "Il bivacco Mangheneto"
 });

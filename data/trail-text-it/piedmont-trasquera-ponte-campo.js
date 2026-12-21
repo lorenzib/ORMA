@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Trasquera, where waymarked path F36 starts": "Trasquera, dove parte il sentiero F36",
-  "Route map of Ponte Campo from Trasquera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Trasquera al Ponte Campo: il tracciato e la salita, disegnati da ORMA",
+  "An old stone house with a slate roof on a green slope, with mountains behind": "Una vecchia casa in pietra con il tetto in lose su un pendio verde, con le montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Trasquera, at about 1,091 m. The red and white signs for waymarked path F36 start here.": "Parti da Trasquera, a circa 1.091 m. Qui partono i segnavia bianco-rossi del sentiero F36.",
   "Follow the signs for waymarked path F36 past Chiesa della Beata Vergine Annunciata to Ponte Campo. Come back the same way.": "Segui i segnavia del sentiero F36 passando per Chiesa della Beata Vergine Annunciata fino al Ponte Campo. Torna per la stessa via.",
   "Waymarked path F36 signs at Trasquera; Chiesa della Beata Vergine Annunciata; Ponte Campo; back the same way.": "Segnavia del sentiero F36 a Trasquera; Chiesa della Beata Vergine Annunciata; Ponte Campo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old stone house at Trasquera": "Una vecchia casa in pietra a Trasquera"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cà di Janzo, Alagna Valsesia, where waymarked path 201D starts": "Cà di Janzo, Alagna Valsesia, dove parte il sentiero 201D",
-  "Route map of Cambiaveto from Cà di Janzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà di Janzo a Cambiaveto: il tracciato e la salita, disegnati da ORMA",
+  "The old stone chapel of Sant'Antonio Abate with a carved wooden door, beside a Walser wooden house": "La vecchia cappella in pietra di Sant'Antonio Abate con un portone in legno intagliato, accanto a una casa walser in legno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cà di Janzo (Alagna Valsesia), at about 1,333 m. The red and white signs for waymarked path 201D start here.": "Parti da Cà di Janzo (Alagna Valsesia), a circa 1.333 m. Qui partono i segnavia bianco-rossi del sentiero 201D.",
   "Follow the signs for waymarked path 201D past Oratorio di Sant'Antonio Abate, Oro, Madonna della Neve and Alpe Selletto to Cambiaveto. Come back the same way.": "Segui i segnavia del sentiero 201D passando per Oratorio di Sant'Antonio Abate, Oro, Madonna della Neve e Alpe Selletto fino a Cambiaveto. Torna per la stessa via.",
   "Waymarked path 201D signs at Cà di Janzo; Oratorio di Sant'Antonio Abate; Oro; Madonna della Neve; Alpe Selletto; Cambiaveto; back the same way.": "Segnavia del sentiero 201D a Cà di Janzo; Oratorio di Sant'Antonio Abate; Oro; Madonna della Neve; Alpe Selletto; Cambiaveto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Sant'Antonio Abate at Cà di Janzo": "La cappella di Sant'Antonio Abate a Cà di Janzo"
 });

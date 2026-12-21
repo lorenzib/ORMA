@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Quinto, where path 405 starts": "Quinto, dove parte il sentiero 405",
-  "Route map of Quinto to Monte Fasce: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quinto al Monte Fasce: il tracciato e la salita, disegnati da ORMA",
+  "A rocky path between yellow broom and red valerian with the sea below": "Un sentiero roccioso tra ginestre gialle e valeriana rossa con il mare sotto",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Quinto. Path 405 starts here: follow its red and white waymarks.": "Parti da Quinto. Il sentiero 405 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 405 past Crocefisso in Metallo to Monte Fasce. Come back the same way.": "Segui i segnavia del sentiero 405, passando Crocefisso in Metallo, fino al Monte Fasce. Torna per la stessa via.",
   "Path 405 waymarks from Quinto; Crocefisso in Metallo; Monte Fasce; back the same way.": "Segnavia del sentiero 405 da Quinto; Crocefisso in Metallo; Monte Fasce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path on Monte Fasce above the sea": "Il sentiero sul Monte Fasce sopra il mare"
 });

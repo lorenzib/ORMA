@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Malga Vacil": "Il parcheggio della Malga Vacil",
-  "Route map of Passo delle Cornelle from Malga Vacil: its line and its climb, drawn by ORMA": "Mappa del percorso Passo delle Cornelle da Malga Vacil: il tracciato e la salita, disegnati da ORMA",
+  "Rolling alpine pasture with a line of spruces and a hut on the skyline": "Pascoli alpini ondulati con una fila di abeti e una baita sull’orizzonte",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Malga Vacil (about 1,808 m), where SAT path 259B begins.": "Parti dal parcheggio della Malga Vacil (circa 1.808 m), dove inizia il sentiero SAT 259B.",
   "Follow the red and white signs for SAT path 259B towards Passo delle Cornelle. On the way the path passes Portole after about 1.6 km, Serodine after about 3.0 km and Valesele after about 4.3 km. It reaches Passo delle Cornelle (about 2,006 m) after 4.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 259B in direzione del Passo delle Cornelle. Lungo il percorso il sentiero passa per Portole dopo circa 1,6 km, per Serodine dopo circa 3,0 km e per Valesele dopo circa 4,3 km. Arriva al Passo delle Cornelle (circa 2.006 m) dopo 4,9 km. Torna per la stessa via.",
   "SAT 259B signs from Malga Vacil; past Portole; past Serodine; past Valesele; on to Passo delle Cornelle; back the same way.": "Segnavia SAT 259B dalla Malga Vacil; oltre Portole; oltre Serodine; oltre Valesele; fino al Passo delle Cornelle; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The high pastures by Passo delle Cornelle": "I pascoli alti presso il Passo delle Cornelle"
 });

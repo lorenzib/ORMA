@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pont de Vars, Vars, where the waymarked path starts": "Pont de Vars, Vars, dove parte il sentiero segnato",
-  "Route map of Rif-Bel from Pont de Vars: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pont de Vars a Rif-Bel: il tracciato e la salita, disegnati da ORMA",
+  "A narrow path through a green clearing with purple flowers and a signpost, among larches and spruces": "Uno stretto sentiero in una radura verde con fiori viola e un cartello, tra larici e abeti",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pont de Vars (Vars), at about 1,609 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pont de Vars (Vars), a circa 1.609 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Rif-Bel. The path drops about 450 m to Rif-Bel, at about 1,159 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Rif-Bel. Si scende di circa 450 m fino a Rif-Bel, a circa 1.159 m. Torna per la stessa via.",
   "The waymarked path signs at Pont de Vars; Rif-Bel; back the same way.": "Segnavia del sentiero segnato al Pont de Vars; Rif-Bel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A flowery clearing on the way to Rif-Bel": "Una radura fiorita sulla strada per Rif-Bel"
 });

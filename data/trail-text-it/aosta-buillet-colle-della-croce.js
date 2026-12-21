@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Buillet, Morgex, where waymarked path 16 starts": "Buillet, Morgex, dove parte il sentiero 16",
-  "Route map of Colle della Croce from Buillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Buillet al Colle della Croce: il tracciato e la salita, disegnati da ORMA",
+  "Looking out through larches to the valley and the mountains beyond, from the path near Lago d'Arpy": "Vista tra i larici sulla valle e sulle montagne, dal sentiero vicino al Lago d'Arpy",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Buillet (Morgex), at about 1,958 m; there is a car park. The red and white signs for waymarked path 16 start here.": "Parti da Buillet (Morgex), a circa 1.958 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past Plan de Buillet to Colle della Croce. Come back the same way.": "Segui i segnavia del sentiero 16 passando per Plan de Buillet fino al Colle della Croce. Torna per la stessa via.",
   "Waymarked path 16 signs at Buillet; Plan de Buillet; Colle della Croce; back the same way.": "Segnavia del sentiero 16 a Buillet; Plan de Buillet; Colle della Croce; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley through the larches near Lago d'Arpy": "La valle tra i larici vicino al Lago d'Arpy"
 });

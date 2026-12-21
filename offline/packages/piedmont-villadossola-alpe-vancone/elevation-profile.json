@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villadossola-alpe-vancone",
+  "distanceKm": 5.9,
+  "ascentM": 723,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 264
+    },
+    {
+      "km": 0.5,
+      "elev": 351
+    },
+    {
+      "km": 0.9,
+      "elev": 425
+    },
+    {
+      "km": 1.3,
+      "elev": 557
+    },
+    {
+      "km": 1.8,
+      "elev": 678
+    },
+    {
+      "km": 2.2,
+      "elev": 821
+    },
+    {
+      "km": 2.7,
+      "elev": 938
+    },
+    {
+      "km": 2.9,
+      "elev": 991
+    },
+    {
+      "km": 3,
+      "elev": 976
+    },
+    {
+      "km": 3.5,
+      "elev": 871
+    },
+    {
+      "km": 3.9,
+      "elev": 736
+    },
+    {
+      "km": 4.4,
+      "elev": 607
+    },
+    {
+      "km": 4.8,
+      "elev": 479
+    },
+    {
+      "km": 5.3,
+      "elev": 377
+    },
+    {
+      "km": 5.7,
+      "elev": 286
+    },
+    {
+      "km": 5.9,
+      "elev": 264
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 44% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cabella Ligure, where waymarked path 224 starts": "Cabella Ligure, dove parte il sentiero 224",
-  "Route map of Piuzzo from Cabella Ligure: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cabella Ligure a Piuzzo: il tracciato e la salita, disegnati da ORMA",
+  "The stone houses of Teo on a wooded hillside, with green ridges behind": "Le case in pietra di Teo su un versante boscoso, con creste verdi alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cabella Ligure, at about 474 m. The red and white signs for waymarked path 224 start here.": "Parti da Cabella Ligure, a circa 474 m. Qui partono i segnavia bianco-rossi del sentiero 224.",
   "Follow the signs for waymarked path 224 past Chiesa di San Lorenzo, Teo and Costa to Piuzzo. Come back the same way.": "Segui i segnavia del sentiero 224 passando per Chiesa di San Lorenzo, Teo e Costa fino a Piuzzo. Torna per la stessa via.",
   "Waymarked path 224 signs at Cabella Ligure; Chiesa di San Lorenzo; Teo; Costa; Piuzzo; back the same way.": "Segnavia del sentiero 224 a Cabella Ligure; Chiesa di San Lorenzo; Teo; Costa; Piuzzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Teo in the upper Borbera valley": "Il paese di Teo in alta Val Borbera"
 });
