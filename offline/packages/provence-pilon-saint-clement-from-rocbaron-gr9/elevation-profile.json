@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pilon-saint-clement-from-rocbaron-gr9",
+  "distanceKm": 10.2,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 387
+    },
+    {
+      "km": 0.8,
+      "elev": 357
+    },
+    {
+      "km": 1.6,
+      "elev": 346
+    },
+    {
+      "km": 2,
+      "elev": 340
+    },
+    {
+      "km": 2.3,
+      "elev": 354
+    },
+    {
+      "km": 3.1,
+      "elev": 422
+    },
+    {
+      "km": 3.9,
+      "elev": 497
+    },
+    {
+      "km": 4.7,
+      "elev": 624
+    },
+    {
+      "km": 5,
+      "elev": 674
+    },
+    {
+      "km": 5.3,
+      "elev": 664
+    },
+    {
+      "km": 6.1,
+      "elev": 530
+    },
+    {
+      "km": 6.8,
+      "elev": 442
+    },
+    {
+      "km": 7.6,
+      "elev": 373
+    },
+    {
+      "km": 8.4,
+      "elev": 343
+    },
+    {
+      "km": 9.2,
+      "elev": 373
+    },
+    {
+      "km": 10,
+      "elev": 373
+    },
+    {
+      "km": 10.2,
+      "elev": 387
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-contoleggia-capanna-la-casniella",
+  "distanceKm": 4.9,
+  "ascentM": 684,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 829
+    },
+    {
+      "km": 0.4,
+      "elev": 907
+    },
+    {
+      "km": 0.7,
+      "elev": 1026
+    },
+    {
+      "km": 1.1,
+      "elev": 1106
+    },
+    {
+      "km": 1.5,
+      "elev": 1218
+    },
+    {
+      "km": 1.9,
+      "elev": 1331
+    },
+    {
+      "km": 2.2,
+      "elev": 1466
+    },
+    {
+      "km": 2.5,
+      "elev": 1513
+    },
+    {
+      "km": 2.9,
+      "elev": 1373
+    },
+    {
+      "km": 3.3,
+      "elev": 1243
+    },
+    {
+      "km": 3.6,
+      "elev": 1142
+    },
+    {
+      "km": 4,
+      "elev": 1057
+    },
+    {
+      "km": 4.4,
+      "elev": 956
+    },
+    {
+      "km": 4.8,
+      "elev": 851
+    },
+    {
+      "km": 4.9,
+      "elev": 829
+    }
+  ]
+}

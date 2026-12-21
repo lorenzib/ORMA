@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-marmora-santa-maria",
+  "distanceKm": 4,
+  "ascentM": 304,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1208
+    },
+    {
+      "km": 0.3,
+      "elev": 1231
+    },
+    {
+      "km": 0.6,
+      "elev": 1296
+    },
+    {
+      "km": 0.9,
+      "elev": 1349
+    },
+    {
+      "km": 1.2,
+      "elev": 1409
+    },
+    {
+      "km": 1.5,
+      "elev": 1450
+    },
+    {
+      "km": 1.8,
+      "elev": 1491
+    },
+    {
+      "km": 2,
+      "elev": 1515
+    },
+    {
+      "km": 2.1,
+      "elev": 1509
+    },
+    {
+      "km": 2.4,
+      "elev": 1456
+    },
+    {
+      "km": 2.7,
+      "elev": 1425
+    },
+    {
+      "km": 3,
+      "elev": 1357
+    },
+    {
+      "km": 3.3,
+      "elev": 1310
+    },
+    {
+      "km": 3.6,
+      "elev": 1250
+    },
+    {
+      "km": 3.9,
+      "elev": 1213
+    },
+    {
+      "km": 4,
+      "elev": 1208
+    }
+  ]
+}

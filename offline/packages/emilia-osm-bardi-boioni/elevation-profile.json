@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-bardi-boioni",
+  "distanceKm": 2.8,
+  "ascentM": 253,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 611
+    },
+    {
+      "km": 0.2,
+      "elev": 644
+    },
+    {
+      "km": 0.4,
+      "elev": 692
+    },
+    {
+      "km": 0.7,
+      "elev": 726
+    },
+    {
+      "km": 0.9,
+      "elev": 741
+    },
+    {
+      "km": 1.1,
+      "elev": 796
+    },
+    {
+      "km": 1.3,
+      "elev": 836
+    },
+    {
+      "km": 1.4,
+      "elev": 858
+    },
+    {
+      "km": 1.5,
+      "elev": 843
+    },
+    {
+      "km": 1.7,
+      "elev": 807
+    },
+    {
+      "km": 1.9,
+      "elev": 757
+    },
+    {
+      "km": 2.1,
+      "elev": 724
+    },
+    {
+      "km": 2.3,
+      "elev": 697
+    },
+    {
+      "km": 2.6,
+      "elev": 657
+    },
+    {
+      "km": 2.8,
+      "elev": 615
+    }
+  ]
+}

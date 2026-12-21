@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bironi-bondi",
+  "distanceKm": 14.4,
+  "ascentM": 700,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 301
+    },
+    {
+      "km": 1.1,
+      "elev": 408
+    },
+    {
+      "km": 2.2,
+      "elev": 521
+    },
+    {
+      "km": 3.3,
+      "elev": 542
+    },
+    {
+      "km": 4.4,
+      "elev": 592
+    },
+    {
+      "km": 5.5,
+      "elev": 630
+    },
+    {
+      "km": 6,
+      "elev": 643
+    },
+    {
+      "km": 6.6,
+      "elev": 601
+    },
+    {
+      "km": 7.5,
+      "elev": 596
+    },
+    {
+      "km": 8.6,
+      "elev": 620
+    },
+    {
+      "km": 9.7,
+      "elev": 575
+    },
+    {
+      "km": 10.8,
+      "elev": 560
+    },
+    {
+      "km": 11.8,
+      "elev": 554
+    },
+    {
+      "km": 13,
+      "elev": 466
+    },
+    {
+      "km": 14.1,
+      "elev": 334
+    },
+    {
+      "km": 14.4,
+      "elev": 301
+    }
+  ]
+}

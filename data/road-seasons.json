@@ -487,6 +487,11 @@
         "reallon-alpages-summer"
       ]
     },
+    "lombardy-zoanno-case-plazzola": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
+    },
     "lombardy-chiesa-di-san-erasmo-torrente-val-cancano": {
       "dogRules": [
         "stelvio-zones-a-b"

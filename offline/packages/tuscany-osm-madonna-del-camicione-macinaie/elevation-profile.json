@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-madonna-del-camicione-macinaie",
+  "distanceKm": 2.1,
+  "ascentM": 110,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1274
+    },
+    {
+      "km": 0.2,
+      "elev": 1306
+    },
+    {
+      "km": 0.4,
+      "elev": 1328
+    },
+    {
+      "km": 0.5,
+      "elev": 1346
+    },
+    {
+      "km": 0.8,
+      "elev": 1361
+    },
+    {
+      "km": 0.9,
+      "elev": 1377
+    },
+    {
+      "km": 1,
+      "elev": 1383
+    },
+    {
+      "km": 1.1,
+      "elev": 1377
+    },
+    {
+      "km": 1.3,
+      "elev": 1361
+    },
+    {
+      "km": 1.5,
+      "elev": 1346
+    },
+    {
+      "km": 1.7,
+      "elev": 1328
+    },
+    {
+      "km": 1.9,
+      "elev": 1306
+    },
+    {
+      "km": 2.1,
+      "elev": 1274
+    }
+  ]
+}

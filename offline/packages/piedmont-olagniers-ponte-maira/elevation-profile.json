@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-olagniers-ponte-maira",
+  "distanceKm": 5.3,
+  "ascentM": 153,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1453
+    },
+    {
+      "km": 0.4,
+      "elev": 1463
+    },
+    {
+      "km": 0.8,
+      "elev": 1501
+    },
+    {
+      "km": 1.2,
+      "elev": 1529
+    },
+    {
+      "km": 1.6,
+      "elev": 1557
+    },
+    {
+      "km": 2,
+      "elev": 1587
+    },
+    {
+      "km": 2.1,
+      "elev": 1592
+    },
+    {
+      "km": 2.4,
+      "elev": 1569
+    },
+    {
+      "km": 2.8,
+      "elev": 1565
+    },
+    {
+      "km": 3.1,
+      "elev": 1589
+    },
+    {
+      "km": 3.5,
+      "elev": 1558
+    },
+    {
+      "km": 3.9,
+      "elev": 1542
+    },
+    {
+      "km": 4.3,
+      "elev": 1505
+    },
+    {
+      "km": 4.7,
+      "elev": 1470
+    },
+    {
+      "km": 5.1,
+      "elev": 1462
+    },
+    {
+      "km": 5.3,
+      "elev": 1453
+    }
+  ]
+}
