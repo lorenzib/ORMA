@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:48:13.294Z",
+  "generatedAt": "2026-12-21T17:52:39.386Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -3611,7 +3611,7 @@
     },
     "apennines": {
       "trailCount": 611,
-      "trails": "data/regions/apennines-trails.js?v=a019e2cc3f4e",
+      "trails": "data/regions/apennines-trails.js?v=3683514d2176",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -3687,7 +3687,7 @@
         "apuane-osm-fornovolasco-foce-di-valli": "data/trail-details/apuane-osm-fornovolasco-foce-di-valli.js?v=f03e3a58c6f4",
         "apuane-osm-colle-della-tecchia-passo-della-greppia": "data/trail-details/apuane-osm-colle-della-tecchia-passo-della-greppia.js?v=cb24fd82cc56",
         "apuane-osm-levigliani-foce-di-mosceta": "data/trail-details/apuane-osm-levigliani-foce-di-mosceta.js?v=050748d85978",
-        "apuane-osm-isola-santa-foce-di-mosceta": "data/trail-details/apuane-osm-isola-santa-foce-di-mosceta.js?v=796ab0764026",
+        "apuane-osm-isola-santa-foce-di-mosceta": "data/trail-details/apuane-osm-isola-santa-foce-di-mosceta.js?v=0e5db759642c",
         "apuane-osm-gabellaccia-case-respettolo": "data/trail-details/apuane-osm-gabellaccia-case-respettolo.js?v=ce9ba3b0e2c6",
         "apuane-osm-pizzorno-piglionico": "data/trail-details/apuane-osm-pizzorno-piglionico.js?v=acd249de2ae2",
         "apuane-osm-pruno-passo-dell-alpino": "data/trail-details/apuane-osm-pruno-passo-dell-alpino.js?v=376bbafeae00",
@@ -3706,7 +3706,7 @@
         "apuane-osm-virolo-chiesina-tergagliana": "data/trail-details/apuane-osm-virolo-chiesina-tergagliana.js?v=f375c2345994",
         "apuane-osm-terrinca-levigliani": "data/trail-details/apuane-osm-terrinca-levigliani.js?v=9f4cce1cc144",
         "apuane-osm-basati-minazzana": "data/trail-details/apuane-osm-basati-minazzana.js?v=6310c17f8aa8",
-        "apuane-osm-basati-terrinca": "data/trail-details/apuane-osm-basati-terrinca.js?v=070caa47e643",
+        "apuane-osm-basati-terrinca": "data/trail-details/apuane-osm-basati-terrinca.js?v=9ed3e9f00056",
         "apuane-osm-fabbiano-minazzana": "data/trail-details/apuane-osm-fabbiano-minazzana.js?v=8cfd496497f6",
         "liguria-osm-cabanne-passo-del-bozale": "data/trail-details/liguria-osm-cabanne-passo-del-bozale.js?v=0bb5156adbcf",
         "liguria-osm-cerisola-lago-delle-lame": "data/trail-details/liguria-osm-cerisola-lago-delle-lame.js?v=6c8a3a5cddd8",
