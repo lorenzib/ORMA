@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Grand Parcher, Vallouise-Pelvoux, where the waymarked path starts": "Grand Parcher, Vallouise-Pelvoux, dove parte il sentiero segnato",
-  "Route map of Entre Parapin et Gyronde: its line and its climb, drawn by ORMA": "Mappa del percorso Entre Parapin et Gyronde: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a wooden door and a stone cross in front, under a blue sky": "Una piccola cappella bianca con una porta di legno e una croce in pietra davanti, sotto un cielo blu",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Grand Parcher (Vallouise-Pelvoux), at about 1,123 m. The yellow waymarks for the waymarked path start here.": "Parti dal Grand Parcher (Vallouise-Pelvoux), a circa 1.123 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through woods and clearings, past Chapelle Saint-André et Sainte-Lucie, and round back to Grand Parcher.": "Segui i segnavia del sentiero segnato tra boschi e radure, passando per Chapelle Saint-André et Sainte-Lucie, e torna al Grand Parcher.",
   "The waymarked path signs at Grand Parcher; Chapelle Saint-André et Sainte-Lucie; back to Grand Parcher.": "Segnavia del sentiero segnato al Grand Parcher; Chapelle Saint-André et Sainte-Lucie; ritorno al Grand Parcher.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Saint-André-et-Sainte-Lucie at Grand Parcher": "La cappella di Saint-André-et-Sainte-Lucie a Grand Parcher"
 });

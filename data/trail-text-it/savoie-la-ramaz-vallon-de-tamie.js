@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 290 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 290 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Ramaz, Mercury, where the waymarked path starts": "La Ramaz, Mercury, dove parte il sentiero segnato",
-  "Route map of Vallon de Tamié: its line and its climb, drawn by ORMA": "Mappa del percorso Vallon de Tamié: il tracciato e la salita, disegnati da ORMA",
+  "A narrow lane across a green meadow leading to the walls and towers of an abbey in a wooded valley": "Una stradina stretta su un prato verde che porta alle mura e alle torri di un’abbazia in una valle boscosa",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Ramaz (Mercury), at about 1,091 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da La Ramaz (Mercury), a circa 1.091 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through the woods, past Collet de Tamié, and round back to La Ramaz.": "Segui i segnavia del sentiero segnato nel bosco, passando per Collet de Tamié, e torna a La Ramaz.",
   "The waymarked path signs at La Ramaz; Collet de Tamié; back to La Ramaz.": "Segnavia del sentiero segnato a La Ramaz; Collet de Tamié; ritorno a La Ramaz.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lane to the Abbaye de Tamié in summer": "La stradina per l’abbazia di Tamié d’estate"
 });

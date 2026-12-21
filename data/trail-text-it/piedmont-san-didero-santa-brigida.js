@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "San Didero, where waymarked path 564B starts": "San Didero, dove parte il sentiero 564B",
-  "Route map of Santa Brigida from San Didero: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Didero a Santa Brigida: il tracciato e la salita, disegnati da ORMA",
+  "The roofs and medieval tower of San Didero below, with the wide Susa valley and its mountains beyond": "I tetti e la torre medievale di San Didero in basso, con l'ampia Val di Susa e le sue montagne oltre",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Didero, at about 453 m. The red and white signs for waymarked path 564B start here.": "Parti da San Didero, a circa 453 m. Qui partono i segnavia bianco-rossi del sentiero 564B.",
   "Follow the signs for waymarked path 564B past San Desiderio, Borgata Toto and Leitera Inferiore to Santa Brigida. Come back the same way.": "Segui i segnavia del sentiero 564B passando per San Desiderio, Borgata Toto e Leitera Inferiore fino a Santa Brigida. Torna per la stessa via.",
   "Waymarked path 564B signs at San Didero; San Desiderio; Borgata Toto; Leitera Inferiore; Santa Brigida; back the same way.": "Segnavia del sentiero 564B a San Didero; San Desiderio; Borgata Toto; Leitera Inferiore; Santa Brigida; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Didero from the climb to the church": "San Didero dalla salita alla chiesa"
 });

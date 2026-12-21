@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Quaj, Premana, where waymarked path 620D starts": "Quaj, Premana, dove parte il sentiero 620D",
-  "Route map of Domànd from Quaj: its line and its climb, drawn by ORMA": "Mappa del percorso Da Quaj a Domànd: il tracciato e la salita, disegnati da ORMA",
+  "A narrow stony path along freshly mown meadows, facing the mountains above Premana": "Uno stretto sentiero sassoso lungo prati appena falciati, di fronte alle montagne sopra Premana",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Quaj (Premana), at about 1,061 m. The red and white signs for waymarked path 620D start here.": "Parti da Quaj (Premana), a circa 1.061 m. Qui partono i segnavia bianco-rossi del sentiero 620D.",
   "Follow the signs for waymarked path 620D past Piàzz de Sóre, Creghencìghe, Lüère and Faèe to Domànd. Come back the same way.": "Segui i segnavia del sentiero 620D passando per Piàzz de Sóre, Creghencìghe, Lüère e Faèe fino a Domànd. Torna per la stessa via.",
   "Waymarked path 620D signs at Quaj; Piàzz de Sóre; Creghencìghe; Lüère; Faèe; Domànd; back the same way.": "Segnavia del sentiero 620D a Quaj; Piàzz de Sóre; Creghencìghe; Lüère; Faèe; Domànd; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path through the meadows near Quaj": "Il sentiero tra i prati vicino a Quaj"
 });

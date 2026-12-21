@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-balme-alpe-giasset",
+  "distanceKm": 6.5,
+  "ascentM": 747,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1481
+    },
+    {
+      "km": 0.5,
+      "elev": 1557
+    },
+    {
+      "km": 1,
+      "elev": 1674
+    },
+    {
+      "km": 1.5,
+      "elev": 1783
+    },
+    {
+      "km": 2,
+      "elev": 1932
+    },
+    {
+      "km": 2.5,
+      "elev": 2032
+    },
+    {
+      "km": 3,
+      "elev": 2152
+    },
+    {
+      "km": 3.2,
+      "elev": 2235
+    },
+    {
+      "km": 3.4,
+      "elev": 2201
+    },
+    {
+      "km": 3.9,
+      "elev": 2082
+    },
+    {
+      "km": 4.3,
+      "elev": 1966
+    },
+    {
+      "km": 4.8,
+      "elev": 1835
+    },
+    {
+      "km": 5.3,
+      "elev": 1712
+    },
+    {
+      "km": 5.8,
+      "elev": 1576
+    },
+    {
+      "km": 6.3,
+      "elev": 1511
+    },
+    {
+      "km": 6.5,
+      "elev": 1481
+    }
+  ]
+}
