@@ -21997,6 +21997,71 @@
       "name": "Col de Théoule from the Col Notre-Dame",
       "slug": "col-de-theoule-from-the-col-notre-dame",
       "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
+    },
+    "micigliano-osmcai-443-colle-delle-scangive": {
+      "name": "Colle delle Scangive from Maneggio",
+      "slug": "colle-delle-scangive-maneggio",
+      "gloss": "CAI path 443 from Maneggio in the Monti Reatini, along through woods and clearings to Colle delle Scangive, and back the same way"
+    },
+    "borgo-velino-osmcai-407a-colonnella": {
+      "name": "Colonnella from Borgo Velino",
+      "slug": "colonnella-borgo-velino",
+      "gloss": "CAI path 407A from Borgo Velino in the Monti Reatini, up through the woods, past Madonnella de' Zi Chiccu, to Colonnella, and back the same way"
+    },
+    "borgo-velino-osmcai-450a-mellitola": {
+      "name": "Mellitola from Collerinaldo",
+      "slug": "mellitola-collerinaldo",
+      "gloss": "CAI path 450A from Collerinaldo in the Monti Reatini, up through woods and clearings to Mellitola, and back the same way"
+    },
+    "rieti-osmcai-355a-forchetta-delle-vacche": {
+      "name": "Forchetta delle Vacche from Strada dei Trocchi",
+      "slug": "forchetta-delle-vacche-strada-dei-trocchi",
+      "gloss": "CAI path 355A from Strada dei Trocchi in the Sabina hills, up through woods and clearings, past La Cavetta and Tancia - vetta meridionale, to Forchetta delle Vacche, and back the same way"
+    },
+    "leonessa-osmcai-426-monte-terminillo": {
+      "name": "Monte Terminillo from Strada Turistica del Terminillo",
+      "slug": "monte-terminillo-strada-turistica-del-terminillo",
+      "gloss": "CAI path 426 from Strada Turistica del Terminillo in the Monti Reatini, up through woods and clearings to Monte Terminillo, and back the same way"
+    },
+    "pescorocchiano-osmcai-478b-brusciari": {
+      "name": "Brusciari from Aringo",
+      "slug": "brusciari-aringo",
+      "gloss": "CAI path 478B from Aringo in the Cicolano, along through the woods to Brusciari, and back the same way"
+    },
+    "pescorocchiano-osmcai-478g-la-rocchetta": {
+      "name": "La Rocchetta from Roccaberardi",
+      "slug": "la-rocchetta-roccaberardi",
+      "gloss": "CAI path 478G from Roccaberardi in the Cicolano, up through woods and clearings to La Rocchetta, and back the same way"
+    },
+    "antrodoco-osmcai-460-cinno": {
+      "name": "Cinno from Castello di Corno",
+      "slug": "cinno-castello-di-corno",
+      "gloss": "CAI path 460 from Castello di Corno in the Monti Reatini, up through the woods to Cinno, and back the same way"
+    },
+    "antrodoco-osmcai-461-vignola": {
+      "name": "Vignola from La Mozza",
+      "slug": "vignola-la-mozza",
+      "gloss": "CAI path 461 from La Mozza in the Monti Reatini, up through woods and open meadows to Vignola, and back the same way"
+    },
+    "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": {
+      "name": "Rifugio Rivodutri II from Prato San Giacomo",
+      "slug": "rifugio-rivodutri-ii-prato-san-giacomo",
+      "gloss": "CAI path 442 from Prato San Giacomo in the Monti Reatini, up through the woods to Rifugio Rivodutri II, and back the same way"
+    },
+    "amatrice-osmcai-380-ponticello-sp-2-campotosto": {
+      "name": "Ponticello from Nommisci",
+      "slug": "ponticello-nommisci",
+      "gloss": "CAI path 380 from Nommisci in the Monti della Laga, up through woods and open meadows to Ponticello, and back the same way"
+    },
+    "amatrice-osmcai-381b-localita-colli": {
+      "name": "Colli from Ponte a Cinque Occhi",
+      "slug": "colli-ponte-a-cinque-occhi",
+      "gloss": "CAI path 381B from Ponte a Cinque Occhi in the Monti della Laga, along through woods and clearings, past Lago di Scandarello, to Colli, and back the same way"
+    },
+    "accumoli-osmcai-390c-cimitero-roccasalli": {
+      "name": "Roccasalli from Forca San Leonardo",
+      "slug": "roccasalli-forca-san-leonardo",
+      "gloss": "CAI path 390C from Forca San Leonardo in the Monti Reatini, up over open ground to Roccasalli, and back the same way"
     }
   }
 }

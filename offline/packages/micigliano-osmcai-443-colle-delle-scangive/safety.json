@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "micigliano-osmcai-443-colle-delle-scangive",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2,
+    "ascentM": 29,
+    "highestPointM": 1676,
+    "expectedDuration": "35 min",
+    "difficulty": "Easy",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 42.449958,
+    "lng": 12.997782,
+    "label": "Maneggio, where CAI path 443 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle delle Scangive from Maneggio": "Colle delle Scangive da Maneggio",
+    "Maneggio, where CAI path 443 begins": "Maneggio, dove inizia il sentiero CAI 443",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

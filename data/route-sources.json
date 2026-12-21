@@ -35841,6 +35841,110 @@
       "quote": "Itinéraire balisé «Via Aurelia, Théoule - Col Notre-Dame» · FFRP (réseau GR) · OpenStreetMap relation 15966602",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "micigliano-osmcai-443-colle-delle-scangive": {
+      "url": "https://www.openstreetmap.org/relation/10624396",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Maneggio – Colle delle Scangive",
+      "quote": "Club Alpino Italiano · sentiero 443 · Sentiero Natura L'Acerone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "borgo-velino-osmcai-407a-colonnella": {
+      "url": "https://www.openstreetmap.org/relation/10646634",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Borgo Velino – Colonnella",
+      "quote": "CAI Antrodoco · sentiero 407A · Borgo Velino - Colonnella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "borgo-velino-osmcai-450a-mellitola": {
+      "url": "https://www.openstreetmap.org/relation/10647149",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Collerinaldo – Mellitola",
+      "quote": "CAI Antrodoco · sentiero 450A · Collerinaldo - Mellitola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "rieti-osmcai-355a-forchetta-delle-vacche": {
+      "url": "https://www.openstreetmap.org/relation/12252649",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Strada dei Trocchi – Forchetta delle Vacche",
+      "quote": "C.A.I. SEZ. RIETI · sentiero 355A · Cresta di Monte Tancia",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "leonessa-osmcai-426-monte-terminillo": {
+      "url": "https://www.openstreetmap.org/relation/21099536",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Strada Turistica del Terminillo – Monte Terminillo",
+      "quote": "Club Alpino Italiano · sentiero 426 · Sentiero dei Lupari",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "pescorocchiano-osmcai-478b-brusciari": {
+      "url": "https://www.openstreetmap.org/relation/13889748",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Aringo – Brusciari",
+      "quote": "Club Alpino Italiano · sentiero 478B · Aringo-Brusciari (Ruderi Nersae)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "pescorocchiano-osmcai-478g-la-rocchetta": {
+      "url": "https://www.openstreetmap.org/relation/13895397",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Roccaberardi – La Rocchetta",
+      "quote": "Club Alpino Italiano · sentiero 478G · Roccaberardi - La Rocchetta (ruderi)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "antrodoco-osmcai-460-cinno": {
+      "url": "https://www.openstreetmap.org/relation/14187770",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Castello di Corno – Cinno",
+      "quote": "Club Alpino Italiano · sentiero 460 · Castello di Corno - Cinno",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "antrodoco-osmcai-461-vignola": {
+      "url": "https://www.openstreetmap.org/relation/14326317",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "La Mozza – Vignola",
+      "quote": "Club Alpino Italiano · sentiero 461 · Vignola-La Mozza",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": {
+      "url": "https://www.openstreetmap.org/relation/12249036",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Prato San Giacomo – Rifugio Rivodutri II",
+      "quote": "Sezione CAI di Rieti sottosezione Poggio Bustone · sentiero 442 · Poggio Bustone (RI) Prato San Giacomo – Rivodutri (RI) secondo rifugio sentiero CAI 419",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "amatrice-osmcai-380-ponticello-sp-2-campotosto": {
+      "url": "https://www.openstreetmap.org/relation/12283141",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Nommisci – Ponticello",
+      "quote": "CAI Amatrice · sentiero 380 · Nommisci – ponticello SP 2 Campotosto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "amatrice-osmcai-381b-localita-colli": {
+      "url": "https://www.openstreetmap.org/relation/12656183",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponte a Cinque Occhi – Colli",
+      "quote": "CAI Amatrice · sentiero 381B · Lungo Lago lato San Benedetto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
+    },
+    "accumoli-osmcai-390c-cimitero-roccasalli": {
+      "url": "https://www.openstreetmap.org/relation/12864997",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Forca San Leonardo – Roccasalli",
+      "quote": "CAI Amatrice · sentiero 390C · Roccasalli – Forca San Leonardo (391)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:18:00.000Z"
     }
   }
 }

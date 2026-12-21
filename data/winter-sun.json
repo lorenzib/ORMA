@@ -36,6 +36,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "accumoli-osmcai-390c-cimitero-roccasalli": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -266,6 +271,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "amatrice-osmcai-380-ponticello-sp-2-campotosto": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "amatrice-osmcai-381b-localita-colli": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "amatrice-osmcai-381e-santa-giusta": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -340,6 +355,16 @@
       "hours": 3,
       "noSunShare": 0,
       "points": 15
+    },
+    "antrodoco-osmcai-460-cinno": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "antrodoco-osmcai-461-vignola": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "aosta-ampaillan-sainte-colombe": {
       "hours": 1.8,
@@ -2675,6 +2700,16 @@
       "hours": 4.6,
       "noSunShare": 0,
       "points": 20
+    },
+    "borgo-velino-osmcai-407a-colonnella": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "borgo-velino-osmcai-450a-mellitola": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 10
     },
     "bormio-da-arnoga-al-rifugio-federico": {
       "hours": 2.8,
@@ -6778,6 +6813,11 @@
     },
     "leonessa-osmcai-425-prato-dei-sassi": {
       "hours": 3.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "leonessa-osmcai-426-monte-terminillo": {
+      "hours": 4.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -11396,6 +11436,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "micigliano-osmcai-443-colle-delle-scangive": {
+      "hours": 8.6,
+      "noSunShare": 0,
+      "points": 9
+    },
     "misurina-cai-115-rifugio-fonda-savio": {
       "hours": 3.1,
       "noSunShare": 0.2,
@@ -12671,10 +12716,20 @@
       "noSunShare": 0,
       "points": 12
     },
+    "pescorocchiano-osmcai-478b-brusciari": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 10
+    },
     "pescorocchiano-osmcai-478e-colle-staglino": {
       "hours": 6.7,
       "noSunShare": 0,
       "points": 14
+    },
+    "pescorocchiano-osmcai-478g-la-rocchetta": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 9
     },
     "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
       "hours": 6.1,
@@ -17151,6 +17206,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": {
+      "hours": 5.2,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "pomarolo-savignano": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -18898,6 +18958,11 @@
     },
     "revine-lago-osmcai-1032-pian-de-le-femene": {
       "hours": 5.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rieti-osmcai-355a-forchetta-delle-vacche": {
+      "hours": 8.6,
       "noSunShare": 0,
       "points": 20
     },

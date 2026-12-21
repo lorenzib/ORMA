@@ -643,6 +643,11 @@
     ['Borbona', 42.5100, 13.1330, 'Monti Reatini', 'apennines', 'rieti'],
     ['Micigliano', 42.4520, 13.0560, 'Monti Reatini', 'apennines', 'rieti'],
     ['Fara in Sabina', 42.2090, 12.7290, 'Sabina', 'apennines', 'rieti'],
+    // Terminillo, Velino, Sabina, Laga (OSM south lane, 21 Dec 2026)
+    ['Borgo Velino', 42.4057, 13.0577, 'Monti Reatini', 'apennines', 'rieti'],
+    ['Terminillo', 42.4720, 12.9888, 'Monti Reatini', 'apennines', 'rieti'],
+    ['Monte San Giovanni in Sabina', 42.3290, 12.7780, 'Sabina', 'apennines', 'rieti'],
+    ['Accumoli', 42.6950, 13.2480, 'Monti della Laga', 'apennines', 'rieti'],
     ['Cerreto Laghi', 44.2979, 10.2439, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
     ['Ligonchio', 44.3163, 10.3414, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],
     ['Civago', 44.2537, 10.4753, 'Appennino Reggiano', 'apennines', 'reggio-emilia'],

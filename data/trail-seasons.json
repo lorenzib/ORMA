@@ -82,6 +82,18 @@
         "highPoint": 1525
       }
     },
+    "accumoli-osmcai-390c-cimitero-roccasalli": {
+      "highPoint": 1460,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1460
+      }
+    },
     "acquafondata-osmcai-140-monte-monna-acquafondata": {
       "highPoint": 1304,
       "snow": {
@@ -785,6 +797,30 @@
         "highPoint": 1055
       }
     },
+    "amatrice-osmcai-380-ponticello-sp-2-campotosto": {
+      "highPoint": 1355,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1355
+      }
+    },
+    "amatrice-osmcai-381b-localita-colli": {
+      "highPoint": 900,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 900
+      }
+    },
     "amatrice-osmcai-381e-santa-giusta": {
       "highPoint": 978,
       "snow": {
@@ -1019,6 +1055,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2257
+      }
+    },
+    "antrodoco-osmcai-460-cinno": {
+      "highPoint": 1362,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1362
+      }
+    },
+    "antrodoco-osmcai-461-vignola": {
+      "highPoint": 1529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1529
       }
     },
     "aosta-ampaillan-sainte-colombe": {
@@ -7223,6 +7283,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1172
+      }
+    },
+    "borgo-velino-osmcai-407a-colonnella": {
+      "highPoint": 870,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 870
+      }
+    },
+    "borgo-velino-osmcai-450a-mellitola": {
+      "highPoint": 804,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 804
       }
     },
     "bormio-da-arnoga-al-rifugio-federico": {
@@ -19174,6 +19258,22 @@
         "highPoint": 2007
       }
     },
+    "leonessa-osmcai-426-monte-terminillo": {
+      "highPoint": 2171,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2171
+      }
+    },
     "lesachtal-obergail-steineckenalm": {
       "highPoint": 1195,
       "snow": {
@@ -30799,6 +30899,20 @@
         "highPoint": 984
       }
     },
+    "micigliano-osmcai-443-colle-delle-scangive": {
+      "highPoint": 1676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1676
+      }
+    },
     "misurina-cai-115-rifugio-fonda-savio": {
       "highPoint": 2289,
       "snow": {
@@ -34777,6 +34891,18 @@
         "highPoint": 1538
       }
     },
+    "pescorocchiano-osmcai-478b-brusciari": {
+      "highPoint": 814,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 814
+      }
+    },
     "pescorocchiano-osmcai-478e-colle-staglino": {
       "highPoint": 1111,
       "snow": {
@@ -34787,6 +34913,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1111
+      }
+    },
+    "pescorocchiano-osmcai-478g-la-rocchetta": {
+      "highPoint": 955,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 955
       }
     },
     "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
@@ -46267,6 +46405,18 @@
         "highPoint": 1517
       }
     },
+    "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": {
+      "highPoint": 1397,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1397
+      }
+    },
     "pomarolo-savignano": {
       "highPoint": 507,
       "snow": {
@@ -50774,6 +50924,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1131
+      }
+    },
+    "rieti-osmcai-355a-forchetta-delle-vacche": {
+      "highPoint": 1272,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1272
       }
     },
     "riva-bastione-santa-maria-maddalena": {
