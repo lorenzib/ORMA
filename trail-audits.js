@@ -218321,13 +218321,13 @@
       reviewedAt: '2026-12-12',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "Lago Ritorto above Madonna di Campiglio (Andrew on Wikimedia Commons, CC BY-SA 3.0), 2003-08, 2 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
+        photo: "No photo yet (the path or track in the Val Nambino, or Lago di Nambino at the top (geotagged on the line)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 6 km from The monument to the Alpine Guides in the centre of Madonna di Campiglio, as Madonna di Campiglio APT on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "From the centre of Campiglio through the streets to path 217, along the Piana di Nambino and up path 217 to the Lago di Nambino, and back the same way.",
         mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.4 (OSM nodes 4356461908, 4987050042, 304632780, 12179572695).",
         elevation: "Official: 6 km, 262 m up and down, 2:00 h, T2, Facile, between 1,512 m and 1,769 m (Madonna di Campiglio APT on Outdooractive)."
       },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [

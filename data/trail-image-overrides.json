@@ -8216,19 +8216,17 @@
     },
     {
       "id": "campiglio-val-nambino",
-      "approvedReviewId": "commons-campiglio-val-nambino-on-route",
-      "approvedAt": "2026-12-20T12:00:00.000Z",
+      "approvedReviewId": "orma-route-map-campiglio-val-nambino",
+      "approvedAt": "2026-12-12T20:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/campiglio-val-nambino-lago-ritorto.jpg",
-        "heroImage": "images/trails/campiglio-val-nambino-lago-ritorto.jpg",
-        "imageAlt": "A small blue lake in a green valley, with mountain ridges and peaks around",
-        "imageCredit": "Lago Ritorto above Madonna di Campiglio",
-        "imageCreditText": "Lago Ritorto above Madonna di Campiglio by Andrew",
-        "imageCreator": "Andrew",
-        "imageLicence": "CC BY-SA 3.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Small_lake_Madonna_di_Campiglio.JPG",
-        "imageSourceType": "licensed-source"
+        "imageIcon": "images/trails/campiglio-val-nambino-route-map.jpg",
+        "heroImage": "images/trails/campiglio-val-nambino-route-map.jpg",
+        "imageAlt": "Route map of Val Nambino from Madonna di Campiglio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
