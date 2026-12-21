@@ -461,6 +461,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "aosta-cuignon-testa-comagna": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "aosta-dalley-bou-di-baou": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -8026,6 +8031,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-chiesa-di-sant-agnese-solezzo": {
+      "hours": 3.8,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "lombardy-chignolo-arnosto": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -9111,6 +9121,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-paiada-campei": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-palipert-baitel-dal-conton": {
       "hours": 3.9,
       "noSunShare": 0.12,
@@ -9455,6 +9470,11 @@
       "hours": 6,
       "noSunShare": 0,
       "points": 13
+    },
+    "lombardy-rifugio-antonioli-alpe-boschetto": {
+      "hours": 4.4,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "lombardy-rifugio-rosa-di-baremone-passo-spina": {
       "hours": 6.6,
@@ -12646,6 +12666,11 @@
       "noSunShare": 0.33,
       "points": 18
     },
+    "piedmont-cireggio-chiesa-di-santo-stefano": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-col-san-giovanni-punta-sourela": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -13150,6 +13175,11 @@
       "hours": 2.6,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "piedmont-i-voi-alpe-sassolenda": {
+      "hours": 2.2,
+      "noSunShare": 0.26,
+      "points": 19
     },
     "piedmont-il-motto-chiesa-della-madonna-della-neve": {
       "hours": 5.4,
@@ -13776,6 +13806,16 @@
       "noSunShare": 0,
       "points": 14
     },
+    "piedmont-oratorio-di-santa-agata-alpe-ambrogione": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-oratorio-madonna-delle-grazie-alpe-castello": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi": {
       "hours": 4.6,
       "noSunShare": 0,
@@ -13834,6 +13874,16 @@
     "piedmont-parou-colletto-pourachet": {
       "hours": 3.2,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "piedmont-parrocchia-santa-margherita-meire-pra-erasca": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "piedmont-parrocchia-santa-margherita-raina": {
+      "hours": 6.9,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-patqueso-la-cima": {

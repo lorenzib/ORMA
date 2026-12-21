@@ -32049,6 +32049,86 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-parrocchia-santa-margherita-meire-pra-erasca": {
+      "url": "https://www.openstreetmap.org/relation/12756053",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Parrocchia Santa Margherita – Meire Pra Erasca",
+      "quote": "OpenStreetMap hiking route 12756053 · ref V41 · from Paesana, frazione S.Margherita, bivio CNAV41-CNAV31 · to Crissolo, frazione Borgo, bivio CNAV41-CNAV31-CNAV34 · source survey:CAI · RPE/REI code ECNAV410 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "aosta-cuignon-testa-comagna": {
+      "url": "https://www.openstreetmap.org/relation/14686738",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
+      "name": "Tour de la Tête de Comagne",
+      "quote": "OpenStreetMap hiking route 14686738 · name Tour de la Tête de Comagne · ref 5 · from Sommarèse · to Tête de Comagne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-paiada-campei": {
+      "url": "https://www.openstreetmap.org/relation/14643004",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Paiada – Campei",
+      "quote": "OpenStreetMap hiking route 14643004 · ref 395 · from Innesto Sentiero 397 · to Innesto Sentiero 301 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-i-voi-alpe-sassolenda": {
+      "url": "https://www.openstreetmap.org/relation/15880014",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "I Voi – Alpe Sassolenda",
+      "quote": "OpenStreetMap hiking route 15880014 · ref 262 · from Piana, bivio VCA262-VCA261 · to Colle del Campo, bivio VCA262-VCA274 · source survey:CAI · RPE/REI code EVCA2620 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-oratorio-di-santa-agata-alpe-ambrogione": {
+      "url": "https://www.openstreetmap.org/relation/15883415",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Oratorio di Santa Agata – Alpe Ambrogione",
+      "quote": "OpenStreetMap hiking route 15883415 · ref 287 · from Villa · to Colma di Campertogno, bivio VCA287-VCA373-VCA286 · source survey:CAI · RPE/REI code EVCA2870 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-rifugio-antonioli-alpe-boschetto": {
+      "url": "https://www.openstreetmap.org/relation/14722343",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Rifugio Antonioli – Alpe Boschetto",
+      "quote": "OpenStreetMap hiking route 14722343 · ref 430 · from Innesto Sentiero 411 · to Innesto Sentiero 445 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-oratorio-madonna-delle-grazie-alpe-castello": {
+      "url": "https://www.openstreetmap.org/relation/9491037",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "A51 - Cimamulera - Pizzo Castello",
+      "quote": "OpenStreetMap hiking route 9491037 · name A51 - Cimamulera - Pizzo Castello · ref A51 · from Cimamulera loc.tà Madonna · to Pizzo Castello e bivio con C07 · source survey:CAI · RPE/REI code EVBAA510 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-parrocchia-santa-margherita-raina": {
+      "url": "https://www.openstreetmap.org/relation/14674334",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "Parrocchia Santa Margherita – Raina",
+      "quote": "OpenStreetMap hiking route 14674334 · ref V31 · from Paesana, frazione S.Margherita, bivio CNAV31-CNAV41 · to Crissolo, frazione Borgo, bivio CNAV31-CNAV34-CNAV41 · source survey:CAI · RPE/REI code ECNAV310 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "piedmont-cireggio-chiesa-di-santo-stefano": {
+      "url": "https://www.openstreetmap.org/relation/1976006",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
+      "name": "T20 - Cireggio - Monte Croce",
+      "quote": "OpenStreetMap hiking route 1976006 · name T20 - Cireggio - Monte Croce · ref T20 · from Cireggio · to Monte Croce · source survey:CAI · RPE/REI code EVBAT200 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-chiesa-di-sant-agnese-solezzo": {
+      "url": "https://www.openstreetmap.org/relation/14482127",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Chiesa di Sant'Agnese – Solezzo",
+      "quote": "OpenStreetMap hiking route 14482127 · ref 278 · from Via Primo Maggio (Bolladore) · to Bosco del Sasso · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

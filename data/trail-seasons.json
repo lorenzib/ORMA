@@ -1364,6 +1364,22 @@
         "highPoint": 1886
       }
     },
+    "aosta-cuignon-testa-comagna": {
+      "highPoint": 2075,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2075
+      }
+    },
     "aosta-dalley-bou-di-baou": {
       "highPoint": 1723,
       "snow": {
@@ -22121,6 +22137,18 @@
         "highPoint": 1007
       }
     },
+    "lombardy-chiesa-di-sant-agnese-solezzo": {
+      "highPoint": 1340,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1340
+      }
+    },
     "lombardy-chignolo-arnosto": {
       "highPoint": 1092,
       "snow": {
@@ -24826,6 +24854,18 @@
         "highPoint": 655
       }
     },
+    "lombardy-paiada-campei": {
+      "highPoint": 1203,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1203
+      }
+    },
     "lombardy-palipert-baitel-dal-conton": {
       "highPoint": 2254,
       "snow": {
@@ -25693,6 +25733,22 @@
         ],
         "likelihood": "possible",
         "highPoint": 983
+      }
+    },
+    "lombardy-rifugio-antonioli-alpe-boschetto": {
+      "highPoint": 2247,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2247
       }
     },
     "lombardy-rifugio-rosa-di-baremone-passo-spina": {
@@ -34713,6 +34769,18 @@
         "highPoint": 1494
       }
     },
+    "piedmont-cireggio-chiesa-di-santo-stefano": {
+      "highPoint": 874,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 874
+      }
+    },
     "piedmont-col-san-giovanni-punta-sourela": {
       "highPoint": 1751,
       "snow": {
@@ -36021,6 +36089,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 1603
+      }
+    },
+    "piedmont-i-voi-alpe-sassolenda": {
+      "highPoint": 1629,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1629
       }
     },
     "piedmont-il-motto-chiesa-della-madonna-della-neve": {
@@ -37696,6 +37778,30 @@
         "highPoint": 1093
       }
     },
+    "piedmont-oratorio-di-santa-agata-alpe-ambrogione": {
+      "highPoint": 1523,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1523
+      }
+    },
+    "piedmont-oratorio-madonna-delle-grazie-alpe-castello": {
+      "highPoint": 1284,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1284
+      }
+    },
     "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi": {
       "highPoint": 1106,
       "snow": {
@@ -37846,6 +37952,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2048
+      }
+    },
+    "piedmont-parrocchia-santa-margherita-meire-pra-erasca": {
+      "highPoint": 1227,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1227
+      }
+    },
+    "piedmont-parrocchia-santa-margherita-raina": {
+      "highPoint": 1028,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1028
       }
     },
     "piedmont-patqueso-la-cima": {

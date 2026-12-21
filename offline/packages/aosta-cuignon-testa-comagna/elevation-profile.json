@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-cuignon-testa-comagna",
+  "distanceKm": 5.2,
+  "ascentM": 549,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1528
+    },
+    {
+      "km": 0.4,
+      "elev": 1617
+    },
+    {
+      "km": 0.8,
+      "elev": 1690
+    },
+    {
+      "km": 1.2,
+      "elev": 1798
+    },
+    {
+      "km": 1.6,
+      "elev": 1905
+    },
+    {
+      "km": 2,
+      "elev": 2021
+    },
+    {
+      "km": 2.3,
+      "elev": 2064
+    },
+    {
+      "km": 2.6,
+      "elev": 2075
+    },
+    {
+      "km": 2.7,
+      "elev": 2070
+    },
+    {
+      "km": 3.1,
+      "elev": 2022
+    },
+    {
+      "km": 3.5,
+      "elev": 1940
+    },
+    {
+      "km": 3.9,
+      "elev": 1826
+    },
+    {
+      "km": 4.3,
+      "elev": 1730
+    },
+    {
+      "km": 4.7,
+      "elev": 1640
+    },
+    {
+      "km": 5.1,
+      "elev": 1542
+    },
+    {
+      "km": 5.2,
+      "elev": 1528
+    }
+  ]
+}

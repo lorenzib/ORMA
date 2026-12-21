@@ -19627,6 +19627,56 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "piedmont-parrocchia-santa-margherita-meire-pra-erasca": {
+      "name": "Meire Pra Erasca from Parrocchia Santa Margherita",
+      "slug": "meire-pra-erasca-from-parrocchia-santa-margherita",
+      "gloss": "waymarked path V41 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Confraternita del Terziere, Airetta and Rocciaia to Meire Pra Erasca, and back the same way"
+    },
+    "aosta-cuignon-testa-comagna": {
+      "name": "Testa Comagna from Cuignon",
+      "slug": "testa-comagna-from-cuignon",
+      "gloss": "waymarked path 5 from Cuignon up through woods and clearings to Testa Comagna, and back the same way"
+    },
+    "lombardy-paiada-campei": {
+      "name": "Campei from Paiada",
+      "slug": "campei-from-paiada",
+      "gloss": "waymarked path 395 from Paiada up across open slopes and pastures past Prada and La Volta to Campei, and back the same way"
+    },
+    "piedmont-i-voi-alpe-sassolenda": {
+      "name": "Alpe Sassolenda from I Voi",
+      "slug": "alpe-sassolenda-from-i-voi",
+      "gloss": "waymarked path 262 from I Voi up through the woods to Alpe Sassolenda, and back the same way"
+    },
+    "piedmont-oratorio-di-santa-agata-alpe-ambrogione": {
+      "name": "Alpe Ambrogione from Oratorio di Santa Agata",
+      "slug": "alpe-ambrogione-from-oratorio-di-santa-agata",
+      "gloss": "waymarked path 287 from Oratorio di Santa Agata up through the woods past Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia and Alpe Selva to Alpe Ambrogione, and back the same way"
+    },
+    "lombardy-rifugio-antonioli-alpe-boschetto": {
+      "name": "Alpe Boschetto from Rifugio Antonioli",
+      "slug": "alpe-boschetto-from-rifugio-antonioli",
+      "gloss": "waymarked path 430 from Rifugio Antonioli up across open slopes and pastures past Rifugio Antonioli to Alpe Boschetto, and back the same way"
+    },
+    "piedmont-oratorio-madonna-delle-grazie-alpe-castello": {
+      "name": "Alpe Castello from Oratorio Madonna delle Grazie",
+      "slug": "alpe-castello-from-oratorio-madonna-delle-grazie",
+      "gloss": "waymarked path A51 from Oratorio Madonna delle Grazie up through the woods past Oratorio Madonna delle Grazie, Alpe Cascinaccia, Alpe Propiano and Alpe La Piana to Alpe Castello, and back the same way"
+    },
+    "piedmont-parrocchia-santa-margherita-raina": {
+      "name": "Raina from Parrocchia Santa Margherita",
+      "slug": "raina-from-parrocchia-santa-margherita",
+      "gloss": "waymarked path V31 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina, and back the same way"
+    },
+    "piedmont-cireggio-chiesa-di-santo-stefano": {
+      "name": "Chiesa di Santo Stefano from Cireggio",
+      "slug": "chiesa-di-santo-stefano-from-cireggio",
+      "gloss": "waymarked path T20 from Cireggio up through the woods past Oratorio Madonna del Fontegno to Chiesa di Santo Stefano, and back the same way"
+    },
+    "lombardy-chiesa-di-sant-agnese-solezzo": {
+      "name": "Solezzo from Chiesa di Sant'Agnese",
+      "slug": "solezzo-from-chiesa-di-sant-agnese",
+      "gloss": "waymarked path 278 from Chiesa di Sant'Agnese up across open slopes and pastures past Chiesa di Sant'Agnese to Solezzo, and back the same way"
     }
   }
 }

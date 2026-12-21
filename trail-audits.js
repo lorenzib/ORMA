@@ -317887,6 +317887,713 @@
       ],
       startPoint: { lat: 46.108137, lng: 9.902491, label: "Vedello, Piateda, where waymarked path 251 starts" },
       desc: "Waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way: 11.0 km there and back with 570 m of climb, about 4 h 25."
+    },
+    'piedmont-parrocchia-santa-margherita-meire-pra-erasca': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Parrocchia Santa Margherita – Meire Pra Erasca”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Paesana (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: 40 m on tertiary or bigger roads (under 300 m); lanes 22%; no T2. The line is OSM hiking route V41 (relation 12756053, source survey:CAI, RPE code ECNAV410, cai_scale E), 32.3 km one way in all; ORMA uses its first 7.7 km, to Meire Pra Erasca (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 606–1,224 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (2% shared cells; ends checked against every catalogue walk). Shade 80% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parrocchia Santa Margherita – Meire Pra Erasca (Paesana)",
+      distance: 15.4,
+      elevation: 782,
+      hours: '6.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path V41 runs on past Meire Pra Erasca (32.3 km one way in all). ORMA walks only its first part, from Parrocchia Santa Margherita to Meire Pra Erasca (7.7 km), and back on the same path: 15.4 km with 782 m of climb, about 6 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Parrocchia Santa Margherita (Paesana), at about 606 m. The red and white signs for waymarked path V41 start here.",
+        "sequence": "Follow the signs for waymarked path V41 past Parrocchia Santa Margherita, Confraternita del Terziere, Airetta and Rocciaia to Meire Pra Erasca. Come back the same way.",
+        "switches": "Waymarked path V41 signs at Parrocchia Santa Margherita; Parrocchia Santa Margherita; Confraternita del Terziere; Airetta; Rocciaia; Meire Pra Erasca; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route V41 (relation 12756053), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12756053",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.7 km from Parrocchia Santa Margherita, Paesana, where waymarked path V41 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 15.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path V41 from Parrocchia Santa Margherita to Meire Pra Erasca, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path V41 one way: 7.7 km from Parrocchia Santa Margherita (about 606 m) to Meire Pra Erasca (about 1,191 m), grade E. There and back on the same path: 15.4 km with 782 m of climb in all, about 6 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route V41 (relation 12756053): OpenStreetMap hiking route 12756053 · ref V41 · from Paesana, frazione S.Margherita, bivio CNAV41-CNAV31 · to Crissolo, frazione Borgo, bivio CNAV41-CNAV31-CNAV34 · source survey:CAI · RPE/REI code ECNAV410 · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Paesana, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 40 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Valle Po – Varaita): from Parrocchia Santa Margherita (about 606 m) waymarked path V41 climbs through the woods past Parrocchia Santa Margherita, Confraternita del Terziere, Airetta and Rocciaia to Meire Pra Erasca (about 1,191 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Paesana publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Parrocchia Santa Margherita: 7.7 km and about 684 m up to Meire Pra Erasca, then the same way back, about 6 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path V41: Parrocchia Santa Margherita – Meire Pra Erasca (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12756053" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route V41 (relation 12756053), the waymarked line", url: "https://www.openstreetmap.org/relation/12756053" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.67885, lng: 7.276646, label: "Parrocchia Santa Margherita, Paesana, where waymarked path V41 starts" },
+      desc: "Waymarked path V41 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Confraternita del Terziere, Airetta and Rocciaia to Meire Pra Erasca, and back the same way: 15.4 km there and back with 782 m of climb, about 6 h 05."
+    },
+    'aosta-cuignon-testa-comagna': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Tour de la Tête de Comagne”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Emarèse (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 1%; 5.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 5 (relation 14686738, source Regione Autonoma Valle d'Aosta;survey:CAI, cai_scale E), 5.1 km one way in all; ORMA uses its first 2.6 km, to Testa Comagna (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,529–2,078 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 54% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cuignon – Testa Comagna (Emarèse)",
+      distance: 5.2,
+      elevation: 549,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 5 runs on past Testa Comagna (5.1 km one way in all). ORMA walks only its first part, from Cuignon to Testa Comagna (2.6 km), and back on the same path: 5.2 km with 549 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cuignon (Emarèse), at about 1,529 m; there is a car park. The red and white signs for waymarked path 5 start here.",
+        "sequence": "Follow the signs for waymarked path 5 to Testa Comagna. Come back the same way.",
+        "switches": "Waymarked path 5 signs at Cuignon; Testa Comagna; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 5 (relation 14686738), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14686738",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Cuignon, Emarèse, where waymarked path 5 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 5 from Cuignon to Testa Comagna, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; drinking water at the start, the start, the start, km 0.5 (OSM nodes 1271418427, 4162749677, 4162754830, 1783474819).",
+        elevation: "Waymarked path 5 one way: 2.6 km from Cuignon (about 1,529 m) to Testa Comagna (about 2,078 m), grade E. There and back on the same path: 5.2 km with 549 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 5 (relation 14686738): OpenStreetMap hiking route 14686738 · name Tour de la Tête de Comagne · ref 5 · from Sommarèse · to Tête de Comagne · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Emarèse, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried. Valle d’Aosta regional law 37/2010, art. 6, also requires a lead in places open to the public",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: Valle d'Aosta's Natura 2000 conservation measures (DGR 916 of 6 August 2024, which revoked DGR 3061/2011) set no rule for walkers' dogs; the dog items concern only shepherd dogs, stray dogs and hunting-dog training (“addestramento di cani da caccia”). So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Ayas – Gressoney): from Cuignon (about 1,529 m) waymarked path 5 climbs through woods and clearings to Testa Comagna (about 2,078 m).",
+      waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Emarèse publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried; the Valle d’Aosta regional law 37/2010 also asks for a lead in places open to the public.",
+      tips: "Start at Cuignon: 2.6 km and about 549 m up to Testa Comagna, then the same way back, about 3 h 35 in all, measured by ORMA. The top is at about 2,078 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 5: Tour de la Tête de Comagne (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14686738" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Valle d’Aosta, legge regionale 37/2010 on companion animals (art. 6: a lead in places open to the public)", url: "https://www.izs.it/IZS/Engine/RAServeFile.php/f/pdf_normativa/Iuvene_normativa_regionale_animali_affezione/Valle_D_Aosta/Val_lr_37_2010.pdf" },
+        { label: "Regione Valle d'Aosta, DGR 916/2024, Obiettivi e aggiornamento delle misure di conservazione delle ZSC", url: "https://www.regione.vda.it/allegato.aspx?pk=115406" },
+        { label: "OpenStreetMap hiking route 5 (relation 14686738), the waymarked line", url: "https://www.openstreetmap.org/relation/14686738" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.73246, lng: 7.711018, label: "Cuignon, Emarèse, where waymarked path 5 starts" },
+      desc: "Waymarked path 5 from Cuignon up through woods and clearings to Testa Comagna, and back the same way: 5.2 km there and back with 549 m of climb, about 3 h 35."
+    },
+    'lombardy-paiada-campei': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Paiada – Campei”, drawn there and back on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Bianzone (commune rules: Bianzone lead). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 31%; no T2. The line is OSM hiking route 395 (relation 14643004, source survey:CAI;REL;survey:CAIOSM, cai_scale E), 8.3 km one way in all; ORMA uses its first 3.9 km, to Campei (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 525–1,205 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Paiada – Campei (Bianzone)",
+      distance: 7.8,
+      elevation: 681,
+      hours: '4.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 395 runs on past Campei (8.3 km one way in all). ORMA walks only its first part, from Paiada to Campei (3.9 km), and back on the same path: 7.8 km with 681 m of climb, about 4 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Paiada (Bianzone), at about 525 m. The red and white signs for waymarked path 395 start here.",
+        "sequence": "Follow the signs for waymarked path 395 past Prada and La Volta to Campei. Come back the same way.",
+        "switches": "Waymarked path 395 signs at Paiada; Prada; La Volta; Campei; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 395 (relation 14643004), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14643004",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from Paiada, Bianzone, where waymarked path 395 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 395 from Paiada to Campei, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 395 one way: 3.9 km from Paiada (about 525 m) to Campei (about 1,205 m), grade E. There and back on the same path: 7.8 km with 681 m of climb in all, about 4 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 395 (relation 14643004): OpenStreetMap hiking route 14643004 · ref 395 · from Innesto Sentiero 397 · to Innesto Sentiero 301 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+          "Comune di Bianzone, Ordinanza sindacale n. 23 of 26/11/2026 ('Obbligo di conduzione dei cani al guinzaglio…', albo reg. 473/2026), Art. 1: all dogs in public places or places open to the public anywhere in the commune's territory must be on a lead of at most 1.50 m, with a muzzle carried and applied when there is a risk to people or animals.",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Valtellina): from Paiada (about 525 m) waymarked path 395 climbs across open slopes and pastures past Prada and La Volta to Campei (about 1,205 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Comune di Bianzone, Ordinanza sindacale n. 23 of 26/11/2026 ('Obbligo di conduzione dei cani al guinzaglio…', albo reg. 473/2026), Art. 1: all dogs in public places or places open to the public anywhere in the commune's territory must be on a lead of at most 1.50 m, with a muzzle carried and applied when there is a risk to people or animals.",
+      tips: "Start at Paiada: 3.9 km and about 681 m up to Campei, then the same way back, about 4 h 35 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 395: Paiada – Campei (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14643004" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Ordinanza n. 23/2026 – obbligo cani al guinzaglio", url: "https://cloud.urbi.it/urbi/progs/urp/fecore02.sto?DOCORE_testata=1191836&DOCORE_versione=1&FNSTR=XEMDSS_FMGQCDF_146585617854750701531231595067157.EDX.N7P&DB_NAME=n201006&ContestoChk=DE&P7M=S" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route 395 (relation 14643004), the waymarked line", url: "https://www.openstreetmap.org/relation/14643004" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.191012, lng: 10.108787, label: "Paiada, Bianzone, where waymarked path 395 starts" },
+      desc: "Waymarked path 395 from Paiada up across open slopes and pastures past Prada and La Volta to Campei, and back the same way: 7.8 km there and back with 681 m of climb, about 4 h 35."
+    },
+    'piedmont-i-voi-alpe-sassolenda': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “I Voi – Alpe Sassolenda”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Rassa (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 0%; 3.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 262 (relation 15880014, source survey:CAI, RPE code EVCA2620, cai_scale E), 4.7 km one way in all; ORMA uses its first 2.2 km, to Alpe Sassolenda (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,138–1,630 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 84% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "I Voi – Alpe Sassolenda (Rassa)",
+      distance: 4.4,
+      elevation: 491,
+      hours: '3.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 262 runs on past Alpe Sassolenda (4.7 km one way in all). ORMA walks only its first part, from I Voi to Alpe Sassolenda (2.2 km), and back on the same path: 4.4 km with 491 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at I Voi (Rassa), at about 1,138 m; there is a car park. The red and white signs for waymarked path 262 start here.",
+        "sequence": "Follow the signs for waymarked path 262 to Alpe Sassolenda. Come back the same way.",
+        "switches": "Waymarked path 262 signs at I Voi; Alpe Sassolenda; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 262 (relation 15880014), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15880014",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from I Voi, Rassa, where waymarked path 262 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 262 from I Voi to Alpe Sassolenda, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 262 one way: 2.2 km from I Voi (about 1,138 m) to Alpe Sassolenda (about 1,630 m), grade E. There and back on the same path: 4.4 km with 491 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 262 (relation 15880014): OpenStreetMap hiking route 15880014 · ref 262 · from Piana, bivio VCA262-VCA261 · to Colle del Campo, bivio VCA262-VCA274 · source survey:CAI · RPE/REI code EVCA2620 · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Rassa, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Biella valleys): from I Voi (about 1,138 m) waymarked path 262 climbs through the woods to Alpe Sassolenda (about 1,630 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Rassa publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at I Voi: 2.2 km and about 491 m up to Alpe Sassolenda, then the same way back, about 3 h 10 in all, measured by ORMA. The top is at about 1,630 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 262: I Voi – Alpe Sassolenda (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15880014" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route 262 (relation 15880014), the waymarked line", url: "https://www.openstreetmap.org/relation/15880014" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.768428, lng: 7.991288, label: "I Voi, Rassa, where waymarked path 262 starts" },
+      desc: "Waymarked path 262 from I Voi up through the woods to Alpe Sassolenda, and back the same way: 4.4 km there and back with 491 m of climb, about 3 h 10."
+    },
+    'piedmont-oratorio-di-santa-agata-alpe-ambrogione': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Oratorio di Santa Agata – Alpe Ambrogione”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Campertogno (commune rules: Campertogno lead). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 6%; 1.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 287 (relation 15883415, source survey:CAI, RPE code EVCA2870, cai_scale E), 5.1 km one way in all; ORMA uses its first 4.1 km, to Alpe Ambrogione (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 817–1,526 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 82% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oratorio di Santa Agata – Alpe Ambrogione (Campertogno)",
+      distance: 8.2,
+      elevation: 772,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 287 runs on past Alpe Ambrogione (5.1 km one way in all). ORMA walks only its first part, from Oratorio di Santa Agata to Alpe Ambrogione (4.1 km), and back on the same path: 8.2 km with 772 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oratorio di Santa Agata (Campertogno), at about 817 m; there is a car park. The red and white signs for waymarked path 287 start here.",
+        "sequence": "Follow the signs for waymarked path 287 past Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia and Alpe Selva to Alpe Ambrogione. Come back the same way.",
+        "switches": "Waymarked path 287 signs at Oratorio di Santa Agata; Oratorio di Santa Agata; Cappella di Santa Marta; Cascinaccia; Alpe Selva; Alpe Ambrogione; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 287 (relation 15883415), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15883415",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from Oratorio di Santa Agata, Campertogno, where waymarked path 287 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 287 from Oratorio di Santa Agata to Alpe Ambrogione, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 287 one way: 4.1 km from Oratorio di Santa Agata (about 817 m) to Alpe Ambrogione (about 1,523 m), grade E. There and back on the same path: 8.2 km with 772 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 287 (relation 15883415): OpenStreetMap hiking route 15883415 · ref 287 · from Villa · to Colma di Campertogno, bivio VCA287-VCA373-VCA286 · source survey:CAI · RPE/REI code EVCA2870 · cai_scale E · network lwn",
+          "Comune di Campertogno, Regolamento di polizia rurale (2025, file CC-2025-00016), Art. 66: dogs in public areas must be on a lead of at most 1.5 m, and on a lead along the Sentiero dell'Arte from Frazione Tetti to Alpe Cangello and near grazing animals or inhabited buildings (“i cani dovranno essere tenuti al guinzaglio lungo il Sentiero dell’Arte”).",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 82,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Valsesia): from Oratorio di Santa Agata (about 817 m) waymarked path 287 climbs through the woods past Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia and Alpe Selva to Alpe Ambrogione (about 1,523 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Comune di Campertogno, Regolamento di polizia rurale (2025, file CC-2025-00016), Art. 66: dogs in public areas must be on a lead of at most 1.5 m, and on a lead along the Sentiero dell'Arte from Frazione Tetti to Alpe Cangello and near grazing animals or inhabited buildings (“i cani dovranno essere tenuti al guinzaglio lungo il Sentiero dell’Arte”).",
+      tips: "Start at Oratorio di Santa Agata: 4.1 km and about 734 m up to Alpe Ambrogione, then the same way back, about 5 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 287: Oratorio di Santa Agata – Alpe Ambrogione (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15883415" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regolamento di polizia rurale (PDF)", url: "https://www.comune.campertogno.vc.it/it-it/download/regolamento-di-polizia-rurale-10625-72-263-9be565f30187946d96adbb0183c76185" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route 287 (relation 15883415), the waymarked line", url: "https://www.openstreetmap.org/relation/15883415" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.794735, lng: 8.033946, label: "Oratorio di Santa Agata, Campertogno, where waymarked path 287 starts" },
+      desc: "Waymarked path 287 from Oratorio di Santa Agata up through the woods past Oratorio di Santa Agata, Cappella di Santa Marta, Cascinaccia and Alpe Selva to Alpe Ambrogione, and back the same way: 8.2 km there and back with 772 m of climb, about 5 h 10."
+    },
+    'lombardy-rifugio-antonioli-alpe-boschetto': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Rifugio Antonioli – Alpe Boschetto”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Mazzo di Valtellina and Tovo di Sant'Agata (no commune dog rule found online: national rule; village-only lead rule (national line) for Mazzo di Valtellina). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 1%; 5.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 430 (relation 14722343, source survey:CAI;REL;survey:CAIOSM, cai_scale E), 12.5 km one way in all; ORMA uses its first 3.5 km, to Alpe Boschetto (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,792–2,245 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods. Commune regulation not readable online: Tovo di Sant'Agata (Albo Pretorio and regulations page tried, 19 Dec 2026), so the national dog line applies; the walk enters no park, reserve, lakeshore or beach.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rifugio Antonioli – Alpe Boschetto (Mazzo di Valtellina)",
+      distance: 7,
+      elevation: 582,
+      hours: '4.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 430 runs on past Alpe Boschetto (12.5 km one way in all). ORMA walks only its first part, from Rifugio Antonioli to Alpe Boschetto (3.5 km), and back on the same path: 7.0 km with 582 m of climb, about 4 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rifugio Antonioli (Mazzo di Valtellina), at about 1,797 m. The red and white signs for waymarked path 430 start here.",
+        "sequence": "Follow the signs for waymarked path 430 past Rifugio Antonioli to Alpe Boschetto. Come back the same way.",
+        "switches": "Waymarked path 430 signs at Rifugio Antonioli; Rifugio Antonioli; Alpe Boschetto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 430 (relation 14722343), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14722343",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Rifugio Antonioli, Mazzo di Valtellina, where waymarked path 430 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 430 from Rifugio Antonioli to Alpe Boschetto, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 430 one way: 3.5 km from Rifugio Antonioli (about 1,797 m) to Alpe Boschetto (about 2,100 m), grade E. There and back on the same path: 7.0 km with 582 m of climb in all, about 4 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 430 (relation 14722343): OpenStreetMap hiking route 14722343 · ref 430 · from Innesto Sentiero 411 · to Innesto Sentiero 445 · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Tovo di Sant'Agata, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "Comune di Mazzo di Valtellina publishes the Comunità Montana Valtellina di Tirano “Norme di comportamento per accesso e transito sul Sentiero Valtellina”, rule 8: on the Sentiero Valtellina cycle-footpath only, “I cani, di qualsiasi taglia, devono essere sempre condotti al guinzaglio”, with a muzzle if dangerous. The rule applies only on the Sentiero Valtellina valley-floor cycle path, so on this walk the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Val Camonica): from Rifugio Antonioli (about 1,797 m) waymarked path 430 climbs across open slopes and pastures past Rifugio Antonioli to Alpe Boschetto (about 2,100 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Tovo di Sant'Agata publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Mazzo di Valtellina’s own lead rule applies only on the Sentiero Valtellina valley-floor cycle path, not on this walk, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Rifugio Antonioli: 3.5 km and about 445 m up to Alpe Boschetto, then the same way back, about 4 h in all, measured by ORMA. The top is at about 2,245 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 430: Rifugio Antonioli – Alpe Boschetto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14722343" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Norme di comportamento per accesso e transito sul Sentiero Valtellina", url: "https://www.halleyweb.com/c014040/zf/index.php/atti-generali/index/dettaglio-voce/atto/16/voce/39" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route 430 (relation 14722343), the waymarked line", url: "https://www.openstreetmap.org/relation/14722343" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.247441, lng: 10.295027, label: "Rifugio Antonioli, Mazzo di Valtellina, where waymarked path 430 starts" },
+      desc: "Waymarked path 430 from Rifugio Antonioli up across open slopes and pastures past Rifugio Antonioli to Alpe Boschetto, and back the same way: 7.0 km there and back with 582 m of climb, about 4 h."
+    },
+    'piedmont-oratorio-madonna-delle-grazie-alpe-castello': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “A51 - Cimamulera - Pizzo Castello”, drawn there and back on 61 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Piedimulera (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: none tertiary or bigger; lanes 10%; 5.5 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route A51 (relation 9491037, source survey:CAI, RPE code EVBAA510, cai_scale E), 4.3 km one way in all; ORMA uses its first 3.1 km, to Alpe Castello (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 558–1,286 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 61% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Oratorio Madonna delle Grazie – Alpe Castello (Piedimulera)",
+      distance: 6.2,
+      elevation: 748,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path A51 runs on past Alpe Castello (4.3 km one way in all). ORMA walks only its first part, from Oratorio Madonna delle Grazie to Alpe Castello (3.1 km), and back on the same path: 6.2 km with 748 m of climb, about 4 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Oratorio Madonna delle Grazie (Piedimulera), at about 558 m; there is a car park. The red and white signs for waymarked path A51 start here.",
+        "sequence": "Follow the signs for waymarked path A51 past Oratorio Madonna delle Grazie, Alpe Cascinaccia, Alpe Propiano and Alpe La Piana to Alpe Castello. Come back the same way.",
+        "switches": "Waymarked path A51 signs at Oratorio Madonna delle Grazie; Oratorio Madonna delle Grazie; Alpe Cascinaccia; Alpe Propiano; Alpe La Piana; Alpe Castello; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route A51 (relation 9491037), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9491037",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Oratorio Madonna delle Grazie, Piedimulera, where waymarked path A51 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 61 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path A51 from Oratorio Madonna delle Grazie to Alpe Castello, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path A51 one way: 3.1 km from Oratorio Madonna delle Grazie (about 558 m) to Alpe Castello (about 1,286 m), grade E. There and back on the same path: 6.2 km with 748 m of climb in all, about 4 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route A51 (relation 9491037): OpenStreetMap hiking route 9491037 · name A51 - Cimamulera - Pizzo Castello · ref A51 · from Cimamulera loc.tà Madonna · to Pizzo Castello e bivio con C07 · source survey:CAI · RPE/REI code EVBAA510 · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Piedimulera, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (61 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 5.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Macugnaga – Valle Anzasca): from Oratorio Madonna delle Grazie (about 558 m) waymarked path A51 climbs through the woods past Oratorio Madonna delle Grazie, Alpe Cascinaccia, Alpe Propiano and Alpe La Piana to Alpe Castello (about 1,286 m).",
+      waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Piedimulera publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Oratorio Madonna delle Grazie: 3.1 km and about 734 m up to Alpe Castello, then the same way back, about 4 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path A51: A51 - Cimamulera - Pizzo Castello (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9491037" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route A51 (relation 9491037), the waymarked line", url: "https://www.openstreetmap.org/relation/9491037" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.021978, lng: 8.241687, label: "Oratorio Madonna delle Grazie, Piedimulera, where waymarked path A51 starts" },
+      desc: "Waymarked path A51 from Oratorio Madonna delle Grazie up through the woods past Oratorio Madonna delle Grazie, Alpe Cascinaccia, Alpe Propiano and Alpe La Piana to Alpe Castello, and back the same way: 6.2 km there and back with 748 m of climb, about 4 h 45."
+    },
+    'piedmont-parrocchia-santa-margherita-raina': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Parrocchia Santa Margherita – Raina”, drawn there and back on 57 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Paesana (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: 40 m on tertiary or bigger roads (under 300 m); lanes 43%; no T2. The line is OSM hiking route V31 (relation 14674334, source survey:CAI, RPE code ECNAV310, cai_scale E), 25.7 km one way in all; ORMA uses its first 7.1 km, to Raina (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 578–1,018 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 55% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parrocchia Santa Margherita – Raina (Paesana)",
+      distance: 14.2,
+      elevation: 474,
+      hours: '4.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path V31 runs on past Raina (25.7 km one way in all). ORMA walks only its first part, from Parrocchia Santa Margherita to Raina (7.1 km), and back on the same path: 14.2 km with 474 m of climb, about 4 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Parrocchia Santa Margherita (Paesana), at about 606 m. The red and white signs for waymarked path V31 start here.",
+        "sequence": "Follow the signs for waymarked path V31 past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina. Come back the same way.",
+        "switches": "Waymarked path V31 signs at Parrocchia Santa Margherita; Parrocchia Santa Margherita; Caculat; Frazione Croce; San Grato; Raina; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route V31 (relation 14674334), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14674334",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.1 km from Parrocchia Santa Margherita, Paesana, where waymarked path V31 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 57 OSM ways along the published line out and back, 14.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path V31 from Parrocchia Santa Margherita to Raina, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path V31 one way: 7.1 km from Parrocchia Santa Margherita (about 606 m) to Raina (about 999 m), grade E. There and back on the same path: 14.2 km with 474 m of climb in all, about 4 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route V31 (relation 14674334): OpenStreetMap hiking route 14674334 · ref V31 · from Paesana, frazione S.Margherita, bivio CNAV31-CNAV41 · to Crissolo, frazione Borgo, bivio CNAV31-CNAV34-CNAV41 · source survey:CAI · RPE/REI code ECNAV310 · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Paesana, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (57 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 55,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 40 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Valle Po – Varaita): from Parrocchia Santa Margherita (about 606 m) waymarked path V31 climbs through the woods past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina (about 999 m).",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Paesana publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Parrocchia Santa Margherita: 7.1 km and about 434 m up to Raina, then the same way back, about 4 h 50 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path V31: Parrocchia Santa Margherita – Raina (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14674334" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route V31 (relation 14674334), the waymarked line", url: "https://www.openstreetmap.org/relation/14674334" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.67885, lng: 7.276646, label: "Parrocchia Santa Margherita, Paesana, where waymarked path V31 starts" },
+      desc: "Waymarked path V31 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina, and back the same way: 14.2 km there and back with 474 m of climb, about 4 h 50."
+    },
+    'piedmont-cireggio-chiesa-di-santo-stefano': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “T20 - Cireggio - Monte Croce”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Omegna and Quarna Sopra (commune rules: Omegna lead; none online for Quarna Sopra). No park or reserve on the line (OSM protected areas). Natura 2000: the regional measures set no walker-dog rule in any site. Roads: 240 m on tertiary or bigger roads (under 300 m); lanes 19%; 4.2 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route T20 (relation 1976006, source survey:CAI, RPE code EVBAT200, cai_scale E), 9.0 km one way in all; ORMA uses its first 2.8 km, to Chiesa di Santo Stefano (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 370–875 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 77% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cireggio – Chiesa di Santo Stefano (Omegna)",
+      distance: 5.6,
+      elevation: 505,
+      hours: '3.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path T20 runs on past Chiesa di Santo Stefano (9.0 km one way in all). ORMA walks only its first part, from Cireggio to Chiesa di Santo Stefano (2.8 km), and back on the same path: 5.6 km with 505 m of climb, about 3 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Cireggio (Omegna), at about 370 m; there is a car park. The red and white signs for waymarked path T20 start here.",
+        "sequence": "Follow the signs for waymarked path T20 past Oratorio Madonna del Fontegno to Chiesa di Santo Stefano. Come back the same way.",
+        "switches": "Waymarked path T20 signs at Cireggio; Oratorio Madonna del Fontegno; Chiesa di Santo Stefano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route T20 (relation 1976006), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1976006",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Cireggio, Omegna, where waymarked path T20 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path T20 from Cireggio to Chiesa di Santo Stefano, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path T20 one way: 2.8 km from Cireggio (about 370 m) to Chiesa di Santo Stefano (about 875 m), grade E. There and back on the same path: 5.6 km with 505 m of climb in all, about 3 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route T20 (relation 1976006): OpenStreetMap hiking route 1976006 · name T20 - Cireggio - Monte Croce · ref T20 · from Cireggio · to Monte Croce · source survey:CAI · RPE/REI code EVBAT200 · cai_scale E · network lwn",
+          "Città di Omegna, Regolamento di polizia urbana (C.C. deliberation no. 81 of 11/12/2017), Art. 8: in any public place or place open to the public, except designated dog areas, dogs must be on a lead, and handlers of dangerous dogs must carry a muzzle (“in luogo pubblico o aperto al pubblico, con esclusione delle aree per cani appositamente individuate, … è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio”).",
+          "No dog rule found online for the Comune di Quarna Sopra, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Natura 2000: The regional conservation measures for every Natura 2000 site (DGR 55-7222 of 12 July 2023) regulate dog training and hunting with dogs but not walking with a dog. So no Natura 2000 site in the region limits walkers’ dogs",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 240 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Lago d'Orta): from Cireggio (about 370 m) waymarked path T20 climbs through the woods past Oratorio Madonna del Fontegno to Chiesa di Santo Stefano (about 875 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Città di Omegna, Regolamento di polizia urbana (C.C. deliberation no. 81 of 11/12/2017), Art. 8: in any public place or place open to the public, except designated dog areas, dogs must be on a lead, and handlers of dangerous dogs must carry a muzzle (“in luogo pubblico o aperto al pubblico, con esclusione delle aree per cani appositamente individuate, … è fatto obbligo ai conduttori di cani di utilizzare il guinzaglio”). Quarna Sopra publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cireggio: 2.8 km and about 505 m up to Chiesa di Santo Stefano, then the same way back, about 3 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path T20: T20 - Cireggio - Monte Croce (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1976006" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regolamento di polizia urbana (PDF)", url: "https://www.comune.omegna.vb.it/portals/2253/SiscomArchivio/7/120_regolamento_polizia_urbana_2025.pdf" },
+        { label: "Regione Piemonte, Misure di conservazione per la tutela della Rete Natura 2000 del Piemonte (DGR 55-7222 del 12/7/2023, Allegato E)", url: "https://www.regione.piemonte.it/web/media/51214/download" },
+        { label: "OpenStreetMap hiking route T20 (relation 1976006), the waymarked line", url: "https://www.openstreetmap.org/relation/1976006" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.87237, lng: 8.388973, label: "Cireggio, Omegna, where waymarked path T20 starts" },
+      desc: "Waymarked path T20 from Cireggio up through the woods past Oratorio Madonna del Fontegno to Chiesa di Santo Stefano, and back the same way: 5.6 km there and back with 505 m of climb, about 3 h 25."
+    },
+    'lombardy-chiesa-di-sant-agnese-solezzo': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Aosta Valley, Piedmont and Lombardy, waymarked OSM routes batch 35).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Chiesa di Sant'Agnese – Solezzo”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Sondalo (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 15%; no T2. The line is OSM hiking route 278 (relation 14482127, source survey:CAI;REL;survey:CAIOSM, cai_scale E), 4.5 km one way in all; ORMA uses its first 3.1 km, to Solezzo (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 880–1,338 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods. Commune regulation not readable online: Sondalo (Albo Pretorio and regulations page tried, 19 Dec 2026), so the national dog line applies; the walk enters no park, reserve, lakeshore or beach.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chiesa di Sant'Agnese – Solezzo (Sondalo)",
+      distance: 6.2,
+      elevation: 612,
+      hours: '4.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 278 runs on past Solezzo (4.5 km one way in all). ORMA walks only its first part, from Chiesa di Sant'Agnese to Solezzo (3.1 km), and back on the same path: 6.2 km with 612 m of climb, about 4 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chiesa di Sant'Agnese (Sondalo), at about 880 m. The red and white signs for waymarked path 278 start here.",
+        "sequence": "Follow the signs for waymarked path 278 past Chiesa di Sant'Agnese to Solezzo. Come back the same way.",
+        "switches": "Waymarked path 278 signs at Chiesa di Sant'Agnese; Chiesa di Sant'Agnese; Solezzo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 278 (relation 14482127), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14482127",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.1 km from Chiesa di Sant'Agnese, Sondalo, where waymarked path 278 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for waymarked path 278 from Chiesa di Sant'Agnese to Solezzo, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 278 one way: 3.1 km from Chiesa di Sant'Agnese (about 880 m) to Solezzo (about 1,278 m), grade E. There and back on the same path: 6.2 km with 612 m of climb in all, about 4 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 278 (relation 14482127): OpenStreetMap hiking route 14482127 · ref 278 · from Via Primo Maggio (Bolladore) · to Bosco del Sasso · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Sondalo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Bormio – Livigno): from Chiesa di Sant'Agnese (about 880 m) waymarked path 278 climbs across open slopes and pastures past Chiesa di Sant'Agnese to Solezzo (about 1,278 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Sondalo publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Chiesa di Sant'Agnese: 3.1 km and about 506 m up to Solezzo, then the same way back, about 4 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 278: Chiesa di Sant'Agnese – Solezzo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14482127" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route 278 (relation 14482127), the waymarked line", url: "https://www.openstreetmap.org/relation/14482127" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.327259, lng: 10.335691, label: "Chiesa di Sant'Agnese, Sondalo, where waymarked path 278 starts" },
+      desc: "Waymarked path 278 from Chiesa di Sant'Agnese up across open slopes and pastures past Chiesa di Sant'Agnese to Solezzo, and back the same way: 6.2 km there and back with 612 m of climb, about 4 h 05."
     }
   };
 
