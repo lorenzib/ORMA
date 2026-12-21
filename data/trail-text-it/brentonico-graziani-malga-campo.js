@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cattle may graze the pastures in summer: keep your dog on a lead and give the herds room": "D’estate sui pascoli può esserci il bestiame: tieni il cane al guinzaglio e lascia spazio alle mandrie",
   "Panoramic dirt road": "Strada sterrata panoramica",
   "The Rifugio Graziani on Monte Baldo, the published start": "Il Rifugio Graziani sul Monte Baldo, la partenza ufficiale",
-  "Route map of From the Rifugio Graziani to Malga Campo on Monte Baldo: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rifugio Graziani a Malga Campo sul Monte Baldo: il tracciato e la salita, disegnati da ORMA",
+  "A green grassy summit with a few trees on its ridge, under a summer sky": "Una cima erbosa verde con qualche albero sulla cresta, sotto un cielo estivo",
   "Open high pasture with almost no shade.": "Pascolo d’alta quota scoperto, quasi senza ombra.",
   "Start at the Rifugio Graziani on Monte Baldo and park nearby. From the A22 Rovereto Sud exit drive towards Mori and Brentonico, then up to the Passo San Valentino, and on for the Rifugio Fos-ce and the Rifugio Graziani.": "Parti dal Rifugio Graziani sul Monte Baldo e parcheggia nei pressi. Dall’uscita Rovereto Sud dell’A22 prendi in direzione di Mori e Brentonico, quindi per il Passo San Valentino, e prosegui per il Rifugio Fos-ce e il Rifugio Graziani.",
   "From the Rifugio Graziani take the dirt road that runs along the side of Monte Altissimo, following the signs for route E650, to Malga Campo. In the early morning or towards dusk chamois and marmots are often seen along the way. Come back the same way.": "Dal Rifugio Graziani percorri la strada sterrata che costeggia il Monte Altissimo seguendo le indicazioni dell’itinerario E650, fino a Malga Campo. Soprattutto la mattina o all’imbrunire è facile scorgere camosci e marmotte. Torna per la stessa via.",
   "Route E650 on the dirt road from the Rifugio Graziani under Monte Altissimo; Malga Campo; back the same way.": "L’itinerario E650 sulla sterrata dal Rifugio Graziani sotto il Monte Altissimo; Malga Campo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A grassy summit on Monte Baldo near Malga Campo": "Una cima erbosa sul Monte Baldo vicino a Malga Campo"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, quiet lanes and stone steps": "Sentiero, stradine tranquille e scalinate in pietra",
   "Santa Margherita Ligure, where path 106 starts": "Santa Margherita Ligure, dove parte il sentiero 106",
-  "Route map of Santa Margherita Ligure to Pietre Strette: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santa Margherita Ligure a Pietre Strette: il tracciato e la salita, disegnati da ORMA",
+  "A stone path between mossy rocks and slender trees in a spring wood": "Una via in pietra tra rocce muschiose e alberi sottili in un bosco di primavera",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Santa Margherita Ligure. Path 106 starts here: follow its red and white waymarks.": "Parti da Santa Margherita Ligure. Il sentiero 106 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 106 to Pietre Strette. Come back the same way.": "Segui i segnavia del sentiero 106 fino a Pietre Strette. Torna per la stessa via.",
   "Path 106 waymarks from Santa Margherita Ligure; Pietre Strette; back the same way.": "Segnavia del sentiero 106 da Santa Margherita Ligure; Pietre Strette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old path to Pietre Strette above Santa Margherita": "La vecchia via verso Pietre Strette sopra Santa Margherita"
 });

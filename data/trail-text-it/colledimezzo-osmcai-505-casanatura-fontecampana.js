@@ -1,0 +1,16 @@
+// colledimezzo-osmcai-505-casanatura-fontecampana in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 505 from Chiesa di Sant'Antonio in the Majella – Fara San Martino, up over open ground to Casanatura Fontecampana, and back the same way": "il sentiero CAI 505 dalla Chiesa di Sant'Antonio nella zona Majella – Fara San Martino, su su terreno aperto fino a Casanatura Fontecampana, e ritorno per la stessa via",
+  "CAI path 505 from Chiesa di Sant'Antonio over open ground to Casanatura Fontecampana at about 715 m: 7.2 km there and back with 295 m of climb, about 2 h 35.": "Il sentiero CAI 505 dalla Chiesa di Sant'Antonio su terreno aperto fino a Casanatura Fontecampana a circa 715 m: 7,2 km andata e ritorno con 295 m di dislivello, circa 2 h 35.",
+  "Start at Chiesa di Sant'Antonio: 3.6 km and about 243 m of climbing to Casanatura Fontecampana, then the same way back, about 2 h 35 in all, measured by ORMA.": "Parti dalla Chiesa di Sant'Antonio: 3,6 km e circa 243 m di salita fino a Casanatura Fontecampana, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurate da ORMA.",
+  "About 2.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
+  "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+  "Chiesa di Sant'Antonio, where CAI path 505 begins": "La Chiesa di Sant'Antonio, dove inizia il sentiero CAI 505",
+  "Route map of Casanatura Fontecampana from Chiesa di Sant'Antonio: its line and its climb, drawn by ORMA": "Mappa del percorso Casanatura Fontecampana da Chiesa di Sant'Antonio: il tracciato e la salita, disegnati da ORMA",
+  "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
+  "Start at Chiesa di Sant'Antonio (about 524 m), where CAI path 505 begins by the road; park with care where parking is allowed.": "Parti dalla Chiesa di Sant'Antonio (circa 524 m), dove il sentiero CAI 505 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 505 towards Casanatura Fontecampana. It reaches Casanatura Fontecampana (about 715 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 505 in direzione Casanatura Fontecampana. Arriva a Casanatura Fontecampana (circa 715 m) dopo 3,6 km. Torna per la stessa via.",
+  "CAI 505 signs from Chiesa di Sant'Antonio; on to Casanatura Fontecampana; back the same way.": "Segnavia CAI 505 dalla Chiesa di Sant'Antonio; fino a Casanatura Fontecampana; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

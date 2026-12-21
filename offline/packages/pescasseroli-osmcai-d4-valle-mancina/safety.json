@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescasseroli-osmcai-d4-valle-mancina",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 198,
+    "highestPointM": 1358,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 41.792233,
+    "lng": 13.786228,
+    "label": "The car park at Pescasseroli"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 866 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valle Mancina from Pescasseroli": "Valle Mancina da Pescasseroli",
+    "The car park at Pescasseroli": "Il parcheggio di Pescasseroli",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 866 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 866 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

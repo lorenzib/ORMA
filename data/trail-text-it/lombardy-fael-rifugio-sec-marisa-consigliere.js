@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Fael, Civate, where waymarked path 10 starts": "Fael, Civate, dove parte il sentiero 10",
-  "Route map of Rifugio SEC Marisa Consigliere from Fael: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fael al Rifugio SEC Marisa Consigliere: il tracciato e la salita, disegnati da ORMA",
+  "A wide view over Lake Annone and its villages, with green hills and mountains around": "Un'ampia vista sul Lago di Annone e i suoi paesi, tra colline verdi e montagne",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fael (Civate), at about 339 m; there is a car park. The red and white signs for waymarked path 10 start here.": "Parti da Fael (Civate), a circa 339 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 10.",
   "Follow the signs for waymarked path 10 past Cascina Oro, San Pietro al Monte, Basilica di San Pietro al Monte and Sella di Culmen to Rifugio SEC Marisa Consigliere. Come back the same way.": "Segui i segnavia del sentiero 10 passando per Cascina Oro, San Pietro al Monte, Basilica di San Pietro al Monte e Sella di Culmen fino al Rifugio SEC Marisa Consigliere. Torna per la stessa via.",
   "Waymarked path 10 signs at Fael; Cascina Oro; San Pietro al Monte; Basilica di San Pietro al Monte; Sella di Culmen; Rifugio SEC Marisa Consigliere; back the same way.": "Segnavia del sentiero 10 a Fael; Cascina Oro; San Pietro al Monte; Basilica di San Pietro al Monte; Sella di Culmen; Rifugio SEC Marisa Consigliere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Annone from above Civate": "Il Lago di Annone da sopra Civate"
 });

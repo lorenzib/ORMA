@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fraine, Pisogne, where waymarked path 204 starts": "Fraine, Pisogne, dove parte il sentiero 204",
-  "Route map of Chiesa di San Michele from Fraine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fraine alla Chiesa di San Michele: il tracciato e la salita, disegnati da ORMA",
+  "Tall straight pine trunks over a carpet of needles and mossy stones": "Alti tronchi diritti di pino su un tappeto di aghi e sassi coperti di muschio",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fraine (Pisogne), at about 813 m. The red and white signs for waymarked path 204 start here.": "Parti da Fraine (Pisogne), a circa 813 m. Qui partono i segnavia bianco-rossi del sentiero 204.",
   "Follow the signs for waymarked path 204 past Campedel to Chiesa di San Michele. Come back the same way.": "Segui i segnavia del sentiero 204 passando per Campedel fino alla Chiesa di San Michele. Torna per la stessa via.",
   "Waymarked path 204 signs at Fraine; Campedel; Chiesa di San Michele; back the same way.": "Segnavia del sentiero 204 a Fraine; Campedel; Chiesa di San Michele; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pine wood of Grignaghe": "La pineta di Grignaghe"
 });

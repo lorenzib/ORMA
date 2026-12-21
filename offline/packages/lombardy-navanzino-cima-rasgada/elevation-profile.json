@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-navanzino-cima-rasgada",
+  "distanceKm": 10.4,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 329
+    },
+    {
+      "km": 0.8,
+      "elev": 461
+    },
+    {
+      "km": 1.6,
+      "elev": 570
+    },
+    {
+      "km": 2.4,
+      "elev": 665
+    },
+    {
+      "km": 3.2,
+      "elev": 780
+    },
+    {
+      "km": 4,
+      "elev": 859
+    },
+    {
+      "km": 4.8,
+      "elev": 877
+    },
+    {
+      "km": 5.1,
+      "elev": 917
+    },
+    {
+      "km": 5.4,
+      "elev": 906
+    },
+    {
+      "km": 6.2,
+      "elev": 859
+    },
+    {
+      "km": 7,
+      "elev": 797
+    },
+    {
+      "km": 7.8,
+      "elev": 693
+    },
+    {
+      "km": 8.6,
+      "elev": 598
+    },
+    {
+      "km": 9.4,
+      "elev": 521
+    },
+    {
+      "km": 10.2,
+      "elev": 352
+    },
+    {
+      "km": 10.4,
+      "elev": 329
+    }
+  ]
+}

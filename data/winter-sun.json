@@ -446,19 +446,9 @@
       "noSunShare": 0,
       "points": 20
     },
-    "aosta-chez-les-blanc-dessus-ars": {
-      "hours": 0.2,
-      "noSunShare": 0.7,
-      "points": 20
-    },
     "aosta-chez-les-gontiers-pelouse": {
       "hours": 0.4,
       "noSunShare": 0.7,
-      "points": 20
-    },
-    "aosta-clemencey-collet": {
-      "hours": 5.6,
-      "noSunShare": 0,
       "points": 20
     },
     "aosta-corgnolaz-alpe-cleva-bella": {
@@ -468,11 +458,6 @@
     },
     "aosta-courmayeur-rifugio-le-randonneur": {
       "hours": 4.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "aosta-cre-ronc-parme": {
-      "hours": 5.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -601,11 +586,6 @@
       "noSunShare": 0.7,
       "points": 20
     },
-    "aosta-grand-brissogne-bivacco-la-vieille": {
-      "hours": 0,
-      "noSunShare": 1,
-      "points": 20
-    },
     "aosta-grand-moulin-anello-dei-villaggi-di-antey-ruvere-liesse-fontaney": {
       "hours": 4.2,
       "noSunShare": 0,
@@ -640,11 +620,6 @@
       "hours": 4.2,
       "noSunShare": 0,
       "points": 20
-    },
-    "aosta-la-cretaz-fontillon": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 16
     },
     "aosta-la-palud-rifugio-pavillon": {
       "hours": 5.7,
@@ -760,11 +735,6 @@
       "hours": 6.4,
       "noSunShare": 0,
       "points": 19
-    },
-    "aosta-mendey-eteley": {
-      "hours": 3,
-      "noSunShare": 0.3,
-      "points": 20
     },
     "aosta-mongnod-col-de-saint-pantaleon": {
       "hours": 4.7,
@@ -939,11 +909,6 @@
     "aosta-raffort-rifugio-bertone": {
       "hours": 5.5,
       "noSunShare": 0,
-      "points": 20
-    },
-    "aosta-rebianche-pre-de-bois-desot": {
-      "hours": 3.6,
-      "noSunShare": 0.3,
       "points": 20
     },
     "aosta-rey-pessinoille": {
@@ -7656,11 +7621,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "lombardy-bivacco-la-plana-chiesa-della-madonna-della-mercede": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-boazzo-piani-d-erna": {
       "hours": 2.6,
       "noSunShare": 0.4,
@@ -7728,16 +7688,6 @@
     },
     "lombardy-buca-di-porticelle-corna-di-sonclino": {
       "hours": 5.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-ca-bernardini-stodegarda": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-ca-bongiascia-masun": {
-      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -8086,11 +8036,6 @@
       "noSunShare": 0.8,
       "points": 20
     },
-    "lombardy-chiuro-fobbia": {
-      "hours": 5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-cimaschi-quarone-di-sopra": {
       "hours": 3.5,
       "noSunShare": 0.3,
@@ -8151,11 +8096,6 @@
       "noSunShare": 0,
       "points": 15
     },
-    "lombardy-contoleggia-capanna-la-casniella": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-corna-imagna-sentiero-della-cultura-casearia-tra-le-valli-ima": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -8180,11 +8120,6 @@
       "hours": 2.7,
       "noSunShare": 0,
       "points": 14
-    },
-    "lombardy-costa-del-gavarno-cima-corna-clima": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 20
     },
     "lombardy-costalottiere-capanna-bivacco-monte-magnodeno": {
       "hours": 7,
@@ -8421,11 +8356,6 @@
       "noSunShare": 0.4,
       "points": 20
     },
-    "lombardy-fucine-plagne-della-valle": {
-      "hours": 0.9,
-      "noSunShare": 0.8,
-      "points": 20
-    },
     "lombardy-fugazzi-canto-basso": {
       "hours": 2.8,
       "noSunShare": 0.62,
@@ -8551,11 +8481,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-la-costa-guaggio-di-sotto": {
-      "hours": 4.4,
-      "noSunShare": 0.3,
-      "points": 20
-    },
     "lombardy-la-forcella-alpe-agoredo": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -8604,11 +8529,6 @@
     "lombardy-la-sella-cerena": {
       "hours": 0.7,
       "noSunShare": 0.5,
-      "points": 20
-    },
-    "lombardy-la-spessa-pianone": {
-      "hours": 3.8,
-      "noSunShare": 0.2,
       "points": 20
     },
     "lombardy-laghetto-passo-del-pertus": {
@@ -8710,16 +8630,6 @@
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
-    },
-    "lombardy-martinico-la-corna": {
-      "hours": 2.8,
-      "noSunShare": 0.2,
-      "points": 20
-    },
-    "lombardy-masun-dosso-della-foppa": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 19
     },
     "lombardy-mazzunno-colle": {
       "hours": 4.6,
@@ -8831,11 +8741,6 @@
       "noSunShare": 0,
       "points": 11
     },
-    "lombardy-morbegno-chiesa-di-san-bernardo": {
-      "hours": 3.4,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "lombardy-moredina-zeda": {
       "hours": 0,
       "noSunShare": 1,
@@ -8904,11 +8809,6 @@
     "lombardy-nespello-rifugio-g-a-m-al-monte-suchello": {
       "hours": 7.1,
       "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-nesso-boccola-del-piano": {
-      "hours": 1.9,
-      "noSunShare": 0.6,
       "points": 20
     },
     "lombardy-noboli-pizzo-cornacchia": {
@@ -9361,11 +9261,6 @@
       "noSunShare": 0.4,
       "points": 20
     },
-    "lombardy-plan-di-montecampione-rifugio-elena-tironi": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-plassacu-le-roche-loop": {
       "hours": 4.7,
       "noSunShare": 0,
@@ -9471,11 +9366,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-pra-del-prevet-peledo": {
-      "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-prati-venzuoli-barchi": {
       "hours": 5.1,
       "noSunShare": 0,
@@ -9538,11 +9428,6 @@
     },
     "lombardy-promo-stross": {
       "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-provaglio-d-iseo-pute": {
-      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -9609,16 +9494,6 @@
     "lombardy-roccolo-di-san-zeno-rifugio-enzo-aldo-in-pontogna": {
       "hours": 3.7,
       "noSunShare": 0.3,
-      "points": 20
-    },
-    "lombardy-rogantini-rifugio-savogno": {
-      "hours": 3.5,
-      "noSunShare": 0.14,
-      "points": 14
-    },
-    "lombardy-rogorbello-piazza": {
-      "hours": 4,
-      "noSunShare": 0,
       "points": 20
     },
     "lombardy-roncacci-sentiero-dei-cervi": {
@@ -9766,11 +9641,6 @@
       "noSunShare": 0.5,
       "points": 20
     },
-    "lombardy-san-pietro-sovera-sora": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-san-rocco-baite-val-rogna": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -9826,11 +9696,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "lombardy-sellero-carpene": {
-      "hours": 4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "lombardy-selvett-alpe-del-vicere": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -9878,11 +9743,6 @@
     },
     "lombardy-sorca-pequeno": {
       "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "lombardy-sorico-colorina": {
-      "hours": 7.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -10124,11 +9984,6 @@
     "lombardy-vergonese-belvedere": {
       "hours": 3.2,
       "noSunShare": 0.1,
-      "points": 20
-    },
-    "lombardy-vertova-oretel": {
-      "hours": 6.4,
-      "noSunShare": 0,
       "points": 20
     },
     "lombardy-vestone-chiesa-di-san-bernardo": {
@@ -12226,11 +12081,6 @@
       "noSunShare": 0.12,
       "points": 17
     },
-    "piedmont-borella-alpe-morzone": {
-      "hours": 5.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-borgata-baut-ciarussa": {
       "hours": 0.1,
       "noSunShare": 0.89,
@@ -12299,11 +12149,6 @@
     "piedmont-borgone-alpe-laveggio": {
       "hours": 0,
       "noSunShare": 1,
-      "points": 20
-    },
-    "piedmont-borgone-susa-miloro": {
-      "hours": 6.7,
-      "noSunShare": 0,
       "points": 20
     },
     "piedmont-boschi-oratorio-di-san-bernardo": {
@@ -12548,11 +12393,6 @@
     },
     "piedmont-cascina-cucherna-bocchetta-di-pontiggie": {
       "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-cascina-fornace-rifugio-privato": {
-      "hours": 7.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -12806,11 +12646,6 @@
       "noSunShare": 0.33,
       "points": 18
     },
-    "piedmont-coimo-bivacco-cortina": {
-      "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-col-san-giovanni-punta-sourela": {
       "hours": 6.8,
       "noSunShare": 0,
@@ -12995,11 +12830,6 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 14
-    },
-    "piedmont-falmenta-cappella-della-madonna-addolorata": {
-      "hours": 3.5,
-      "noSunShare": 0.1,
-      "points": 20
     },
     "piedmont-fargosa-sopra-alpe-del-vella": {
       "hours": 5.2,
@@ -13221,11 +13051,6 @@
       "noSunShare": 0,
       "points": 17
     },
-    "piedmont-giaudrone-madonna-della-neve-di-canischio": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-giordano-bout-du-col": {
       "hours": 4.1,
       "noSunShare": 0,
@@ -13354,11 +13179,6 @@
     "piedmont-iselle-chiesa-della-beata-vergine-annunciata": {
       "hours": 0.2,
       "noSunShare": 0.8,
-      "points": 20
-    },
-    "piedmont-issiglio-colletto-partor": {
-      "hours": 7.1,
-      "noSunShare": 0,
       "points": 20
     },
     "piedmont-jouvenceaux-tachier": {
@@ -14266,18 +14086,8 @@
       "noSunShare": 0,
       "points": 20
     },
-    "piedmont-porcili-rifugio-alpino-santa-pulenta": {
-      "hours": 5.2,
-      "noSunShare": 0,
-      "points": 15
-    },
     "piedmont-porcirette-soprane-rifugio-valcaira-ezio-arduino": {
       "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-porte-colle-pra-martino": {
-      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -14376,24 +14186,9 @@
       "noSunShare": 0.2,
       "points": 20
     },
-    "piedmont-quarata-alpe-croppo": {
-      "hours": 3.6,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-quarti-sella-del-gavo": {
       "hours": 2.4,
       "noSunShare": 0.4,
-      "points": 20
-    },
-    "piedmont-quassolo-praja": {
-      "hours": 6.2,
-      "noSunShare": 0,
-      "points": 15
-    },
-    "piedmont-ranco-fornale": {
-      "hours": 6,
-      "noSunShare": 0,
       "points": 20
     },
     "piedmont-rassa-punto-appoggio-alpe-toso": {
@@ -14516,11 +14311,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "piedmont-roletto-colle-infernetto": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-ronchetto-domobianca": {
       "hours": 4.2,
       "noSunShare": 0,
@@ -14536,19 +14326,9 @@
       "noSunShare": 0,
       "points": 12
     },
-    "piedmont-ronchi-san-bernardo-monsuffiet": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "piedmont-ronco-alpe-venghi": {
       "hours": 3.9,
       "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-ronco-mozzio": {
-      "hours": 3.6,
-      "noSunShare": 0.1,
       "points": 20
     },
     "piedmont-roncole-oratorio-di-san-bernardo-da-mentone": {
@@ -14655,11 +14435,6 @@
       "hours": 6.2,
       "noSunShare": 0,
       "points": 13
-    },
-    "piedmont-sagrogno-piodabella": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 16
     },
     "piedmont-saint-gree-colle-di-prato-rotondo": {
       "hours": 4.8,
@@ -14798,11 +14573,6 @@
     },
     "piedmont-sant-antonio-raso": {
       "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-sant-antonio-vasigone": {
-      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -14970,11 +14740,6 @@
       "hours": 3.5,
       "noSunShare": 0,
       "points": 18
-    },
-    "piedmont-tellario-cappella-di-san-rocco": {
-      "hours": 2.3,
-      "noSunShare": 0.4,
-      "points": 20
     },
     "piedmont-tetti-bertinetti-superga": {
       "hours": 6.3,
@@ -15289,11 +15054,6 @@
     "piedmont-vercengio-alpe-agrello": {
       "hours": 5.8,
       "noSunShare": 0,
-      "points": 20
-    },
-    "piedmont-vigiallo-alpe-basso": {
-      "hours": 1.9,
-      "noSunShare": 0.4,
       "points": 20
     },
     "piedmont-vigino-oratorio-della-madonna-del-carmine": {
