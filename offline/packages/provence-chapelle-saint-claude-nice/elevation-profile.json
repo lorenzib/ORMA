@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-claude-nice",
+  "distanceKm": 13,
+  "ascentM": 545,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 315
+    },
+    {
+      "km": 1,
+      "elev": 397
+    },
+    {
+      "km": 2,
+      "elev": 487
+    },
+    {
+      "km": 3,
+      "elev": 560
+    },
+    {
+      "km": 3.9,
+      "elev": 658
+    },
+    {
+      "km": 4.3,
+      "elev": 684
+    },
+    {
+      "km": 4.9,
+      "elev": 649
+    },
+    {
+      "km": 5.9,
+      "elev": 517
+    },
+    {
+      "km": 6.8,
+      "elev": 492
+    },
+    {
+      "km": 7.7,
+      "elev": 615
+    },
+    {
+      "km": 8.7,
+      "elev": 679
+    },
+    {
+      "km": 9.7,
+      "elev": 589
+    },
+    {
+      "km": 10.7,
+      "elev": 501
+    },
+    {
+      "km": 11.7,
+      "elev": 444
+    },
+    {
+      "km": 12.7,
+      "elev": 342
+    },
+    {
+      "km": 13,
+      "elev": 315
+    }
+  ]
+}

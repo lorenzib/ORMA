@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-malciaussia-pian-sule",
+  "distanceKm": 7,
+  "ascentM": 750,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1799
+    },
+    {
+      "km": 0.5,
+      "elev": 1907
+    },
+    {
+      "km": 1.1,
+      "elev": 2011
+    },
+    {
+      "km": 1.6,
+      "elev": 2111
+    },
+    {
+      "km": 2.1,
+      "elev": 2232
+    },
+    {
+      "km": 2.6,
+      "elev": 2332
+    },
+    {
+      "km": 3.2,
+      "elev": 2507
+    },
+    {
+      "km": 3.5,
+      "elev": 2547
+    },
+    {
+      "km": 3.6,
+      "elev": 2528
+    },
+    {
+      "km": 4.2,
+      "elev": 2385
+    },
+    {
+      "km": 4.7,
+      "elev": 2268
+    },
+    {
+      "km": 5.2,
+      "elev": 2147
+    },
+    {
+      "km": 5.7,
+      "elev": 2042
+    },
+    {
+      "km": 6.3,
+      "elev": 1931
+    },
+    {
+      "km": 6.8,
+      "elev": 1842
+    },
+    {
+      "km": 7,
+      "elev": 1799
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza",
+  "distanceKm": 6.7,
+  "ascentM": 342,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 785
+    },
+    {
+      "km": 0.5,
+      "elev": 763
+    },
+    {
+      "km": 1,
+      "elev": 782
+    },
+    {
+      "km": 1.5,
+      "elev": 806
+    },
+    {
+      "km": 2,
+      "elev": 794
+    },
+    {
+      "km": 2.5,
+      "elev": 869
+    },
+    {
+      "km": 3.1,
+      "elev": 948
+    },
+    {
+      "km": 3.3,
+      "elev": 999
+    },
+    {
+      "km": 3.5,
+      "elev": 973
+    },
+    {
+      "km": 4,
+      "elev": 891
+    },
+    {
+      "km": 4.5,
+      "elev": 825
+    },
+    {
+      "km": 5,
+      "elev": 800
+    },
+    {
+      "km": 5.5,
+      "elev": 782
+    },
+    {
+      "km": 6,
+      "elev": 770
+    },
+    {
+      "km": 6.1,
+      "elev": 758
+    },
+    {
+      "km": 6.5,
+      "elev": 778
+    },
+    {
+      "km": 6.7,
+      "elev": 785
+    }
+  ]
+}

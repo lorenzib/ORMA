@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-limone-piemonte-i-laghetti",
+  "distanceKm": 10,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1014
+    },
+    {
+      "km": 0.8,
+      "elev": 1077
+    },
+    {
+      "km": 1.5,
+      "elev": 1174
+    },
+    {
+      "km": 2.3,
+      "elev": 1276
+    },
+    {
+      "km": 3.1,
+      "elev": 1346
+    },
+    {
+      "km": 3.8,
+      "elev": 1438
+    },
+    {
+      "km": 4.6,
+      "elev": 1539
+    },
+    {
+      "km": 5,
+      "elev": 1584
+    },
+    {
+      "km": 5.2,
+      "elev": 1571
+    },
+    {
+      "km": 6,
+      "elev": 1480
+    },
+    {
+      "km": 6.7,
+      "elev": 1375
+    },
+    {
+      "km": 7.5,
+      "elev": 1297
+    },
+    {
+      "km": 8.3,
+      "elev": 1203
+    },
+    {
+      "km": 9,
+      "elev": 1100
+    },
+    {
+      "km": 9.8,
+      "elev": 1043
+    },
+    {
+      "km": 10,
+      "elev": 1014
+    }
+  ]
+}

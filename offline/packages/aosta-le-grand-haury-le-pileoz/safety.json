@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-grand-haury-le-pileoz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.5,
+    "ascentM": 486,
+    "highestPointM": 1656,
+    "expectedDuration": "3 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.684192,
+    "lng": 7.141932,
+    "label": "Le Grand-Haury, Arvier, where waymarked path 4 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6837961,
+      "lng": 7.1405915,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.684139,
+      "lng": 7.1419005,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6845278,
+      "lng": 7.1425298,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Piléoz from Le Grand-Haury": "Da Le Grand-Haury a Le Piléoz",
+    "Le Grand-Haury, Arvier, where waymarked path 4 starts": "Le Grand-Haury, Arvier, dove parte il sentiero 4",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

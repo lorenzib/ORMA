@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-santa-maria-colle-di-baranca",
+  "distanceKm": 10.2,
+  "ascentM": 699,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1117
+    },
+    {
+      "km": 0.8,
+      "elev": 1193
+    },
+    {
+      "km": 1.6,
+      "elev": 1348
+    },
+    {
+      "km": 2.3,
+      "elev": 1469
+    },
+    {
+      "km": 3.1,
+      "elev": 1568
+    },
+    {
+      "km": 3.9,
+      "elev": 1659
+    },
+    {
+      "km": 4.7,
+      "elev": 1781
+    },
+    {
+      "km": 5.1,
+      "elev": 1811
+    },
+    {
+      "km": 5.3,
+      "elev": 1786
+    },
+    {
+      "km": 6.1,
+      "elev": 1704
+    },
+    {
+      "km": 6.8,
+      "elev": 1586
+    },
+    {
+      "km": 7.6,
+      "elev": 1508
+    },
+    {
+      "km": 8.4,
+      "elev": 1369
+    },
+    {
+      "km": 9.2,
+      "elev": 1252
+    },
+    {
+      "km": 10,
+      "elev": 1135
+    },
+    {
+      "km": 10.2,
+      "elev": 1117
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+// lombardy-pian-dell-avesso-monte-matto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path AVC from Pian dell'Avesso up across open slopes and pastures past Zocchi and Cascate del Dasdana to Monte Matto, and back the same way": "il sentiero CAI AVC dal Pian dell'Avesso su pendii aperti e pascoli passando per Zocchi e Cascate del Dasdana fino al Monte Matto, e ritorno per la stessa via",
+  "CAI path AVC from Pian dell'Avesso up across open slopes and pastures past Zocchi and Cascate del Dasdana to Monte Matto, and back the same way: 12.6 km there and back with 730 m of climb, about 5 h 30.": "Il sentiero CAI AVC dal Pian dell'Avesso su pendii aperti e pascoli passando per Zocchi e Cascate del Dasdana fino al Monte Matto, e ritorno per la stessa via: 12,6 km andata e ritorno con 730 m di dislivello, circa 5 h 30.",
+  "Start at Pian dell'Avesso: 6.3 km and about 621 m up to Monte Matto, then the same way back, about 5 h 30 in all, measured by ORMA. The top is at about 2,156 m, where snow lies late: a walk for summer and early autumn.": "Parti dal Pian dell'Avesso: 6,3 km e circa 621 m di salita fino al Monte Matto, poi ritorno per la stessa via, circa 5 h 30 in tutto, misurati da ORMA. Il punto più alto è a circa 2.156 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 0.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Pian dell'Avesso, Bagolino, where CAI path AVC starts": "Pian dell'Avesso, Bagolino, dove parte il sentiero CAI AVC",
+  "Route map of Monte Matto from Pian dell'Avesso: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pian dell'Avesso al Monte Matto: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pian dell'Avesso (Bagolino), at about 1,644 m. The red and white signs for CAI path AVC start here.": "Parti dal Pian dell'Avesso (Bagolino), a circa 1.644 m. Qui partono i segnavia bianco-rossi del sentiero CAI AVC.",
+  "Follow the signs for CAI path AVC past Zocchi and Cascate del Dasdana to Monte Matto. Come back the same way.": "Segui i segnavia del sentiero CAI AVC passando per Zocchi e Cascate del Dasdana fino al Monte Matto. Torna per la stessa via.",
+  "CAI path AVC signs at Pian dell'Avesso; Zocchi; Cascate del Dasdana; Monte Matto; back the same way.": "Segnavia del sentiero CAI AVC al Pian dell'Avesso; Zocchi; Cascate del Dasdana; Monte Matto; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

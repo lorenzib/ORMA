@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-canza-chiesa-di-sant-anna",
+  "distanceKm": 8.3,
+  "ascentM": 333,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1464
+    },
+    {
+      "km": 0.6,
+      "elev": 1511
+    },
+    {
+      "km": 1.3,
+      "elev": 1544
+    },
+    {
+      "km": 1.9,
+      "elev": 1669
+    },
+    {
+      "km": 2.5,
+      "elev": 1717
+    },
+    {
+      "km": 2.7,
+      "elev": 1745
+    },
+    {
+      "km": 3.2,
+      "elev": 1728
+    },
+    {
+      "km": 3.8,
+      "elev": 1728
+    },
+    {
+      "km": 4.3,
+      "elev": 1735
+    },
+    {
+      "km": 5,
+      "elev": 1729
+    },
+    {
+      "km": 5.6,
+      "elev": 1745
+    },
+    {
+      "km": 6.2,
+      "elev": 1682
+    },
+    {
+      "km": 6.8,
+      "elev": 1553
+    },
+    {
+      "km": 7.5,
+      "elev": 1517
+    },
+    {
+      "km": 8.1,
+      "elev": 1499
+    },
+    {
+      "km": 8.3,
+      "elev": 1464
+    }
+  ]
+}

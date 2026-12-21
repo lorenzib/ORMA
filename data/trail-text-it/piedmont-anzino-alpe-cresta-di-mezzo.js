@@ -1,0 +1,15 @@
+// piedmont-anzino-alpe-cresta-di-mezzo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path B11 from Anzino up through the woods past Cappella della Resurrezione, Croso, Alpe Brigit and Alpe Rondirenco to Alpe Cresta di Mezzo, and back the same way": "il sentiero B11 da Anzino nel bosco passando per Cappella della Resurrezione, Croso, Alpe Brigit e Alpe Rondirenco fino all’Alpe Cresta di Mezzo, e ritorno per la stessa via",
+  "Waymarked path B11 from Anzino up through the woods past Cappella della Resurrezione, Croso, Alpe Brigit and Alpe Rondirenco to Alpe Cresta di Mezzo, and back the same way: 5.2 km there and back with 490 m of climb, about 3 h 15.": "Il sentiero B11 da Anzino nel bosco passando per Cappella della Resurrezione, Croso, Alpe Brigit e Alpe Rondirenco fino all’Alpe Cresta di Mezzo, e ritorno per la stessa via: 5,2 km andata e ritorno con 490 m di dislivello, circa 3 h 15.",
+  "Start at Anzino: 2.6 km and about 414 m up to Alpe Cresta di Mezzo, then the same way back, about 3 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Anzino: 2,6 km e circa 414 m di salita fino all’Alpe Cresta di Mezzo, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 2.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Anzino, Bannio Anzino, where waymarked path B11 starts": "Anzino, Bannio Anzino, dove parte il sentiero B11",
+  "Route map of Alpe Cresta di Mezzo from Anzino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Anzino all’Alpe Cresta di Mezzo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Anzino (Bannio Anzino), at about 687 m; there is a car park. The red and white signs for waymarked path B11 start here.": "Parti da Anzino (Bannio Anzino), a circa 687 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B11.",
+  "Follow the signs for waymarked path B11 past Cappella della Resurrezione, Croso, Alpe Brigit and Alpe Rondirenco to Alpe Cresta di Mezzo. Come back the same way.": "Segui i segnavia del sentiero B11 passando per Cappella della Resurrezione, Croso, Alpe Brigit e Alpe Rondirenco fino all’Alpe Cresta di Mezzo. Torna per la stessa via.",
+  "Waymarked path B11 signs at Anzino; Cappella della Resurrezione; Croso; Alpe Brigit; Alpe Rondirenco; Alpe Cresta di Mezzo; back the same way.": "Segnavia del sentiero B11 ad Anzino; Cappella della Resurrezione; Croso; Alpe Brigit; Alpe Rondirenco; Alpe Cresta di Mezzo; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-catelli-orgeri",
+  "distanceKm": 7.4,
+  "ascentM": 690,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 733
+    },
+    {
+      "km": 0.6,
+      "elev": 853
+    },
+    {
+      "km": 1.1,
+      "elev": 983
+    },
+    {
+      "km": 1.7,
+      "elev": 1114
+    },
+    {
+      "km": 2.2,
+      "elev": 1248
+    },
+    {
+      "km": 2.8,
+      "elev": 1338
+    },
+    {
+      "km": 3.4,
+      "elev": 1392
+    },
+    {
+      "km": 3.8,
+      "elev": 1383
+    },
+    {
+      "km": 4.4,
+      "elev": 1366
+    },
+    {
+      "km": 5,
+      "elev": 1274
+    },
+    {
+      "km": 5.5,
+      "elev": 1153
+    },
+    {
+      "km": 6.1,
+      "elev": 1039
+    },
+    {
+      "km": 6.6,
+      "elev": 905
+    },
+    {
+      "km": 7.2,
+      "elev": 767
+    },
+    {
+      "km": 7.4,
+      "elev": 733
+    }
+  ]
+}

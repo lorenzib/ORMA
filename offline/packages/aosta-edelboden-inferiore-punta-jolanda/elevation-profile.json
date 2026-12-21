@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-edelboden-inferiore-punta-jolanda",
+  "distanceKm": 3.8,
+  "ascentM": 574,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1651
+    },
+    {
+      "km": 0.3,
+      "elev": 1685
+    },
+    {
+      "km": 0.6,
+      "elev": 1814
+    },
+    {
+      "km": 0.9,
+      "elev": 1892
+    },
+    {
+      "km": 1.2,
+      "elev": 2008
+    },
+    {
+      "km": 1.4,
+      "elev": 2116
+    },
+    {
+      "km": 1.7,
+      "elev": 2186
+    },
+    {
+      "km": 1.9,
+      "elev": 2225
+    },
+    {
+      "km": 2,
+      "elev": 2210
+    },
+    {
+      "km": 2.3,
+      "elev": 2139
+    },
+    {
+      "km": 2.5,
+      "elev": 2043
+    },
+    {
+      "km": 2.8,
+      "elev": 1931
+    },
+    {
+      "km": 3.1,
+      "elev": 1838
+    },
+    {
+      "km": 3.4,
+      "elev": 1719
+    },
+    {
+      "km": 3.7,
+      "elev": 1656
+    },
+    {
+      "km": 3.8,
+      "elev": 1651
+    }
+  ]
+}

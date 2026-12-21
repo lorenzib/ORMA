@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-chiuro-fobbia",
+  "distanceKm": 10.9,
+  "ascentM": 795,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 394
+    },
+    {
+      "km": 0.8,
+      "elev": 540
+    },
+    {
+      "km": 1.7,
+      "elev": 709
+    },
+    {
+      "km": 2.5,
+      "elev": 789
+    },
+    {
+      "km": 3.3,
+      "elev": 839
+    },
+    {
+      "km": 4.2,
+      "elev": 957
+    },
+    {
+      "km": 5,
+      "elev": 1102
+    },
+    {
+      "km": 5.5,
+      "elev": 1167
+    },
+    {
+      "km": 5.8,
+      "elev": 1113
+    },
+    {
+      "km": 6.7,
+      "elev": 971
+    },
+    {
+      "km": 7.5,
+      "elev": 859
+    },
+    {
+      "km": 8.3,
+      "elev": 793
+    },
+    {
+      "km": 9.1,
+      "elev": 743
+    },
+    {
+      "km": 10,
+      "elev": 535
+    },
+    {
+      "km": 10.8,
+      "elev": 411
+    },
+    {
+      "km": 10.9,
+      "elev": 394
+    }
+  ]
+}

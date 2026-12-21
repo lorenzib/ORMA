@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-lagoni-rocca-pumaccioletto",
+  "distanceKm": 3.5,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1347
+    },
+    {
+      "km": 0.3,
+      "elev": 1378
+    },
+    {
+      "km": 0.5,
+      "elev": 1437
+    },
+    {
+      "km": 0.8,
+      "elev": 1478
+    },
+    {
+      "km": 1.1,
+      "elev": 1508
+    },
+    {
+      "km": 1.3,
+      "elev": 1583
+    },
+    {
+      "km": 1.6,
+      "elev": 1608
+    },
+    {
+      "km": 1.7,
+      "elev": 1623
+    },
+    {
+      "km": 1.8,
+      "elev": 1616
+    },
+    {
+      "km": 2.1,
+      "elev": 1583
+    },
+    {
+      "km": 2.4,
+      "elev": 1533
+    },
+    {
+      "km": 2.6,
+      "elev": 1472
+    },
+    {
+      "km": 2.9,
+      "elev": 1446
+    },
+    {
+      "km": 3.1,
+      "elev": 1390
+    },
+    {
+      "km": 3.4,
+      "elev": 1352
+    },
+    {
+      "km": 3.5,
+      "elev": 1347
+    }
+  ]
+}

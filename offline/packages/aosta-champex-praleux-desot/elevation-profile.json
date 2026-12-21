@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-champex-praleux-desot",
+  "distanceKm": 9.3,
+  "ascentM": 640,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1044
+    },
+    {
+      "km": 0.7,
+      "elev": 1133
+    },
+    {
+      "km": 1.4,
+      "elev": 1244
+    },
+    {
+      "km": 2.1,
+      "elev": 1305
+    },
+    {
+      "km": 2.8,
+      "elev": 1400
+    },
+    {
+      "km": 3.5,
+      "elev": 1463
+    },
+    {
+      "km": 4.2,
+      "elev": 1528
+    },
+    {
+      "km": 4.6,
+      "elev": 1580
+    },
+    {
+      "km": 4.8,
+      "elev": 1554
+    },
+    {
+      "km": 5.5,
+      "elev": 1492
+    },
+    {
+      "km": 6.2,
+      "elev": 1423
+    },
+    {
+      "km": 6.9,
+      "elev": 1342
+    },
+    {
+      "km": 7.6,
+      "elev": 1262
+    },
+    {
+      "km": 8.3,
+      "elev": 1178
+    },
+    {
+      "km": 9.1,
+      "elev": 1046
+    },
+    {
+      "km": 9.2,
+      "elev": 1042
+    },
+    {
+      "km": 9.3,
+      "elev": 1044
+    }
+  ]
+}

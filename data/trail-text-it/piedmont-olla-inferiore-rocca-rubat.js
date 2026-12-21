@@ -1,0 +1,16 @@
+// piedmont-olla-inferiore-rocca-rubat in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 419 from Olla inferiore up through woods and clearings past Olla Superiore, Pian di Rossa and Piandirossa to Rocca Rubat, and back the same way": "il sentiero CAI 419 da Olla inferiore tra boschi e radure passando per Olla Superiore, Pian di Rossa e Piandirossa fino alla Rocca Rubat, e ritorno per la stessa via",
+  "CAI path 419 from Olla inferiore up through woods and clearings past Olla Superiore, Pian di Rossa and Piandirossa to Rocca Rubat, and back the same way: 7.3 km there and back with 640 m of climb, about 4 h 20.": "Il sentiero CAI 419 da Olla inferiore tra boschi e radure passando per Olla Superiore, Pian di Rossa e Piandirossa fino alla Rocca Rubat, e ritorno per la stessa via: 7,3 km andata e ritorno con 640 m di dislivello, circa 4 h 20.",
+  "Start at Olla inferiore: 3.6 km and about 596 m up to Rocca Rubat, then the same way back, about 4 h 20 in all, measured by ORMA. Part shaded, part open.": "Parti da Olla inferiore: 3,6 km e circa 596 m di salita fino alla Rocca Rubat, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Olla inferiore, Coassolo Torinese, where CAI path 419 starts": "Olla inferiore, Coassolo Torinese, dove parte il sentiero CAI 419",
+  "Route map of Rocca Rubat from Olla inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Olla inferiore alla Rocca Rubat: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Olla inferiore (Coassolo Torinese), at about 840 m. The red and white signs for CAI path 419 start here.": "Parti da Olla inferiore (Coassolo Torinese), a circa 840 m. Qui partono i segnavia bianco-rossi del sentiero CAI 419.",
+  "Follow the signs for CAI path 419 past Olla Superiore, Pian di Rossa and Piandirossa to Rocca Rubat. Come back the same way.": "Segui i segnavia del sentiero CAI 419 passando per Olla Superiore, Pian di Rossa e Piandirossa fino alla Rocca Rubat. Torna per la stessa via.",
+  "CAI path 419 signs at Olla inferiore; Olla Superiore; Pian di Rossa; Piandirossa; Rocca Rubat; back the same way.": "Segnavia del sentiero CAI 419 a Olla inferiore; Olla Superiore; Pian di Rossa; Piandirossa; Rocca Rubat; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

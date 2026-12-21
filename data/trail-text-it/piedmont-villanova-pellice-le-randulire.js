@@ -1,0 +1,16 @@
+// piedmont-villanova-pellice-le-randulire in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 122 from Villanova Pellice up through woods and clearings past Case Gardau, La Cassa and Culubrusa to Le Randulire, and back the same way": "il sentiero 122 da Villanova Pellice tra boschi e radure passando per Case Gardau, La Cassa e Culubrusa fino a Le Randulire, e ritorno per la stessa via",
+  "Waymarked path 122 from Villanova Pellice up through woods and clearings past Case Gardau, La Cassa and Culubrusa to Le Randulire, and back the same way: 6.1 km there and back with 477 m of climb, about 3 h 20.": "Il sentiero 122 da Villanova Pellice tra boschi e radure passando per Case Gardau, La Cassa e Culubrusa fino a Le Randulire, e ritorno per la stessa via: 6,1 km andata e ritorno con 477 m di dislivello, circa 3 h 20.",
+  "Start at Villanova Pellice: 3.0 km and about 477 m up to Le Randulire, then the same way back, about 3 h 20 in all, measured by ORMA. The top is at about 1,723 m, where snow lies late: a walk for summer and early autumn.": "Parti da Villanova Pellice: 3,0 km e circa 477 m di salita fino a Le Randulire, poi ritorno per la stessa via, circa 3 h 20 in tutto, misurati da ORMA. Il punto più alto è a circa 1.723 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 3.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Villanova Pellice, Bobbio Pellice, where waymarked path 122 starts": "Villanova Pellice, Bobbio Pellice, dove parte il sentiero 122",
+  "Route map of Le Randulire from Villanova Pellice: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villanova Pellice a Le Randulire: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Villanova Pellice (Bobbio Pellice), at about 1,246 m. The red and white signs for waymarked path 122 start here.": "Parti da Villanova Pellice (Bobbio Pellice), a circa 1.246 m. Qui partono i segnavia bianco-rossi del sentiero 122.",
+  "Follow the signs for waymarked path 122 past Case Gardau, La Cassa and Culubrusa to Le Randulire. Come back the same way.": "Segui i segnavia del sentiero 122 passando per Case Gardau, La Cassa e Culubrusa fino a Le Randulire. Torna per la stessa via.",
+  "Waymarked path 122 signs at Villanova Pellice; Case Gardau; La Cassa; Culubrusa; Le Randulire; back the same way.": "Segnavia del sentiero 122 a Villanova Pellice; Case Gardau; La Cassa; Culubrusa; Le Randulire; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
