@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-plan-di-montecampione-rifugio-elena-tironi",
+  "distanceKm": 12.4,
+  "ascentM": 385,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1726
+    },
+    {
+      "km": 0.9,
+      "elev": 1776
+    },
+    {
+      "km": 1.9,
+      "elev": 1804
+    },
+    {
+      "km": 2.8,
+      "elev": 1890
+    },
+    {
+      "km": 3.8,
+      "elev": 1871
+    },
+    {
+      "km": 4.7,
+      "elev": 1808
+    },
+    {
+      "km": 5.6,
+      "elev": 1743
+    },
+    {
+      "km": 6.2,
+      "elev": 1713
+    },
+    {
+      "km": 6.4,
+      "elev": 1734
+    },
+    {
+      "km": 7.4,
+      "elev": 1796
+    },
+    {
+      "km": 8.3,
+      "elev": 1832
+    },
+    {
+      "km": 9.2,
+      "elev": 1873
+    },
+    {
+      "km": 9.6,
+      "elev": 1895
+    },
+    {
+      "km": 10.2,
+      "elev": 1847
+    },
+    {
+      "km": 11.1,
+      "elev": 1789
+    },
+    {
+      "km": 12.1,
+      "elev": 1752
+    },
+    {
+      "km": 12.4,
+      "elev": 1726
+    }
+  ]
+}

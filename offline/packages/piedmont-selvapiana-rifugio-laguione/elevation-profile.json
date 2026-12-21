@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-selvapiana-rifugio-laguione",
+  "distanceKm": 14.3,
+  "ascentM": 789,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 774
+    },
+    {
+      "km": 1.1,
+      "elev": 899
+    },
+    {
+      "km": 2.2,
+      "elev": 1043
+    },
+    {
+      "km": 3.3,
+      "elev": 1206
+    },
+    {
+      "km": 4.4,
+      "elev": 1393
+    },
+    {
+      "km": 5.4,
+      "elev": 1474
+    },
+    {
+      "km": 6.5,
+      "elev": 1485
+    },
+    {
+      "km": 7.1,
+      "elev": 1511
+    },
+    {
+      "km": 7.4,
+      "elev": 1496
+    },
+    {
+      "km": 8.5,
+      "elev": 1461
+    },
+    {
+      "km": 9.6,
+      "elev": 1445
+    },
+    {
+      "km": 10.7,
+      "elev": 1273
+    },
+    {
+      "km": 11.8,
+      "elev": 1080
+    },
+    {
+      "km": 12.9,
+      "elev": 952
+    },
+    {
+      "km": 14,
+      "elev": 798
+    },
+    {
+      "km": 14.3,
+      "elev": 774
+    }
+  ]
+}

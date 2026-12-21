@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-muande-isabello-tabone",
+  "distanceKm": 13.8,
+  "ascentM": 681,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1308
+    },
+    {
+      "km": 1.1,
+      "elev": 1321
+    },
+    {
+      "km": 2.1,
+      "elev": 1360
+    },
+    {
+      "km": 3.1,
+      "elev": 1237
+    },
+    {
+      "km": 4.2,
+      "elev": 1146
+    },
+    {
+      "km": 5.2,
+      "elev": 1189
+    },
+    {
+      "km": 6.3,
+      "elev": 989
+    },
+    {
+      "km": 6.8,
+      "elev": 925
+    },
+    {
+      "km": 7.2,
+      "elev": 950
+    },
+    {
+      "km": 8.2,
+      "elev": 1106
+    },
+    {
+      "km": 9.3,
+      "elev": 1156
+    },
+    {
+      "km": 10.3,
+      "elev": 1212
+    },
+    {
+      "km": 11.3,
+      "elev": 1293
+    },
+    {
+      "km": 11.7,
+      "elev": 1360
+    },
+    {
+      "km": 12.4,
+      "elev": 1327
+    },
+    {
+      "km": 13.4,
+      "elev": 1322
+    },
+    {
+      "km": 13.8,
+      "elev": 1308
+    }
+  ]
+}

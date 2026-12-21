@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-ciastel-i-doni",
+  "distanceKm": 11.2,
+  "ascentM": 732,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 844
+    },
+    {
+      "km": 0.9,
+      "elev": 976
+    },
+    {
+      "km": 1.7,
+      "elev": 1094
+    },
+    {
+      "km": 2.6,
+      "elev": 1190
+    },
+    {
+      "km": 3.4,
+      "elev": 1243
+    },
+    {
+      "km": 4.3,
+      "elev": 1318
+    },
+    {
+      "km": 5.1,
+      "elev": 1422
+    },
+    {
+      "km": 5.4,
+      "elev": 1479
+    },
+    {
+      "km": 5.8,
+      "elev": 1472
+    },
+    {
+      "km": 6.7,
+      "elev": 1359
+    },
+    {
+      "km": 7.5,
+      "elev": 1264
+    },
+    {
+      "km": 8.4,
+      "elev": 1220
+    },
+    {
+      "km": 9.2,
+      "elev": 1147
+    },
+    {
+      "km": 10.1,
+      "elev": 991
+    },
+    {
+      "km": 10.9,
+      "elev": 884
+    },
+    {
+      "km": 11.2,
+      "elev": 844
+    }
+  ]
+}

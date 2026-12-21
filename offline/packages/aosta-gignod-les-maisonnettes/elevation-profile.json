@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-gignod-les-maisonnettes",
+  "distanceKm": 4.6,
+  "ascentM": 205,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 947
+    },
+    {
+      "km": 0.4,
+      "elev": 1008
+    },
+    {
+      "km": 0.7,
+      "elev": 992
+    },
+    {
+      "km": 1.1,
+      "elev": 993
+    },
+    {
+      "km": 1.4,
+      "elev": 978
+    },
+    {
+      "km": 1.8,
+      "elev": 969
+    },
+    {
+      "km": 2.1,
+      "elev": 980
+    },
+    {
+      "km": 2.4,
+      "elev": 980
+    },
+    {
+      "km": 2.7,
+      "elev": 975
+    },
+    {
+      "km": 3.1,
+      "elev": 986
+    },
+    {
+      "km": 3.5,
+      "elev": 1015
+    },
+    {
+      "km": 3.8,
+      "elev": 984
+    },
+    {
+      "km": 4.1,
+      "elev": 1019
+    },
+    {
+      "km": 4.2,
+      "elev": 1013
+    },
+    {
+      "km": 4.5,
+      "elev": 963
+    },
+    {
+      "km": 4.6,
+      "elev": 947
+    }
+  ]
+}

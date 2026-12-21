@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ex-fucina-alpe-visin",
+  "distanceKm": 9,
+  "ascentM": 389,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 580
+    },
+    {
+      "km": 0.7,
+      "elev": 594
+    },
+    {
+      "km": 1.4,
+      "elev": 616
+    },
+    {
+      "km": 2.1,
+      "elev": 681
+    },
+    {
+      "km": 2.7,
+      "elev": 741
+    },
+    {
+      "km": 3.4,
+      "elev": 764
+    },
+    {
+      "km": 4,
+      "elev": 824
+    },
+    {
+      "km": 4.2,
+      "elev": 856
+    },
+    {
+      "km": 4.7,
+      "elev": 845
+    },
+    {
+      "km": 5.4,
+      "elev": 782
+    },
+    {
+      "km": 6,
+      "elev": 756
+    },
+    {
+      "km": 6.7,
+      "elev": 702
+    },
+    {
+      "km": 7.4,
+      "elev": 632
+    },
+    {
+      "km": 8.1,
+      "elev": 595
+    },
+    {
+      "km": 8.8,
+      "elev": 586
+    },
+    {
+      "km": 9,
+      "elev": 580
+    }
+  ]
+}

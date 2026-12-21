@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-lignan-saint-barthelemy-tza-fontaney",
+  "distanceKm": 7.8,
+  "ascentM": 682,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1624
+    },
+    {
+      "km": 0.6,
+      "elev": 1690
+    },
+    {
+      "km": 1.2,
+      "elev": 1789
+    },
+    {
+      "km": 1.8,
+      "elev": 1897
+    },
+    {
+      "km": 2.4,
+      "elev": 2041
+    },
+    {
+      "km": 3,
+      "elev": 2132
+    },
+    {
+      "km": 3.6,
+      "elev": 2248
+    },
+    {
+      "km": 3.9,
+      "elev": 2306
+    },
+    {
+      "km": 4.1,
+      "elev": 2272
+    },
+    {
+      "km": 4.6,
+      "elev": 2165
+    },
+    {
+      "km": 5.3,
+      "elev": 2066
+    },
+    {
+      "km": 5.8,
+      "elev": 1926
+    },
+    {
+      "km": 6.4,
+      "elev": 1821
+    },
+    {
+      "km": 7,
+      "elev": 1730
+    },
+    {
+      "km": 7.6,
+      "elev": 1644
+    },
+    {
+      "km": 7.8,
+      "elev": 1624
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-pineta-di-scurano-monte-castellaro",
+  "distanceKm": 7.6,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 784
+    },
+    {
+      "km": 0.6,
+      "elev": 718
+    },
+    {
+      "km": 1.2,
+      "elev": 647
+    },
+    {
+      "km": 1.7,
+      "elev": 603
+    },
+    {
+      "km": 1.9,
+      "elev": 595
+    },
+    {
+      "km": 2.2,
+      "elev": 610
+    },
+    {
+      "km": 2.8,
+      "elev": 738
+    },
+    {
+      "km": 3.4,
+      "elev": 775
+    },
+    {
+      "km": 4,
+      "elev": 797
+    },
+    {
+      "km": 4.1,
+      "elev": 800
+    },
+    {
+      "km": 4.6,
+      "elev": 769
+    },
+    {
+      "km": 5.1,
+      "elev": 665
+    },
+    {
+      "km": 5.7,
+      "elev": 601
+    },
+    {
+      "km": 6.3,
+      "elev": 637
+    },
+    {
+      "km": 6.9,
+      "elev": 716
+    },
+    {
+      "km": 7.5,
+      "elev": 792
+    },
+    {
+      "km": 7.6,
+      "elev": 784
+    }
+  ]
+}

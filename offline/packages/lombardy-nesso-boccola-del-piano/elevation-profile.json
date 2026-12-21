@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-nesso-boccola-del-piano",
+  "distanceKm": 10,
+  "ascentM": 757,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 329
+    },
+    {
+      "km": 0.8,
+      "elev": 382
+    },
+    {
+      "km": 1.5,
+      "elev": 522
+    },
+    {
+      "km": 2.3,
+      "elev": 650
+    },
+    {
+      "km": 3,
+      "elev": 814
+    },
+    {
+      "km": 3.8,
+      "elev": 964
+    },
+    {
+      "km": 4.6,
+      "elev": 1007
+    },
+    {
+      "km": 5.2,
+      "elev": 997
+    },
+    {
+      "km": 5.7,
+      "elev": 1041
+    },
+    {
+      "km": 6,
+      "elev": 1013
+    },
+    {
+      "km": 6.7,
+      "elev": 871
+    },
+    {
+      "km": 7.5,
+      "elev": 721
+    },
+    {
+      "km": 8.2,
+      "elev": 556
+    },
+    {
+      "km": 9,
+      "elev": 442
+    },
+    {
+      "km": 9.8,
+      "elev": 354
+    },
+    {
+      "km": 10,
+      "elev": 329
+    }
+  ]
+}

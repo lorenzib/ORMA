@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-l-arset-damon-cappella-champlaisant",
+  "distanceKm": 10.5,
+  "ascentM": 293,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1908
+    },
+    {
+      "km": 0.8,
+      "elev": 1897
+    },
+    {
+      "km": 1.6,
+      "elev": 1912
+    },
+    {
+      "km": 2.4,
+      "elev": 1960
+    },
+    {
+      "km": 3.2,
+      "elev": 1934
+    },
+    {
+      "km": 4,
+      "elev": 1937
+    },
+    {
+      "km": 4.8,
+      "elev": 1929
+    },
+    {
+      "km": 5.5,
+      "elev": 1936
+    },
+    {
+      "km": 6.3,
+      "elev": 1939
+    },
+    {
+      "km": 7.1,
+      "elev": 1949
+    },
+    {
+      "km": 7.9,
+      "elev": 1943
+    },
+    {
+      "km": 8.1,
+      "elev": 1963
+    },
+    {
+      "km": 8.7,
+      "elev": 1938
+    },
+    {
+      "km": 9.5,
+      "elev": 1903
+    },
+    {
+      "km": 10.1,
+      "elev": 1878
+    },
+    {
+      "km": 10.3,
+      "elev": 1883
+    },
+    {
+      "km": 10.5,
+      "elev": 1908
+    }
+  ]
+}
