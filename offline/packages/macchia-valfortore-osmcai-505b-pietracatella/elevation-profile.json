@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "macchia-valfortore-osmcai-505b-pietracatella",
+  "distanceKm": 7.7,
+  "ascentM": 414,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 684
+    },
+    {
+      "km": 0.6,
+      "elev": 615
+    },
+    {
+      "km": 1.2,
+      "elev": 521
+    },
+    {
+      "km": 1.8,
+      "elev": 429
+    },
+    {
+      "km": 2.4,
+      "elev": 344
+    },
+    {
+      "km": 3,
+      "elev": 406
+    },
+    {
+      "km": 3.5,
+      "elev": 420
+    },
+    {
+      "km": 4,
+      "elev": 417
+    },
+    {
+      "km": 4.6,
+      "elev": 417
+    },
+    {
+      "km": 5.2,
+      "elev": 372
+    },
+    {
+      "km": 5.4,
+      "elev": 343
+    },
+    {
+      "km": 5.8,
+      "elev": 409
+    },
+    {
+      "km": 6.4,
+      "elev": 493
+    },
+    {
+      "km": 7,
+      "elev": 594
+    },
+    {
+      "km": 7.6,
+      "elev": 670
+    },
+    {
+      "km": 7.7,
+      "elev": 684
+    }
+  ]
+}

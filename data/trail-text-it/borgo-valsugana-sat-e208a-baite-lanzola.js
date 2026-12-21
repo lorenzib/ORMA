@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Parcheggio Locanda al Legno at Sella": "Parcheggio Locanda al Legno alla Sella",
-  "Route map of Baite Lanzola from Sella: its line and its climb, drawn by ORMA": "Mappa del percorso Baite Lanzola da Sella: il tracciato e la salita, disegnati da ORMA",
+  "Wooded ridges and the wide Valsugana below, seen from the path to the Lanzola huts": "Creste boscose e l’ampia Valsugana in basso, viste dal sentiero per le baite di Lanzola",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Sella (about 843 m), where SAT path 208A begins.": "Parti dal parcheggio della Sella (circa 843 m), dove inizia il sentiero SAT 208A.",
   "Follow the red and white signs for SAT path 208A towards Baite Lanzola. On the way the path passes Spigolo Val dei Dordi after about 3.2 km. It reaches Baite Lanzola (about 1,319 m) after 4.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 208A in direzione delle Baite Lanzola. Lungo il percorso il sentiero passa per Spigolo Val dei Dordi dopo circa 3,2 km. Arriva alle Baite Lanzola (circa 1.319 m) dopo 4,1 km. Torna per la stessa via.",
   "SAT 208A signs from Sella; past Spigolo Val dei Dordi; on to Baite Lanzola; back the same way.": "Segnavia SAT 208A dalla Sella; oltre Spigolo Val dei Dordi; fino alle Baite Lanzola; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the path to Lanzola": "La vista dal sentiero per Lanzola"
 });

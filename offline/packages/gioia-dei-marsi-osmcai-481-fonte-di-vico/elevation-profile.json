@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gioia-dei-marsi-osmcai-481-fonte-di-vico",
+  "distanceKm": 6.6,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 688
+    },
+    {
+      "km": 0.5,
+      "elev": 772
+    },
+    {
+      "km": 1,
+      "elev": 851
+    },
+    {
+      "km": 1.5,
+      "elev": 852
+    },
+    {
+      "km": 2,
+      "elev": 907
+    },
+    {
+      "km": 2.5,
+      "elev": 952
+    },
+    {
+      "km": 3,
+      "elev": 1037
+    },
+    {
+      "km": 3.3,
+      "elev": 1102
+    },
+    {
+      "km": 3.5,
+      "elev": 1057
+    },
+    {
+      "km": 4,
+      "elev": 972
+    },
+    {
+      "km": 4.5,
+      "elev": 907
+    },
+    {
+      "km": 5,
+      "elev": 864
+    },
+    {
+      "km": 5.5,
+      "elev": 840
+    },
+    {
+      "km": 6,
+      "elev": 784
+    },
+    {
+      "km": 6.5,
+      "elev": 694
+    },
+    {
+      "km": 6.6,
+      "elev": 688
+    }
+  ]
+}

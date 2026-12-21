@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pregno-monte-bianco",
+  "distanceKm": 8.9,
+  "ascentM": 717,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 240
+    },
+    {
+      "km": 0.7,
+      "elev": 349
+    },
+    {
+      "km": 1.4,
+      "elev": 496
+    },
+    {
+      "km": 2,
+      "elev": 557
+    },
+    {
+      "km": 2.7,
+      "elev": 676
+    },
+    {
+      "km": 3.4,
+      "elev": 810
+    },
+    {
+      "km": 4.1,
+      "elev": 904
+    },
+    {
+      "km": 4.5,
+      "elev": 965
+    },
+    {
+      "km": 4.6,
+      "elev": 931
+    },
+    {
+      "km": 5.3,
+      "elev": 844
+    },
+    {
+      "km": 6,
+      "elev": 719
+    },
+    {
+      "km": 6.7,
+      "elev": 595
+    },
+    {
+      "km": 7.3,
+      "elev": 493
+    },
+    {
+      "km": 8,
+      "elev": 393
+    },
+    {
+      "km": 8.7,
+      "elev": 243
+    },
+    {
+      "km": 8.9,
+      "elev": 240
+    }
+  ]
+}

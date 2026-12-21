@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Grangia Pratolungo, Canosio, where waymarked path S39 starts": "Grangia Pratolungo, Canosio, dove parte il sentiero S39",
-  "Route map of Gias della Margherina from Grangia Pratolungo: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Grangia Pratolungo al Gias della Margherina: il tracciato e la salita, disegnati da ORMA",
+  "A quiet track up a wide green valley floor, with larches, rocky peaks and summer clouds ahead": "Una strada tranquilla che risale un ampio fondovalle verde, con larici, cime rocciose e nuvole estive davanti",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grangia Pratolungo (Canosio), at about 1,676 m; there is a car park. The red and white signs for waymarked path S39 start here.": "Parti dalla Grangia Pratolungo (Canosio), a circa 1.676 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero S39.",
   "Follow the signs for waymarked path S39 past Passaggio del Preit to Gias della Margherina. Come back the same way.": "Segui i segnavia del sentiero S39 passando per Passaggio del Preit fino al Gias della Margherina. Torna per la stessa via.",
   "Waymarked path S39 signs at Grangia Pratolungo; Passaggio del Preit; Gias della Margherina; back the same way.": "Segnavia del sentiero S39 alla Grangia Pratolungo; Passaggio del Preit; Gias della Margherina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley road towards the Gias della Margherina": "La strada del vallone verso il Gias della Margherina"
 });

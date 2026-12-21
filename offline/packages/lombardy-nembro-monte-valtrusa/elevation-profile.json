@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-nembro-monte-valtrusa",
+  "distanceKm": 5.2,
+  "ascentM": 534,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 324
+    },
+    {
+      "km": 0.4,
+      "elev": 380
+    },
+    {
+      "km": 0.8,
+      "elev": 418
+    },
+    {
+      "km": 1.2,
+      "elev": 464
+    },
+    {
+      "km": 1.6,
+      "elev": 604
+    },
+    {
+      "km": 2,
+      "elev": 727
+    },
+    {
+      "km": 2.4,
+      "elev": 824
+    },
+    {
+      "km": 2.6,
+      "elev": 867
+    },
+    {
+      "km": 2.7,
+      "elev": 855
+    },
+    {
+      "km": 3.1,
+      "elev": 747
+    },
+    {
+      "km": 3.5,
+      "elev": 651
+    },
+    {
+      "km": 3.9,
+      "elev": 509
+    },
+    {
+      "km": 4.3,
+      "elev": 430
+    },
+    {
+      "km": 4.7,
+      "elev": 400
+    },
+    {
+      "km": 5.1,
+      "elev": 338
+    },
+    {
+      "km": 5.2,
+      "elev": 324
+    }
+  ]
+}

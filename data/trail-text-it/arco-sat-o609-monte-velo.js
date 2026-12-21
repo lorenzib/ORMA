@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Salve Regina": "Il parcheggio di Salve Regina",
-  "Route map of Monte Velo from Salve Regina: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Velo da Salve Regina: il tracciato e la salita, disegnati da ORMA",
+  "The northern end of Lake Garda between steep limestone mountains, seen from the wooded slopes above Bolognano": "L’estremità nord del Lago di Garda tra ripide montagne calcaree, vista dai pendii boscosi sopra Bolognano",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Salve Regina (about 591 m), where SAT path 609 begins.": "Parti dal parcheggio di Salve Regina (circa 591 m), dove inizia il sentiero SAT 609.",
   "Follow the red and white signs for SAT path 609 towards Monte Velo. On the way the path passes Schivazappa after about 2.2 km. It reaches Monte Velo (about 1,065 m) after 2.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 609 in direzione del Monte Velo. Lungo il percorso il sentiero passa per Schivazappa dopo circa 2,2 km. Arriva al Monte Velo (circa 1.065 m) dopo 2,5 km. Torna per la stessa via.",
   "SAT 609 signs from Salve Regina; past Schivazappa; on to Monte Velo; back the same way.": "Segnavia SAT 609 da Salve Regina; oltre Schivazappa; fino al Monte Velo; ritorno per la stessa via.",
   "Salve Regina": "Salve Regina",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Garda from the way up to Santa Barbara": "Il Lago di Garda dalla salita verso Santa Barbara"
 });

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "La Barmaz, Valtournenche, where waymarked path 31 starts": "La Barmaz, Valtournenche, dove parte il sentiero 31",
-  "Route map of Santuario di Clavalité from La Barmaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Barmaz al Santuario di Clavalité: il tracciato e la salita, disegnati da ORMA",
+  "Wide alpine pasture and the hamlet of Cheneil, with Punta Falinère and a larch-covered ridge": "Ampio pascolo alpino e il villaggio di Cheneil, con la Punta Falinère e una cresta di larici",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Barmaz (Valtournenche), at about 2,025 m; there is a car park. The red and white signs for waymarked path 31 start here.": "Parti da La Barmaz (Valtournenche), a circa 2.025 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 31.",
   "Follow the signs for waymarked path 31 past Cheneil and Colle di Fontana Fredda to Santuario di Clavalité. Come back the same way.": "Segui i segnavia del sentiero 31 passando per Cheneil e Colle di Fontana Fredda fino al Santuario di Clavalité. Torna per la stessa via.",
   "Waymarked path 31 signs at La Barmaz; Cheneil; Colle di Fontana Fredda; Santuario di Clavalité; back the same way.": "Segnavia del sentiero 31 a La Barmaz; Cheneil; Colle di Fontana Fredda; Santuario di Clavalité; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pastures of Cheneil under Punta Falinère": "I pascoli di Cheneil sotto la Punta Falinère"
 });

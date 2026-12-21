@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, quiet lanes and stone steps": "Sentiero, stradine tranquille e scalinate in pietra",
   "Le Grazie, where path 518C starts": "Le Grazie, dove parte il sentiero 518C",
-  "Route map of Le Grazie to Sant’Antonio: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grazie a Sant’Antonio: il tracciato e la salita, disegnati da ORMA",
+  "A striped stone church on a rocky point above a deep blue sea, with agave leaves in front": "Una chiesa di pietra a fasce su una punta rocciosa sopra un mare blu intenso, con foglie di agave davanti",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Le Grazie. Path 518C starts here: follow its red and white waymarks.": "Parti da Le Grazie. Il sentiero 518C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 518C to Sant’Antonio. Come back the same way.": "Segui i segnavia del sentiero 518C fino a Sant’Antonio. Torna per la stessa via.",
   "Path 518C waymarks from Le Grazie; Sant’Antonio; back the same way.": "Segnavia del sentiero 518C da Le Grazie; Sant’Antonio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Pietro at Porto Venere above the sea": "San Pietro a Porto Venere sopra il mare"
 });

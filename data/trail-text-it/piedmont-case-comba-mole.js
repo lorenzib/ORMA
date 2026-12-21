@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Case Comba, Chianocco, where CAI path 539 starts": "Case Comba, Chianocco, dove parte il sentiero CAI 539",
-  "Route map of Molè from Case Comba: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Case Comba a Molè: il tracciato e la salita, disegnati da ORMA",
+  "Wooded slopes in autumn colours looking down the wide Susa valley under a blue sky": "Versanti boscosi dai colori autunnali che guardano giù nell'ampia Val di Susa sotto un cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Case Comba (Chianocco), at about 938 m. The red and white signs for CAI path 539 start here.": "Parti dalle Case Comba (Chianocco), a circa 938 m. Qui partono i segnavia bianco-rossi del sentiero CAI 539.",
   "Follow the signs for CAI path 539 past Lorano, Falcemagna and Case Trucco to Molè. Come back the same way.": "Segui i segnavia del sentiero CAI 539 passando per Lorano, Falcemagna e Case Trucco fino a Molè. Torna per la stessa via.",
   "CAI path 539 signs at Case Comba; Lorano; Falcemagna; Case Trucco; Molè; back the same way.": "Segnavia del sentiero CAI 539 alle Case Comba; Lorano; Falcemagna; Case Trucco; Molè; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Susa valley from above Chianocco": "La Val di Susa da sopra Chianocco"
 });

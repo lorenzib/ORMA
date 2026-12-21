@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Boleto, Madonna del Sasso, where waymarked path T36A starts": "Boleto, Madonna del Sasso, dove parte il sentiero T36A",
-  "Route map of Santuario della Madonna del Sasso from Boleto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boleto al Santuario della Madonna del Sasso: il tracciato e la salita, disegnati da ORMA",
+  "A small open stone wash house with a tiled roof and a green bench in front, among green bushes": "Un piccolo lavatoio aperto in pietra con il tetto di tegole e una panchina verde davanti, tra cespugli verdi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Boleto (Madonna del Sasso), at about 633 m; there is a car park. The red and white signs for waymarked path T36A start here.": "Parti da Boleto (Madonna del Sasso), a circa 633 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T36A.",
   "Follow the signs for waymarked path T36A past Chiesa di San Giacomo to Santuario della Madonna del Sasso. Come back the same way.": "Segui i segnavia del sentiero T36A passando per Chiesa di San Giacomo fino al Santuario della Madonna del Sasso. Torna per la stessa via.",
   "Waymarked path T36A signs at Boleto; Chiesa di San Giacomo; Santuario della Madonna del Sasso; back the same way.": "Segnavia del sentiero T36A a Boleto; Chiesa di San Giacomo; Santuario della Madonna del Sasso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old wash house at Boleto": "Il vecchio lavatoio di Boleto"
 });

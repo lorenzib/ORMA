@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Tetti Pra del Soglio, Robilante, where waymarked path L33B starts": "Tetti Pra del Soglio, Robilante, dove parte il sentiero L33B",
-  "Route map of Tetto Luchinet from Tetti Pra del Soglio: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Tetti Pra del Soglio al Tetto Luchinet: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track climbing through fresh green birch and beech woods": "Una strada sterrata che sale tra boschi verdi di betulle e faggi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Tetti Pra del Soglio (Robilante), at about 1,137 m. The red and white signs for waymarked path L33B start here.": "Parti dai Tetti Pra del Soglio (Robilante), a circa 1.137 m. Qui partono i segnavia bianco-rossi del sentiero L33B.",
   "Follow the signs for waymarked path L33B to Tetto Luchinet. Come back the same way.": "Segui i segnavia del sentiero L33B fino al Tetto Luchinet. Torna per la stessa via.",
   "Waymarked path L33B signs at Tetti Pra del Soglio; Tetto Luchinet; back the same way.": "Segnavia del sentiero L33B ai Tetti Pra del Soglio; Tetto Luchinet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The woodland track to Tetto Luchinet": "La strada nel bosco verso Tetto Luchinet"
 });

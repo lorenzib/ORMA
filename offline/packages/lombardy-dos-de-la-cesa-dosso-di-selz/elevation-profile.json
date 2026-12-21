@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-dos-de-la-cesa-dosso-di-selz",
+  "distanceKm": 8.1,
+  "ascentM": 703,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 300
+    },
+    {
+      "km": 0.6,
+      "elev": 404
+    },
+    {
+      "km": 1.2,
+      "elev": 500
+    },
+    {
+      "km": 1.9,
+      "elev": 571
+    },
+    {
+      "km": 2.5,
+      "elev": 722
+    },
+    {
+      "km": 3.1,
+      "elev": 850
+    },
+    {
+      "km": 3.7,
+      "elev": 906
+    },
+    {
+      "km": 4,
+      "elev": 1008
+    },
+    {
+      "km": 4.2,
+      "elev": 964
+    },
+    {
+      "km": 4.8,
+      "elev": 859
+    },
+    {
+      "km": 5.4,
+      "elev": 748
+    },
+    {
+      "km": 6.1,
+      "elev": 604
+    },
+    {
+      "km": 6.7,
+      "elev": 513
+    },
+    {
+      "km": 7.3,
+      "elev": 455
+    },
+    {
+      "km": 7.9,
+      "elev": 339
+    },
+    {
+      "km": 8.1,
+      "elev": 300
+    }
+  ]
+}

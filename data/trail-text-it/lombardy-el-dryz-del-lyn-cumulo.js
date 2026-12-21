@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "el Dryz del Lyn, Tremezzina, where waymarked path 884 starts": "el Dryz del Lyn, Tremezzina, dove parte il sentiero 884",
-  "Route map of Cumulo from el Dryz del Lyn: its line and its climb, drawn by ORMA": "Mappa del percorso Da el Dryz del Lyn a Cumulo: il tracciato e la salita, disegnati da ORMA",
+  "A sunny slope with trees above Ossuccio, looking over the blue Lake Como and its steep mountains": "Un pendio soleggiato con alberi sopra Ossuccio, con vista sul Lago di Como e le sue montagne ripide",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at el Dryz del Lyn (Tremezzina), at about 330 m. The red and white signs for waymarked path 884 start here.": "Parti da el Dryz del Lyn (Tremezzina), a circa 330 m. Qui partono i segnavia bianco-rossi del sentiero 884.",
   "Follow the signs for waymarked path 884 past Possa to Cumulo. Come back the same way.": "Segui i segnavia del sentiero 884 passando per Possa fino a Cumulo. Torna per la stessa via.",
   "Waymarked path 884 signs at el Dryz del Lyn; Possa; Cumulo; back the same way.": "Segnavia del sentiero 884 a el Dryz del Lyn; Possa; Cumulo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como above Ossuccio": "Il Lago di Como sopra Ossuccio"
 });

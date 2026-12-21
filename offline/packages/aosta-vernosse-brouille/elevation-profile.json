@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-vernosse-brouille",
+  "distanceKm": 5.5,
+  "ascentM": 591,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1291
+    },
+    {
+      "km": 0.4,
+      "elev": 1316
+    },
+    {
+      "km": 0.8,
+      "elev": 1450
+    },
+    {
+      "km": 1.3,
+      "elev": 1531
+    },
+    {
+      "km": 1.7,
+      "elev": 1623
+    },
+    {
+      "km": 2.1,
+      "elev": 1725
+    },
+    {
+      "km": 2.5,
+      "elev": 1837
+    },
+    {
+      "km": 2.8,
+      "elev": 1889
+    },
+    {
+      "km": 2.9,
+      "elev": 1863
+    },
+    {
+      "km": 3.3,
+      "elev": 1757
+    },
+    {
+      "km": 3.7,
+      "elev": 1653
+    },
+    {
+      "km": 4.1,
+      "elev": 1549
+    },
+    {
+      "km": 4.5,
+      "elev": 1472
+    },
+    {
+      "km": 4.9,
+      "elev": 1358
+    },
+    {
+      "km": 5.3,
+      "elev": 1283
+    },
+    {
+      "km": 5.4,
+      "elev": 1288
+    },
+    {
+      "km": 5.5,
+      "elev": 1291
+    }
+  ]
+}

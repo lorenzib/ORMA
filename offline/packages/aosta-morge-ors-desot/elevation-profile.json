@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-morge-ors-desot",
+  "distanceKm": 6.4,
+  "ascentM": 363,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1723
+    },
+    {
+      "km": 0.5,
+      "elev": 1780
+    },
+    {
+      "km": 1,
+      "elev": 1837
+    },
+    {
+      "km": 1.5,
+      "elev": 1868
+    },
+    {
+      "km": 2,
+      "elev": 1932
+    },
+    {
+      "km": 2.4,
+      "elev": 2025
+    },
+    {
+      "km": 2.9,
+      "elev": 2052
+    },
+    {
+      "km": 3.2,
+      "elev": 2092
+    },
+    {
+      "km": 3.3,
+      "elev": 2077
+    },
+    {
+      "km": 3.8,
+      "elev": 2033
+    },
+    {
+      "km": 4.3,
+      "elev": 1949
+    },
+    {
+      "km": 4.8,
+      "elev": 1875
+    },
+    {
+      "km": 5.3,
+      "elev": 1839
+    },
+    {
+      "km": 5.7,
+      "elev": 1786
+    },
+    {
+      "km": 6.2,
+      "elev": 1737
+    },
+    {
+      "km": 6.3,
+      "elev": 1722
+    },
+    {
+      "km": 6.4,
+      "elev": 1723
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Alpe Erba, Grandola ed Uniti, where waymarked path 27 starts": "Alpe Erba, Grandola ed Uniti, dove parte il sentiero 27",
-  "Route map of Alpe Logone from Alpe Erba: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Erba all’Alpe Logone: il tracciato e la salita, disegnati da ORMA",
+  "A track curving across a grassy slope with a bench, above the wooded Val Sanagra": "Una strada che curva su un pendio erboso con una panchina, sopra la boscosa Val Sanagra",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Erba (Grandola ed Uniti), at about 1,184 m. The red and white signs for waymarked path 27 start here.": "Parti dall’Alpe Erba (Grandola ed Uniti), a circa 1.184 m. Qui partono i segnavia bianco-rossi del sentiero 27.",
   "Follow the signs for waymarked path 27 past Alpe Logone - Alpe Erba to Alpe Logone. Come back the same way.": "Segui i segnavia del sentiero 27 passando per Alpe Logone - Alpe Erba fino all’Alpe Logone. Torna per la stessa via.",
   "Waymarked path 27 signs at Alpe Erba; Alpe Logone - Alpe Erba; Alpe Logone; back the same way.": "Segnavia del sentiero 27 all’Alpe Erba; Alpe Logone - Alpe Erba; Alpe Logone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The forest road above Alpe Erba": "La strada forestale sopra l'Alpe Erba"
 });
