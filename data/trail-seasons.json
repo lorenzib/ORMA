@@ -42402,6 +42402,18 @@
         "highPoint": 738
       }
     },
+    "provence-belvedere-gorges-baudinard": {
+      "highPoint": 688,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 688
+      }
+    },
     "provence-bergerie-de-marignol-moustiers-sainte-marie": {
       "highPoint": 1326,
       "snow": {
@@ -42630,6 +42642,18 @@
         "highPoint": 945
       }
     },
+    "provence-cascade-du-latay-from-signes-gr9": {
+      "highPoint": 711,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 711
+      }
+    },
     "provence-casteldiaou-les-arcs": {
       "highPoint": 331,
       "snow": {
@@ -42664,6 +42688,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 746
+      }
+    },
+    "provence-chapelle-notre-dame-senez": {
+      "highPoint": 833,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 833
       }
     },
     "provence-chapelle-saint-auxile": {
@@ -42736,6 +42772,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 400
+      }
+    },
+    "provence-chateau-des-graves-le-riau-jabron": {
+      "highPoint": 1048,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1048
       }
     },
     "provence-chemin-d-engardin": {
@@ -43032,6 +43080,42 @@
         "highPoint": 893
       }
     },
+    "provence-col-de-pierre-basse-entrages": {
+      "highPoint": 1105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1105
+      }
+    },
+    "provence-col-de-saint-vincent-lange": {
+      "highPoint": 1295,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1295
+      }
+    },
+    "provence-col-de-theoule-from-col-notre-dame-esterel": {
+      "highPoint": 324,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 324
+      }
+    },
     "provence-col-des-cloches-barles": {
       "highPoint": 1716,
       "snow": {
@@ -43044,6 +43128,42 @@
         ],
         "likelihood": "likely",
         "highPoint": 1716
+      }
+    },
+    "provence-col-des-morts-chemin-de-signes-au-revest": {
+      "highPoint": 685,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 685
+      }
+    },
+    "provence-colle-de-fede-from-signes-plateau-gr": {
+      "highPoint": 816,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 816
+      }
+    },
+    "provence-colle-de-terre-blanche-from-carnoules-gr9": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
       }
     },
     "provence-combe-de-curnier": {
@@ -43542,6 +43662,18 @@
         "highPoint": 1375
       }
     },
+    "provence-haut-montsalier-banon": {
+      "highPoint": 892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 892
+      }
+    },
     "provence-huveaune-mantelette-nans-les-pins": {
       "highPoint": 521,
       "snow": {
@@ -43552,6 +43684,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 521
+      }
+    },
+    "provence-jabron-trigance": {
+      "highPoint": 876,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 876
+      }
+    },
+    "provence-jas-des-agneaux-le-contadour": {
+      "highPoint": 1365,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1365
       }
     },
     "provence-la-forestiere-seyne": {
@@ -44026,6 +44182,18 @@
         "highPoint": 271
       }
     },
+    "provence-moulin-de-bargeme-barlet": {
+      "highPoint": 1088,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1088
+      }
+    },
     "provence-moulin-de-gournie-le-muy": {
       "highPoint": 256,
       "snow": {
@@ -44090,6 +44258,18 @@
         "highPoint": 1690
       }
     },
+    "provence-notre-dame-de-bethleem-les-bastides-bevons": {
+      "highPoint": 860,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 860
+      }
+    },
     "provence-notre-dame-de-consolation-jouques": {
       "highPoint": 361,
       "snow": {
@@ -44112,6 +44292,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 314
+      }
+    },
+    "provence-notre-dame-de-vauvert-rougon": {
+      "highPoint": 942,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 942
+      }
+    },
+    "provence-notre-dame-des-anges-from-pignans-gr9": {
+      "highPoint": 758,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 758
       }
     },
     "provence-ocres-des-blaces": {
@@ -44162,6 +44366,18 @@
         "highPoint": 311
       }
     },
+    "provence-pas-d-entrages-digne": {
+      "highPoint": 1187,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1187
+      }
+    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "highPoint": 1154,
       "snow": {
@@ -44196,6 +44412,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 14
+      }
+    },
+    "provence-pic-des-mouches-puyloubier": {
+      "highPoint": 989,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 989
       }
     },
     "provence-pic-du-puy-aiglun": {
@@ -44256,6 +44484,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 413
+      }
+    },
+    "provence-pilon-saint-clement-from-rocbaron-gr9": {
+      "highPoint": 674,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 674
       }
     },
     "provence-plateau-de-briasq-escragnolles": {
@@ -44577,6 +44817,18 @@
       }
     },
     "provence-saint-pierre-l-escale": {
+      "highPoint": 788,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 788
+      }
+    },
+    "provence-saint-pierre-mirabeau": {
       "highPoint": 788,
       "snow": {
         "months": [
@@ -45184,6 +45436,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 611
+      }
+    },
+    "provence-vieux-redortiers-le-contadour": {
+      "highPoint": 1161,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1161
       }
     },
     "pulfero-cai-723-chiesa-di-santandrea": {

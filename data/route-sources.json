@@ -32049,6 +32049,182 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "provence-notre-dame-de-vauvert-rougon": {
+      "url": "https://www.openstreetmap.org/relation/9384291",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Rougon – La Palud",
+      "quote": "Itinéraire balisé «GR, Rougon – La Palud» · FFRP (réseau GR) · OpenStreetMap relation 9384291",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-jabron-trigance": {
+      "url": "https://www.openstreetmap.org/relation/1623140",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 49 – De Saint-Raphaël à Rougon",
+      "quote": "Itinéraire balisé «GR 49 – De Saint-Raphaël à Rougon» · FFRP · OpenStreetMap relation 1623140",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-moulin-de-bargeme-barlet": {
+      "url": "https://www.openstreetmap.org/relation/1623140",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 49 – De Saint-Raphaël à Rougon",
+      "quote": "Itinéraire balisé «GR 49 – De Saint-Raphaël à Rougon» · FFRP · OpenStreetMap relation 1623140",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-saint-pierre-mirabeau": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Route Napoléon à pied",
+      "quote": "Itinéraire balisé «Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-col-de-pierre-basse-entrages": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Route Napoléon à pied",
+      "quote": "Itinéraire balisé «Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-pas-d-entrages-digne": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Route Napoléon à pied",
+      "quote": "Itinéraire balisé «Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-chapelle-notre-dame-senez": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Route Napoléon à pied",
+      "quote": "Itinéraire balisé «Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-belvedere-gorges-baudinard": {
+      "url": "https://www.cheminsdesparcs.fr/trek/75159-JOUR-2---Tour-du-lac-de-Sainte-Croix-%3A-Sainte-Croix---Baudinard?parentId=75451",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Tour du lac de Sainte-Croix Jour 2 : Sainte-Croix - Baudinard",
+      "quote": "Itinéraire balisé «Tour du lac de Sainte-Croix Jour 2 : Sainte-Croix - Baudinard» · itinéraire régional (rwn) · OpenStreetMap relation 21646869",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-col-de-saint-vincent-lange": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/gr-de-pays-les-tours-de-lure/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6286519",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-notre-dame-de-bethleem-les-bastides-bevons": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/gr-de-pays-les-tours-de-lure/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6286519",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-chateau-des-graves-le-riau-jabron": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/gr-de-pays-les-tours-de-lure/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6286519",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-vieux-redortiers-le-contadour": {
+      "url": "https://www.openstreetmap.org/relation/6288807",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Petit Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Petit Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6288807",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-jas-des-agneaux-le-contadour": {
+      "url": "https://www.openstreetmap.org/relation/6288807",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Petit Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Petit Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6288807",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-haut-montsalier-banon": {
+      "url": "https://www.openstreetmap.org/relation/6288807",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Petit Tour de la Montagne de Lure",
+      "quote": "Itinéraire balisé «Petit Tour de la Montagne de Lure» · FFRP (réseau GR) · OpenStreetMap relation 6288807",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-pic-des-mouches-puyloubier": {
+      "url": "https://www.openstreetmap.org/relation/16707877",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 9, Les 4 Départements – Trets",
+      "quote": "Itinéraire balisé «GR 9, Les 4 Départements – Trets» · FFRP (réseau GR) · OpenStreetMap relation 16707877",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-pilon-saint-clement-from-rocbaron-gr9": {
+      "url": "https://www.openstreetmap.org/relation/11173066",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud",
+      "quote": "Itinéraire balisé «GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud» · FFRP (réseau GR) · OpenStreetMap relation 11173066",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-colle-de-terre-blanche-from-carnoules-gr9": {
+      "url": "https://www.openstreetmap.org/relation/11173066",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud",
+      "quote": "Itinéraire balisé «GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud» · FFRP (réseau GR) · OpenStreetMap relation 11173066",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-notre-dame-des-anges-from-pignans-gr9": {
+      "url": "https://www.openstreetmap.org/relation/11173066",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud",
+      "quote": "Itinéraire balisé «GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud» · FFRP (réseau GR) · OpenStreetMap relation 11173066",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-cascade-du-latay-from-signes-gr9": {
+      "url": "https://www.openstreetmap.org/relation/11173066",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud",
+      "quote": "Itinéraire balisé «GR 9 – Du Jura à la Méditerranée, Saint-Zacharie – Port-Grimaud» · FFRP (réseau GR) · OpenStreetMap relation 11173066",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-colle-de-fede-from-signes-plateau-gr": {
+      "url": "https://www.openstreetmap.org/relation/15966597",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Fontrouvière – Le Revest-les-Eaux",
+      "quote": "Itinéraire balisé «GR, Fontrouvière – Le Revest-les-Eaux» · FFRP (réseau GR) · OpenStreetMap relation 15966597",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-col-des-morts-chemin-de-signes-au-revest": {
+      "url": "https://www.openstreetmap.org/relation/15966597",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Fontrouvière – Le Revest-les-Eaux",
+      "quote": "Itinéraire balisé «GR, Fontrouvière – Le Revest-les-Eaux» · FFRP (réseau GR) · OpenStreetMap relation 15966597",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "provence-col-de-theoule-from-col-notre-dame-esterel": {
+      "url": "https://www.openstreetmap.org/relation/15966602",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Via Aurelia, Théoule - Col Notre-Dame",
+      "quote": "Itinéraire balisé «Via Aurelia, Théoule - Col Notre-Dame» · FFRP (réseau GR) · OpenStreetMap relation 15966602",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T12:00:00.000Z"
     }
   }
 }

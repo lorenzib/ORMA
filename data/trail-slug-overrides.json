@@ -19627,6 +19627,116 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "provence-notre-dame-de-vauvert-rougon": {
+      "name": "Notre-Dame de Vauvert from Rougon",
+      "slug": "notre-dame-de-vauvert-from-rougon",
+      "gloss": "a there-and-back from the car park below Rougon on the GR paths and tracks across the slopes to the church of Notre-Dame de Vauvert in La Palud-sur-Verdon"
+    },
+    "provence-jabron-trigance": {
+      "name": "Jabron from Trigance",
+      "slug": "jabron-from-trigance",
+      "gloss": "a there-and-back from the car park by Trigance on the GR 49, by path and long tracks through the Vallon du Lavandur, to the church of Saint-Pierre in the hamlet of Jabron"
+    },
+    "provence-moulin-de-bargeme-barlet": {
+      "name": "Moulin de Bargème from Barlet",
+      "slug": "moulin-de-bargeme-from-barlet",
+      "gloss": "a there-and-back on the GR 49 from the hamlet of Barlet up through the hilltop village of Bargème and on by tracks and a path to the ruined Moulin de Bargème"
+    },
+    "provence-saint-pierre-mirabeau": {
+      "name": "Saint-Pierre from Mirabeau",
+      "slug": "saint-pierre-from-mirabeau",
+      "gloss": "a there-and-back on the GR 406 Route Napoléon from the village of Mirabeau, by lanes and long gravel tracks past the Collet de l’Escale and the Forêt des Pénitents, to the hilltop of Saint-Pierre"
+    },
+    "provence-col-de-pierre-basse-entrages": {
+      "name": "Col de Pierre Basse from Entrages",
+      "slug": "col-de-pierre-basse-from-entrages",
+      "gloss": "a there-and-back on the GR 406 Route Napoléon from the village of Entrages, on tracks and a short path past Les Condamines and the Pas de l’Âne, to the Col de Pierre Basse"
+    },
+    "provence-pas-d-entrages-digne": {
+      "name": "Pas d’Entrages from Digne-les-Bains",
+      "slug": "pas-d-entrages-from-digne-les-bains",
+      "gloss": "a there-and-back on the GR 406 Route Napoléon from Digne-les-Bains up past the Oreilles d’Âne rocks and the Hautes Bâties de Cousson to the Pas d’Entrages saddle"
+    },
+    "provence-chapelle-notre-dame-senez": {
+      "name": "Chapelle Notre-Dame from Senez",
+      "slug": "chapelle-notre-dame-from-senez",
+      "gloss": "a there-and-back on the GR 406 Route Napoléon from the village of Senez, on tracks and paths past Chaurits and over the Riou d’Ourgeas, to the Chapelle Notre-Dame towards Barrême"
+    },
+    "provence-belvedere-gorges-baudinard": {
+      "name": "Baudinard gorge viewpoints from Baudinard-sur-Verdon",
+      "slug": "baudinard-gorge-viewpoints-from-baudinard-sur-verdon",
+      "gloss": "a there-and-back on the Tour du lac de Sainte-Croix from the village of Baudinard-sur-Verdon, through the woods past an old charcoal kiln, to a string of viewpoints over the Baudinard gorge"
+    },
+    "provence-col-de-saint-vincent-lange": {
+      "name": "Col de Saint-Vincent from Lange",
+      "slug": "col-de-saint-vincent-from-lange",
+      "gloss": "a there-and-back from the hamlet of Lange on the GR de Pays Tour de la Montagne de Lure, up long forest tracks to the Col de Saint-Vincent"
+    },
+    "provence-notre-dame-de-bethleem-les-bastides-bevons": {
+      "name": "Notre-Dame-de-Bethléem from Les Bastides",
+      "slug": "notre-dame-de-bethleem-from-les-bastides",
+      "gloss": "a there-and-back from the hamlet of Les Bastides at Bevons on the GR de Pays Tour de la Montagne de Lure, on tracks and paths past the ruins of Le Vieux Noyers to the church of Notre-Dame-de-Bethléem"
+    },
+    "provence-chateau-des-graves-le-riau-jabron": {
+      "name": "Château des Graves from Le Riau",
+      "slug": "chateau-des-graves-from-le-riau",
+      "gloss": "a there-and-back from Le Riau at Noyers-sur-Jabron on the GR de Pays Tour de la Montagne de Lure, on tracks and paths along the Jabron valley through Saint-Vincent-sur-Jabron to the ruins of the Château des Graves"
+    },
+    "provence-vieux-redortiers-le-contadour": {
+      "name": "Le Vieux Redortiers from Le Contadour",
+      "slug": "le-vieux-redortiers-from-le-contadour",
+      "gloss": "a there-and-back from the hamlet of Le Contadour on the GR de Pays Petit Tour de la Montagne de Lure, on gravel tracks and a path past La Grande Borie to the ruined village of Le Vieux Redortiers"
+    },
+    "provence-jas-des-agneaux-le-contadour": {
+      "name": "Jas des Agneaux from Le Contadour",
+      "slug": "jas-des-agneaux-from-le-contadour",
+      "gloss": "a there-and-back from the hamlet of Le Contadour on the GR de Pays Petit Tour de la Montagne de Lure, up a quiet lane and over open tracks past the Jas des Terres du Roux to the ruined sheepfold of Le Jas des Agneaux"
+    },
+    "provence-haut-montsalier-banon": {
+      "name": "Haut Montsalier from Banon",
+      "slug": "haut-montsalier-from-banon",
+      "gloss": "a short there-and-back from Banon on the GR de Pays Petit Tour de la Montagne de Lure, along a track over the plateau to the ruins of Haut Montsalier"
+    },
+    "provence-pic-des-mouches-puyloubier": {
+      "name": "Pic des Mouches from Puyloubier",
+      "slug": "pic-des-mouches-from-puyloubier",
+      "gloss": "a there-and-back from Puyloubier on the GR 9, up a steep mountain path past the Oratoire de Malivert and the Garagaï de Cagoloup to the Pic des Mouches, the top of the Sainte-Victoire"
+    },
+    "provence-pilon-saint-clement-from-rocbaron-gr9": {
+      "name": "Pilon Saint-Clément from Rocbaron",
+      "slug": "pilon-saint-clement-from-rocbaron",
+      "gloss": "a there-and-back from Rocbaron on the GR 9, up the Ancien Chemin de Cuers track to the Col de la Bigue and on a path to the summit of the Pilon Saint-Clément"
+    },
+    "provence-colle-de-terre-blanche-from-carnoules-gr9": {
+      "name": "Colle de Terre Blanche from Carnoules",
+      "slug": "colle-de-terre-blanche-from-carnoules",
+      "gloss": "a there-and-back from a car park in Carnoules on the GR 9, along forest tracks and a rocky path past the Pas de la Foux to the Colle de Terre Blanche"
+    },
+    "provence-notre-dame-des-anges-from-pignans-gr9": {
+      "name": "Notre-Dame des Anges from Pignans",
+      "slug": "notre-dame-des-anges-from-pignans",
+      "gloss": "a long there-and-back from Pignans on the GR 9, by lanes, the Chemin Saint Barthelemy and the Piste Vallon Notre-Dame, then up a path to the hilltop sanctuary of Notre-Dame des Anges"
+    },
+    "provence-cascade-du-latay-from-signes-gr9": {
+      "name": "Cascade du Latay from Signes",
+      "slug": "cascade-du-latay-from-signes",
+      "gloss": "a there-and-back from Signes village on the GR 9, out along the Chemin du Raby and up hill paths and tracks to the Pont du Diable ruin and the Cascade du Latay"
+    },
+    "provence-colle-de-fede-from-signes-plateau-gr": {
+      "name": "Colle de Fède from the car park south of Signes",
+      "slug": "colle-de-fede-from-the-car-park-south-of-signes",
+      "gloss": "a gentle there-and-back on the high ground south of Signes, on the GR to Le Revest-les-Eaux, by tracks and paths to the summit of the Colle de Fède"
+    },
+    "provence-col-des-morts-chemin-de-signes-au-revest": {
+      "name": "Col des Morts from the Chemin de Signes au Revest car park",
+      "slug": "col-des-morts-from-the-chemin-de-signes-au-revest-car-park",
+      "gloss": "a there-and-back on the GR along the old Chemin de Signes au Revest, past the cave openings of the plateau and the Le Confront track, to the Col des Morts"
+    },
+    "provence-col-de-theoule-from-col-notre-dame-esterel": {
+      "name": "Col de Théoule from the Col Notre-Dame",
+      "slug": "col-de-theoule-from-the-col-notre-dame",
+      "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
     }
   }
 }
