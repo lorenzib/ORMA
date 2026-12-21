@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-capoluogo-mayen-de-la-youlaz",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.3,
+    "ascentM": 663,
+    "highestPointM": 2052,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 37
+  },
+  "trailhead": {
+    "lat": 45.718072,
+    "lng": 6.94711,
+    "label": "Capoluogo, La Thuile, where waymarked path 13 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7182935,
+      "lng": 6.948152,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mayen de la Youlaz from Capoluogo": "Da Capoluogo a Mayen de la Youlaz",
+    "Capoluogo, La Thuile, where waymarked path 13 starts": "Capoluogo, La Thuile, dove parte il sentiero 13",
+    "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

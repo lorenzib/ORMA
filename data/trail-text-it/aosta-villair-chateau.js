@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Villair, Morgex, where waymarked path 5A starts": "Villair, Morgex, dove parte il sentiero 5A",
-  "Route map of Château from Villair: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villair a Château: il tracciato e la salita, disegnati da ORMA",
+  "View from the hamlet of Château over Morgex and the upper Aosta Valley, with high peaks at the head of the valley": "Vista dalla frazione di Château su Morgex e l’alta Valle d’Aosta, con alte cime in fondo alla valle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villair (Morgex), at about 982 m. The red and white signs for waymarked path 5A start here.": "Parti da Villair (Morgex), a circa 982 m. Qui partono i segnavia bianco-rossi del sentiero 5A.",
   "Follow the signs for waymarked path 5A to Château. Come back the same way.": "Segui i segnavia del sentiero 5A fino a Château. Torna per la stessa via.",
   "Waymarked path 5A signs at Villair; Château; back the same way.": "Segnavia del sentiero 5A a Villair; Château; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Morgex and the Valdigne from Château": "Morgex e la Valdigne da Château"
 });

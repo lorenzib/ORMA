@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-le-baracche-forcella-sud-monte-barilaro",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.2,
+    "ascentM": 701,
+    "highestPointM": 863,
+    "expectedDuration": "5 h",
+    "difficulty": "Hard",
+    "shadePercent": 80
+  },
+  "trailhead": {
+    "lat": 44.718931,
+    "lng": 9.012108,
+    "label": "Le Baracche, Borghetto di Borbera, where waymarked path 208 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcella sud monte Barilaro from Le Baracche": "Da Le Baracche alla Forcella sud monte Barilaro",
+    "Le Baracche, Borghetto di Borbera, where waymarked path 208 starts": "Le Baracche, Borghetto di Borbera, dove parte il sentiero 208",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}

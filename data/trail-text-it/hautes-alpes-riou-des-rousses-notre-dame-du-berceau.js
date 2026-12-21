@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Riou des Rousses, Molines-en-Queyras, where the waymarked path starts": "Riou des Rousses, Molines-en-Queyras, dove parte il sentiero segnato",
-  "Route map of Notre Dame du Berceau from Riou des Rousses: its line and its climb, drawn by ORMA": "Mappa del percorso Da Riou des Rousses a Notre Dame du Berceau: il tracciato e la salita, disegnati da ORMA",
+  "A stony path across a steep slope above a green alpine valley, under a blue sky": "Un sentiero sassoso su un ripido pendio sopra una verde valle alpina, sotto un cielo blu",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Riou des Rousses (Molines-en-Queyras), at about 2,227 m. The yellow waymarks for the waymarked path start here.": "Parti da Riou des Rousses (Molines-en-Queyras), a circa 2.227 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Notre Dame du Berceau. The path drops about 40 m to Notre Dame du Berceau, at about 2,191 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Notre Dame du Berceau. Si scende di circa 40 m fino a Notre Dame du Berceau, a circa 2.191 m. Torna per la stessa via.",
   "The waymarked path signs at Riou des Rousses; Notre Dame du Berceau; back the same way.": "Segnavia del sentiero segnato a Riou des Rousses; Notre Dame du Berceau; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path above the valley towards Notre Dame du Berceau": "Il sentiero sopra la valle verso Notre Dame du Berceau"
 });

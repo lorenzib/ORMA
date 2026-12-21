@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sondalo-mont-bas",
+  "distanceKm": 7.6,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 917
+    },
+    {
+      "km": 0.6,
+      "elev": 933
+    },
+    {
+      "km": 1.2,
+      "elev": 943
+    },
+    {
+      "km": 1.7,
+      "elev": 946
+    },
+    {
+      "km": 2.4,
+      "elev": 1116
+    },
+    {
+      "km": 2.9,
+      "elev": 1259
+    },
+    {
+      "km": 3.5,
+      "elev": 1401
+    },
+    {
+      "km": 3.6,
+      "elev": 1438
+    },
+    {
+      "km": 3.9,
+      "elev": 1432
+    },
+    {
+      "km": 4.5,
+      "elev": 1302
+    },
+    {
+      "km": 5.1,
+      "elev": 1140
+    },
+    {
+      "km": 5.7,
+      "elev": 965
+    },
+    {
+      "km": 6.2,
+      "elev": 929
+    },
+    {
+      "km": 6.8,
+      "elev": 936
+    },
+    {
+      "km": 7.4,
+      "elev": 936
+    },
+    {
+      "km": 7.6,
+      "elev": 917
+    }
+  ]
+}

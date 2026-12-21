@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "supino-osmcai-723-monte-gemma",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.4,
+    "ascentM": 370,
+    "highestPointM": 1425,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 41.602006,
+    "lng": 13.166044,
+    "label": "The car park at Fonte di Santa Serena"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Supino asks for dogs on a lead everywhere in the commune.",
+    "About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Gemma from Fonte di Santa Serena": "Monte Gemma da Fonte di Santa Serena",
+    "The car park at Fonte di Santa Serena": "Il parcheggio di Fonte di Santa Serena",
+    "Supino asks for dogs on a lead everywhere in the commune.": "Supino chiede i cani al guinzaglio in tutto il comune.",
+    "About 1.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

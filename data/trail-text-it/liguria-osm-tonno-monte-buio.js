@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Tonno, where path 608 starts": "Tonno, dove parte il sentiero 608",
-  "Route map of Tonno to Monte Buio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tonno al Monte Buio: il tracciato e la salita, disegnati da ORMA",
+  "A village of red-roofed houses and a church tower on a steep green wooded slope": "Un paese di case dai tetti rossi e un campanile su un ripido versante boscoso verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Tonno. Path 608 starts here: follow its red and white waymarks.": "Parti da Tonno. Il sentiero 608 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 608 to Monte Buio. Come back the same way.": "Segui i segnavia del sentiero 608 fino al Monte Buio. Torna per la stessa via.",
   "Path 608 waymarks from Tonno; Monte Buio; back the same way.": "Segnavia del sentiero 608 da Tonno; Monte Buio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tonno in the Valbrevenna": "Tonno in Valbrevenna"
 });

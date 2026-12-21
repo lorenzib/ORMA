@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chamin-boregne",
+  "distanceKm": 7,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1408
+    },
+    {
+      "km": 0.5,
+      "elev": 1497
+    },
+    {
+      "km": 1.1,
+      "elev": 1657
+    },
+    {
+      "km": 1.6,
+      "elev": 1731
+    },
+    {
+      "km": 2.1,
+      "elev": 1824
+    },
+    {
+      "km": 2.7,
+      "elev": 1874
+    },
+    {
+      "km": 3.2,
+      "elev": 1949
+    },
+    {
+      "km": 3.5,
+      "elev": 1992
+    },
+    {
+      "km": 3.7,
+      "elev": 1967
+    },
+    {
+      "km": 4.2,
+      "elev": 1898
+    },
+    {
+      "km": 4.7,
+      "elev": 1848
+    },
+    {
+      "km": 5.2,
+      "elev": 1767
+    },
+    {
+      "km": 5.8,
+      "elev": 1671
+    },
+    {
+      "km": 6.3,
+      "elev": 1511
+    },
+    {
+      "km": 6.8,
+      "elev": 1444
+    },
+    {
+      "km": 7,
+      "elev": 1408
+    }
+  ]
+}

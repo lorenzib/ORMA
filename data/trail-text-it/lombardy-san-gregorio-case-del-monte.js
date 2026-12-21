@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Gregorio, Predore, where CAI path 733 starts": "San Gregorio, Predore, dove parte il sentiero CAI 733",
-  "Route map of Case del Monte from San Gregorio: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Gregorio alle Case del Monte: il tracciato e la salita, disegnati da ORMA",
+  "The rooftops of Predore above the deep blue Lake Iseo, with hills on the far shore": "I tetti di Predore sopra il blu intenso del Lago d'Iseo, con le colline sulla sponda opposta",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Gregorio (Predore), at about 343 m. The red and white signs for CAI path 733 start here.": "Parti da San Gregorio (Predore), a circa 343 m. Qui partono i segnavia bianco-rossi del sentiero CAI 733.",
   "Follow the signs for CAI path 733 to Case del Monte. Come back the same way.": "Segui i segnavia del sentiero CAI 733 fino alle Case del Monte. Torna per la stessa via.",
   "CAI path 733 signs at San Gregorio; Case del Monte; back the same way.": "Segnavia del sentiero CAI 733 a San Gregorio; Case del Monte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Predore and Lake Iseo": "Predore e il Lago d'Iseo"
 });

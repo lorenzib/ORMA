@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 11.2,
+    "ascentM": 499,
+    "highestPointM": 664,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 41.516164,
+    "lng": 13.260637,
+    "label": "The car park at Prossedi"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Giro di Costa La Grilla from Prossedi": "Giro di Costa La Grilla da Prossedi",
+    "The car park at Prossedi": "Il parcheggio di Prossedi"
+  }
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path and forest track": "Sentiero e strada forestale",
   "Ospedaletto, where path 16 starts": "Ospedaletto, dove parte il sentiero 16",
-  "Route map of Ospedaletto loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Ospedaletto: il tracciato e la salita, disegnati da ORMA",
+  "A tall narrow stone hut with outside steps on a green grassy slope": "Una casetta in pietra alta e stretta con una scala esterna su un pendio erboso verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ospedaletto. Path 16 starts here: follow its red and white waymarks.": "Parti da Ospedaletto. Il sentiero 16 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 16 round the loop and back to Ospedaletto.": "Segui i segnavia del sentiero 16 lungo tutto l’anello fino a tornare a Ospedaletto.",
   "Path 16 waymarks from Ospedaletto; back to Ospedaletto.": "Segnavia del sentiero 16 da Ospedaletto; ritorno a Ospedaletto.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Casello del Guardafili on the Ospedaletto loop": "Il Casello del Guardafili sull’anello di Ospedaletto"
 });

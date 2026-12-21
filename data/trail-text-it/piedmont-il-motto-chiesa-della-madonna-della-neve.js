@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Il Motto, Casale Corte Cerro, where waymarked path T12 starts": "Il Motto, Casale Corte Cerro, dove parte il sentiero T12",
-  "Route map of Chiesa della Madonna della Neve from Il Motto: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Motto alla Chiesa della Madonna della Neve: il tracciato e la salita, disegnati da ORMA",
+  "The round church of the Madonna della Neve with its tall pointed stone roof, on a green lawn among trees": "La chiesa rotonda della Madonna della Neve con l'alto tetto appuntito in pietra, su un prato verde tra gli alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Il Motto (Casale Corte Cerro), at about 388 m; there is a car park. The red and white signs for waymarked path T12 start here.": "Parti dal Motto (Casale Corte Cerro), a circa 388 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T12.",
   "Follow the signs for waymarked path T12 past Alpe Piana Rovei and Alpe Rusa to Chiesa della Madonna della Neve. Come back the same way.": "Segui i segnavia del sentiero T12 passando per Alpe Piana Rovei e Alpe Rusa fino alla Chiesa della Madonna della Neve. Torna per la stessa via.",
   "Waymarked path T12 signs at Il Motto; Alpe Piana Rovei; Alpe Rusa; Chiesa della Madonna della Neve; back the same way.": "Segnavia del sentiero T12 al Motto; Alpe Piana Rovei; Alpe Rusa; Chiesa della Madonna della Neve; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna della Neve at Quaggione": "La chiesa della Madonna della Neve a Quaggione"
 });

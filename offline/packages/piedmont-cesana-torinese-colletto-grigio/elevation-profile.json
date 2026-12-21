@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cesana-torinese-colletto-grigio",
+  "distanceKm": 10.3,
+  "ascentM": 501,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1344
+    },
+    {
+      "km": 0.8,
+      "elev": 1367
+    },
+    {
+      "km": 1.6,
+      "elev": 1383
+    },
+    {
+      "km": 2.3,
+      "elev": 1312
+    },
+    {
+      "km": 2.6,
+      "elev": 1283
+    },
+    {
+      "km": 3.1,
+      "elev": 1289
+    },
+    {
+      "km": 3.9,
+      "elev": 1304
+    },
+    {
+      "km": 4.7,
+      "elev": 1462
+    },
+    {
+      "km": 5.1,
+      "elev": 1564
+    },
+    {
+      "km": 5.3,
+      "elev": 1529
+    },
+    {
+      "km": 6.1,
+      "elev": 1305
+    },
+    {
+      "km": 6.9,
+      "elev": 1302
+    },
+    {
+      "km": 7.7,
+      "elev": 1286
+    },
+    {
+      "km": 8.5,
+      "elev": 1368
+    },
+    {
+      "km": 9.3,
+      "elev": 1351
+    },
+    {
+      "km": 10.1,
+      "elev": 1353
+    },
+    {
+      "km": 10.3,
+      "elev": 1344
+    }
+  ]
+}

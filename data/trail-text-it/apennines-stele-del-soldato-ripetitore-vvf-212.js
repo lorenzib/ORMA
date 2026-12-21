@@ -1,0 +1,15 @@
+// apennines-stele-del-soldato-ripetitore-vvf-212 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 212 from Stele del Soldato up through the woods past Grotta della Miniera, Ruderi and Complesso Cava del Ferro (ingresso) to Ripetitore VVF, and back the same way": "il sentiero CAI 212 da Stele del Soldato nel bosco passando per Grotta della Miniera, Ruderi e Complesso Cava del Ferro (ingresso) fino a Ripetitore VVF, e ritorno per la stessa via",
+  "CAI path 212 from Stele del Soldato up through the woods past Grotta della Miniera, Ruderi and Complesso Cava del Ferro (ingresso) to Ripetitore VVF, and back the same way: 8.3 km there and back with 636 m of climb, about 4 h 25.": "Il sentiero CAI 212 da Stele del Soldato nel bosco passando per Grotta della Miniera, Ruderi e Complesso Cava del Ferro (ingresso) fino a Ripetitore VVF, e ritorno per la stessa via: 8,3 km andata e ritorno con 636 m di dislivello, circa 4 h 25.",
+  "Start at Stele del Soldato: 4.2 km and about 636 m up to Ripetitore VVF, then the same way back, about 4 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Stele del Soldato: 4,2 km e circa 636 m di salita fino a Ripetitore VVF, poi ritorno per la stessa via, circa 4 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Stele del Soldato, Gualdo Tadino, where CAI path 212 starts": "Stele del Soldato, Gualdo Tadino, dove parte il sentiero CAI 212",
+  "Route map of Ripetitore VVF from Stele del Soldato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stele del Soldato a Ripetitore VVF: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Stele del Soldato (Gualdo Tadino), at about 586 m. The red and white signs for CAI path 212 start here.": "Parti da Stele del Soldato (Gualdo Tadino), a circa 586 m. Qui partono i segnavia bianco-rossi del sentiero CAI 212.",
+  "Follow the signs for CAI path 212 past Grotta della Miniera, Ruderi and Complesso Cava del Ferro (ingresso) to Ripetitore VVF. Come back the same way.": "Segui i segnavia del sentiero CAI 212 passando per Grotta della Miniera, Ruderi e Complesso Cava del Ferro (ingresso) fino a Ripetitore VVF. Torna per la stessa via.",
+  "CAI path 212 signs at Stele del Soldato; Grotta della Miniera; Ruderi; Complesso Cava del Ferro (ingresso); Ripetitore VVF; back the same way.": "Segnavia del sentiero CAI 212 a Stele del Soldato; Grotta della Miniera; Ruderi; Complesso Cava del Ferro (ingresso); Ripetitore VVF; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

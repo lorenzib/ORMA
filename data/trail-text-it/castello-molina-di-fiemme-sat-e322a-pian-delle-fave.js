@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "The car park at Lago Cadinello presso Passo del Mànghen": "Il parcheggio del Lago Cadinello presso Passo del Mànghen",
-  "Route map of Pian delle Fave from Lago Cadinello presso Passo del Mànghen: its line and its climb, drawn by ORMA": "Mappa del percorso Pian delle Fave da Lago Cadinello presso Passo del Mànghen: il tracciato e la salita, disegnati da ORMA",
+  "A small lake in a wide alpine basin of grass and rock, under a sky of white clouds": "Un piccolo lago in un’ampia conca alpina di erba e roccia, sotto un cielo di nuvole bianche",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Lago Cadinello presso Passo del Mànghen (about 2,013 m), where SAT path 322A begins.": "Parti dal parcheggio del Lago Cadinello presso Passo del Mànghen (circa 2.013 m), dove inizia il sentiero SAT 322A.",
   "Follow the red and white signs for SAT path 322A towards Pian delle Fave. It reaches Pian delle Fave (about 2,152 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 322A in direzione del Pian delle Fave. Arriva al Pian delle Fave (circa 2.152 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 322A signs from Lago Cadinello presso Passo del Mànghen; on to Pian delle Fave; back the same way.": "Segnavia SAT 322A dal Lago Cadinello presso Passo del Mànghen; fino al Pian delle Fave; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago delle Buse": "Il Lago delle Buse"
 });

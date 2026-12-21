@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Fervento di Sopra, Boccioleto, where waymarked path 378 starts": "Fervento di Sopra, Boccioleto, dove parte il sentiero 378",
-  "Route map of Alpe Selletto from Fervento di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fervento di Sopra all’Alpe Selletto: il tracciato e la salita, disegnati da ORMA",
+  "A painted shrine of San Lorenzo on an old stone house, with firs and mountains beyond": "Un'edicola affrescata di San Lorenzo su una vecchia casa in pietra, con abeti e montagne sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Fervento di Sopra (Boccioleto), at about 790 m; there is a car park. The red and white signs for waymarked path 378 start here.": "Parti da Fervento di Sopra (Boccioleto), a circa 790 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 378.",
   "Follow the signs for waymarked path 378 past Alpe Rogo to Alpe Selletto. Come back the same way.": "Segui i segnavia del sentiero 378 passando per Alpe Rogo fino all’Alpe Selletto. Torna per la stessa via.",
   "Waymarked path 378 signs at Fervento di Sopra; Alpe Rogo; Alpe Selletto; back the same way.": "Segnavia del sentiero 378 a Fervento di Sopra; Alpe Rogo; Alpe Selletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The shrine of San Lorenzo at Fervento": "L'edicola di San Lorenzo a Fervento"
 });

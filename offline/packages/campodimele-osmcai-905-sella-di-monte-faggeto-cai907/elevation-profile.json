@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "campodimele-osmcai-905-sella-di-monte-faggeto-cai907",
+  "distanceKm": 6,
+  "ascentM": 564,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 594
+    },
+    {
+      "km": 0.5,
+      "elev": 669
+    },
+    {
+      "km": 0.9,
+      "elev": 759
+    },
+    {
+      "km": 1.5,
+      "elev": 836
+    },
+    {
+      "km": 1.9,
+      "elev": 907
+    },
+    {
+      "km": 2.3,
+      "elev": 988
+    },
+    {
+      "km": 2.8,
+      "elev": 1112
+    },
+    {
+      "km": 3,
+      "elev": 1158
+    },
+    {
+      "km": 3.1,
+      "elev": 1142
+    },
+    {
+      "km": 3.6,
+      "elev": 1024
+    },
+    {
+      "km": 4.1,
+      "elev": 920
+    },
+    {
+      "km": 4.5,
+      "elev": 840
+    },
+    {
+      "km": 5,
+      "elev": 777
+    },
+    {
+      "km": 5.5,
+      "elev": 685
+    },
+    {
+      "km": 5.9,
+      "elev": 615
+    },
+    {
+      "km": 6,
+      "elev": 594
+    }
+  ]
+}

@@ -1041,10 +1041,35 @@ describe('the existing-site verification boundary',()=>{
     // Then 3707 and 3705 with more walks in Provence & Côte d’Azur: the
     // cork-oak hills of the Maures and the wild capes of the Saint-Tropez
     // peninsula.
-    // Then 3728 and 3726 with walks on the CAI paths of the Tuscan
+    // Then 3723 and 3721 with 16 photo-held walks in the Austrian and
+    // Bavarian Alps built with their route map (holds-austria-bavaria-1):
+    // Kitzbühel, the Wipptal, the Alpbachtal, the Ötztal, five in
+    // Carinthia, four in East Tyrol and three round Tegernsee and
+    // Schliersee.
+    // Then 3782 and 3780 with 59 walks on CAI waymarked paths in Lazio,
+    // Abruzzo and Molise, measured by ORMA on the OpenStreetMap line
+    // Then 3785 and 3783 with more walks in Provence & Côte d’Azur: the
+    // perched villages and forest hills of the Pays de Fayence.
+    // Then 3809 and 3807 with 24 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 22).
+    // Then 3844 and 3842 with 35 walks on waymarked OSM/CAI paths in the
+    // Umbria–Marche Apennines (San Vicino, Frasassi, Fabriano) (Apennines
+    // OSM batch 4).
+    // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
+    // fire tracks and chestnut woods of the Maures above the Hyères
+    // islands.
+    // Then 3910 and 3908 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 23).
+    // Then 3970 and 3968 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 24).
+    // Then 4030 and 4028 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 25).
+    // Then 4072 and 4070 with 42 walks on CAI waymarked paths in Abruzzo,
+    // Lazio and Molise, measured by ORMA on the OpenStreetMap line
+    // Then 4093 and 4091 with walks on the CAI paths of the Tuscan
     // Apennines.
-    expect(catalogue).toHaveLength(3728);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3726);
+    expect(catalogue).toHaveLength(4093);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4091);
   });
 
   test('requires the artwork the public trail page needs',()=>{

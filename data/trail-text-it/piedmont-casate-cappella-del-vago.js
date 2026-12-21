@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Casate, Colazza, where waymarked path VE2 starts": "Casate, Colazza, dove parte il sentiero VE2",
-  "Route map of Cappella del Vago from Casate: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casate alla Cappella del Vago: il tracciato e la salita, disegnati da ORMA",
+  "A tall white votive shrine with a painted niche, standing among green trees": "Un'alta edicola votiva bianca con una nicchia affrescata, tra alberi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Casate (Colazza), at about 558 m. The red and white signs for waymarked path VE2 start here.": "Parti da Casate (Colazza), a circa 558 m. Qui partono i segnavia bianco-rossi del sentiero VE2.",
   "Follow the signs for waymarked path VE2 past Alpe Brasciaut(Alpe Brizzaldi) and Bocchetta Borsaga to Cappella del Vago. Come back the same way.": "Segui i segnavia del sentiero VE2 passando per Alpe Brasciaut(Alpe Brizzaldi) e Bocchetta Borsaga fino alla Cappella del Vago. Torna per la stessa via.",
   "Waymarked path VE2 signs at Casate; Alpe Brasciaut(Alpe Brizzaldi); Bocchetta Borsaga; Cappella del Vago; back the same way.": "Segnavia del sentiero VE2 a Casate; Alpe Brasciaut(Alpe Brizzaldi); Bocchetta Borsaga; Cappella del Vago; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A painted votive shrine near Casate": "Un'edicola votiva dipinta vicino a Casate"
 });

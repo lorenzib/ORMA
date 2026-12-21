@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-cambio-osmcai-r10-monte-ocre",
+  "generatedAt": "2026-12-19T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 15.1,
+    "ascentM": 773,
+    "highestPointM": 2094,
+    "expectedDuration": "6 h",
+    "difficulty": "Hard",
+    "shadePercent": 14
+  },
+  "trailhead": {
+    "lat": 42.225749,
+    "lng": 13.482815,
+    "label": "La Cona, where CAI path R10 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Lucoli asks for dogs on a lead on streets and in areas open to the public.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-19",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Ocre from La Cona": "Monte Ocre da La Cona",
+    "La Cona, where CAI path R10 begins": "La Cona, dove inizia il sentiero CAI R10",
+    "Lucoli asks for dogs on a lead on streets and in areas open to the public.": "Lucoli chiede i cani al guinzaglio sulle strade e nelle aree aperte al pubblico.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 4.2 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 4,2 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

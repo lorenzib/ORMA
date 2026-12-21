@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Jouvenceaux, Sauze d'Oulx, where waymarked path 734 starts": "Jouvenceaux, Sauze d'Oulx, dove parte il sentiero 734",
-  "Route map of Tachier from Jouvenceaux: its line and its climb, drawn by ORMA": "Mappa del percorso Da Jouvenceaux a Tachier: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel among larches on the path above Oulx": "Una piccola cappella in pietra tra i larici sul sentiero sopra Oulx",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Jouvenceaux (Sauze d'Oulx), at about 1,371 m. The red and white signs for waymarked path 734 start here.": "Parti da Jouvenceaux (Sauze d'Oulx), a circa 1.371 m. Qui partono i segnavia bianco-rossi del sentiero 734.",
   "Follow the signs for waymarked path 734 past Cappella di Sant'Antonio abate and Malafosse Alta to Tachier. Come back the same way.": "Segui i segnavia del sentiero 734 passando per Cappella di Sant'Antonio abate e Malafosse Alta fino a Tachier. Torna per la stessa via.",
   "Waymarked path 734 signs at Jouvenceaux; Cappella di Sant'Antonio abate; Malafosse Alta; Tachier; back the same way.": "Segnavia del sentiero 734 a Jouvenceaux; Cappella di Sant'Antonio abate; Malafosse Alta; Tachier; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Santa Maddalena": "La cappella di Santa Maddalena"
 });

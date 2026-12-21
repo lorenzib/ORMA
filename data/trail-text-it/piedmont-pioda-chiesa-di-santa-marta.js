@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pioda, Bannio Anzino, where waymarked path B15B starts": "Pioda, Bannio Anzino, dove parte il sentiero B15B",
-  "Route map of Chiesa di Santa Marta from Pioda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pioda alla Chiesa di Santa Marta: il tracciato e la salita, disegnati da ORMA",
+  "A white Way of the Cross chapel with a painted scene behind glass, at the edge of the woods": "Una cappella bianca della Via Crucis con una scena dipinta dietro il vetro, al margine del bosco",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pioda (Bannio Anzino), at about 540 m; there is a car park. The red and white signs for waymarked path B15B start here.": "Parti da Pioda (Bannio Anzino), a circa 540 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B15B.",
   "Follow the signs for waymarked path B15B past Oratorio della Madonna della neve, Chiesa parrocchiale di San Bartolomeo and Chiesa della Beata Vergine Annunziata to Chiesa di Santa Marta. Come back the same way.": "Segui i segnavia del sentiero B15B passando per Oratorio della Madonna della neve, Chiesa parrocchiale di San Bartolomeo e Chiesa della Beata Vergine Annunziata fino alla Chiesa di Santa Marta. Torna per la stessa via.",
   "Waymarked path B15B signs at Pioda; Oratorio della Madonna della neve; Chiesa parrocchiale di San Bartolomeo; Chiesa della Beata Vergine Annunziata; Chiesa di Santa Marta; back the same way.": "Segnavia del sentiero B15B a Pioda; Oratorio della Madonna della neve; Chiesa parrocchiale di San Bartolomeo; Chiesa della Beata Vergine Annunziata; Chiesa di Santa Marta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A Way of the Cross chapel at Bannio": "Una cappella della Via Crucis a Bannio"
 });
