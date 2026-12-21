@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Trieste asks for dogs on a lead in places open to the public": "Trieste chiede i cani al guinzaglio nei luoghi aperti al pubblico",
   "Forest track": "Strada forestale",
   "The car park at Sella di Banne": "Il parcheggio della Sella di Banne",
-  "Route map of Valico di Monte Spaccato from Sella di Banne: its line and its climb, drawn by ORMA": "Mappa del percorso Valico di Monte Spaccato da Sella di Banne: il tracciato e la salita, disegnati da ORMA",
+  "A city spreading down wooded hills to a calm blue sea under a clear sky": "Una città che scende da colline boscose verso un mare azzurro e calmo sotto un cielo limpido",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Sella di Banne (about 365 m), where CAI path 18 begins.": "Parti dal parcheggio della Sella di Banne (circa 365 m), dove inizia il sentiero CAI 18.",
   "Follow the red and white signs for CAI path 18 towards Valico di Monte Spaccato. On the way the path passes Grotta sul Monte Calvo (Ingresso 2) after about 0.3 km. It reaches Valico di Monte Spaccato (about 420 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 18 in direzione del Valico di Monte Spaccato. Lungo il percorso il sentiero passa per la Grotta sul Monte Calvo (Ingresso 2) dopo circa 0,3 km. Arriva al Valico di Monte Spaccato (circa 420 m) dopo 3,5 km. Torna per la stessa via.",
   "CAI 18 signs from Sella di Banne; past Grotta sul Monte Calvo (Ingresso 2); on to Valico di Monte Spaccato; back the same way.": "Segnavia CAI 18 dalla Sella di Banne; oltre la Grotta sul Monte Calvo (Ingresso 2); fino al Valico di Monte Spaccato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Trieste and its gulf from the path below the Monte Spaccato pass": "Trieste e il suo golfo dal sentiero sotto il valico di Monte Spaccato"
 });

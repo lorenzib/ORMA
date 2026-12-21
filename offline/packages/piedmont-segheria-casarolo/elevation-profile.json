@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-segheria-casarolo",
+  "distanceKm": 6.4,
+  "ascentM": 798,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 977
+    },
+    {
+      "km": 0.5,
+      "elev": 1055
+    },
+    {
+      "km": 1,
+      "elev": 1184
+    },
+    {
+      "km": 1.5,
+      "elev": 1268
+    },
+    {
+      "km": 2,
+      "elev": 1377
+    },
+    {
+      "km": 2.5,
+      "elev": 1543
+    },
+    {
+      "km": 2.9,
+      "elev": 1695
+    },
+    {
+      "km": 3.2,
+      "elev": 1777
+    },
+    {
+      "km": 3.3,
+      "elev": 1754
+    },
+    {
+      "km": 3.8,
+      "elev": 1603
+    },
+    {
+      "km": 4.3,
+      "elev": 1432
+    },
+    {
+      "km": 4.8,
+      "elev": 1290
+    },
+    {
+      "km": 5.3,
+      "elev": 1250
+    },
+    {
+      "km": 5.8,
+      "elev": 1099
+    },
+    {
+      "km": 6.3,
+      "elev": 980
+    },
+    {
+      "km": 6.4,
+      "elev": 977
+    }
+  ]
+}

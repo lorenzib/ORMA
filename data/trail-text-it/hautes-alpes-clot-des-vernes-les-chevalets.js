@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Clot des Vernes, Crots, where the waymarked path starts": "Clot des Vernes, Crots, dove parte il sentiero segnato",
-  "Route map of Les Chevalets from Clot des Vernes: its line and its climb, drawn by ORMA": "Mappa del percorso Da Clot des Vernes a Les Chevalets: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track and an earth path splitting among tall slender pines and spruces": "Una pista di ghiaia e un sentiero di terra che si dividono tra pini e abeti alti e sottili",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Clot des Vernes (Crots), at about 1,183 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Clot des Vernes (Crots), a circa 1.183 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Chevalets. The path climbs about 160 m to Les Chevalets, at about 1,340 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Chevalets. Si sale di circa 160 m fino a Les Chevalets, a circa 1.340 m. Torna per la stessa via.",
   "The waymarked path signs at Clot des Vernes; Les Chevalets; back the same way.": "Segnavia del sentiero segnato a Clot des Vernes; Les Chevalets; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A fork in the forest on the way to Les Chevalets": "Un bivio nel bosco sulla strada per Les Chevalets"
 });

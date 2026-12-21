@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Rozzo, Borgosesia, where waymarked path 745 starts": "Rozzo, Borgosesia, dove parte il sentiero 745",
-  "Route map of Monte San Grato from Rozzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rozzo al Monte San Grato: il tracciato e la salita, disegnati da ORMA",
+  "The painted front of a small church, with frescoed saints around its wooden door": "La facciata affrescata di una piccola chiesa, con santi dipinti intorno al portone di legno",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rozzo (Borgosesia), at about 389 m. The red and white signs for waymarked path 745 start here.": "Parti da Rozzo (Borgosesia), a circa 389 m. Qui partono i segnavia bianco-rossi del sentiero 745.",
   "Follow the signs for waymarked path 745 past Chiesa di Santa Maria Assunta, Frasca, Orlongo and Alpe del Frate to Monte San Grato. Come back the same way.": "Segui i segnavia del sentiero 745 passando per Chiesa di Santa Maria Assunta, Frasca, Orlongo e Alpe del Frate fino al Monte San Grato. Torna per la stessa via.",
   "Waymarked path 745 signs at Rozzo; Chiesa di Santa Maria Assunta; Frasca; Orlongo; Alpe del Frate; Monte San Grato; back the same way.": "Segnavia del sentiero 745 a Rozzo; Chiesa di Santa Maria Assunta; Frasca; Orlongo; Alpe del Frate; Monte San Grato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santi Gaudenzio e Biagio at Orlongo": "La chiesa dei Santi Gaudenzio e Biagio a Orlongo"
 });
