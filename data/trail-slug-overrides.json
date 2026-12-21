@@ -19627,6 +19627,86 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "piedmont-ry-uccello": {
+      "name": "Uccello from Ry",
+      "slug": "uccello-from-ry",
+      "gloss": "waymarked path B35 from Ry up across open slopes and pastures past Casale, Gallina - Ceresito, Ramer and Uccello to Uccello, and back the same way"
+    },
+    "piedmont-piana-di-fornero-monte-mazzoccone": {
+      "name": "Monte Mazzoccone from Piana di Fornero",
+      "slug": "monte-mazzoccone-from-piana-di-fornero",
+      "gloss": "waymarked path Z03 from Piana di Fornero up through the woods past Colle di Stobj to Monte Mazzoccone, and back the same way"
+    },
+    "lombardy-castellaccio-fasolin": {
+      "name": "Fasolin from Castellaccio",
+      "slug": "fasolin-from-castellaccio",
+      "gloss": "waymarked path 427 from Castellaccio up across open slopes and pastures past Ca' de Campo and Fasolin to Fasolin, and back the same way"
+    },
+    "piedmont-frassinetto-pont-canavese": {
+      "name": "Pont Canavese from Frassinetto",
+      "slug": "pont-canavese-from-frassinetto",
+      "gloss": "waymarked path 650 from Frassinetto up across open slopes and pastures past Chiapinetto and Santa Croce to Pont Canavese, and back the same way"
+    },
+    "lombardy-muronico-cappella-dell-immacolata": {
+      "name": "Cappella dell'Immacolata from Muronico",
+      "slug": "cappella-dell-immacolata-from-muronico",
+      "gloss": "waymarked path 835 from Muronico up across open slopes and pastures to Cappella dell'Immacolata, and back the same way"
+    },
+    "lombardy-bissaga-parlasco": {
+      "name": "Parlasco from Bissaga",
+      "slug": "parlasco-from-bissaga",
+      "gloss": "waymarked path 674 from Bissaga up across open slopes and pastures to Parlasco, and back the same way"
+    },
+    "piedmont-prabernardo-rifugio-citta-di-novara": {
+      "name": "Rifugio Città di Novara from Prabernardo",
+      "slug": "rifugio-citta-di-novara-from-prabernardo",
+      "gloss": "waymarked path SI from Prabernardo up through woods and clearings past Prabernardo, Cappella di San Giovanni Battista, Chiesa parrocchiale di San Lorenzo and Alpi di Campo to Rifugio Città di Novara, and back the same way"
+    },
+    "lombardy-carpio-monumento-ai-caduti": {
+      "name": "Monumento ai Caduti from Carpio",
+      "slug": "monumento-ai-caduti-from-carpio",
+      "gloss": "waymarked path 479 from Carpio up across open slopes and pastures past La Pradell, Chiesa di San Giovanni Battista and Boarezzo to Monumento ai Caduti, and back the same way"
+    },
+    "piedmont-la-cassa-truc-di-miola": {
+      "name": "Truc di Miola from La Cassa",
+      "slug": "truc-di-miola-from-la-cassa",
+      "gloss": "CAI path 008 from La Cassa along through the woods past Chiesa di San Lorenzo Martire and Costa Bella to Truc di Miola, and back the same way"
+    },
+    "aosta-arbaz-cogne": {
+      "name": "Cogne from Arbaz",
+      "slug": "cogne-from-arbaz",
+      "gloss": "waymarked path 33 from Arbaz along through the woods to Cogne, and back the same way"
+    },
+    "lombardy-viggiu-monte-pravello": {
+      "name": "Monte Pravello from Viggiù",
+      "slug": "monte-pravello-from-viggiu",
+      "gloss": "waymarked path 460 from Viggiù up across open slopes and pastures past Chiesa della Beata Vergine del Rosario, Chiesa Parrocchiale di Santo Stefano, Chiesa di Santa Maria Nascente and Rezzara to Monte Pravello, and back the same way"
+    },
+    "piedmont-crego-piani-di-aleccio": {
+      "name": "Piani di Aleccio from Crego",
+      "slug": "piani-di-aleccio-from-crego",
+      "gloss": "waymarked path G06 from Crego up through the woods to Piani di Aleccio, and back the same way"
+    },
+    "lombardy-isolo-monte-poffe": {
+      "name": "Monte Poffe from Isolo",
+      "slug": "monte-poffe-from-isolo",
+      "gloss": "waymarked path 467 from Isolo up through the woods past Costa Pirla, Chiesa di San Gaetano, Chiese and Roccolone to Monte Poffe, and back the same way"
+    },
+    "lombardy-baita-san-gemolo-cappella-s-maria-della-croce": {
+      "name": "Cappella S. Maria della Croce from Baita San Gemolo",
+      "slug": "cappella-s-maria-della-croce-from-baita-san-gemolo",
+      "gloss": "waymarked path 476 from Baita San Gemolo up across open slopes and pastures past Passo del Vescovo, Madonna delle Grazie and Montallegro to Cappella S. Maria della Croce, and back the same way"
+    },
+    "lombardy-arcisate-passo-del-vescovo": {
+      "name": "Passo del Vescovo from Arcisate",
+      "slug": "passo-del-vescovo-from-arcisate",
+      "gloss": "waymarked path 475A from Arcisate up across open slopes and pastures past Lazzaretto and Madonna delle Grazie to Passo del Vescovo, and back the same way"
+    },
+    "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita": {
+      "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
+      "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
+      "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
     }
   }
 }

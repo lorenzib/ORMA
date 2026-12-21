@@ -326,6 +326,11 @@
       "noSunShare": 0.09,
       "points": 11
     },
+    "aosta-arbaz-cogne": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 15
+    },
     "aosta-arcesaz-cappella-di-san-giacomo": {
       "hours": 2.9,
       "noSunShare": 0,
@@ -7536,6 +7541,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "lombardy-arcisate-passo-del-vescovo": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 18
+    },
     "lombardy-artesso-monte-legnoncino": {
       "hours": 3.8,
       "noSunShare": 0.4,
@@ -7565,6 +7575,11 @@
       "hours": 3.7,
       "noSunShare": 0,
       "points": 18
+    },
+    "lombardy-baita-san-gemolo-cappella-s-maria-della-croce": {
+      "hours": 5.1,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "lombardy-baite-barresi-passo-del-gandazzo": {
       "hours": 3.1,
@@ -7615,6 +7630,11 @@
       "hours": 4.7,
       "noSunShare": 0.2,
       "points": 20
+    },
+    "lombardy-bissaga-parlasco": {
+      "hours": 3.6,
+      "noSunShare": 0,
+      "points": 13
     },
     "lombardy-bistro-pozza-monte-barzena": {
       "hours": 5.1,
@@ -7886,6 +7906,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "lombardy-carpio-monumento-ai-caduti": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-carvanno-passo-del-cul-loop": {
       "hours": 7.2,
       "noSunShare": 0,
@@ -7970,6 +7995,11 @@
       "hours": 0,
       "noSunShare": 1,
       "points": 14
+    },
+    "lombardy-castellaccio-fasolin": {
+      "hours": 0.2,
+      "noSunShare": 0.8,
+      "points": 20
     },
     "lombardy-castellana-roccolo-delle-pozzette": {
       "hours": 1.9,
@@ -8476,6 +8506,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "lombardy-isolo-monte-poffe": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-l-opol-croce-di-pezzolo": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -8764,6 +8799,11 @@
     "lombardy-mulino-ca-rovellasca": {
       "hours": 4.2,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-muronico-cappella-dell-immacolata": {
+      "hours": 6.5,
+      "noSunShare": 0,
       "points": 20
     },
     "lombardy-narozz-culcinera": {
@@ -9299,6 +9339,11 @@
     "lombardy-ponte-giurino-ca-canzo-valpiana": {
       "hours": 3.7,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita": {
+      "hours": 6.1,
+      "noSunShare": 0,
       "points": 20
     },
     "lombardy-ponte-palo-monte-pagano": {
@@ -10000,6 +10045,11 @@
       "hours": 0.5,
       "noSunShare": 0.75,
       "points": 16
+    },
+    "lombardy-viggiu-monte-pravello": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
     },
     "lombardy-vigolo-chiesina-di-san-rocco": {
       "hours": 5.4,
@@ -12731,6 +12781,11 @@
       "noSunShare": 0,
       "points": 16
     },
+    "piedmont-crego-piani-di-aleccio": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 19
+    },
     "piedmont-cresti-alpe-arnegher": {
       "hours": 4.5,
       "noSunShare": 0.2,
@@ -12961,6 +13016,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "piedmont-frassinetto-pont-canavese": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "piedmont-frassino-collet": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -13189,6 +13249,11 @@
     "piedmont-la-cascina-crotte": {
       "hours": 2.2,
       "noSunShare": 0.2,
+      "points": 20
+    },
+    "piedmont-la-cassa-truc-di-miola": {
+      "hours": 7.2,
+      "noSunShare": 0,
       "points": 20
     },
     "piedmont-la-fabbrica-alpe-praias": {
@@ -13936,6 +14001,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "piedmont-piana-di-fornero-monte-mazzoccone": {
+      "hours": 3,
+      "noSunShare": 0.3,
+      "points": 20
+    },
     "piedmont-pianaccia-madonna-con-santi": {
       "hours": 4.9,
       "noSunShare": 0,
@@ -14110,6 +14180,11 @@
       "hours": 8.3,
       "noSunShare": 0,
       "points": 14
+    },
+    "piedmont-prabernardo-rifugio-citta-di-novara": {
+      "hours": 2.3,
+      "noSunShare": 0.5,
+      "points": 20
     },
     "piedmont-pradleves-san-bartolomeo-e-san-giovanni": {
       "hours": 4.7,
@@ -14415,6 +14490,11 @@
       "hours": 8,
       "noSunShare": 0,
       "points": 14
+    },
+    "piedmont-ry-uccello": {
+      "hours": 8.2,
+      "noSunShare": 0,
+      "points": 20
     },
     "piedmont-sabbia-alpe-corti": {
       "hours": 5,
