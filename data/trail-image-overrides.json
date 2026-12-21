@@ -1082,6 +1082,21 @@
       }
     },
     {
+      "id": "antrodoco-osmcai-410a-chiesetta-degli-alpini",
+      "approvedReviewId": "orma-route-map-antrodoco-osmcai-410a-chiesetta-degli-alpini",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/antrodoco-osmcai-410a-chiesetta-degli-alpini-route-map.jpg",
+        "heroImage": "images/trails/antrodoco-osmcai-410a-chiesetta-degli-alpini-route-map.jpg",
+        "imageAlt": "Route map of Chiesetta degli Alpini from Rapelle: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "aosta-ampaillan-sainte-colombe",
       "approvedReviewId": "commons-aosta-ampaillan-sainte-colombe-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -10202,6 +10217,21 @@
       }
     },
     {
+      "id": "cervara-di-roma-osmcai-663-campaegli",
+      "approvedReviewId": "orma-route-map-cervara-di-roma-osmcai-663-campaegli",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cervara-di-roma-osmcai-663-campaegli-route-map.jpg",
+        "heroImage": "images/trails/cervara-di-roma-osmcai-663-campaegli-route-map.jpg",
+        "imageAlt": "Route map of Campaegli loop from Campaegli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "ch-oa-11807480",
       "approvedReviewId": "orma-route-map-ch-oa-11807480",
       "approvedAt": "2026-12-16T18:00:00.000Z",
@@ -13773,6 +13803,51 @@
       }
     },
     {
+      "id": "fiamignano-osmcai-493-colle-peschioso",
+      "approvedReviewId": "orma-route-map-fiamignano-osmcai-493-colle-peschioso",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiamignano-osmcai-493-colle-peschioso-route-map.jpg",
+        "heroImage": "images/trails/fiamignano-osmcai-493-colle-peschioso-route-map.jpg",
+        "imageAlt": "Route map of Colle Peschioso loop from Brusciano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fiamignano-osmcai-493a-colle-ciccone",
+      "approvedReviewId": "orma-route-map-fiamignano-osmcai-493a-colle-ciccone",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiamignano-osmcai-493a-colle-ciccone-route-map.jpg",
+        "heroImage": "images/trails/fiamignano-osmcai-493a-colle-ciccone-route-map.jpg",
+        "imageAlt": "Route map of Colle Ciccone from Sant'Angelo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "fiamignano-osmcai-496-lago-del-salto",
+      "approvedReviewId": "orma-route-map-fiamignano-osmcai-496-lago-del-salto",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fiamignano-osmcai-496-lago-del-salto-route-map.jpg",
+        "heroImage": "images/trails/fiamignano-osmcai-496-lago-del-salto-route-map.jpg",
+        "imageAlt": "Route map of Lago del Salto from Peschieta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "fiave-sat-o406-rifugio-monte-san-pietro",
       "approvedReviewId": "orma-route-map-fiave-sat-o406-rifugio-monte-san-pietro",
       "approvedAt": "2026-12-10T21:00:00.000Z",
@@ -15818,6 +15893,51 @@
         "imageIcon": "images/trails/grindelwald-bussalp-bort-route-map.jpg",
         "heroImage": "images/trails/grindelwald-bussalp-bort-route-map.jpg",
         "imageAlt": "Route map of From the Bussalp to Bort above Grindelwald and back: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "guarcino-osmcai-603-campocatino",
+      "approvedReviewId": "orma-route-map-guarcino-osmcai-603-campocatino",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/guarcino-osmcai-603-campocatino-route-map.jpg",
+        "heroImage": "images/trails/guarcino-osmcai-603-campocatino-route-map.jpg",
+        "imageAlt": "Route map of Campocatino from Colle Pannunzio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "guarcino-osmcai-692c-bocca-della-selva",
+      "approvedReviewId": "orma-route-map-guarcino-osmcai-692c-bocca-della-selva",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/guarcino-osmcai-692c-bocca-della-selva-route-map.jpg",
+        "heroImage": "images/trails/guarcino-osmcai-692c-bocca-della-selva-route-map.jpg",
+        "imageAlt": "Route map of Bocca della Selva from Ponte San Teodoro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "guarcino-osmcai-vf-campo-catino",
+      "approvedReviewId": "orma-route-map-guarcino-osmcai-vf-campo-catino",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/guarcino-osmcai-vf-campo-catino-route-map.jpg",
+        "heroImage": "images/trails/guarcino-osmcai-vf-campo-catino-route-map.jpg",
+        "imageAlt": "Route map of Via dei Fiori loop from Campo Catino: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -39591,6 +39711,66 @@
       }
     },
     {
+      "id": "pescorocchiano-osmcai-482b-prati-san-lorenzo",
+      "approvedReviewId": "orma-route-map-pescorocchiano-osmcai-482b-prati-san-lorenzo",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/pescorocchiano-osmcai-482b-prati-san-lorenzo-route-map.jpg",
+        "heroImage": "images/trails/pescorocchiano-osmcai-482b-prati-san-lorenzo-route-map.jpg",
+        "imageAlt": "Route map of Prati San Lorenzo from Sant'Elpidio: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "petrella-salto-osmcai-498a-monte-marelli",
+      "approvedReviewId": "orma-route-map-petrella-salto-osmcai-498a-monte-marelli",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/petrella-salto-osmcai-498a-monte-marelli-route-map.jpg",
+        "heroImage": "images/trails/petrella-salto-osmcai-498a-monte-marelli-route-map.jpg",
+        "imageAlt": "Route map of Monte Marelli from Piano dell'Aquilente: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "petrella-salto-osmcai-499-lago-della-petrella",
+      "approvedReviewId": "orma-route-map-petrella-salto-osmcai-499-lago-della-petrella",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/petrella-salto-osmcai-499-lago-della-petrella-route-map.jpg",
+        "heroImage": "images/trails/petrella-salto-osmcai-499-lago-della-petrella-route-map.jpg",
+        "imageAlt": "Route map of Lago della Petrella from Staffoli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "petrella-salto-osmcai-499a-grotta-di-san-nicola",
+      "approvedReviewId": "orma-route-map-petrella-salto-osmcai-499a-grotta-di-san-nicola",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/petrella-salto-osmcai-499a-grotta-di-san-nicola-route-map.jpg",
+        "heroImage": "images/trails/petrella-salto-osmcai-499a-grotta-di-san-nicola-route-map.jpg",
+        "imageAlt": "Route map of Grotta di San Nicola from Grotta di San Michele: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "pettorano-sul-gizio-osmcai-t5-fonte-pacile",
       "approvedReviewId": "orma-route-map-pettorano-sul-gizio-osmcai-t5-fonte-pacile",
       "approvedAt": "2026-12-20T11:12:00.000Z",
@@ -59166,6 +59346,21 @@
       }
     },
     {
+      "id": "sambuci-osmcai-562-saracinesco",
+      "approvedReviewId": "orma-route-map-sambuci-osmcai-562-saracinesco",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sambuci-osmcai-562-saracinesco-route-map.jpg",
+        "heroImage": "images/trails/sambuci-osmcai-562-saracinesco-route-map.jpg",
+        "imageAlt": "Route map of Saracinesco from Sanbuci: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "san-benedetto-in-perillis-osmcai-575-colle-acquare",
       "approvedReviewId": "orma-route-map-san-benedetto-in-perillis-osmcai-575-colle-acquare",
       "approvedAt": "2026-12-19T12:50:00.000Z",
@@ -59487,6 +59682,36 @@
         "imageIcon": "images/trails/santorso-osmcai-457a-pra-minore-route-map.jpg",
         "heroImage": "images/trails/santorso-osmcai-457a-pra-minore-route-map.jpg",
         "imageAlt": "Route map of Prà Minore from Cava di Pietra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saracinesco-osmcai-561-saracinesco",
+      "approvedReviewId": "orma-route-map-saracinesco-osmcai-561-saracinesco",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saracinesco-osmcai-561-saracinesco-route-map.jpg",
+        "heroImage": "images/trails/saracinesco-osmcai-561-saracinesco-route-map.jpg",
+        "imageAlt": "Route map of Saracinesco from Anticoli Corrado: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "saracinesco-osmcai-563-cerreto-laziale",
+      "approvedReviewId": "orma-route-map-saracinesco-osmcai-563-cerreto-laziale",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/saracinesco-osmcai-563-cerreto-laziale-route-map.jpg",
+        "heroImage": "images/trails/saracinesco-osmcai-563-cerreto-laziale-route-map.jpg",
+        "imageAlt": "Route map of Cerreto Laziale from Saracinesco: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -62189,6 +62414,81 @@
         "imageIcon": "images/trails/storo-sat-o443-fienili-di-spessa-route-map.jpg",
         "heroImage": "images/trails/storo-sat-o443-fienili-di-spessa-route-map.jpg",
         "imageAlt": "Route map of Fienili di Spessa from Ponte Regà: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "subiaco-osmcai-671b-morra-ferogna",
+      "approvedReviewId": "orma-route-map-subiaco-osmcai-671b-morra-ferogna",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/subiaco-osmcai-671b-morra-ferogna-route-map.jpg",
+        "heroImage": "images/trails/subiaco-osmcai-671b-morra-ferogna-route-map.jpg",
+        "imageAlt": "Route map of Morra Ferogna from Iegli: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "subiaco-osmcai-671c-le-valli",
+      "approvedReviewId": "orma-route-map-subiaco-osmcai-671c-le-valli",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/subiaco-osmcai-671c-le-valli-route-map.jpg",
+        "heroImage": "images/trails/subiaco-osmcai-671c-le-valli-route-map.jpg",
+        "imageAlt": "Route map of Le Valli from Contrada Barili: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "subiaco-osmcai-672a-livata",
+      "approvedReviewId": "orma-route-map-subiaco-osmcai-672a-livata",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/subiaco-osmcai-672a-livata-route-map.jpg",
+        "heroImage": "images/trails/subiaco-osmcai-672a-livata-route-map.jpg",
+        "imageAlt": "Route map of Fonte Acquaviva loop from Livata: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "subiaco-osmcai-672c-livata",
+      "approvedReviewId": "orma-route-map-subiaco-osmcai-672c-livata",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/subiaco-osmcai-672c-livata-route-map.jpg",
+        "heroImage": "images/trails/subiaco-osmcai-672c-livata-route-map.jpg",
+        "imageAlt": "Route map of Livata loop from Livata: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "subiaco-osmcai-673d-monte-autore",
+      "approvedReviewId": "orma-route-map-subiaco-osmcai-673d-monte-autore",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/subiaco-osmcai-673d-monte-autore-route-map.jpg",
+        "heroImage": "images/trails/subiaco-osmcai-673d-monte-autore-route-map.jpg",
+        "imageAlt": "Route map of Monte Autore from Campo dell'Osso: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -67717,6 +68017,21 @@
       }
     },
     {
+      "id": "vallepietra-osmcai-683b-colle-campitellino",
+      "approvedReviewId": "orma-route-map-vallepietra-osmcai-683b-colle-campitellino",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/vallepietra-osmcai-683b-colle-campitellino-route-map.jpg",
+        "heroImage": "images/trails/vallepietra-osmcai-683b-colle-campitellino-route-map.jpg",
+        "imageAlt": "Route map of Colle Campitellino from Vallepietra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "vallepietra-osmcai-685-piazzale-della-ss-trinita",
       "approvedReviewId": "orma-route-map-vallepietra-osmcai-685-piazzale-della-ss-trinita",
       "approvedAt": "2026-12-19T12:50:00.000Z",
@@ -68496,6 +68811,21 @@
       }
     },
     {
+      "id": "varco-sabino-osmcai-337-la-cimata",
+      "approvedReviewId": "orma-route-map-varco-sabino-osmcai-337-la-cimata",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/varco-sabino-osmcai-337-la-cimata-route-map.jpg",
+        "heroImage": "images/trails/varco-sabino-osmcai-337-la-cimata-route-map.jpg",
+        "imageAlt": "Route map of La Cimata from Rigatti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo",
       "approvedReviewId": "orma-route-map-velo-d-astico-cai-vi463-passo-colletto-grande-di-velo",
       "approvedAt": "2026-12-11T01:00:00.000Z",
@@ -68855,6 +69185,21 @@
         "imageIcon": "images/trails/vermiglio-sat-o111a-passo-del-tonale-route-map.jpg",
         "heroImage": "images/trails/vermiglio-sat-o111a-passo-del-tonale-route-map.jpg",
         "imageAlt": "Route map of Passo del Tonale from Ospizio San Bartolomeo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "veroli-osmcai-616a-prato-di-campoli",
+      "approvedReviewId": "orma-route-map-veroli-osmcai-616a-prato-di-campoli",
+      "approvedAt": "2026-12-21T16:12:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/veroli-osmcai-616a-prato-di-campoli-route-map.jpg",
+        "heroImage": "images/trails/veroli-osmcai-616a-prato-di-campoli-route-map.jpg",
+        "imageAlt": "Route map of Prato di Campoli from Forca Palomba: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

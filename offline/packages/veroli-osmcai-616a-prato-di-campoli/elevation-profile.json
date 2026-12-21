@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "veroli-osmcai-616a-prato-di-campoli",
+  "distanceKm": 3.2,
+  "ascentM": 391,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1136
+    },
+    {
+      "km": 0.3,
+      "elev": 1181
+    },
+    {
+      "km": 0.5,
+      "elev": 1224
+    },
+    {
+      "km": 0.7,
+      "elev": 1297
+    },
+    {
+      "km": 1,
+      "elev": 1366
+    },
+    {
+      "km": 1.3,
+      "elev": 1433
+    },
+    {
+      "km": 1.5,
+      "elev": 1487
+    },
+    {
+      "km": 1.6,
+      "elev": 1531
+    },
+    {
+      "km": 1.7,
+      "elev": 1496
+    },
+    {
+      "km": 2,
+      "elev": 1446
+    },
+    {
+      "km": 2.2,
+      "elev": 1374
+    },
+    {
+      "km": 2.5,
+      "elev": 1305
+    },
+    {
+      "km": 2.7,
+      "elev": 1235
+    },
+    {
+      "km": 3,
+      "elev": 1181
+    },
+    {
+      "km": 3.2,
+      "elev": 1137
+    }
+  ]
+}

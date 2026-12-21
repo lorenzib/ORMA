@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fiamignano-osmcai-496-lago-del-salto",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 418,
+    "highestPointM": 866,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 42.243513,
+    "lng": 13.152038,
+    "label": "Peschieta, where CAI path 496 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago del Salto from Peschieta": "Lago del Salto da Peschieta",
+    "Peschieta, where CAI path 496 begins": "Peschieta, dove inizia il sentiero CAI 496",
+    "About 4.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 4,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

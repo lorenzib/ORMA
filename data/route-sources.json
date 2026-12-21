@@ -35841,6 +35841,190 @@
       "quote": "Itinéraire balisé «Via Aurelia, Théoule - Col Notre-Dame» · FFRP (réseau GR) · OpenStreetMap relation 15966602",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "subiaco-osmcai-671b-morra-ferogna": {
+      "url": "https://www.openstreetmap.org/relation/12040386",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Iegli – Morra Ferogna",
+      "quote": "Club Alpino Italiano · sentiero 671B · Iegli – Morra Ferogna",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "saracinesco-osmcai-563-cerreto-laziale": {
+      "url": "https://www.openstreetmap.org/relation/13315077",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Saracinesco – Cerreto Laziale",
+      "quote": "Sezione CAI Tivoli · sentiero 563 · Cerreto Laziale-Saracinesco",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "sambuci-osmcai-562-saracinesco": {
+      "url": "https://www.openstreetmap.org/relation/14235218",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sanbuci – Saracinesco",
+      "quote": "Sez. CAI Tivoli · sentiero 562 · Sanbuci - Saracinesco",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "saracinesco-osmcai-561-saracinesco": {
+      "url": "https://www.openstreetmap.org/relation/14236696",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Anticoli Corrado – Saracinesco",
+      "quote": "CAI Tivoli · sentiero 561 · Saracinesco-Anticoli Corrado",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "subiaco-osmcai-671c-le-valli": {
+      "url": "https://www.openstreetmap.org/relation/14248062",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Contrada Barili – Le Valli",
+      "quote": "PNR dei Monti Simbruini · sentiero 671C · Contrada Barili-Le Valli (Campegli)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "subiaco-osmcai-672c-livata": {
+      "url": "https://www.openstreetmap.org/relation/12036002",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Livata",
+      "quote": "Club Alpino Italiano · sentiero 672C · Livata – Livata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "vallepietra-osmcai-683b-colle-campitellino": {
+      "url": "https://www.openstreetmap.org/relation/12088735",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vallepietra – Colle Campitellino",
+      "quote": "Parco Naturale Regionale Monti Simbruini · sentiero 683B · Vallepietra-Colle Campitellino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "guarcino-osmcai-vf-campo-catino": {
+      "url": "https://www.openstreetmap.org/relation/12118327",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campo Catino",
+      "quote": "Club Alpino Italiano · sentiero VF · Via dei Fiori",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "subiaco-osmcai-672a-livata": {
+      "url": "https://www.openstreetmap.org/relation/12142118",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Livata",
+      "quote": "Club Alpino Italiano · sentiero 672A · Livata – Livata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "subiaco-osmcai-673d-monte-autore": {
+      "url": "https://www.openstreetmap.org/relation/12142200",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campo dell'Osso – Monte Autore",
+      "quote": "Club Alpino Italiano · sentiero 673D · Campo dell'Osso – Monte Autore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "guarcino-osmcai-603-campocatino": {
+      "url": "https://www.openstreetmap.org/relation/12165095",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Colle Pannunzio – Campocatino",
+      "quote": "Sezione CAI di Alatri · sentiero 603 · Colle Pannunzio - Sorgenti Vermicano - Campocatino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "cervara-di-roma-osmcai-663-campaegli": {
+      "url": "https://www.openstreetmap.org/relation/12252556",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campaegli",
+      "quote": "Ente Parco Simbruini · sentiero 663 · Campaegli – Campaegli",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "veroli-osmcai-616a-prato-di-campoli": {
+      "url": "https://www.openstreetmap.org/relation/12499280",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Forca Palomba – Prato di Campoli",
+      "quote": "Sezione CAI di Frosinone · sentiero 616A · Prato Di Campoli - Forca Palomba - Salita per la Valle delle Vacche",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "guarcino-osmcai-692c-bocca-della-selva": {
+      "url": "https://www.openstreetmap.org/relation/12594635",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Ponte San Teodoro – Bocca della Selva",
+      "quote": "Sezione CAI ALATRI · sentiero 692C · Arco di Trevi - Santa Maria della Portella - Ponte di San Teodoro",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "petrella-salto-osmcai-499-lago-della-petrella": {
+      "url": "https://www.openstreetmap.org/relation/12675727",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Staffoli – Lago della Petrella",
+      "quote": "Club Alpino Italiano · sentiero 499 · Staffoli-Lago della Petrella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "petrella-salto-osmcai-499a-grotta-di-san-nicola": {
+      "url": "https://www.openstreetmap.org/relation/12677588",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Grotta di San Michele – Grotta di San Nicola",
+      "quote": "Club Alpino Italiano · sentiero 499A · Staffoli-Grotta di San Nicola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "antrodoco-osmcai-410a-chiesetta-degli-alpini": {
+      "url": "https://www.openstreetmap.org/relation/13887303",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rapelle – Chiesetta degli Alpini",
+      "quote": "Club Alpino Italiano · sentiero 410A · Rapelle-chiesetta degli alpini",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "varco-sabino-osmcai-337-la-cimata": {
+      "url": "https://www.openstreetmap.org/relation/14288952",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Rigatti – La Cimata",
+      "quote": "Riserva Naturale Monte Navegna e Monte Cervia · sentiero 337 · Rigatti-La Cimata",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "fiamignano-osmcai-493-colle-peschioso": {
+      "url": "https://www.openstreetmap.org/relation/12674489",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Brusciano",
+      "quote": "Club Alpino Italiano · sentiero 493 · Colle Peschioso",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
+      "url": "https://www.openstreetmap.org/relation/12711167",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sant'Elpidio – Prati San Lorenzo",
+      "quote": "Club Alpino Italiano · sentiero 482B · Sant'Elpidio-Prati San Lorenzo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "fiamignano-osmcai-496-lago-del-salto": {
+      "url": "https://www.openstreetmap.org/relation/12758649",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Peschieta – Lago del Salto",
+      "quote": "Club Alpino Italiano · sentiero 496 · Peschieta-Lago del Salto",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "petrella-salto-osmcai-498a-monte-marelli": {
+      "url": "https://www.openstreetmap.org/relation/13669157",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Piano dell'Aquilente – Monte Marelli",
+      "quote": "Club Alpino Italiano · sentiero 498A · Monte Marelli – Piano dell'Aquilente",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
+    },
+    "fiamignano-osmcai-493a-colle-ciccone": {
+      "url": "https://www.openstreetmap.org/relation/13670646",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sant'Angelo – Colle Ciccone",
+      "quote": "Club Alpino Italiano · sentiero 493A · Colle Ciccone – Sant'Angelo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T16:12:00.000Z"
     }
   }
 }

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "petrella-salto-osmcai-499-lago-della-petrella",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12,
+    "ascentM": 634,
+    "highestPointM": 1392,
+    "expectedDuration": "4 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 64
+  },
+  "trailhead": {
+    "lat": 42.312358,
+    "lng": 13.057138,
+    "label": "Staffoli, where CAI path 499 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Lago della Petrella from Staffoli": "Lago della Petrella da Staffoli",
+    "Staffoli, where CAI path 499 begins": "Staffoli, dove inizia il sentiero CAI 499",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

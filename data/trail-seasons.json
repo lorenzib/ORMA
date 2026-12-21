@@ -1021,6 +1021,18 @@
         "highPoint": 2257
       }
     },
+    "antrodoco-osmcai-410a-chiesetta-degli-alpini": {
+      "highPoint": 1319,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1319
+      }
+    },
     "aosta-ampaillan-sainte-colombe": {
       "highPoint": 924,
       "snow": {
@@ -9086,6 +9098,18 @@
         }
       }
     },
+    "cervara-di-roma-osmcai-663-campaegli": {
+      "highPoint": 1509,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1509
+      }
+    },
     "ch-oa-11807480": {
       "highPoint": 2028,
       "snow": {
@@ -12458,6 +12482,42 @@
         "highPoint": 1472
       }
     },
+    "fiamignano-osmcai-493-colle-peschioso": {
+      "highPoint": 1323,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1323
+      }
+    },
+    "fiamignano-osmcai-493a-colle-ciccone": {
+      "highPoint": 1432,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1432
+      }
+    },
+    "fiamignano-osmcai-496-lago-del-salto": {
+      "highPoint": 866,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 866
+      }
+    },
     "fiave-sat-o406-rifugio-monte-san-pietro": {
       "highPoint": 969,
       "snow": {
@@ -14478,6 +14538,48 @@
           "url": "https://www.outdooractive.com/de/r/23431789",
           "accessedAt": "2026-12-11"
         }
+      }
+    },
+    "guarcino-osmcai-603-campocatino": {
+      "highPoint": 1832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1832
+      }
+    },
+    "guarcino-osmcai-692c-bocca-della-selva": {
+      "highPoint": 967,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 967
+      }
+    },
+    "guarcino-osmcai-vf-campo-catino": {
+      "highPoint": 1892,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1892
       }
     },
     "guardia-monte-finonchio": {
@@ -34789,6 +34891,54 @@
         "highPoint": 1111
       }
     },
+    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
+      "highPoint": 1273,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1273
+      }
+    },
+    "petrella-salto-osmcai-498a-monte-marelli": {
+      "highPoint": 1221,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1221
+      }
+    },
+    "petrella-salto-osmcai-499-lago-della-petrella": {
+      "highPoint": 1392,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1392
+      }
+    },
+    "petrella-salto-osmcai-499a-grotta-di-san-nicola": {
+      "highPoint": 982,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 982
+      }
+    },
     "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
       "highPoint": 983,
       "snow": {
@@ -51339,6 +51489,18 @@
         "highPoint": 465
       }
     },
+    "sambuci-osmcai-562-saracinesco": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
     "san-benedetto-in-perillis-osmcai-575-colle-acquare": {
       "highPoint": 1135,
       "snow": {
@@ -51627,6 +51789,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 767
+      }
+    },
+    "saracinesco-osmcai-561-saracinesco": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
+    "saracinesco-osmcai-563-cerreto-laziale": {
+      "highPoint": 988,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 988
       }
     },
     "sarmede-osmcai-982b-pian-della-loc": {
@@ -54035,6 +54221,69 @@
         ],
         "likelihood": "possible",
         "highPoint": 1298
+      }
+    },
+    "subiaco-osmcai-671b-morra-ferogna": {
+      "highPoint": 1019,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1019
+      }
+    },
+    "subiaco-osmcai-671c-le-valli": {
+      "highPoint": 1373,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1373
+      }
+    },
+    "subiaco-osmcai-672a-livata": {
+      "highPoint": 1581,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1581
+      }
+    },
+    "subiaco-osmcai-672c-livata": {
+      "highPoint": 1440,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1440
+      }
+    },
+    "subiaco-osmcai-673d-monte-autore": {
+      "highPoint": 1829,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1829
       }
     },
     "sulmona-osmcai-353-fonte-sulmontina": {
@@ -59021,6 +59270,18 @@
         "highPoint": 690
       }
     },
+    "vallepietra-osmcai-683b-colle-campitellino": {
+      "highPoint": 1449,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1449
+      }
+    },
     "vallepietra-osmcai-685-piazzale-della-ss-trinita": {
       "highPoint": 1641,
       "snow": {
@@ -59768,6 +60029,18 @@
         }
       }
     },
+    "varco-sabino-osmcai-337-la-cimata": {
+      "highPoint": 1144,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1144
+      }
+    },
     "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
       "highPoint": 867,
       "snow": {
@@ -60063,6 +60336,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1974
+      }
+    },
+    "veroli-osmcai-616a-prato-di-campoli": {
+      "highPoint": 1531,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1531
       }
     },
     "verona-osmcai-268-contrada-maso": {

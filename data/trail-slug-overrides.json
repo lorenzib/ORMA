@@ -21997,6 +21997,121 @@
       "name": "Col de Théoule from the Col Notre-Dame",
       "slug": "col-de-theoule-from-the-col-notre-dame",
       "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
+    },
+    "subiaco-osmcai-671b-morra-ferogna": {
+      "name": "Morra Ferogna from Iegli",
+      "slug": "morra-ferogna-iegli",
+      "gloss": "CAI path 671B from Iegli in the Monti Simbruini, up through the woods to Morra Ferogna, and back the same way"
+    },
+    "saracinesco-osmcai-563-cerreto-laziale": {
+      "name": "Cerreto Laziale from Saracinesco",
+      "slug": "cerreto-laziale-saracinesco",
+      "gloss": "CAI path 563 from Saracinesco in the Valle dell’Aniene, up through woods and clearings, past Ara delle Valli Alto and La Baita, to Cerreto Laziale, and back the same way"
+    },
+    "sambuci-osmcai-562-saracinesco": {
+      "name": "Saracinesco from Sanbuci",
+      "slug": "saracinesco-sanbuci",
+      "gloss": "CAI path 562 from Sanbuci in the Valle dell’Aniene, up through woods and clearings to Saracinesco, and back the same way"
+    },
+    "saracinesco-osmcai-561-saracinesco": {
+      "name": "Saracinesco from Anticoli Corrado",
+      "slug": "saracinesco-anticoli-corrado",
+      "gloss": "CAI path 561 from Anticoli Corrado in the Valle dell’Aniene, up through woods and clearings, past Fonte Ianni, to Saracinesco, and back the same way"
+    },
+    "subiaco-osmcai-671c-le-valli": {
+      "name": "Le Valli from Contrada Barili",
+      "slug": "le-valli-contrada-barili",
+      "gloss": "CAI path 671C from Contrada Barili in the Monti Simbruini, up through woods and clearings to Le Valli, and back the same way"
+    },
+    "subiaco-osmcai-672c-livata": {
+      "name": "Livata loop from Livata",
+      "slug": "livata-livata",
+      "gloss": "CAI path 672C, a loop from Livata over open ground and back to the start"
+    },
+    "vallepietra-osmcai-683b-colle-campitellino": {
+      "name": "Colle Campitellino from Vallepietra",
+      "slug": "colle-campitellino-vallepietra",
+      "gloss": "CAI path 683B from Vallepietra in the Monti Simbruini, up through the woods to Colle Campitellino, and back the same way"
+    },
+    "guarcino-osmcai-vf-campo-catino": {
+      "name": "Via dei Fiori loop from Campo Catino",
+      "slug": "via-dei-fiori-campo-catino",
+      "gloss": "CAI path VF, a loop from Campo Catino over open pastures and slopes, past Fonte del Pozzotello and Vermicano, and back to the start"
+    },
+    "subiaco-osmcai-672a-livata": {
+      "name": "Fonte Acquaviva loop from Livata",
+      "slug": "fonte-acquaviva-livata",
+      "gloss": "CAI path 672A, a loop from Livata through woods and open meadows, past Pozzo di Monte Calvo, and back to the start"
+    },
+    "subiaco-osmcai-673d-monte-autore": {
+      "name": "Monte Autore from Campo dell'Osso",
+      "slug": "monte-autore-campo-dell-osso",
+      "gloss": "CAI path 673D from Campo dell'Osso in the Monti Simbruini, up through woods and clearings, past Le Vedute, to Monte Autore, and back the same way"
+    },
+    "guarcino-osmcai-603-campocatino": {
+      "name": "Campocatino from Colle Pannunzio",
+      "slug": "campocatino-colle-pannunzio",
+      "gloss": "CAI path 603 from Colle Pannunzio in the Monti Ernici, up over open pastures and slopes to Campocatino, and back the same way"
+    },
+    "cervara-di-roma-osmcai-663-campaegli": {
+      "name": "Campaegli loop from Campaegli",
+      "slug": "campaegli-campaegli",
+      "gloss": "CAI path 663, a loop from Campaegli through woods and open meadows and back to the start"
+    },
+    "veroli-osmcai-616a-prato-di-campoli": {
+      "name": "Prato di Campoli from Forca Palomba",
+      "slug": "prato-di-campoli-forca-palomba",
+      "gloss": "CAI path 616A from Forca Palomba in the Monti Ernici, up through woods and clearings to Prato di Campoli, and back the same way"
+    },
+    "guarcino-osmcai-692c-bocca-della-selva": {
+      "name": "Bocca della Selva from Ponte San Teodoro",
+      "slug": "bocca-della-selva-ponte-san-teodoro",
+      "gloss": "CAI path 692C from Ponte San Teodoro in the Monti Simbruini, up through the woods, past Santa Maria della Portella and Arco di Trevi, to Bocca della Selva, and back the same way"
+    },
+    "petrella-salto-osmcai-499-lago-della-petrella": {
+      "name": "Lago della Petrella from Staffoli",
+      "slug": "lago-della-petrella-staffoli",
+      "gloss": "CAI path 499 from Staffoli in the Cicolano, up through woods and clearings to Lago della Petrella, and back the same way"
+    },
+    "petrella-salto-osmcai-499a-grotta-di-san-nicola": {
+      "name": "Grotta di San Nicola from Grotta di San Michele",
+      "slug": "grotta-di-san-nicola-grotta-di-san-michele",
+      "gloss": "CAI path 499A from Grotta di San Michele in the Cicolano, along through the woods to Grotta di San Nicola, and back the same way"
+    },
+    "antrodoco-osmcai-410a-chiesetta-degli-alpini": {
+      "name": "Chiesetta degli Alpini from Rapelle",
+      "slug": "chiesetta-degli-alpini-rapelle",
+      "gloss": "CAI path 410A from Rapelle in the Monti Reatini, up through the woods to Chiesetta degli Alpini, and back the same way"
+    },
+    "varco-sabino-osmcai-337-la-cimata": {
+      "name": "La Cimata from Rigatti",
+      "slug": "la-cimata-rigatti",
+      "gloss": "CAI path 337 from Rigatti in the Cicolano, up through woods and clearings to La Cimata, and back the same way"
+    },
+    "fiamignano-osmcai-493-colle-peschioso": {
+      "name": "Colle Peschioso loop from Brusciano",
+      "slug": "colle-peschioso-brusciano",
+      "gloss": "CAI path 493, a loop from Brusciano over open ground and back to the start"
+    },
+    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
+      "name": "Prati San Lorenzo from Sant'Elpidio",
+      "slug": "prati-san-lorenzo-sant-elpidio",
+      "gloss": "CAI path 482B from Sant'Elpidio in the Cicolano, up through woods and clearings, past Portella, to Prati San Lorenzo, and back the same way"
+    },
+    "fiamignano-osmcai-496-lago-del-salto": {
+      "name": "Lago del Salto from Peschieta",
+      "slug": "lago-del-salto-peschieta",
+      "gloss": "CAI path 496 from Peschieta in the Cicolano, down through the woods to Lago del Salto, and back the same way"
+    },
+    "petrella-salto-osmcai-498a-monte-marelli": {
+      "name": "Monte Marelli from Piano dell'Aquilente",
+      "slug": "monte-marelli-piano-dell-aquilente",
+      "gloss": "CAI path 498A from Piano dell'Aquilente in the Cicolano, along through woods and open meadows to Monte Marelli, and back the same way"
+    },
+    "fiamignano-osmcai-493a-colle-ciccone": {
+      "name": "Colle Ciccone from Sant'Angelo",
+      "slug": "colle-ciccone-sant-angelo",
+      "gloss": "CAI path 493A from Sant'Angelo in the Cicolano, along through woods and clearings, past Colle Alto, to Colle Ciccone, and back the same way"
     }
   }
 }

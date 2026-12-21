@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saracinesco-osmcai-561-saracinesco",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 521,
+    "highestPointM": 832,
+    "expectedDuration": "4 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 42.009631,
+    "lng": 12.988725,
+    "label": "Anticoli Corrado, where CAI path 561 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Saracinesco from Anticoli Corrado": "Saracinesco da Anticoli Corrado",
+    "Anticoli Corrado, where CAI path 561 begins": "Anticoli Corrado, dove inizia il sentiero CAI 561",
+    "About 4.4 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 4,4 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

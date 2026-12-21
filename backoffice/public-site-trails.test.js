@@ -1098,8 +1098,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    expect(catalogue).toHaveLength(4504);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4502);
+    // Then 4527 and 4525 with 23 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(4527);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4525);
   });
 
   test('requires the artwork the public trail page needs',()=>{
