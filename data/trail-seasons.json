@@ -9993,6 +9993,66 @@
         "highPoint": 953
       }
     },
+    "emilia-osm-chalet-molinatico-lago-martino-di-sopra": {
+      "highPoint": 1350,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1350
+      }
+    },
+    "emilia-osm-pomarolo-passo-del-mercatello": {
+      "highPoint": 1068,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1068
+      }
+    },
+    "emilia-osm-schia-corno-di-caneto": {
+      "highPoint": 1416,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1416
+      }
+    },
+    "emilia-osm-selva-torbiera-le-buche": {
+      "highPoint": 1466,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1466
+      }
+    },
+    "emilia-osm-varsi-contile": {
+      "highPoint": 939,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 939
+      }
+    },
     "engadin-around-lake-st-moritz": {
       "highPoint": 1802,
       "recommended": {
@@ -18228,6 +18288,18 @@
         "highPoint": 283
       }
     },
+    "liguria-osm-arzeno-passo-del-biscia": {
+      "highPoint": 894,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 894
+      }
+    },
     "liguria-osm-bardineto-bric-agnellino": {
       "highPoint": 1308,
       "snow": {
@@ -18564,6 +18636,18 @@
         "highPoint": 978
       }
     },
+    "liguria-osm-capanne-di-carrega-passo-della-maddalena": {
+      "highPoint": 1444,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1444
+      }
+    },
     "liguria-osm-carozzo-la-pieve": {
       "highPoint": 150,
       "snow": {
@@ -18792,6 +18876,18 @@
         "highPoint": 646
       }
     },
+    "liguria-osm-colle-scravaion-giogo-di-toirano": {
+      "highPoint": 966,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 966
+      }
+    },
     "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
       "highPoint": 1048,
       "snow": {
@@ -18874,6 +18970,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 876
+      }
+    },
+    "liguria-osm-crocetta-d-orero-colle-di-creto": {
+      "highPoint": 799,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 799
       }
     },
     "liguria-osm-curlo-passo-della-gava": {
@@ -19368,6 +19476,18 @@
         "highPoint": 280
       }
     },
+    "liguria-osm-montemaggio-martellona": {
+      "highPoint": 964,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 964
+      }
+    },
     "liguria-osm-montemarcello-monte-marana-loop": {
       "highPoint": 259,
       "snow": {
@@ -19440,6 +19560,18 @@
         "highPoint": 569
       }
     },
+    "liguria-osm-ossegna-salterana": {
+      "highPoint": 622,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 622
+      }
+    },
     "liguria-osm-panaceto-boscaccio-loop": {
       "highPoint": 561,
       "snow": {
@@ -19476,6 +19608,18 @@
         "highPoint": 1279
       }
     },
+    "liguria-osm-passo-dei-giovi-passo-della-bocchetta": {
+      "highPoint": 797,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 797
+      }
+    },
     "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
       "highPoint": 621,
       "snow": {
@@ -19486,6 +19630,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 621
+      }
+    },
+    "liguria-osm-passo-del-rastrello-passo-calzavitello": {
+      "highPoint": 1167,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1167
       }
     },
     "liguria-osm-passo-dell-incisa-monte-buio": {
@@ -19558,6 +19714,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 191
+      }
+    },
+    "liguria-osm-pietralavezzara-passo-della-bocchetta": {
+      "highPoint": 795,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 795
       }
     },
     "liguria-osm-pietre-rosse-rovereto": {
@@ -20294,6 +20462,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 992
+      }
+    },
+    "liguria-osm-valico-dei-solini-passo-alpicella": {
+      "highPoint": 750,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 750
       }
     },
     "liguria-osm-valico-della-foce-grata": {

@@ -317887,6 +317887,1031 @@
       ],
       startPoint: { lat: 46.108137, lng: 9.902491, label: "Vedello, Piateda, where waymarked path 251 starts" },
       desc: "Waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way: 11.0 km there and back with 570 m of climb, about 4 h 25."
+    },
+    'liguria-osm-passo-del-rastrello-passo-calzavitello': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “AV39: Passo del Rastrello – Passo Calzavitello”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Zeri, Sesta Godano, Zignago (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route AV39 (relation 1117895, register code GSPA19901PE, kept by the Club Alpino Italiano (CAI)), 4.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 890 to 1170 m; DIN 33466). No overlap with any ORMA walk. Shade 70%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Rastrello – Passo Calzavitello (Zeri, Sesta Godano, Zignago)",
+      distance: 9.53,
+      elevation: 475,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV39 runs one way, from Passo del Rastrello to Passo Calzavitello (4.8 km). ORMA walks it there and back on the same path: 9.5 km with 475 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo del Rastrello. Path AV39 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV39 past Foce di Rastello to Passo Calzavitello. Come back the same way.",
+        "switches": "Path AV39 waymarks from Passo del Rastrello; Foce di Rastello; Passo Calzavitello; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV39 (relation 1117895), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1117895",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.8 km from Passo del Rastrello, where path AV39 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV39 from Passo del Rastrello to Passo Calzavitello, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV39 one way: 4.8 km from Passo del Rastrello (about 1040 m) to Passo Calzavitello (about 890 m), grade E. There and back on the same path: 9.5 km with 475 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.8 km, 305 m of climb, 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV39 (relation 1117895), AV39: Passo del Rastrello – Passo Calzavitello",
+          "Comune di Zeri: Regolamento di Polizia Urbana (published in Atti generali 4 July 2025), art. 63 c. 4: “sono tenuti a condurli con apposito guinzaglio e/o museruola”.",
+          "No commune dog rule found online for Sesta Godano and Zignago, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 70,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of path AV39 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path AV39, waymarked by the Club Alpino Italiano (CAI), grade E: from Passo del Rastrello (about 1040 m) to Passo Calzavitello (about 890 m), between 890 m and 1170 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Zeri’s Regolamento di Polizia Urbana requires a lead and/or a muzzle in public places (art. 63).",
+      tips: "Start at Passo del Rastrello: 4.8 km and about 170 m down to Passo Calzavitello, then the same way back, about 3 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path AV39: AV39: Passo del Rastrello – Passo Calzavitello (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1117895" },
+        { label: "Comune di Zeri: Amministrazione trasparente, Atti generali", url: "https://servizionline.hspromilaprod.hypersicapp.net/cmszeri/portale/trasparenza/trasparenzaamministrativa.aspx" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV39 (relation 1117895), the waymarked line", url: "https://www.openstreetmap.org/relation/1117895" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.328699, lng: 9.733432, label: "Passo del Rastrello, where path AV39 starts" },
+      desc: "Path AV39 from Passo del Rastrello to Passo Calzavitello, through the woods and open slopes of the Lunigiana: 9.5 km there and back with 475 m of climb, about 3 h 45."
+    },
+    'liguria-osm-passo-dei-giovi-passo-della-bocchetta': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “AV24: Passo dei Giovi – Passo della Bocchetta”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Mignanego, Campomorone (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.7 km of quiet lanes (27%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route AV24 (relation 35025, register code GGEA29901PE, kept by the Club Alpino Italiano (CAI)), 6.3 km one way, chained with no gaps and drawn from the other end, so it starts at Passo dei Giovi; figures measured by ORMA (EU-DEM 25 m: 470 to 800 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo dei Giovi – Passo della Bocchetta (Mignanego, Campomorone)",
+      distance: 12.67,
+      elevation: 372,
+      hours: '4.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV24 runs one way, from Passo dei Giovi to Passo della Bocchetta (6.3 km). ORMA walks it there and back on the same path: 12.7 km with 372 m of climb, about 4 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo dei Giovi. Path AV24 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV24 to Passo della Bocchetta. Come back the same way.",
+        "switches": "Path AV24 waymarks from Passo dei Giovi; Passo della Bocchetta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV24 (relation 35025), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/35025",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.3 km from Passo dei Giovi, where path AV24 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV24 from Passo dei Giovi to Passo della Bocchetta, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV24 one way: 6.3 km from Passo dei Giovi (about 470 m) to Passo della Bocchetta (about 770 m), grade E. There and back on the same path: 12.7 km with 372 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV24 (relation 35025), AV24: Passo dei Giovi – Passo della Bocchetta",
+          "Comune di Mignanego: Regolamento comunale per la detenzione e la circolazione di animali, DCC n. 51 del 29.11.1995 (scanned PDF, read as images), Art. 4 (also Art. 2 and Art. 5): “nei luoghi destinati esclusivamente a passeggiata e transito pedonale, i cani devono sempre essere condotti al guinzaglio.”",
+          "No commune dog rule found online for Campomorone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path AV24, waymarked by the Club Alpino Italiano (CAI), grade E: from Passo dei Giovi (about 470 m) to Passo della Bocchetta (about 770 m), between 470 m and 800 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Mignanego’s regolamento sugli animali requires a lead in public places, paths included.",
+      tips: "Start at Passo dei Giovi: 6.3 km and about 330 m up to Passo della Bocchetta, then the same way back, about 4 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path AV24: AV24: Passo dei Giovi – Passo della Bocchetta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/35025" },
+        { label: "Comune di Mignanego: regolamento sugli animali", url: "https://www.halleyweb.com/c010035/zf/index.php/atti-generali/index/dettaglio-voce/atto/9/voce/18" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV24 (relation 35025), the waymarked line", url: "https://www.openstreetmap.org/relation/35025" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.552152, lng: 8.936861, label: "Passo dei Giovi, where path AV24 starts" },
+      desc: "Path AV24 from Passo dei Giovi to Passo della Bocchetta, through the woods and open slopes of the Val Polcevera: 12.7 km there and back with 372 m of climb, about 4 h 10."
+    },
+    'liguria-osm-crocetta-d-orero-colle-di-creto': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “AV26: Crocetta d’Orero – Colle di Creto”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Montoggio, Serra Riccò, Sant’Olcese, Genova, Casella (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 120 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 1.2 km of quiet lanes (16%); the rest path and track. OSM sac_scale: 5.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route AV26 (relation 63055, register code GGEA39901PE, kept by the Club Alpino Italiano (CAI)), 7.3 km one way, chained with no gaps and drawn from the other end, so it starts at Crocetta d’Orero; figures measured by ORMA (EU-DEM 25 m: 470 to 790 m; DIN 33466). No overlap with any ORMA walk. Shade 77%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Crocetta d’Orero – Colle di Creto (Montoggio, Serra Riccò, Sant'Olcese, Genova, Casella)",
+      distance: 14.5,
+      elevation: 659,
+      hours: '5.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV26 runs one way, from Crocetta d’Orero to Colle di Creto (7.3 km). ORMA walks it there and back on the same path: 14.5 km with 659 m of climb, about 5 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Crocetta d’Orero. Path AV26 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV26 past Passo della Crocetta di Orero to Colle di Creto. Come back the same way.",
+        "switches": "Path AV26 waymarks from Crocetta d’Orero; Passo della Crocetta di Orero; Colle di Creto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV26 (relation 63055), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/63055",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.3 km from Crocetta d’Orero, where path AV26 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 51 OSM ways along the published line out and back, 14.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV26 from Crocetta d’Orero to Colle di Creto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV26 one way: 7.3 km from Crocetta d’Orero (about 470 m) to Colle di Creto (about 600 m), grade E. There and back on the same path: 14.5 km with 659 m of climb in all, about 5 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV26 (relation 63055), AV26: Crocetta d’Orero – Colle di Creto",
+          "Comune di Montoggio: Regolamento di Polizia Urbana, art. 12: “in luogo pubblico o aperto al pubblico o di pubblico uso [...] è fatto obbligo a detentori di cani di utilizzare il guinzaglio”",
+          "Comune di Genova: Regolamento per la tutela e il benessere degli animali in città, DCC n. 6 del 08/03/2011, modificato DCC n. 49 del 23/07/2019, Art. 18: “I cani vanno sempre tenuti al guinzaglio nelle aree urbane e nei luoghi aperti al pubblico, nei giardini, nei parchi pubblici, nelle aree verdi attrezzate e non”",
+          "Comune di Casella: Regolamento di Polizia Urbana (DCC 11 of 24 May 2005), art. 39 c. 1: “applicare la museruola o il guinzaglio ai cani quando si trovano nelle vie o in altro luogo aperto al pubblico”.",
+          "No commune dog rule found online for Serra Riccò and Sant’Olcese, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.4 km of path AV26 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path AV26, waymarked by the Club Alpino Italiano (CAI), grade E: from Crocetta d’Orero (about 470 m) to Colle di Creto (about 600 m), between 470 m and 790 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Montoggio’s Regolamento di Polizia Urbana requires a lead in all public places, paths included (art. 12), and a muzzle for medium and large dogs.",
+      tips: "Start at Crocetta d’Orero: 7.3 km and about 400 m up to Colle di Creto, then the same way back, about 5 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path AV26: AV26: Crocetta d’Orero – Colle di Creto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/63055" },
+        { label: "Comune di Montoggio: Regolamento di Polizia Urbana", url: "https://comune.montoggio.ge.it/documento_pubblico/regolamento-polizia-urbana/" },
+        { label: "Comune di Genova: animal regulation", url: "https://smart.comune.genova.it/system/files/regolamenti/reg_tutela_animali_con_link-lrv-DCC-49-2019.pdf" },
+        { label: "Comune di Casella: Regolamento di Polizia Urbana", url: "https://comune.casella.ge.it/wp-content/uploads/sites/131/2019/07/reg-polizia-urbana.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV26 (relation 63055), the waymarked line", url: "https://www.openstreetmap.org/relation/63055" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.519799, lng: 8.987816, label: "Crocetta d’Orero, where path AV26 starts" },
+      desc: "Path AV26 from Crocetta d’Orero to Colle di Creto, through the woods and open slopes of the Valle Scrivia: 14.5 km there and back with 659 m of climb, about 5 h 25."
+    },
+    'liguria-osm-colle-scravaion-giogo-di-toirano': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “AV12: Colle Scravaion – Giogo di Toirano”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Castelvecchio di Rocca Barbena, Bardineto, Toirano (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 140 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. OSM sac_scale: 0.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route AV12 (relation 1820075, register code GSVA39901PE, kept by the Club Alpino Italiano (CAI)), 6.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 800 to 970 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Colle Scravaion – Giogo di Toirano (Castelvecchio di Rocca Barbena, Bardineto, Toirano)",
+      distance: 13.14,
+      elevation: 456,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV12 runs one way, from Colle Scravaion to Giogo di Toirano (6.6 km). ORMA walks it there and back on the same path: 13.1 km with 456 m of climb, about 4 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Colle Scravaion. Path AV12 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV12 to Giogo di Toirano. Come back the same way.",
+        "switches": "Path AV12 waymarks from Colle Scravaion; Giogo di Toirano; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV12 (relation 1820075), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1820075",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.6 km from Colle Scravaion, where path AV12 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 13.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV12 from Colle Scravaion to Giogo di Toirano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV12 one way: 6.6 km from Colle Scravaion (about 820 m) to Giogo di Toirano (about 810 m), grade E. There and back on the same path: 13.1 km with 456 m of climb in all, about 4 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV12 (relation 1820075), AV12: Colle Scravaion – Giogo di Toirano",
+          "Comune di Toirano: Nuovo Regolamento di Polizia Urbana e Rurale (in force since 25 November 2014), art. 30 “Cani”: “I proprietari di cani o le persone incaricate della loro custodia sono tenuti a condurli con apposito guinzaglio.”",
+          "Comune di Bardineto: Regolamento di Polizia Urbana, art. 67 c. 2, built-up area only: “Chiunque, nei centri abitati, faccia circolare, in strade, marciapiedi, portici, pubblici giardini [...] i cani [...] dovrà munirli di collare e assicurarli al guinzaglio”; on the paths the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026) applies: dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "No commune dog rule found online for Castelvecchio di Rocca Barbena, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km of path AV12 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The path crosses or briefly follows a road (about 140 m): keep your dog on a short lead there"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path AV12, waymarked by the Club Alpino Italiano (CAI), grade E: from Colle Scravaion (about 820 m) to Giogo di Toirano (about 810 m), between 800 m and 970 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Toirano’s Regolamento di Polizia Urbana e Rurale requires a lead across the commune, paths included (art. 30).",
+      tips: "Start at Colle Scravaion: 6.6 km and about 220 m up to Giogo di Toirano, then the same way back, about 4 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path AV12: AV12: Colle Scravaion – Giogo di Toirano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1820075" },
+        { label: "Comune di Toirano: Regolamento di Polizia Urbana e Rurale", url: "https://www.comune.toirano.sv.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_49.html" },
+        { label: "Comune di Bardineto: Regolamento di Polizia Urbana", url: "https://www.comune.bardineto.sv.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_17.html" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV12 (relation 1820075), the waymarked line", url: "https://www.openstreetmap.org/relation/1820075" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.159513, lng: 8.120522, label: "Colle Scravaion, where path AV12 starts" },
+      desc: "Path AV12 from Colle Scravaion to Giogo di Toirano, through the woods and open slopes of the Val Neva: 13.1 km there and back with 456 m of climb, about 4 h 30."
+    },
+    'liguria-osm-valico-dei-solini-passo-alpicella': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “AV42: Valico dei Solini – Passo Alpicella”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tresana, Calice al Cornoviglio, Podenzana (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 40 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route AV42 (relation 1121536, register code GSPA19901PE, kept by the Club Alpino Italiano (CAI)), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 570 to 750 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valico dei Solini – Passo Alpicella (Tresana, Calice al Cornoviglio, Podenzana)",
+      distance: 8.5,
+      elevation: 211,
+      hours: '2.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path AV42 runs one way, from Valico dei Solini to Passo Alpicella (4.3 km). ORMA walks it there and back on the same path: 8.5 km with 211 m of climb, about 2 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Valico dei Solini. Path AV42 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path AV42 to Passo Alpicella. Come back the same way.",
+        "switches": "Path AV42 waymarks from Valico dei Solini; Passo Alpicella; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route AV42 (relation 1121536), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1121536",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Valico dei Solini, where path AV42 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path AV42 from Valico dei Solini to Passo Alpicella, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path AV42 one way: 4.3 km from Valico dei Solini (about 570 m) to Passo Alpicella (about 710 m), grade T. There and back on the same path: 8.5 km with 211 m of climb in all, about 2 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.3 km, 205 m of climb, 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route AV42 (relation 1121536), AV42: Valico dei Solini – Passo Alpicella",
+          "No commune dog rule found online for Tresana, Calice al Cornoviglio and Podenzana, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 98,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path AV42, waymarked by the Club Alpino Italiano (CAI), grade T: from Valico dei Solini (about 570 m) to Passo Alpicella (about 710 m), between 570 m and 750 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tresana, Calice al Cornoviglio and Podenzana publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Valico dei Solini: 4.3 km and about 180 m up to Passo Alpicella, then the same way back, about 2 h 40 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path AV42: AV42: Valico dei Solini – Passo Alpicella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1121536" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route AV42 (relation 1121536), the waymarked line", url: "https://www.openstreetmap.org/relation/1121536" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.216959, lng: 9.885277, label: "Valico dei Solini, where path AV42 starts" },
+      desc: "Path AV42 from Valico dei Solini to Passo Alpicella, through the woods and open slopes of the Lunigiana: 8.5 km there and back with 211 m of climb, about 2 h 40."
+    },
+    'liguria-osm-capanne-di-carrega-passo-della-maddalena': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “612: Capanne di Carrega – Passo della Maddalena”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Gorreto (Parco naturale regionale dell’Antola: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 612 (relation 7349897, register code GGEA61215PE, kept by the Ente Parco Antola), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1320 to 1440 m; DIN 33466). No overlap with any ORMA walk. Shade 94%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Capanne di Carrega – Passo della Maddalena (Gorreto)",
+      distance: 8,
+      elevation: 324,
+      hours: '2.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 612 runs one way, from Capanne di Carrega to Passo della Maddalena (4.0 km). ORMA walks it there and back on the same path: 8.0 km with 324 m of climb, about 2 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Capanne di Carrega. Path 612 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 612 to Passo della Maddalena. Come back the same way.",
+        "switches": "Path 612 waymarks from Capanne di Carrega; Passo della Maddalena; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 612 (relation 7349897), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7349897",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Capanne di Carrega, where path 612 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 612 from Capanne di Carrega to Passo della Maddalena, as the Ente Parco Antola numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 612 one way: 4.0 km from Capanne di Carrega (about 1360 m) to Passo della Maddalena (about 1390 m), grade E. There and back on the same path: 8.0 km with 324 m of climb in all, about 2 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.186 km, 45 m of climb, 1:30 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 612 (relation 7349897), 612: Capanne di Carrega – Passo della Maddalena",
+          "Parco naturale regionale dell’Antola, Piano Integrato del Parco, Misure regolamentari art. 27 c. 2 h (DCR 8 of 21 May 2019): no dogs off the lead on hiking and recreational outings in the park",
+          "No commune dog rule found online for Gorreto, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 612, waymarked by the Ente Parco Antola, grade E: from Capanne di Carrega (about 1360 m) to Passo della Maddalena (about 1390 m), between 1320 m and 1440 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale dell’Antola requires a lead in the park, all year.",
+      tips: "Start at Capanne di Carrega: 4.0 km and about 180 m up to Passo della Maddalena, then the same way back, about 2 h 50 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 612: 612: Capanne di Carrega – Passo della Maddalena (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7349897" },
+        { label: "Parco dell’Antola, Piano Integrato del Parco: Misure regolamentari (Art. 27: dogs on a lead)", url: "https://static.parcoantola.it/PianoIntegrato/REG.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 612 (relation 7349897), the waymarked line", url: "https://www.openstreetmap.org/relation/7349897" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.601668, lng: 9.204701, label: "Capanne di Carrega, where path 612 starts" },
+      desc: "Path 612 from Capanne di Carrega to Passo della Maddalena, through the woods and open slopes of the upper Val Trebbia: 8.0 km there and back with 324 m of climb, about 2 h 50."
+    },
+    'liguria-osm-montemaggio-martellona': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “505: Montemaggio – Martellona”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Savignone, Crocefieschi (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 190 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.4 km of quiet lanes (8%); the rest path and track. OSM sac_scale: 4.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 505 (relation 7351558, register code GGEA50515PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 5.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 680 to 970 m; DIN 33466). No overlap with any ORMA walk. Shade 97%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Montemaggio – Martellona (Savignone, Crocefieschi)",
+      distance: 10.38,
+      elevation: 576,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 505 runs one way, from Montemaggio to Martellona (5.2 km). ORMA walks it there and back on the same path: 10.4 km with 576 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Montemaggio. Path 505 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 505 to Martellona. Come back the same way.",
+        "switches": "Path 505 waymarks from Montemaggio; Martellona; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 505 (relation 7351558), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7351558",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Montemaggio, where path 505 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 505 from Montemaggio to Martellona, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 505 one way: 5.2 km from Montemaggio (about 680 m) to Martellona (about 770 m), grade E. There and back on the same path: 10.4 km with 576 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 505 (relation 7351558), 505: Montemaggio – Martellona",
+          "Comune di Savignone: Regolamento di Polizia Urbana (DCC 6 of 31 March 2021), art. 12 c. 1: “in luogo pubblico o aperto al pubblico … obbligo … di utilizzare il guinzaglio e, se di media o grossa taglia o di indole mordace, essere anche dotati di apposita museruola”.",
+          "No commune dog rule found online for Crocefieschi, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 97,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.6 km of path 505 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 505, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Montemaggio (about 680 m) to Martellona (about 770 m), between 680 m and 970 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Savignone’s Regolamento di Polizia Urbana requires a lead in public places and places open to the public, and a muzzle as well for medium and large dogs (art. 12).",
+      tips: "Start at Montemaggio: 5.2 km and about 330 m up to Martellona, then the same way back, about 4 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 505: 505: Montemaggio – Martellona (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7351558" },
+        { label: "Comune di Savignone: Regolamento di Polizia Urbana (2021)", url: "https://www.comunesavignonege.it/wp-content/uploads/2023/02/REGOLAMENTO_POLIZIA_URBANA.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 505 (relation 7351558), the waymarked line", url: "https://www.openstreetmap.org/relation/7351558" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.551084, lng: 9.002217, label: "Montemaggio, where path 505 starts" },
+      desc: "Path 505 from Montemaggio to Martellona, through the woods and open slopes of the Valle Scrivia: 10.4 km there and back with 576 m of climb, about 4 h 20."
+    },
+    'liguria-osm-pietralavezzara-passo-della-bocchetta': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “258C: Pietralavezzara – Passo della Bocchetta”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Campomorone, Mignanego (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (17%); the rest path and track. OSM sac_scale: 1.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 258C (relation 7372701, register code GGEA25803CE, kept by the Club Alpino Italiano (CAI)), 2.5 km one way, chained with no gaps and drawn from the other end, so it starts at Pietralavezzara; figures measured by ORMA (EU-DEM 25 m: 500 to 800 m; DIN 33466). No overlap with any ORMA walk. Shade 96%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pietralavezzara – Passo della Bocchetta (Campomorone, Mignanego)",
+      distance: 4.96,
+      elevation: 326,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 258C runs one way, from Pietralavezzara to Passo della Bocchetta (2.5 km). ORMA walks it there and back on the same path: 5.0 km with 326 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pietralavezzara. Path 258C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 258C to Passo della Bocchetta. Come back the same way.",
+        "switches": "Path 258C waymarks from Pietralavezzara; Passo della Bocchetta; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 258C (relation 7372701), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7372701",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.5 km from Pietralavezzara, where path 258C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 4.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 258C from Pietralavezzara to Passo della Bocchetta, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 258C one way: 2.5 km from Pietralavezzara (about 510 m) to Passo della Bocchetta (about 770 m), grade E. There and back on the same path: 5.0 km with 326 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.449 km, 300 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 258C (relation 7372701), 258C: Pietralavezzara – Passo della Bocchetta",
+          "Comune di Mignanego: Regolamento comunale per la detenzione e la circolazione di animali, DCC n. 51 del 29.11.1995 (scanned PDF, read as images), Art. 4 (also Art. 2 and Art. 5): “nei luoghi destinati esclusivamente a passeggiata e transito pedonale, i cani devono sempre essere condotti al guinzaglio.”",
+          "No commune dog rule found online for Campomorone, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of path 258C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and quiet lanes on path 258C, waymarked by the Club Alpino Italiano (CAI), grade E: from Pietralavezzara (about 510 m) to Passo della Bocchetta (about 770 m), between 500 m and 800 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Mignanego’s regolamento sugli animali requires a lead in public places, paths included.",
+      tips: "Start at Pietralavezzara: 2.5 km and about 290 m up to Passo della Bocchetta, then the same way back, about 2 h 20 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 258C: 258C: Pietralavezzara – Passo della Bocchetta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7372701" },
+        { label: "Comune di Mignanego: regolamento sugli animali", url: "https://www.halleyweb.com/c010035/zf/index.php/atti-generali/index/dettaglio-voce/atto/9/voce/18" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 258C (relation 7372701), the waymarked line", url: "https://www.openstreetmap.org/relation/7372701" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.538419, lng: 8.883158, label: "Pietralavezzara, where path 258C starts" },
+      desc: "Path 258C from Pietralavezzara to Passo della Bocchetta, through the woods and open slopes of the Val Polcevera hills: 5.0 km there and back with 326 m of climb, about 2 h 20."
+    },
+    'liguria-osm-ossegna-salterana': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “612: Ossegna – Salterana”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Maissana (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.5 km of quiet lanes (25%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 612 (relation 6903327, register code GSPA61253PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 6.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 330 to 620 m; DIN 33466). No overlap with any ORMA walk. Shade 80%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ossegna – Salterana (Maissana)",
+      distance: 12.29,
+      elevation: 429,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 612 runs one way, from Ossegna to Salterana (6.2 km). ORMA walks it there and back on the same path: 12.3 km with 429 m of climb, about 4 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Ossegna. Path 612 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 612 to Salterana. Come back the same way.",
+        "switches": "Path 612 waymarks from Ossegna; Salterana; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 612 (relation 6903327), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6903327",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.2 km from Ossegna, where path 612 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 612 from Ossegna to Salterana, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 612 one way: 6.2 km from Ossegna (about 580 m) to Salterana (about 440 m), grade E. There and back on the same path: 12.3 km with 429 m of climb in all, about 4 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.2 km, 260 m of climb, 2:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 612 (relation 6903327), 612: Ossegna – Salterana",
+          "No commune dog rule found online for Maissana, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 80,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.5 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 612, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Ossegna (about 580 m) to Salterana (about 440 m), between 330 m and 620 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Maissana publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Ossegna: 6.2 km and about 150 m down to Salterana, then the same way back, about 4 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 612: 612: Ossegna – Salterana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6903327" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 612 (relation 6903327), the waymarked line", url: "https://www.openstreetmap.org/relation/6903327" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.357905, lng: 9.555885, label: "Ossegna, where path 612 starts" },
+      desc: "Path 612 from Ossegna to Salterana, through the woods and open slopes of the upper Val di Vara: 12.3 km there and back with 429 m of climb, about 4 h 15."
+    },
+    'liguria-osm-arzeno-passo-del-biscia': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “310: Arzeno – Passo del Biscia”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ne (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (9%); the rest path and track. OSM sac_scale: 1.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 310 (relation 7222629, register code GGEB31012PF, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 2.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 590 to 890 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Arzeno – Passo del Biscia (Ne)",
+      distance: 5.2,
+      elevation: 299,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 310 runs one way, from Arzeno to Passo del Biscia (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 299 m of climb, about 2 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Arzeno. Path 310 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 310 to Passo del Biscia. Come back the same way.",
+        "switches": "Path 310 waymarks from Arzeno; Passo del Biscia; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 310 (relation 7222629), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7222629",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Arzeno, where path 310 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 310 from Arzeno to Passo del Biscia, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 310 one way: 2.6 km from Arzeno (about 590 m) to Passo del Biscia (about 890 m), grade T. There and back on the same path: 5.2 km with 299 m of climb in all, about 2 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 310 (relation 7222629), 310: Arzeno – Passo del Biscia",
+          "No commune dog rule found online for Ne, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km of path 310 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on path 310, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade T: from Arzeno (about 590 m) to Passo del Biscia (about 890 m), between 590 m and 890 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ne publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Arzeno: 2.6 km and about 300 m up to Passo del Biscia, then the same way back, about 2 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 310: 310: Arzeno – Passo del Biscia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7222629" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 310 (relation 7222629), the waymarked line", url: "https://www.openstreetmap.org/relation/7222629" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.365242, lng: 9.466311, label: "Arzeno, where path 310 starts" },
+      desc: "Path 310 from Arzeno to Passo del Biscia, through the woods and open slopes of the Val Graveglia: 5.2 km there and back with 299 m of climb, about 2 h 15."
+    },
+    'emilia-osm-selva-torbiera-le-buche': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “005: Selva – Le Buche”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.5 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 005 (relation 9945251, kept by the Club Alpino Italiano (CAI)), 3.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1100 to 1470 m; DIN 33466). No overlap with any ORMA walk. Shade 88%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Selva – Torbiera Le Buche (Ferriere)",
+      distance: 7.82,
+      elevation: 360,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 005 runs one way, from Selva to Torbiera Le Buche (3.9 km). ORMA walks it there and back on the same path: 7.8 km with 360 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Selva. Path 005 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 005 to Torbiera Le Buche. Come back the same way.",
+        "switches": "Path 005 waymarks from Selva; Torbiera Le Buche; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 005 (relation 9945251), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9945251",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.9 km from Selva, where path 005 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 005 from Selva to Torbiera Le Buche, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 005 one way: 3.9 km from Selva (about 1110 m) to Torbiera Le Buche (about 1470 m), grade E. There and back on the same path: 7.8 km with 360 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.9 km, 440 m of climb, 1:45 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 005 (relation 9945251), 005: Selva – Le Buche",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 88,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.5 km of path 005 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 005, waymarked by the Club Alpino Italiano (CAI), grade E: from Selva (about 1110 m) to Torbiera Le Buche (about 1470 m), between 1100 m and 1470 m, past Flagello and Strada Statale 654.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Selva: 3.9 km and about 360 m up to Torbiera Le Buche, then the same way back, about 2 h 55 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 005: 005: Selva – Le Buche (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/9945251" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 005 (relation 9945251), the waymarked line", url: "https://www.openstreetmap.org/relation/9945251" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.584929, lng: 9.483578, label: "Selva, where path 005 starts" },
+      desc: "Path 005 from Selva to Torbiera Le Buche, through the woods and open slopes of the upper Val Nure: 7.8 km there and back with 360 m of climb, about 2 h 55."
+    },
+    'emilia-osm-chalet-molinatico-lago-martino-di-sopra': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “839A: Chalet – Lago Martino di Sopra”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Borgo Val di Taro (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.4 km of quiet lanes (13%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 839A (relation 10071573, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps and drawn from the other end, so it starts at Chalet Molinatico; figures measured by ORMA (EU-DEM 25 m: 1170 to 1350 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chalet Molinatico – Lago Martino di Sopra (Borgo Val di Taro)",
+      distance: 5.57,
+      elevation: 304,
+      hours: '2.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 839A runs one way, from Chalet Molinatico to Lago Martino di Sopra (2.8 km). ORMA walks it there and back on the same path: 5.6 km with 304 m of climb, about 2 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chalet Molinatico. Path 839A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 839A to Lago Martino di Sopra. Come back the same way.",
+        "switches": "Path 839A waymarks from Chalet Molinatico; Lago Martino di Sopra; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 839A (relation 10071573), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10071573",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from Chalet Molinatico, where path 839A starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 839A from Chalet Molinatico to Lago Martino di Sopra, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 839A one way: 2.8 km from Chalet Molinatico (about 1240 m) to Lago Martino di Sopra (about 1350 m), grade E. There and back on the same path: 5.6 km with 304 m of climb in all, about 2 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.8 km, 200 m of climb, 1:05 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 839A (relation 10071573), 839A: Chalet – Lago Martino di Sopra",
+          "Comune di Borgo Val di Taro: Regolamento Tutela degli Animali (DGC 77 of 28 September 2015), art. 21 c. 1: “Nelle vie e nei luoghi aperti al pubblico, è fatto obbligo di condurre i cani al guinzaglio (max m. 1,50) o con idonea museruola”.",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 839A, waymarked by the Club Alpino Italiano (CAI), grade E: from Chalet Molinatico (about 1240 m) to Lago Martino di Sopra (about 1350 m), between 1170 m and 1350 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead or muzzled: Borgo Val di Taro’s animal regulation requires one or the other in places open to the public across the commune, paths included (art. 21).",
+      tips: "Start at Chalet Molinatico: 2.8 km and about 210 m up to Lago Martino di Sopra, then the same way back, about 2 h 20 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 839A: 839A: Chalet – Lago Martino di Sopra (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10071573" },
+        { label: "Comune di Borgo Val di Taro: Regolamento di tutela degli animali", url: "https://www.comune.borgo-val-di-taro.pr.it/amministrazione/documenti-e-dati/atto-normativo/regolamento-comunale-di-tutela-degli-animali" },
+        { label: "OpenStreetMap hiking route 839A (relation 10071573), the waymarked line", url: "https://www.openstreetmap.org/relation/10071573" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.478657, lng: 9.859496, label: "Chalet Molinatico, where path 839A starts" },
+      desc: "Path 839A from Chalet Molinatico to Lago Martino di Sopra, through the woods and open slopes of the Val Taro: 5.6 km there and back with 304 m of climb, about 2 h 20."
+    },
+    'emilia-osm-schia-corno-di-caneto': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “734: Schia – Corno di Caneto”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Tizzano Val Parma (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.0 km of quiet lanes (28%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 734 (relation 10081005, kept by the Club Alpino Italiano (CAI)), 3.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1230 to 1420 m; DIN 33466). No overlap with any ORMA walk. Shade 66%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Schia – Corno di Caneto (Tizzano Val Parma)",
+      distance: 7.11,
+      elevation: 235,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 734 runs one way, from Schia to Corno di Caneto (3.6 km). ORMA walks it there and back on the same path: 7.1 km with 235 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Schia. Path 734 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 734 to Corno di Caneto. Come back the same way.",
+        "switches": "Path 734 waymarks from Schia; Corno di Caneto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 734 (relation 10081005), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10081005",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.6 km from Schia, where path 734 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 7.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 734 from Schia to Corno di Caneto, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 734 one way: 3.6 km from Schia (about 1230 m) to Corno di Caneto (about 1410 m), grade E. There and back on the same path: 7.1 km with 235 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.7 km, 230 m of climb, 1:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 734 (relation 10081005), 734: Schia – Corno di Caneto",
+          "No commune dog rule found online for Tizzano Val Parma, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 66,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and quiet lanes",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track and quiet lanes on path 734, waymarked by the Club Alpino Italiano (CAI), grade E: from Schia (about 1230 m) to Corno di Caneto (about 1410 m), between 1230 m and 1420 m, past Percorso 736.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Tizzano Val Parma publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Schia: 3.6 km and about 210 m up to Corno di Caneto, then the same way back, about 2 h 25 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 734: 734: Schia – Corno di Caneto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10081005" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 734 (relation 10081005), the waymarked line", url: "https://www.openstreetmap.org/relation/10081005" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.476619, lng: 10.178605, label: "Schia, where path 734 starts" },
+      desc: "Path 734 from Schia to Corno di Caneto, through the woods and open slopes of the upper Val Parma: 7.1 km there and back with 235 m of climb, about 2 h 25."
+    },
+    'emilia-osm-pomarolo-passo-del-mercatello': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “025: Pomarolo – Passo del Mercatello”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Ferriere (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 250 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 025 (relation 12128528, kept by the Club Alpino Italiano (CAI)), 3.2 km one way, chained with no gaps and drawn from the other end, so it starts at Pomarolo; figures measured by ORMA (EU-DEM 25 m: 740 to 1070 m; DIN 33466). No overlap with any ORMA walk. Shade 96%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pomarolo – Passo del Mercatello (Ferriere)",
+      distance: 6.32,
+      elevation: 321,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 025 runs one way, from Pomarolo to Passo del Mercatello (3.2 km). ORMA walks it there and back on the same path: 6.3 km with 321 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pomarolo. Path 025 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 025 to Passo del Mercatello. Come back the same way.",
+        "switches": "Path 025 waymarks from Pomarolo; Passo del Mercatello; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 025 (relation 12128528), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12128528",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.2 km from Pomarolo, where path 025 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 025 from Pomarolo to Passo del Mercatello, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 025 one way: 3.2 km from Pomarolo (about 740 m) to Passo del Mercatello (about 1060 m), grade E. There and back on the same path: 6.3 km with 321 m of climb in all, about 2 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 025 (relation 12128528), 025: Pomarolo – Passo del Mercatello",
+          "No commune dog rule found online for Ferriere, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 025, waymarked by the Club Alpino Italiano (CAI), grade E: from Pomarolo (about 740 m) to Passo del Mercatello (about 1060 m), between 740 m and 1070 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Ferriere publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pomarolo: 3.2 km and about 320 m up to Passo del Mercatello, then the same way back, about 2 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 025: 025: Pomarolo – Passo del Mercatello (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12128528" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 025 (relation 12128528), the waymarked line", url: "https://www.openstreetmap.org/relation/12128528" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.650877, lng: 9.481429, label: "Pomarolo, where path 025 starts" },
+      desc: "Path 025 from Pomarolo to Passo del Mercatello, through the woods and open slopes of the upper Val Nure: 6.3 km there and back with 321 m of climb, about 2 h 30."
+    },
+    'emilia-osm-varsi-contile': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 9).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “814F: Varsi – Varsi”, drawn there and back on 59 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Varsi (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 170 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.7 km of quiet lanes (10%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 814F (relation 21411067, kept by the Club Alpino Italiano (CAI)), 7.4 km one way, chained with no gaps and drawn from the other end, so it starts at Varsi; figures measured by ORMA (EU-DEM 25 m: 420 to 940 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Varsi – Contile (Varsi)",
+      distance: 14.81,
+      elevation: 795,
+      hours: '6.08',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 814F runs one way, from Varsi to Contile (7.4 km). ORMA walks it there and back on the same path: 14.8 km with 795 m of climb, about 6 h 05, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Varsi. Path 814F starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 814F to Contile. Come back the same way.",
+        "switches": "Path 814F waymarks from Varsi; Contile; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 814F (relation 21411067), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21411067",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.4 km from Varsi, where path 814F starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 59 OSM ways along the published line out and back, 14.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 814F from Varsi to Contile, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 814F one way: 7.4 km from Varsi (about 420 m) to Contile (about 710 m), grade E. There and back on the same path: 14.8 km with 795 m of climb in all, about 6 h 05, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 814F (relation 21411067), 814F: Varsi – Varsi",
+          "No commune dog rule found online for Varsi, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (59 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass","The path crosses or briefly follows a road (about 170 m): keep your dog on a short lead there"],
+      terrainType: "Forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Forest track on path 814F, waymarked by the Club Alpino Italiano (CAI), grade E: from Varsi (about 420 m) to Contile (about 710 m), between 420 m and 940 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Varsi publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Varsi: 7.4 km and about 540 m up to Contile, then the same way back, about 6 h 05 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 814F: 814F: Varsi – Varsi (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21411067" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 814F (relation 21411067), the waymarked line", url: "https://www.openstreetmap.org/relation/21411067" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.662855, lng: 9.845883, label: "Varsi, where path 814F starts" },
+      desc: "Path 814F from Varsi to Contile, through the woods and open slopes of the Val Ceno: 14.8 km there and back with 795 m of climb, about 6 h 05."
     }
   };
 

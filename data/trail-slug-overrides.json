@@ -19627,6 +19627,81 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "liguria-osm-passo-del-rastrello-passo-calzavitello": {
+      "name": "Passo del Rastrello to Passo Calzavitello",
+      "slug": "passo-del-rastrello-to-passo-calzavitello",
+      "gloss": "path AV39 from Passo del Rastrello down through the woods and open slopes of the Lunigiana to Passo Calzavitello, and back the same way"
+    },
+    "liguria-osm-passo-dei-giovi-passo-della-bocchetta": {
+      "name": "Passo dei Giovi to Passo della Bocchetta",
+      "slug": "passo-dei-giovi-to-passo-della-bocchetta",
+      "gloss": "path AV24 from Passo dei Giovi up through the woods and open slopes of the Val Polcevera to Passo della Bocchetta, and back the same way"
+    },
+    "liguria-osm-crocetta-d-orero-colle-di-creto": {
+      "name": "Crocetta d’Orero to Colle di Creto",
+      "slug": "crocetta-d-orero-to-colle-di-creto",
+      "gloss": "path AV26 from Crocetta d’Orero up through the woods and open slopes of the Valle Scrivia to Colle di Creto, and back the same way"
+    },
+    "liguria-osm-colle-scravaion-giogo-di-toirano": {
+      "name": "Colle Scravaion to Giogo di Toirano",
+      "slug": "colle-scravaion-to-giogo-di-toirano",
+      "gloss": "path AV12 from Colle Scravaion across through the woods and open slopes of the Val Neva to Giogo di Toirano, and back the same way"
+    },
+    "liguria-osm-valico-dei-solini-passo-alpicella": {
+      "name": "Valico dei Solini to Passo Alpicella",
+      "slug": "valico-dei-solini-to-passo-alpicella",
+      "gloss": "path AV42 from Valico dei Solini up through the woods and open slopes of the Lunigiana to Passo Alpicella, and back the same way"
+    },
+    "liguria-osm-capanne-di-carrega-passo-della-maddalena": {
+      "name": "Capanne di Carrega to Passo della Maddalena",
+      "slug": "capanne-di-carrega-to-passo-della-maddalena",
+      "gloss": "path 612 from Capanne di Carrega across through the woods and open slopes of the upper Val Trebbia to Passo della Maddalena, and back the same way"
+    },
+    "liguria-osm-montemaggio-martellona": {
+      "name": "Montemaggio to Martellona",
+      "slug": "montemaggio-to-martellona",
+      "gloss": "path 505 from Montemaggio up through the woods and open slopes of the Valle Scrivia to Martellona, and back the same way"
+    },
+    "liguria-osm-pietralavezzara-passo-della-bocchetta": {
+      "name": "Pietralavezzara to Passo della Bocchetta",
+      "slug": "pietralavezzara-to-passo-della-bocchetta",
+      "gloss": "path 258C from Pietralavezzara up through the woods and open slopes of the Val Polcevera hills to Passo della Bocchetta, and back the same way"
+    },
+    "liguria-osm-ossegna-salterana": {
+      "name": "Ossegna to Salterana",
+      "slug": "ossegna-to-salterana",
+      "gloss": "path 612 from Ossegna down through the woods and open slopes of the upper Val di Vara to Salterana, and back the same way"
+    },
+    "liguria-osm-arzeno-passo-del-biscia": {
+      "name": "Arzeno to Passo del Biscia",
+      "slug": "arzeno-to-passo-del-biscia",
+      "gloss": "path 310 from Arzeno up through the woods and open slopes of the Val Graveglia to Passo del Biscia, and back the same way"
+    },
+    "emilia-osm-selva-torbiera-le-buche": {
+      "name": "Selva to Torbiera Le Buche",
+      "slug": "selva-to-torbiera-le-buche",
+      "gloss": "path 005 from Selva up through the woods and open slopes of the upper Val Nure to Torbiera Le Buche, past Flagello and Strada Statale 654, and back the same way"
+    },
+    "emilia-osm-chalet-molinatico-lago-martino-di-sopra": {
+      "name": "Chalet Molinatico to Lago Martino di Sopra",
+      "slug": "chalet-molinatico-to-lago-martino-di-sopra",
+      "gloss": "path 839A from Chalet Molinatico up through the woods and open slopes of the Val Taro to Lago Martino di Sopra, and back the same way"
+    },
+    "emilia-osm-schia-corno-di-caneto": {
+      "name": "Schia to Corno di Caneto",
+      "slug": "schia-to-corno-di-caneto",
+      "gloss": "path 734 from Schia up through the woods and open slopes of the upper Val Parma to Corno di Caneto, past Percorso 736, and back the same way"
+    },
+    "emilia-osm-pomarolo-passo-del-mercatello": {
+      "name": "Pomarolo to Passo del Mercatello",
+      "slug": "pomarolo-to-passo-del-mercatello",
+      "gloss": "path 025 from Pomarolo up through the woods and open slopes of the upper Val Nure to Passo del Mercatello, and back the same way"
+    },
+    "emilia-osm-varsi-contile": {
+      "name": "Varsi to Contile",
+      "slug": "varsi-to-contile",
+      "gloss": "path 814F from Varsi up through the woods and open slopes of the Val Ceno to Contile, and back the same way"
     }
   }
 }

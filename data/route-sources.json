@@ -32049,6 +32049,126 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "liguria-osm-passo-del-rastrello-passo-calzavitello": {
+      "url": "https://www.openstreetmap.org/relation/1117895",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "AV39: Passo del Rastrello – Passo Calzavitello",
+      "quote": "AV39 · Passo del Rastrello – Passo Calzavitello · difficoltà E · 4.8 km · salita 305 m · tempo 2:00 · codice GSPA19901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-passo-dei-giovi-passo-della-bocchetta": {
+      "url": "https://www.openstreetmap.org/relation/35025",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "AV24: Passo dei Giovi – Passo della Bocchetta",
+      "quote": "AV24 · Passo dei Giovi – Passo della Bocchetta · difficoltà E · codice GGEA29901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-crocetta-d-orero-colle-di-creto": {
+      "url": "https://www.openstreetmap.org/relation/63055",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "AV26: Crocetta d’Orero – Colle di Creto",
+      "quote": "AV26 · Crocetta d’Orero – Colle di Creto · difficoltà E · codice GGEA39901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-colle-scravaion-giogo-di-toirano": {
+      "url": "https://www.openstreetmap.org/relation/1820075",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "AV12: Colle Scravaion – Giogo di Toirano",
+      "quote": "AV12 · Colle Scravaion – Giogo di Toirano · difficoltà E · codice GSVA39901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-valico-dei-solini-passo-alpicella": {
+      "url": "https://www.openstreetmap.org/relation/1121536",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "AV42: Valico dei Solini – Passo Alpicella",
+      "quote": "AV42 · Valico dei Solini – Passo Alpicella · difficoltà T · 4.3 km · salita 205 m · tempo 1:30 · codice GSPA19901PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-capanne-di-carrega-passo-della-maddalena": {
+      "url": "https://www.openstreetmap.org/relation/7349897",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "612: Capanne di Carrega – Passo della Maddalena",
+      "quote": "612 · Capanne di Carrega – Passo della Maddalena · difficoltà E · 4.186 km · salita 45 m · tempo 1:30 · codice GGEA61215PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-montemaggio-martellona": {
+      "url": "https://www.openstreetmap.org/relation/7351558",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "505: Montemaggio – Martellona",
+      "quote": "505 · Montemaggio – Martellona · difficoltà E · codice GGEA50515PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-pietralavezzara-passo-della-bocchetta": {
+      "url": "https://www.openstreetmap.org/relation/7372701",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "258C: Pietralavezzara – Passo della Bocchetta",
+      "quote": "258C · Pietralavezzara – Passo della Bocchetta · difficoltà E · 2.449 km · salita 300 m · tempo 1:00 · codice GGEA25803CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-ossegna-salterana": {
+      "url": "https://www.openstreetmap.org/relation/6903327",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "612: Ossegna – Salterana",
+      "quote": "612 · Ossegna – Salterana · difficoltà E · 6.2 km · salita 260 m · tempo 2:15 · codice GSPA61253PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "liguria-osm-arzeno-passo-del-biscia": {
+      "url": "https://www.openstreetmap.org/relation/7222629",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "310: Arzeno – Passo del Biscia",
+      "quote": "310 · Arzeno – Passo del Biscia · difficoltà T · codice GGEB31012PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "emilia-osm-selva-torbiera-le-buche": {
+      "url": "https://www.openstreetmap.org/relation/9945251",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "005: Selva – Le Buche",
+      "quote": "005 · Selva – Le Buche · difficoltà E · 3.9 km · salita 440 m · tempo 1:45",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "emilia-osm-chalet-molinatico-lago-martino-di-sopra": {
+      "url": "https://www.openstreetmap.org/relation/10071573",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "839A: Chalet – Lago Martino di Sopra",
+      "quote": "839A · Chalet – Lago Martino di Sopra · difficoltà E · 2.8 km · salita 200 m · tempo 1:05",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "emilia-osm-schia-corno-di-caneto": {
+      "url": "https://www.openstreetmap.org/relation/10081005",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "734: Schia – Corno di Caneto",
+      "quote": "734 · Schia – Corno di Caneto · difficoltà E · 3.7 km · salita 230 m · tempo 1:15",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "emilia-osm-pomarolo-passo-del-mercatello": {
+      "url": "https://www.openstreetmap.org/relation/12128528",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "025: Pomarolo – Passo del Mercatello",
+      "quote": "025 · Pomarolo – Passo del Mercatello · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
+    },
+    "emilia-osm-varsi-contile": {
+      "url": "https://www.openstreetmap.org/relation/21411067",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "814F: Varsi – Varsi",
+      "quote": "814F · Varsi – Varsi · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T20:00:00.000Z"
     }
   }
 }

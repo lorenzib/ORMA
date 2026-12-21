@@ -3611,6 +3611,31 @@
       "noSunShare": 0,
       "points": 20
     },
+    "emilia-osm-chalet-molinatico-lago-martino-di-sopra": {
+      "hours": 3.9,
+      "noSunShare": 0.3,
+      "points": 20
+    },
+    "emilia-osm-pomarolo-passo-del-mercatello": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-schia-corno-di-caneto": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-selva-torbiera-le-buche": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "emilia-osm-varsi-contile": {
+      "hours": 4,
+      "noSunShare": 0.2,
+      "points": 20
+    },
     "engadin-around-lake-st-moritz": {
       "hours": 4,
       "noSunShare": 0,
@@ -6426,6 +6451,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-arzeno-passo-del-biscia": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-bardineto-bric-agnellino": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -6566,6 +6596,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-capanne-di-carrega-passo-della-maddalena": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-carozzo-la-pieve": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -6661,6 +6696,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "liguria-osm-colle-scravaion-giogo-di-toirano": {
+      "hours": 5.4,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "liguria-osm-colli-di-valletti-sella-del-monte-porcile": {
       "hours": 7,
       "noSunShare": 0,
@@ -6695,6 +6735,11 @@
       "hours": 3.9,
       "noSunShare": 0,
       "points": 17
+    },
+    "liguria-osm-crocetta-d-orero-colle-di-creto": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-osm-curlo-passo-della-gava": {
       "hours": 6.9,
@@ -6901,6 +6946,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-montemaggio-martellona": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-montemarcello-monte-marana-loop": {
       "hours": 7.3,
       "noSunShare": 0,
@@ -6931,6 +6981,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-ossegna-salterana": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-panaceto-boscaccio-loop": {
       "hours": 6.2,
       "noSunShare": 0,
@@ -6946,8 +7001,18 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-passo-dei-giovi-passo-della-bocchetta": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
       "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-del-rastrello-passo-calzavitello": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -6980,6 +7045,11 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 14
+    },
+    "liguria-osm-pietralavezzara-passo-della-bocchetta": {
+      "hours": 8.4,
+      "noSunShare": 0,
+      "points": 20
     },
     "liguria-osm-pietre-rosse-rovereto": {
       "hours": 6.6,
@@ -7283,6 +7353,11 @@
     },
     "liguria-osm-valgiuncata-monte-stronzo": {
       "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-valico-dei-solini-passo-alpicella": {
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
