@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Artesso, Sueglio, where waymarked path 3 starts": "Artesso, Sueglio, dove parte il sentiero 3",
-  "Route map of Monte Legnoncino from Artesso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Artesso al Monte Legnoncino: il tracciato e la salita, disegnati da ORMA",
+  "The arched entrance of a wartime tunnel cut into the rock below a wooden fence, with a golden autumn larch above": "L'ingresso ad arco di una galleria di guerra scavata nella roccia sotto una staccionata di legno, con un larice dorato d'autunno sopra",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Artesso (Sueglio), at about 1,216 m; there is a car park. The red and white signs for waymarked path 3 start here.": "Parti da Artesso (Sueglio), a circa 1.216 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 3.",
   "Follow the signs for waymarked path 3 past Laghetto di Artesso, Cà Crosin, Sella del Legnone and Chiesetta di San Sfirio to Monte Legnoncino. Come back the same way.": "Segui i segnavia del sentiero 3 passando per Laghetto di Artesso, Cà Crosin, Sella del Legnone e Chiesetta di San Sfirio fino al Monte Legnoncino. Torna per la stessa via.",
   "Waymarked path 3 signs at Artesso; Laghetto di Artesso; Cà Crosin; Sella del Legnone; Chiesetta di San Sfirio; Monte Legnoncino; back the same way.": "Segnavia del sentiero 3 ad Artesso; Laghetto di Artesso; Cà Crosin; Sella del Legnone; Chiesetta di San Sfirio; Monte Legnoncino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A First World War trench of the Linea Cadorna on Monte Legnoncino": "Una trincea della Linea Cadorna sul Monte Legnoncino"
 });

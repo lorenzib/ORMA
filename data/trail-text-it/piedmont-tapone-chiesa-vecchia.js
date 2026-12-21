@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tapone, Valstrona, where waymarked path Z00B starts": "Tapone, Valstrona, dove parte il sentiero Z00B",
-  "Route map of Chiesa Vecchia from Tapone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tapone alla Chiesa Vecchia: il tracciato e la salita, disegnati da ORMA",
+  "Stone and white houses of Campello Monti above a rocky stream bed, under wooded slopes": "Case in pietra e bianche di Campello Monti sopra il letto sassoso di un torrente, sotto versanti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Tapone (Valstrona), at about 1,116 m. The red and white signs for waymarked path Z00B start here.": "Parti da Tapone (Valstrona), a circa 1.116 m. Qui partono i segnavia bianco-rossi del sentiero Z00B.",
   "Follow the signs for waymarked path Z00B to Chiesa Vecchia. Come back the same way.": "Segui i segnavia del sentiero Z00B fino alla Chiesa Vecchia. Torna per la stessa via.",
   "Waymarked path Z00B signs at Tapone; Chiesa Vecchia; back the same way.": "Segnavia del sentiero Z00B a Tapone; Chiesa Vecchia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The houses of Campello Monti": "Le case di Campello Monti"
 });

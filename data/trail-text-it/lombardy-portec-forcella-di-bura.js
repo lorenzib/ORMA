@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 9.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 9,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Portec, Val Brembilla, where waymarked path 592H starts": "Portec, Val Brembilla, dove parte il sentiero 592H",
-  "Route map of Forcella di Bura from Portec: its line and its climb, drawn by ORMA": "Mappa del percorso Da Portec alla Forcella di Bura: il tracciato e la salita, disegnati da ORMA",
+  "A small wooden shrine with flowers beside a fenced meadow, among green bushes": "Una piccola edicola in legno con fiori accanto a un prato recintato, tra cespugli verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Portec (Val Brembilla), at about 890 m. The red and white signs for waymarked path 592H start here.": "Parti da Portec (Val Brembilla), a circa 890 m. Qui partono i segnavia bianco-rossi del sentiero 592H.",
   "Follow the signs for waymarked path 592H to Forcella di Bura. Come back the same way.": "Segui i segnavia del sentiero 592H fino alla Forcella di Bura. Torna per la stessa via.",
   "Waymarked path 592H signs at Portec; Forcella di Bura; back the same way.": "Segnavia del sentiero 592H a Portec; Forcella di Bura; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden shrine near Portec": "Un'edicola in legno vicino a Portec"
 });

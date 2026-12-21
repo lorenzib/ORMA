@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-pietro-berbenno-le-piane",
+  "distanceKm": 5.2,
+  "ascentM": 362,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 269
+    },
+    {
+      "km": 0.6,
+      "elev": 275
+    },
+    {
+      "km": 0.8,
+      "elev": 284
+    },
+    {
+      "km": 1.2,
+      "elev": 321
+    },
+    {
+      "km": 1.6,
+      "elev": 352
+    },
+    {
+      "km": 2,
+      "elev": 497
+    },
+    {
+      "km": 2.4,
+      "elev": 572
+    },
+    {
+      "km": 2.6,
+      "elev": 632
+    },
+    {
+      "km": 2.7,
+      "elev": 608
+    },
+    {
+      "km": 3.1,
+      "elev": 519
+    },
+    {
+      "km": 3.5,
+      "elev": 391
+    },
+    {
+      "km": 3.9,
+      "elev": 327
+    },
+    {
+      "km": 4.3,
+      "elev": 288
+    },
+    {
+      "km": 4.8,
+      "elev": 273
+    },
+    {
+      "km": 5.1,
+      "elev": 270
+    },
+    {
+      "km": 5.2,
+      "elev": 269
+    }
+  ]
+}

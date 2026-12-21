@@ -1,0 +1,15 @@
+// piedmont-crevola-sesia-sella-gamarra in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 601 from Crevola Sesia up through the woods past San Bernardo, Alai, Barca and Alpe Baite (Alpe Ceresei) to Sella Gamarra, and back the same way": "il sentiero 601 da Crevola Sesia nel bosco passando per San Bernardo, Alai, Barca e Alpe Baite (Alpe Ceresei) fino alla Sella Gamarra, e ritorno per la stessa via",
+  "Waymarked path 601 from Crevola Sesia up through the woods past San Bernardo, Alai, Barca and Alpe Baite (Alpe Ceresei) to Sella Gamarra, and back the same way: 7.5 km there and back with 726 m of climb, about 4 h 50.": "Il sentiero 601 da Crevola Sesia nel bosco passando per San Bernardo, Alai, Barca e Alpe Baite (Alpe Ceresei) fino alla Sella Gamarra, e ritorno per la stessa via: 7,5 km andata e ritorno con 726 m di dislivello, circa 4 h 50.",
+  "Start at Crevola Sesia: 3.8 km and about 726 m up to Sella Gamarra, then the same way back, about 4 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Crevola Sesia: 3,8 km e circa 726 m di salita fino alla Sella Gamarra, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 7.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Crevola Sesia, Varallo, where waymarked path 601 starts": "Crevola Sesia, Varallo, dove parte il sentiero 601",
+  "Route map of Sella Gamarra from Crevola Sesia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crevola Sesia alla Sella Gamarra: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Crevola Sesia (Varallo), at about 455 m; there is a car park. The red and white signs for waymarked path 601 start here.": "Parti da Crevola Sesia (Varallo), a circa 455 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 601.",
+  "Follow the signs for waymarked path 601 past San Bernardo, Alai, Barca and Alpe Baite (Alpe Ceresei) to Sella Gamarra. Come back the same way.": "Segui i segnavia del sentiero 601 passando per San Bernardo, Alai, Barca e Alpe Baite (Alpe Ceresei) fino alla Sella Gamarra. Torna per la stessa via.",
+  "Waymarked path 601 signs at Crevola Sesia; San Bernardo; Alai; Barca; Alpe Baite (Alpe Ceresei); Sella Gamarra; back the same way.": "Segnavia del sentiero 601 a Crevola Sesia; San Bernardo; Alai; Barca; Alpe Baite (Alpe Ceresei); Sella Gamarra; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

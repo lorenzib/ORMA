@@ -1,0 +1,17 @@
+// lombardy-vedello-baite-caronno in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way": "il sentiero 251 da Vedello su pendii aperti e pascoli passando per San Agostino, Agneda, Case di Scais e Capanna Messa fino alle Baite Caronno, e ritorno per la stessa via",
+  "Waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way: 11.0 km there and back with 570 m of climb, about 4 h 25.": "Il sentiero 251 da Vedello su pendii aperti e pascoli passando per San Agostino, Agneda, Case di Scais e Capanna Messa fino alle Baite Caronno, e ritorno per la stessa via: 11,0 km andata e ritorno con 570 m di dislivello, circa 4 h 25.",
+  "Start at Vedello: 5.5 km and about 542 m up to Baite Caronno, then the same way back, about 4 h 25 in all, measured by ORMA. The top is at about 1,613 m, where snow lies late: a walk for summer and early autumn.": "Parti da Vedello: 5,5 km e circa 542 m di salita fino alle Baite Caronno, poi ritorno per la stessa via, circa 4 h 25 in tutto, misurati da ORMA. Il punto più alto è a circa 1.613 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Vedello, Piateda, where waymarked path 251 starts": "Vedello, Piateda, dove parte il sentiero 251",
+  "Route map of Baite Caronno from Vedello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vedello alle Baite Caronno: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Vedello (Piateda), at about 1,096 m. The red and white signs for waymarked path 251 start here.": "Parti da Vedello (Piateda), a circa 1.096 m. Qui partono i segnavia bianco-rossi del sentiero 251.",
+  "Follow the signs for waymarked path 251 past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno. Come back the same way.": "Segui i segnavia del sentiero 251 passando per San Agostino, Agneda, Case di Scais e Capanna Messa fino alle Baite Caronno. Torna per la stessa via.",
+  "Waymarked path 251 signs at Vedello; San Agostino; Agneda; Case di Scais; Capanna Messa; Baite Caronno; back the same way.": "Segnavia del sentiero 251 a Vedello; San Agostino; Agneda; Case di Scais; Capanna Messa; Baite Caronno; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

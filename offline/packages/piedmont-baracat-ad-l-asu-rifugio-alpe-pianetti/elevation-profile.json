@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-baracat-ad-l-asu-rifugio-alpe-pianetti",
+  "distanceKm": 4.6,
+  "ascentM": 187,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1169
+    },
+    {
+      "km": 0.1,
+      "elev": 1167
+    },
+    {
+      "km": 0.4,
+      "elev": 1196
+    },
+    {
+      "km": 0.7,
+      "elev": 1202
+    },
+    {
+      "km": 1.1,
+      "elev": 1255
+    },
+    {
+      "km": 1.4,
+      "elev": 1267
+    },
+    {
+      "km": 1.8,
+      "elev": 1309
+    },
+    {
+      "km": 2.1,
+      "elev": 1338
+    },
+    {
+      "km": 2.3,
+      "elev": 1358
+    },
+    {
+      "km": 2.4,
+      "elev": 1348
+    },
+    {
+      "km": 2.8,
+      "elev": 1322
+    },
+    {
+      "km": 3.1,
+      "elev": 1272
+    },
+    {
+      "km": 3.5,
+      "elev": 1246
+    },
+    {
+      "km": 3.8,
+      "elev": 1221
+    },
+    {
+      "km": 4.2,
+      "elev": 1197
+    },
+    {
+      "km": 4.5,
+      "elev": 1171
+    },
+    {
+      "km": 4.6,
+      "elev": 1169
+    }
+  ]
+}

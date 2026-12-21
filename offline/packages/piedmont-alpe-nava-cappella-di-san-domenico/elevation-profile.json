@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-nava-cappella-di-san-domenico",
+  "distanceKm": 13.9,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1106
+    },
+    {
+      "km": 1.1,
+      "elev": 1128
+    },
+    {
+      "km": 2.1,
+      "elev": 1208
+    },
+    {
+      "km": 3.2,
+      "elev": 1344
+    },
+    {
+      "km": 4.2,
+      "elev": 1391
+    },
+    {
+      "km": 5.3,
+      "elev": 1396
+    },
+    {
+      "km": 6.4,
+      "elev": 1435
+    },
+    {
+      "km": 7.2,
+      "elev": 1418
+    },
+    {
+      "km": 8.3,
+      "elev": 1397
+    },
+    {
+      "km": 9.4,
+      "elev": 1404
+    },
+    {
+      "km": 10.4,
+      "elev": 1368
+    },
+    {
+      "km": 11.5,
+      "elev": 1240
+    },
+    {
+      "km": 12.5,
+      "elev": 1146
+    },
+    {
+      "km": 13.6,
+      "elev": 1097
+    },
+    {
+      "km": 13.8,
+      "elev": 1090
+    },
+    {
+      "km": 13.9,
+      "elev": 1106
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+// lombardy-rova-passo-di-ganda in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 521 from Rova up across open slopes and pastures past Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta and Ganda to Passo di Ganda, and back the same way": "il sentiero CAI 521 da Rova su pendii aperti e pascoli passando per Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta e Ganda fino al Passo di Ganda, e ritorno per la stessa via",
+  "CAI path 521 from Rova up across open slopes and pastures past Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta and Ganda to Passo di Ganda, and back the same way: 7.4 km there and back with 700 m of climb, about 4 h 40.": "Il sentiero CAI 521 da Rova su pendii aperti e pascoli passando per Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta e Ganda fino al Passo di Ganda, e ritorno per la stessa via: 7,4 km andata e ritorno con 700 m di dislivello, circa 4 h 40.",
+  "Start at Rova: 3.7 km and about 688 m up to Passo di Ganda, then the same way back, about 4 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Rova: 3,7 km e circa 688 m di salita fino al Passo di Ganda, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 4.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 30% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 30% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Rova, Gazzaniga, where CAI path 521 starts": "Rova, Gazzaniga, dove parte il sentiero CAI 521",
+  "Route map of Passo di Ganda from Rova: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rova al Passo di Ganda: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Rova (Gazzaniga), at about 383 m. The red and white signs for CAI path 521 start here.": "Parti da Rova (Gazzaniga), a circa 383 m. Qui partono i segnavia bianco-rossi del sentiero CAI 521.",
+  "Follow the signs for CAI path 521 past Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta and Ganda to Passo di Ganda. Come back the same way.": "Segui i segnavia del sentiero CAI 521 passando per Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta e Ganda fino al Passo di Ganda. Torna per la stessa via.",
+  "CAI path 521 signs at Rova; Chiesa di S.Croce; Stalle Predalada; Chiesa di Santa Maria Assunta; Ganda; Passo di Ganda; back the same way.": "Segnavia del sentiero CAI 521 a Rova; Chiesa di S.Croce; Stalle Predalada; Chiesa di Santa Maria Assunta; Ganda; Passo di Ganda; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
