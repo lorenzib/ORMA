@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Traverses, Saint-Martin-de-Clelles, where the waymarked path starts": "Les Traverses, Saint-Martin-de-Clelles, dove parte il sentiero segnato",
-  "Route map of Chapelle Saint-Michel from Les Traverses: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Traverses alla Chapelle Saint-Michel: il tracciato e la salita, disegnati da ORMA",
+  "Long wooden farm barns by a green meadow, under a cloudy summer sky": "Lunghi fienili in legno accanto a un prato verde, sotto un cielo estivo nuvoloso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Les Traverses (Saint-Martin-de-Clelles), at about 738 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Traverses (Saint-Martin-de-Clelles), a circa 738 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chapelle Saint-Michel. The path climbs about 30 m to Chapelle Saint-Michel, at about 772 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Chapelle Saint-Michel. Si sale di circa 30 m fino alla Chapelle Saint-Michel, a circa 772 m. Torna per la stessa via.",
   "The waymarked path signs at Les Traverses; Chapelle Saint-Michel; back the same way.": "Segnavia del sentiero segnato a Les Traverses; Chapelle Saint-Michel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A farm at Saint-Martin-de-Clelles": "Una fattoria a Saint-Martin-de-Clelles"
 });

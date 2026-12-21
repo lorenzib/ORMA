@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crevola-sesia-sella-gamarra",
+  "distanceKm": 7.6,
+  "ascentM": 726,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 453
+    },
+    {
+      "km": 0.6,
+      "elev": 615
+    },
+    {
+      "km": 1.2,
+      "elev": 708
+    },
+    {
+      "km": 1.7,
+      "elev": 790
+    },
+    {
+      "km": 2.3,
+      "elev": 930
+    },
+    {
+      "km": 2.9,
+      "elev": 1060
+    },
+    {
+      "km": 3.5,
+      "elev": 1187
+    },
+    {
+      "km": 3.7,
+      "elev": 1194
+    },
+    {
+      "km": 4,
+      "elev": 1186
+    },
+    {
+      "km": 4.6,
+      "elev": 1080
+    },
+    {
+      "km": 5.2,
+      "elev": 949
+    },
+    {
+      "km": 5.7,
+      "elev": 802
+    },
+    {
+      "km": 6.3,
+      "elev": 724
+    },
+    {
+      "km": 6.9,
+      "elev": 626
+    },
+    {
+      "km": 7.5,
+      "elev": 499
+    },
+    {
+      "km": 7.6,
+      "elev": 453
+    }
+  ]
+}

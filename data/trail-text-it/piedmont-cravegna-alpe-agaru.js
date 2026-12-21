@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cravegna, Crodo, where waymarked path H09 starts": "Cravegna, Crodo, dove parte il sentiero H09",
-  "Route map of Alpe Agarù from Cravegna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cravegna all’Alpe Agarù: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a sun emblem above its arch, in a clearing among tall firs": "Una piccola cappella bianca con un sole sopra l'arco, in una radura tra alti abeti",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Cravegna (Crodo), at about 841 m; there is a car park. The red and white signs for waymarked path H09 start here.": "Parti da Cravegna (Crodo), a circa 841 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero H09.",
   "Follow the signs for waymarked path H09 past Alpe Scarpiola and Fraccio to Alpe Agarù. Come back the same way.": "Segui i segnavia del sentiero H09 passando per Alpe Scarpiola e Fraccio fino all’Alpe Agarù. Torna per la stessa via.",
   "Waymarked path H09 signs at Cravegna; Alpe Scarpiola; Fraccio; Alpe Agarù; back the same way.": "Segnavia del sentiero H09 a Cravegna; Alpe Scarpiola; Fraccio; Alpe Agarù; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A chapel of the Sacro Monte di Salera": "Una cappella del Sacro Monte di Salera"
 });

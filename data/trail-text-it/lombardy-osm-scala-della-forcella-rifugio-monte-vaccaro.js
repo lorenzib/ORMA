@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path": "Sentiero",
   "Scala della Forcella, where path 240B starts": "Scala della Forcella, dove parte il sentiero 240B",
-  "Route map of Scala della Forcella to Rifugio Monte Vaccaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Scala della Forcella al Rifugio Monte Vaccaro: il tracciato e la salita, disegnati da ORMA",
+  "A stone fountain and trough on a sunny grassy slope, with benches and bare trees behind": "Una fontana con vasca in pietra su un pendio erboso soleggiato, con panchine e alberi spogli dietro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Scala della Forcella. Path 240B starts here: follow its red and white waymarks.": "Parti da Scala della Forcella. Il sentiero 240B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 240B to Rifugio Monte Vaccaro. Come back the same way.": "Segui i segnavia del sentiero 240B fino al Rifugio Monte Vaccaro. Torna per la stessa via.",
   "Path 240B waymarks from Scala della Forcella; Rifugio Monte Vaccaro; back the same way.": "Segnavia del sentiero 240B da Scala della Forcella; Rifugio Monte Vaccaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A fountain on the pastures near Rifugio Monte Vaccaro": "Una fontana sui pascoli vicino al Rifugio Monte Vaccaro"
 });

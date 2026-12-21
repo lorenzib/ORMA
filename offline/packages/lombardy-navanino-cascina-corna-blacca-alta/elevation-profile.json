@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-navanino-cascina-corna-blacca-alta",
+  "distanceKm": 4.5,
+  "ascentM": 556,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 927
+    },
+    {
+      "km": 0.3,
+      "elev": 986
+    },
+    {
+      "km": 0.7,
+      "elev": 1094
+    },
+    {
+      "km": 1.1,
+      "elev": 1160
+    },
+    {
+      "km": 1.4,
+      "elev": 1237
+    },
+    {
+      "km": 1.7,
+      "elev": 1300
+    },
+    {
+      "km": 2.1,
+      "elev": 1420
+    },
+    {
+      "km": 2.3,
+      "elev": 1484
+    },
+    {
+      "km": 2.4,
+      "elev": 1450
+    },
+    {
+      "km": 2.7,
+      "elev": 1334
+    },
+    {
+      "km": 3.1,
+      "elev": 1267
+    },
+    {
+      "km": 3.4,
+      "elev": 1171
+    },
+    {
+      "km": 3.7,
+      "elev": 1102
+    },
+    {
+      "km": 4.1,
+      "elev": 1016
+    },
+    {
+      "km": 4.4,
+      "elev": 939
+    },
+    {
+      "km": 4.5,
+      "elev": 927
+    }
+  ]
+}

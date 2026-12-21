@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 8.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Valmaggiore, Quarona, where waymarked path 738 starts": "Valmaggiore, Quarona, dove parte il sentiero 738",
-  "Route map of Chiesa parrocchiale di San Lorenzo from Valmaggiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valmaggiore alla Chiesa parrocchiale di San Lorenzo: il tracciato e la salita, disegnati da ORMA",
+  "The church of Sant'Antonio Abate with its arched porch and bell tower, at the end of a paved path among trees": "La chiesa di Sant'Antonio Abate con il portico ad archi e il campanile, in fondo a un vialetto tra gli alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Valmaggiore (Quarona), at about 441 m; there is a car park. The red and white signs for waymarked path 738 start here.": "Parti da Valmaggiore (Quarona), a circa 441 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 738.",
   "Follow the signs for waymarked path 738 past Cappella degli Alpini, Addolorata, Madonna dell' Oro and Immacolata to Chiesa parrocchiale di San Lorenzo. Come back the same way.": "Segui i segnavia del sentiero 738 passando per Cappella degli Alpini, Addolorata, Madonna dell' Oro e Immacolata fino alla Chiesa parrocchiale di San Lorenzo. Torna per la stessa via.",
   "Waymarked path 738 signs at Valmaggiore; Cappella degli Alpini; Addolorata; Madonna dell' Oro; Immacolata; Chiesa parrocchiale di San Lorenzo; back the same way.": "Segnavia del sentiero 738 a Valmaggiore; Cappella degli Alpini; Addolorata; Madonna dell' Oro; Immacolata; Chiesa parrocchiale di San Lorenzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Sant'Antonio Abate at Ferruta": "La chiesa di Sant'Antonio Abate a Ferruta"
 });

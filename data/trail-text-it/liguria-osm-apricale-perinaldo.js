@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Apricale, where path 196C starts": "Apricale, dove parte il sentiero 196C",
-  "Route map of Apricale to Perinaldo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Apricale a Perinaldo: il tracciato e la salita, disegnati da ORMA",
+  "A cobbled stepped lane through stone arches with a painted wall and a palm": "Un vicolo a gradini acciottolato tra archi di pietra con un muro dipinto e una palma",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Apricale. Path 196C starts here: follow its red and white waymarks.": "Parti da Apricale. Il sentiero 196C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 196C to Perinaldo. Come back the same way.": "Segui i segnavia del sentiero 196C fino a Perinaldo. Torna per la stessa via.",
   "Path 196C waymarks from Apricale; Perinaldo; back the same way.": "Segnavia del sentiero 196C da Apricale; Perinaldo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A covered lane in the old village of Apricale": "Un vicolo coperto nel borgo antico di Apricale"
 });

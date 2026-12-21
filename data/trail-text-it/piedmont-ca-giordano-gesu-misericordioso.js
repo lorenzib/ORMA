@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Cà Giordano, Valduggia, where waymarked path 798 starts": "Cà Giordano, Valduggia, dove parte il sentiero 798",
-  "Route map of Gesù Misericordioso from Cà Giordano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cà Giordano a Gesù Misericordioso: il tracciato e la salita, disegnati da ORMA",
+  "A small stone oratory with a tiled porch at the edge of a wood, beside a grassy track": "Un piccolo oratorio in pietra con un portico coperto di coppi al margine di un bosco, accanto a una traccia erbosa",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cà Giordano (Valduggia), at about 632 m. The red and white signs for waymarked path 798 start here.": "Parti da Cà Giordano (Valduggia), a circa 632 m. Qui partono i segnavia bianco-rossi del sentiero 798.",
   "Follow the signs for waymarked path 798 past Cà Versaiga, Bagiarelle and Molino Ciotino to Gesù Misericordioso. Come back the same way.": "Segui i segnavia del sentiero 798 passando per Cà Versaiga, Bagiarelle e Molino Ciotino fino a Gesù Misericordioso. Torna per la stessa via.",
   "Waymarked path 798 signs at Cà Giordano; Cà Versaiga; Bagiarelle; Molino Ciotino; Gesù Misericordioso; back the same way.": "Segnavia del sentiero 798 a Cà Giordano; Cà Versaiga; Bagiarelle; Molino Ciotino; Gesù Misericordioso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Bernardo": "L'oratorio di San Bernardo"
 });

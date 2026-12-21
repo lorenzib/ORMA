@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-piagna-loop",
+  "distanceKm": 6.3,
+  "ascentM": 306,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 766
+    },
+    {
+      "km": 0.5,
+      "elev": 756
+    },
+    {
+      "km": 1,
+      "elev": 726
+    },
+    {
+      "km": 1.4,
+      "elev": 682
+    },
+    {
+      "km": 1.6,
+      "elev": 674
+    },
+    {
+      "km": 1.9,
+      "elev": 690
+    },
+    {
+      "km": 2.4,
+      "elev": 730
+    },
+    {
+      "km": 2.9,
+      "elev": 800
+    },
+    {
+      "km": 3.3,
+      "elev": 886
+    },
+    {
+      "km": 3.7,
+      "elev": 868
+    },
+    {
+      "km": 4.2,
+      "elev": 867
+    },
+    {
+      "km": 4.7,
+      "elev": 944
+    },
+    {
+      "km": 4.8,
+      "elev": 950
+    },
+    {
+      "km": 5.1,
+      "elev": 911
+    },
+    {
+      "km": 5.6,
+      "elev": 843
+    },
+    {
+      "km": 6.1,
+      "elev": 772
+    },
+    {
+      "km": 6.3,
+      "elev": 766
+    }
+  ]
+}

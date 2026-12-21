@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-violan-pradiran",
+  "distanceKm": 6.8,
+  "ascentM": 632,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 615
+    },
+    {
+      "km": 0.5,
+      "elev": 726
+    },
+    {
+      "km": 1,
+      "elev": 867
+    },
+    {
+      "km": 1.6,
+      "elev": 956
+    },
+    {
+      "km": 2.1,
+      "elev": 1048
+    },
+    {
+      "km": 2.6,
+      "elev": 1177
+    },
+    {
+      "km": 3.1,
+      "elev": 1234
+    },
+    {
+      "km": 3.4,
+      "elev": 1248
+    },
+    {
+      "km": 3.5,
+      "elev": 1241
+    },
+    {
+      "km": 4.1,
+      "elev": 1200
+    },
+    {
+      "km": 4.6,
+      "elev": 1087
+    },
+    {
+      "km": 5.1,
+      "elev": 978
+    },
+    {
+      "km": 5.6,
+      "elev": 887
+    },
+    {
+      "km": 6.2,
+      "elev": 764
+    },
+    {
+      "km": 6.7,
+      "elev": 643
+    },
+    {
+      "km": 6.8,
+      "elev": 615
+    }
+  ]
+}

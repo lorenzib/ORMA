@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Cerbaro": "Il parcheggio di Cerbaro",
-  "Route map of Monte Priaforà from Cerbaro: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Priaforà da Cerbaro: il tracciato e la salita, disegnati da ORMA",
+  "A natural limestone arch framing a view down to a wide green valley": "Un arco naturale di roccia calcarea che incornicia la vista su un’ampia valle verde",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Cerbaro (about 917 m), where CAI path 435 begins.": "Parti dal parcheggio di Cerbaro (circa 917 m), dove inizia il sentiero CAI 435.",
   "Follow the red and white signs for CAI path 435 towards Monte Priaforà. On the way the path passes Casara Vecchia after about 0.9 km. It reaches Monte Priaforà (about 1,587 m) after 4.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 435 in direzione del Monte Priaforà. Lungo il percorso il sentiero passa per Casara Vecchia dopo circa 0,9 km. Arriva al Monte Priaforà (circa 1.587 m) dopo 4,9 km. Torna per la stessa via.",
   "CAI 435 signs from Cerbaro; past Casara Vecchia; on to Monte Priaforà; back the same way.": "Segnavia CAI 435 da Cerbaro; oltre Casara Vecchia; fino al Monte Priaforà; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The rock arch on the way up Monte Priafora": "L’arco di roccia sulla salita al Monte Priafora"
 });

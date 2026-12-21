@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Sasso Gambello, Omegna, where waymarked path T18 starts": "Sasso Gambello, Omegna, dove parte il sentiero T18",
-  "Route map of Chiesa della Madonna del Cardello from Sasso Gambello: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Sasso Gambello alla Chiesa della Madonna del Cardello: il tracciato e la salita, disegnati da ORMA",
+  "The white church at Cardello with its porch and small bell tower, on a lawn among tall trees": "La chiesa bianca del Cardello con il portico e il piccolo campanile, su un prato tra alti alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sasso Gambello (Omegna), at about 378 m. The red and white signs for waymarked path T18 start here.": "Parti dal Sasso Gambello (Omegna), a circa 378 m. Qui partono i segnavia bianco-rossi del sentiero T18.",
   "Follow the signs for waymarked path T18 past Alpe Colla, Cappella degli Alpini and Alpe Cardello to Chiesa della Madonna del Cardello. Come back the same way.": "Segui i segnavia del sentiero T18 passando per Alpe Colla, Cappella degli Alpini e Alpe Cardello fino alla Chiesa della Madonna del Cardello. Torna per la stessa via.",
   "Waymarked path T18 signs at Sasso Gambello; Alpe Colla; Cappella degli Alpini; Alpe Cardello; Chiesa della Madonna del Cardello; back the same way.": "Segnavia del sentiero T18 al Sasso Gambello; Alpe Colla; Cappella degli Alpini; Alpe Cardello; Chiesa della Madonna del Cardello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church at Cardello": "La chiesa del Cardello"
 });

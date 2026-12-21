@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villanova-cappella-della-sacra-sindone",
+  "distanceKm": 6.9,
+  "ascentM": 500,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 782
+    },
+    {
+      "km": 0.5,
+      "elev": 841
+    },
+    {
+      "km": 1,
+      "elev": 930
+    },
+    {
+      "km": 1.6,
+      "elev": 1015
+    },
+    {
+      "km": 2.1,
+      "elev": 1011
+    },
+    {
+      "km": 2.6,
+      "elev": 997
+    },
+    {
+      "km": 3.2,
+      "elev": 956
+    },
+    {
+      "km": 3.6,
+      "elev": 973
+    },
+    {
+      "km": 4.1,
+      "elev": 971
+    },
+    {
+      "km": 4.5,
+      "elev": 1036
+    },
+    {
+      "km": 4.6,
+      "elev": 997
+    },
+    {
+      "km": 5.2,
+      "elev": 1008
+    },
+    {
+      "km": 5.7,
+      "elev": 956
+    },
+    {
+      "km": 6.2,
+      "elev": 864
+    },
+    {
+      "km": 6.7,
+      "elev": 795
+    },
+    {
+      "km": 6.9,
+      "elev": 782
+    }
+  ]
+}

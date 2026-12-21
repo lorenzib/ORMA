@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Miasino, where waymarked path VU1 starts": "Miasino, dove parte il sentiero VU1",
-  "Route map of Cappella del Vago from Miasino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Miasino alla Cappella del Vago: il tracciato e la salita, disegnati da ORMA",
+  "The pale stone front of the church of Santa Eurosia in a clearing, framed by trees": "La facciata chiara della chiesa di Santa Eurosia in una radura, incorniciata dagli alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Miasino, at about 475 m. The red and white signs for waymarked path VU1 start here.": "Parti da Miasino, a circa 475 m. Qui partono i segnavia bianco-rossi del sentiero VU1.",
   "Follow the signs for waymarked path VU1 past Oratorio di Santa Maria, Molino di Mezzo, Sculera and Tacchino to Cappella del Vago. Come back the same way.": "Segui i segnavia del sentiero VU1 passando per Oratorio di Santa Maria, Molino di Mezzo, Sculera e Tacchino fino alla Cappella del Vago. Torna per la stessa via.",
   "Waymarked path VU1 signs at Miasino; Oratorio di Santa Maria; Molino di Mezzo; Sculera; Tacchino; Cappella del Vago; back the same way.": "Segnavia del sentiero VU1 a Miasino; Oratorio di Santa Maria; Molino di Mezzo; Sculera; Tacchino; Cappella del Vago; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Eurosia at Sculera": "La chiesa di Santa Eurosia a Sculera"
 });

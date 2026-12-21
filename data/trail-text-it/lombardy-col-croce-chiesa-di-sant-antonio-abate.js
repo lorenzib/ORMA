@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Col Croce, Grone, where CAI path 619 starts": "Col Croce, Grone, dove parte il sentiero CAI 619",
-  "Route map of Chiesa di Sant'Antonio Abate from Col Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col Croce alla Chiesa di Sant'Antonio Abate: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel at the top of stone steps, with green hills and trees around": "Una piccola cappella bianca in cima a una scalinata in pietra, tra colline verdi e alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Col Croce (Grone), at about 668 m. The red and white signs for CAI path 619 start here.": "Parti dal Col Croce (Grone), a circa 668 m. Qui partono i segnavia bianco-rossi del sentiero CAI 619.",
   "Follow the signs for CAI path 619 to Chiesa di Sant'Antonio Abate. Come back the same way.": "Segui i segnavia del sentiero CAI 619 fino alla Chiesa di Sant'Antonio Abate. Torna per la stessa via.",
   "CAI path 619 signs at Col Croce; Chiesa di Sant'Antonio Abate; back the same way.": "Segnavia del sentiero CAI 619 al Col Croce; Chiesa di Sant'Antonio Abate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A chapel on the way to Sant'Antonio Abate": "Una cappella sulla via di Sant'Antonio Abate"
 });

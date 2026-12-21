@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-levata-damian",
+  "distanceKm": 7.9,
+  "ascentM": 630,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 764
+    },
+    {
+      "km": 0.6,
+      "elev": 838
+    },
+    {
+      "km": 1.2,
+      "elev": 962
+    },
+    {
+      "km": 1.8,
+      "elev": 958
+    },
+    {
+      "km": 2.4,
+      "elev": 998
+    },
+    {
+      "km": 3,
+      "elev": 1135
+    },
+    {
+      "km": 3.6,
+      "elev": 1149
+    },
+    {
+      "km": 4.1,
+      "elev": 1147
+    },
+    {
+      "km": 4.6,
+      "elev": 1175
+    },
+    {
+      "km": 4.7,
+      "elev": 1158
+    },
+    {
+      "km": 5.3,
+      "elev": 1016
+    },
+    {
+      "km": 5.9,
+      "elev": 942
+    },
+    {
+      "km": 6.6,
+      "elev": 986
+    },
+    {
+      "km": 7.1,
+      "elev": 889
+    },
+    {
+      "km": 7.7,
+      "elev": 786
+    },
+    {
+      "km": 7.9,
+      "elev": 764
+    }
+  ]
+}

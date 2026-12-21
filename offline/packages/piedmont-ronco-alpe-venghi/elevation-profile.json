@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ronco-alpe-venghi",
+  "distanceKm": 6.1,
+  "ascentM": 770,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1279
+    },
+    {
+      "km": 0.5,
+      "elev": 1385
+    },
+    {
+      "km": 0.9,
+      "elev": 1511
+    },
+    {
+      "km": 1.4,
+      "elev": 1629
+    },
+    {
+      "km": 1.9,
+      "elev": 1748
+    },
+    {
+      "km": 2.3,
+      "elev": 1881
+    },
+    {
+      "km": 2.8,
+      "elev": 1998
+    },
+    {
+      "km": 3,
+      "elev": 2057
+    },
+    {
+      "km": 3.2,
+      "elev": 2040
+    },
+    {
+      "km": 3.6,
+      "elev": 1900
+    },
+    {
+      "km": 4.1,
+      "elev": 1790
+    },
+    {
+      "km": 4.6,
+      "elev": 1652
+    },
+    {
+      "km": 5,
+      "elev": 1550
+    },
+    {
+      "km": 5.5,
+      "elev": 1439
+    },
+    {
+      "km": 5.9,
+      "elev": 1311
+    },
+    {
+      "km": 6.1,
+      "elev": 1279
+    }
+  ]
+}

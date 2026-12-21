@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 1,7 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Biagioni, where path 175 starts": "Biagioni, dove parte il sentiero 175",
-  "Route map of Biagioni loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Biagioni: il tracciato e la salita, disegnati da ORMA",
+  "Stone houses and a bell tower stacked on a wooded hillside above an old stone bridge": "Case di pietra e un campanile addossati su un versante boscoso sopra un vecchio ponte di pietra",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Biagioni. Path 175 starts here: follow its red and white waymarks.": "Parti da Biagioni. Il sentiero 175 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 175 round the loop and back to Biagioni.": "Segui i segnavia del sentiero 175 lungo tutto l’anello fino a tornare a Biagioni.",
   "Path 175 waymarks from Biagioni; back to Biagioni.": "Segnavia del sentiero 175 da Biagioni; ritorno a Biagioni.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Biagioni and its old bridge": "Biagioni e il suo vecchio ponte"
 });

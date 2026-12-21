@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Pra, Vaulnaveys-le-Haut, where the waymarked path starts": "Le Pra, Vaulnaveys-le-Haut, dove parte il sentiero segnato",
-  "Route map of Église Saint-Jean-Baptiste from Le Pra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Pra alla Église Saint-Jean-Baptiste: il tracciato e la salita, disegnati da ORMA",
+  "A dirt path between fence posts in golden autumn grass, with mist in the valley and mountains beyond": "Un sentiero di terra tra pali di recinzione nell'erba dorata d'autunno, con la nebbia in valle e le montagne oltre",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Pra (Vaulnaveys-le-Haut), at about 530 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Pra (Vaulnaveys-le-Haut), a circa 530 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Villeneuve d'Uriage to Église Saint-Jean-Baptiste. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Villeneuve d'Uriage fino alla Église Saint-Jean-Baptiste. Torna per la stessa via.",
   "The waymarked path signs at Le Pra; Villeneuve d'Uriage; Église Saint-Jean-Baptiste; back the same way.": "Segnavia del sentiero segnato a Le Pra; Villeneuve d'Uriage; Église Saint-Jean-Baptiste; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "On the heights above Uriage": "Sulle alture sopra Uriage"
 });

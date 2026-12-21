@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Bavastrelli, where path 602 starts": "Bavastrelli, dove parte il sentiero 602",
-  "Route map of Bavastrelli to Monte Antola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bavastrelli al Monte Antola: il tracciato e la salita, disegnati da ORMA",
+  "A village with a church tower among autumn trees, below long wooded slopes": "Un paese con un campanile tra alberi autunnali, sotto lunghi versanti boscosi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bavastrelli. Path 602 starts here: follow its red and white waymarks.": "Parti da Bavastrelli. Il sentiero 602 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 602 to Monte Antola. Come back the same way.": "Segui i segnavia del sentiero 602 fino al Monte Antola. Torna per la stessa via.",
   "Path 602 waymarks from Bavastrelli; Monte Antola; back the same way.": "Segnavia del sentiero 602 da Bavastrelli; Monte Antola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bavastrelli below the slopes of Monte Antola": "Bavastrelli sotto i versanti del Monte Antola"
 });

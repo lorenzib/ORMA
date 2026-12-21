@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Piazza, Montemezzo, where the waymarked path starts": "Alpe Piazza, Montemezzo, dove parte il sentiero segnato",
-  "Route map of Alpe di Mezzo from Alpe Piazza: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Piazza all’Alpe di Mezzo: il tracciato e la salita, disegnati da ORMA",
+  "A stony path across a steep golden pasture, with blue mountain ridges far beyond": "Un sentiero sassoso che attraversa un ripido pascolo dorato, con lontane creste azzurre sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Piazza (Montemezzo), at about 1,264 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti dall’Alpe Piazza (Montemezzo), a circa 1.264 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Alpe Gigiai-Alpe Prato, Alpe Prato and Alpe Gigiai to Alpe di Mezzo. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Alpe Gigiai-Alpe Prato, Alpe Prato e Alpe Gigiai fino all’Alpe di Mezzo. Torna per la stessa via.",
   "The waymarked path signs at Alpe Piazza; Alpe Gigiai-Alpe Prato; Alpe Prato; Alpe Gigiai; Alpe di Mezzo; back the same way.": "Segnavia del sentiero segnato all’Alpe Piazza; Alpe Gigiai-Alpe Prato; Alpe Prato; Alpe Gigiai; Alpe di Mezzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path between the alpine pastures": "Il sentiero tra gli alpeggi"
 });
