@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cugno-di-sotto-il-collino",
+  "distanceKm": 4.9,
+  "ascentM": 741,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 546
+    },
+    {
+      "km": 0.4,
+      "elev": 653
+    },
+    {
+      "km": 0.7,
+      "elev": 762
+    },
+    {
+      "km": 1.1,
+      "elev": 879
+    },
+    {
+      "km": 1.5,
+      "elev": 1015
+    },
+    {
+      "km": 1.9,
+      "elev": 1117
+    },
+    {
+      "km": 2.2,
+      "elev": 1212
+    },
+    {
+      "km": 2.4,
+      "elev": 1287
+    },
+    {
+      "km": 2.5,
+      "elev": 1262
+    },
+    {
+      "km": 2.9,
+      "elev": 1146
+    },
+    {
+      "km": 3.3,
+      "elev": 1034
+    },
+    {
+      "km": 3.7,
+      "elev": 926
+    },
+    {
+      "km": 4,
+      "elev": 797
+    },
+    {
+      "km": 4.4,
+      "elev": 691
+    },
+    {
+      "km": 4.8,
+      "elev": 569
+    },
+    {
+      "km": 4.9,
+      "elev": 546
+    }
+  ]
+}

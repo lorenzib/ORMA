@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-corgnolaz-alpe-cleva-bella",
+  "distanceKm": 7.3,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1815
+    },
+    {
+      "km": 0.6,
+      "elev": 1880
+    },
+    {
+      "km": 1.1,
+      "elev": 1944
+    },
+    {
+      "km": 1.7,
+      "elev": 2021
+    },
+    {
+      "km": 2.2,
+      "elev": 2095
+    },
+    {
+      "km": 2.8,
+      "elev": 2180
+    },
+    {
+      "km": 3.3,
+      "elev": 2214
+    },
+    {
+      "km": 3.6,
+      "elev": 2239
+    },
+    {
+      "km": 3.8,
+      "elev": 2230
+    },
+    {
+      "km": 4.3,
+      "elev": 2200
+    },
+    {
+      "km": 4.9,
+      "elev": 2142
+    },
+    {
+      "km": 5.4,
+      "elev": 2038
+    },
+    {
+      "km": 6,
+      "elev": 1965
+    },
+    {
+      "km": 6.5,
+      "elev": 1900
+    },
+    {
+      "km": 7.1,
+      "elev": 1840
+    },
+    {
+      "km": 7.3,
+      "elev": 1815
+    }
+  ]
+}

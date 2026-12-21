@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Neyron, Courmayeur, where waymarked path 31 starts": "Neyron, Courmayeur, dove parte il sentiero 31",
-  "Route map of Rifugio Bertone from Neyron: its line and its climb, drawn by ORMA": "Mappa del percorso Da Neyron al Rifugio Bertone: il tracciato e la salita, disegnati da ORMA",
+  "The old Bertone hut on a grassy slope, with high peaks behind": "Il vecchio rifugio Bertone su un pendio erboso, con alte cime alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Neyron (Courmayeur), at about 1,614 m. The red and white signs for waymarked path 31 start here.": "Parti da Neyron (Courmayeur), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero 31.",
   "Follow the signs for waymarked path 31 past Lechey Desot and Lechey Damon to Rifugio Bertone. Come back the same way.": "Segui i segnavia del sentiero 31 passando per Lechey Desot e Lechey Damon fino al Rifugio Bertone. Torna per la stessa via.",
   "Waymarked path 31 signs at Neyron; Lechey Desot; Lechey Damon; Rifugio Bertone; back the same way.": "Segnavia del sentiero 31 a Neyron; Lechey Desot; Lechey Damon; Rifugio Bertone; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old Bertone hut above Courmayeur": "Il vecchio rifugio Bertone sopra Courmayeur"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescasseroli-osmcai-d4-valle-mancina",
+  "distanceKm": 4.8,
+  "ascentM": 198,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1159
+    },
+    {
+      "km": 0.4,
+      "elev": 1196
+    },
+    {
+      "km": 0.7,
+      "elev": 1208
+    },
+    {
+      "km": 1.1,
+      "elev": 1238
+    },
+    {
+      "km": 1.5,
+      "elev": 1240
+    },
+    {
+      "km": 1.8,
+      "elev": 1272
+    },
+    {
+      "km": 2.2,
+      "elev": 1319
+    },
+    {
+      "km": 2.4,
+      "elev": 1358
+    },
+    {
+      "km": 2.6,
+      "elev": 1322
+    },
+    {
+      "km": 2.9,
+      "elev": 1276
+    },
+    {
+      "km": 3.3,
+      "elev": 1240
+    },
+    {
+      "km": 3.6,
+      "elev": 1238
+    },
+    {
+      "km": 4,
+      "elev": 1212
+    },
+    {
+      "km": 4.3,
+      "elev": 1196
+    },
+    {
+      "km": 4.7,
+      "elev": 1168
+    },
+    {
+      "km": 4.8,
+      "elev": 1159
+    }
+  ]
+}

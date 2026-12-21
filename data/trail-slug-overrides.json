@@ -18728,6 +18728,1886 @@
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
     },
+    "aosta-plan-de-lognan-rifugio-elisabetta-soldini-montanaro": {
+      "name": "Rifugio Elisabetta Soldini Montanaro from Plan de Lognan",
+      "slug": "rifugio-elisabetta-soldini-montanaro-from-plan-de-lognan",
+      "gloss": "waymarked path 12 from Plan de Lognan up across open slopes and pastures past Lex Blanche to Rifugio Elisabetta Soldini Montanaro, and back the same way"
+    },
+    "piedmont-camoglieres-grange-rubbio": {
+      "name": "Grange Rubbio from Camoglieres",
+      "slug": "grange-rubbio-from-camoglieres",
+      "gloss": "waymarked path T03 from Camoglieres up across open slopes and pastures past Cappella San Bernardo, bivio \"i cucet\" and I Cucet to Grange Rubbio, and back the same way"
+    },
+    "piedmont-usseaux-cerogne": {
+      "name": "Cerogne from Usseaux",
+      "slug": "cerogne-from-usseaux",
+      "gloss": "waymarked path SI from Usseaux up across open slopes and pastures past Chiesa Parrocchiale di San Pietro to Cerogne, and back the same way"
+    },
+    "piedmont-toma-alpe-ciavanis": {
+      "name": "Alpe Ciavanis from Tomà",
+      "slug": "alpe-ciavanis-from-toma",
+      "gloss": "CAI path 236 from Tomà up through the woods past Prà d'Souri to Alpe Ciavanis, and back the same way"
+    },
+    "aosta-graine-lago-di-frudiere-inferiore": {
+      "name": "Lago di Frudière Inferiore from Graine",
+      "slug": "lago-di-frudiere-inferiore-from-graine",
+      "gloss": "waymarked path 9 from Graine up through woods and clearings past Charbonnière, Restoly, Champ-Charlec and Lago di Frudière inferiore contiguo to Lago di Frudière Inferiore, and back the same way"
+    },
+    "piedmont-limonetto-ciabot-del-pedu": {
+      "name": "Ciabot del Pedù from Limonetto",
+      "slug": "ciabot-del-pedu-from-limonetto",
+      "gloss": "waymarked path L12 from Limonetto up across open slopes and pastures past San Chiaffredo to Ciabot del Pedù, and back the same way"
+    },
+    "piedmont-casa-bianca-gias-milon": {
+      "name": "Gias Milon from Casa Bianca",
+      "slug": "gias-milon-from-casa-bianca",
+      "gloss": "CAI path 315 from Casa Bianca up through woods and clearings past Alpe Fraité to Gias Milon, and back the same way"
+    },
+    "aosta-vernosse-brouille": {
+      "name": "Brouille from Vernosse",
+      "slug": "brouille-from-vernosse",
+      "gloss": "waymarked path 4 from Vernosse up through the woods to Brouille, and back the same way"
+    },
+    "piedmont-bassura-di-stroppo-sant-anna": {
+      "name": "Sant'Anna from Bassura di Stroppo",
+      "slug": "sant-anna-from-bassura-di-stroppo",
+      "gloss": "waymarked path SI from Bassura di Stroppo up through the woods past Madonna di Aramola, Maurengo and Colletto to Sant'Anna, and back the same way"
+    },
+    "lombardy-ponte-palo-monte-pagano": {
+      "name": "Monte Pagano from Ponte Palö",
+      "slug": "monte-pagano-from-ponte-palo",
+      "gloss": "waymarked path 145 from Ponte Palö up across open slopes and pastures to Monte Pagano, and back the same way"
+    },
+    "lombardy-cugno-di-sotto-il-collino": {
+      "name": "Il Collino from Cugno di Sotto",
+      "slug": "il-collino-from-cugno-di-sotto",
+      "gloss": "waymarked path 127 from Cugno di Sotto up across open slopes and pastures to Il Collino, and back the same way"
+    },
+    "aosta-le-fournier-veulla": {
+      "name": "Veulla from Le Fournier",
+      "slug": "veulla-from-le-fournier",
+      "gloss": "waymarked path 3 from Le Fournier up across open slopes and pastures past Chiesa di Saint-Léger, La Poyaz and Noveilloz Dessous to Veulla, and back the same way"
+    },
+    "piedmont-sambra-alpe-scalvai": {
+      "name": "Alpe Scalvai from Sambrà",
+      "slug": "alpe-scalvai-from-sambra",
+      "gloss": "waymarked path 373 from Sambrà up through the woods past Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento and Alpe In Leu to Alpe Scalvai, and back the same way"
+    },
+    "piedmont-monterosso-grana-podio-sottano": {
+      "name": "Podio Sottano from Monterosso Grana",
+      "slug": "podio-sottano-from-monterosso-grana",
+      "gloss": "waymarked path R19 from Monterosso Grana up across open slopes and pastures past Madonna della Neve, Borgata Viano and Podio Soprano to Podio Sottano, and back the same way"
+    },
+    "piedmont-uria-oratorio-della-visitazione": {
+      "name": "Oratorio della Visitazione from Urìa",
+      "slug": "oratorio-della-visitazione-from-uria",
+      "gloss": "waymarked path B04 from Urìa up through the woods past Cappella della Grotta di Lourdes and Oratorio di Santa Marta to Oratorio della Visitazione, and back the same way"
+    },
+    "piedmont-rocci-rivinin": {
+      "name": "Rivinin from Rocci",
+      "slug": "rivinin-from-rocci",
+      "gloss": "CAI path 330 from Rocci up across open slopes and pastures past Crepunè and Vrù to Rivinin, and back the same way"
+    },
+    "piedmont-migliere-alpe-trione": {
+      "name": "Alpe Trione from Migliere",
+      "slug": "alpe-trione-from-migliere",
+      "gloss": "CAI path 305 from Migliere up through the woods to Alpe Trione, and back the same way"
+    },
+    "piedmont-pian-carlin-cappella-del-sacro-cuore-di-maria": {
+      "name": "Cappella del Sacro Cuore di Maria from Pian Carlin",
+      "slug": "cappella-del-sacro-cuore-di-maria-from-pian-carlin",
+      "gloss": "waymarked path 504 from Pian Carlin up through the woods past Santa Croce, Bennale, Chiesa di San Rocco and Borgata Folatone to Cappella del Sacro Cuore di Maria, and back the same way"
+    },
+    "piedmont-levata-damian": {
+      "name": "Damian from Levata",
+      "slug": "damian-from-levata",
+      "gloss": "waymarked path R01 from Levata up across open slopes and pastures past San Rocco, Lou Tech, Papo and Verra to Damian, and back the same way"
+    },
+    "piedmont-sambughetto-la-mojaca": {
+      "name": "La Mojaca from Sambughetto",
+      "slug": "la-mojaca-from-sambughetto",
+      "gloss": "waymarked path Z07 from Sambughetto up through woods and clearings past Alpe Prato and Alpe Ruscala to La Mojaca, and back the same way"
+    },
+    "lombardy-cagnoli-i-grassi": {
+      "name": "I Grassi from Cagnoli",
+      "slug": "i-grassi-from-cagnoli",
+      "gloss": "CAI path 212 from Cagnoli up across open slopes and pastures to I Grassi, and back the same way"
+    },
+    "piedmont-ala-di-stura-alpe-d-attia": {
+      "name": "Alpe d'Attia from Ala di Stura",
+      "slug": "alpe-d-attia-from-ala-di-stura",
+      "gloss": "CAI path 238 from Ala di Stura up through woods and clearings past Chiesa di San Nicola Vescovo, Lombarda, Chiottero and Pian d'Attia to Alpe d'Attia, and back the same way"
+    },
+    "aosta-chez-les-gontiers-pelouse": {
+      "name": "Pelouse from Chez les Gontiers",
+      "slug": "pelouse-from-chez-les-gontiers",
+      "gloss": "waymarked path 11A from Chez les Gontiers up through the woods past Le Nialet and L'Arpille to Pelouse, and back the same way"
+    },
+    "piedmont-langra-grangia-dell-orgiera": {
+      "name": "Grangia dell'Orgiera from Langra",
+      "slug": "grangia-dell-orgiera-from-langra",
+      "gloss": "waymarked path T30D from Langra up through woods and clearings past Caricatori and Grangia Cugnet to Grangia dell'Orgiera, and back the same way"
+    },
+    "lombardy-castel-merlino-prati-alti": {
+      "name": "Prati Alti from Castel Merlino",
+      "slug": "prati-alti-from-castel-merlino",
+      "gloss": "CAI path 609 from Castel Merlino up through woods and clearings past Chiesa Sant'Ambrogio to Prati Alti, and back the same way"
+    },
+    "piedmont-morasco-alpe-nefelgiu": {
+      "name": "Alpe Nefelgiu from Morasco",
+      "slug": "alpe-nefelgiu-from-morasco",
+      "gloss": "waymarked path G95 from Morasco up across open slopes and pastures past Alpe Nefelgiù to Alpe Nefelgiu, and back the same way"
+    },
+    "piedmont-sant-antonio-grange-freita": {
+      "name": "Grange Freita from Sant'Antonio",
+      "slug": "grange-freita-from-sant-antonio",
+      "gloss": "waymarked path 592 from Sant'Antonio up through the woods past Santa Maria to Grange Freita, and back the same way"
+    },
+    "piedmont-cresti-alpe-arnegher": {
+      "name": "Alpe Arnegher from Cresti",
+      "slug": "alpe-arnegher-from-cresti",
+      "gloss": "waymarked path C04 from Cresti up through the woods past Oratorio Beata Vergine Annunziata, Oratorio della Madonna delle Grazie, Aulamia and Alpe Valdosso to Alpe Arnegher, and back the same way"
+    },
+    "piedmont-alpette-san-bernardo-di-mares": {
+      "name": "San Bernardo di Mares from Alpette",
+      "slug": "san-bernardo-di-mares-from-alpette",
+      "gloss": "waymarked path SdR from Alpette up across open slopes and pastures past Cappella di San Rocco Sec XVI, Masonetto, Balmassa and La Bassa to San Bernardo di Mares, and back the same way"
+    },
+    "aosta-steina-cappella-di-san-lorenzo": {
+      "name": "Cappella di San Lorenzo from Steina",
+      "slug": "cappella-di-san-lorenzo-from-steina",
+      "gloss": "waymarked path 12 from Steina up through woods and clearings past Chiesa di San Nicola, Lommato / Loomatten, Lòò Inferiore and Bodma Inferiore to Cappella di San Lorenzo, and back the same way"
+    },
+    "aosta-glassier-lacs-des-thoules": {
+      "name": "Lacs des Thoules from Glassier",
+      "slug": "lacs-des-thoules-from-glassier",
+      "gloss": "waymarked path 5 from Glassier up across open slopes and pastures past Crottes, Les Balmes and Lombardin to Lacs des Thoules, and back the same way"
+    },
+    "piedmont-villadossola-alpe-vancone": {
+      "name": "Alpe Vancone from Villadossola",
+      "slug": "alpe-vancone-from-villadossola",
+      "gloss": "waymarked path C01 from Villadossola up through the woods past Cappella dei Santi Sebastiano e Rocco, Oratorio San Maurizio, Piaggio sopra and Alpe Corticcio to Alpe Vancone, and back the same way"
+    },
+    "lombardy-moggio-rifugio-angelo-casari": {
+      "name": "Rifugio Angelo Casari from Moggio",
+      "slug": "rifugio-angelo-casari-from-moggio",
+      "gloss": "waymarked path 724 from Moggio up across open slopes and pastures past Baite Maguzzana, La Piazza and Baitello del Vallone to Rifugio Angelo Casari, and back the same way"
+    },
+    "piedmont-pialpetta-alpe-invers": {
+      "name": "Alpe Invers from Pialpetta",
+      "slug": "alpe-invers-from-pialpetta",
+      "gloss": "CAI path 321 from Pialpetta up through woods and clearings past Airetta and Madonna della Visitazione to Alpe Invers, and back the same way"
+    },
+    "piedmont-frassino-collet": {
+      "name": "Collet from Frassino",
+      "slug": "collet-from-frassino",
+      "gloss": "waymarked path U71 from Frassino up through the woods past Meira Traversier, Meira Paseri, Meira Gucciardi / Barba Jòrs and Meira d'Amont to Collet, and back the same way"
+    },
+    "aosta-courmayeur-rifugio-le-randonneur": {
+      "name": "Rifugio le Randonneur from Courmayeur",
+      "slug": "rifugio-le-randonneur-from-courmayeur",
+      "gloss": "the waymarked path from Courmayeur up across open slopes and pastures past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur, and back the same way"
+    },
+    "piedmont-cesana-torinese-colletto-grigio": {
+      "name": "Colletto Grigio from Cesana Torinese",
+      "slug": "colletto-grigio-from-cesana-torinese",
+      "gloss": "waymarked path 601 from Cesana Torinese up across open slopes and pastures past Fenils to Colletto Grigio, and back the same way"
+    },
+    "piedmont-casteldelfino-punto-panoramico": {
+      "name": "Punto panoramico from Casteldelfino",
+      "slug": "punto-panoramico-from-casteldelfino",
+      "gloss": "waymarked path U07 from Casteldelfino up through the woods past Sant'Eusebio to Punto panoramico, and back the same way"
+    },
+    "aosta-villeneuve-proraye": {
+      "name": "Prorayé from Villeneuve",
+      "slug": "proraye-from-villeneuve",
+      "gloss": "waymarked path 1 from Villeneuve up across open slopes and pastures past Chiesa dell'Assunta, Champlong-Martignon, Bertolaz and Champleval Dessus to Prorayé, and back the same way"
+    },
+    "piedmont-bobbio-pellice-prapic": {
+      "name": "Prapic from Bobbio Pellice",
+      "slug": "prapic-from-bobbio-pellice",
+      "gloss": "waymarked path 125 from Bobbio Pellice up through the woods past Tempio Valdese, Serre Cruel, Forestet and Giausarant d'Amunt to Prapic, and back the same way"
+    },
+    "piedmont-pian-di-vitun-bric-arcet": {
+      "name": "Bric Arcet from Pian di Vitun",
+      "slug": "bric-arcet-from-pian-di-vitun",
+      "gloss": "waymarked path V32 from Pian di Vitun up through the woods past Pian dei Lupi to Bric Arcet, and back the same way"
+    },
+    "lombardy-navanino-cascina-corna-blacca-alta": {
+      "name": "Cascina Corna Blacca Alta from Navanino",
+      "slug": "cascina-corna-blacca-alta-from-navanino",
+      "gloss": "CAI path 350 from Navanino up across open slopes and pastures to Cascina Corna Blacca Alta, and back the same way"
+    },
+    "lombardy-canzanica-pozza-di-ducone": {
+      "name": "Pozza di Ducone from Canzanica",
+      "slug": "pozza-di-ducone-from-canzanica",
+      "gloss": "CAI path 719 from Canzanica up across open slopes and pastures to Pozza di Ducone, and back the same way"
+    },
+    "aosta-capoluogo-mayen-de-la-youlaz": {
+      "name": "Mayen de la Youlaz from Capoluogo",
+      "slug": "mayen-de-la-youlaz-from-capoluogo",
+      "gloss": "waymarked path 13 from Capoluogo up through woods and clearings past Arp Desot, Arp Damon and Peson to Mayen de la Youlaz, and back the same way"
+    },
+    "aosta-grosse-thule-rond-perrin": {
+      "name": "Rond Perrin from Grosse Thule",
+      "slug": "rond-perrin-from-grosse-thule",
+      "gloss": "waymarked path 1 from Grosse Thule up across open slopes and pastures past Turlin-Dessus and La Premou to Rond Perrin, and back the same way"
+    },
+    "lombardy-ponte-del-baghetto-san-matteo": {
+      "name": "San Matteo from Ponte del Baghetto",
+      "slug": "san-matteo-from-ponte-del-baghetto",
+      "gloss": "waymarked path 266 from Ponte del Baghetto up across open slopes and pastures past Bruga to San Matteo, and back the same way"
+    },
+    "piedmont-milani-pian-di-bensi": {
+      "name": "Pian di Bensi from Milani",
+      "slug": "pian-di-bensi-from-milani",
+      "gloss": "CAI path 401 from Milani up across open slopes and pastures past Santuario dei Milani, Fontana della Vecchia and Alpe Cont to Pian di Bensi, and back the same way"
+    },
+    "aosta-rey-pessinoille": {
+      "name": "Pessinoille from Rey",
+      "slug": "pessinoille-from-rey",
+      "gloss": "waymarked path SI from Rey up through the woods past Prumayes, Champillon and Notre Dame de la Neige to Pessinoille, and back the same way"
+    },
+    "piedmont-villa-poma-alpe-fumanova": {
+      "name": "Alpe Fumanova from Villa Poma",
+      "slug": "alpe-fumanova-from-villa-poma",
+      "gloss": "waymarked path 520 from Villa Poma up through woods and clearings past La Balma and Gran Ciavanna to Alpe Fumanova, and back the same way"
+    },
+    "piedmont-pian-del-buco-addolorata": {
+      "name": "Addolorata from Pian del Buco",
+      "slug": "addolorata-from-pian-del-buco",
+      "gloss": "waymarked path 620 from Pian del Buco up through the woods past Chiesetta di San Pietro Martire, Crocifissione, Chiesa di San Giovanni Battista and Solivo Volta to Addolorata, and back the same way"
+    },
+    "piedmont-crevola-sesia-sella-gamarra": {
+      "name": "Sella Gamarra from Crevola Sesia",
+      "slug": "sella-gamarra-from-crevola-sesia",
+      "gloss": "waymarked path 601 from Crevola Sesia up through the woods past San Bernardo, Alai, Barca and Alpe Baite (Alpe Ceresei) to Sella Gamarra, and back the same way"
+    },
+    "aosta-violan-pradiran": {
+      "name": "Pradiran from Violan",
+      "slug": "pradiran-from-violan",
+      "gloss": "waymarked path 1 from Violan up through woods and clearings past Clapéon, Diseille, Chapelle de Saint Jacques and Pradiran-Gorris to Pradiran, and back the same way"
+    },
+    "piedmont-loreglia-colle-vallessa": {
+      "name": "Colle Vallessa from Loreglia",
+      "slug": "colle-vallessa-from-loreglia",
+      "gloss": "waymarked path Z02 from Loreglia up through the woods past Santuario di San Gottardo, Alpe Gerbio and Chiesa della Madonna della Neve to Colle Vallessa, and back the same way"
+    },
+    "piedmont-battiggio-alpe-albera": {
+      "name": "Alpe Albera from Battiggio",
+      "slug": "alpe-albera-from-battiggio",
+      "gloss": "waymarked path B16 from Battiggio up through the woods past Ronchi di Fuori to Alpe Albera, and back the same way"
+    },
+    "lombardy-rova-passo-di-ganda": {
+      "name": "Passo di Ganda from Rova",
+      "slug": "passo-di-ganda-from-rova",
+      "gloss": "CAI path 521 from Rova up across open slopes and pastures past Chiesa di S.Croce, Stalle Predalada, Chiesa di Santa Maria Assunta and Ganda to Passo di Ganda, and back the same way"
+    },
+    "lombardy-pra-baster-alpe-tee": {
+      "name": "Alpe Tee from Pra' Baster",
+      "slug": "alpe-tee-from-pra-baster",
+      "gloss": "CAI path 25 from Pra' Baster up across open slopes and pastures past Costa di San Martino, Baite Serra and Pineta di Mezzacca to Alpe Tee, and back the same way"
+    },
+    "piedmont-finero-cappella-del-group": {
+      "name": "Cappella del Group from Finero",
+      "slug": "cappella-del-group-from-finero",
+      "gloss": "waymarked path S31 from Finero up across open slopes and pastures past Casa Cavalli, Orsera and Monte Ör to Cappella del Group, and back the same way"
+    },
+    "piedmont-plano-bacino-idroelettrico": {
+      "name": "Bacino idroelettrico from Plano",
+      "slug": "bacino-idroelettrico-from-plano",
+      "gloss": "waymarked path 821 from Plano up through the woods past Plan, Nabèl, Gran Bitoû and Bélin to Bacino idroelettrico, and back the same way"
+    },
+    "lombardy-primaluna-alpe-crevesto-di-sopra": {
+      "name": "Alpe Crevesto di Sopra from Primaluna",
+      "slug": "alpe-crevesto-di-sopra-from-primaluna",
+      "gloss": "CAI path 43 from Primaluna up across open slopes and pastures past Alpe Crevesto to Alpe Crevesto di Sopra, and back the same way"
+    },
+    "lombardy-san-pietro-berbenno-le-piane": {
+      "name": "Le Piane from San Pietro Berbenno",
+      "slug": "le-piane-from-san-pietro-berbenno",
+      "gloss": "waymarked path 211 from San Pietro Berbenno up across open slopes and pastures past La Madonnina to Le Piane, and back the same way"
+    },
+    "aosta-epraz-borelly": {
+      "name": "Borelly from Epraz",
+      "slug": "borelly-from-epraz",
+      "gloss": "waymarked path 1 from Epraz up across open slopes and pastures past Moulin du Chateau and Élobert to Borelly, and back the same way"
+    },
+    "piedmont-reno-superiore-alpe-della-portia": {
+      "name": "Alpe della Portia from Reno Superiore",
+      "slug": "alpe-della-portia-from-reno-superiore",
+      "gloss": "waymarked path 567 from Reno Superiore up through woods and clearings past Conca dei Martiri and Alpe Tinetti to Alpe della Portia, and back the same way"
+    },
+    "lombardy-cendraro-monte-bocchetta-di-lezzeno": {
+      "name": "Bocchetta di Lezzeno from Cendraro Monte",
+      "slug": "bocchetta-di-lezzeno-from-cendraro-monte",
+      "gloss": "waymarked path 438 from Cendraro Monte up across open slopes and pastures past Chiesa della Madonna dei Ceppi and I Monti to Bocchetta di Lezzeno, and back the same way"
+    },
+    "piedmont-bossoneis-bassa-delle-sette": {
+      "name": "Bassa delle Sette from Bossoneis",
+      "slug": "bassa-delle-sette-from-bossoneis",
+      "gloss": "waymarked path AC from Bossoneis up across open slopes and pastures past San Martino, Burlera, Ciaine and Case Fontanabruna to Bassa delle Sette, and back the same way"
+    },
+    "piedmont-riva-alpe-faut": {
+      "name": "Alpe Faut from Riva",
+      "slug": "alpe-faut-from-riva",
+      "gloss": "waymarked path 525 from Riva up across open slopes and pastures past Campelli, Chiesa di Sant'Agostino, Madre della divina Grazia and Alpe Oro del Giordano to Alpe Faut, and back the same way"
+    },
+    "lombardy-chignolo-arnosto": {
+      "name": "Arnosto from Chignolo",
+      "slug": "arnosto-from-chignolo",
+      "gloss": "CAI path 579 from Chignolo up across open slopes and pastures past Orso and Galzaniga to Arnosto, and back the same way"
+    },
+    "piedmont-segheria-casarolo": {
+      "name": "Casarolo from Segheria",
+      "slug": "casarolo-from-segheria",
+      "gloss": "waymarked path 367 from Segheria up through the woods past Sotto il Montù, Dorca, Cima dell'Oro and Alpe Selletto di Sopra to Casarolo, and back the same way"
+    },
+    "lombardy-giogo-della-presolana-rifugio-carlo-medici-ai-cassinelli": {
+      "name": "Rifugio Carlo Medici ai Cassinelli from Giogo della Presolana",
+      "slug": "rifugio-carlo-medici-ai-cassinelli-from-giogo-della-presolana",
+      "gloss": "CAI path 316 from Giogo della Presolana up across open slopes and pastures past Chiesa della Madonna della Neve to Rifugio Carlo Medici ai Cassinelli, and back the same way"
+    },
+    "lombardy-grumello-de-zanchi-la-passata": {
+      "name": "La Passata from Grumello de' Zanchi",
+      "slug": "la-passata-from-grumello-de-zanchi",
+      "gloss": "CAI path 514 from Grumello de' Zanchi up across open slopes and pastures past Chiesa di Santa Maria assunta, Endenna, Fracia and Chiesa di San Marco to La Passata, and back the same way"
+    },
+    "piedmont-villette-oratorio-della-sacra-famiglia": {
+      "name": "Oratorio della Sacra Famiglia from Villette",
+      "slug": "oratorio-della-sacra-famiglia-from-villette",
+      "gloss": "waymarked path M37 from Villette up across open slopes and pastures past Blitz to Oratorio della Sacra Famiglia, and back the same way"
+    },
+    "piedmont-shirouza-grangia-chaplet": {
+      "name": "Grangia Chaplet from Shirouza",
+      "slug": "grangia-chaplet-from-shirouza",
+      "gloss": "waymarked path 748 from Shirouza up through the woods past Grangia Champilion to Grangia Chaplet, and back the same way"
+    },
+    "lombardy-fulminato-passo-del-cammello": {
+      "name": "Passo del Cammello from Fulminato",
+      "slug": "passo-del-cammello-from-fulminato",
+      "gloss": "waymarked path 918 from Fulminato up across open slopes and pastures past Chiesa della Beata Vergine Assunta and Versasio to Passo del Cammello, and back the same way"
+    },
+    "piedmont-cossogno-grup-dal-todum": {
+      "name": "Grup dal Todum from Cossogno",
+      "slug": "grup-dal-todum-from-cossogno",
+      "gloss": "waymarked path P02 from Cossogno up across open slopes and pastures past Cresta, Runchio (Rugno), Alpe Emidio and Corte della Gnesa to Grup dal Todum, and back the same way"
+    },
+    "piedmont-orasso-rifugio-monte-vecchio": {
+      "name": "Rifugio Monte Vecchio from Orasso",
+      "slug": "rifugio-monte-vecchio-from-orasso",
+      "gloss": "waymarked path S14 from Orasso up through the woods past Ca' da grà, Ca' du Vécc' and Monte Vecchio to Rifugio Monte Vecchio, and back the same way"
+    },
+    "piedmont-valdarmella-piano-dei-boari": {
+      "name": "Piano dei Boari from Valdarmella",
+      "slug": "piano-dei-boari-from-valdarmella",
+      "gloss": "CAI path A09 from Valdarmella up through woods and clearings past Perondo soprano to Piano dei Boari, and back the same way"
+    },
+    "lombardy-guggiate-paum": {
+      "name": "Paum from Guggiate",
+      "slug": "paum-from-guggiate",
+      "gloss": "the waymarked path from Guggiate up across open slopes and pastures past Chiesa di Sant'Andrea, Cagnanica, Brogno and Rovenza to Paum, and back the same way"
+    },
+    "piedmont-san-bernardo-oriaccia": {
+      "name": "Oriaccia from San Bernardo",
+      "slug": "oriaccia-from-san-bernardo",
+      "gloss": "waymarked path SI from San Bernardo along through the woods past Oratorio di San Bernardo to Oriaccia, and back the same way"
+    },
+    "piedmont-varzo-alpe-nava": {
+      "name": "Alpe Nava from Varzo",
+      "slug": "alpe-nava-from-varzo",
+      "gloss": "waymarked path F08 from Varzo up across open slopes and pastures past Colla, Gravona, Oratorio della Beata Vergine Assunta and Coggia to Alpe Nava, and back the same way"
+    },
+    "piedmont-trontano-rifugio-alpe-parpinasca": {
+      "name": "Rifugio Alpe Parpinasca from Trontano",
+      "slug": "rifugio-alpe-parpinasca-from-trontano",
+      "gloss": "waymarked path A16 from Trontano up across open slopes and pastures past Parpinasca di sotto to Rifugio Alpe Parpinasca, and back the same way"
+    },
+    "piedmont-cantone-pecciola": {
+      "name": "Pecciola from Cantone",
+      "slug": "pecciola-from-cantone",
+      "gloss": "waymarked path B001 from Cantone up through the woods past Oratorio di San Giovanni Nepomuceno, Oratorio di San Rocco, Oratorio di San Carlo and Castiglione to Pecciola, and back the same way"
+    },
+    "lombardy-govine-passo-croce-di-zone": {
+      "name": "Passo Croce di Zone from Gòvine",
+      "slug": "passo-croce-di-zone-from-govine",
+      "gloss": "CAI path 205 from Gòvine up across open slopes and pastures past Ronco Graziolo and Chiesa di San Bartolomeo to Passo Croce di Zone, and back the same way"
+    },
+    "lombardy-stimianico-chiesetta-di-san-carlo": {
+      "name": "Chiesetta di San Carlo from Stimianico",
+      "slug": "chiesetta-di-san-carlo-from-stimianico",
+      "gloss": "CAI path VML1 from Stimianico up across open slopes and pastures past Chiesa della Beata Vergine del Carmine, Chiesa della Beata Vergine, San Pietro and Monti Albero del Cucco to Chiesetta di San Carlo, and back the same way"
+    },
+    "lombardy-briotti-lago-di-s-stefano-di-sotto": {
+      "name": "Lago di S. Stefano di Sotto from Briotti",
+      "slug": "lago-di-s-stefano-di-sotto-from-briotti",
+      "gloss": "waymarked path 265 from Briotti up across open slopes and pastures past Chiesa di San Lorenzo and Baita Spanone to Lago di S. Stefano di Sotto, and back the same way"
+    },
+    "lombardy-dos-de-la-cesa-dosso-di-selz": {
+      "name": "Dosso di Selz from Dos de la Cesa",
+      "slug": "dosso-di-selz-from-dos-de-la-cesa",
+      "gloss": "CAI path 735 from Dos de la Cesa up across open slopes and pastures past Val Bunà and Val Casega to Dosso di Selz, and back the same way"
+    },
+    "piedmont-porcirette-soprane-rifugio-valcaira-ezio-arduino": {
+      "name": "Rifugio Valcaira - Ezio Arduino from Porcirette soprane",
+      "slug": "rifugio-valcaira-ezio-arduino-from-porcirette-soprane",
+      "gloss": "CAI path A17 from Porcirette soprane up across open slopes and pastures past Colle di Chionea to Rifugio Valcaira - Ezio Arduino, and back the same way"
+    },
+    "lombardy-stazzona-mazzuchi": {
+      "name": "Mazzuchi from Stazzona",
+      "slug": "mazzuchi-from-stazzona",
+      "gloss": "waymarked path 321 from Stazzona up across open slopes and pastures past Musciano, Maranta, Pasini and Mezzomonte to Mazzuchi, and back the same way"
+    },
+    "piedmont-baracat-ad-l-asu-rifugio-alpe-pianetti": {
+      "name": "Rifugio Alpe Pianetti from Baracat ad l'Asu",
+      "slug": "rifugio-alpe-pianetti-from-baracat-ad-l-asu",
+      "gloss": "waymarked path B04 from Baracat ad l'Asu up across open slopes and pastures past Alpe Fontana Fredda and Alpe Pianetti to Rifugio Alpe Pianetti, and back the same way"
+    },
+    "piedmont-graniga-lago-arza": {
+      "name": "Lago Arza from Graniga",
+      "slug": "lago-arza-from-graniga",
+      "gloss": "waymarked path D003 from Graniga up through the woods past Oratorio di San Rocco, Oratorio di San Bernardo, San Bernardo and Rifugio San Bernardo to Lago Arza, and back the same way"
+    },
+    "lombardy-marasino-croce-di-pezzolo": {
+      "name": "Croce di Pezzolo from Marasino",
+      "slug": "croce-di-pezzolo-from-marasino",
+      "gloss": "waymarked path 237A from Marasino up across open slopes and pastures past Pezzòlo to Croce di Pezzolo, and back the same way"
+    },
+    "lombardy-mazzunno-colle": {
+      "name": "Colle from Mazzunno",
+      "slug": "colle-from-mazzunno",
+      "gloss": "waymarked path 126 from Mazzunno up across open slopes and pastures past Dazze and Fornaci to Colle, and back the same way"
+    },
+    "piedmont-bocchiardi-piano-friera": {
+      "name": "Piano Friera from Bocchiardi",
+      "slug": "piano-friera-from-bocchiardi",
+      "gloss": "waymarked path 305 from Bocchiardi up through woods and clearings past L'Eiretta to Piano Friera, and back the same way"
+    },
+    "aosta-corgnolaz-alpe-cleva-bella": {
+      "name": "Alpe Cleva Bella from Corgnolaz",
+      "slug": "alpe-cleva-bella-from-corgnolaz",
+      "gloss": "waymarked path 4 from Corgnolaz up across open slopes and pastures past Chamois and Crépin to Alpe Cleva Bella, and back the same way"
+    },
+    "piedmont-san-defendente-neraissa-inferiore": {
+      "name": "Neraissa Inferiore from San Defendente",
+      "slug": "neraissa-inferiore-from-san-defendente",
+      "gloss": "waymarked path P06 from San Defendente up through the woods past Lentre and Castellar to Neraissa Inferiore, and back the same way"
+    },
+    "piedmont-alpe-vittine-alpe-stofful-superiore": {
+      "name": "Alpe Stofful Superiore from Alpe Vittine",
+      "slug": "alpe-stofful-superiore-from-alpe-vittine",
+      "gloss": "waymarked path 205F from Alpe Vittine up through the woods past Alpe Stofful Inferiore to Alpe Stofful Superiore, and back the same way"
+    },
+    "lombardy-zogno-g-e-s-p-rifugio-monte-zucco": {
+      "name": "G.E.S.P. Rifugio Monte Zucco from Zogno",
+      "slug": "g-e-s-p-rifugio-monte-zucco-from-zogno",
+      "gloss": "CAI path 505 from Zogno up across open slopes and pastures past Padronecco, Pernice and Sonzogno to G.E.S.P. Rifugio Monte Zucco, and back the same way"
+    },
+    "piedmont-torretta-cappella-maria-immacolata": {
+      "name": "Cappella Maria Immacolata from Torretta",
+      "slug": "cappella-maria-immacolata-from-torretta",
+      "gloss": "waymarked path 569 from Torretta up through the woods past Casa Budrola, Cappella di Breri, Case Breri and Chiesa di San Vito to Cappella Maria Immacolata, and back the same way"
+    },
+    "lombardy-moredina-zeda": {
+      "name": "Zeda from Moredina",
+      "slug": "zeda-from-moredina",
+      "gloss": "the waymarked path from Moredina up through woods and clearings to Zeda, and back the same way"
+    },
+    "lombardy-pregno-monte-bianco": {
+      "name": "Monte Bianco from Pregno",
+      "slug": "monte-bianco-from-pregno",
+      "gloss": "CAI path 376 from Pregno up across open slopes and pastures past Chiesa di Sant'Antonio, Torricella, Faggio and Opolo to Monte Bianco, and back the same way"
+    },
+    "piedmont-tetti-san-bernardo": {
+      "name": "San Bernardo from Tetti",
+      "slug": "san-bernardo-from-tetti",
+      "gloss": "waymarked path 278 from Tetti up through the woods past Chiesa di San Carlo, Selletto, Santuario della Madonna del Callone and Alpe Cangello to San Bernardo, and back the same way"
+    },
+    "piedmont-ronco-alpe-venghi": {
+      "name": "Alpe Venghi from Ronco",
+      "slug": "alpe-venghi-from-ronco",
+      "gloss": "waymarked path 208 from Ronco up across open slopes and pastures past Ronco Superiore, Z'Ise Hus and Hinundre Mud to Alpe Venghi, and back the same way"
+    },
+    "lombardy-baita-pracolet-baita-boero": {
+      "name": "Baita Boero from Baita Pracolet",
+      "slug": "baita-boero-from-baita-pracolet",
+      "gloss": "waymarked path 521 from Baita Pracolet up across open slopes and pastures past Campecc to Baita Boero, and back the same way"
+    },
+    "piedmont-vigino-val-segnara": {
+      "name": "Val Segnara from Vigino",
+      "slug": "val-segnara-from-vigino",
+      "gloss": "waymarked path SI from Vigino up through the woods past Santuario Madonna delle Grazie Gurva to Val Segnara, and back the same way"
+    },
+    "piedmont-sambughetto-alpe-campo": {
+      "name": "Alpe Campo from Sambughetto",
+      "slug": "alpe-campo-from-sambughetto",
+      "gloss": "waymarked path Z05 from Sambughetto up through woods and clearings past Alpe Cipollina di Sotto and Alpe Cipollina di Sopra to Alpe Campo, and back the same way"
+    },
+    "piedmont-beaulard-rifugio-guido-rey": {
+      "name": "Rifugio Guido Rey from Beaulard",
+      "slug": "rifugio-guido-rey-from-beaulard",
+      "gloss": "waymarked path 702 from Beaulard up through the woods past Grangia Pleynet to Rifugio Guido Rey, and back the same way"
+    },
+    "lombardy-albosaggia-briciera": {
+      "name": "Briciera from Albosaggia",
+      "slug": "briciera-from-albosaggia",
+      "gloss": "waymarked path 220 from Albosaggia up across open slopes and pastures past Chiesa di San Nicola da Tolentino to Briciera, and back the same way"
+    },
+    "lombardy-dossi-ranina": {
+      "name": "Ranina from Dossi",
+      "slug": "ranina-from-dossi",
+      "gloss": "CAI path 755 from Dossi up across open slopes and pastures to Ranina, and back the same way"
+    },
+    "piedmont-ru-gias-lavasse": {
+      "name": "Gias Lavasse from Ru",
+      "slug": "gias-lavasse-from-ru",
+      "gloss": "CAI path 329 from Ru up through the woods past San Grato and Lities to Gias Lavasse, and back the same way"
+    },
+    "lombardy-calde-casone-pianizze": {
+      "name": "Casone Pianizze from Caldè",
+      "slug": "casone-pianizze-from-calde",
+      "gloss": "waymarked path 225B from Caldè up across open slopes and pastures past Chiesa di Sant'Antonio di Padova and Rasate to Casone Pianizze, and back the same way"
+    },
+    "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi": {
+      "name": "Alpe Piana dei Lavaggi from Oro della Lamma",
+      "slug": "alpe-piana-dei-lavaggi-from-oro-della-lamma",
+      "gloss": "waymarked path F06 from Oro della Lamma up across open slopes and pastures past Lago delle Mischie, Alpe Piane di Buronzo and Alpe Collette di Sotto to Alpe Piana dei Lavaggi, and back the same way"
+    },
+    "piedmont-almese-pilone-della-costa": {
+      "name": "Pilone della Costa from Almese",
+      "slug": "pilone-della-costa-from-almese",
+      "gloss": "waymarked path 578 from Almese up through the woods past Maria Madre della Chiesa, Fucinassa, Cascata della Goja del Pis and Madonna della Neve to Pilone della Costa, and back the same way"
+    },
+    "piedmont-coppi-alpe-violetti": {
+      "name": "Alpe Violetti from Coppi",
+      "slug": "alpe-violetti-from-coppi",
+      "gloss": "waymarked path 214 from Coppi up through the woods to Alpe Violetti, and back the same way"
+    },
+    "lombardy-colico-monte-piazzo": {
+      "name": "Monte Piazzo from Colico",
+      "slug": "monte-piazzo-from-colico",
+      "gloss": "waymarked path 617 from Colico up across open slopes and pastures past Chiesa parrocchiale di San Giorgio, Chiesa parrocchiale di San Bernardino, Villatico and Posallo to Monte Piazzo, and back the same way"
+    },
+    "piedmont-alpe-nava-cappella-di-san-domenico": {
+      "name": "Cappella di San Domenico from Alpe Nava",
+      "slug": "cappella-di-san-domenico-from-alpe-nava",
+      "gloss": "waymarked path F10 from Alpe Nava up through the woods past Pianezzo and Loi to Cappella di San Domenico, and back the same way"
+    },
+    "lombardy-somaina-monte-di-carate": {
+      "name": "Monte di Carate from Somaina",
+      "slug": "monte-di-carate-from-somaina",
+      "gloss": "CAI path 31 from Somaina up across open slopes and pastures past Chiesa di Santa Marta, Schirela, Gisan and Quena to Monte di Carate, and back the same way"
+    },
+    "aosta-glassier-places-damon": {
+      "name": "Places-Damon from Glassier",
+      "slug": "places-damon-from-glassier",
+      "gloss": "waymarked path 6 from Glassier up through woods and clearings past Crottes to Places-Damon, and back the same way"
+    },
+    "lombardy-carolo-san-gregorio": {
+      "name": "San Gregorio from Carolo",
+      "slug": "san-gregorio-from-carolo",
+      "gloss": "waymarked path 264 from Carolo up across open slopes and pastures past Chiesa di San Rocco and Chiesa parrocchiale di San Luigi to San Gregorio, and back the same way"
+    },
+    "lombardy-tesanuova-rifugio-c-a-i-valtrompia": {
+      "name": "Rifugio C.A.I. Valtrompia from Tesanuova",
+      "slug": "rifugio-c-a-i-valtrompia-from-tesanuova",
+      "gloss": "CAI path 325 from Tesanuova up across open slopes and pastures to Rifugio C.A.I. Valtrompia, and back the same way"
+    },
+    "piedmont-fondovalle-alpe-stavello": {
+      "name": "Alpe Stavello from Fondovalle",
+      "slug": "alpe-stavello-from-fondovalle",
+      "gloss": "waymarked path G98 from Fondovalle up through the woods past Oratorio di Sant'Antonio di Padova to Alpe Stavello, and back the same way"
+    },
+    "aosta-eyo-rifugio-jutz": {
+      "name": "Rifugio Jutz from Eyo",
+      "slug": "rifugio-jutz-from-eyo",
+      "gloss": "waymarked path 9 from Eyo up across open slopes and pastures past Batt and Oratorio di Sant'Anna to Rifugio Jutz, and back the same way"
+    },
+    "piedmont-balmalcore-alpe-bogo": {
+      "name": "Alpe Bogo from Balmalcore",
+      "slug": "alpe-bogo-from-balmalcore",
+      "gloss": "waymarked path H02 from Balmalcore up across open slopes and pastures past Cappella della Madonna con Bambino, Cresta and Beulino to Alpe Bogo, and back the same way"
+    },
+    "piedmont-mondrone-alpe-casias": {
+      "name": "Alpe Casias from Mondrone",
+      "slug": "alpe-casias-from-mondrone",
+      "gloss": "CAI path 212 from Mondrone up through woods and clearings past Alpe Vallonetto to Alpe Casias, and back the same way"
+    },
+    "piedmont-saccona-rocca-turi": {
+      "name": "Rocca Turi from Saccona",
+      "slug": "rocca-turi-from-saccona",
+      "gloss": "CAI path 413 from Saccona up through woods and clearings past Santissima Trinità, Goffi, Grange Prarosso and Rocca Frigerola to Rocca Turi, and back the same way"
+    },
+    "lombardy-salmezza-forcella-monte-di-nese": {
+      "name": "Forcella Monte di Nese from Salmezza",
+      "slug": "forcella-monte-di-nese-from-salmezza",
+      "gloss": "CAI path 531 from Salmezza up across open slopes and pastures past Chiesa della Natività di Maria Vergine and Chiesa della Forcella to Forcella Monte di Nese, and back the same way"
+    },
+    "piedmont-roccavione-tetto-angelo-custode": {
+      "name": "Tetto Angelo Custode from Roccavione",
+      "slug": "tetto-angelo-custode-from-roccavione",
+      "gloss": "waymarked path L43 from Roccavione up through the woods past Casot Brindur, Tetto Mori, Tetto Griva and Cat Vie to Tetto Angelo Custode, and back the same way"
+    },
+    "lombardy-nembro-monte-valtrusa": {
+      "name": "Monte Valtrusa from Nembro",
+      "slug": "monte-valtrusa-from-nembro",
+      "gloss": "CAI path 534A from Nembro up across open slopes and pastures past Chiesetta degli Alpini, Cappella dei Caduti della Montagna, Navanzino and Piajo to Monte Valtrusa, and back the same way"
+    },
+    "aosta-saint-jacques-des-allemands-alpe-tournalin-inferiore": {
+      "name": "Alpe Tournalin Inferiore from Saint-Jacques-des-Allemands",
+      "slug": "alpe-tournalin-inferiore-from-saint-jacques-des-allemands",
+      "gloss": "waymarked path 4A from Saint-Jacques-des-Allemands up across open slopes and pastures past Les Péyoz, Les Droles, Alpe Nannaz Inferiore and Alpe Giardin to Alpe Tournalin Inferiore, and back the same way"
+    },
+    "lombardy-molini-baita-maggionaro": {
+      "name": "Baita Maggionaro from Molini",
+      "slug": "baita-maggionaro-from-molini",
+      "gloss": "waymarked path 207 from Molini up across open slopes and pastures past La Presa to Baita Maggionaro, and back the same way"
+    },
+    "aosta-plan-david-dobet": {
+      "name": "Dobet from Plan David",
+      "slug": "dobet-from-plan-david",
+      "gloss": "waymarked path 21 from Plan David up through woods and clearings past Cappella dell'Addolorata and Cret Dessus to Dobet, and back the same way"
+    },
+    "piedmont-giro-di-martin-baccano": {
+      "name": "Baccano from Giro di Martin",
+      "slug": "baccano-from-giro-di-martin",
+      "gloss": "waymarked path A15 from Giro di Martin up through the woods past Case Fasce to Baccano, and back the same way"
+    },
+    "piedmont-bardonecchia-grange-horres": {
+      "name": "Grange Horres from Bardonecchia",
+      "slug": "grange-horres-from-bardonecchia",
+      "gloss": "waymarked path 730 from Bardonecchia up across open slopes and pastures past Millaures and Grange Garnier to Grange Horres, and back the same way"
+    },
+    "lombardy-la-plana-corp-de-guardia": {
+      "name": "Còrp de Guardia from La Plàna",
+      "slug": "corp-de-guardia-from-la-plana",
+      "gloss": "CAI path 197 from La Plàna up across open slopes and pastures past Dézèrt, Cascina Pifferetto, Li Valète and Predigüda to Còrp de Guardia, and back the same way"
+    },
+    "aosta-staffal-sitte": {
+      "name": "Sitte from Staffal",
+      "slug": "sitte-from-staffal",
+      "gloss": "waymarked path 8 from Staffal up across open slopes and pastures past Batt to Sitte, and back the same way"
+    },
+    "piedmont-parcineto-rausa-di-san-carlo": {
+      "name": "Rausa di San Carlo from Parcineto",
+      "slug": "rausa-di-san-carlo-from-parcineto",
+      "gloss": "waymarked path B19 from Parcineto up through woods and clearings past Fontane, Balmo Fondo, Balmo Cima and Alpe Loro to Rausa di San Carlo, and back the same way"
+    },
+    "piedmont-alpe-cheggio-alpe-sn": {
+      "name": "Alpe SN from Alpe Cheggio",
+      "slug": "alpe-sn-from-alpe-cheggio",
+      "gloss": "waymarked path C24 from Alpe Cheggio up across open slopes and pastures past Oratorio di San Bernardo, Alpe Meri Inferiore and Alpe Meri Superiore to Alpe SN, and back the same way"
+    },
+    "piedmont-tetti-mecci-lago-terrasole": {
+      "name": "Lago Terrasole from Tetti Mecci",
+      "slug": "lago-terrasole-from-tetti-mecci",
+      "gloss": "waymarked path L16 from Tetti Mecci up through woods and clearings past Maire Buffe, Alpetta - Pian del Sole, Alpetta and Alpetta Olimpica to Lago Terrasole, and back the same way"
+    },
+    "piedmont-valpiana-vercengio": {
+      "name": "Vercengio from Valpiana",
+      "slug": "vercengio-from-valpiana",
+      "gloss": "waymarked path D08 from Valpiana up across open slopes and pastures past Piodellate, Oratorio di San Giuseppe, Alpe Vercengio and Madonna del Sangue di Re to Vercengio, and back the same way"
+    },
+    "piedmont-fiavina-oscarone": {
+      "name": "Oscarone from Fiavina",
+      "slug": "oscarone-from-fiavina",
+      "gloss": "waymarked path B12 from Fiavina up across open slopes and pastures to Oscarone, and back the same way"
+    },
+    "piedmont-casetti-ca-d-marco": {
+      "name": "Cà d'Marco from Casetti",
+      "slug": "ca-d-marco-from-casetti",
+      "gloss": "waymarked path 371 from Casetti up through the woods past Oratorio di San Marco, San Matteo, Maria Ausiliatrice and Alpe Roccolo to Cà d'Marco, and back the same way"
+    },
+    "aosta-fonteil-clave": {
+      "name": "Clavé from Fonteil",
+      "slug": "clave-from-fonteil",
+      "gloss": "waymarked path 3 from Fonteil up through woods and clearings past Chauvay, Oré, Pesse and Rossin to Clavé, and back the same way"
+    },
+    "piedmont-ponte-pelvo-bric-rutund": {
+      "name": "Bric Rutund from Ponte Pelvo",
+      "slug": "bric-rutund-from-ponte-pelvo",
+      "gloss": "waymarked path U24 from Ponte Pelvo up through woods and clearings past Grange Reou to Bric Rutund, and back the same way"
+    },
+    "piedmont-chianale-lago-bleu": {
+      "name": "Lago Bleu from Chianale",
+      "slug": "lago-bleu-from-chianale",
+      "gloss": "waymarked path U21 from Chianale up across open slopes and pastures past Grange dell'Antolina to Lago Bleu, and back the same way"
+    },
+    "lombardy-grone-valico-di-san-fermo": {
+      "name": "Valico di San Fermo from Grone",
+      "slug": "valico-di-san-fermo-from-grone",
+      "gloss": "CAI path 614 from Grone up across open slopes and pastures past Salino, Chiesa di Sant'Antonio Abate, Sant'Antonio and Chiesa di San Fermo to Valico di San Fermo, and back the same way"
+    },
+    "piedmont-saretto-grange-pausa": {
+      "name": "Grange Pausa from Saretto",
+      "slug": "grange-pausa-from-saretto",
+      "gloss": "CAI path S16 from Saretto up across open slopes and pastures past Cappella di San Lorenzo to Grange Pausa, and back the same way"
+    },
+    "lombardy-cuasso-al-monte-bocchetta-dei-frati": {
+      "name": "Bocchetta dei Frati from Cuasso al Monte",
+      "slug": "bocchetta-dei-frati-from-cuasso-al-monte",
+      "gloss": "waymarked path 465C from Cuasso al Monte up across open slopes and pastures past Chiesa di Sant'Ambrogio, Chiesetta di San Carlo and Alpe Stivione to Bocchetta dei Frati, and back the same way"
+    },
+    "piedmont-banche-punta-cialma": {
+      "name": "Punta Cialma from Banche",
+      "slug": "punta-cialma-from-banche",
+      "gloss": "CAI path 409 from Banche up through woods and clearings past Pian di Coppo and Fontanelle di Coppo to Punta Cialma, and back the same way"
+    },
+    "lombardy-taulanof-bar-planel": {
+      "name": "Bar Planel from Taulanof",
+      "slug": "bar-planel-from-taulanof",
+      "gloss": "waymarked path 100 from Taulanof along through woods and clearings to Bar Planel, and back the same way"
+    },
+    "aosta-morge-ors-desot": {
+      "name": "Ors Desot from Morge",
+      "slug": "ors-desot-from-morge",
+      "gloss": "waymarked path 3 from Morge up through woods and clearings past Pré-de-Thoulaz to Ors Desot, and back the same way"
+    },
+    "piedmont-maranzani-chiesa-della-ss-trinita-e-di-san-matteo": {
+      "name": "Chiesa della SS Trinità e di San Matteo from Maranzani",
+      "slug": "chiesa-della-ss-trinita-e-di-san-matteo-from-maranzani",
+      "gloss": "waymarked path A34 from Maranzani up through the woods past San Giacomo, Carià, Chiesa del Santo Sudario and Villaro to Chiesa della SS Trinità e di San Matteo, and back the same way"
+    },
+    "piedmont-crosiggia-varchignoli": {
+      "name": "Varchignoli from Crosiggia",
+      "slug": "varchignoli-from-crosiggia",
+      "gloss": "waymarked path A01 from Crosiggia up through woods and clearings past Anzuno, Tappia, Alpe Maianco inferiore and Sogno to Varchignoli, and back the same way"
+    },
+    "piedmont-novalesa-traverse": {
+      "name": "Traverse from Novalesa",
+      "slug": "traverse-from-novalesa",
+      "gloss": "waymarked path 585 from Novalesa up through the woods past Sant'Anna to Traverse, and back the same way"
+    },
+    "lombardy-piasola-bivacco-mistri": {
+      "name": "Bivacco Mistri from Piasöla",
+      "slug": "bivacco-mistri-from-piasola",
+      "gloss": "CAI path 263 from Piasöla up across open slopes and pastures past Posa Piasöla, Forcella Alta, Preda Balaranda and acqua per abbeverata to Bivacco Mistri, and back the same way"
+    },
+    "piedmont-vonzo-inferiore-alpe-paglia-superiore": {
+      "name": "Alpe Paglia Superiore from Vonzo Inferiore",
+      "slug": "alpe-paglia-superiore-from-vonzo-inferiore",
+      "gloss": "CAI path 326 from Vonzo Inferiore up across open slopes and pastures past Vonzo Superiore, San Bernardo and Alpe della Paglia Inferiore to Alpe Paglia Superiore, and back the same way"
+    },
+    "lombardy-valbona-santa-croce": {
+      "name": "Santa Croce from Valbona",
+      "slug": "santa-croce-from-valbona",
+      "gloss": "waymarked path 255 from Valbona up across open slopes and pastures past San Vittore, Marmitte and Bettoli to Santa Croce, and back the same way"
+    },
+    "piedmont-giordano-bout-du-col": {
+      "name": "Bout du Col from Giordano",
+      "slug": "bout-du-col-from-giordano",
+      "gloss": "waymarked path 208 from Giordano up across open slopes and pastures to Bout du Col, and back the same way"
+    },
+    "aosta-domianaz-oratorio-rivaz-nissod": {
+      "name": "Oratorio Rivaz Nissod from Domianaz",
+      "slug": "oratorio-rivaz-nissod-from-domianaz",
+      "gloss": "waymarked path 7 from Domianaz up across open slopes and pastures past Cappella Domianaz and Rivaz to Oratorio Rivaz Nissod, and back the same way"
+    },
+    "lombardy-premana-puzz-da-morosee": {
+      "name": "Püzz da Morosèe from Premana",
+      "slug": "puzz-da-morosee-from-premana",
+      "gloss": "waymarked path 633 from Premana up through the woods past Chiesa di Sant’Antonio Abate, Cappella della Creghencìghe, Pezzapràa and Alpe Premaniga to Püzz da Morosèe, and back the same way"
+    },
+    "lombardy-caiasco-alpe-magiam-alpe-caurga": {
+      "name": "Alpe Magiam - Alpe Caurga from Caiasco",
+      "slug": "alpe-magiam-alpe-caurga-from-caiasco",
+      "gloss": "the waymarked path from Caiasco up across open slopes and pastures past Sciresa, Cucchetta, Curtvegia and Alpe Madri - Alpe Magiam to Alpe Magiam - Alpe Caurga, and back the same way"
+    },
+    "lombardy-sondalo-bonasc": {
+      "name": "Bonàsc from Sondalo",
+      "slug": "bonasc-from-sondalo",
+      "gloss": "waymarked path 268 from Sondalo up across open slopes and pastures past Chiesa di San Francesco, Muscet, Piaz de Fo and Fléscia to Bonàsc, and back the same way"
+    },
+    "piedmont-cavaglio-san-donnino-alpe-rombiago": {
+      "name": "Alpe Rombiago from Cavaglio San Donnino",
+      "slug": "alpe-rombiago-from-cavaglio-san-donnino",
+      "gloss": "waymarked path S08 from Cavaglio San Donnino up across open slopes and pastures past Chiesa parrocchiale di San Donnino, Monti Cruscina and Monti Biessen to Alpe Rombiago, and back the same way"
+    },
+    "piedmont-croveo-pioda-calva": {
+      "name": "Pioda Calva from Croveo",
+      "slug": "pioda-calva-from-croveo",
+      "gloss": "waymarked path H06 from Croveo up across open slopes and pastures past Oratorio di San Pietro, La Balma, Mot dul Diavol and Mollio sotto to Pioda Calva, and back the same way"
+    },
+    "lombardy-palipert-baitel-dal-conton": {
+      "name": "Baitel dal Conton from Palipert",
+      "slug": "baitel-dal-conton-from-palipert",
+      "gloss": "waymarked path 157 from Palipert up through woods and clearings past Baitel da Plasgianet to Baitel dal Conton, and back the same way"
+    },
+    "piedmont-sambuco-gias-sale": {
+      "name": "Gias Sale from Sambuco",
+      "slug": "gias-sale-from-sambuco",
+      "gloss": "waymarked path SI from Sambuco up through the woods past San Giuliano e San Sebastiano to Gias Sale, and back the same way"
+    },
+    "lombardy-roncaiola-zocca": {
+      "name": "Zocca from Roncaiola",
+      "slug": "zocca-from-roncaiola",
+      "gloss": "waymarked path 220 from Roncaiola up across open slopes and pastures to Zocca, and back the same way"
+    },
+    "lombardy-san-sebastiano-luriani": {
+      "name": "Luriani from San Sebastiano",
+      "slug": "luriani-from-san-sebastiano",
+      "gloss": "waymarked path 246 from San Sebastiano up across open slopes and pastures to Luriani, and back the same way"
+    },
+    "aosta-prailles-dessous-moline-vieille": {
+      "name": "Moline Vieille from Prailles-Dessous",
+      "slug": "moline-vieille-from-prailles-dessous",
+      "gloss": "waymarked path 20B from Prailles-Dessous up across open slopes and pastures past Alpe Ponteille Inferiore, Menovy and Arvus to Moline Vieille, and back the same way"
+    },
+    "lombardy-adrara-san-rocco-bariletti": {
+      "name": "Bariletti from Adrara San Rocco",
+      "slug": "bariletti-from-adrara-san-rocco",
+      "gloss": "CAI path 744 from Adrara San Rocco up across open slopes and pastures past Chiesa dei Morti in Valle and Scaucla to Bariletti, and back the same way"
+    },
+    "aosta-dayllon-guet": {
+      "name": "Guet from Dayllon",
+      "slug": "guet-from-dayllon",
+      "gloss": "waymarked path 25B from Dayllon up through woods and clearings past Crou, Maurier, Comba and Berruard to Guet, and back the same way"
+    },
+    "piedmont-cattagna-alpe-cioi": {
+      "name": "Alpe Ciöi from Cattagna",
+      "slug": "alpe-cioi-from-cattagna",
+      "gloss": "waymarked path F02 from Cattagna up across open slopes and pastures to Alpe Ciöi, and back the same way"
+    },
+    "lombardy-ponte-destrone-rialta": {
+      "name": "Rialta from Ponte Destrone",
+      "slug": "rialta-from-ponte-destrone",
+      "gloss": "CAI path 423 from Ponte Destrone up across open slopes and pastures to Rialta, and back the same way"
+    },
+    "piedmont-ponte-maira-colle-ciarbonet": {
+      "name": "Colle Ciarbonet from Ponte Maira",
+      "slug": "colle-ciarbonet-from-ponte-maira",
+      "gloss": "waymarked path S12 from Ponte Maira up across open slopes and pastures past Grange Matteneola to Colle Ciarbonet, and back the same way"
+    },
+    "lombardy-toline-forcella-occidentale-trentapassi": {
+      "name": "Forcella Occidentale Trentapassi from Toline",
+      "slug": "forcella-occidentale-trentapassi-from-toline",
+      "gloss": "CAI path 206 from Toline up across open slopes and pastures past Sedergnò and Plagne to Forcella Occidentale Trentapassi, and back the same way"
+    },
+    "piedmont-mergozzo-eremo-di-vercio": {
+      "name": "Eremo di Vercio from Mergozzo",
+      "slug": "eremo-di-vercio-from-mergozzo",
+      "gloss": "CAI path A52 from Mergozzo up across open slopes and pastures past Bracchio and Curghei to Eremo di Vercio, and back the same way"
+    },
+    "piedmont-frenee-clot-dou-roou": {
+      "name": "Clot dou Rooù from Frenee",
+      "slug": "clot-dou-roou-from-frenee",
+      "gloss": "waymarked path 749 from Frenee up through the woods past Millaures di Sotto and Millaures di Sopra to Clot dou Rooù, and back the same way"
+    },
+    "lombardy-crapa-padone": {
+      "name": "Padone from Crapa",
+      "slug": "padone-from-crapa",
+      "gloss": "CAI path 480 from Crapa up across open slopes and pastures to Padone, and back the same way"
+    },
+    "piedmont-baracco-borrello": {
+      "name": "Borrello from Baracco",
+      "slug": "borrello-from-baracco",
+      "gloss": "waymarked path G02 from Baracco up through the woods past Colle del Pino to Borrello, and back the same way"
+    },
+    "piedmont-roccavione-cappella-di-san-giacomo": {
+      "name": "Cappella di San Giacomo from Roccavione",
+      "slug": "cappella-di-san-giacomo-from-roccavione",
+      "gloss": "waymarked path L35 from Roccavione up through the woods past Confraternita, Visitazione di Maria Vergine, Tetto Griva and Tetto Rossetto to Cappella di San Giacomo, and back the same way"
+    },
+    "piedmont-fucina-madonna-del-colmetto": {
+      "name": "Madonna del Colmetto from Fucina",
+      "slug": "madonna-del-colmetto-from-fucina",
+      "gloss": "waymarked path 633 from Fucina up across open slopes and pastures to Madonna del Colmetto, and back the same way"
+    },
+    "piedmont-tornetti-lago-rocca-dell-alpe": {
+      "name": "Lago Rocca dell'Alpe from Tornetti",
+      "slug": "lago-rocca-dell-alpe-from-tornetti",
+      "gloss": "CAI path 130 from Tornetti up across open slopes and pastures past Alpe Bianca - Alpe Saulera to Lago Rocca dell'Alpe, and back the same way"
+    },
+    "piedmont-trinita-colletto-di-porcera": {
+      "name": "Colletto di Porcera from Trinità",
+      "slug": "colletto-di-porcera-from-trinita",
+      "gloss": "waymarked path M04 from Trinità up through woods and clearings to Colletto di Porcera, and back the same way"
+    },
+    "lombardy-vedello-baite-caronno": {
+      "name": "Baite Caronno from Vedello",
+      "slug": "baite-caronno-from-vedello",
+      "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "carpineto-romano-osmcai-713-loc-ciroletto": {
+      "name": "Ciroletto from Valle della Fota",
+      "slug": "ciroletto-valle-della-fota",
+      "gloss": "CAI path 713 from Valle della Fota in the Monti Lepini, up through woods and clearings, past Il Pratozzo, to Ciroletto, and back the same way"
+    },
+    "monte-san-biagio-osmcai-531a-santo-stefano": {
+      "name": "Santo Stefano from Sella Monte Acquasanta",
+      "slug": "santo-stefano-sella-monte-acquasanta",
+      "gloss": "CAI path 531A from Sella Monte Acquasanta in the Monti Ausoni, along through woods and clearings to Santo Stefano, and back the same way"
+    },
+    "sonnino-osmcai-502-fontana-la-savia": {
+      "name": "Fontana la Savia from Cerreto",
+      "slug": "fontana-la-savia-cerreto",
+      "gloss": "CAI path 502 from Cerreto in the Monti Ausoni, up through woods and open meadows to Fontana la Savia, and back the same way"
+    },
+    "alfedena-osmcai-l4-campitelli": {
+      "name": "Campitelli from Le Forme",
+      "slug": "campitelli-le-forme",
+      "gloss": "CAI path L4 from Le Forme in the Mainarde, along over open ground to Campitelli, and back the same way"
+    },
+    "cassino-osmcai-801a-valle-pozzo-alvito": {
+      "name": "Valle Pozzo Alvito from San Silvestro",
+      "slug": "valle-pozzo-alvito-san-silvestro",
+      "gloss": "CAI path 801A from San Silvestro around Cassino, above the Liri valley, up through the woods to Valle Pozzo Alvito, and back the same way"
+    },
+    "santopadre-osmcai-sb8-le-iannole": {
+      "name": "Le Iannole from Ponte della Valle",
+      "slug": "le-iannole-ponte-della-valle",
+      "gloss": "CAI path SB8 from Ponte della Valle around Cassino, above the Liri valley, up through woods and clearings to Le Iannole, and back the same way"
+    },
+    "esperia-osmcai-966a-esperia": {
+      "name": "Esperia from Monte d'Oro",
+      "slug": "esperia-monte-d-oro",
+      "gloss": "CAI path 966A from Monte d'Oro in the Monti Aurunci, up over open ground to Esperia, and back the same way"
+    },
+    "terelle-osmcai-823-pozzacone": {
+      "name": "Pozzacone from La Sbarra",
+      "slug": "pozzacone-la-sbarra",
+      "gloss": "CAI path 823 from La Sbarra around Cassino, above the Liri valley, up through woods and clearings to Pozzacone, and back the same way"
+    },
+    "macchia-valfortore-osmcai-505b-pietracatella": {
+      "name": "Pietracatella from Macchia Valfortore",
+      "slug": "pietracatella-macchia-valfortore",
+      "gloss": "CAI path 505B from Macchia Valfortore in the Mainarde, down over open ground to Pietracatella, and back the same way"
+    },
+    "tagliacozzo-osmcai-540h-sorbo": {
+      "name": "Sorbo from Cennole",
+      "slug": "sorbo-cennole",
+      "gloss": "CAI path 540H from Cennole in the Marsica, down over open ground to Sorbo, and back the same way"
+    },
+    "castellafiume-osmcai-576-petrella-liri": {
+      "name": "Petrella Liri from Sella Girifalco",
+      "slug": "petrella-liri-sella-girifalco",
+      "gloss": "CAI path 576 from Sella Girifalco in the Marsica, along over open ground, past Chiesa di San Giovanni and Monte Arunzo, to Petrella Liri, and back the same way"
+    },
+    "carsoli-osmcai-516a-marsia": {
+      "name": "Marsia from Cippo Giovanni Nazzaro",
+      "slug": "marsia-cippo-giovanni-nazzaro",
+      "gloss": "CAI path 516A from Cippo Giovanni Nazzaro in the Marsica, up through woods and clearings to Marsia, and back the same way"
+    },
+    "sante-marie-osmcai-518a-tremonti": {
+      "name": "Tremonti from Sante Marie",
+      "slug": "tremonti-sante-marie",
+      "gloss": "CAI path 518A from Sante Marie in the Marsica, along through the woods, past Chiesetta degli Alpini and Area Picnic, to Tremonti, and back the same way"
+    },
+    "morino-osmcai-b-morino-vecchio": {
+      "name": "Morino Vecchio from Pian Sacramento",
+      "slug": "morino-vecchio-pian-sacramento",
+      "gloss": "CAI path B from Pian Sacramento in the Monti Simbruini, down through woods and open meadows to Morino Vecchio, and back the same way"
+    },
+    "pescasseroli-osmcai-d4-valle-mancina": {
+      "name": "Valle Mancina from Pescasseroli",
+      "slug": "valle-mancina-pescasseroli",
+      "gloss": "CAI path D4 from Pescasseroli in the Alto Sangro, up through woods and open meadows to Valle Mancina, and back the same way"
+    },
+    "pescasseroli-osmcai-f7-il-coppo": {
+      "name": "Il Coppo from Valle Fredda",
+      "slug": "il-coppo-valle-fredda",
+      "gloss": "CAI path F7 from Valle Fredda in the Alto Sangro, down through the woods to Il Coppo, and back the same way"
+    },
+    "pescasseroli-osmcai-p2-forca-d-acero": {
+      "name": "Forca d'Acero from Macchiarvana",
+      "slug": "forca-d-acero-macchiarvana",
+      "gloss": "CAI path P2 from Macchiarvana in the Alto Sangro, along through the woods to Forca d'Acero, and back the same way"
+    },
+    "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi": {
+      "name": "Ortona dei Marsi from Casalotto",
+      "slug": "ortona-dei-marsi-casalotto",
+      "gloss": "CAI path V6 from Casalotto in the Marsica, along over open ground to Ortona dei Marsi, and back the same way"
+    },
+    "gioia-dei-marsi-osmcai-z1-terraegna-di-pescasseroli": {
+      "name": "Terraegna di Pescasseroli from Terraegna di Bisegna",
+      "slug": "terraegna-di-pescasseroli-terraegna-di-bisegna",
+      "gloss": "CAI path Z1 from Terraegna di Bisegna in the Marsica, up through the woods to Terraegna di Pescasseroli, and back the same way"
+    },
+    "villavallelonga-osmcai-r3-i-morroni": {
+      "name": "I Morroni from Cona Rovara",
+      "slug": "i-morroni-cona-rovara",
+      "gloss": "CAI path R3 from Cona Rovara in the Marsica, up through the woods to I Morroni, and back the same way"
+    },
+    "sulmona-osmcai-353-fonte-sulmontina": {
+      "name": "Fonte Sulmontina from Cimitero di Sulmona",
+      "slug": "fonte-sulmontina-cimitero-di-sulmona",
+      "gloss": "CAI path 353 from Cimitero di Sulmona on the Morrone, in the Majella, up over open ground to Fonte Sulmontina, and back the same way"
+    },
+    "scanno-osmcai-29-jovana": {
+      "name": "Jovana from Scanno",
+      "slug": "jovana-scanno",
+      "gloss": "CAI path 29 from Scanno around Scanno, in the Sagittario valley, up over open ground to Jovana, and back the same way"
+    },
+    "pettorano-sul-gizio-osmcai-t5-fonte-pacile": {
+      "name": "Fonte Pacile from Stazione di Pettorano sul Gizio",
+      "slug": "fonte-pacile-stazione-di-pettorano-sul-gizio",
+      "gloss": "CAI path T5 from Stazione di Pettorano sul Gizio on the Morrone, in the Majella, up over open ground to Fonte Pacile, and back the same way"
+    },
+    "gioia-dei-marsi-osmcai-481-fonte-di-vico": {
+      "name": "Fonte di Vico from Casali d'Aschi",
+      "slug": "fonte-di-vico-casali-d-aschi",
+      "gloss": "CAI path 481 from Casali d'Aschi in the Marsica, up over open ground, past Le Grippe and Rifugio Capo Croce, to Fonte di Vico, and back the same way"
+    },
+    "bisegna-osmcai-w5-vicenna": {
+      "name": "Vicenna from San Sebastiano",
+      "slug": "vicenna-san-sebastiano",
+      "gloss": "CAI path W5 from San Sebastiano in the Marsica, up over open ground to Vicenna, and back the same way"
+    },
+    "san-donato-val-di-comino-osmcai-123-forca-d-acero": {
+      "name": "Forca d'Acero from Valico Inguagnera",
+      "slug": "forca-d-acero-valico-inguagnera",
+      "gloss": "CAI path 123 from Valico Inguagnera in the Val di Comino, up over open pastures and slopes, past Valle Inguagnera, to Forca d'Acero, and back the same way"
+    },
+    "colledimezzo-osmcai-505-casanatura-fontecampana": {
+      "name": "Casanatura Fontecampana from Chiesa di Sant'Antonio",
+      "slug": "casanatura-fontecampana-chiesa-di-sant-antonio",
+      "gloss": "CAI path 505 from Chiesa di Sant'Antonio in the Majella – Fara San Martino, up over open ground to Casanatura Fontecampana, and back the same way"
+    },
+    "montenero-sabino-osmcai-351d-forca-troila": {
+      "name": "Forca Troila from Cima San Paolo",
+      "slug": "forca-troila-cima-san-paolo",
+      "gloss": "CAI path 351D from Cima San Paolo in the Sabina hills, along through woods and clearings to Forca Troila, and back the same way"
+    },
+    "monte-san-giovanni-in-sabina-osmcai-353-osteria-di-tancia": {
+      "name": "Osteria di Tancia from Vignorio",
+      "slug": "osteria-di-tancia-vignorio",
+      "gloss": "CAI path 353 from Vignorio in the Sabina hills, up through woods and open meadows, past Sella di Fonte Lama and Forchetta di Monticchio, to Osteria di Tancia, and back the same way"
+    },
+    "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna": {
+      "name": "Fonte Cisterna from Ponticello Fosso di Rasciano",
+      "slug": "fonte-cisterna-ponticello-fosso-di-rasciano",
+      "gloss": "CAI path 352C from Ponticello Fosso di Rasciano in the Sabina hills, up through woods and clearings, past San Donato, to Fonte Cisterna, and back the same way"
+    },
+    "borbona-osmcai-467-sigillo": {
+      "name": "Sigillo from Vallemare",
+      "slug": "sigillo-vallemare",
+      "gloss": "CAI path 467 from Vallemare in the Monti Reatini, up through woods and open meadows to Sigillo, and back the same way"
+    },
+    "roccantica-osmcai-360b-roccantica": {
+      "name": "Roccantica from Colle Orselli",
+      "slug": "roccantica-colle-orselli",
+      "gloss": "CAI path 360B from Colle Orselli in the Sabina hills, up through the woods to Roccantica, and back the same way"
+    },
+    "fagnano-alto-osmcai-20c-pagliare-di-fagnano": {
+      "name": "Pagliare di Fagnano from Campana",
+      "slug": "pagliare-di-fagnano-campana",
+      "gloss": "CAI path 20C from Campana in the Valle dell’Aterno, up through woods and clearings to Pagliare di Fagnano, and back the same way"
+    },
+    "rocca-di-mezzo-osmcai-17a-valle-cordora": {
+      "name": "Valle Cordora from Rocca di Mezzo",
+      "slug": "valle-cordora-rocca-di-mezzo",
+      "gloss": "CAI path 17A from Rocca di Mezzo in the Altopiano delle Rocche, along over open ground to Valle Cordora, and back the same way"
+    },
+    "ovindoli-osmcai-10f-vado-di-pezza": {
+      "name": "Vado di Pezza from Monte Canelle",
+      "slug": "vado-di-pezza-monte-canelle",
+      "gloss": "CAI path 10F from Monte Canelle in the Altopiano delle Rocche, up over open ground to Vado di Pezza, and back the same way"
+    },
+    "rocca-di-mezzo-osmcai-16-valle-anatella": {
+      "name": "Valle Anatella from Vado della Forcella",
+      "slug": "valle-anatella-vado-della-forcella",
+      "gloss": "CAI path 16 from Vado della Forcella in the Altopiano delle Rocche, along over open ground to Valle Anatella, and back the same way"
+    },
+    "secinaro-osmcai-19-chiusa-della-mdonna": {
+      "name": "Chiusa della Madonna from Secinaro",
+      "slug": "chiusa-della-madonna-secinaro",
+      "gloss": "CAI path 19 from Secinaro in the Valle dell’Aterno, up through the woods to Chiusa della Madonna, and back the same way"
+    },
+    "gagliano-aterno-osmcai-18c-madonna-del-carmine": {
+      "name": "Madonna del Carmine from Capo la Piaia",
+      "slug": "madonna-del-carmine-capo-la-piaia",
+      "gloss": "CAI path 18C from Capo la Piaia in the Valle dell’Aterno, up through woods and clearings to Madonna del Carmine, and back the same way"
+    },
+    "acciano-osmcai-577-san-benedetto-in-perillis": {
+      "name": "San Benedetto in Perillis from Forcella di Acciano",
+      "slug": "san-benedetto-in-perillis-forcella-di-acciano",
+      "gloss": "CAI path 577 from Forcella di Acciano in the Valle dell’Aterno, up over open ground, past Colle Acquare, to San Benedetto in Perillis, and back the same way"
+    },
+    "posta-osmcai-469-borbona": {
+      "name": "Borbona from Posta",
+      "slug": "borbona-posta",
+      "gloss": "CAI path 469 from Posta in the Monti Reatini, along over open ground, past la Croce, to Borbona, and back the same way"
+    },
+    "amatrice-osmcai-381e-santa-giusta": {
+      "name": "Santa Giusta from Conche",
+      "slug": "santa-giusta-conche",
+      "gloss": "CAI path 381E from Conche in the Monti della Laga, up over open ground to Santa Giusta, and back the same way"
+    },
+    "accumoli-osmcai-390-rfugio-tosti": {
+      "name": "Rifugio Tosti from Terracino",
+      "slug": "rifugio-tosti-terracino",
+      "gloss": "CAI path 390 from Terracino in the Monti Reatini, up over open ground to Rifugio Tosti, and back the same way"
+    },
+    "tuscany-osm-alpe-di-cavarzano-loop": {
+      "name": "Alpe di Cavarzano loop",
+      "slug": "alpe-di-cavarzano-loop",
+      "gloss": "a loop on path 425 from Alpe di Cavarzano, through the woods and open slopes of the Prato hills and the Val di Bisenzio"
+    },
+    "tuscany-osm-fonte-del-vecciolino-selletta": {
+      "name": "Fonte del Vecciolino to Selletta",
+      "slug": "fonte-del-vecciolino-to-selletta",
+      "gloss": "path 611 from Fonte del Vecciolino up through the woods and open slopes of Monte Morello and the hills above Florence to Selletta, and back the same way"
+    },
+    "tuscany-osm-parcheggio-sestaione-lago-nero": {
+      "name": "Parcheggio Sestaione to Lago Nero",
+      "slug": "parcheggio-sestaione-to-lago-nero",
+      "gloss": "path 504 from Parcheggio Sestaione up through the woods and open slopes of the Pistoia mountains to Lago Nero, and back the same way"
+    },
+    "tuscany-osm-lozzole-casetto-di-lozzole": {
+      "name": "Lozzole to Casetto di Lozzole",
+      "slug": "lozzole-to-casetto-di-lozzole",
+      "gloss": "path 529 from Lozzole up through the woods and open slopes of the Alto Mugello to Casetto di Lozzole, and back the same way"
+    },
+    "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
+      "name": "Sorgenti di Firenze Trekking loop",
+      "slug": "sorgenti-di-firenze-trekking-loop",
+      "gloss": "a loop on path SOFT 15 from Sorgenti di Firenze Trekking, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-il-melo-localita-casetta-monte-lancino": {
+      "name": "Il Melo (Località Casetta) to Monte Lancino",
+      "slug": "il-melo-localita-casetta-to-monte-lancino",
+      "gloss": "path 288 from Il Melo (Località Casetta) up through the woods and open slopes of the Pistoia mountains to Monte Lancino, and back the same way"
+    },
+    "tuscany-osm-faldello-monte-gomito": {
+      "name": "Faldello to Monte Gomito",
+      "slug": "faldello-to-monte-gomito",
+      "gloss": "path 503 from Faldello up through the woods and open slopes of the Pistoia mountains to Monte Gomito, and back the same way"
+    },
+    "tuscany-osm-abetone-pian-della-sprella": {
+      "name": "Abetone to Pian della Sprella",
+      "slug": "abetone-to-pian-della-sprella",
+      "gloss": "path 501 from Abetone up through the woods and open slopes of the Pistoia mountains to Pian della Sprella, and back the same way"
+    },
+    "tuscany-osm-farfareta-capanna-del-partigiano": {
+      "name": "Farfareta to Capanna del Partigiano",
+      "slug": "farfareta-to-capanna-del-partigiano",
+      "gloss": "path 533A from Farfareta up through the woods and open slopes of the Alto Mugello to Capanna del Partigiano, and back the same way"
+    },
+    "tuscany-osm-dogana-lago-piatto": {
+      "name": "Dogana to Lago Piatto",
+      "slug": "dogana-to-lago-piatto",
+      "gloss": "path 505 from Dogana up through the woods and open slopes of the Pistoia mountains to Lago Piatto, and back the same way"
+    },
+    "tuscany-osm-farfareta-porcellecchi": {
+      "name": "Farfareta to Porcellecchi",
+      "slug": "farfareta-to-porcellecchi",
+      "gloss": "path 541 from Farfareta up through the woods and open slopes of the Mugello to Porcellecchi, and back the same way"
+    },
+    "tuscany-osm-collina-via-di-isola": {
+      "name": "Collina to Via di Isola",
+      "slug": "collina-to-via-di-isola",
+      "gloss": "path 601B from Collina down through the woods and open slopes of Monte Morello and the hills above Florence to Via di Isola, and back the same way"
+    },
+    "tuscany-osm-bicchiere-di-sotto-la-verginetta": {
+      "name": "Bicchiere di Sotto to La Verginetta",
+      "slug": "bicchiere-di-sotto-to-la-verginetta",
+      "gloss": "path 82 from Bicchiere di Sotto up through the woods and open slopes of the Pistoia mountains to La Verginetta, and back the same way"
+    },
+    "tuscany-osm-salutio-loop": {
+      "name": "Salutio loop",
+      "slug": "salutio-loop",
+      "gloss": "a loop on path 934 from Salutio, through the woods and open slopes of the Casentino"
+    },
+    "tuscany-osm-serra-molino-della-ripa": {
+      "name": "Serra to Molino della Ripa",
+      "slug": "serra-to-molino-della-ripa",
+      "gloss": "path 069 from Serra down through the woods and open slopes of the Casentino to Molino della Ripa, and back the same way"
+    },
+    "tuscany-osm-canove-loop": {
+      "name": "Canove loop",
+      "slug": "canove-loop",
+      "gloss": "a loop on path 555A from Canove, through the woods and open slopes of the Alto Mugello"
+    },
+    "tuscany-osm-radicata-alpe-di-poti": {
+      "name": "Radicata to Alpe di Poti",
+      "slug": "radicata-to-alpe-di-poti",
+      "gloss": "path 148 from Radicata up through the woods and open slopes of the Valtiberina and the Arezzo hills to Alpe di Poti, and back the same way"
+    },
+    "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
+      "name": "Pian delle Capanne to Monte dei Frati",
+      "slug": "pian-delle-capanne-to-monte-dei-frati",
+      "gloss": "path 808A from Pian delle Capanne up through the woods and open slopes of the upper Valtiberina to Monte dei Frati, and back the same way"
+    },
+    "tuscany-osm-pian-delle-capanne-poggio-delle-coste": {
+      "name": "Pian delle Capanne to Poggio delle Coste",
+      "slug": "pian-delle-capanne-to-poggio-delle-coste",
+      "gloss": "path 808B from Pian delle Capanne across through the woods and open slopes of the upper Valtiberina to Poggio delle Coste, and back the same way"
+    },
+    "tuscany-osm-cirignone-poggio-tre-vescovi": {
+      "name": "Cirignone to Poggio Tre Vescovi",
+      "slug": "cirignone-to-poggio-tre-vescovi",
+      "gloss": "path 093 from Cirignone up through the woods and open slopes of the upper Valtiberina to Poggio Tre Vescovi, and back the same way"
+    },
+    "tuscany-osm-case-barboni-casa-del-re": {
+      "name": "Case Barboni to Casa del Re",
+      "slug": "case-barboni-to-casa-del-re",
+      "gloss": "path 861C from Case Barboni down through the woods and open slopes of the upper Valtiberina to Casa del Re, and back the same way"
+    },
+    "apuane-osm-azzano-cava-delle-cervaiole": {
+      "name": "Azzano loop",
+      "slug": "azzano-loop",
+      "gloss": "a loop on path 142 from Azzano, through the woods and open slopes of the Alta Versilia"
+    },
+    "apuane-osm-capriglia-sant-anna-di-stazzema": {
+      "name": "Capriglia to Sant’Anna di Stazzema",
+      "slug": "capriglia-to-sant-anna-di-stazzema",
+      "gloss": "path SAV T11 from Capriglia up through the woods and open slopes of the Alta Versilia to Sant’Anna di Stazzema, and back the same way"
+    },
+    "apuane-osm-fivizzano-chiesina-tergagliana": {
+      "name": "Fivizzano loop",
+      "slug": "fivizzano-loop",
+      "gloss": "a loop on path 184 from Fivizzano, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-giucano-localita-la-vagina": {
+      "name": "Giucano loop",
+      "slug": "giucano-loop",
+      "gloss": "a loop on path 283 from Giucano, through the woods and open slopes of the Lunigiana hills above the Magra"
+    },
+    "apuane-osm-gragnola-equi-terme": {
+      "name": "Gragnola to Equi Terme",
+      "slug": "gragnola-to-equi-terme",
+      "gloss": "the waymarked path from Gragnola up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Equi Terme, and back the same way"
+    },
+    "apuane-osm-san-terenzo-cecina": {
+      "name": "San Terenzo to Cecina",
+      "slug": "san-terenzo-to-cecina",
+      "gloss": "the waymarked path from San Terenzo up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Cecina, and back the same way"
+    },
+    "apuane-osm-san-terenzo-loop": {
+      "name": "San Terenzo loop",
+      "slug": "san-terenzo-loop",
+      "gloss": "a loop on the waymarked path from San Terenzo, through the woods and open slopes of the Lunigiana side of the Apuan Alps"
+    },
+    "apuane-osm-piagna-loop": {
+      "name": "Piagna loop",
+      "slug": "piagna-loop",
+      "gloss": "a loop on the waymarked path from Piagna, through the woods and open slopes of the Lunigiana"
+    },
+    "apuane-osm-treschietto-monte-lavacchio": {
+      "name": "Treschietto to Monte Lavacchio",
+      "slug": "treschietto-to-monte-lavacchio",
+      "gloss": "path 118A from Treschietto up through the woods and open slopes of the Lunigiana to Monte Lavacchio, and back the same way"
+    },
+    "apuane-osm-capoli-cortia": {
+      "name": "Capoli to Cortia",
+      "slug": "capoli-to-cortia",
+      "gloss": "path VP from Capoli down through the woods and open slopes of the upper Garfagnana to Cortia, and back the same way"
+    },
+    "piedmont-olla-inferiore-rocca-rubat": {
+      "name": "Rocca Rubat from Olla inferiore",
+      "slug": "rocca-rubat-from-olla-inferiore",
+      "gloss": "CAI path 419 from Olla inferiore up through woods and clearings past Olla Superiore, Pian di Rossa and Piandirossa to Rocca Rubat, and back the same way"
+    },
+    "lombardy-avano-casera-agrogno-basso": {
+      "name": "Casera Agrogno basso from Avano",
+      "slug": "casera-agrogno-basso-from-avano",
+      "gloss": "waymarked path 619 from Avano up across open slopes and pastures past San Francesco, Piazzole, Valentino and Rasga di Sopra to Casera Agrogno basso, and back the same way"
+    },
+    "piedmont-castagneretto-adrit": {
+      "name": "Adrit from Castagneretto",
+      "slug": "adrit-from-castagneretto",
+      "gloss": "waymarked path 512 from Castagneretto up through the woods past Cappella di Sant'Anna, Parore, Banda and Certosa di Banda to Adrit, and back the same way"
+    },
+    "piedmont-folecchio-colma-galmanna": {
+      "name": "Colma Galmanna from Folecchio",
+      "slug": "colma-galmanna-from-folecchio",
+      "gloss": "waymarked path 405 from Folecchio up through the woods past Oratorio dei Santi Fabiano e Sebastiano, San Giacomo, Chioso Daneri and Alpe La Bonda to Colma Galmanna, and back the same way"
+    },
+    "aosta-les-iles-marchaussy": {
+      "name": "Marchaussy from Les Îles",
+      "slug": "marchaussy-from-les-iles",
+      "gloss": "waymarked path 1 from Les Îles up through the woods past Chiesa di San Giorgio, Les Crêtes, Gorrettaz and La Barmaz to Marchaussy, and back the same way"
+    },
+    "lombardy-carona-lago-del-prato": {
+      "name": "Lago del Prato from Carona",
+      "slug": "lago-del-prato-from-carona",
+      "gloss": "CAI path 210 from Carona up across open slopes and pastures past Pagliari, Cascata della Val Sambuzza and Il dosso to Lago del Prato, and back the same way"
+    },
+    "aosta-la-ferrere-l-aquelou": {
+      "name": "L'Aquelou from La Ferrère",
+      "slug": "l-aquelou-from-la-ferrere",
+      "gloss": "waymarked path 15 from La Ferrère up through woods and clearings past Cappella Madonna del Carmine, Pouillayes and Arp Damon to L'Aquelou, and back the same way"
+    },
+    "piedmont-cerani-casogn-di-iurlugiait": {
+      "name": "Casogn di iurlugiait from Cerani",
+      "slug": "casogn-di-iurlugiait-from-cerani",
+      "gloss": "waymarked path Z12 from Cerani up through the woods past Cappella di Santa Lucia, Colletto, Cason da l'uluca and Alpe Ravinella di Sotto to Casogn di iurlugiait, and back the same way"
+    },
+    "piedmont-marrioccio-alpe-l-alpino": {
+      "name": "Alpe l'Alpino from Marrioccio",
+      "slug": "alpe-l-alpino-from-marrioccio",
+      "gloss": "waymarked path M22 from Marrioccio up through woods and clearings to Alpe l'Alpino, and back the same way"
+    },
+    "piedmont-villanova-pellice-le-randulire": {
+      "name": "Le Randulire from Villanova Pellice",
+      "slug": "le-randulire-from-villanova-pellice",
+      "gloss": "waymarked path 122 from Villanova Pellice up through woods and clearings past Case Gardau, La Cassa and Culubrusa to Le Randulire, and back the same way"
+    },
+    "piedmont-archero-colle-traversera": {
+      "name": "Colle Traversera from Archero",
+      "slug": "colle-traversera-from-archero",
+      "gloss": "waymarked path S31 from Archero up across open slopes and pastures past Pragermano and Passo della Piatta to Colle Traversera, and back the same way"
+    },
+    "piedmont-seppiana-alpe-casale": {
+      "name": "Alpe Casale from Seppiana",
+      "slug": "alpe-casale-from-seppiana",
+      "gloss": "waymarked path C10 from Seppiana up through the woods past Chiesa di Sant''Ambrogio, Zonca, Alpe Taia sopra and Alpe Scariola to Alpe Casale, and back the same way"
+    },
+    "piedmont-alpe-cheggio-alpi-di-teste": {
+      "name": "Alpi di Teste from Alpe Cheggio",
+      "slug": "alpi-di-teste-from-alpe-cheggio",
+      "gloss": "waymarked path SI from Alpe Cheggio up across open slopes and pastures past Rifugio Città di Novara, Oratorio di San Bernardo, Alpe Curzel and Alpe di Teste inferiore to Alpi di Teste, and back the same way"
+    },
+    "aosta-staffal-salza-inferiore": {
+      "name": "Salza Inferiore from Staffal",
+      "slug": "salza-inferiore-from-staffal",
+      "gloss": "waymarked path 7C from Staffal up through woods and clearings past Grenne to Salza Inferiore, and back the same way"
+    },
+    "piedmont-rondo-alpe-terragnolo": {
+      "name": "Alpe Terragnolo from Rondo",
+      "slug": "alpe-terragnolo-from-rondo",
+      "gloss": "waymarked path 608 from Rondo up through the woods past Chiesa di San Michele, Alpe Colletto, Sella del Vallè and Alpe del Vallè to Alpe Terragnolo, and back the same way"
+    },
+    "aosta-elevaz-miallay": {
+      "name": "Miallay from Élevaz",
+      "slug": "miallay-from-elevaz",
+      "gloss": "waymarked path 3 from Élevaz up through woods and clearings past Torrent, Quiedroz Damon, Chamossin and Chanton to Miallay, and back the same way"
+    },
+    "piedmont-catelli-orgeri": {
+      "name": "Orgeri from Catelli",
+      "slug": "orgeri-from-catelli",
+      "gloss": "CAI path 205 from Catelli up through the woods past Cappella della Consolata, Baita Airetta, Moia and Maleggia to Orgeri, and back the same way"
+    },
+    "aosta-lignan-saint-barthelemy-tza-fontaney": {
+      "name": "Tza Fontaney from Lignan - Saint-Barthélemy",
+      "slug": "tza-fontaney-from-lignan-saint-barthelemy",
+      "gloss": "waymarked path 11 from Lignan - Saint-Barthélemy up across open slopes and pastures past Chiesa di San Bartolomeo, Places damon, Mayes and Fontaney to Tza Fontaney, and back the same way"
+    },
+    "piedmont-scopa-alpe-giavine": {
+      "name": "Alpe Giavine from Scopa",
+      "slug": "alpe-giavine-from-scopa",
+      "gloss": "waymarked path 226 from Scopa up through the woods past Cappella Madonna di Pian del Sasso, Pian del Sasso, Ca'd'Elena and Alpe Ticarello to Alpe Giavine, and back the same way"
+    },
+    "piedmont-bracchio-la-croce": {
+      "name": "La Croce from Bracchio",
+      "slug": "la-croce-from-bracchio",
+      "gloss": "CAI path A54 from Bracchio up across open slopes and pastures past Alpe Boscopiano, Erfo, Rifugio CAI Fantoli and Alpe Cainà to La Croce, and back the same way"
+    },
+    "piedmont-niquidetto-laghetto-del-civrari": {
+      "name": "Laghetto del Civrari from Niquidetto",
+      "slug": "laghetto-del-civrari-from-niquidetto",
+      "gloss": "CAI path 104 from Niquidetto up through woods and clearings past Chiesa di San Rocco to Laghetto del Civrari, and back the same way"
+    },
+    "lombardy-babes-forcella-di-zulino": {
+      "name": "Forcella di Zulino from Babes",
+      "slug": "forcella-di-zulino-from-babes",
+      "gloss": "CAI path 265 from Babes up across open slopes and pastures past Baita Bassa di Monte Zulino and Baita di Mezzo di Monte Zulino to Forcella di Zulino, and back the same way"
+    },
+    "piedmont-sant-antonino-di-susa-cima-di-presa-vecchia": {
+      "name": "Cima di Presa Vecchia from Sant'Antonino di Susa",
+      "slug": "cima-di-presa-vecchia-from-sant-antonino-di-susa",
+      "gloss": "waymarked path 505 from Sant'Antonino di Susa up through the woods past Chiesa di Sant'Antonino Martire, Santa Maria delle Grazie and Pian del Rocco to Cima di Presa Vecchia, and back the same way"
+    },
+    "lombardy-ornica-alpeggio-valletto": {
+      "name": "Alpeggio Valletto from Ornica",
+      "slug": "alpeggio-valletto-from-ornica",
+      "gloss": "waymarked path 107 from Ornica up across open slopes and pastures past Baite Cesur to Alpeggio Valletto, and back the same way"
+    },
+    "lombardy-solzago-dosso-porcion": {
+      "name": "Dosso Porcion from Solzago",
+      "slug": "dosso-porcion-from-solzago",
+      "gloss": "waymarked path 308 from Solzago up across open slopes and pastures past Chiesa di San Giovanni Battista and Gilasca to Dosso Porcion, and back the same way"
+    },
+    "lombardy-vione-bar-di-bo": {
+      "name": "Bar di bo from Vione",
+      "slug": "bar-di-bo-from-vione",
+      "gloss": "waymarked path 169 from Vione up across open slopes and pastures past AlpinBar, La Ruinàcia, Vial di Muzi and Funtana Santa to Bar di bo, and back the same way"
+    },
+    "lombardy-fienili-sni-monte-manos": {
+      "name": "Monte Manos from Fienili Sni",
+      "slug": "monte-manos-from-fienili-sni",
+      "gloss": "waymarked path 473 from Fienili Sni up across open slopes and pastures past Coccaveglie to Monte Manos, and back the same way"
+    },
+    "piedmont-pourrieres-bergerie-dell-assietta": {
+      "name": "Bergerie dell'Assietta from Pourrieres",
+      "slug": "bergerie-dell-assietta-from-pourrieres",
+      "gloss": "waymarked path 331 from Pourrieres up through woods and clearings past Cerogne to Bergerie dell'Assietta, and back the same way"
+    },
+    "aosta-champex-praleux-desot": {
+      "name": "Praleux Desot from Champex",
+      "slug": "praleux-desot-from-champex",
+      "gloss": "waymarked path 1A from Champex up through the woods past Cré to Praleux Desot, and back the same way"
+    },
+    "piedmont-bodahirmi-oratorio-regina-pacis": {
+      "name": "Oratorio Regina Pacis from Bodahirmi",
+      "slug": "oratorio-regina-pacis-from-bodahirmi",
+      "gloss": "waymarked path A25 from Bodahirmi up through the woods past Santuario della Madonna del Boden, Grobo di sotto, Frasmatta and Schirombey to Oratorio Regina Pacis, and back the same way"
+    },
+    "piedmont-ferria-palazzina-sertorio": {
+      "name": "Palazzina Sertorio from Ferria",
+      "slug": "palazzina-sertorio-from-ferria",
+      "gloss": "waymarked path 414 from Ferria up through the woods past Casa Alpina Rifugio Evelina Ostorero, San Giuseppe, Prese d Tista and Prese Meinardo to Palazzina Sertorio, and back the same way"
+    },
+    "piedmont-besmorello-rifugio-guglielmo-migliorero": {
+      "name": "Rifugio Guglielmo Migliorero from Besmorello",
+      "slug": "rifugio-guglielmo-migliorero-from-besmorello",
+      "gloss": "waymarked path P26 from Besmorello up across open slopes and pastures past Cascata del Pisciai to Rifugio Guglielmo Migliorero, and back the same way"
+    },
+    "piedmont-ex-fucina-alpe-visin": {
+      "name": "Alpe Visin from Ex fucina",
+      "slug": "alpe-visin-from-ex-fucina",
+      "gloss": "waymarked path VR3 from Ex fucina up through the woods past Alpe Dal Grop and Alpe Gattogno to Alpe Visin, and back the same way"
+    },
+    "piedmont-forno-di-lemie-parneri": {
+      "name": "Parneri from Forno di Lemie",
+      "slug": "parneri-from-forno-di-lemie",
+      "gloss": "CAI path 131 from Forno di Lemie up through the woods past Chiesa della Consolata, Pessinea, La Sauna and Il Colletto to Parneri, and back the same way"
+    },
+    "piedmont-porcareccia-curgei": {
+      "name": "Curgei from Porcareccia",
+      "slug": "curgei-from-porcareccia",
+      "gloss": "waymarked path B96 from Porcareccia up through the woods past Oratorio della Madonna delle Grazie, Olino, Oratorio della Madonna del Carmine and Alpe Prer to Curgei, and back the same way"
+    },
+    "lombardy-isolaccia-alpe-boron": {
+      "name": "Alpe Boron from Isolaccia",
+      "slug": "alpe-boron-from-isolaccia",
+      "gloss": "waymarked path 286 from Isolaccia up across open slopes and pastures past Preda Benedida and Lia to Alpe Boron, and back the same way"
+    },
+    "aosta-vieux-menthieu-ricovero-cap-crova": {
+      "name": "Ricovero Cap. Crova from Vieux Menthieu",
+      "slug": "ricovero-cap-crova-from-vieux-menthieu",
+      "gloss": "waymarked path 16 from Vieux Menthieu up across open slopes and pastures past La Botza and L'Arp-Vieille to Ricovero Cap. Crova, and back the same way"
+    },
+    "piedmont-oulme-cappella-di-san-pancrazio": {
+      "name": "Cappella di San Pancrazio from Oulme",
+      "slug": "cappella-di-san-pancrazio-from-oulme",
+      "gloss": "waymarked path 740 from Oulme up across open slopes and pastures past Cappella dell'Annunciazione dell'Oulme, Sàouma Lónzha, Case Reina and Sha Bó to Cappella di San Pancrazio, and back the same way"
+    },
+    "piedmont-la-vasca-cortignasco": {
+      "name": "Cortignasco from La Vasca",
+      "slug": "cortignasco-from-la-vasca",
+      "gloss": "waymarked path M33 from La Vasca up through the woods to Cortignasco, and back the same way"
+    },
+    "piedmont-grangia-cappella-di-san-mauro": {
+      "name": "Cappella di San Mauro from Grangia",
+      "slug": "cappella-di-san-mauro-from-grangia",
+      "gloss": "waymarked path T30B from Grangia up through woods and clearings past Ruata Valle, Santa Maria di Morinesio and Morinesio to Cappella di San Mauro, and back the same way"
+    },
+    "piedmont-eclause-la-flessia": {
+      "name": "Lâ Fléssia from Eclause",
+      "slug": "la-flessia-from-eclause",
+      "gloss": "waymarked path 747 from Eclause up through woods and clearings past Cappella di San Pancrazio, Peyron d'amoun, Shimizà and Clot Vashì to Lâ Fléssia, and back the same way"
+    },
+    "piedmont-vanzone-genziane": {
+      "name": "Genziane from Vanzone",
+      "slug": "genziane-from-vanzone",
+      "gloss": "waymarked path B21 from Vanzone up through the woods past Court and Corte Baranca to Genziane, and back the same way"
+    },
+    "piedmont-canale-cappella-or-de-zu": {
+      "name": "Cappella Ör de Zu from Canale",
+      "slug": "cappella-or-de-zu-from-canale",
+      "gloss": "waymarked path S29 from Canale up across open slopes and pastures past Scogna to Cappella Ör de Zu, and back the same way"
+    },
+    "piedmont-borgata-mattalia-combe": {
+      "name": "Combe from Borgata Mattalia",
+      "slug": "combe-from-borgata-mattalia",
+      "gloss": "waymarked path S21 from Borgata Mattalia along across open slopes and pastures past Rio to Combe, and back the same way"
+    },
+    "piedmont-villanova-cappella-della-sacra-sindone": {
+      "name": "Cappella della Sacra Sindone from Villanova",
+      "slug": "cappella-della-sacra-sindone-from-villanova",
+      "gloss": "waymarked path 602 from Villanova up across open slopes and pastures past Crotto, Ciuccia and Mombianco to Cappella della Sacra Sindone, and back the same way"
+    },
+    "aosta-chez-les-roset-l-orfeuille": {
+      "name": "L'Orfeuille from Chez-les-Roset",
+      "slug": "l-orfeuille-from-chez-les-roset",
+      "gloss": "waymarked path 19 from Chez-les-Roset up across open slopes and pastures to L'Orfeuille, and back the same way"
+    },
+    "piedmont-calasca-alpe-camure": {
+      "name": "Alpe Camure from Calasca",
+      "slug": "alpe-camure-from-calasca",
+      "gloss": "waymarked path B06 from Calasca up through the woods past Oratorio dela Beata Panacea and Alpe Quaggiui to Alpe Camure, and back the same way"
+    },
+    "lombardy-graticelle-laghetto-di-campomolle": {
+      "name": "Laghetto di Campomolle from Graticelle",
+      "slug": "laghetto-di-campomolle-from-graticelle",
+      "gloss": "CAI path 341 from Graticelle up across open slopes and pastures past Sorti, Verlasso, Forcella and Pian delle Pietre to Laghetto di Campomolle, and back the same way"
+    },
+    "lombardy-ponte-in-valtellina-sest": {
+      "name": "Sest from Ponte in Valtellina",
+      "slug": "sest-from-ponte-in-valtellina",
+      "gloss": "waymarked path 377 from Ponte in Valtellina up across open slopes and pastures past Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula and Pradàsc to Sest, and back the same way"
+    },
+    "lombardy-piateda-bacino-del-gaggio": {
+      "name": "Bacino del Gaggio from Piateda",
+      "slug": "bacino-del-gaggio-from-piateda",
+      "gloss": "waymarked path 252 from Piateda up across open slopes and pastures past Riboni, Dosso del Buon Vino, Sant'Antonio Abate and Piateda Alta to Bacino del Gaggio, and back the same way"
+    },
+    "piedmont-mulieres-clot-paquet": {
+      "name": "Clot Paquet from Mulieres",
+      "slug": "clot-paquet-from-mulieres",
+      "gloss": "waymarked path 816 from Mulieres up through the woods past Case Coudissart to Clot Paquet, and back the same way"
+    },
+    "piedmont-ronco-san-bernardo": {
+      "name": "San Bernardo from Ronco",
+      "slug": "san-bernardo-from-ronco",
+      "gloss": "waymarked path 396 from Ronco up through the woods past Porta Civera, San Carlo, Alpe Boccaricciolo and Alpe sull'Oro to San Bernardo, and back the same way"
+    },
+    "lombardy-begna-monte-del-ross": {
+      "name": "Monte del Ross from Begna",
+      "slug": "monte-del-ross-from-begna",
+      "gloss": "waymarked path 627 from Begna up across open slopes and pastures past Chiesa di San Giuseppe and Poncì to Monte del Ross, and back the same way"
+    },
+    "piedmont-alpe-tchavana-alpe-giasset": {
+      "name": "Alpe Giasset from Alpe Tchavana",
+      "slug": "alpe-giasset-from-alpe-tchavana",
+      "gloss": "waymarked path 216 from Alpe Tchavana up across open slopes and pastures past Alpe Roc Piat, Alpe Roccetta and Alpe Pontat to Alpe Giasset, and back the same way"
+    },
+    "piedmont-villanova-pellice-rifugio-willy-jervis": {
+      "name": "Rifugio Willy Jervis from Villanova Pellice",
+      "slug": "rifugio-willy-jervis-from-villanova-pellice",
+      "gloss": "waymarked path 115 from Villanova Pellice up across open slopes and pastures past Trattoria Villanova and Case Brunel to Rifugio Willy Jervis, and back the same way"
+    },
+    "piedmont-rodis-almaio": {
+      "name": "Almaio from Rodis",
+      "slug": "almaio-from-rodis",
+      "gloss": "waymarked path G17 from Rodis up across open slopes and pastures past Oratorio di Sant'Antonio abate, Albogno, Oratorio Madonna dell Oro and Madonna dell'Oro to Almaio, and back the same way"
+    },
+    "lombardy-loveno-malga-camposecco": {
+      "name": "Malga Camposecco from Loveno",
+      "slug": "malga-camposecco-from-loveno",
+      "gloss": "waymarked path 160 from Loveno up across open slopes and pastures past Bait del Chic to Malga Camposecco, and back the same way"
+    },
+    "lombardy-cornale-mesolt": {
+      "name": "Mesolt from Cornale",
+      "slug": "mesolt-from-cornale",
+      "gloss": "waymarked path 539 from Cornale up across open slopes and pastures past Chiesa dei Santi Fermo e Rustico and Prati alti to Mesolt, and back the same way"
+    },
+    "piedmont-saretto-lago-delle-munie": {
+      "name": "Lago delle Munie from Saretto",
+      "slug": "lago-delle-munie-from-saretto",
+      "gloss": "waymarked path S13 from Saretto up across open slopes and pastures to Lago delle Munie, and back the same way"
+    },
+    "aosta-pont-dael-monte-di-poignon": {
+      "name": "Monte di Poignon from Pont d’Ael",
+      "slug": "monte-di-poignon-from-pont-dael",
+      "gloss": "waymarked path 2A - 1 from Pont d’Ael up through the woods past Petit Pognon and Casotto P.N.G.P. Di Pognon to Monte di Poignon, and back the same way"
+    },
+    "piedmont-crebbia-alpe-casere-vecchie": {
+      "name": "Alpe Casere vecchie from Crebbia",
+      "slug": "alpe-casere-vecchie-from-crebbia",
+      "gloss": "waymarked path T08 from Crebbia up through the woods past Alpe dell' Urcia, Alpe Pra della Volta and Alpe Le Motte to Alpe Casere vecchie, and back the same way"
+    },
+    "piedmont-archero-luciano": {
+      "name": "Luciano from Archero",
+      "slug": "luciano-from-archero",
+      "gloss": "waymarked path S58 from Archero along across open slopes and pastures to Luciano, and back the same way"
+    },
+    "lombardy-grosotto-prada-di-fuori": {
+      "name": "Prada di fuori from Grosotto",
+      "slug": "prada-di-fuori-from-grosotto",
+      "gloss": "waymarked path 236 from Grosotto up across open slopes and pastures past San Rochus, Oratorio SS. Crocifisso, San Martino and Ombria to Prada di fuori, and back the same way"
+    },
+    "lombardy-le-prese-alpe-cup": {
+      "name": "Alpe Cup from Le Prese",
+      "slug": "alpe-cup-from-le-prese",
+      "gloss": "waymarked path 351 from Le Prese up across open slopes and pastures past Brusada and Alpe Pescèe to Alpe Cup, and back the same way"
+    },
+    "piedmont-falletti-alpe-mosino": {
+      "name": "Alpe Mosino from Falletti",
+      "slug": "alpe-mosino-from-falletti",
+      "gloss": "waymarked path E88 from Falletti up through woods and clearings past Cappella Caduti Alpini to Alpe Mosino, and back the same way"
+    },
+    "piedmont-balme-alpe-giasset": {
+      "name": "Alpe Giasset from Balme",
+      "slug": "alpe-giasset-from-balme",
+      "gloss": "CAI path 217 from Balme up through woods and clearings past La Gorgia, Alpe Arbosetta, Alpe Pian Gioè and Pian Gioè to Alpe Giasset, and back the same way"
+    },
+    "lombardy-sciano-prat-de-sura": {
+      "name": "Prat de Sura from Sciano",
+      "slug": "prat-de-sura-from-sciano",
+      "gloss": "waymarked path 194 from Sciano up across open slopes and pastures past Chiesa della Natività and Paltressino to Prat de Sura, and back the same way"
+    },
+    "aosta-lignan-saint-barthelemy-champs-pamin": {
+      "name": "Champs-Pamin from Lignan - Saint-Barthélemy",
+      "slug": "champs-pamin-from-lignan-saint-barthelemy",
+      "gloss": "waymarked path 10 from Lignan - Saint-Barthélemy up across open slopes and pastures past Chiesa di San Bartolomeo and Pléoles Dèsot to Champs-Pamin, and back the same way"
+    },
+    "aosta-challancin-ors-desot": {
+      "name": "Ors Desot from Challancin",
+      "slug": "ors-desot-from-challancin",
+      "gloss": "waymarked path 2A from Challancin up through woods and clearings past Les Ponteilles to Ors Desot, and back the same way"
+    },
+    "lombardy-bindo-alpe-besso": {
+      "name": "Alpe Besso from Bindo",
+      "slug": "alpe-besso-from-bindo",
+      "gloss": "waymarked path 664 from Bindo up across open slopes and pastures to Alpe Besso, and back the same way"
+    },
+    "piedmont-dissimo-alpe-rovina-di-sopra": {
+      "name": "Alpe Rovina di sopra from Dissimo",
+      "slug": "alpe-rovina-di-sopra-from-dissimo",
+      "gloss": "waymarked path M41 from Dissimo up through the woods past Oratorio di Sant'Antonio di Padova and Alpe Rovina di sotto to Alpe Rovina di sopra, and back the same way"
+    },
+    "piedmont-pragelato-alpe-giarasson": {
+      "name": "Alpe Giarasson from Pragelato",
+      "slug": "alpe-giarasson-from-pragelato",
+      "gloss": "waymarked path 327 from Pragelato up through woods and clearings past Grand Puy to Alpe Giarasson, and back the same way"
+    },
+    "piedmont-morca-selletto": {
+      "name": "Selletto from Morca",
+      "slug": "selletto-from-morca",
+      "gloss": "waymarked path 609 from Morca up through the woods past Chiesa parrocchiale di San Lorenzo, La Gula, Rondo and Dorcia to Selletto, and back the same way"
+    },
+    "piedmont-trovinasse-alpe-quarn": {
+      "name": "Alpe Quarn from Trovinasse",
+      "slug": "alpe-quarn-from-trovinasse",
+      "gloss": "waymarked path 858 from Trovinasse up across open slopes and pastures past Chiesa di San Quirico, Martignone, Garitta and Brengovecchio to Alpe Quarn, and back the same way"
+    },
+    "piedmont-schiavaria-case-pinciara": {
+      "name": "Case Pinciara from Schiavaria",
+      "slug": "case-pinciara-from-schiavaria",
+      "gloss": "waymarked path G23 from Schiavaria along through the woods past Casali Morà to Case Pinciara, and back the same way"
+    },
+    "lombardy-arsenale-pozza-di-paer": {
+      "name": "Pozza di Paer from Arsenale",
+      "slug": "pozza-di-paer-from-arsenale",
+      "gloss": "CAI path 360 from Arsenale up across open slopes and pastures past Casì de le Siùre and Goletto Valle Larga to Pozza di Paer, and back the same way"
+    },
+    "piedmont-spiss-alpe-schena": {
+      "name": "Alpe Schena from Spiss",
+      "slug": "alpe-schena-from-spiss",
+      "gloss": "waymarked path B98 from Spiss up across open slopes and pastures past Oratorio di San Nicola - Quarazza, Lago delle Fate, Prà di Lanti and Alpe La Piana to Alpe Schena, and back the same way"
+    },
+    "piedmont-borgata-calchesio-san-giovanni": {
+      "name": "San Giovanni from Borgata Calchesio",
+      "slug": "san-giovanni-from-borgata-calchesio",
+      "gloss": "waymarked path U42 from Borgata Calchesio up through the woods past Gamen, Iscase and Funduvet to San Giovanni, and back the same way"
+    },
+    "lombardy-sant-antonio-spersiglio-alto": {
+      "name": "Spersiglio Alto from Sant'Antonio",
+      "slug": "spersiglio-alto-from-sant-antonio",
+      "gloss": "waymarked path 539A from Sant'Antonio up across open slopes and pastures past Val di Coler to Spersiglio Alto, and back the same way"
+    },
+    "lombardy-malga-gardena-passo-di-campelli": {
+      "name": "Passo di Campelli from Malga Gardena",
+      "slug": "passo-di-campelli-from-malga-gardena",
+      "gloss": "waymarked path 162 from Malga Gardena up across open slopes and pastures past Alpi Orobie Orientali and Passo del Giovetto to Passo di Campelli, and back the same way"
+    },
+    "lombardy-navanzino-cima-rasgada": {
+      "name": "Cima Rasgada from Navanzino",
+      "slug": "cima-rasgada-from-navanzino",
+      "gloss": "waymarked path 535 from Navanzino up across open slopes and pastures past Chiesa di Sant'Antonio Abate, Lonno and Forcellino to Cima Rasgada, and back the same way"
+    },
+    "lombardy-culsinera-beita-de-sura": {
+      "name": "Beita de Sura from Cülsinera",
+      "slug": "beita-de-sura-from-culsinera",
+      "gloss": "CAI path 242 from Cülsinera up across open slopes and pastures past Contrada Cossaglio to Beita de Sura, and back the same way"
+    },
+    "lombardy-nuela-madonna-degli-angeli": {
+      "name": "Madonna degli Angeli from Nuela",
+      "slug": "madonna-degli-angeli-from-nuela",
+      "gloss": "waymarked path SI from Nuela up across open slopes and pastures past Cappella della villa del Grumello, San Giuseppe and Piazzola to Madonna degli Angeli, and back the same way"
+    },
+    "aosta-le-grand-haury-le-pileoz": {
+      "name": "Le Piléoz from Le Grand-Haury",
+      "slug": "le-pileoz-from-le-grand-haury",
+      "gloss": "waymarked path 4 from Le Grand-Haury up across open slopes and pastures past Fourtse to Le Piléoz, and back the same way"
+    },
+    "piedmont-inversigni-alpe-grosso-sotto": {
+      "name": "Alpe Grosso sotto from Inversigni",
+      "slug": "alpe-grosso-sotto-from-inversigni",
+      "gloss": "CAI path 128A from Inversigni up through woods and clearings past Perelotto, San Bartolomeo, Baite Frontera sotto and Alpe Frontera to Alpe Grosso sotto, and back the same way"
+    },
+    "lombardy-aviatico-rifugio-g-a-m-al-monte-suchello": {
+      "name": "Rifugio G.A.M. al monte Suchello from Aviatico",
+      "slug": "rifugio-g-a-m-al-monte-suchello-from-aviatico",
+      "gloss": "CAI path 519 from Aviatico up across open slopes and pastures past Chiesa di San Giovanni Battista, La Forca, La Forcella and Forcellino to Rifugio G.A.M. al monte Suchello, and back the same way"
+    },
+    "aosta-vens-lago-di-leysser": {
+      "name": "Lago di Leysser from Vens",
+      "slug": "lago-di-leysser-from-vens",
+      "gloss": "waymarked path 19 from Vens up through woods and clearings past Lago di Joux and Col du Mont Joux to Lago di Leysser, and back the same way"
+    },
+    "lombardy-prati-del-cabello-alpe-entova": {
+      "name": "Alpe Entova from Prati del Cabello",
+      "slug": "alpe-entova-from-prati-del-cabello",
+      "gloss": "waymarked path 331 from Prati del Cabello up across open slopes and pastures past Allevamento Trote to Alpe Entova, and back the same way"
+    },
+    "piedmont-chesio-boccchetta-frera": {
+      "name": "Boccchetta Frera from Chesio",
+      "slug": "boccchetta-frera-from-chesio",
+      "gloss": "waymarked path Z04 from Chesio up through woods and clearings past Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia and Alpe Frera to Boccchetta Frera, and back the same way"
+    },
+    "lombardy-bene-lario-alpe-bene-di-sotto": {
+      "name": "Alpe Bene di Sotto from Bene Lario",
+      "slug": "alpe-bene-di-sotto-from-bene-lario",
+      "gloss": "waymarked path 872 from Bene Lario up across open slopes and pastures to Alpe Bene di Sotto, and back the same way"
+    },
+    "piedmont-argentera-lago-superiore-di-roburent": {
+      "name": "Lago Superiore di Roburent from Argentera",
+      "slug": "lago-superiore-di-roburent-from-argentera",
+      "gloss": "waymarked path P41 from Argentera up across open slopes and pastures past San Pietro, La Tinetta, Lago Mediano di Roburent and Le Trune to Lago Superiore di Roburent, and back the same way"
+    },
+    "aosta-le-close-breson": {
+      "name": "Breson from Le Closé",
+      "slug": "breson-from-le-close",
+      "gloss": "waymarked path 2 from Le Closé up through the woods past Località Brenvette, Suchéaz and L'Arpe to Breson, and back the same way"
+    },
+    "lombardy-visino-prati-di-pagnano": {
+      "name": "Prati di Pagnano from Visino",
+      "slug": "prati-di-pagnano-from-visino",
+      "gloss": "the waymarked path from Visino up across open slopes and pastures past Madonna del pozzo, Chiesa di Sant'Antonio Abate and Alpe di Megna to Prati di Pagnano, and back the same way"
+    },
+    "piedmont-cadiano-sella-di-camplasco": {
+      "name": "Sella di Camplasco from Cadiano",
+      "slug": "sella-di-camplasco-from-cadiano",
+      "gloss": "waymarked path 501 from Cadiano up through woods and clearings past Sant'Antonio Abate, Pian d'Astrè, Oro Negro and Alpe Calchera to Sella di Camplasco, and back the same way"
+    },
+    "piedmont-eissart-fau": {
+      "name": "Fau from Eissart",
+      "slug": "fau-from-eissart",
+      "gloss": "waymarked path 140 from Eissart up through woods and clearings past Ramà, Embergeria, Sape and Gialaroccia to Fau, and back the same way"
+    },
+    "aosta-cognen-berrio-damon": {
+      "name": "Berrio Damon from Cognen",
+      "slug": "berrio-damon-from-cognen",
+      "gloss": "waymarked path 7 from Cognen up through the woods to Berrio Damon, and back the same way"
+    },
+    "lombardy-piani-bassi-bruciati": {
+      "name": "Bruciati from Piani Bassi",
+      "slug": "bruciati-from-piani-bassi",
+      "gloss": "waymarked path 103A from Piani Bassi up across open slopes and pastures to Bruciati, and back the same way"
+    },
+    "aosta-le-close-la-cliou": {
+      "name": "La Cliou from Le Closé",
+      "slug": "la-cliou-from-le-close",
+      "gloss": "waymarked path 5 from Le Closé along through the woods past Primaz to La Cliou, and back the same way"
+    },
+    "piedmont-muande-soffietti-punta-costafiorita": {
+      "name": "Punta Costafiorita from Muande Soffietti",
+      "slug": "punta-costafiorita-from-muande-soffietti",
+      "gloss": "CAI path 577 from Muande Soffietti up through woods and clearings past Muande Praiasso, Rocca Tunino, Colle la Bassa and Alpe di Frassa to Punta Costafiorita, and back the same way"
+    },
+    "lombardy-porlezza-pradei": {
+      "name": "Pradei from Porlezza",
+      "slug": "pradei-from-porlezza",
+      "gloss": "waymarked path 624 from Porlezza up across open slopes and pastures past Chiesa di Santa Marta and Monte di Palo to Pradei, and back the same way"
+    },
+    "lombardy-val-de-rina-onder": {
+      "name": "Onder from Val de Rina",
+      "slug": "onder-from-val-de-rina",
+      "gloss": "waymarked path 136 from Val de Rina up across open slopes and pastures past Villa, Madonina and Rodello to Onder, and back the same way"
+    },
+    "piedmont-alpe-della-monta-alpe-chignolo": {
+      "name": "Alpe Chignolo from Alpe della Monta",
+      "slug": "alpe-chignolo-from-alpe-della-monta",
+      "gloss": "waymarked path 381 from Alpe della Monta up through the woods past Cappella Madonna del Ponte (in Trono) to Alpe Chignolo, and back the same way"
+    },
+    "lombardy-fienili-fobbia-passo-san-rocco": {
+      "name": "Passo San Rocco from Fienili Fobbia",
+      "slug": "passo-san-rocco-from-fienili-fobbia",
+      "gloss": "the waymarked path from Fienili Fobbia down across open slopes and pastures past Passo del Cavallino della Fobbia and Passo del Vicì to Passo San Rocco, and back the same way"
+    },
+    "lombardy-caral-rifugio-poschiavino": {
+      "name": "Rifugio Poschiavino from Caral",
+      "slug": "rifugio-poschiavino-from-caral",
+      "gloss": "CAI path 342 from Caral up across open slopes and pastures past Foppa to Rifugio Poschiavino, and back the same way"
+    },
+    "piedmont-alpeggio-chatelan-lago-patare": {
+      "name": "Lago Patarè from Alpeggio Chatelan",
+      "slug": "lago-patare-from-alpeggio-chatelan",
+      "gloss": "waymarked path 728 from Alpeggio Chatelan up across open slopes and pastures past Rifugio Scarfiotti to Lago Patarè, and back the same way"
+    },
+    "lombardy-barzio-piazza-alta": {
+      "name": "Piazza Alta from Barzio",
+      "slug": "piazza-alta-from-barzio",
+      "gloss": "CAI path S1 from Barzio up across open slopes and pastures past Chiesa di Santa Maria Assunta and Concenedo to Piazza Alta, and back the same way"
+    },
+    "lombardy-margno-chiesa-della-madonna-degli-alpini": {
+      "name": "Chiesa della Madonna degli Alpini from Margno",
+      "slug": "chiesa-della-madonna-degli-alpini-from-margno",
+      "gloss": "waymarked path 661 from Margno up across open slopes and pastures to Chiesa della Madonna degli Alpini, and back the same way"
+    },
+    "piedmont-balmalcore-piedilago": {
+      "name": "Piedilago from Balmalcore",
+      "slug": "piedilago-from-balmalcore",
+      "gloss": "waymarked path G002 from Balmalcore along across open slopes and pastures past Pioda, Oratorio di San Rocco, Piazza and Cagiogno to Piedilago, and back the same way"
+    },
+    "lombardy-margno-alpe-ortighera": {
+      "name": "Alpe Ortighera from Margno",
+      "slug": "alpe-ortighera-from-margno",
+      "gloss": "waymarked path 661A from Margno up across open slopes and pastures past Alpe Brodino Basso and Alpe Brodino Alto to Alpe Ortighera, and back the same way"
+    },
+    "piedmont-bersezio-bassa-terra-rossa": {
+      "name": "Bassa Terra Rossa from Bersezio",
+      "slug": "bassa-terra-rossa-from-bersezio",
+      "gloss": "waymarked path P37 from Bersezio up across open slopes and pastures past San Lorenzo to Bassa Terra Rossa, and back the same way"
+    },
+    "piedmont-grange-del-pis-rifugio-barant": {
+      "name": "Rifugio Barant from Grange del Pis",
+      "slug": "rifugio-barant-from-grange-del-pis",
+      "gloss": "waymarked path 117 from Grange del Pis up across open slopes and pastures past Colle Barant to Rifugio Barant, and back the same way"
+    },
+    "piedmont-avigliana-case-pogolotti": {
+      "name": "Case Pogolotti from Avigliana",
+      "slug": "case-pogolotti-from-avigliana",
+      "gloss": "waymarked path 501 from Avigliana up through the woods past Santa Croce, Roca Sgaroira, Bertassi and Mortera to Case Pogolotti, and back the same way"
+    },
+    "lombardy-ponte-di-sesa-craper-di-valdaione": {
+      "name": "Crapèr di Valdaione from Ponte di Sesa",
+      "slug": "craper-di-valdaione-from-ponte-di-sesa",
+      "gloss": "CAI path 782 from Ponte di Sesa up across open slopes and pastures past Malga Valdaione to Crapèr di Valdaione, and back the same way"
+    },
+    "piedmont-miande-lausarot-lago-draio": {
+      "name": "Lago Draio from Miande Lausarot",
+      "slug": "lago-draio-from-miande-lausarot",
+      "gloss": "waymarked path 204 from Miande Lausarot up through woods and clearings past Bivacco 13 Laghi and Ricoveri Perrucchetti to Lago Draio, and back the same way"
+    },
+    "lombardy-graticelle-dos-del-brol": {
+      "name": "Dos del Brol from Graticelle",
+      "slug": "dos-del-brol-from-graticelle",
+      "gloss": "CAI path 339 from Graticelle up across open slopes and pastures past Chiesa di Sant'Antonio Abate, Ponte di Rango, Tesa and Bozzoline di Sotto to Dos del Brol, and back the same way"
+    },
+    "lombardy-riva-forcella-rossa": {
+      "name": "Forcella Rossa from Riva",
+      "slug": "forcella-rossa-from-riva",
+      "gloss": "CAI path 111 from Riva up across open slopes and pastures past Casera Siltri and Laghetto di Cavizzola to Forcella Rossa, and back the same way"
+    },
+    "piedmont-san-giuseppe-prato-della-moanda": {
+      "name": "Prato della Moanda from San Giuseppe",
+      "slug": "prato-della-moanda-from-san-giuseppe",
+      "gloss": "waymarked path 320 from San Giuseppe up through the woods past Il Tetto and Valle di Nonai to Prato della Moanda, and back the same way"
+    },
+    "lombardy-corone-monte-zucchin": {
+      "name": "Monte Zucchin from Corone",
+      "slug": "monte-zucchin-from-corone",
+      "gloss": "CAI path 598A from Corone up across open slopes and pastures to Monte Zucchin, and back the same way"
+    },
+    "lombardy-gallinarga-punta-alta": {
+      "name": "Punta Alta from Gallinarga",
+      "slug": "punta-alta-from-gallinarga",
+      "gloss": "CAI path 707 from Gallinarga up across open slopes and pastures past Chiesa di San Giorgio to Punta Alta, and back the same way"
+    },
+    "provence-boucle-de-pelens-saint-martin-dentraunes": {
+      "name": "Saint-Barnabé chapel loop from Saint-Martin-d’Entraunes",
+      "slug": "saint-barnabe-chapel-loop-from-saint-martin-dentraunes",
+      "gloss": "a loop from the church of Saint-Martin-d’Entraunes up through the hamlet of Le Villard and the Bramus forest to Val Pelens and the chapel of Saint-Barnabé, back down past the chapel of Saint-Jean"
+    },
+    "provence-circuit-de-selasse-saint-etienne-de-tinee": {
+      "name": "Croix de Sélasse and Fournels loop from Saint-Étienne-de-Tinée",
+      "slug": "croix-de-selasse-and-fournels-loop-from-saint-etienne-de-tinee",
+      "gloss": "a loop from the pont Saint-Antoine in Saint-Étienne-de-Tinée up through hazel and larch to the Croix de Sélasse, across the Ténibre to the barns of Fournels and back down through the old fields of Chaussavillans"
+    },
+    "provence-circuit-du-grand-braus-luceram": {
+      "name": "Grand Braus and Col de l’Ablé loop from Lucéram",
+      "slug": "grand-braus-and-col-de-lable-loop-from-luceram",
+      "gloss": "a loop from Lucéram across the Paillon and up the GR 510 to the Croix de la Plastra, along the flank of the Grand Braus ridge to the Col de l’Ablé and back through the state forest and the old fields of Clapou"
+    },
+    "provence-plateau-de-cavillore-gourdon": {
+      "name": "Plateau de Cavillore loop from Gourdon",
+      "slug": "plateau-de-cavillore-loop-from-gourdon",
+      "gloss": "a loop from Gourdon up the GR 51 past Colle Basse to the east col of Cavillore, across the limestone plateau past two sinkholes to the west col and down past the chapel of Saint-Vincent"
+    },
     "formello-osmcai-207f-formello": {
       "name": "Formello from Fosso della Mola di Formello",
       "slug": "formello-fosso-della-mola-di-formello",

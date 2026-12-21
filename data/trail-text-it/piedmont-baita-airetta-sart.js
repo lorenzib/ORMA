@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Baita Airetta, Mezzenile, where CAI path 207 starts": "Baita Airetta, Mezzenile, dove parte il sentiero CAI 207",
-  "Route map of Sart from Baita Airetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Baita Airetta a Sart: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a bell tower beside a dirt track on a wooded mountainside": "Una cappella bianca con il campanile accanto a una strada sterrata su un versante boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Baita Airetta (Mezzenile), at about 1,079 m. The red and white signs for CAI path 207 start here.": "Parti dalla Baita Airetta (Mezzenile), a circa 1.079 m. Qui partono i segnavia bianco-rossi del sentiero CAI 207.",
   "Follow the signs for CAI path 207 past Cappella della Consolata, Suolo, Ciapì and Tuie to Sart. Come back the same way.": "Segui i segnavia del sentiero CAI 207 passando per Cappella della Consolata, Suolo, Ciapì e Tuie fino a Sart. Torna per la stessa via.",
   "CAI path 207 signs at Baita Airetta; Cappella della Consolata; Suolo; Ciapì; Tuie; Sart; back the same way.": "Segnavia del sentiero CAI 207 alla Baita Airetta; Cappella della Consolata; Suolo; Ciapì; Tuie; Sart; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna della Consolata": "La cappella della Madonna della Consolata"
 });

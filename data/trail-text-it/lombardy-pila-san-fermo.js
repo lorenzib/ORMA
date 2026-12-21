@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 38% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 38% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Pila, Bossico, where CAI path 553 starts": "Pila, Bossico, dove parte il sentiero CAI 553",
-  "Route map of San Fermo from Pila: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pila a San Fermo: il tracciato e la salita, disegnati da ORMA",
+  "A small ochre wayside shrine with a glazed niche, beside the path among green trees": "Una piccola edicola color ocra con una nicchia a vetri, accanto al sentiero tra alberi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pila (Bossico), at about 886 m; there is a car park. The red and white signs for CAI path 553 start here.": "Parti da Pila (Bossico), a circa 886 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 553.",
   "Follow the signs for CAI path 553 past Pozza d'Ast and Chiesetta dei Caduti to San Fermo. Come back the same way.": "Segui i segnavia del sentiero CAI 553 passando per Pozza d'Ast e Chiesetta dei Caduti fino a San Fermo. Torna per la stessa via.",
   "CAI path 553 signs at Pila; Pozza d'Ast; Chiesetta dei Caduti; San Fermo; back the same way.": "Segnavia del sentiero CAI 553 a Pila; Pozza d'Ast; Chiesetta dei Caduti; San Fermo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wayside shrine on the way to San Fermo": "Un'edicola lungo la via per San Fermo"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pianella, Centro Valle Intelvi, where waymarked path 948 starts": "Pianella, Centro Valle Intelvi, dove parte il sentiero 948",
-  "Route map of Bocchetta d'Orimento from Pianella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pianella alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
+  "The tall stone bell tower and small church of San Giuseppe at Erbonne under a blue sky": "L'alto campanile in pietra e la piccola chiesa di San Giuseppe a Erbonne sotto un cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pianella (Centro Valle Intelvi), at about 939 m. The red and white signs for waymarked path 948 start here.": "Parti da Pianella (Centro Valle Intelvi), a circa 939 m. Qui partono i segnavia bianco-rossi del sentiero 948.",
   "Follow the signs for waymarked path 948 past Chiesa del Sacro Cuore di Gesù, Cascina Genzago, Alpeggio delle coccole and Orimento to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero 948 passando per Chiesa del Sacro Cuore di Gesù, Cascina Genzago, Alpeggio delle coccole e Orimento fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path 948 signs at Pianella; Chiesa del Sacro Cuore di Gesù; Cascina Genzago; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero 948 a Pianella; Chiesa del Sacro Cuore di Gesù; Cascina Genzago; Alpeggio delle coccole; Orimento; Bocchetta d'Orimento; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Giuseppe at Erbonne": "La chiesa di San Giuseppe a Erbonne"
 });

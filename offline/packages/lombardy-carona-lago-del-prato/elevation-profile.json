@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-carona-lago-del-prato",
+  "distanceKm": 8.8,
+  "ascentM": 521,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1243
+    },
+    {
+      "km": 0.7,
+      "elev": 1310
+    },
+    {
+      "km": 1.4,
+      "elev": 1414
+    },
+    {
+      "km": 2,
+      "elev": 1520
+    },
+    {
+      "km": 2.7,
+      "elev": 1605
+    },
+    {
+      "km": 3.4,
+      "elev": 1652
+    },
+    {
+      "km": 4,
+      "elev": 1658
+    },
+    {
+      "km": 4.4,
+      "elev": 1692
+    },
+    {
+      "km": 4.6,
+      "elev": 1665
+    },
+    {
+      "km": 5.2,
+      "elev": 1660
+    },
+    {
+      "km": 5.9,
+      "elev": 1635
+    },
+    {
+      "km": 6.6,
+      "elev": 1521
+    },
+    {
+      "km": 7.2,
+      "elev": 1457
+    },
+    {
+      "km": 7.9,
+      "elev": 1338
+    },
+    {
+      "km": 8.6,
+      "elev": 1252
+    },
+    {
+      "km": 8.8,
+      "elev": 1243
+    }
+  ]
+}

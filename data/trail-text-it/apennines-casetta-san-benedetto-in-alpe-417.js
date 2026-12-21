@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 7.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Casetta, Portico e San Benedetto, where waymarked path 417 starts": "Casetta, Portico e San Benedetto, dove parte il sentiero 417",
-  "Route map of San Benedetto in Alpe from Casetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casetta a San Benedetto in Alpe: il tracciato e la salita, disegnati da ORMA",
+  "A stony track running between leafy green bushes and trees in summer": "Una pista sassosa tra cespugli e alberi verdi e frondosi d’estate",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Casetta (Portico e San Benedetto), at about 504 m. The red and white signs for waymarked path 417 start here.": "Parti da Casetta (Portico e San Benedetto), a circa 504 m. Qui partono i segnavia bianco-rossi del sentiero 417.",
   "Follow the signs for waymarked path 417 to San Benedetto in Alpe. Come back the same way.": "Segui i segnavia del sentiero 417 fino a San Benedetto in Alpe. Torna per la stessa via.",
   "Waymarked path 417 signs at Casetta; San Benedetto in Alpe; back the same way.": "Segnavia del sentiero 417 a Casetta; San Benedetto in Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track through the woods near San Benedetto in Alpe": "La pista nel bosco vicino a San Benedetto in Alpe"
 });

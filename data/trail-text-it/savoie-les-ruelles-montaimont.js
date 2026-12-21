@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Ruelles, Pralognan-la-Vanoise, where the waymarked path starts": "Les Ruelles, Pralognan-la-Vanoise, dove parte il sentiero segnato",
-  "Route map of Montaimont from Les Ruelles: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Ruelles a Montaimont: il tracciato e la salita, disegnati da ORMA",
+  "A brown and white cow with her calf grazing in long green grass": "Una mucca marrone e bianca con il suo vitello al pascolo nell’erba alta e verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Ruelles (Pralognan-la-Vanoise), at about 1,766 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Ruelles (Pralognan-la-Vanoise), a circa 1.766 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Montaimont. The path climbs about 130 m to Montaimont, at about 1,899 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Montaimont. Si sale di circa 130 m fino a Montaimont, a circa 1.899 m. Torna per la stessa via.",
   "The waymarked path signs at Les Ruelles; Montaimont; back the same way.": "Segnavia del sentiero segnato a Les Ruelles; Montaimont; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A cow and her calf on the pastures above Les Ruelles": "Una mucca e il suo vitello sui pascoli sopra Les Ruelles"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Camisanca, Bognanco, where waymarked path D22 starts": "Camisanca, Bognanco, dove parte il sentiero D22",
-  "Route map of Oratorio di Sant' Uguccione from Camisanca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camisanca all’Oratorio di Sant' Uguccione: il tracciato e la salita, disegnati da ORMA",
+  "The white oratory of Sant'Uguccione with its painted porch and bell tower, among stone-roofed houses": "Il bianco oratorio di Sant'Uguccione con il portico affrescato e il campanile, tra case con i tetti in pietra",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Camisanca (Bognanco), at about 918 m. The red and white signs for waymarked path D22 start here.": "Parti da Camisanca (Bognanco), a circa 918 m. Qui partono i segnavia bianco-rossi del sentiero D22.",
   "Follow the signs for waymarked path D22 past Cugnoli, San Martino, Oratorio di San Martino and Casa di Rambolone to Oratorio di Sant' Uguccione. Come back the same way.": "Segui i segnavia del sentiero D22 passando per Cugnoli, San Martino, Oratorio di San Martino e Casa di Rambolone fino all’Oratorio di Sant' Uguccione. Torna per la stessa via.",
   "Waymarked path D22 signs at Camisanca; Cugnoli; San Martino; Oratorio di San Martino; Casa di Rambolone; Oratorio di Sant' Uguccione; back the same way.": "Segnavia del sentiero D22 a Camisanca; Cugnoli; San Martino; Oratorio di San Martino; Casa di Rambolone; Oratorio di Sant' Uguccione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of Sant'Uguccione": "L'oratorio di Sant'Uguccione"
 });

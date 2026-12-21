@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borbona-osmcai-467-sigillo",
+  "distanceKm": 6.6,
+  "ascentM": 417,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 654
+    },
+    {
+      "km": 0.5,
+      "elev": 765
+    },
+    {
+      "km": 1,
+      "elev": 861
+    },
+    {
+      "km": 1.5,
+      "elev": 957
+    },
+    {
+      "km": 2,
+      "elev": 995
+    },
+    {
+      "km": 2.5,
+      "elev": 1028
+    },
+    {
+      "km": 3,
+      "elev": 1007
+    },
+    {
+      "km": 3.5,
+      "elev": 1013
+    },
+    {
+      "km": 3.9,
+      "elev": 1008
+    },
+    {
+      "km": 4.2,
+      "elev": 1030
+    },
+    {
+      "km": 4.5,
+      "elev": 1000
+    },
+    {
+      "km": 4.9,
+      "elev": 965
+    },
+    {
+      "km": 5.4,
+      "elev": 886
+    },
+    {
+      "km": 6,
+      "elev": 782
+    },
+    {
+      "km": 6.5,
+      "elev": 684
+    },
+    {
+      "km": 6.6,
+      "elev": 654
+    }
+  ]
+}

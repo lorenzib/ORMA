@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Baite Paluetta, Valdidentro, where waymarked path 293 starts": "Baite Paluetta, Valdidentro, dove parte il sentiero 293",
-  "Route map of Baita Caricc from Baite Paluetta: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Baite Paluetta alla Baita Caricc: il tracciato e la salita, disegnati da ORMA",
+  "A track across green pastures and larches in Val Viola, with snow-streaked peaks ahead": "Una strada che attraversa pascoli verdi e larici in Val Viola, con cime striate di neve davanti",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Baite Paluetta (Valdidentro), at about 1,896 m. The red and white signs for waymarked path 293 start here.": "Parti dalle Baite Paluetta (Valdidentro), a circa 1.896 m. Qui partono i segnavia bianco-rossi del sentiero 293.",
   "Follow the signs for waymarked path 293 to Baita Caricc. Come back the same way.": "Segui i segnavia del sentiero 293 fino alla Baita Caricc. Torna per la stessa via.",
   "Waymarked path 293 signs at Baite Paluetta; Baita Caricc; back the same way.": "Segnavia del sentiero 293 alle Baite Paluetta; Baita Caricc; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pastures of Val Viola Bormina": "I pascoli della Val Viola Bormina"
 });

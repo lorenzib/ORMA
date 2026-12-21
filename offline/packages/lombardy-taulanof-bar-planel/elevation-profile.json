@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-taulanof-bar-planel",
+  "distanceKm": 4.4,
+  "ascentM": 153,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1816
+    },
+    {
+      "km": 0.3,
+      "elev": 1866
+    },
+    {
+      "km": 0.7,
+      "elev": 1877
+    },
+    {
+      "km": 1,
+      "elev": 1858
+    },
+    {
+      "km": 1.4,
+      "elev": 1866
+    },
+    {
+      "km": 1.7,
+      "elev": 1888
+    },
+    {
+      "km": 2,
+      "elev": 1925
+    },
+    {
+      "km": 2.4,
+      "elev": 1921
+    },
+    {
+      "km": 2.5,
+      "elev": 1931
+    },
+    {
+      "km": 2.7,
+      "elev": 1897
+    },
+    {
+      "km": 3,
+      "elev": 1868
+    },
+    {
+      "km": 3.4,
+      "elev": 1868
+    },
+    {
+      "km": 3.7,
+      "elev": 1874
+    },
+    {
+      "km": 4,
+      "elev": 1868
+    },
+    {
+      "km": 4.4,
+      "elev": 1824
+    }
+  ]
+}

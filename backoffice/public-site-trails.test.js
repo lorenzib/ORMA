@@ -1058,10 +1058,28 @@ describe('the existing-site verification boundary',()=>{
     // Then 3850 and 3848 with more walks in Provence & Côte d’Azur: the
     // fire tracks and chestnut woods of the Maures above the Hyères
     // islands.
-    // Then 3870 and 3868 with 20 walks on CAI waymarked paths in Lazio and
+    // Then 3910 and 3908 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 23).
+    // Then 3970 and 3968 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 24).
+    // Then 4030 and 4028 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 25).
+    // Then 4072 and 4070 with 42 walks on CAI waymarked paths in Abruzzo,
+    // Lazio and Molise, measured by ORMA on the OpenStreetMap line
+    // Then 4093 and 4091 with walks on the CAI paths of the Tuscan
+    // Apennines.
+    // Then 4103 and 4101 with walks on the CAI paths of the Apuan Alps, the
+    // Lunigiana and the Garfagnana.
+    // Then 4162 and 4160 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 26).
+    // Then 4222 and 4220 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 27).
+    // Then 4226 and 4224 with more walks in Provence & Côte d’Azur: the
+    // upper Var, the Tinée and the hills behind Nice.
+    // Then 4246 and 4244 with 20 walks on CAI waymarked paths in Lazio and
     // the Majella, measured by ORMA on the OpenStreetMap line
-    expect(catalogue).toHaveLength(3870);
-    expect(currentSiteTrails(catalogue)).toHaveLength(3868);
+    expect(catalogue).toHaveLength(4246);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4244);
   });
 
   test('requires the artwork the public trail page needs',()=>{

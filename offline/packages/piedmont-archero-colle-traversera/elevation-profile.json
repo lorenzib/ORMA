@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-archero-colle-traversera",
+  "distanceKm": 13.8,
+  "ascentM": 672,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 623
+    },
+    {
+      "km": 1.1,
+      "elev": 724
+    },
+    {
+      "km": 2.1,
+      "elev": 834
+    },
+    {
+      "km": 3.2,
+      "elev": 955
+    },
+    {
+      "km": 4.2,
+      "elev": 1054
+    },
+    {
+      "km": 5.3,
+      "elev": 1172
+    },
+    {
+      "km": 6.3,
+      "elev": 1255
+    },
+    {
+      "km": 6.9,
+      "elev": 1279
+    },
+    {
+      "km": 7.2,
+      "elev": 1256
+    },
+    {
+      "km": 8.2,
+      "elev": 1207
+    },
+    {
+      "km": 9.3,
+      "elev": 1100
+    },
+    {
+      "km": 10.3,
+      "elev": 981
+    },
+    {
+      "km": 11.4,
+      "elev": 866
+    },
+    {
+      "km": 12.4,
+      "elev": 752
+    },
+    {
+      "km": 13.5,
+      "elev": 646
+    },
+    {
+      "km": 13.8,
+      "elev": 623
+    }
+  ]
+}

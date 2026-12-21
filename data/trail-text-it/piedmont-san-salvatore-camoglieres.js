@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Salvatore, Macra, where waymarked path T03A starts": "San Salvatore, Macra, dove parte il sentiero T03A",
-  "Route map of Camoglieres from San Salvatore: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Salvatore a Camoglieres: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel with a slate roof and bell gable, with autumn woods in red and gold behind": "Una piccola cappella in pietra con il tetto in lose e il campaniletto a vela, con boschi autunnali rossi e dorati dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Salvatore (Macra), at about 794 m. The red and white signs for waymarked path T03A start here.": "Parti da San Salvatore (Macra), a circa 794 m. Qui partono i segnavia bianco-rossi del sentiero T03A.",
   "Follow the signs for waymarked path T03A past San Salvatore to Camoglieres. Come back the same way.": "Segui i segnavia del sentiero T03A passando per San Salvatore fino a Camoglieres. Torna per la stessa via.",
   "Waymarked path T03A signs at San Salvatore; San Salvatore; Camoglieres; back the same way.": "Segnavia del sentiero T03A a San Salvatore; San Salvatore; Camoglieres; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Salvatore at Macra": "La cappella di San Salvatore a Macra"
 });

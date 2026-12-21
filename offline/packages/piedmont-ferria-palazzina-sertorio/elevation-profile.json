@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ferria-palazzina-sertorio",
+  "distanceKm": 11.7,
+  "ascentM": 524,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 961
+    },
+    {
+      "km": 0.9,
+      "elev": 1031
+    },
+    {
+      "km": 1.8,
+      "elev": 1083
+    },
+    {
+      "km": 2.7,
+      "elev": 1189
+    },
+    {
+      "km": 3.6,
+      "elev": 1273
+    },
+    {
+      "km": 4.4,
+      "elev": 1326
+    },
+    {
+      "km": 5.3,
+      "elev": 1421
+    },
+    {
+      "km": 5.8,
+      "elev": 1451
+    },
+    {
+      "km": 6.1,
+      "elev": 1436
+    },
+    {
+      "km": 7,
+      "elev": 1350
+    },
+    {
+      "km": 7.8,
+      "elev": 1324
+    },
+    {
+      "km": 8.7,
+      "elev": 1191
+    },
+    {
+      "km": 9.7,
+      "elev": 1122
+    },
+    {
+      "km": 10.5,
+      "elev": 1043
+    },
+    {
+      "km": 11.4,
+      "elev": 954
+    },
+    {
+      "km": 11.7,
+      "elev": 961
+    }
+  ]
+}

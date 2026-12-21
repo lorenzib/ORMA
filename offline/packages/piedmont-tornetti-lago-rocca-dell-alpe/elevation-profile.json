@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tornetti-lago-rocca-dell-alpe",
+  "distanceKm": 9.1,
+  "ascentM": 627,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1153
+    },
+    {
+      "km": 0.7,
+      "elev": 1231
+    },
+    {
+      "km": 1.4,
+      "elev": 1353
+    },
+    {
+      "km": 2.1,
+      "elev": 1452
+    },
+    {
+      "km": 2.8,
+      "elev": 1531
+    },
+    {
+      "km": 3.5,
+      "elev": 1626
+    },
+    {
+      "km": 4.2,
+      "elev": 1683
+    },
+    {
+      "km": 4.5,
+      "elev": 1780
+    },
+    {
+      "km": 4.7,
+      "elev": 1740
+    },
+    {
+      "km": 5.4,
+      "elev": 1636
+    },
+    {
+      "km": 6.1,
+      "elev": 1557
+    },
+    {
+      "km": 6.8,
+      "elev": 1471
+    },
+    {
+      "km": 7.5,
+      "elev": 1383
+    },
+    {
+      "km": 8.2,
+      "elev": 1283
+    },
+    {
+      "km": 8.9,
+      "elev": 1175
+    },
+    {
+      "km": 9.1,
+      "elev": 1153
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-trinita-colletto-di-porcera",
+  "distanceKm": 6.4,
+  "ascentM": 679,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1098
+    },
+    {
+      "km": 0.5,
+      "elev": 1160
+    },
+    {
+      "km": 1,
+      "elev": 1222
+    },
+    {
+      "km": 1.5,
+      "elev": 1295
+    },
+    {
+      "km": 1.9,
+      "elev": 1414
+    },
+    {
+      "km": 2.4,
+      "elev": 1542
+    },
+    {
+      "km": 2.9,
+      "elev": 1701
+    },
+    {
+      "km": 3.2,
+      "elev": 1785
+    },
+    {
+      "km": 3.4,
+      "elev": 1734
+    },
+    {
+      "km": 3.9,
+      "elev": 1554
+    },
+    {
+      "km": 4.4,
+      "elev": 1438
+    },
+    {
+      "km": 4.8,
+      "elev": 1303
+    },
+    {
+      "km": 5.4,
+      "elev": 1224
+    },
+    {
+      "km": 5.8,
+      "elev": 1165
+    },
+    {
+      "km": 6.3,
+      "elev": 1104
+    },
+    {
+      "km": 6.4,
+      "elev": 1098
+    }
+  ]
+}

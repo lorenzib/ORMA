@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Ermogna, Centro Valle Intelvi, where waymarked path 942 starts": "Ermogna, Centro Valle Intelvi, dove parte il sentiero 942",
-  "Route map of Monte San Zeno from Ermogna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ermogna al Monte San Zeno: il tracciato e la salita, disegnati da ORMA",
+  "A Romanesque stone church with a tall bell tower on a grassy ridge, high above a lake and distant mountains": "Una chiesa romanica in pietra con un alto campanile su una cresta erbosa, alta sopra un lago e montagne lontane",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ermogna (Centro Valle Intelvi), at about 935 m. The red and white signs for waymarked path 942 start here.": "Parti da Ermogna (Centro Valle Intelvi), a circa 935 m. Qui partono i segnavia bianco-rossi del sentiero 942.",
   "Follow the signs for waymarked path 942 past Chiesa di San Zeno to Monte San Zeno. Come back the same way.": "Segui i segnavia del sentiero 942 passando per Chiesa di San Zeno fino al Monte San Zeno. Torna per la stessa via.",
   "Waymarked path 942 signs at Ermogna; Chiesa di San Zeno; Monte San Zeno; back the same way.": "Segnavia del sentiero 942 a Ermogna; Chiesa di San Zeno; Monte San Zeno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hermitage of San Zeno": "L'eremo di San Zeno"
 });
