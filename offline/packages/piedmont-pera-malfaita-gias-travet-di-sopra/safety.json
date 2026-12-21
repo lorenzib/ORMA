@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pera-malfaita-gias-travet-di-sopra",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 645,
+    "highestPointM": 1976,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 45.377182,
+    "lng": 7.273684,
+    "label": "Pera Malfaita, Groscavallo, where CAI path 320 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gias Travet di Sopra from Pera Malfaita": "Da Pera Malfaita al Gias Travet di Sopra",
+    "Pera Malfaita, Groscavallo, where CAI path 320 starts": "Pera Malfaita, Groscavallo, dove parte il sentiero CAI 320",
+    "About 1.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

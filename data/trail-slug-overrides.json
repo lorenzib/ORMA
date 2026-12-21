@@ -19627,6 +19627,131 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "lombardy-pezzazole-ponticolo": {
+      "name": "Ponticolo from Pezzazole",
+      "slug": "ponticolo-from-pezzazole",
+      "gloss": "waymarked path 330 from Pezzazole up across open slopes and pastures past Chiesa di San Giuseppe, Passo Croce, Roccolo dei Canelli and Guastizzo to Ponticolo, and back the same way"
+    },
+    "lombardy-ponte-fabiola-presas": {
+      "name": "Presas from Ponte Fabiola",
+      "slug": "presas-from-ponte-fabiola",
+      "gloss": "CAI path 195 from Ponte Fabiola up across open slopes and pastures past Quadrobbio and Presi di Sopra to Presas, and back the same way"
+    },
+    "piedmont-roccia-madonna-della-neve": {
+      "name": "Madonna della Neve from Roccia",
+      "slug": "madonna-della-neve-from-roccia",
+      "gloss": "waymarked path U04 from Roccia up through the woods past Foresto, Colletto di Mezzo and Colletto superiore to Madonna della Neve, and back the same way"
+    },
+    "lombardy-pompegnino-fobiet": {
+      "name": "Fobiet from Pompegnino",
+      "slug": "fobiet-from-pompegnino",
+      "gloss": "waymarked path 500 from Pompegnino up across open slopes and pastures past Mandale to Fobiet, and back the same way"
+    },
+    "piedmont-sant-antonio-alpe-camino": {
+      "name": "Alpe Camino from Sant'Antonio",
+      "slug": "alpe-camino-from-sant-antonio",
+      "gloss": "waymarked path SI from Sant'Antonio up across open slopes and pastures past Oratorio di Sant' Antonio Abate, San Nicolao, Oratorio di San Grato and Pioda di Sopra to Alpe Camino, and back the same way"
+    },
+    "piedmont-trucco-bivacco-fratelli-chiaberto": {
+      "name": "Bivacco Fratelli Chiaberto from Trucco",
+      "slug": "bivacco-fratelli-chiaberto-from-trucco",
+      "gloss": "waymarked path 587 from Trucco along through the woods to Bivacco Fratelli Chiaberto, and back the same way"
+    },
+    "lombardy-lische-rifugio-valtellina": {
+      "name": "Rifugio Valtellina from Lische",
+      "slug": "rifugio-valtellina-from-lische",
+      "gloss": "waymarked path 327 from Lische up across open slopes and pastures to Rifugio Valtellina, and back the same way"
+    },
+    "piedmont-alpe-loro-inf-alpe-scarone": {
+      "name": "Alpe Scarone from Alpe Loro Inf.",
+      "slug": "alpe-scarone-from-alpe-loro-inf",
+      "gloss": "waymarked path C34 from Alpe Loro Inf. up across open slopes and pastures past Cascata di Banella, Alpe Curzùt and Alpe Banella to Alpe Scarone, and back the same way"
+    },
+    "piedmont-tetto-ciastel-i-doni": {
+      "name": "I Doni from Tetto Ciastel",
+      "slug": "i-doni-from-tetto-ciastel",
+      "gloss": "waymarked path L26 from Tetto Ciastel up through the woods past Pianot 't l'Arp, Tetto Culetta and Tetti David to I Doni, and back the same way"
+    },
+    "piedmont-limone-piemonte-i-laghetti": {
+      "name": "I laghetti from Limone Piemonte",
+      "slug": "i-laghetti-from-limone-piemonte",
+      "gloss": "waymarked path L15 from Limone Piemonte up across open slopes and pastures past Casali Brick, Maire Rocca Rossa and Maire della Valletta to I laghetti, and back the same way"
+    },
+    "aosta-edelboden-inferiore-punta-jolanda": {
+      "name": "Punta Jolanda from Edelboden inferiore",
+      "slug": "punta-jolanda-from-edelboden-inferiore",
+      "gloss": "waymarked path 5 from Edelboden inferiore up through the woods to Punta Jolanda, and back the same way"
+    },
+    "lombardy-ronco-sant-anna-chiesetta-dell-alpe-di-duno": {
+      "name": "Chiesetta dell'alpe di Duno from Ronco Sant'Anna",
+      "slug": "chiesetta-dell-alpe-di-duno-from-ronco-sant-anna",
+      "gloss": "the waymarked path from Ronco Sant'Anna up across open slopes and pastures past Chiesa di Sant' Anna, Chiesa della Beata Vergine del Rosario and Duno to Chiesetta dell'alpe di Duno, and back the same way"
+    },
+    "lombardy-vendrogno-chiesetta-di-san-girolamo": {
+      "name": "Chiesetta di San Girolamo from Vendrogno",
+      "slug": "chiesetta-di-san-girolamo-from-vendrogno",
+      "gloss": "waymarked path 679 from Vendrogno up through the woods past Chiesa di Sant'Antonio Abate, Cortegasa, Oratorio di San Grato and Camaggiore to Chiesetta di San Girolamo, and back the same way"
+    },
+    "aosta-saint-rhemy-moindaz": {
+      "name": "Moindaz from Saint-Rhémy",
+      "slug": "moindaz-from-saint-rhemy",
+      "gloss": "waymarked path SI from Saint-Rhémy up across open slopes and pastures past Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot and Alpe Cotes to Moindaz, and back the same way"
+    },
+    "lombardy-ossuccio-gaggio": {
+      "name": "Gaggio from Ossuccio",
+      "slug": "gaggio-from-ossuccio",
+      "gloss": "waymarked path 881 from Ossuccio up across open slopes and pastures past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio, and back the same way"
+    },
+    "piedmont-grange-la-pista-fuere": {
+      "name": "Fuere from Grange la Pista",
+      "slug": "fuere-from-grange-la-pista",
+      "gloss": "CAI path 408 from Grange la Pista up through woods and clearings past Della Grata, Madonna della Neve, Case Melia and Case Favero to Fuere, and back the same way"
+    },
+    "piedmont-daglio-sella-del-porreio": {
+      "name": "Sella del Porreio from Daglio",
+      "slug": "sella-del-porreio-from-daglio",
+      "gloss": "waymarked path 229 from Daglio up across open slopes and pastures to Sella del Porreio, and back the same way"
+    },
+    "piedmont-malciaussia-pian-sule": {
+      "name": "Pian Sulè from Malciaussia",
+      "slug": "pian-sule-from-malciaussia",
+      "gloss": "CAI path 116 from Malciaussia up across open slopes and pastures past Lago di Malciaussia to Pian Sulè, and back the same way"
+    },
+    "piedmont-forno-di-coazze-piani": {
+      "name": "Piani from Forno di Coazze",
+      "slug": "piani-from-forno-di-coazze",
+      "gloss": "waymarked path 416 from Forno di Coazze up across open slopes and pastures past Flizzo, Garida, Roce and Baisa to Piani, and back the same way"
+    },
+    "piedmont-canza-cascata-del-vannino": {
+      "name": "Cascata del Vannino from Canza",
+      "slug": "cascata-del-vannino-from-canza",
+      "gloss": "waymarked path G99 from Canza up through the woods past Sagersboden to Cascata del Vannino, and back the same way"
+    },
+    "lombardy-ca-calvi-motin": {
+      "name": "Motin from Ca Calvi",
+      "slug": "motin-from-ca-calvi",
+      "gloss": "waymarked path 272 from Ca Calvi up across open slopes and pastures past Giada and Bedognè to Motin, and back the same way"
+    },
+    "lombardy-gorga-passo-della-purciola": {
+      "name": "Passo della Purciola from Gorga",
+      "slug": "passo-della-purciola-from-gorga",
+      "gloss": "CAI path 314 from Gorga up across open slopes and pastures past Laghetto Gorga, Le Taerine and Dosso dell'Asino to Passo della Purciola, and back the same way"
+    },
+    "piedmont-pera-malfaita-gias-travet-di-sopra": {
+      "name": "Gias Travet di Sopra from Pera Malfaita",
+      "slug": "gias-travet-di-sopra-from-pera-malfaita",
+      "gloss": "CAI path 320 from Pera Malfaita up across open slopes and pastures past Case Giordano to Gias Travet di Sopra, and back the same way"
+    },
+    "piedmont-ponte-bria-alpe-scopello": {
+      "name": "Alpe Scopello from Ponte Bria",
+      "slug": "alpe-scopello-from-ponte-bria",
+      "gloss": "waymarked path T22 from Ponte Bria up through the woods past Laghetti di Nonio, Vasca Vorio, Chiesa parrocchiale di San Nicolao and Quarna Sotto to Alpe Scopello, and back the same way"
+    },
+    "piedmont-isola-alpe-selletto": {
+      "name": "Alpe Selletto from Isola",
+      "slug": "alpe-selletto-from-isola",
+      "gloss": "waymarked path 219 from Isola up through the woods past Ponte Castellotto, Madonna del Rosario, Cima all'Erta and Fö dal lettre to Alpe Selletto, and back the same way"
     }
   }
 }
