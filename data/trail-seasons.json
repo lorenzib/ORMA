@@ -7503,6 +7503,18 @@
         "highPoint": 1137
       }
     },
+    "capranica-prenestina-osmcai-lh20-monte-calo": {
+      "highPoint": 1126,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1126
+      }
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "highPoint": 1715,
       "snow": {
@@ -7778,6 +7790,42 @@
         ],
         "likelihood": "possible",
         "highPoint": 1191
+      }
+    },
+    "castel-madama-osmcai-500b-spina-santa": {
+      "highPoint": 1042,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1042
+      }
+    },
+    "castel-madama-osmcai-521-fonte-del-casone": {
+      "highPoint": 403,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 403
+      }
+    },
+    "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova": {
+      "highPoint": 700,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 700
       }
     },
     "castel-san-vincenzo-osmcai-m6-rifugio-del-falco": {
@@ -8558,6 +8606,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1749
+      }
+    },
+    "ciciliano-osmcai-504-santuario-della-mentorella": {
+      "highPoint": 1087,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1087
       }
     },
     "cimana-cimarte-land-art": {
@@ -27231,6 +27291,18 @@
         "highPoint": 1012
       }
     },
+    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "lorenzago-di-cadore-osmcai-325-passo-mauria": {
       "highPoint": 1680,
       "snow": {
@@ -28329,6 +28401,30 @@
         "highPoint": 858
       }
     },
+    "nemi-osmcai-511-lago-di-nemi": {
+      "highPoint": 650,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 650
+      }
+    },
+    "nemi-osmcai-515a-lago-di-nemi": {
+      "highPoint": 503,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 503
+      }
+    },
     "neukirchen-trattenbachtal-trattenbachalm": {
       "highPoint": 1759,
       "recommended": {
@@ -28744,6 +28840,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1363
+      }
+    },
+    "orvinio-osmcai-315-orvinio": {
+      "highPoint": 817,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 817
       }
     },
     "osm-10116283": {
@@ -32018,6 +32126,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1111
+      }
+    },
+    "pescorocchiano-osmcai-479c-loc-colle-d-alessio": {
+      "highPoint": 769,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 769
       }
     },
     "pfyn-finges-huegelweg": {
@@ -45430,6 +45550,54 @@
         "highPoint": 2094
       }
     },
+    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
+      "highPoint": 935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 935
+      }
+    },
+    "rocca-di-papa-osmcai-517-la-forcella": {
+      "highPoint": 810,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 810
+      }
+    },
+    "rocca-massima-osmcai-705-monte-lupone": {
+      "highPoint": 1367,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1367
+      }
+    },
+    "rocca-sinibalda-osmcai-373a-forcella-di-posta": {
+      "highPoint": 718,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 718
+      }
+    },
     "roero-sentiero-del-gioco": {
       "highPoint": 387,
       "snow": {
@@ -47844,6 +48012,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1342
+      }
+    },
+    "segni-osmcai-702-campo-di-segni": {
+      "highPoint": 1341,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1341
+      }
+    },
+    "segni-osmcai-732-chiesa-di-san-pietro-segni": {
+      "highPoint": 649,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 649
       }
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
@@ -53841,6 +54033,18 @@
         }
       }
     },
+    "velletri-osmcai-523-passo-del-lupo": {
+      "highPoint": 815,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 815
+      }
+    },
     "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
       "highPoint": 867,
       "snow": {
@@ -54163,6 +54367,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1938
+      }
+    },
+    "vicovaro-osmcai-519-colle-cerrito-piano": {
+      "highPoint": 784,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 784
       }
     },
     "vigolana-anza-rossa": {

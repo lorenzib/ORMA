@@ -19627,6 +19627,96 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "rocca-massima-osmcai-705-monte-lupone": {
+      "name": "Monte Lupone from Località Lubro",
+      "slug": "monte-lupone-localita-lubro",
+      "gloss": "CAI path 705 from Località Lubro in the Monti Lepini, up over open ground to Monte Lupone, and back the same way"
+    },
+    "segni-osmcai-702-campo-di-segni": {
+      "name": "Campo di Segni from Monte Lupone",
+      "slug": "campo-di-segni-monte-lupone",
+      "gloss": "CAI path 702 from Monte Lupone in the Monti Lepini, up through the woods to Campo di Segni, and back the same way"
+    },
+    "segni-osmcai-732-chiesa-di-san-pietro-segni": {
+      "name": "Chiesa di San Pietro from Via Carpinetana, Segni",
+      "slug": "chiesa-di-san-pietro-via-carpinetana-segni",
+      "gloss": "CAI path 732 from Via Carpinetana, Segni in the Monti Lepini, up through woods and open meadows, past Jo Laco and Porta Saracena, to Chiesa di San Pietro, and back the same way"
+    },
+    "ciciliano-osmcai-504-santuario-della-mentorella": {
+      "name": "Santuario della Mentorella from Tre Confini",
+      "slug": "santuario-della-mentorella-tre-confini",
+      "gloss": "CAI path 504 from Tre Confini in the Monti Prenestini, up through the woods to Santuario della Mentorella, and back the same way"
+    },
+    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
+      "name": "Circuito delle Faete loop from Via Sacra, Rocca di Papa",
+      "slug": "circuito-delle-faete-via-sacra-rocca-di-papa",
+      "gloss": "CAI path 509, a loop from Via Sacra, Rocca di Papa through the woods, past Valle dei Caprari and Colle Iano, and back to the start"
+    },
+    "nemi-osmcai-511-lago-di-nemi": {
+      "name": "Lago di Nemi loop from Cappuccini di Albano",
+      "slug": "lago-di-nemi-cappuccini-di-albano",
+      "gloss": "CAI path 511, a loop from Cappuccini di Albano through the woods, past Il sassone and Fontana Tempesta, and back to the start"
+    },
+    "nemi-osmcai-515a-lago-di-nemi": {
+      "name": "Lago di Nemi from Nemi",
+      "slug": "lago-di-nemi-nemi",
+      "gloss": "CAI path 515A from Nemi in the Castelli Romani, up through woods and open meadows to Lago di Nemi, and back the same way"
+    },
+    "velletri-osmcai-523-passo-del-lupo": {
+      "name": "Passo del Lupo from Fontana Marcaccio",
+      "slug": "passo-del-lupo-fontana-marcaccio",
+      "gloss": "CAI path 523 from Fontana Marcaccio in the Castelli Romani, up through the woods, past Sorgente Boccatorta and Rifugio forestale, to Passo del Lupo, and back the same way"
+    },
+    "castel-madama-osmcai-500b-spina-santa": {
+      "name": "Spina Santa from Valle Caprara",
+      "slug": "spina-santa-valle-caprara",
+      "gloss": "CAI path 500B from Valle Caprara in the Monti Prenestini, up through the woods, past Costa Mezzagnolo, to Spina Santa, and back the same way"
+    },
+    "vicovaro-osmcai-519-colle-cerrito-piano": {
+      "name": "Colle Cerrito Piano from Vicovaro, Largo Aldo Moro",
+      "slug": "colle-cerrito-piano-vicovaro-largo-aldo-moro",
+      "gloss": "CAI path 519 from Vicovaro, Largo Aldo Moro in the Valle dell’Aniene, up through the woods, past Sant'Antonio and Ara delle Schiazze, to Colle Cerrito Piano, and back the same way"
+    },
+    "capranica-prenestina-osmcai-lh20-monte-calo": {
+      "name": "Monte Calo from Monte Manno",
+      "slug": "monte-calo-monte-manno",
+      "gloss": "CAI path LH20 from Monte Manno in the Monti Prenestini, up over open ground, past Colle Cialdea, to Monte Calo, and back the same way"
+    },
+    "castel-madama-osmcai-521-fonte-del-casone": {
+      "name": "Fonte del Casone from Via Empolitana",
+      "slug": "fonte-del-casone-via-empolitana",
+      "gloss": "CAI path 521 from Via Empolitana in the Monti Prenestini, up through woods and clearings to Fonte del Casone, and back the same way"
+    },
+    "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova": {
+      "name": "Fontana Nuova from Palestrina",
+      "slug": "fontana-nuova-palestrina",
+      "gloss": "CAI path 509B from Palestrina in the Monti Prenestini, up through woods and clearings, past Chiesetta rurale dell'Addolorata, to Fontana Nuova, and back the same way"
+    },
+    "rocca-di-papa-osmcai-517-la-forcella": {
+      "name": "La Forcella from Pratoni del Vivaro",
+      "slug": "la-forcella-pratoni-del-vivaro",
+      "gloss": "CAI path 517 from Pratoni del Vivaro in the Castelli Romani, up through the woods to La Forcella, and back the same way"
+    },
+    "orvinio-osmcai-315-orvinio": {
+      "name": "Santa Maria del Piano loop from Orvinio",
+      "slug": "santa-maria-del-piano-orvinio",
+      "gloss": "CAI path 315, a loop from Orvinio through woods and clearings and back to the start"
+    },
+    "rocca-sinibalda-osmcai-373a-forcella-di-posta": {
+      "name": "Forcella di Posta from Posticciola",
+      "slug": "forcella-di-posta-posticciola",
+      "gloss": "CAI path 373A from Posticciola in the Valle del Turano, up through the woods to Forcella di Posta, and back the same way"
+    },
+    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
+      "name": "Casarini from Roccaranieri",
+      "slug": "casarini-roccaranieri",
+      "gloss": "CAI path 01 from Roccaranieri in the Valle del Turano, up through the woods, past Ripone del riparo and La Grotta di Feliciano, to Casarini, and back the same way"
+    },
+    "pescorocchiano-osmcai-479c-loc-colle-d-alessio": {
+      "name": "Colle d'Alessio from Canale",
+      "slug": "colle-d-alessio-canale",
+      "gloss": "CAI path 479C from Canale in the Cicolano, up through the woods to Colle d'Alessio, and back the same way"
     }
   }
 }

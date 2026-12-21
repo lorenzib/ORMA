@@ -32049,6 +32049,150 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "rocca-massima-osmcai-705-monte-lupone": {
+      "url": "https://www.openstreetmap.org/relation/11495426",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Località Lubro – Monte Lupone",
+      "quote": "Sezione CAI di Colleferro · sentiero 705 · Rocca Massima - Monte Lupone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "segni-osmcai-702-campo-di-segni": {
+      "url": "https://www.openstreetmap.org/relation/11624159",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monte Lupone – Campo di Segni",
+      "quote": "Sezione CAI di Colleferro · sentiero 702 · Campo di Segni -Monte Lupone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "segni-osmcai-732-chiesa-di-san-pietro-segni": {
+      "url": "https://www.openstreetmap.org/relation/11637035",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Via Carpinetana, Segni – Chiesa di San Pietro",
+      "quote": "Sezione CAI di Colleferro · sentiero 732 · Sentiero Storico via della Mola",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "ciciliano-osmcai-504-santuario-della-mentorella": {
+      "url": "https://www.openstreetmap.org/relation/3159689",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Tre Confini – Santuario della Mentorella",
+      "quote": "CAI Palestrina · sentiero 504 · Santuario della Mentorella (Parcheggio) – Tre Confini - innesto su sentiero 500",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
+      "url": "https://www.openstreetmap.org/relation/3328048",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Via Sacra, Rocca di Papa",
+      "quote": "Parco Regionale dei Castelli Romani · sentiero 509 · Circuito delle Faete",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "nemi-osmcai-511-lago-di-nemi": {
+      "url": "https://www.openstreetmap.org/relation/3328052",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cappuccini di Albano",
+      "quote": "Parco Regionale dei Castelli Romani · sentiero 511 · Cappuccini di Albano – Lago di Nemi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "nemi-osmcai-515a-lago-di-nemi": {
+      "url": "https://www.openstreetmap.org/relation/6286433",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Nemi – Lago di Nemi",
+      "quote": "Club Alpino Italiano · sentiero 515A · Lago di Nemi – Nemi",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "velletri-osmcai-523-passo-del-lupo": {
+      "url": "https://www.openstreetmap.org/relation/12930435",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Fontana Marcaccio – Passo del Lupo",
+      "quote": "Parco Regionale dei Castelli Romani · sentiero 523 · Fontana Marcaccio-Passo del Lupo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "castel-madama-osmcai-500b-spina-santa": {
+      "url": "https://www.openstreetmap.org/relation/14072350",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Valle Caprara – Spina Santa",
+      "quote": "CAI Palestrina · sentiero 500B · Innesto con 500 – Innesto sentiero 500",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "vicovaro-osmcai-519-colle-cerrito-piano": {
+      "url": "https://www.openstreetmap.org/relation/14228466",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Vicovaro, Largo Aldo Moro – Colle Cerrito Piano",
+      "quote": "Sezione CAI Tivoli · sentiero 519 · Vicovaro, largo Aldo Moro – Colle Cerrito Piano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "capranica-prenestina-osmcai-lh20-monte-calo": {
+      "url": "https://www.openstreetmap.org/relation/14290567",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Monte Manno – Monte Calo",
+      "quote": "CAI Palestrina · sentiero LH20 · strada SP45b coordinate UTM 33T E328284 N4637831 – Monte Calo",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "castel-madama-osmcai-521-fonte-del-casone": {
+      "url": "https://www.openstreetmap.org/relation/14903897",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Via Empolitana – Fonte del Casone",
+      "quote": "Sezione CAI Tivoli · sentiero 521 · via Empolitana – fonte del Casone",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova": {
+      "url": "https://www.openstreetmap.org/relation/17341678",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Palestrina – Fontana Nuova",
+      "quote": "CAI Palestrina · sentiero 509B · Castel S.Pietro Romano Loc. Fontana Nuova – Palestrina - Franili",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "rocca-di-papa-osmcai-517-la-forcella": {
+      "url": "https://www.openstreetmap.org/relation/18502310",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Pratoni del Vivaro – La Forcella",
+      "quote": "Parco Regionale dei Castelli Romani · sentiero 517 · Pratoni del Vivaro (Circolo Ippico F.I.S.E.) – La Forcella",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "orvinio-osmcai-315-orvinio": {
+      "url": "https://www.openstreetmap.org/relation/12314377",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Orvinio",
+      "quote": "PNR dei Monti Lucretili · sentiero 315 · Santa Maria del Piano",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "rocca-sinibalda-osmcai-373a-forcella-di-posta": {
+      "url": "https://www.openstreetmap.org/relation/14287191",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Posticciola – Forcella di Posta",
+      "quote": "Club Alpino Italiano · sentiero 373A · Posticciola – Forcella di Posta",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
+      "url": "https://www.openstreetmap.org/relation/18069721",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Roccaranieri – Casarini",
+      "quote": "Rete Sentieristica dell'Abbazia di San Salvatore Maggiore · sentiero 01 · Rete Sentieristica Abbazia San Salvatore Maggiore",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
+    },
+    "pescorocchiano-osmcai-479c-loc-colle-d-alessio": {
+      "url": "https://www.openstreetmap.org/relation/13895667",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Canale – Colle d'Alessio",
+      "quote": "Club Alpino Italiano · sentiero 479C · loc. Canale – loc. Colle D'Alessio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T09:11:00.000Z"
     }
   }
 }

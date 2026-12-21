@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "orvinio-osmcai-315-orvinio",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 164,
+    "highestPointM": 817,
+    "expectedDuration": "1 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 61
+  },
+  "trailhead": {
+    "lat": 42.131657,
+    "lng": 12.937706,
+    "label": "The car park at Orvinio"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 79 m in all): keep your dog on a short lead there.",
+    "About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Maria del Piano loop from Orvinio": "Anello Santa Maria del Piano da Orvinio",
+    "The car park at Orvinio": "Il parcheggio di Orvinio",
+    "The walk crosses or briefly follows a main road (about 79 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 79 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 1,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

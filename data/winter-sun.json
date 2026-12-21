@@ -2731,6 +2731,11 @@
       "noSunShare": 0.25,
       "points": 20
     },
+    "capranica-prenestina-osmcai-lh20-monte-calo": {
+      "hours": 8.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "capriana-sat-e482-malga-monte-corno": {
       "hours": 5.5,
       "noSunShare": 0,
@@ -2840,6 +2845,21 @@
       "hours": 5.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "castel-madama-osmcai-500b-spina-santa": {
+      "hours": 3.9,
+      "noSunShare": 0.2,
+      "points": 20
+    },
+    "castel-madama-osmcai-521-fonte-del-casone": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 8
+    },
+    "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 16
     },
     "castel-san-vincenzo-osmcai-m6-rifugio-del-falco": {
       "hours": 6,
@@ -3090,6 +3110,11 @@
       "hours": 3.4,
       "noSunShare": 0.4,
       "points": 20
+    },
+    "ciciliano-osmcai-504-santuario-della-mentorella": {
+      "hours": 5.1,
+      "noSunShare": 0.15,
+      "points": 13
     },
     "cimana-cimarte-land-art": {
       "hours": 8.1,
@@ -10071,6 +10096,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 19
+    },
     "lorenzago-di-cadore-osmcai-325-passo-mauria": {
       "hours": 2,
       "noSunShare": 0.5,
@@ -10416,6 +10446,16 @@
       "noSunShare": 0,
       "points": 17
     },
+    "nemi-osmcai-511-lago-di-nemi": {
+      "hours": 6.2,
+      "noSunShare": 0.15,
+      "points": 20
+    },
+    "nemi-osmcai-515a-lago-di-nemi": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 10
+    },
     "neukirchen-trattenbachtal-trattenbachalm": {
       "hours": 4.9,
       "noSunShare": 0,
@@ -10540,6 +10580,11 @@
       "hours": 4.7,
       "noSunShare": 0,
       "points": 20
+    },
+    "orvinio-osmcai-315-orvinio": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 18
     },
     "osm-10116283": {
       "hours": 6.5,
@@ -11575,6 +11620,11 @@
       "hours": 6.7,
       "noSunShare": 0,
       "points": 14
+    },
+    "pescorocchiano-osmcai-479c-loc-colle-d-alessio": {
+      "hours": 6.9,
+      "noSunShare": 0,
+      "points": 13
     },
     "pfyn-finges-huegelweg": {
       "hours": 2.2,
@@ -16776,6 +16826,26 @@
       "noSunShare": 0,
       "points": 20
     },
+    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
+      "hours": 8.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rocca-di-papa-osmcai-517-la-forcella": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rocca-massima-osmcai-705-monte-lupone": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "rocca-sinibalda-osmcai-373a-forcella-di-posta": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 10
+    },
     "roero-sentiero-del-gioco": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -17650,6 +17720,16 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 15
+    },
+    "segni-osmcai-702-campo-di-segni": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "segni-osmcai-732-chiesa-di-san-pietro-segni": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 20
     },
     "seiseralm-alla-volta-della-trappola-d-orso-a-s-michele": {
       "hours": 4.5,
@@ -19691,6 +19771,11 @@
       "noSunShare": 0.4,
       "points": 20
     },
+    "velletri-osmcai-523-passo-del-lupo": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "velo-d-astico-cai-vi463-passo-colletto-grande-di-velo": {
       "hours": 1.8,
       "noSunShare": 0.47,
@@ -19813,6 +19898,11 @@
     },
     "viamala-lueschersee-glaspass": {
       "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "vicovaro-osmcai-519-colle-cerrito-piano": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
