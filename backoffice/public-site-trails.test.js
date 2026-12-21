@@ -1098,8 +1098,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    expect(catalogue).toHaveLength(4504);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4502);
+    // Then 4534 and 4532 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Roya, the Préalpes d’Azur,
+    // Haute-Provence, the Var and the Calanques.
+    expect(catalogue).toHaveLength(4534);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4532);
   });
 
   test('requires the artwork the public trail page needs',()=>{

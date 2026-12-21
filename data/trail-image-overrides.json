@@ -53915,6 +53915,21 @@
       }
     },
     {
+      "id": "provence-abros-saint-geniez",
+      "approvedReviewId": "orma-route-map-provence-abros-saint-geniez",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-abros-saint-geniez-route-map.jpg",
+        "heroImage": "images/trails/provence-abros-saint-geniez-route-map.jpg",
+        "imageAlt": "Route map of Abros from Saint-Geniez: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-aiguilles-de-valbelle",
       "approvedReviewId": "orma-route-map-provence-aiguilles-de-valbelle",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -54014,6 +54029,36 @@
         "imageIcon": "images/trails/provence-aurel-terre-de-lavande-route-map.jpg",
         "heroImage": "images/trails/provence-aurel-terre-de-lavande-route-map.jpg",
         "imageAlt": "Route map of Lavender country loop from Aurel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-baisse-de-patronel-piste-de-tardei",
+      "approvedReviewId": "orma-route-map-provence-baisse-de-patronel-piste-de-tardei",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-baisse-de-patronel-piste-de-tardei-route-map.jpg",
+        "heroImage": "images/trails/provence-baisse-de-patronel-piste-de-tardei-route-map.jpg",
+        "imageAlt": "Route map of Baisse de Patronel from the Piste de Tardei: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-baisse-de-peluna-col-de-loubaira",
+      "approvedReviewId": "orma-route-map-provence-baisse-de-peluna-col-de-loubaira",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-baisse-de-peluna-col-de-loubaira-route-map.jpg",
+        "heroImage": "images/trails/provence-baisse-de-peluna-col-de-loubaira-route-map.jpg",
+        "imageAlt": "Route map of Baisse de Peluna from the Col de Loubaïra: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -54194,6 +54239,21 @@
         "imageIcon": "images/trails/provence-belvedere-gorges-baudinard-route-map.jpg",
         "heroImage": "images/trails/provence-belvedere-gorges-baudinard-route-map.jpg",
         "imageAlt": "Route map of Baudinard gorge viewpoints from Baudinard-sur-Verdon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-belvedere-marie-sumian-from-artignosc-gr99",
+      "approvedReviewId": "orma-route-map-provence-belvedere-marie-sumian-from-artignosc-gr99",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-belvedere-marie-sumian-from-artignosc-gr99-route-map.jpg",
+        "heroImage": "images/trails/provence-belvedere-marie-sumian-from-artignosc-gr99-route-map.jpg",
+        "imageAlt": "Route map of Belvédère Marie Sumian from Artignosc-sur-Verdon: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -54495,6 +54555,21 @@
       }
     },
     {
+      "id": "provence-capeu-gros-from-ollioules-gr51",
+      "approvedReviewId": "orma-route-map-provence-capeu-gros-from-ollioules-gr51",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-capeu-gros-from-ollioules-gr51-route-map.jpg",
+        "heroImage": "images/trails/provence-capeu-gros-from-ollioules-gr51-route-map.jpg",
+        "imageAlt": "Route map of Capeu Gros from Ollioules: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-caramantran-digne-les-bains",
       "approvedReviewId": "orma-route-map-provence-caramantran-digne-les-bains",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -54517,6 +54592,21 @@
         "imageIcon": "images/trails/provence-cascade-du-latay-from-signes-gr9-route-map.jpg",
         "heroImage": "images/trails/provence-cascade-du-latay-from-signes-gr9-route-map.jpg",
         "imageAlt": "Route map of Cascade du Latay from Signes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-cascade-du-vegay-maison-du-fondeur",
+      "approvedReviewId": "orma-route-map-provence-cascade-du-vegay-maison-du-fondeur",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-cascade-du-vegay-maison-du-fondeur-route-map.jpg",
+        "heroImage": "images/trails/provence-cascade-du-vegay-maison-du-fondeur-route-map.jpg",
+        "imageAlt": "Route map of Cascade du Végay from the Maison du Fondeur: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -54681,6 +54771,21 @@
       }
     },
     {
+      "id": "provence-chapelle-saint-etienne-maison-du-fondeur",
+      "approvedReviewId": "orma-route-map-provence-chapelle-saint-etienne-maison-du-fondeur",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chapelle-saint-etienne-maison-du-fondeur-route-map.jpg",
+        "heroImage": "images/trails/provence-chapelle-saint-etienne-maison-du-fondeur-route-map.jpg",
+        "imageAlt": "Route map of Chapelle Saint-Étienne de Gréolières from the Maison du Fondeur: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-chapelle-saint-jean-baptiste-la-tour",
       "approvedReviewId": "orma-route-map-provence-chapelle-saint-jean-baptiste-la-tour",
       "approvedAt": "2026-12-20T22:00:00.000Z",
@@ -54726,6 +54831,21 @@
       }
     },
     {
+      "id": "provence-chapelle-saint-pierre-saint-geniez",
+      "approvedReviewId": "orma-route-map-provence-chapelle-saint-pierre-saint-geniez",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chapelle-saint-pierre-saint-geniez-route-map.jpg",
+        "heroImage": "images/trails/provence-chapelle-saint-pierre-saint-geniez-route-map.jpg",
+        "imageAlt": "Route map of Chapelle Saint-Pierre from Saint-Geniez: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-chapelle-saint-pons-valbelle",
       "approvedReviewId": "orma-route-map-provence-chapelle-saint-pons-valbelle",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -54748,6 +54868,21 @@
         "imageIcon": "images/trails/provence-chapelle-saint-probace-tourves-route-map.jpg",
         "heroImage": "images/trails/provence-chapelle-saint-probace-tourves-route-map.jpg",
         "imageAlt": "Route map of Chapelle Saint-Probace loop from Tourves: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-chateau-d-escanin-from-fontvieille-routo",
+      "approvedReviewId": "orma-route-map-provence-chateau-d-escanin-from-fontvieille-routo",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chateau-d-escanin-from-fontvieille-routo-route-map.jpg",
+        "heroImage": "images/trails/provence-chateau-d-escanin-from-fontvieille-routo-route-map.jpg",
+        "imageAlt": "Route map of Château d’Escanin from Fontvieille: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -55154,6 +55289,51 @@
       }
     },
     {
+      "id": "provence-col-de-bausson-col-de-la-coupiere",
+      "approvedReviewId": "orma-route-map-provence-col-de-bausson-col-de-la-coupiere",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-bausson-col-de-la-coupiere-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-bausson-col-de-la-coupiere-route-map.jpg",
+        "imageAlt": "Route map of Col de Bausson from the Col de la Coupière: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-boullard-le-grand-chaudol",
+      "approvedReviewId": "orma-route-map-provence-col-de-boullard-le-grand-chaudol",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-boullard-le-grand-chaudol-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-boullard-le-grand-chaudol-route-map.jpg",
+        "imageAlt": "Route map of Col de Boullard from Le Grand Chaudol: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-brouis-breil-sur-roya",
+      "approvedReviewId": "orma-route-map-provence-col-de-brouis-breil-sur-roya",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-brouis-breil-sur-roya-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-brouis-breil-sur-roya-route-map.jpg",
+        "imageAlt": "Route map of Col de Brouis from Breil-sur-Roya: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-col-de-clapouse-barles",
       "approvedReviewId": "orma-route-map-provence-col-de-clapouse-barles",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -55176,6 +55356,21 @@
         "imageIcon": "images/trails/provence-col-de-coursegoules-route-map.jpg",
         "heroImage": "images/trails/provence-col-de-coursegoules-route-map.jpg",
         "imageAlt": "Route map of Baisse de Viériou and Col de Coursegoules loop from Coursegoules: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-la-croix-thoard",
+      "approvedReviewId": "orma-route-map-provence-col-de-la-croix-thoard",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-la-croix-thoard-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-la-croix-thoard-route-map.jpg",
+        "imageAlt": "Route map of Col de la Croix from Thoard: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -55214,6 +55409,36 @@
       }
     },
     {
+      "id": "provence-col-de-mounis-le-vancon",
+      "approvedReviewId": "orma-route-map-provence-col-de-mounis-le-vancon",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-mounis-le-vancon-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-mounis-le-vancon-route-map.jpg",
+        "imageAlt": "Route map of Col de Mounis from Le Vançon: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-paula-col-de-brouis",
+      "approvedReviewId": "orma-route-map-provence-col-de-paula-col-de-brouis",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-paula-col-de-brouis-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-paula-col-de-brouis-route-map.jpg",
+        "imageAlt": "Route map of Col de Paula from the Col de Brouis: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-col-de-pierre-basse-entrages",
       "approvedReviewId": "orma-route-map-provence-col-de-pierre-basse-entrages",
       "approvedAt": "2026-12-21T12:00:00.000Z",
@@ -55236,6 +55461,21 @@
         "imageIcon": "images/trails/provence-col-de-saint-vincent-lange-route-map.jpg",
         "heroImage": "images/trails/provence-col-de-saint-vincent-lange-route-map.jpg",
         "imageAlt": "Route map of Col de Saint-Vincent from Lange: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-de-sugiton-from-col-de-sormiou-gr51",
+      "approvedReviewId": "orma-route-map-provence-col-de-sugiton-from-col-de-sormiou-gr51",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-sugiton-from-col-de-sormiou-gr51-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-sugiton-from-col-de-sormiou-gr51-route-map.jpg",
+        "imageAlt": "Route map of Col de Sugiton from the Col de Sormiou: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -55296,6 +55536,21 @@
         "imageIcon": "images/trails/provence-col-du-blainon-saint-etienne-de-tinee-route-map.jpg",
         "heroImage": "images/trails/provence-col-du-blainon-saint-etienne-de-tinee-route-map.jpg",
         "imageAlt": "Route map of Col du Blainon from Saint-Étienne-de-Tinée: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-du-labouret-le-villard",
+      "approvedReviewId": "orma-route-map-provence-col-du-labouret-le-villard",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-du-labouret-le-villard-route-map.jpg",
+        "heroImage": "images/trails/provence-col-du-labouret-le-villard-route-map.jpg",
+        "imageAlt": "Route map of Col du Labouret from Le Villard: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -55602,6 +55857,21 @@
         "imageIcon": "images/trails/provence-eglise-saint-pierre-saint-antonin-route-map.jpg",
         "heroImage": "images/trails/provence-eglise-saint-pierre-saint-antonin-route-map.jpg",
         "imageAlt": "Route map of Église Saint-Pierre de La Penne from Saint-Antonin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-eglise-saint-pons-soleilhas",
+      "approvedReviewId": "orma-route-map-provence-eglise-saint-pons-soleilhas",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-eglise-saint-pons-soleilhas-route-map.jpg",
+        "heroImage": "images/trails/provence-eglise-saint-pons-soleilhas-route-map.jpg",
+        "imageAlt": "Route map of Église Saint-Pons from Soleilhas: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -56160,6 +56430,21 @@
       }
     },
     {
+      "id": "provence-la-gomberge-digne",
+      "approvedReviewId": "orma-route-map-provence-la-gomberge-digne",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-la-gomberge-digne-route-map.jpg",
+        "heroImage": "images/trails/provence-la-gomberge-digne-route-map.jpg",
+        "imageAlt": "Route map of La Gomberge from the car park north of Digne-les-Bains: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-la-lebriere",
       "approvedReviewId": "orma-route-map-provence-la-lebriere",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -56387,6 +56672,21 @@
       }
     },
     {
+      "id": "provence-le-croupatier-from-col-du-corps-de-garde-gr51",
+      "approvedReviewId": "orma-route-map-provence-le-croupatier-from-col-du-corps-de-garde-gr51",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-le-croupatier-from-col-du-corps-de-garde-gr51-route-map.jpg",
+        "heroImage": "images/trails/provence-le-croupatier-from-col-du-corps-de-garde-gr51-route-map.jpg",
+        "imageAlt": "Route map of Le Croupatier from the Col du Corps de Garde: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-le-fayet-comps",
       "approvedReviewId": "orma-route-map-provence-le-fayet-comps",
       "approvedAt": "2026-12-10T18:00:00.000Z",
@@ -56604,6 +56904,21 @@
         "imageIcon": "images/trails/provence-mont-d-auvare-croix-sur-roudoule-route-map.jpg",
         "heroImage": "images/trails/provence-mont-d-auvare-croix-sur-roudoule-route-map.jpg",
         "imageAlt": "Route map of Mont d’Auvare and Auvare loop from La Croix-sur-Roudoule: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-mont-du-marseillais-from-allauch-grp",
+      "approvedReviewId": "orma-route-map-provence-mont-du-marseillais-from-allauch-grp",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-mont-du-marseillais-from-allauch-grp-route-map.jpg",
+        "heroImage": "images/trails/provence-mont-du-marseillais-from-allauch-grp-route-map.jpg",
+        "imageAlt": "Route map of Mont du Marseillais from the Parking les Micocouliers: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -56888,6 +57203,21 @@
       }
     },
     {
+      "id": "provence-notre-dame-de-la-roche-chasteuil",
+      "approvedReviewId": "orma-route-map-provence-notre-dame-de-la-roche-chasteuil",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-notre-dame-de-la-roche-chasteuil-route-map.jpg",
+        "heroImage": "images/trails/provence-notre-dame-de-la-roche-chasteuil-route-map.jpg",
+        "imageAlt": "Route map of Notre-Dame de la Roche from Chasteuil: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-notre-dame-de-vauvert-rougon",
       "approvedReviewId": "orma-route-map-provence-notre-dame-de-vauvert-rougon",
       "approvedAt": "2026-12-21T12:00:00.000Z",
@@ -56987,6 +57317,36 @@
         "imageIcon": "images/trails/provence-pas-d-entrages-digne-route-map.jpg",
         "heroImage": "images/trails/provence-pas-d-entrages-digne-route-map.jpg",
         "imageAlt": "Route map of Pas d’Entrages from Digne-les-Bains: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-pas-d-ouillier-from-mauregard-gr51",
+      "approvedReviewId": "orma-route-map-provence-pas-d-ouillier-from-mauregard-gr51",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-pas-d-ouillier-from-mauregard-gr51-route-map.jpg",
+        "heroImage": "images/trails/provence-pas-d-ouillier-from-mauregard-gr51-route-map.jpg",
+        "imageAlt": "Route map of Pas d’Ouillier from Mauregard: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-pas-de-la-capelette-moulinet",
+      "approvedReviewId": "orma-route-map-provence-pas-de-la-capelette-moulinet",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-pas-de-la-capelette-moulinet-route-map.jpg",
+        "heroImage": "images/trails/provence-pas-de-la-capelette-moulinet-route-map.jpg",
+        "imageAlt": "Route map of Pas de la Capelette from Moulinet: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -57141,6 +57501,21 @@
         "imageIcon": "images/trails/provence-pilon-saint-clement-from-rocbaron-gr9-route-map.jpg",
         "heroImage": "images/trails/provence-pilon-saint-clement-from-rocbaron-gr9-route-map.jpg",
         "imageAlt": "Route map of Pilon Saint-Clément from Rocbaron: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-plan-du-lion-monti",
+      "approvedReviewId": "orma-route-map-provence-plan-du-lion-monti",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-plan-du-lion-monti-route-map.jpg",
+        "heroImage": "images/trails/provence-plan-du-lion-monti-route-map.jpg",
+        "imageAlt": "Route map of Plan du Lion from Monti: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -57358,6 +57733,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=494681361879934",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51",
+      "approvedReviewId": "orma-route-map-provence-promontoire-de-l-escu-from-col-de-sormiou-gr51",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-promontoire-de-l-escu-from-col-de-sormiou-gr51-route-map.jpg",
+        "heroImage": "images/trails/provence-promontoire-de-l-escu-from-col-de-sormiou-gr51-route-map.jpg",
+        "imageAlt": "Route map of Promontoire de l’Escu from the Col de Sormiou: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -57603,6 +57993,21 @@
       }
     },
     {
+      "id": "provence-saint-sebastien-viewpoint-monti",
+      "approvedReviewId": "orma-route-map-provence-saint-sebastien-viewpoint-monti",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-saint-sebastien-viewpoint-monti-route-map.jpg",
+        "heroImage": "images/trails/provence-saint-sebastien-viewpoint-monti-route-map.jpg",
+        "imageAlt": "Route map of Chapelle Saint-Sébastien viewpoint from Monti: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-sainte-christine-cuers",
       "approvedReviewId": "orma-route-map-provence-sainte-christine-cuers",
       "approvedAt": "2026-12-19T18:00:00.000Z",
@@ -57834,6 +58239,21 @@
       }
     },
     {
+      "id": "provence-sommet-du-corbeau-la-tuiliere",
+      "approvedReviewId": "orma-route-map-provence-sommet-du-corbeau-la-tuiliere",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-sommet-du-corbeau-la-tuiliere-route-map.jpg",
+        "heroImage": "images/trails/provence-sommet-du-corbeau-la-tuiliere-route-map.jpg",
+        "imageAlt": "Route map of Sommet du Corbeau from La Tuilière: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-sommet-du-cousson-entrages",
       "approvedReviewId": "orma-route-map-provence-sommet-du-cousson-entrages",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -57856,6 +58276,21 @@
         "imageIcon": "images/trails/provence-sommet-du-trainon-saint-geniez-route-map.jpg",
         "heroImage": "images/trails/provence-sommet-du-trainon-saint-geniez-route-map.jpg",
         "imageAlt": "Route map of Sommet du Trainon from Saint-Geniez: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-source-de-chasteuil-villars-brandis",
+      "approvedReviewId": "orma-route-map-provence-source-de-chasteuil-villars-brandis",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-source-de-chasteuil-villars-brandis-route-map.jpg",
+        "heroImage": "images/trails/provence-source-de-chasteuil-villars-brandis-route-map.jpg",
+        "imageAlt": "Route map of Source de Chasteuil from Villars-Brandis: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -57901,6 +58336,21 @@
         "imageIcon": "images/trails/provence-sulagran-bauduen-route-map.jpg",
         "heroImage": "images/trails/provence-sulagran-bauduen-route-map.jpg",
         "imageAlt": "Route map of Sulagran loop by Lac de Sainte-Croix from Bauduen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-tete-de-bassera-saint-antoine",
+      "approvedReviewId": "orma-route-map-provence-tete-de-bassera-saint-antoine",
+      "approvedAt": "2026-12-21T18:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-tete-de-bassera-saint-antoine-route-map.jpg",
+        "heroImage": "images/trails/provence-tete-de-bassera-saint-antoine-route-map.jpg",
+        "imageAlt": "Route map of Tête de Bassèra from Saint Antoine: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

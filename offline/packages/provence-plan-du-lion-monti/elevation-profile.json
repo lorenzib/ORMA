@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plan-du-lion-monti",
+  "distanceKm": 11,
+  "ascentM": 672,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 193
+    },
+    {
+      "km": 0.2,
+      "elev": 164
+    },
+    {
+      "km": 0.8,
+      "elev": 175
+    },
+    {
+      "km": 1.7,
+      "elev": 251
+    },
+    {
+      "km": 2.5,
+      "elev": 335
+    },
+    {
+      "km": 3.4,
+      "elev": 384
+    },
+    {
+      "km": 4.2,
+      "elev": 517
+    },
+    {
+      "km": 5,
+      "elev": 672
+    },
+    {
+      "km": 5.4,
+      "elev": 715
+    },
+    {
+      "km": 5.7,
+      "elev": 710
+    },
+    {
+      "km": 6.6,
+      "elev": 547
+    },
+    {
+      "km": 7.4,
+      "elev": 424
+    },
+    {
+      "km": 8.2,
+      "elev": 307
+    },
+    {
+      "km": 9,
+      "elev": 260
+    },
+    {
+      "km": 9.9,
+      "elev": 179
+    },
+    {
+      "km": 10.7,
+      "elev": 170
+    },
+    {
+      "km": 11,
+      "elev": 193
+    }
+  ]
+}

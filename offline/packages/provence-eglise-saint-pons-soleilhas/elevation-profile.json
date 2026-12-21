@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-eglise-saint-pons-soleilhas",
+  "distanceKm": 10.7,
+  "ascentM": 408,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1592
+    },
+    {
+      "km": 0.8,
+      "elev": 1614
+    },
+    {
+      "km": 1.6,
+      "elev": 1576
+    },
+    {
+      "km": 2.4,
+      "elev": 1509
+    },
+    {
+      "km": 3.3,
+      "elev": 1391
+    },
+    {
+      "km": 4,
+      "elev": 1363
+    },
+    {
+      "km": 4.9,
+      "elev": 1253
+    },
+    {
+      "km": 5.3,
+      "elev": 1231
+    },
+    {
+      "km": 5.5,
+      "elev": 1246
+    },
+    {
+      "km": 6.4,
+      "elev": 1336
+    },
+    {
+      "km": 7.2,
+      "elev": 1380
+    },
+    {
+      "km": 8,
+      "elev": 1474
+    },
+    {
+      "km": 8.8,
+      "elev": 1558
+    },
+    {
+      "km": 9.6,
+      "elev": 1594
+    },
+    {
+      "km": 10.6,
+      "elev": 1594
+    },
+    {
+      "km": 10.7,
+      "elev": 1592
+    }
+  ]
+}

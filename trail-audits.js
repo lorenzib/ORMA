@@ -350850,6 +350850,2005 @@
       ],
       startPoint: { lat: 43.480504, lng: 6.911698, label: "The car park at the Col Notre-Dame (Saint-Raphaël), on the Via Aurelia" },
       desc: "A there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down to the Col de Théoule: 7.4 km, 2:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-saint-sebastien-viewpoint-monti': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Menton – Roquebrune”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11865342, a GR stage with no ref or name (network nwn, description «Menton - Roquebrune»), cut from the hamlet of Monti (Menton) out to a viewpoint just past the Chapelle Saint-Sébastien wayside shrine (4.93 km one way); no figures are published, so the 9.85 km, 551 m and 4:15 h are measured by ORMA, between 193 m and 679 m. Communes: Menton and Sainte-Agnès (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; quiet lanes 1%; the rest is path (about 4 km each way) and track (about 860 m each way). OSM: hiking (T1) 3.47 km one way, no mountain_hiking (T2), so no caution line. The turn-round viewpoint is tagged only «web-cam» in OSM, so the walk is named after the shrine beside it. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monti – Le Careï – Chapelle Saint-Sébastien – viewpoint (Menton, Sainte-Agnès)",
+      distance: 9.9,
+      elevation: 551,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Menton to Roquebrune: out to the viewpoint by the Chapelle Saint-Sébastien and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Monti, above Menton, by the Église Saint-Honoré.",
+        "sequence": "From Monti follow the red-and-white waymarks of the GR from Menton to Roquebrune along a path for about 600 m, past the Careï stream at about 0.5 km. A track then leads on for about 850 m. From about 1.45 km a hill path climbs steadily for about 3.1 km to the Chapelle Saint-Sébastien, a wayside shrine (4.6 km). A last stretch of path, about 330 m, brings you to a viewpoint, about 4.9 km from the start. Turn round at the viewpoint and walk back the same way.",
+        "switches": "Path past the Careï stream (0.5 km); track (0.6–1.45 km); long hill path up to the Chapelle Saint-Sébastien (4.6 km); path to the viewpoint (4.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Menton – Roquebrune (waymarked route, OpenStreetMap relation 11865342)",
+            "url": "https://www.openstreetmap.org/relation/11865342",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR hill path above Monti with the hills of Menton behind, or the Chapelle Saint-Sébastien shrine near the turn): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.9 km from The hamlet of Monti (Menton), by the Église Saint-Honoré, where the GR passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 34 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Monti, follow the red-and-white waymarks of the GR from Menton to Roquebrune along a path and a track, then up the hill path past the Chapelle Saint-Sébastien to the viewpoint; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.9 km there and back, 551 m of climb, 4:15 h, between 193 m and 679 m. No figures are published for this stretch; the stored line is the GR from Menton to Roquebrune in OpenStreetMap (relation 11865342), walked out to the viewpoint by the Chapelle Saint-Sébastien and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Menton – Roquebrune” (OpenStreetMap relation 11865342)",
+          "OpenStreetMap relation 11865342 «GR, Menton – Roquebrune» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 79,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hill path and track",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "From the hamlet of Monti in the hills behind Menton, a path and a short track cross the Careï stream, then a long hill path climbs the slope into the commune of Sainte-Agnès. Moderately steep, with almost 500 m of height to gain on the way out.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Almost the whole walk is on path and track, away from roads; the climb is long, so give your dog rests in the shade on the way up.",
+      tips: "Start in Monti: 9.9 km with 551 m of climb, 4:15 h there and back as measured on the waymarked route. Autumn to spring is the best time; summer is hot on this south-facing slope.",
+      sourceLinks: [
+        { label: "GR, Menton – Roquebrune (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap: GR, Menton – Roquebrune", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.809054, lng: 7.48445, label: "The hamlet of Monti (Menton), by the Église Saint-Honoré, where the GR passes" },
+      desc: "A there-and-back on the GR from Monti, above Menton, up a long hill path past the Chapelle Saint-Sébastien to a viewpoint: 9.9 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-bausson-col-de-la-coupiere': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Menton – Roquebrune”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11865342, a GR stage with no ref or name (network nwn, description «Menton - Roquebrune»), cut from the car park at the Col de la Coupière (440 m, Roquebrune-Cap-Martin) out to the Col de Bausson (792 m, 5.42 km one way); no figures are published, so the 10.85 km, 568 m and 4:30 h are measured by ORMA, between 344 m and 790 m. Communes: Roquebrune-Cap-Martin, Gorbio, Peille and Sainte-Agnès (Alpes-Maritimes). Protected areas: none on the line. Roads: 78 m of tertiary or bigger counting both ways; quiet lanes 41% (the concrete Chemin de la Coupière, about 920 m, and a lane of about 700 m down to Gorbio, then about 460 m of village street and lane through Gorbio), under half the walk; the last 3 km one way is hill path. The line passes through the village of Gorbio at about 1.9 km; the walk is a hill walk to a col, not a village stroll. OSM: hiking (T1) 0.58 km one way, no mountain_hiking (T2), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de la Coupière – Croix de Muratore – Gorbio – Chapelle Saint-Lazare – Col de Bausson (Roquebrune-Cap-Martin, Gorbio, Sainte-Agnès, Peille)",
+      distance: 10.9,
+      elevation: 568,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Menton to Roquebrune: out to the Col de Bausson and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col de la Coupière, above Roquebrune-Cap-Martin.",
+        "sequence": "From the Col de la Coupière follow the red-and-white waymarks of the GR from Menton to Roquebrune down the Chemin de la Coupière, a quiet concrete lane, for about 900 m, past the Croix de Muratore (0.9 km). A second quiet lane, about 700 m, and a short path bring you into Gorbio past the Chapelle Saint-Roch (1.8 km); the GR follows the Avenue de Verdun for about 100 m by the old elm of L’Orme de Gorbio (1.95 km), then the Chemin du Doyen Pierre Rochard, an earth lane, past the La Giandola campsite to the Chapelle Saint-Lazare (2.4 km). From there a hill path climbs for about 3 km to the Col de Bausson, about 5.4 km from the start. Turn round at the Col de Bausson and walk back the same way.",
+        "switches": "Chemin de la Coupière (concrete lane) past the Croix de Muratore (0.9 km); lane and short path into Gorbio (1.8 km); Avenue de Verdun and Chemin du Doyen Pierre Rochard to the Chapelle Saint-Lazare (2.4 km); hill path up to the Col de Bausson (5.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Menton – Roquebrune (waymarked route, OpenStreetMap relation 11865342)",
+            "url": "https://www.openstreetmap.org/relation/11865342",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR hill path above Gorbio on the way to the Col de Bausson, with the perched village below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.9 km from The car park at the Col de la Coupière (440 m, Roquebrune-Cap-Martin), where the GR passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 41 OSM ways along the published line, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de la Coupière, follow the red-and-white waymarks of the GR from Menton to Roquebrune down the lanes to Gorbio, then up the hill path past the Chapelle Saint-Lazare to the Col de Bausson; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.9 km there and back, 568 m of climb, 4:30 h, between 344 m and 790 m. No figures are published for this stretch; the stored line is the GR from Menton to Roquebrune in OpenStreetMap (relation 11865342), walked out to the Col de Bausson and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Menton – Roquebrune” (OpenStreetMap relation 11865342)",
+          "OpenStreetMap relation 11865342 «GR, Menton – Roquebrune» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lanes, then a hill path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 25% of it",
+      terrainDescription: "The first 2.4 km follow quiet lanes down from the Col de la Coupière and through the perched village of Gorbio. From the Chapelle Saint-Lazare a hill path climbs the slope for about 3 km to the Col de Bausson at about 790 m. Moderately steep on the hill path; the climb back to the Col de la Coupière on the lanes comes at the end.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The first 2.4 km are on quiet lanes and through the streets of Gorbio, where cars can pass: keep your dog on a lead until the hill path above the Chapelle Saint-Lazare.",
+      tips: "Start at the Col de la Coupière car park: 10.9 km with 568 m of climb, 4:30 h there and back as measured on the waymarked route. Autumn to spring is the best time; summer is hot here.",
+      sourceLinks: [
+        { label: "GR, Menton – Roquebrune (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap: GR, Menton – Roquebrune", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.775208, lng: 7.446508, label: "The car park at the Col de la Coupière (440 m, Roquebrune-Cap-Martin), where the GR passes" },
+      desc: "A there-and-back on the GR from the Col de la Coupière through the village of Gorbio and up a hill path to the Col de Bausson: 10.9 km, 4:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-plan-du-lion-monti': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Menton – Roquebrune”, drawn on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11865342, a GR stage with no ref or name (network nwn, description «Menton - Roquebrune»), cut from the hamlet of Monti (Menton) out through Castellar to the Plan du Lion (720 m, 5.51 km one way); no figures are published, so the 11.02 km, 672 m and 5:00 h are measured by ORMA, between 164 m and 719 m. Communes: Menton and Castellar (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; quiet lanes 6% (about 100 m of service road near Monti and about 200 m of street in Castellar); the rest is path and track. The line crosses the village of Castellar at about 3 km; the walk is a hill walk to a col, not a village stroll. OSM: hiking (T1) 2.94 km one way, no mountain_hiking (T2), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monti – Castellar – Chemin de l’Orméa – Plan du Lion (Menton, Castellar)",
+      distance: 11,
+      elevation: 672,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Menton to Roquebrune: out through Castellar to the Plan du Lion and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Monti, above Menton, by the Église Saint-Honoré.",
+        "sequence": "From Monti follow the red-and-white waymarks of the GR from Menton to Roquebrune along a short path and the Pian du Mangio path, then about 100 m of service road. Paths and a short track lead on, and from about 1.2 km a hill path climbs for about 1.6 km to the edge of Castellar. Follow the Avenue de Saint-Antoine and the Voie de la First Special Service Force, village streets, for about 200 m past the Chapelle Saint-Sébastien (3 km) to the Place Armée des Alpes information point (3.1 km, 350 m). Leave the village on the Chemin de Saint-Bernard, a track, then a path for about 400 m and the Chemin de l’Orméa, a track, for about 460 m. From about 4.4 km a path climbs for about 1.1 km to the Plan du Lion information point, about 5.5 km from the start. Turn round at the Plan du Lion and walk back the same way.",
+        "switches": "Paths and a short service road out of Monti; hill path up to Castellar (2.9 km); village streets past the Chapelle Saint-Sébastien to the Place Armée des Alpes (3.1 km); Chemin de Saint-Bernard, path and Chemin de l’Orméa (to 4.4 km); path up to the Plan du Lion (5.5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Menton – Roquebrune (waymarked route, OpenStreetMap relation 11865342)",
+            "url": "https://www.openstreetmap.org/relation/11865342",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path above Castellar on the way to the Plan du Lion, with the perched village and the sea behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11 km from The hamlet of Monti (Menton), by the Église Saint-Honoré, where the GR passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 47 OSM ways along the published line, 11 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Monti, follow the red-and-white waymarks of the GR from Menton to Roquebrune up the hill paths to Castellar, then along the Chemin de Saint-Bernard and the Chemin de l’Orméa and up a path to the Plan du Lion; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 11.0 km there and back, 672 m of climb, 5:00 h, between 164 m and 719 m. No figures are published for this stretch; the stored line is the GR from Menton to Roquebrune in OpenStreetMap (relation 11865342), walked out to the Plan du Lion and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Menton – Roquebrune” (OpenStreetMap relation 11865342)",
+          "OpenStreetMap relation 11865342 «GR, Menton – Roquebrune» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 39,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hill paths and tracks",
+      shadeDescription: "Partly shaded: about 40% of the way runs through woodland, the rest is open",
+      terrainDescription: "Hill paths climb from Monti, in the hills behind Menton, to the perched village of Castellar. Above the village, tracks and paths go on up the slope to the Plan du Lion at about 720 m. Moderately steep, with a short crossing of Castellar’s streets halfway.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The GR crosses the village of Castellar for about 200 m at about 3 km: keep your dog on a lead in the streets there.",
+      tips: "Start in Monti: 11.0 km with 672 m of climb, 5:00 h there and back as measured on the waymarked route. Autumn to spring is the best time; summer is hot here.",
+      sourceLinks: [
+        { label: "GR, Menton – Roquebrune (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap: GR, Menton – Roquebrune", url: "https://www.openstreetmap.org/relation/11865342" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.809054, lng: 7.48445, label: "The hamlet of Monti (Menton), by the Église Saint-Honoré, where the GR passes" },
+      desc: "A there-and-back on the GR from Monti, above Menton, up hill paths through Castellar to the Plan du Lion: 11.0 km, 5:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-etienne-maison-du-fondeur': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 4 (OSM relation 11866082, network nwn, no ref or name; the description «De la Méditerranée à l'Océan, Monjustin - Cipières» names the GR 4; the relation's «Monjustin» start is far to the west and is not this walk's start), cut from a car park by the Maison du Fondeur restaurant (56 m away) out to the Chapelle Saint-Étienne de Gréolières (6.72 km one way); no figures are published, so the 13.45 km, 740 m and 5:45 h are measured by ORMA, between 924 m and 1,543 m. Commune: Gréolières (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; quiet lanes 1%; the whole line is earth path. OSM: hiking (T1) 5.26 km one way, no mountain_hiking (T2), so no caution line. Few landmarks on the line (only the start and the chapel), so the directions follow the waymarks and the path types. High open slopes above about 1,300 m: patou line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison du Fondeur – Chapelle Saint-Étienne de Gréolières (Gréolières)",
+      distance: 13.5,
+      elevation: 740,
+      hours: '5.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 4: out to the Chapelle Saint-Étienne de Gréolières and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Maison du Fondeur, high above the village of Gréolières.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR 4 along an earth path. After about 1.4 km the GR keeps on along a waymarked earth path for about 2.6 km, then a hill path for about 2.6 km more, which brings you to the Chapelle Saint-Étienne de Gréolières, about 6.7 km from the start. The path runs between about 925 m and 1,545 m. Turn round at the Chapelle Saint-Étienne and walk back the same way.",
+        "switches": "Earth path from the car park (to 1.4 km); waymarked earth path (to 4 km); hill path to the Chapelle Saint-Étienne de Gréolières (6.7 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières (waymarked route, OpenStreetMap relation 11866082)",
+            "url": "https://www.openstreetmap.org/relation/11866082",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 4 path on the open mountain side above Gréolières, or the Chapelle Saint-Étienne at the turn): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.5 km from The car park by the Maison du Fondeur (Gréolières), where the GR 4 passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 21 OSM ways along the published line, 13.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Maison du Fondeur, follow the red-and-white waymarks of the GR 4 along the earth paths down the mountain side to the Chapelle Saint-Étienne de Gréolières; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 13.5 km there and back, 740 m of climb, 5:45 h, between 924 m and 1,543 m. No figures are published for this stretch; the stored line is the GR 4 in OpenStreetMap (relation 11866082), walked out to the Chapelle Saint-Étienne de Gréolières and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières” (OpenStreetMap relation 11866082)",
+          "OpenStreetMap relation 11866082 «GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Mountain-side earth path",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "A long walk on earth paths across the mountain side above Gréolières, between about 925 m and 1,545 m, with no road on the way. The path ends at the Chapelle Saint-Étienne de Gréolières. Moderately steep, with about 600 m of height between the high point and the chapel.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The whole walk is on earth path, away from roads; the height difference is large, so take the climb slowly and give your dog rests.",
+      tips: "Start at the car park by the Maison du Fondeur: 13.5 km with 740 m of climb, 5:45 h there and back as measured on the waymarked route. Late spring to autumn is best; in winter the high part can be under snow.",
+      sourceLinks: [
+        { label: "GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap: GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.831984, lng: 6.951885, label: "The car park by the Maison du Fondeur (Gréolières), where the GR 4 passes" },
+      desc: "A there-and-back on the GR 4 from the car park by the Maison du Fondeur down the mountain side above Gréolières to the Chapelle Saint-Étienne de Gréolières: 13.5 km, 5:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-cascade-du-vegay-maison-du-fondeur': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 4 (OSM relation 11866082, network nwn, no ref or name; the description «De la Méditerranée à l'Océan, Monjustin - Cipières» names the GR 4; the relation's «Monjustin» start is far to the west and is not this walk's start), cut from a car park by the Maison du Fondeur restaurant (56 m away) out to the Cascade du Végay waterfall (3.68 km one way); no figures are published, so the 7.35 km, 802 m and 5:15 h are measured by ORMA, between 726 m and 1,472 m. Communes: Gréolières and Aiglun (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; no quiet lanes; about 300 m of track, then 3.3 km of stony path one way. OSM: hiking (T1) 3.31 km one way, no mountain_hiking (T2), so no caution line. The path loses a lot of height (the Vegay information point is at 875 m at 2.9 km), so the way back is a long, steep climb: steepness hazard. High open slopes above about 1,300 m: patou line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison du Fondeur – Vegay – Cascade du Végay (Gréolières, Aiglun)",
+      distance: 7.4,
+      elevation: 802,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 4: out to the Cascade du Végay and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Maison du Fondeur, high above the village of Gréolières.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR 4 along a dirt track for about 300 m. From about 0.4 km a stony path leads down the mountain side for about 3.3 km, past the Vegay information point (2.9 km, 875 m), to the Cascade du Végay waterfall, about 3.7 km from the start. Turn round at the waterfall and walk back the same way, climbing all the height again.",
+        "switches": "Dirt track (to 0.4 km); stony path down past the Vegay information point (2.9 km); Cascade du Végay (3.7 km); back the same way, uphill.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières (waymarked route, OpenStreetMap relation 11866082)",
+            "url": "https://www.openstreetmap.org/relation/11866082",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Cascade du Végay, or the stony GR 4 path dropping down the mountain side towards it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.4 km from The car park by the Maison du Fondeur (Gréolières), where the GR 4 passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 7 OSM ways along the published line, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Maison du Fondeur, follow the red-and-white waymarks of the GR 4 along a track, then down the stony path past the Vegay information point to the Cascade du Végay; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 7.4 km there and back, 802 m of climb, 5:15 h, between 726 m and 1,472 m. No figures are published for this stretch; the stored line is the GR 4 in OpenStreetMap (relation 11866082), walked out to the Cascade du Végay and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières” (OpenStreetMap relation 11866082)",
+          "OpenStreetMap relation 11866082 «GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 92,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","The path drops a long way down to the waterfall and the walk back climbs all that height again: take it slowly, with rests and water for your dog"],
+      terrainType: "Steep stony mountain path",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A short but hard walk: after a short track, a stony path drops steeply down the mountain side from high above Gréolières to the Vegay information point at 875 m and on to the Cascade du Végay. Steep, with almost all the climbing on the way back.",
+      waterDescription: "The walk turns round at the Cascade du Végay waterfall; no other water point is given on the way. Bring water and a bowl for your dog for the climb back.",
+      dogNotes: "The whole walk is on track and path, away from roads; the stony path is steep, so keep your dog close on the way down and let it rest on the climb back.",
+      tips: "Start at the car park by the Maison du Fondeur: 7.4 km with 802 m of climb, 5:15 h there and back as measured on the waymarked route. The climb back is the hard part: save energy for it. Late spring to autumn is best; in winter the top can be under snow.",
+      sourceLinks: [
+        { label: "GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap: GR 4 – De la Méditerranée à l’Océan, Monjustin – Cipières", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.831984, lng: 6.951885, label: "The car park by the Maison du Fondeur (Gréolières), where the GR 4 passes" },
+      desc: "A there-and-back on the GR 4 from the car park by the Maison du Fondeur down a steep stony path to the Cascade du Végay: 7.4 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-baisse-de-peluna-col-de-loubaira': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from the car park at the Col de Loubaïra (1,009 m, Tende) through La Brigue out to the Baisse de Peluna (1,265 m, 5.21 km one way); no figures are published, so the 10.42 km, 798 m and 5:30 h are measured by ORMA, between 765 m and 1,297 m. Communes: Tende and La Brigue (Alpes-Maritimes). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (1% of the line): outer zone, no dog rule. Roads: 292 m of tertiary or bigger counting both ways (the Avenue de France in La Brigue, about 146 m each way), under the 300 m limit; quiet lanes 8% (about 200 m of street in La Brigue); the rest is path and track. The line crosses the village of La Brigue between about 1.4 and 1.8 km; the walk is a mountain walk to a col, not a village stroll. OSM: mountain_hiking (T2) 2,710 m one way, about 5.4 km both ways → caution line; no demanding_mountain_hiking. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Loubaïra – La Brigue – Baisse d’Arpèse – Baisse de Peluna (Tende, La Brigue)",
+      distance: 10.4,
+      elevation: 798,
+      hours: '5.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out through La Brigue to the Baisse de Peluna and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col de Loubaïra, above La Brigue.",
+        "sequence": "From the Col de Loubaïra follow the red-and-white waymarks of the GR 52A down the Chemin La Brigue-Lubeira, a gravel path, for about 1.3 km into La Brigue. Follow the Avenue de France, a road, for about 150 m across the Lévensa river (1.5 km), then the Rue Saint-Vincent Ferrier past the Saint-Elme shrine and the Rue Madeleine Lanza past the Chapelle inférieure de l’Assomption (1.7 km) to the Collégiale Saint-Martin (1.75 km). By the Chapelle supérieure de l’Annonciation (1.8 km) a stony mountain path leaves the village and climbs for about 1.4 km, then a gravel mountain path for about 1.3 km brings you to the Baisse d’Arpèse (4.6 km). An earth track leads on to the Baisse de Peluna, about 5.2 km from the start. Turn round at the Baisse de Peluna and walk back the same way.",
+        "switches": "Chemin La Brigue-Lubeira down to La Brigue (1.3 km); Avenue de France over the Lévensa (1.5 km); village streets past the Collégiale Saint-Martin (1.75 km); mountain path up to the Baisse d’Arpèse (4.6 km); track to the Baisse de Peluna (5.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A mountain path above La Brigue on the way to the Baisse d’Arpèse, with the village below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.4 km from The car park at the Col de Loubaïra (1,009 m, Tende), where the GR 52A passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 35 OSM ways along the published line, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de Loubaïra, follow the red-and-white waymarks of the GR 52A down the gravel path into La Brigue, then up the mountain path past the Baisse d’Arpèse to the Baisse de Peluna; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.4 km there and back, 798 m of climb, 5:30 h, between 765 m and 1,297 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Baisse de Peluna and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 5.4 km there and back, from La Brigue up to the Baisse d’Arpèse, is mapped as a mountain path (T2): keep your dog close and take the steeper stretches slowly"],
+      terrainType: "Gravel path, village streets, mountain path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 30% of it",
+      terrainDescription: "From the Col de Loubaïra a gravel path drops into the old village of La Brigue in the Roya valley. Beyond the village a stony mountain path climbs the slope to the Baisse d’Arpèse and a track runs on to the Baisse de Peluna. Moderately steep, with climbs both ways.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "In La Brigue the GR follows the Avenue de France, a road, for about 150 m, then village streets: keep your dog on a short lead through the village.",
+      tips: "Start at the Col de Loubaïra car park: 10.4 km with 798 m of climb, 5:30 h there and back as measured on the waymarked route. Spring to autumn is best.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.067826, lng: 7.598544, label: "The car park at the Col de Loubaïra (1,009 m, Tende), where the GR 52A passes" },
+      desc: "A there-and-back on the GR 52A from the Col de Loubaïra through La Brigue and up a mountain path to the Baisse de Peluna: 10.4 km, 5:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-brouis-breil-sur-roya': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from the village of Breil-sur-Roya out to the Col de Brouis (879 m, 4.42 km one way); no figures are published, so the 8.84 km, 607 m and 4:15 h are measured by ORMA, between 287 m and 872 m. Commune: Breil-sur-Roya (Alpes-Maritimes). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (the whole line): outer zone, no dog rule. Roads: 38 m of tertiary or bigger counting both ways; quiet lanes 38% (the Pont Charabot and an asphalt lane of about 1.2 km out of the village), under half the walk; then about 380 m of asphalt track, about 680 m of track and about 2 km of path one way. The Col de Brouis is a road pass: the line turns round about 40 m from the road. OSM: no sac_scale on the line, no mountain_hiking (T2), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Breil-sur-Roya – Chapelle Notre-Dame-des-Grâces – Col de Brouis (Breil-sur-Roya)",
+      distance: 8.8,
+      elevation: 607,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out to the Col de Brouis and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Breil-sur-Roya, by the Église Santa-Maria-in-Albis.",
+        "sequence": "From the Église Santa-Maria-in-Albis follow the red-and-white waymarks of the GR 52A over the Roya on the Pont Charabot, then up a quiet asphalt lane for about 1.2 km. At about 1.35 km the lane becomes a paved track for about 380 m, then an unpaved track for about 680 m, past the Chapelle Notre-Dame-des-Grâces (2.3 km). From about 2.4 km a hill path climbs for about 2 km to the Col de Brouis, about 4.4 km from the start. Turn round at the Col de Brouis and walk back the same way.",
+        "switches": "Pont Charabot over the Roya; quiet asphalt lane (to 1.35 km); paved, then unpaved track past the Chapelle Notre-Dame-des-Grâces (2.3 km); hill path up to the Col de Brouis (4.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A hill path above Breil-sur-Roya, or the Chapelle Notre-Dame-des-Grâces with the Roya valley below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.8 km from The village of Breil-sur-Roya, by the Église Santa-Maria-in-Albis, where the GR 52A passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 23 OSM ways along the published line, 8.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Église Santa-Maria-in-Albis in Breil-sur-Roya, follow the red-and-white waymarks of the GR 52A over the Roya, up the lane and the track past the Chapelle Notre-Dame-des-Grâces, then up the hill path to the Col de Brouis; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 8.8 km there and back, 607 m of climb, 4:15 h, between 287 m and 872 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Col de Brouis and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, the whole line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Quiet lane, track, hill path",
+      shadeDescription: "Partly shaded: about 50% of the way runs through woodland, the rest is open",
+      terrainDescription: "From Breil-sur-Roya in the Roya valley, in the outer zone of the Mercantour national park, a quiet lane and a track climb past the Chapelle Notre-Dame-des-Grâces. A hill path then climbs the slope to the Col de Brouis at about 880 m. Moderately steep, almost all uphill on the way out.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The first 1.6 km out of Breil-sur-Roya are on a quiet asphalt lane and paved track where cars can pass, and the Col de Brouis is a road pass: keep your dog on a lead on the lane and near the col.",
+      tips: "Start in Breil-sur-Roya: 8.8 km with 607 m of climb, 4:15 h there and back as measured on the waymarked route. Autumn to spring is the best time; summer is hot in the valley.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.93763, lng: 7.514222, label: "The village of Breil-sur-Roya, by the Église Santa-Maria-in-Albis, where the GR 52A passes" },
+      desc: "A there-and-back on the GR 52A from Breil-sur-Roya past the Chapelle Notre-Dame-des-Grâces and up a hill path to the Col de Brouis: 8.8 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-paula-col-de-brouis': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from the car park at the Col de Brouis (879 m) out to the Col de Paula (750 m, 3.45 km one way); no figures are published, so the 6.9 km, 294 m and 2:30 h are measured by ORMA, between 736 m and 935 m. Commune: Breil-sur-Roya (Alpes-Maritimes). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (the whole line): outer zone, no dog rule. Roads: 0 m of tertiary or bigger; no quiet lanes; about 2.85 km of gravel track, 440 m of path and 150 m of track one way. OSM: hiking (T1) 0.44 km one way, no mountain_hiking (T2), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Brouis – Croce Celtica – Col de Paula (Breil-sur-Roya)",
+      distance: 6.9,
+      elevation: 294,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out to the Col de Paula and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col de Brouis, on the road above Breil-sur-Roya.",
+        "sequence": "From the Col de Brouis follow the red-and-white waymarks of the GR 52A along a gravel track for about 2.85 km, past the Croce Celtica, a wayside cross (1.4 km). At about 2.85 km a path leads on for about 440 m, then a short gravel track brings you to the Col de Paula, about 3.45 km from the start. Turn round at the Col de Paula and walk back the same way.",
+        "switches": "Gravel track past the Croce Celtica (1.4 km); path (2.85–3.3 km); short track to the Col de Paula (3.45 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A gravel track along the hillside near the Croce Celtica, or the saddle of the Col de Paula): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.9 km from The car park at the Col de Brouis (879 m, Breil-sur-Roya), where the GR 52A passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 13 OSM ways along the published line, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de Brouis, follow the red-and-white waymarks of the GR 52A along the gravel track past the Croce Celtica, then a short path to the Col de Paula; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 6.9 km there and back, 294 m of climb, 2:30 h, between 736 m and 935 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Col de Paula and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, the whole line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Gravel track and short path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "An easy walk at about 750–935 m in the outer zone of the Mercantour national park. A wide gravel track runs along the hillside from the Col de Brouis past the Croce Celtica, and a short path leads on to the saddle of the Col de Paula. Gentle, with small ups and downs both ways.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The Col de Brouis car park is on a road: keep your dog on a lead until you are on the track. After that the walk is away from roads.",
+      tips: "Start at the Col de Brouis car park: 6.9 km with 294 m of climb, 2:30 h there and back as measured on the waymarked route. Good from autumn to spring; in summer go early.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.92435, lng: 7.476977, label: "The car park at the Col de Brouis (879 m, Breil-sur-Roya), where the GR 52A passes" },
+      desc: "A gentle there-and-back on the GR 52A from the Col de Brouis along a gravel track past the Croce Celtica to the Col de Paula: 6.9 km, 2:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-baisse-de-patronel-piste-de-tardei': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from a car park where the Piste de Tardei begins out to the Baisse de Patronel information point (3.0 km one way); no figures are published, so the 6.0 km, 268 m and 2:15 h are measured by ORMA, between 1,600 m and 1,741 m (OSM gives the Baisse de Patronel saddle 1,489 m, which does not match the measured line; no height is published for it in the text). Communes: Moulinet, La Bollène-Vésubie and Lantosque (Alpes-Maritimes); no start commune in the facts, FIRE 06 from the communes. Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (81% of the line): outer zone, no dog rule. Roads: 109 m of tertiary or bigger counting both ways (at the start); quiet lanes 2%; the rest is path (about 1.6 km) and track (about 1.35 km) one way. OSM: hiking (T1) 2.54 km one way, no mountain_hiking (T2), so no caution line. High ground at 1,600–1,740 m: patou line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piste de Tardei – Cime de l’Escaillou – Baisse de Patronel (Moulinet, La Bollène-Vésubie, Lantosque)",
+      distance: 6,
+      elevation: 268,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out to the Baisse de Patronel and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park where the Piste de Tardei begins.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR 52A along the Piste de Tardei for about 120 m, then a series of short paths for about 650 m. At about 0.9 km a track leads on for about 1 km past the Cime de l’Escaillou (1.8 km, 1,725 m), just beside the line. Paths then run on for about 900 m, and a last track of about 200 m brings you to the Baisse de Patronel information point, about 3 km from the start. Turn round at the Baisse de Patronel and walk back the same way.",
+        "switches": "Piste de Tardei and short paths (to 0.9 km); track past the Cime de l’Escaillou (1.8 km); paths (to 2.8 km); track to the Baisse de Patronel (3 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A track near the Cime de l’Escaillou, or the Baisse de Patronel signpost with the Mercantour hills behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6 km from The car park where the Piste de Tardei begins, on the GR 52A, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 35 OSM ways along the published line, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the start of the Piste de Tardei, follow the red-and-white waymarks of the GR 52A along paths and a track past the Cime de l’Escaillou to the Baisse de Patronel; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 6.0 km there and back, 268 m of climb, 2:15 h, between 1,600 m and 1,741 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Baisse de Patronel and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, about four-fifths of the line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "High paths and tracks",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A short, gentle walk high up, between about 1,600 m and 1,740 m, mostly in the outer zone of the Mercantour national park. Paths and a track run along the slopes past the Cime de l’Escaillou to the Baisse de Patronel, with only small climbs both ways.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The start car park is by a road: keep your dog on a lead until you are on the track. After that the walk is on paths and tracks, away from traffic.",
+      tips: "Start at the car park at the start of the Piste de Tardei: 6.0 km with 268 m of climb, 2:15 h there and back as measured on the waymarked route. Late spring to autumn is best; in winter the ground can be under snow.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.976961, lng: 7.390001, label: "The car park where the Piste de Tardei begins, on the GR 52A" },
+      desc: "A gentle there-and-back high on the GR 52A from the Piste de Tardei past the Cime de l’Escaillou to the Baisse de Patronel: 6.0 km, 2:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-tete-de-bassera-saint-antoine': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from the start of the Chemin du Vier, about 250 m from the hamlet of Saint Antoine (Sospel), out over the Col du Pérus (659 m) to the summit of the Tête de Bassèra (5.42 km one way); no figures are published, so the 10.84 km, 688 m and 5:00 h are measured by ORMA, between 446 m and 728 m. Commune: Sospel (Alpes-Maritimes). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (the whole line): outer zone, no dog rule. Roads: 101 m of tertiary or bigger counting both ways (at the start); quiet lanes 1%; about 270 m of track, then about 5.1 km of path one way. OSM: hiking (T1) 2.32 km one way, no mountain_hiking (T2), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint Antoine – Chemin du Vier – Col du Pérus – Tête de Bassèra (Sospel)",
+      distance: 10.8,
+      elevation: 688,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out over the Col du Pérus to the Tête de Bassèra and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start where the GR 52A leaves on the Chemin du Vier, about 250 m from the hamlet of Saint Antoine, above Sospel.",
+        "sequence": "From the start follow the red-and-white waymarks of the GR 52A along the Chemin du Vier, a track, for about 270 m. A hill path then leads on for about 2.8 km, up and down along the slopes, to the Col du Pérus (3.1 km, 659 m). From the col a path climbs on for about 1.3 km, then a stony path for about 1 km brings you to the summit of the Tête de Bassèra, about 5.4 km from the start. Turn round at the Tête de Bassèra and walk back the same way.",
+        "switches": "Chemin du Vier (track, to 0.27 km); hill path to the Col du Pérus (3.1 km); path, then stony path up to the Tête de Bassèra (5.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A path near the Col du Pérus, or the view from the summit of the Tête de Bassèra): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.8 km from The start of the Chemin du Vier, about 250 m from the hamlet of Saint Antoine (Sospel), on the GR 52A, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 15 OSM ways along the published line, 10.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Chemin du Vier near Saint Antoine, follow the red-and-white waymarks of the GR 52A along the hill path to the Col du Pérus, then up the stony path to the Tête de Bassèra; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.8 km there and back, 688 m of climb, 5:00 h, between 446 m and 728 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Tête de Bassèra and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, the whole line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 56,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hill paths",
+      shadeDescription: "Partly shaded: about 55% of the way runs through woodland, the rest is open",
+      terrainDescription: "Hill paths run up and down the slopes above Sospel, in the outer zone of the Mercantour national park, to the Col du Pérus. From the col a stony path climbs to the summit of the Tête de Bassèra at about 730 m. Moderately steep, with climbs both ways.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The start is by a road: keep your dog on a lead until you are on the path. After the first 300 m the walk is on paths, away from traffic.",
+      tips: "Start on the Chemin du Vier near Saint Antoine: 10.8 km with 688 m of climb, 5:00 h there and back as measured on the waymarked route. Autumn to spring is the best time; summer is hot here.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.889916, lng: 7.465273, label: "The start of the Chemin du Vier, about 250 m from the hamlet of Saint Antoine (Sospel), on the GR 52A" },
+      desc: "A there-and-back on the GR 52A from near Saint Antoine, above Sospel, over the Col du Pérus to the Tête de Bassèra: 10.8 km, 5:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-pas-de-la-capelette-moulinet': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Le Sentier panoramique du Mercantour”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): one stretch of the GR 52A «Le Sentier panoramique du Mercantour» (OSM relation 1782102, FFRP, red-and-white waymarks; the relation's «Col de Tende» start is not this walk's start), cut from the car park in Moulinet out to the Pas de la Capelette (1,035 m, 4.96 km one way); no figures are published, so the 9.92 km, 509 m and 4:00 h are measured by ORMA, between 789 m and 1,055 m. Commune: Moulinet (Alpes-Maritimes). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (the whole line): outer zone, no dog rule. Roads: 0 m of tertiary or bigger; quiet lanes 3% (about 160 m of village street in Moulinet); then about 970 m of path, 1.3 km of track (Piste de Beccas) and 2.4 km of path one way. OSM: no sac_scale on the line, no mountain_hiking (T2), so no caution line. High point 1,055 m: no heat line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Moulinet – Chapelle Saint-Michel – Piste de Beccas – Pas de la Capelette (Moulinet)",
+      distance: 9.9,
+      elevation: 509,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 52A: out to the Pas de la Capelette and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in the village of Moulinet, by the Église Saint-Bernard.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR 52A along the Rue Joseph Gasperini and the Rue de la République past the Église Saint-Bernard, about 160 m of village street. At about 0.25 km a path leaves the village and climbs for about 1 km to the Chapelle Saint-Michel (1.3 km). Follow the Piste de Beccas, a track, for about 1.3 km, then from about 2.5 km a path for about 2.4 km to the Pas de la Capelette, about 5 km from the start. Turn round at the Pas de la Capelette and walk back the same way.",
+        "switches": "Village streets past the Église Saint-Bernard; path up to the Chapelle Saint-Michel (1.3 km); Piste de Beccas (to 2.5 km); path to the Pas de la Capelette (5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Le Sentier panoramique du Mercantour (waymarked route, OpenStreetMap relation 1782102)",
+            "url": "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 52A path near the Chapelle Saint-Michel above Moulinet, or the saddle of the Pas de la Capelette): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.9 km from The car park in Moulinet, by the Église Saint-Bernard, where the GR 52A passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 25 OSM ways along the published line, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Moulinet, follow the red-and-white waymarks of the GR 52A up the path to the Chapelle Saint-Michel, then along the Piste de Beccas and a long path to the Pas de la Capelette; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.9 km there and back, 509 m of climb, 4:00 h, between 789 m and 1,055 m. No figures are published for this stretch; the stored line is the GR 52A «Le Sentier panoramique du Mercantour» in OpenStreetMap (relation 1782102), walked out to the Pas de la Capelette and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Le Sentier panoramique du Mercantour” (OpenStreetMap relation 1782102)",
+          "OpenStreetMap relation 1782102 «Le Sentier panoramique du Mercantour» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "MonGR (FFRP), page on the GR 52A Panoramique du Mercantour (the relation’s website): https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, the whole line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 45,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go"],
+      terrainType: "Hill paths and a track",
+      shadeDescription: "Partly shaded: about 45% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the village of Moulinet, in the outer zone of the Mercantour national park, a path climbs to the Chapelle Saint-Michel. The Piste de Beccas and a long hill path then run on along the slopes to the saddle of the Pas de la Capelette at about 1,035 m. Moderately steep at first, then gentler.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The first 250 m are on village streets in Moulinet: keep your dog on a lead until the path leaves the village. After that the walk is on paths and a track, away from traffic.",
+      tips: "Start at the car park in Moulinet: 9.9 km with 509 m of climb, 4:00 h there and back as measured on the waymarked route. Spring to autumn is best; in high summer go early.",
+      sourceLinks: [
+        { label: "Le Sentier panoramique du Mercantour (Fédération française de la randonnée pédestre)", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap: Le Sentier panoramique du Mercantour", url: "https://www.openstreetmap.org/relation/1782102" },
+        { label: "MonGR (FFRP): GR 52A Panoramique du Mercantour", url: "https://www.mongr.fr/trouver-prochaine-randonnee/parcours/gr-52a-panoramique-du-mercantour" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.942009, lng: 7.413712, label: "The car park in Moulinet, by the Église Saint-Bernard, where the GR 52A passes" },
+      desc: "A there-and-back on the GR 52A from Moulinet past the Chapelle Saint-Michel and along the Piste de Beccas to the Pas de la Capelette: 9.9 km, 4:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-pons-soleilhas': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 4, Monjustin – Cipières”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11866082, a GR stage with no ref or name whose description «De la Méditerranée à l’Océan, Monjustin - Cipières» names the GR 4 (network nwn), cut from a car park on the Route de Vauplane, north of the village of Soleilhas, to the Église Saint-Pons beyond Le Touyet (5.35 km one way); no figures are published, so the 10.7 km, 408 m and 3:45 h are measured by ORMA, between 1,228 m and 1,614 m. The relation’s start town (Monjustin) is far from this piece. Communes: Soleilhas and Ubraye (Alpes-de-Haute-Provence). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; quiet lanes 24% (the Route de Vauplane, about 790 m at the start, and the D 310, mapped as a minor road, about 490 m at the end, each way). OSM: hiking (T1) 2.68 km and mountain_hiking (T2) 452 m one way, about 0.9 km both ways → caution line; 35 m of steps. Open high ground from about 1,230 m to 1,610 m, ski slopes at the start → patou line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Route de Vauplane – Plan des pistes – La Bernarde – Le Touyet – Église Saint-Pons (Soleilhas, Ubraye)",
+      distance: 10.7,
+      elevation: 408,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 4 (De la Méditerranée à l’Océan): out to the Église Saint-Pons and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the Route de Vauplane, north of the village of Soleilhas, where the GR 4 passes.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR 4 along the Route de Vauplane, a quiet lane, for about 800 m to the Plan des pistes information point (0.8 km). There the GR leaves the lane on a path, which you follow for about 2 km. From about 2.75 km a stretch of rougher mountain path (about 450 m) leads past La Bernarde stream (3.2 km), then the path goes on for about 700 m. From about 3.9 km a track brings you to the Le Touyet information point (4.8 km, 1,259 m) and the Fontaine le Touyet haut. The D 310, a quiet minor road, takes you the last 500 m or so to the Église Saint-Pons, about 5.35 km from the start. Turn round at the Église Saint-Pons and walk back the same way; the climb comes on the way back.",
+        "switches": "Route de Vauplane lane to Plan des pistes (0.8 km); path for about 2 km; mountain path past La Bernarde (3.2 km); path, then track to Le Touyet (4.8 km); D 310 to the Église Saint-Pons (5.35 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 4, Monjustin – Cipières (waymarked route, OpenStreetMap relation 11866082)",
+            "url": "https://www.openstreetmap.org/relation/11866082",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 4 path on the open slopes below Vauplane, or the church of Saint-Pons near Le Touyet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.7 km from The car park on the Route de Vauplane, about 2.5 km north of the village of Soleilhas, where the GR 4 leaves, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 21 OSM ways along the published line, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park on the Route de Vauplane, follow the red-and-white waymarks of the GR 4 along the lane to Plan des pistes, then down the paths past La Bernarde and the track to Le Touyet and the Église Saint-Pons; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.7 km there and back, 408 m of climb, 3:45 h, between 1,228 m and 1,614 m. No figures are published for this stretch; the stored line is the GR 4 in OpenStreetMap (relation 11866082), walked out to the Église Saint-Pons and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 4, Monjustin – Cipières” (OpenStreetMap relation 11866082)",
+          "OpenStreetMap relation 11866082 «GR 4, Monjustin – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 10,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 0.9 km of the walk, there and back, is mapped as a mountain path (T2), with a few steps: watch your footing and keep your dog close there","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Mountain paths and a track",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "From the Vauplane road above Soleilhas the GR 4 drops on paths across high open slopes, past La Bernarde stream, to a track and the hamlet of Le Touyet. The descent is moderately steep, with a short rougher stretch; the last few hundred metres are on a quiet minor road to the church.",
+      waterDescription: "OSM maps a drinking-water point, the Fontaine le Touyet haut, by the line at about 4.9 km; no source says it runs all year. Bring water and a bowl for your dog.",
+      dogNotes: "The first 800 m and the last 500 m are on quiet minor roads: keep your dog on a lead there. The way back climbs about 400 m, so save some energy for it.",
+      tips: "Start at the car park on the Route de Vauplane: 10.7 km with 408 m of climb, 3:45 h there and back as measured on the waymarked route. Best from late spring to autumn; the start is above 1,600 m.",
+      sourceLinks: [
+        { label: "GR 4, Monjustin – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap: GR 4, Monjustin – Cipières", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.880034, lng: 6.62803, label: "The car park on the Route de Vauplane, about 2.5 km north of the village of Soleilhas, where the GR 4 leaves" },
+      desc: "A there-and-back on the GR 4 from the Route de Vauplane above Soleilhas, down across open slopes to Le Touyet and the Église Saint-Pons: 10.7 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-notre-dame-de-la-roche-chasteuil': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 4, Monjustin – Cipières”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11866082, a GR stage with no ref or name whose description «De la Méditerranée à l’Océan, Monjustin - Cipières» names the GR 4 (network nwn), cut from the hamlet of Chasteuil to the Église Notre-Dame de la Roche in the village of Rougon (7.2 km one way); no figures are published, so the 14.4 km, 619 m and 5:15 h are measured by ORMA, between 896 m and 1,245 m. Communes: Castellane and Rougon (Alpes-de-Haute-Provence), in the Parc naturel régional du Verdon (named as a place only); not on the Sentier Blanc-Martel. Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; no quiet lanes (track 6.85 km, then path and the Chemin de Suech track into Rougon). OSM: no mountain_hiking (T2). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chasteuil – Caron – Plateau de Suech – Carrefour de la Barre de Catalan – Notre-Dame de la Roche (Castellane, Rougon)",
+      distance: 14.4,
+      elevation: 619,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 4 (De la Méditerranée à l’Océan): out to Notre-Dame de la Roche in Rougon and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Chasteuil, by the guest houses where the GR 4 leaves.",
+        "sequence": "From Chasteuil follow the red-and-white waymarks of the GR 4 along an unpaved track, which you stay on for almost 7 km. It climbs to the Caron information point (3.8 km, 1,246 m), crosses the Plateau de Suech (information point at 5.2 km, 1,212 m) and passes the Carrefour de la Barre de Catalan (5.3 km). At about 6.85 km the GR takes a short path, then the Chemin de Suech, a track, down into the village of Rougon and its church of Notre-Dame de la Roche, about 7.2 km from the start. Turn round at Notre-Dame de la Roche and walk back the same way.",
+        "switches": "Long track from Chasteuil up to Caron (3.8 km); across the Plateau de Suech (5.2 km) past the Carrefour de la Barre de Catalan (5.3 km); short path and Chemin de Suech into Rougon to Notre-Dame de la Roche (7.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 4, Monjustin – Cipières (waymarked route, OpenStreetMap relation 11866082)",
+            "url": "https://www.openstreetmap.org/relation/11866082",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 4 track on the Plateau de Suech, or the village of Rougon with its church): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.4 km from The hamlet of Chasteuil (Castellane), where the GR 4 leaves, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 14.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the hamlet of Chasteuil, follow the red-and-white waymarks of the GR 4 up the long track past Caron, across the Plateau de Suech and down the Chemin de Suech to Notre-Dame de la Roche in Rougon; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 14.4 km there and back, 619 m of climb, 5:15 h, between 896 m and 1,245 m. No figures are published for this stretch; the stored line is the GR 4 in OpenStreetMap (relation 11866082), walked out to Notre-Dame de la Roche in Rougon and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 4, Monjustin – Cipières” (OpenStreetMap relation 11866082)",
+          "OpenStreetMap relation 11866082 «GR 4, Monjustin – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Long track over a plateau",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 30% of it",
+      terrainDescription: "A long, steady track climbs from the hamlet of Chasteuil above the Verdon to the Plateau de Suech, then drops on a short path and track into the village of Rougon. The climbs are gentle to moderately steep, and there is no road on the way.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Track and path all the way with no road, but it is a long day: 14.4 km with about 620 m of climb. Take breaks and carry enough water for your dog. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start in the hamlet of Chasteuil: 14.4 km with 619 m of climb, 5:15 h there and back as measured on the waymarked route. A long walk: start early, and avoid hot summer afternoons.",
+      sourceLinks: [
+        { label: "GR 4, Monjustin – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap: GR 4, Monjustin – Cipières", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.837008, lng: 6.422178, label: "The hamlet of Chasteuil (Castellane), where the GR 4 leaves" },
+      desc: "A there-and-back on the GR 4 from Chasteuil along a long track over the Plateau de Suech to Notre-Dame de la Roche in Rougon: 14.4 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-source-de-chasteuil-villars-brandis': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 4, Monjustin – Cipières”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11866082, a GR stage with no ref or name whose description «De la Méditerranée à l’Océan, Monjustin - Cipières» names the GR 4 (network nwn), cut from the hamlet of Villars-Brandis to the Source de Chasteuil, a spring by L’abreuvoir à Mulet (5.16 km one way); no figures are published, so the 10.3 km, 471 m and 3:45 h are measured by ORMA, between 863 m and 978 m (the line rises and falls along the hillside, hence the climb). Commune: Castellane (Alpes-de-Haute-Provence), in the Parc naturel régional du Verdon (named as a place only). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes 5% (the Route de Villars Brandis, about 240 m each way at the start). OSM: hiking (T1) 3.07 km one way, no mountain_hiking (T2). No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Villars-Brandis – Ravin de Brandis – Chapelle St Jean – Carrefour de Colle Basse – Source de Chasteuil (Castellane)",
+      distance: 10.3,
+      elevation: 471,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 4 (De la Méditerranée à l’Océan): out to the Source de Chasteuil and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the Route de Villars Brandis by the hamlet of Villars-Brandis, where the GR 4 passes.",
+        "sequence": "Follow the red-and-white waymarks of the GR 4 along the Route de Villars Brandis, a quiet lane, for about 240 m, then onto unpaved tracks. The tracks cross near the Ravin de l’Abreuvage (about 1 km) and lead to the Ravin de Brandis information point (2 km, 940 m). There the GR becomes a hillside path, which you follow for about 3 km: past the Chapelle St Jean information point (2.7 km) to the Carrefour de Colle Basse (4.9 km, 870 m). A short track brings you to L’abreuvoir à Mulet and the Source de Chasteuil, about 5.2 km from the start. Turn round at the Source de Chasteuil and walk back the same way.",
+        "switches": "Route de Villars Brandis lane (240 m); tracks past the Ravin de l’Abreuvage (1 km) to the Ravin de Brandis (2 km); hillside path past Chapelle St Jean (2.7 km) to the Carrefour de Colle Basse (4.9 km); short track to the Source de Chasteuil (5.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 4, Monjustin – Cipières (waymarked route, OpenStreetMap relation 11866082)",
+            "url": "https://www.openstreetmap.org/relation/11866082",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 4 hillside path between the Ravin de Brandis and Colle Basse, or the spring and old trough at the Source de Chasteuil): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from The hamlet of Villars-Brandis (Castellane), on the Route de Villars Brandis where the GR 4 passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Villars-Brandis, follow the red-and-white waymarks of the GR 4 along the tracks to the Ravin de Brandis, then along the hillside path past Chapelle St Jean and Colle Basse to the Source de Chasteuil; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.3 km there and back, 471 m of climb, 3:45 h, between 863 m and 978 m. No figures are published for this stretch; the stored line is the GR 4 in OpenStreetMap (relation 11866082), walked out to the Source de Chasteuil and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 4, Monjustin – Cipières” (OpenStreetMap relation 11866082)",
+          "OpenStreetMap relation 11866082 «GR 4, Monjustin – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks and a hillside path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "Unpaved tracks lead from the hamlet of Villars-Brandis to the Ravin de Brandis, then a long path runs along the hillside, rising and falling, past Chapelle St Jean and Colle Basse to the spring of Chasteuil. The ups and downs are gentle to moderately steep.",
+      waterDescription: "The walk turns round at the Source de Chasteuil, a spring with an old mule trough (L’abreuvoir à Mulet), but no source says it always runs. Bring water and a bowl for your dog.",
+      dogNotes: "Only the first 240 m is on a quiet lane; after that it is track and path. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the hamlet of Villars-Brandis: 10.3 km with 471 m of climb, 3:45 h there and back as measured on the waymarked route. Spring and autumn are the best times.",
+      sourceLinks: [
+        { label: "GR 4, Monjustin – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "OpenStreetMap: GR 4, Monjustin – Cipières", url: "https://www.openstreetmap.org/relation/11866082" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.834838, lng: 6.467505, label: "The hamlet of Villars-Brandis (Castellane), on the Route de Villars Brandis where the GR 4 passes" },
+      desc: "A there-and-back on the GR 4 from Villars-Brandis along tracks and a hillside path past Colle Basse to the Source de Chasteuil: 10.3 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-la-gomberge-digne': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Thoard – Digne-les-Bains”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075728, a regional route with no ref or name from Thoard to Digne-les-Bains (network rwn; no waymark colour in OSM; its paths are named Grande Traversée des Préalpes), cut from a car park at 866 m north of Digne-les-Bains up to the summit of La Gomberge (4.63 km one way); no figures are published, so the 9.3 km, 630 m and 4:30 h are measured by ORMA, between 866 m and 1,404 m (the summit is marked 1,490 m in OSM; the terrain model reads lower). Commune: Digne-les-Bains (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes about 1%. OSM: no sac_scale tags, no mountain_hiking (T2). No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Car park north of Digne – Chemin de Blanchard – Baisse des Chatières – Martignon – La Gomberge (Digne-les-Bains)",
+      distance: 9.3,
+      elevation: 630,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Thoard to Digne-les-Bains: up to the summit of La Gomberge and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park north of Digne-les-Bains where the GR de Pays to Thoard leaves (44.1024, 6.2218).",
+        "sequence": "From the car park follow the waymarks of the GR de Pays on the path named Grande Traversée des Préalpes, past the Chemin de Blanchard information point (0.4 km), and on along a second path. At about 1.1 km join an unpaved track past the Pied du relais information point (1.2 km) for about 1 km, to the Baisse des Chatières, a saddle (2.2 km, 1,137 m). From the saddle a path climbs for the last 2.4 km: past the Martignon summit (3.5 km, 1,430 m) and the Le Martignon information point (4 km) to the top of La Gomberge, about 4.6 km from the start. Turn round at La Gomberge and walk back the same way.",
+        "switches": "Path past the Chemin de Blanchard (0.4 km); track past the Pied du relais (1.2 km) to the Baisse des Chatières (2.2 km); path up past the Martignon (3.5 km) and Le Martignon (4 km) to La Gomberge (4.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Thoard – Digne-les-Bains (waymarked route, OpenStreetMap relation 12075728)",
+            "url": "https://www.openstreetmap.org/relation/12075728",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path on the ridge between the Martignon and La Gomberge, with the view over Digne-les-Bains): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.3 km from A car park north of Digne-les-Bains where the GR de Pays to Thoard leaves (44.1024, 6.2218), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park north of Digne-les-Bains, follow the waymarks of the GR de Pays to Thoard up the path and track to the Baisse des Chatières, then up the path past the Martignon to La Gomberge; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.3 km there and back, 630 m of climb, 4:30 h, between 866 m and 1,404 m. No figures are published for this stretch; the stored line is the GR de Pays from Thoard to Digne-les-Bains in OpenStreetMap (relation 12075728), walked out to La Gomberge and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Thoard – Digne-les-Bains” (OpenStreetMap relation 12075728)",
+          "OpenStreetMap relation 12075728 «GR de Pays, Thoard – Digne-les-Bains» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 41,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Hill paths and a track",
+      shadeDescription: "Partly shaded: about 40% of the way runs through woodland, the rest is open",
+      terrainDescription: "Paths and a track climb from the edge of Digne-les-Bains to the saddle of the Baisse des Chatières, then a path follows the ridge over the Martignon to the summit of La Gomberge. The climb is moderately steep, about 630 m in 4.6 km.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road on the way: path and track from the car park to the top. A steady climb for fit dogs: take breaks and carry water. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park north of Digne-les-Bains: 9.3 km with 630 m of climb, 4:30 h there and back as measured on the waymarked route. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "GR de Pays, Thoard – Digne-les-Bains (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075728" },
+        { label: "OpenStreetMap: GR de Pays, Thoard – Digne-les-Bains", url: "https://www.openstreetmap.org/relation/12075728" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.102417, lng: 6.221777, label: "A car park north of Digne-les-Bains where the GR de Pays to Thoard leaves (44.1024, 6.2218)" },
+      desc: "A there-and-back on the GR de Pays from a car park north of Digne-les-Bains, up past the Baisse des Chatières and the Martignon to the summit of La Gomberge: 9.3 km, 4:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-la-croix-thoard': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Thoard – Digne-les-Bains”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075728, a regional route with no ref or name from Thoard to Digne-les-Bains (network rwn; no waymark colour in OSM; its track and path are named Grande Traversée des Préalpes), cut from the village of Thoard to the Col de la Croix (4.11 km one way); no figures are published, so the 8.2 km, 489 m and 3:45 h are measured by ORMA, between 786 m and 1,275 m. Communes: Thoard and Hautes-Duyes (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes 36% (the Rue des Prés du Riou and the Chemin du Siron, about 1.5 km each way at the start), under half; then track 1.6 km and path 1.05 km. OSM: no mountain_hiking (T2). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Thoard – Le Pré du Riou – Stèle des Résistants – Sentier du gypse – Col de la Croix (Thoard, Hautes-Duyes)",
+      distance: 8.2,
+      elevation: 489,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Thoard to Digne-les-Bains: up to the Col de la Croix and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Place du Village car park in Thoard, by the village centre and the town hall.",
+        "sequence": "From the village centre follow the waymarks of the GR de Pays along the Rue des Prés du Riou, a quiet lane, past the Pré du Riou information point (0.65 km) and the hamlet of Le Pré du Riou. At about 0.6 km carry on along the Chemin du Siron, another quiet lane, for about 850 m to a parking information point (1.5 km). There the GR leaves the lane on a track named Grande Traversée des Préalpes: it passes the Bataille du Castellard information point and the Stèle des Résistants, a memorial (2.1 km), the chemin de Ste Madeleine (2.5 km) and the Sentier du gypse (2.6 km). From about 3.1 km a path climbs the last kilometre to the Col de la Croix (1,281 m), about 4.1 km from the start. Turn round at the Col de la Croix and walk back the same way.",
+        "switches": "Rue des Prés du Riou lane past Le Pré du Riou (0.7 km); Chemin du Siron lane to the parking point (1.5 km); track past the Stèle des Résistants (2.1 km) and the Sentier du gypse (2.6 km); path up to the Col de la Croix (4.1 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Thoard – Digne-les-Bains (waymarked route, OpenStreetMap relation 12075728)",
+            "url": "https://www.openstreetmap.org/relation/12075728",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track above Thoard near the Stèle des Résistants, or the path at the Col de la Croix): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.2 km from The Place du Village car park in Thoard, by the village centre, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 7 OSM ways along the published line, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village of Thoard, follow the waymarks of the GR de Pays along the Rue des Prés du Riou and the Chemin du Siron, then up the track past the Stèle des Résistants and the path to the Col de la Croix; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 8.2 km there and back, 489 m of climb, 3:45 h, between 786 m and 1,275 m. No figures are published for this stretch; the stored line is the GR de Pays from Thoard to Digne-les-Bains in OpenStreetMap (relation 12075728), walked out to the Col de la Croix and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Thoard – Digne-les-Bains” (OpenStreetMap relation 12075728)",
+          "OpenStreetMap relation 12075728 «GR de Pays, Thoard – Digne-les-Bains» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 29,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","The first 1.5 km out of Thoard, and the same on the way back, is on quiet tarmac lanes: keep your dog on a lead there and watch for cars"],
+      terrainType: "Lanes, a track and a hill path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 30% of it",
+      terrainDescription: "Quiet lanes lead out of the village of Thoard past Le Pré du Riou, then a track and a path climb the hillside past a Resistance memorial to the Col de la Croix. The climb is moderately steep, with the steepest part on the last path.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The first 1.5 km is on quiet lanes out of the village: keep your dog on a lead until the track begins. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the Place du Village car park in Thoard: 8.2 km with 489 m of climb, 3:45 h there and back as measured on the waymarked route. Spring and autumn are the best times.",
+      sourceLinks: [
+        { label: "GR de Pays, Thoard – Digne-les-Bains (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075728" },
+        { label: "OpenStreetMap: GR de Pays, Thoard – Digne-les-Bains", url: "https://www.openstreetmap.org/relation/12075728" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.150298, lng: 6.148907, label: "The Place du Village car park in Thoard, by the village centre" },
+      desc: "A there-and-back on the GR de Pays from Thoard, along quiet lanes and up a track and path past the Stèle des Résistants to the Col de la Croix: 8.2 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-sommet-du-corbeau-la-tuiliere': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Saint-Geniez – Thoard”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075729, a regional route with no ref or name from Saint-Geniez to Thoard (network rwn; no waymark colour in OSM; its paths are named Grande Traversée des Préalpes), cut from the hamlet of La Tuilière to the Sommet du Corbeau (5.14 km one way); no figures are published, so the 10.3 km, 672 m and 4:45 h are measured by ORMA, between 852 m and 1,382 m. Communes: Le Castellard-Mélan, Thoard and Entrepierres (Alpes-de-Haute-Provence). Protected area: about 89% of the line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; no quiet lanes (track 1.07 km, path 1.86 km, mountain path 2.17 km each way). OSM: mountain_hiking (T2) 2,173 m one way, about 4.3 km both ways → caution line; no demanding_mountain_hiking. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Tuilière – Vaumuse – Le Vanson – Sommet du Corbeau (Le Castellard-Mélan, Thoard, Entrepierres)",
+      distance: 10.3,
+      elevation: 672,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Saint-Geniez to Thoard: up to the Sommet du Corbeau and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of La Tuilière, near Les Margaillands, where the GR de Pays passes.",
+        "sequence": "From La Tuilière follow the waymarks of the GR de Pays along a track for about 1.1 km. The GR then takes a path named Grande Traversée des Préalpes for about 1.9 km, to the Vaumuse information point (3 km). From Vaumuse a mountain path climbs for the last 2.2 km, passing close to Le Vanson stream at about 4.5 km, to the Sommet du Corbeau (1,357 m), about 5.1 km from the start. Turn round at the Sommet du Corbeau and walk back the same way.",
+        "switches": "Track from La Tuilière (1.1 km); path to Vaumuse (3 km); mountain path past Le Vanson (4.5 km) up to the Sommet du Corbeau (5.1 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Saint-Geniez – Thoard (waymarked route, OpenStreetMap relation 12075729)",
+            "url": "https://www.openstreetmap.org/relation/12075729",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the mountain path below the Sommet du Corbeau, or the view from the summit): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from The hamlet of La Tuilière (Le Castellard-Mélan), where the GR de Pays passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 9 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the hamlet of La Tuilière, follow the waymarks of the GR de Pays from Saint-Geniez to Thoard along the track and path to Vaumuse, then up the mountain path to the Sommet du Corbeau; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.3 km there and back, 672 m of climb, 4:45 h, between 852 m and 1,382 m. No figures are published for this stretch; the stored line is the GR de Pays from Saint-Geniez to Thoard in OpenStreetMap (relation 12075729), walked out to the Sommet du Corbeau and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Saint-Geniez – Thoard” (OpenStreetMap relation 12075729)",
+          "OpenStreetMap relation 12075729 «GR de Pays, Saint-Geniez – Thoard» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 65,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 4.3 km of the walk, there and back, is mapped as a mountain path (T2) on the climb from Vaumuse to the summit: watch your footing and keep your dog close there"],
+      terrainType: "Track, path and mountain path",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A track and a path lead from the hamlet of La Tuilière into the hills to Vaumuse, then a mountain path climbs to the Sommet du Corbeau. The climb is moderately steep to steep, about 670 m there and back, mostly on the last 2 km.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road on the way: track and path from La Tuilière to the top. The last 2 km is a rougher mountain path for fit dogs: take breaks and carry water. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the hamlet of La Tuilière: 10.3 km with 672 m of climb, 4:45 h there and back as measured on the waymarked route. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "GR de Pays, Saint-Geniez – Thoard (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "OpenStreetMap: GR de Pays, Saint-Geniez – Thoard", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.175494, lng: 6.1287, label: "The hamlet of La Tuilière (Le Castellard-Mélan), where the GR de Pays passes" },
+      desc: "A there-and-back on the GR de Pays from La Tuilière, along a track and path to Vaumuse and up a mountain path to the Sommet du Corbeau: 10.3 km, 4:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-mounis-le-vancon': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Saint-Geniez – Thoard”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075729, a regional route with no ref or name from Saint-Geniez to Thoard (network rwn; no waymark colour in OSM), cut from a car park at 721 m by the Le Vançon information point to the Col de Mounis (4.8 km one way); no figures are published, so the 9.6 km, 511 m and 4:00 h are measured by ORMA, between 721 m and 1,239 m. The ways carry the name «D 17» in OSM, but they are a track and a path, not a road. Communes: Saint-Geniez and Le Castellard-Mélan (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; no quiet lanes (track 1.77 km, mountain path 2.88 km, short track to the col). OSM: mountain_hiking (T2) 2,878 m one way, about 5.8 km both ways → caution line; a 10 m ford. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Vançon – Ravin de David – Le Cognet – Col de Mounis (Saint-Geniez, Le Castellard-Mélan)",
+      distance: 9.6,
+      elevation: 511,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Saint-Geniez to Thoard: up to the Col de Mounis and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Le Vançon information point, in the commune of Saint-Geniez, where the GR de Pays to Thoard passes.",
+        "sequence": "From the car park follow the waymarks of the GR de Pays along a track, past the Ravin de David information point (0.5 km), for about 1.8 km. From about 1.8 km a mountain path climbs for nearly 3 km, past the Le Cognet information point (3.7 km). A short track brings you to the Col de Mounis (1,234 m), about 4.8 km from the start. Turn round at the Col de Mounis and walk back the same way.",
+        "switches": "Track past the Ravin de David (0.5 km) for about 1.8 km; mountain path up past Le Cognet (3.7 km); short track to the Col de Mounis (4.8 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Saint-Geniez – Thoard (waymarked route, OpenStreetMap relation 12075729)",
+            "url": "https://www.openstreetmap.org/relation/12075729",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the mountain path climbing towards the Col de Mounis, or the col itself): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.6 km from The car park by the Le Vançon signpost (Saint-Geniez), where the GR de Pays to Thoard passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 31 OSM ways along the published line, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Le Vançon signpost, follow the waymarks of the GR de Pays from Saint-Geniez to Thoard along the track past the Ravin de David, then up the mountain path past Le Cognet to the Col de Mounis; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.6 km there and back, 511 m of climb, 4:00 h, between 721 m and 1,239 m. No figures are published for this stretch; the stored line is the GR de Pays from Saint-Geniez to Thoard in OpenStreetMap (relation 12075729), walked out to the Col de Mounis and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Saint-Geniez – Thoard” (OpenStreetMap relation 12075729)",
+          "OpenStreetMap relation 12075729 «GR de Pays, Saint-Geniez – Thoard» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 99,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 5.8 km of the walk, there and back, is mapped as a mountain path (T2), with a short ford: watch your footing and keep your dog close there"],
+      terrainType: "Track and mountain path",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A track leads up the valley from Le Vançon past the Ravin de David, then a long mountain path climbs past Le Cognet to the Col de Mounis. The climb is moderately steep, about 510 m in 4.8 km.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road on the way: track and path from the car park to the col. OSM marks a short ford on the line: after rain, check the crossing before you let your dog in. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park by the Le Vançon signpost: 9.6 km with 511 m of climb, 4:00 h there and back as measured on the waymarked route. Best in spring and autumn.",
+      sourceLinks: [
+        { label: "GR de Pays, Saint-Geniez – Thoard (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "OpenStreetMap: GR de Pays, Saint-Geniez – Thoard", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.217963, lng: 6.079283, label: "The car park by the Le Vançon signpost (Saint-Geniez), where the GR de Pays to Thoard passes" },
+      desc: "A there-and-back on the GR de Pays from Le Vançon, along a track and up a long mountain path past Le Cognet to the Col de Mounis: 9.6 km, 4 h there and back, as measured on the waymarked route."
+    },
+    'provence-abros-saint-geniez': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Saint-Geniez – Thoard”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075729, a regional route with no ref or name from Saint-Geniez to Thoard (network rwn; no waymark colour in OSM), cut from the village of Saint-Geniez to the ruins of Abros (5.66 km one way; the ruins are about 50 m off the line); no figures are published, so the 11.3 km, 419 m and 4:00 h are measured by ORMA, between 703 m and 1,110 m. The walk goes down on the way out, so most of the climb is on the way back. Commune: Saint-Geniez (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes 11% (about 100 m of the Rue du Jacquet and 550 m of the Route de Sorine each way); the rest track and path (the Tour de Dromont path 2.57 km). OSM: hiking (T1) 543 m one way, no mountain_hiking (T2). Partly overlaps the start of the Chapelle Saint-Pierre walk from Saint-Geniez (first km). No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Geniez – Pré du Bachas – Le Défends – Le Tour de Dromont – Abros (Saint-Geniez)",
+      distance: 11.3,
+      elevation: 419,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Saint-Geniez to Thoard: down to the ruins of Abros and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Saint-Geniez, near the restaurant Le Dromon, where the GR de Pays leaves along the Rue du Jacquet.",
+        "sequence": "From the village follow the waymarks of the GR de Pays along the Rue du Jacquet, which becomes a track past the Pré du Bachas information point (0.1 km), then a path to the Le Défends information point (1 km). At about 1.05 km follow the Route de Sorine, a quiet lane, for about 550 m, then the Impasse de Charnes, a gravel track, for about 900 m. From about 2.5 km the long path named Le Tour de Dromont leads down for about 2.6 km, and a track brings you to the ruins of Abros, about 5.7 km from the start. Turn round at Abros and walk back the same way: the way back climbs about 400 m.",
+        "switches": "Rue du Jacquet, track and path past Pré du Bachas (0.1 km) to Le Défends (1 km); Route de Sorine lane (550 m); Impasse de Charnes track; Le Tour de Dromont path down from 2.5 km; track to the ruins of Abros (5.7 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Saint-Geniez – Thoard (waymarked route, OpenStreetMap relation 12075729)",
+            "url": "https://www.openstreetmap.org/relation/12075729",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Tour de Dromont path below Saint-Geniez, or the ruins of Abros): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.3 km from The village of Saint-Geniez, by the restaurant Le Dromon on the Rue du Jacquet, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 23 OSM ways along the published line, 11.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the village of Saint-Geniez, follow the waymarks of the GR de Pays to Thoard along the Rue du Jacquet past Le Défends, then along the Route de Sorine and down the Tour de Dromont path to the ruins of Abros; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 11.3 km there and back, 419 m of climb, 4:00 h, between 703 m and 1,110 m. No figures are published for this stretch; the stored line is the GR de Pays from Saint-Geniez to Thoard in OpenStreetMap (relation 12075729), walked out to the ruins of Abros and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Saint-Geniez – Thoard” (OpenStreetMap relation 12075729)",
+          "OpenStreetMap relation 12075729 «GR de Pays, Saint-Geniez – Thoard» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Tracks and a long hill path",
+      shadeDescription: "Partly shaded: about 50% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the hill village of Saint-Geniez a track and path lead past Le Défends, then a short quiet lane and a gravel track bring you to the long Tour de Dromont path, which drops to the ruins of Abros. The descent, and the climb back, are moderately steep.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "About 550 m of the way out, and the same back, is on the Route de Sorine, a quiet lane: keep your dog on a lead there. The climb comes on the way back, so keep water for it. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start in the village of Saint-Geniez: 11.3 km with 419 m of climb, 4:00 h there and back as measured on the waymarked route. The walk goes down first and climbs back; avoid the heat of the afternoon.",
+      sourceLinks: [
+        { label: "GR de Pays, Saint-Geniez – Thoard (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "OpenStreetMap: GR de Pays, Saint-Geniez – Thoard", url: "https://www.openstreetmap.org/relation/12075729" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.244498, lng: 6.052509, label: "The village of Saint-Geniez, by the restaurant Le Dromon on the Rue du Jacquet" },
+      desc: "A there-and-back on the GR de Pays from Saint-Geniez, past Le Défends and down the Tour de Dromont path to the ruins of Abros: 11.3 km, 4 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-pierre-saint-geniez': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Sisteron – Saint-Geniez”, drawn on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 12075730, a regional route with no ref or name from Sisteron to Saint-Geniez (network rwn; no waymark colour in OSM), walked from its Saint-Geniez end to the Chapelle Saint-Pierre past the hamlet of Sorine (4.48 km one way; the chapel is about 40 m off the line); no figures are published, so the 9.0 km, 141 m and 2:30 h are measured by ORMA, between 1,052 m and 1,122 m. Communes: Saint-Geniez and Entrepierres (Alpes-de-Haute-Provence). Protected area: about 90% of the line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes 32% (about 170 m of the Rue du Jacquet, 810 m of the Route de Sorine and 450 m of the paved Route des Naux track each way), under half; the rest track and path. OSM: hiking (T1) 543 m and mountain_hiking (T2) 1,760 m one way, about 3.5 km both ways → caution line. Shares its first km with the Abros walk from Saint-Geniez. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Geniez – Pré du Bachas – Le Défends – Sorine – Chapelle Saint-Pierre (Saint-Geniez, Entrepierres)",
+      distance: 9,
+      elevation: 141,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays from Sisteron to Saint-Geniez, walked from Saint-Geniez: out to the Chapelle Saint-Pierre and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in the village of Saint-Geniez, near the restaurant Le Dromon, where the GR de Pays leaves along the Rue du Jacquet.",
+        "sequence": "From the car park follow the waymarks of the GR de Pays along the Rue du Jacquet, which becomes a track past the Pré du Bachas information point (0.2 km), then a path to the Le Défends information point (1.05 km). There the GR takes a mountain path for about 1.8 km. From about 2.8 km follow the Route de Sorine, a quiet lane, for about 800 m to the hamlet of Sorine (3.65 km), then on as a track. The Route des Naux, a paved track, brings you to the Chapelle Saint-Pierre, about 4.5 km from the start. Turn round at the Chapelle Saint-Pierre and walk back the same way.",
+        "switches": "Rue du Jacquet, track and path past Pré du Bachas (0.2 km) to Le Défends (1.05 km); mountain path (1.8 km); Route de Sorine lane to Sorine (3.65 km); track and Route des Naux to the Chapelle Saint-Pierre (4.5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Sisteron – Saint-Geniez (waymarked route, OpenStreetMap relation 12075730)",
+            "url": "https://www.openstreetmap.org/relation/12075730",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the mountain path between Le Défends and Sorine, or the Chapelle Saint-Pierre): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The car park in the village of Saint-Geniez, on the Rue du Jacquet, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 23 OSM ways along the published line, 8.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Saint-Geniez, follow the waymarks of the GR de Pays to Sisteron along the Rue du Jacquet to Le Défends, then along the mountain path and the Route de Sorine past Sorine to the Chapelle Saint-Pierre; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.0 km there and back, 141 m of climb, 2:30 h, between 1,052 m and 1,122 m. No figures are published for this stretch; the stored line is the GR de Pays from Sisteron to Saint-Geniez in OpenStreetMap (relation 12075730), walked out to the Chapelle Saint-Pierre and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Sisteron – Saint-Geniez” (OpenStreetMap relation 12075730)",
+          "OpenStreetMap relation 12075730 «GR de Pays, Sisteron – Saint-Geniez» (network rwn: regional GR de Pays route): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","About 3.5 km of the walk, there and back, is mapped as a mountain path (T2) between Le Défends and the Route de Sorine: watch your footing and keep your dog close there","About 1.4 km each way is on quiet lanes and a paved track (the Route de Sorine and the Route des Naux): keep your dog on a lead there and watch for cars"],
+      terrainType: "Path, mountain path and quiet lanes",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "From the village of Saint-Geniez a track and a path lead to Le Défends, then a mountain path crosses the slopes to the Route de Sorine. A quiet lane and tracks take you past the hamlet of Sorine to the Chapelle Saint-Pierre. The ground stays between about 1,050 m and 1,120 m, so the ups and downs are gentle.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The last 1.6 km or so to the chapel is on the Route de Sorine and the paved Route des Naux: keep your dog on a lead there. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park in Saint-Geniez: 9.0 km with 141 m of climb, 2:30 h there and back as measured on the waymarked route. At over 1,000 m it stays cooler than the valleys in summer.",
+      sourceLinks: [
+        { label: "GR de Pays, Sisteron – Saint-Geniez (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/12075730" },
+        { label: "OpenStreetMap: GR de Pays, Sisteron – Saint-Geniez", url: "https://www.openstreetmap.org/relation/12075730" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.244831, lng: 6.051812, label: "The car park in the village of Saint-Geniez, on the Rue du Jacquet" },
+      desc: "A there-and-back on the GR de Pays from Saint-Geniez, past Le Défends on a mountain path and along the Route de Sorine to the Chapelle Saint-Pierre: 9.0 km, 2:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-boullard-le-grand-chaudol': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, La Javie – Le Vernet”, drawn on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 21382785, a GR stage with no ref or name from La Javie to Le Vernet (network nwn), whose website is the La Routo stage page; cut from the hamlet of Le Grand Chaudol to the Col de Boullard (5.09 km one way). The relation’s 19.1 km and 6 h are for the whole stage to Le Vernet, not this piece, so the 10.2 km, 434 m and 3:45 h are measured by ORMA, between 808 m and 1,243 m. Communes: La Javie and Beaujeu (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes about 1%; the rest track (Chemin de Bouisse, Voie de Boullard) and path (2.55 km). OSM: no sac_scale tags, no mountain_hiking (T2). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Grand Chaudol – Chemin de Bouisse – Ravin de la Grande Pièce – Boullard – Col de Boullard (La Javie, Beaujeu)",
+      distance: 10.2,
+      elevation: 434,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from La Javie to Le Vernet: up to the Col de Boullard and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Le Grand Chaudol, near Le Petit Chaudol, where the GR to Le Vernet passes.",
+        "sequence": "From Le Grand Chaudol follow the red-and-white waymarks of the GR along the Chemin de Bouisse, a track, for about 1.3 km, crossing near the Ravin de Merderic (0.5 km), then another track for about 350 m. From about 1.75 km a path climbs for about 2.5 km, past the Ravin de la Grande Pièce information point (2.7 km, 1,030 m). At about 4.3 km join the Voie de Boullard, a track, past the Boullard information point (4.4 km) to the Col de Boullard, about 5.1 km from the start. Turn round at the Col de Boullard and walk back the same way.",
+        "switches": "Chemin de Bouisse track past the Ravin de Merderic (0.5 km); track; path up past the Ravin de la Grande Pièce (2.7 km); Voie de Boullard track past Boullard (4.4 km) to the Col de Boullard (5.1 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, La Javie – Le Vernet (waymarked route, OpenStreetMap relation 21382785)",
+            "url": "https://larouto.eu/etape-17-la-javie-le-vernet",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path above the Ravin de la Grande Pièce, or the Col de Boullard): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.2 km from The hamlet of Le Grand Chaudol (La Javie), where the GR to Le Vernet passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 9 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the hamlet of Le Grand Chaudol, follow the red-and-white waymarks of the GR from La Javie to Le Vernet along the Chemin de Bouisse, up the path past the Ravin de la Grande Pièce and along the Voie de Boullard to the Col de Boullard; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.2 km there and back, 434 m of climb, 3:45 h, between 808 m and 1,243 m. No figures are published for this stretch; the stored line is the GR from La Javie to Le Vernet in OpenStreetMap (relation 21382785), walked out to the Col de Boullard and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, La Javie – Le Vernet” (OpenStreetMap relation 21382785)",
+          "OpenStreetMap relation 21382785 «GR, La Javie – Le Vernet» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "La Routo, stage page La Javie – Le Vernet (the relation’s website): https://larouto.eu/etape-17-la-javie-le-vernet",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 13,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Tracks and a hill path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 15% of it",
+      terrainDescription: "Tracks lead out of the hamlet of Le Grand Chaudol, then a long path climbs the hillside past the Ravin de la Grande Pièce to the Voie de Boullard track and the Col de Boullard. The climb is moderately steep, about 430 m in 5 km.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road on the way: tracks and path from the hamlet to the col. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the hamlet of Le Grand Chaudol: 10.2 km with 434 m of climb, 3:45 h there and back as measured on the waymarked route. Best from spring to autumn.",
+      sourceLinks: [
+        { label: "GR, La Javie – Le Vernet (Fédération française de la randonnée pédestre)", url: "https://larouto.eu/etape-17-la-javie-le-vernet" },
+        { label: "OpenStreetMap: GR, La Javie – Le Vernet", url: "https://www.openstreetmap.org/relation/21382785" },
+        { label: "La Routo: stage La Javie – Le Vernet", url: "https://larouto.eu/etape-17-la-javie-le-vernet" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.183316, lng: 6.34273, label: "The hamlet of Le Grand Chaudol (La Javie), where the GR to Le Vernet passes" },
+      desc: "A there-and-back on the GR from Le Grand Chaudol, along tracks and up a long hill path past the Ravin de la Grande Pièce to the Col de Boullard: 10.2 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-du-labouret-le-villard': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, La Javie – Le Vernet”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 21382785, a GR stage with no ref or name from La Javie to Le Vernet (network nwn), whose website is the La Routo stage page; cut from the hamlet of Le Villard (Verdaches) to the Col du Labouret (4.15 km one way; the saddle point is about 35 m off the end of the line). The relation’s 19.1 km and 6 h are for the whole stage, not this piece, so the 8.3 km, 340 m and 3:00 h are measured by ORMA, between 1,168 m and 1,321 m. Communes: Verdaches and Le Vernet (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger on the line; no quiet lanes (track 1.8 km, path 1.5 km, gravel track 0.9 km each way). The Col du Labouret is also a road pass (D 900, not on the line): dog note to keep close at the turn. OSM: no sac_scale tags, no mountain_hiking (T2). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Villard – Col du Mal Hiver – Col du Labouret (Verdaches, Le Vernet)",
+      distance: 8.3,
+      elevation: 340,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from La Javie to Le Vernet: out to the Col du Labouret and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the hamlet of Le Villard in the commune of Verdaches, where the GR to Le Vernet passes.",
+        "sequence": "From Le Villard follow the red-and-white waymarks of the GR along a track for about 1.8 km, up to the Col du Mal Hiver information point (1.8 km). From there a path leads on for about 1.5 km, then from about 3.3 km a gravel track takes you the last 900 m or so to the Col du Labouret (1,240 m), about 4.15 km from the start. Turn round at the Col du Labouret and walk back the same way.",
+        "switches": "Track from Le Villard up to the Col du Mal Hiver (1.8 km); path (1.5 km); gravel track to the Col du Labouret (4.15 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, La Javie – Le Vernet (waymarked route, OpenStreetMap relation 21382785)",
+            "url": "https://larouto.eu/etape-17-la-javie-le-vernet",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR track near the Col du Mal Hiver, or the path towards the Col du Labouret): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.3 km from The hamlet of Le Villard (Verdaches), where the GR to Le Vernet passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 5 OSM ways along the published line, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the hamlet of Le Villard, follow the red-and-white waymarks of the GR from La Javie to Le Vernet up the track to the Col du Mal Hiver, then along the path and the gravel track to the Col du Labouret; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 8.3 km there and back, 340 m of climb, 3:00 h, between 1,168 m and 1,321 m. No figures are published for this stretch; the stored line is the GR from La Javie to Le Vernet in OpenStreetMap (relation 21382785), walked out to the Col du Labouret and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, La Javie – Le Vernet” (OpenStreetMap relation 21382785)",
+          "OpenStreetMap relation 21382785 «GR, La Javie – Le Vernet» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "La Routo, stage page La Javie – Le Vernet (the relation’s website): https://larouto.eu/etape-17-la-javie-le-vernet",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 87,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go"],
+      terrainType: "Tracks and a hill path",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A track climbs from the hamlet of Le Villard to the Col du Mal Hiver, then a path and a gravel track run on across the hillside to the Col du Labouret. The climbs are gentle to moderately steep, with the high point of about 1,320 m before the Col du Labouret.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Track and path all the way from the hamlet. The Col du Labouret is also crossed by a road: keep your dog close and on a lead when you reach the col to turn round. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the hamlet of Le Villard in Verdaches: 8.3 km with 340 m of climb, 3:00 h there and back as measured on the waymarked route. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "GR, La Javie – Le Vernet (Fédération française de la randonnée pédestre)", url: "https://larouto.eu/etape-17-la-javie-le-vernet" },
+        { label: "OpenStreetMap: GR, La Javie – Le Vernet", url: "https://www.openstreetmap.org/relation/21382785" },
+        { label: "La Routo: stage La Javie – Le Vernet", url: "https://larouto.eu/etape-17-la-javie-le-vernet" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.242483, lng: 6.348676, label: "The hamlet of Le Villard (Verdaches), where the GR to Le Vernet passes" },
+      desc: "A there-and-back on the GR from Le Villard in Verdaches, up a track to the Col du Mal Hiver and on by path and gravel track to the Col du Labouret: 8.3 km, 3 h there and back, as measured on the waymarked route."
+    },
+    'provence-capeu-gros-from-ollioules-gr51': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 51, Le Revest-les-Eaux – Marseille”, drawn on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 51 (OSM relation 11862673, red-and-white waymarks, description «Le Revest-les-Eaux - Marseille»; the relation's start town is not this walk's start), walked from a car park with a GR 51 information board in Ollioules out to the summit of Capeu Gros (433 m) and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 9.4 km, 561 m and 4:15 h are measured by ORMA (one way 4.71 km), between 51 m and 414 m. Communes: Ollioules and Évenos (Var). Protected areas: none on the line. Roads: 229 m of tertiary or bigger counting both ways (the Route du Gros Cerveau, crossed and followed for 65 m one way); quiet lanes 47% (lanes and streets round the edge of Ollioules, from the Chemin de Sainte-Barbe past the château to the end of the Chemin de l'Oratoire at 2.8 km); the last 1.9 km is path. OSM: 216 m tagged access=private on the lanes, foot=yes on 2.06 km; no mountain_hiking (T2) on the line (2.2 km hiking one way), so no caution line. Nature check: under half the walk is lanes, and the destination is a summit reached by 1.9 km of hill path. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ollioules – Château d’Ollioules – Chemin de l’Oratoire – Barre de Taillan – Télégraphe Chappe – Capeu Gros (Ollioules, Évenos)",
+      distance: 9.4,
+      elevation: 561,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 51: out to Capeu Gros and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in Ollioules by the GR 51 information board, on the Route de la Pointe à Ollioules.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 51 along the Route de la Pointe à Ollioules, a tarmac lane, for about 100 m, then the Chemin des Hauts de Sainte-Barbe for about 200 m. At about 0.3 km a short path leads to the Route du Gros Cerveau: follow the road for about 65 m, then take the Chemin de Sainte-Barbe, first a path for about 370 m and from about 0.9 km a lane. At about 1.3 km you pass the ruins of the Château d’Ollioules; carry on down the Rue Roger Salengro, a cobbled street, past the Fontaine rue du Rentier (1.7 km), and along the Chemin de la Bonnefont. At about 1.9 km follow the Chemin de l’Oratoire, a lane, past the Chapelle Notre-Dame d’Espérance (2.2 km), for about 900 m. At about 2.8 km a gravel path takes over and climbs to the Barre de Taillan Est information board at about 3.5 km, near the Grotte du Patrimoine. Keep on the path past the Télégraphe Chappe (338 m) at about 3.9 km and up the last 800 m to the summit of Capeu Gros (433 m), about 4.7 km from the start. Turn round at Capeu Gros and walk back the same way.",
+        "switches": "Route de la Pointe à Ollioules and Chemin des Hauts de Sainte-Barbe (0.3 km); path and 65 m of the Route du Gros Cerveau (0.6 km); Chemin de Sainte-Barbe, path then lane, past the Château d’Ollioules (1.3 km); Rue Roger Salengro and Chemin de la Bonnefont (1.9 km); Chemin de l’Oratoire past the Chapelle Notre-Dame d’Espérance (2.2 km); path to the Barre de Taillan (3.5 km) and the Télégraphe Chappe (3.9 km); path to Capeu Gros (4.7 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 51, Le Revest-les-Eaux – Marseille (waymarked route, OpenStreetMap relation 11862673)",
+            "url": "https://www.openstreetmap.org/relation/11862673",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path near the Télégraphe Chappe or the summit of Capeu Gros, with the view over Ollioules and the coast): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.4 km from The car park with the GR 51 information board in Ollioules, on the Route de la Pointe à Ollioules, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 55 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Ollioules, follow the red-and-white waymarks of the GR 51 along lanes past the Château d’Ollioules and up the Chemin de l’Oratoire, then on the path past the Télégraphe Chappe to Capeu Gros; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.4 km there and back, 561 m of climb, 4:15 h, between 51 m and 414 m. No figures are published for this stretch; the stored line is the GR 51 in OpenStreetMap (relation 11862673), walked out to Capeu Gros and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 51, Le Revest-les-Eaux – Marseille” (OpenStreetMap relation 11862673)",
+          "OpenStreetMap relation 11862673 «GR 51, Le Revest-les-Eaux – Marseille» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 13,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The first 2.8 km follow lanes and streets round the edge of Ollioules, with 65 m on the Route du Gros Cerveau: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Lanes, then a hill path to a summit",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 15% of it",
+      terrainDescription: "The walk leaves Ollioules on lanes and old streets, past the ruins of its château and the Chapelle Notre-Dame d’Espérance. From the end of the Chemin de l’Oratoire a path climbs steadily along the Barre de Taillan, past the Télégraphe Chappe, to the summit of Capeu Gros at 433 m.",
+      waterDescription: "The Fontaine rue du Rentier is on the way in Ollioules, at about 1.7 km; no water is given on the hill path. Bring water and a bowl for your dog.",
+      dogNotes: "Nearly half of this walk is on lanes and streets at the edge of Ollioules, so keep your dog on a short lead until the path starts at about 2.8 km. The climb of 561 m is steady: give your dog a rest on the way up.",
+      tips: "Start at the car park in Ollioules by the GR 51 information board: 9.4 km with 561 m of climb, 4:15 h there and back as measured on the waymarked route. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR 51, Le Revest-les-Eaux – Marseille (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap: GR 51, Le Revest-les-Eaux – Marseille", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.150583, lng: 5.841833, label: "The car park with the GR 51 information board in Ollioules, on the Route de la Pointe à Ollioules" },
+      desc: "A there-and-back from Ollioules on the GR 51, past the château ruins and up a hill path by the Télégraphe Chappe to Capeu Gros: 9.4 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-le-croupatier-from-col-du-corps-de-garde-gr51': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 51, Le Revest-les-Eaux – Marseille”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 51 (OSM relation 11862673, red-and-white waymarks, description «Le Revest-les-Eaux - Marseille»; the relation's start town is not this walk's start), walked from the car park at the Col du Corps de Garde (391 m) out to Le Croupatier and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 4.7 km, 111 m and 1:30 h are measured by ORMA (one way 2.37 km), between 392 m and 499 m. Commune: Évenos (Var). Protected areas: none on the line (the Falaises du Mont Caume APB is not crossed by this stretch). Roads: 0 m of tertiary or bigger; no quiet lanes (0%); rocky path (0.9 km) then gravel track (1.4 km) one way. OSM: no mountain_hiking (T2) on the line (0.9 km hiking one way), so no caution line. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col du Corps de Garde – Chemin du Baou de Quatre Ouro – Le Croupatier (Évenos)",
+      distance: 4.7,
+      elevation: 111,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 51: out to Le Croupatier and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col du Corps de Garde (391 m), in Évenos.",
+        "sequence": "From the Col du Corps de Garde, follow the red-and-white waymarks of the GR 51 along the rocky path signed De Le Revest à Ollioules for about 700 m, then a second rocky path for about 200 m. At about 0.9 km join the Chemin du Baou de Quatre Ouro, a gravel track, and follow it for about 1.1 km. At about 2 km carry on along a track for the last 280 m to Le Croupatier, about 2.4 km from the start. Turn round at Le Croupatier and walk back the same way.",
+        "switches": "Rocky path De Le Revest à Ollioules (0.9 km); Chemin du Baou de Quatre Ouro track (to about 2 km); track to Le Croupatier (about 2.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 51, Le Revest-les-Eaux – Marseille (waymarked route, OpenStreetMap relation 11862673)",
+            "url": "https://www.openstreetmap.org/relation/11862673",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the rocky GR 51 path just after the Col du Corps de Garde, or the track near Le Croupatier): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.7 km from The car park at the Col du Corps de Garde (Évenos), on the GR 51, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 4.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col du Corps de Garde, follow the red-and-white waymarks of the GR 51 along the rocky path and then the Chemin du Baou de Quatre Ouro track to Le Croupatier; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.7 km there and back, 111 m of climb, 1:30 h, between 392 m and 499 m. No figures are published for this stretch; the stored line is the GR 51 in OpenStreetMap (relation 11862673), walked out to Le Croupatier and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 51, Le Revest-les-Eaux – Marseille” (OpenStreetMap relation 11862673)",
+          "OpenStreetMap relation 11862673 «GR 51, Le Revest-les-Eaux – Marseille» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Rocky path and a gravel track",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 15% of it",
+      terrainDescription: "A short, gentle walk in the hills of Évenos. The GR 51 leaves the Col du Corps de Garde on a rocky path, then follows the gravel track of the Chemin du Baou de Quatre Ouro to Le Croupatier.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "There is no road on this stretch, but the first 900 m are on rock that gets hot in the sun and is hard on paws: walk it in the cool of the day.",
+      tips: "Start at the car park at the Col du Corps de Garde: 4.7 km with 111 m of climb, 1:30 h there and back as measured on the waymarked route. A short walk, good for a cool morning from autumn to spring.",
+      sourceLinks: [
+        { label: "GR 51, Le Revest-les-Eaux – Marseille (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap: GR 51, Le Revest-les-Eaux – Marseille", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.170279, lng: 5.888062, label: "The car park at the Col du Corps de Garde (Évenos), on the GR 51" },
+      desc: "A short there-and-back from the Col du Corps de Garde on the GR 51, along a rocky path and the Chemin du Baou de Quatre Ouro to Le Croupatier: 4.7 km, 1:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-pas-d-ouillier-from-mauregard-gr51': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 51, Le Revest-les-Eaux – Marseille”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 51 (OSM relation 11862673, red-and-white waymarks, description «Le Revest-les-Eaux - Marseille»; the relation's start town is not this walk's start), walked from a point on the GR about 335 m from the hamlet of Mauregard (Ceyreste; Parking du Grand Caunet about 460 m away) out to the Pas d’Ouillier (347 m) and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 13.8 km, 338 m and 4:15 h are measured by ORMA (one way 6.92 km), between 342 m and 514 m. Communes: Ceyreste and Roquefort-la-Bédoule (Bouches-du-Rhône). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; no quiet lanes (0%); tracks all the way except a 390 m path one way. OSM: no sac_scale on the line, no mountain_hiking (T2), so no caution line. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mauregard – Cabanon du Marquis – Refuge de Roquefort-la-Bédoule – Pas d’Ouillier (Ceyreste, Roquefort-la-Bédoule)",
+      distance: 13.8,
+      elevation: 338,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 51: out to the Pas d’Ouillier and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the GR 51 track about 335 m from the hamlet of Mauregard, in Ceyreste; the Parking du Grand Caunet is about 460 m away.",
+        "sequence": "Follow the red-and-white waymarks of the GR 51 along an unpaved track for about 1.8 km, then on compacted and gravel tracks to the Cabanon du Marquis, a shelter, at about 2.6 km. Keep on the tracks for about 2 km more to the Refuge de Roquefort-la-Bédoule, a hut, at about 4.6 km. At about 5.9 km a gravel path takes over for about 390 m, then a gravel track for the last 680 m down to the Pas d’Ouillier (347 m), about 6.9 km from the start. Turn round at the Pas d’Ouillier and walk back the same way, climbing back up on the return.",
+        "switches": "Tracks to the Cabanon du Marquis (about 2.6 km); tracks to the Refuge de Roquefort-la-Bédoule (about 4.6 km); gravel path (from about 5.9 km); gravel track down to the Pas d’Ouillier (about 6.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 51, Le Revest-les-Eaux – Marseille (waymarked route, OpenStreetMap relation 11862673)",
+            "url": "https://www.openstreetmap.org/relation/11862673",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 51 track by the Cabanon du Marquis or the Refuge de Roquefort-la-Bédoule, with the hills around): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.8 km from The GR 51 near the hamlet of Mauregard (Ceyreste), about 460 m from the Parking du Grand Caunet, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 13.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From near Mauregard, follow the red-and-white waymarks of the GR 51 along the tracks past the Cabanon du Marquis and the Refuge de Roquefort-la-Bédoule, then down to the Pas d’Ouillier; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 13.8 km there and back, 338 m of climb, 4:15 h, between 342 m and 514 m. No figures are published for this stretch; the stored line is the GR 51 in OpenStreetMap (relation 11862673), walked out to the Pas d’Ouillier and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 51, Le Revest-les-Eaux – Marseille” (OpenStreetMap relation 11862673)",
+          "OpenStreetMap relation 11862673 «GR 51, Le Revest-les-Eaux – Marseille» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Long forest tracks in the hills",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "A long, gentle walk on the tracks of the GR 51 in the hills between Ceyreste and Roquefort-la-Bédoule. It passes the Cabanon du Marquis and the Refuge de Roquefort-la-Bédoule, then drops on a short path and a track to the Pas d’Ouillier.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road crosses this stretch, but it is long (13.8 km) with no water given: carry enough for your dog for the whole walk, and keep some for the climb back from the Pas d’Ouillier.",
+      tips: "Start on the GR 51 near Mauregard, about 460 m from the Parking du Grand Caunet: 13.8 km with 338 m of climb, 4:15 h there and back as measured on the waymarked route. A long walk: start early, and avoid hot summer days.",
+      sourceLinks: [
+        { label: "GR 51, Le Revest-les-Eaux – Marseille (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap: GR 51, Le Revest-les-Eaux – Marseille", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.235492, lng: 5.664452, label: "The GR 51 near the hamlet of Mauregard (Ceyreste), about 460 m from the Parking du Grand Caunet" },
+      desc: "A long there-and-back on the forest tracks of the GR 51 from near Mauregard, past the Cabanon du Marquis and the Refuge de Roquefort-la-Bédoule, to the Pas d’Ouillier: 13.8 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-promontoire-de-l-escu-from-col-de-sormiou-gr51': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 51, Le Revest-les-Eaux – Marseille”, drawn on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 51 (OSM relation 11862673, red-and-white waymarks, description «Le Revest-les-Eaux - Marseille»; the relation's start town is not this walk's start), walked from the car park at the Col de Sormiou (167 m) out to the Promontoire de l’Escu and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 4.8 km, 320 m and 2:15 h are measured by ORMA (one way 2.41 km), between 95 m and 243 m. Commune: Marseille (Bouches-du-Rhône). Park: Parc national des Calanques, core (pn:Calanques share 100%): dogs on a lead in the core (park rule), lead line for the whole walk; the 15 April–30 June national rule is not written. Protected areas: no other on the line. Roads: 0 m of tertiary or bigger; no quiet lanes (0%); path all the way. OSM: mountain_hiking (T2) 2.4 km one way, 4.8 km both ways → caution line. The turn-round point is a promontory mapped as a cliff → edge caution. Start access: the Sormiou road is closed to cars in summer (park road-closure page). No commune dog order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Sormiou – Col de Cortiou – Promontoire de l’Escu (Marseille)",
+      distance: 4.8,
+      elevation: 320,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 51: out to the Promontoire de l’Escu and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col de Sormiou (167 m), by the information board on the Grotte Cosquer.",
+        "sequence": "From the Col de Sormiou, follow the red-and-white waymarks of the GR 51 onto the mountain path, which climbs to the Col de Cortiou (244 m) at about 0.4 km. Carry on along the rocky path past the Baume n° 9 de Cortiou, a cave, at about 0.7 km, and on for about 1.7 km to the Promontoire de l’Escu, about 2.4 km from the start, above cliffs. Turn round at the Promontoire de l’Escu and walk back the same way, over the Col de Cortiou to the Col de Sormiou.",
+        "switches": "Mountain path up to the Col de Cortiou (about 0.4 km); past the Baume n° 9 de Cortiou (about 0.7 km); on to the Promontoire de l’Escu (about 2.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 51, Le Revest-les-Eaux – Marseille (waymarked route, OpenStreetMap relation 11862673)",
+            "url": "https://www.openstreetmap.org/relation/11862673",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 51 path on the Promontoire de l’Escu with the Calanques cliffs and the sea): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from The car park at the Col de Sormiou (Marseille), on the GR 51 in the Parc national des Calanques, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 11 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de Sormiou, follow the red-and-white waymarks of the GR 51 up the mountain path to the Col de Cortiou, then on along the rocky path to the Promontoire de l’Escu; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.8 km there and back, 320 m of climb, 2:15 h, between 95 m and 243 m. No figures are published for this stretch; the stored line is the GR 51 in OpenStreetMap (relation 11862673), walked out to the Promontoire de l’Escu and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 51, Le Revest-les-Eaux – Marseille” (OpenStreetMap relation 11862673)",
+          "Parc national des Calanques, «Bons gestes et réglementation»: in the core of the park walking a dog off the lead is prohibited",
+          "OpenStreetMap relation 11862673 «GR 51, Le Revest-les-Eaux – Marseille» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","All 4.8 km there and back are mapped as a mountain path (T2): rocky and uneven, with steep bits round the Col de Cortiou. Keep your dog close and take it slowly","The Promontoire de l’Escu stands above cliffs: keep your dog on a short lead near the edge"],
+      terrainType: "Rocky mountain path in the Calanques",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "A short walk in the limestone hills of the Parc national des Calanques. The GR 51 climbs from the Col de Sormiou to the Col de Cortiou, then follows a rocky path to the Promontoire de l’Escu, a headland above cliffs.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the core of the Parc national des Calanques, dogs must be on a lead (park rule). The path is rock all the way, which gets very hot in the sun and is hard on paws: walk it early and keep water for your dog.",
+      tips: "Start at the car park at the Col de Sormiou: 4.8 km with 320 m of climb, 2:15 h there and back as measured on the waymarked route. The Sormiou road is closed to cars in summer: check the park’s road-closure page before you drive to the Col de Sormiou. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR 51, Le Revest-les-Eaux – Marseille (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap: GR 51, Le Revest-les-Eaux – Marseille", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "Calanques National Park rules (dogs on a lead)", url: "https://calanques-parcnational.fr/votre-visite/bons-gestes-et-reglementation" },
+        { label: "Parc national des Calanques: summer closure of the access roads", url: "https://calanques-parcnational.fr/fermeture-des-routes-dacces" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.216494, lng: 5.40876, label: "The car park at the Col de Sormiou (Marseille), on the GR 51 in the Parc national des Calanques" },
+      desc: "A short there-and-back in the Calanques on the GR 51, from the Col de Sormiou over the Col de Cortiou to the Promontoire de l’Escu: 4.8 km, 2:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-sugiton-from-col-de-sormiou-gr51': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 51, Le Revest-les-Eaux – Marseille”, drawn on 48 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 51 (OSM relation 11862673, red-and-white waymarks, description «Le Revest-les-Eaux - Marseille»; the relation's start town is not this walk's start), walked from the car park at the Col de Sormiou (167 m) out to the Col de Sugiton (215 m) and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 10.4 km, 223 m and 3:15 h are measured by ORMA (one way 5.22 km), between 174 m and 223 m. Commune: Marseille (Bouches-du-Rhône). Park: Parc national des Calanques, core (pn:Calanques share 100%): dogs on a lead in the core (park rule), lead line for the whole walk; the 15 April–30 June national rule is not written. Protected areas: no other on the line (the walk turns round at the Col de Sugiton and does not go down towards Sugiton or En-Vau). Roads: 0 m of tertiary or bigger; quiet lanes about 1%; paths and short tracks. OSM: mountain_hiking (T2) 2.18 km one way, 4.4 km both ways → caution line. Start access: the Sormiou road is closed to cars in summer (park road-closure page). No commune dog order found.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Sormiou – Col des Escourtines – Col de Morgiou – Col des Escampons – Col de Sugiton (Marseille)",
+      distance: 10.4,
+      elevation: 223,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 51: out to the Col de Sugiton and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at the Col de Sormiou (167 m), by the information board on the Grotte Cosquer.",
+        "sequence": "From the Col de Sormiou, follow the red-and-white waymarks of the GR 51 along a track for about 450 m, past the Col des Baumettes, then onto a path that is a mountain path in several stretches, with a rocky bit after about 1.9 km, to the Col des Escourtines (213 m) at about 2.2 km. A short gravel track and a mountain path bring you to the Col de Morgiou (198 m) at about 2.7 km. Carry on along an easier path for about 1.4 km, then a short track at about 4.1 km and a mountain path for about 500 m past the Col des Escampons (204 m) at about 4.7 km. A track takes you on to the Col de Sugiton (215 m), about 5.2 km from the start. Turn round at the Col de Sugiton and walk back the same way.",
+        "switches": "Track past the Col des Baumettes (0.5 km); path, partly mountain path, to the Col des Escourtines (about 2.2 km); track and mountain path to the Col de Morgiou (about 2.7 km); path (to about 4.1 km); track and mountain path past the Col des Escampons (about 4.7 km); track to the Col de Sugiton (about 5.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 51, Le Revest-les-Eaux – Marseille (waymarked route, OpenStreetMap relation 11862673)",
+            "url": "https://www.openstreetmap.org/relation/11862673",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 51 path between the Col de Morgiou and the Col de Sugiton, with the white limestone of the Calanques): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.4 km from The car park at the Col de Sormiou (Marseille), on the GR 51 in the Parc national des Calanques, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 48 OSM ways along the published line, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Col de Sormiou, follow the red-and-white waymarks of the GR 51 east along tracks and paths over the Col des Escourtines and the Col de Morgiou to the Col de Sugiton; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.4 km there and back, 223 m of climb, 3:15 h, between 174 m and 223 m. No figures are published for this stretch; the stored line is the GR 51 in OpenStreetMap (relation 11862673), walked out to the Col de Sugiton and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 51, Le Revest-les-Eaux – Marseille” (OpenStreetMap relation 11862673)",
+          "Parc national des Calanques, «Bons gestes et réglementation»: in the core of the park walking a dog off the lead is prohibited",
+          "OpenStreetMap relation 11862673 «GR 51, Le Revest-les-Eaux – Marseille» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (48 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 31,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 4.4 km of the walk, there and back, is mapped as a mountain path (T2), rocky in places: keep your dog close and take those stretches slowly"],
+      terrainType: "Paths and tracks over the cols of the Calanques",
+      shadeDescription: "Partly shaded: about 30% of the way runs through woodland, the rest is open",
+      terrainDescription: "The GR 51 crosses the Calanques from col to col, between the Col de Sormiou and the Col de Sugiton, on paths and short tracks through limestone hills. The height hardly changes, but several stretches are rocky mountain path.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Keep your dog on a lead for the whole walk: in the core of the Parc national des Calanques, dogs must be on a lead (park rule). Much of the ground is bare limestone that gets very hot in summer: walk early, and keep water for your dog for the way back.",
+      tips: "Start at the car park at the Col de Sormiou: 10.4 km with 223 m of climb, 3:15 h there and back as measured on the waymarked route. The Sormiou road is closed to cars in summer: check the park’s road-closure page before you drive to the Col de Sormiou. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR 51, Le Revest-les-Eaux – Marseille (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "OpenStreetMap: GR 51, Le Revest-les-Eaux – Marseille", url: "https://www.openstreetmap.org/relation/11862673" },
+        { label: "Calanques National Park rules (dogs on a lead)", url: "https://calanques-parcnational.fr/votre-visite/bons-gestes-et-reglementation" },
+        { label: "Parc national des Calanques: summer closure of the access roads", url: "https://calanques-parcnational.fr/fermeture-des-routes-dacces" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.216494, lng: 5.40876, label: "The car park at the Col de Sormiou (Marseille), on the GR 51 in the Parc national des Calanques" },
+      desc: "A there-and-back across the Calanques on the GR 51, from the Col de Sormiou over the Col de Morgiou to the Col de Sugiton: 10.4 km, 3:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-mont-du-marseillais-from-allauch-grp': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Du Mont du Marseillais au poteau GB-71”, drawn on 43 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back: one stretch of the regional route «Du Mont du Marseillais au poteau GB-71» (OSM relation 15901909, network rwn, yellow-and-red waymarks, operator Département des Bouches-du-Rhône), walked from the Parking les Micocouliers (Allauch) out to the summit of the Mont du Marseillais (628 m) and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 12.7 km, 360 m and 4:00 h are measured by ORMA (one way 6.32 km), between 346 m and 638 m. Communes: Allauch and Roquevaire (Bouches-du-Rhône). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; no quiet lanes (0%); tracks and paths. OSM: mountain_hiking (T2) 3.23 km one way, 6.5 km both ways → caution line. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Parking les Micocouliers – Pueg Auri – Mont du Marseillais (Allauch, Roquevaire)",
+      distance: 12.7,
+      elevation: 360,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays «Du Mont du Marseillais au poteau GB-71» (yellow-and-red waymarks, Département des Bouches-du-Rhône): out to the Mont du Marseillais and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Parking les Micocouliers, in Allauch.",
+        "sequence": "From the car park, follow the yellow-and-red waymarks of the GR de Pays along a track for about 270 m and a gravel track for about 450 m, then a short path past the Pueg Auri at about 0.8 km. Two short tracks bring you to about 1.3 km, where a long mountain path starts: follow it for about 3.2 km. At about 4.5 km join a gravel track for about 360 m, then a path for about 460 m, a track for about 440 m and a last gravel track of about 470 m up to the summit of the Mont du Marseillais (628 m), about 6.3 km from the start. Turn round at the Mont du Marseillais and walk back the same way.",
+        "switches": "Tracks (0.7 km); path past the Pueg Auri (0.8 km); tracks (to about 1.3 km); mountain path (to about 4.5 km); gravel track, path and tracks up to the Mont du Marseillais (about 6.3 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Du Mont du Marseillais au poteau GB-71 (waymarked route, OpenStreetMap relation 15901909)",
+            "url": "https://www.openstreetmap.org/relation/15901909",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the summit of the Mont du Marseillais, or the mountain path on the way, with the hills above Allauch): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.7 km from The Parking les Micocouliers (Allauch), on the GR de Pays, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 43 OSM ways along the published line, 12.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Parking les Micocouliers, follow the yellow-and-red waymarks of the GR de Pays past the Pueg Auri, along the mountain path and then up tracks to the Mont du Marseillais; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 12.7 km there and back, 360 m of climb, 4:00 h, between 346 m and 638 m. No figures are published for this stretch; the stored line is the GR de Pays «Du Mont du Marseillais au poteau GB-71» (yellow-and-red waymarks, Département des Bouches-du-Rhône) in OpenStreetMap (relation 15901909), walked out to the Mont du Marseillais and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Du Mont du Marseillais au poteau GB-71” (OpenStreetMap relation 15901909)",
+          "OpenStreetMap relation 15901909 «Du Mont du Marseillais au poteau GB-71» (network rwn: regional GR de Pays, operator Département des Bouches-du-Rhône): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (43 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 6.5 km of the walk, there and back, is mapped as a mountain path (T2): stony and uneven in places. Keep your dog close and take it slowly"],
+      terrainType: "Tracks and a long hill path to a summit",
+      shadeDescription: "Partly shaded: about 55% of the way runs through woodland, the rest is open",
+      terrainDescription: "The route climbs into the hills above Allauch, first on tracks past the Pueg Auri, then on a long mountain path of about 3.2 km. Tracks and a short path lead up the last stretch to the summit of the Mont du Marseillais, at 628 m.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "There is no road on this stretch, but it is long and stony, with no water given: carry plenty for your dog and check paws after the mountain path.",
+      tips: "Start at the Parking les Micocouliers in Allauch: 12.7 km with 360 m of climb, 4:00 h there and back as measured on the waymarked route. A long walk: start early, and avoid hot summer days.",
+      sourceLinks: [
+        { label: "Du Mont du Marseillais au poteau GB-71 (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/15901909" },
+        { label: "OpenStreetMap: Du Mont du Marseillais au poteau GB-71", url: "https://www.openstreetmap.org/relation/15901909" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.367097, lng: 5.548534, label: "The Parking les Micocouliers (Allauch), on the GR de Pays" },
+      desc: "A there-and-back above Allauch on a GR de Pays, past the Pueg Auri and along a long mountain path to the summit of the Mont du Marseillais: 12.7 km, 4 h there and back, as measured on the waymarked route."
+    },
+    'provence-chateau-d-escanin-from-fontvieille-routo': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Arles – Maussane”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR from Arles to Maussane (OSM relation 21373347, network nwn, no ref, name or osmc:symbol in OSM; website larouto.eu, La Routo stage 1, whose 22 km / 7:20 h are for the whole stage and are not used), walked from a car park in Fontvieille out to the ruins of the Château d’Escanin and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published for this piece, so the 12.4 km, 108 m and 3:30 h are measured by ORMA (one way 6.19 km), between 40 m and 106 m. Communes: Fontvieille and Paradou (Bouches-du-Rhône). Protected areas: none on the line. Roads: 19 m of tertiary or bigger counting both ways; no quiet lanes (0%); unpaved tracks all the way. OSM: no mountain_hiking (T2) (2.1 km hiking one way), so no caution line. Nature check: low ground (high point 106 m) with a ruined castle as destination, but all on tracks, no lanes and no village on the way. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fontvieille – Chemin de Constemple – Chemin de la Burlande – Ancien Chemin de Maussane – Château d’Escanin (Fontvieille, Paradou)",
+      distance: 12.4,
+      elevation: 108,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Arles to Maussane (La Routo, stage 1): out to the Château d’Escanin and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the GR in Fontvieille.",
+        "sequence": "From the car park, follow the GR waymarks along an earth track for about 1.6 km, then a second track for about 2.1 km and a third for about 430 m. At about 4.1 km follow the Chemin de Constemple, a track, for about 400 m, then a short compacted track and, at about 4.7 km, the Chemin de la Burlande for about 440 m. Keep on a track for about 620 m, and at about 5.8 km take the Ancien Chemin de Maussane for the last 420 m to the ruins of the Château d’Escanin, about 6.2 km from the start. Turn round at the Château d’Escanin and walk back the same way.",
+        "switches": "Earth tracks (to about 4.1 km); Chemin de Constemple (to about 4.5 km); Chemin de la Burlande (from about 4.7 km); track (to about 5.8 km); Ancien Chemin de Maussane to the Château d’Escanin (about 6.2 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Arles – Maussane (waymarked route, OpenStreetMap relation 21373347)",
+            "url": "https://larouto.eu/etape-1-arles-maussane",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruins of the Château d’Escanin, or the GR track near the Chemin de la Burlande): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 12.4 km from A car park on the GR in Fontvieille, at the start of the tracks east of the village, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 37 OSM ways along the published line, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Fontvieille, follow the GR waymarks east along the tracks, the Chemin de Constemple and the Chemin de la Burlande, then the Ancien Chemin de Maussane to the Château d’Escanin; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 12.4 km there and back, 108 m of climb, 3:30 h, between 40 m and 106 m. No figures are published for this stretch; the stored line is the GR from Arles to Maussane (La Routo, stage 1) in OpenStreetMap (relation 21373347), walked out to the Château d’Escanin and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Arles – Maussane” (OpenStreetMap relation 21373347)",
+          "OpenStreetMap relation 21373347 «GR, Arles – Maussane» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "La Routo, stage 1 «Arles – Maussane» (https://larouto.eu/etape-1-arles-maussane), the website named on the OSM relation; its figures cover the whole stage and are not used",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 83,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Flat country tracks",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A flat walk on unpaved tracks east of Fontvieille, on the first stage of the GR from Arles to Maussane. It follows old country ways, the Chemin de la Burlande and the Ancien Chemin de Maussane, to the ruins of the Château d’Escanin.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "The whole stretch is on tracks, with only a few metres of road: a quiet walk, but long and flat in the sun, so carry plenty of water for your dog.",
+      tips: "Start at the car park on the GR in Fontvieille: 12.4 km with 108 m of climb, 3:30 h there and back as measured on the waymarked route. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR, Arles – Maussane (Fédération française de la randonnée pédestre)", url: "https://larouto.eu/etape-1-arles-maussane" },
+        { label: "OpenStreetMap: GR, Arles – Maussane", url: "https://www.openstreetmap.org/relation/21373347" },
+        { label: "La Routo: étape 1, Arles – Maussane", url: "https://larouto.eu/etape-1-arles-maussane" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.722754, lng: 4.716716, label: "A car park on the GR in Fontvieille, at the start of the tracks east of the village" },
+      desc: "A flat there-and-back from Fontvieille on the GR from Arles to Maussane, along country tracks to the ruins of the Château d’Escanin: 12.4 km, 3:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-belvedere-marie-sumian-from-artignosc-gr99': {
+      // Hand audit: 21 December 2026, verified on arrival (new-trail Provence batch 19, GR stretches from the Roya to the Alpilles, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 99, Saint-Julien – La Palud”, drawn on 42 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 99 (OSM relation 15966595, red-and-white waymarks, from Saint-Julien to La Palud; the relation's start town is not this walk's start), walked from a car park in Artignosc-sur-Verdon, about 85 m from the Église Saint-Pierre, out to the Belvédère Marie Sumian (630 m) in Baudinard-sur-Verdon and back on the same path (owner rule: a single stage of a multi-day route as a same-path out-and-back); no figures are published, so the 10 km, 197 m and 3:00 h are measured by ORMA (one way 4.99 km), between 489 m and 630 m. Communes: Artignosc-sur-Verdon and Baudinard-sur-Verdon (Var). Protected areas: none on the line. Verdon: not on the Sentier Blanc-Martel or the Garde-Canal. Roads: 97 m of tertiary or bigger counting both ways; quiet lanes 41% (the first 800 m of the Chemin de Baudinard out of Artignosc, the Chemin d'Artignosc, the Chemin Saint-Michel and about 350 m of village streets at the end); the rest is track and path. OSM: no sac_scale on the line, no mountain_hiking (T2), so no caution line. Nature check: village to village, but under half on lanes and the destination is a viewpoint at the top of Baudinard. no dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Artignosc-sur-Verdon – Chapelle Notre-Dame-la-Brune – Chemin de Baudinard – Baudinard-sur-Verdon – Belvédère Marie Sumian (Artignosc-sur-Verdon, Baudinard-sur-Verdon)",
+      distance: 10,
+      elevation: 197,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 99: out to the Belvédère Marie Sumian and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in Artignosc-sur-Verdon by the Salle polyvalente Le Verdon, about 85 m from the Église Saint-Pierre.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 99 along the Chemin de Baudinard, a tarmac lane, past the Les Planets information board (0.3 km) to the Chapelle Notre-Dame-la-Brune at about 0.8 km. The Chemin de Baudinard then becomes a track, partly paved, for about 1.5 km. At about 2.3 km follow the Chemin d’Artignosc, a lane, for about 280 m, then a track for about 570 m and a path for about 320 m from about 3.2 km. After a short track and the Chemin Saint-Michel, a lane, a path takes over at about 3.8 km for about 540 m. A short track and about 110 m of rough stone steps bring you into Baudinard-sur-Verdon at about 4.6 km: go up the Rue des Jardins, the Rue du Grand Puits and the Montée du Château to the Belvédère Marie Sumian (630 m), by the ruined castle tower, about 5 km from the start. Turn round at the belvedere and walk back the same way.",
+        "switches": "Chemin de Baudinard, lane, to the Chapelle Notre-Dame-la-Brune (0.8 km); Chemin de Baudinard, track (to about 2.3 km); Chemin d’Artignosc and track; path (from about 3.2 km); Chemin Saint-Michel; path (from about 3.8 km); stone steps and village streets up to the Belvédère Marie Sumian (about 5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 99, Saint-Julien – La Palud (waymarked route, OpenStreetMap relation 15966595)",
+            "url": "https://www.openstreetmap.org/relation/15966595",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Belvédère Marie Sumian in Baudinard-sur-Verdon, or the GR 99 track on the Chemin de Baudinard): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from A car park in Artignosc-sur-Verdon, about 85 m from the Église Saint-Pierre, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 42 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Artignosc-sur-Verdon, follow the red-and-white waymarks of the GR 99 along the Chemin de Baudinard past the Chapelle Notre-Dame-la-Brune, then on tracks and paths up to the Belvédère Marie Sumian in Baudinard; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10 km there and back, 197 m of climb, 3:00 h, between 489 m and 630 m. No figures are published for this stretch; the stored line is the GR 99 in OpenStreetMap (relation 15966595), walked out to the Belvédère Marie Sumian and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 99, Saint-Julien – La Palud” (OpenStreetMap relation 15966595)",
+          "OpenStreetMap relation 15966595 «GR 99, Saint-Julien – La Palud» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (42 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 36,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Lanes, tracks and paths between two villages",
+      shadeDescription: "Partly shaded: about 35% of the way runs through woodland, the rest is open",
+      terrainDescription: "The GR 99 links Artignosc-sur-Verdon and Baudinard-sur-Verdon across the country between them, first on the Chemin de Baudinard past the Chapelle Notre-Dame-la-Brune, then on tracks and short paths. It ends with stone steps and streets up to the Belvédère Marie Sumian at the top of Baudinard.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "About 40% of the way is on quiet lanes and village streets, mostly the first 800 m out of Artignosc and the last few hundred metres in Baudinard: keep your dog on a short lead there.",
+      tips: "Start at the car park in Artignosc-sur-Verdon, near the Église Saint-Pierre: 10 km with 197 m of climb, 3:00 h there and back as measured on the waymarked route. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR 99, Saint-Julien – La Palud (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/15966595" },
+        { label: "OpenStreetMap: GR 99, Saint-Julien – La Palud", url: "https://www.openstreetmap.org/relation/15966595" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.703254, lng: 6.092031, label: "A car park in Artignosc-sur-Verdon, about 85 m from the Église Saint-Pierre" },
+      desc: "A there-and-back on the GR 99 from Artignosc-sur-Verdon, past the Chapelle Notre-Dame-la-Brune and along tracks and paths, to the Belvédère Marie Sumian in Baudinard-sur-Verdon: 10 km, 3 h there and back, as measured on the waymarked route."
     }
   };
 

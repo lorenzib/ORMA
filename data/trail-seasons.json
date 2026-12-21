@@ -47020,6 +47020,18 @@
         "highPoint": 404
       }
     },
+    "provence-abros-saint-geniez": {
+      "highPoint": 1110,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1110
+      }
+    },
     "provence-aiguilles-de-valbelle": {
       "highPoint": 655,
       "snow": {
@@ -47102,6 +47114,32 @@
         ],
         "likelihood": "possible",
         "highPoint": 836
+      }
+    },
+    "provence-baisse-de-patronel-piste-de-tardei": {
+      "highPoint": 1745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1745
+      }
+    },
+    "provence-baisse-de-peluna-col-de-loubaira": {
+      "highPoint": 1296,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1296
       }
     },
     "provence-baisse-du-pape-col-de-braus": {
@@ -47250,6 +47288,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 688
+      }
+    },
+    "provence-belvedere-marie-sumian-from-artignosc-gr99": {
+      "highPoint": 626,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 626
       }
     },
     "provence-bergerie-de-marignol-moustiers-sainte-marie": {
@@ -47482,6 +47532,18 @@
         "highPoint": 29
       }
     },
+    "provence-capeu-gros-from-ollioules-gr51": {
+      "highPoint": 413,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 413
+      }
+    },
     "provence-caramantran-digne-les-bains": {
       "highPoint": 945,
       "snow": {
@@ -47504,6 +47566,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 711
+      }
+    },
+    "provence-cascade-du-vegay-maison-du-fondeur": {
+      "highPoint": 1472,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1472
       }
     },
     "provence-casteldiaou-les-arcs": {
@@ -47626,6 +47700,18 @@
         "highPoint": 684
       }
     },
+    "provence-chapelle-saint-etienne-maison-du-fondeur": {
+      "highPoint": 1543,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1543
+      }
+    },
     "provence-chapelle-saint-jean-baptiste-la-tour": {
       "highPoint": 676,
       "snow": {
@@ -47662,6 +47748,18 @@
         "highPoint": 913
       }
     },
+    "provence-chapelle-saint-pierre-saint-geniez": {
+      "highPoint": 1122,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1122
+      }
+    },
     "provence-chapelle-saint-pons-valbelle": {
       "highPoint": 882,
       "snow": {
@@ -47684,6 +47782,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 507
+      }
+    },
+    "provence-chateau-d-escanin-from-fontvieille-routo": {
+      "highPoint": 105,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 105
       }
     },
     "provence-chateau-de-ners-allauch": {
@@ -48004,6 +48114,42 @@
         "highPoint": 1794
       }
     },
+    "provence-col-de-bausson-col-de-la-coupiere": {
+      "highPoint": 788,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 788
+      }
+    },
+    "provence-col-de-boullard-le-grand-chaudol": {
+      "highPoint": 1243,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1243
+      }
+    },
+    "provence-col-de-brouis-breil-sur-roya": {
+      "highPoint": 871,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 871
+      }
+    },
     "provence-col-de-clapouse-barles": {
       "highPoint": 1714,
       "snow": {
@@ -48030,6 +48176,18 @@
         "highPoint": 1417
       }
     },
+    "provence-col-de-la-croix-thoard": {
+      "highPoint": 1276,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1276
+      }
+    },
     "provence-col-de-lun-les-omergues": {
       "highPoint": 893,
       "snow": {
@@ -48054,6 +48212,30 @@
         "highPoint": 1298
       }
     },
+    "provence-col-de-mounis-le-vancon": {
+      "highPoint": 1244,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1244
+      }
+    },
+    "provence-col-de-paula-col-de-brouis": {
+      "highPoint": 935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 935
+      }
+    },
     "provence-col-de-pierre-basse-entrages": {
       "highPoint": 1105,
       "snow": {
@@ -48076,6 +48258,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1295
+      }
+    },
+    "provence-col-de-sugiton-from-col-de-sormiou-gr51": {
+      "highPoint": 224,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 224
       }
     },
     "provence-col-de-theoule-from-col-notre-dame-esterel": {
@@ -48130,6 +48324,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2016
+      }
+    },
+    "provence-col-du-labouret-le-villard": {
+      "highPoint": 1322,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1322
       }
     },
     "provence-colle-basse-le-bar-sur-loup": {
@@ -48370,6 +48576,20 @@
         ],
         "likelihood": "possible",
         "highPoint": 853
+      }
+    },
+    "provence-eglise-saint-pons-soleilhas": {
+      "highPoint": 1614,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1614
       }
     },
     "provence-eglise-sainte-rosalie-cantaron": {
@@ -48810,6 +49030,18 @@
         "highPoint": 1672
       }
     },
+    "provence-la-gomberge-digne": {
+      "highPoint": 1404,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1404
+      }
+    },
     "provence-la-lebriere": {
       "highPoint": 759,
       "snow": {
@@ -48990,6 +49222,18 @@
         "highPoint": 630
       }
     },
+    "provence-le-croupatier-from-col-du-corps-de-garde-gr51": {
+      "highPoint": 500,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 500
+      }
+    },
     "provence-le-fayet-comps": {
       "highPoint": 1162,
       "snow": {
@@ -49168,6 +49412,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1301
+      }
+    },
+    "provence-mont-du-marseillais-from-allauch-grp": {
+      "highPoint": 641,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 641
       }
     },
     "provence-mont-gros-roquebrune-cap-martin": {
@@ -49392,6 +49648,18 @@
         "highPoint": 314
       }
     },
+    "provence-notre-dame-de-la-roche-chasteuil": {
+      "highPoint": 1246,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1246
+      }
+    },
     "provence-notre-dame-de-vauvert-rougon": {
       "highPoint": 942,
       "snow": {
@@ -49474,6 +49742,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1187
+      }
+    },
+    "provence-pas-d-ouillier-from-mauregard-gr51": {
+      "highPoint": 514,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 514
+      }
+    },
+    "provence-pas-de-la-capelette-moulinet": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
       }
     },
     "provence-pas-des-portes-noyers-sur-jabron": {
@@ -49594,6 +49886,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 674
+      }
+    },
+    "provence-plan-du-lion-monti": {
+      "highPoint": 715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 715
       }
     },
     "provence-plateau-de-briasq-escragnolles": {
@@ -49762,6 +50066,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 108
+      }
+    },
+    "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51": {
+      "highPoint": 243,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 243
       }
     },
     "provence-puy-de-rent-annot": {
@@ -49962,6 +50278,18 @@
         "highPoint": 788
       }
     },
+    "provence-saint-sebastien-viewpoint-monti": {
+      "highPoint": 679,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 679
+      }
+    },
     "provence-sainte-christine-cuers": {
       "highPoint": 300,
       "snow": {
@@ -50149,6 +50477,18 @@
         "highPoint": 1885
       }
     },
+    "provence-sommet-du-corbeau-la-tuiliere": {
+      "highPoint": 1382,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1382
+      }
+    },
     "provence-sommet-du-cousson-entrages": {
       "highPoint": 1480,
       "snow": {
@@ -50173,6 +50513,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1629
+      }
+    },
+    "provence-source-de-chasteuil-villars-brandis": {
+      "highPoint": 984,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 984
       }
     },
     "provence-sources-du-riou-aurel": {
@@ -50209,6 +50561,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 504
+      }
+    },
+    "provence-tete-de-bassera-saint-antoine": {
+      "highPoint": 727,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 727
       }
     },
     "provence-tete-de-cade": {

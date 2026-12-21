@@ -21997,6 +21997,156 @@
       "name": "Col de Théoule from the Col Notre-Dame",
       "slug": "col-de-theoule-from-the-col-notre-dame",
       "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
+    },
+    "provence-saint-sebastien-viewpoint-monti": {
+      "name": "Chapelle Saint-Sébastien viewpoint from Monti",
+      "slug": "chapelle-saint-sebastien-viewpoint-from-monti",
+      "gloss": "a there-and-back from the hamlet of Monti above Menton on the GR, across the Careï stream and up a long hill path past the Chapelle Saint-Sébastien to a viewpoint"
+    },
+    "provence-col-de-bausson-col-de-la-coupiere": {
+      "name": "Col de Bausson from the Col de la Coupière",
+      "slug": "col-de-bausson-from-the-col-de-la-coupiere",
+      "gloss": "a there-and-back from the car park at the Col de la Coupière above Roquebrune on the GR, down quiet lanes through the village of Gorbio and up a long hill path to the Col de Bausson"
+    },
+    "provence-plan-du-lion-monti": {
+      "name": "Plan du Lion from Monti",
+      "slug": "plan-du-lion-from-monti",
+      "gloss": "a there-and-back from the hamlet of Monti above Menton on the GR, up hill paths to the perched village of Castellar and on by tracks and paths to the Plan du Lion"
+    },
+    "provence-chapelle-saint-etienne-maison-du-fondeur": {
+      "name": "Chapelle Saint-Étienne de Gréolières from the Maison du Fondeur",
+      "slug": "chapelle-saint-etienne-de-greolieres-from-the-maison-du-fondeur",
+      "gloss": "a there-and-back on the GR 4 from the car park by the Maison du Fondeur, high above Gréolières, on a long mountain-side path down to the Chapelle Saint-Étienne de Gréolières"
+    },
+    "provence-cascade-du-vegay-maison-du-fondeur": {
+      "name": "Cascade du Végay from the Maison du Fondeur",
+      "slug": "cascade-du-vegay-from-the-maison-du-fondeur",
+      "gloss": "a there-and-back on the GR 4 from the car park by the Maison du Fondeur, high above Gréolières, down a long stony path past the Vegay information point to the Cascade du Végay waterfall"
+    },
+    "provence-baisse-de-peluna-col-de-loubaira": {
+      "name": "Baisse de Peluna from the Col de Loubaïra",
+      "slug": "baisse-de-peluna-from-the-col-de-loubaira",
+      "gloss": "a there-and-back on the GR 52A from the Col de Loubaïra, down a gravel path into La Brigue and up a mountain path past the Baisse d’Arpèse to the Baisse de Peluna"
+    },
+    "provence-col-de-brouis-breil-sur-roya": {
+      "name": "Col de Brouis from Breil-sur-Roya",
+      "slug": "col-de-brouis-from-breil-sur-roya",
+      "gloss": "a there-and-back on the GR 52A from the village of Breil-sur-Roya, over the Roya and up a quiet lane and a track past the Chapelle Notre-Dame-des-Grâces, then a hill path to the Col de Brouis"
+    },
+    "provence-col-de-paula-col-de-brouis": {
+      "name": "Col de Paula from the Col de Brouis",
+      "slug": "col-de-paula-from-the-col-de-brouis",
+      "gloss": "a gentle there-and-back on the GR 52A from the Col de Brouis along a gravel track past the Croce Celtica cross and a short path to the Col de Paula"
+    },
+    "provence-baisse-de-patronel-piste-de-tardei": {
+      "name": "Baisse de Patronel from the Piste de Tardei",
+      "slug": "baisse-de-patronel-from-the-piste-de-tardei",
+      "gloss": "a gentle high there-and-back on the GR 52A from the car park at the start of the Piste de Tardei, on paths and tracks past the Cime de l’Escaillou to the Baisse de Patronel"
+    },
+    "provence-tete-de-bassera-saint-antoine": {
+      "name": "Tête de Bassèra from Saint Antoine",
+      "slug": "tete-de-bassera-from-saint-antoine",
+      "gloss": "a there-and-back on the GR 52A from near the hamlet of Saint Antoine above Sospel, on hill paths over the Col du Pérus to the summit of the Tête de Bassèra"
+    },
+    "provence-pas-de-la-capelette-moulinet": {
+      "name": "Pas de la Capelette from Moulinet",
+      "slug": "pas-de-la-capelette-from-moulinet",
+      "gloss": "a there-and-back on the GR 52A from the village of Moulinet, up a path past the Chapelle Saint-Michel, along the Piste de Beccas and up a long path to the Pas de la Capelette"
+    },
+    "provence-eglise-saint-pons-soleilhas": {
+      "name": "Église Saint-Pons from Soleilhas",
+      "slug": "eglise-saint-pons-from-soleilhas",
+      "gloss": "a there-and-back on the GR 4 from the car park on the Route de Vauplane above Soleilhas, down paths and a track past Le Touyet to the church of Saint-Pons"
+    },
+    "provence-notre-dame-de-la-roche-chasteuil": {
+      "name": "Notre-Dame de la Roche from Chasteuil",
+      "slug": "notre-dame-de-la-roche-from-chasteuil",
+      "gloss": "a there-and-back on the GR 4 from the hamlet of Chasteuil, along a long track over the Plateau de Suech, to the church of Notre-Dame de la Roche in Rougon"
+    },
+    "provence-source-de-chasteuil-villars-brandis": {
+      "name": "Source de Chasteuil from Villars-Brandis",
+      "slug": "source-de-chasteuil-from-villars-brandis",
+      "gloss": "a there-and-back on the GR 4 from the hamlet of Villars-Brandis, along tracks and a long hillside path past the Ravin de Brandis and Colle Basse, to the Source de Chasteuil"
+    },
+    "provence-la-gomberge-digne": {
+      "name": "La Gomberge from the car park north of Digne-les-Bains",
+      "slug": "la-gomberge-from-the-car-park-north-of-digne-les-bains",
+      "gloss": "a there-and-back on the GR de Pays from Thoard to Digne-les-Bains, from a car park north of Digne up paths and a track past the Baisse des Chatières and the Martignon to the summit of La Gomberge"
+    },
+    "provence-col-de-la-croix-thoard": {
+      "name": "Col de la Croix from Thoard",
+      "slug": "col-de-la-croix-from-thoard",
+      "gloss": "a there-and-back on the GR de Pays from the village of Thoard, along quiet lanes past Le Pré du Riou, then up a track and a path past the Stèle des Résistants to the Col de la Croix"
+    },
+    "provence-sommet-du-corbeau-la-tuiliere": {
+      "name": "Sommet du Corbeau from La Tuilière",
+      "slug": "sommet-du-corbeau-from-la-tuiliere",
+      "gloss": "a there-and-back on the GR de Pays from the hamlet of La Tuilière, along a track and then a path past Vaumuse and up a mountain path to the Sommet du Corbeau"
+    },
+    "provence-col-de-mounis-le-vancon": {
+      "name": "Col de Mounis from Le Vançon",
+      "slug": "col-de-mounis-from-le-vancon",
+      "gloss": "a there-and-back on the GR de Pays from the car park by the Le Vançon signpost below Saint-Geniez, along a track past the Ravin de David and up a long mountain path past Le Cognet to the Col de Mounis"
+    },
+    "provence-abros-saint-geniez": {
+      "name": "Abros from Saint-Geniez",
+      "slug": "abros-from-saint-geniez",
+      "gloss": "a there-and-back on the GR de Pays from the village of Saint-Geniez, past Pré du Bachas and Le Défends, then down tracks and the long Tour de Dromont path to the ruins of Abros"
+    },
+    "provence-chapelle-saint-pierre-saint-geniez": {
+      "name": "Chapelle Saint-Pierre from Saint-Geniez",
+      "slug": "chapelle-saint-pierre-from-saint-geniez",
+      "gloss": "a there-and-back on the GR de Pays from the village of Saint-Geniez, past Le Défends on a mountain path, then along the Route de Sorine past the hamlet of Sorine to the Chapelle Saint-Pierre"
+    },
+    "provence-col-de-boullard-le-grand-chaudol": {
+      "name": "Col de Boullard from Le Grand Chaudol",
+      "slug": "col-de-boullard-from-le-grand-chaudol",
+      "gloss": "a there-and-back on the GR from the hamlet of Le Grand Chaudol, along the Chemin de Bouisse track and a long path past the Ravin de la Grande Pièce, up to the Col de Boullard"
+    },
+    "provence-col-du-labouret-le-villard": {
+      "name": "Col du Labouret from Le Villard",
+      "slug": "col-du-labouret-from-le-villard",
+      "gloss": "a there-and-back on the GR from the hamlet of Le Villard in Verdaches, along a track to the Col du Mal Hiver, then a path and a gravel track to the Col du Labouret"
+    },
+    "provence-capeu-gros-from-ollioules-gr51": {
+      "name": "Capeu Gros from Ollioules",
+      "slug": "capeu-gros-from-ollioules",
+      "gloss": "a there-and-back from Ollioules on the GR 51, past the ruins of the Château d’Ollioules and up a path by the Barre de Taillan and the Télégraphe Chappe to the summit of Capeu Gros"
+    },
+    "provence-le-croupatier-from-col-du-corps-de-garde-gr51": {
+      "name": "Le Croupatier from the Col du Corps de Garde",
+      "slug": "le-croupatier-from-the-col-du-corps-de-garde",
+      "gloss": "a short there-and-back in Évenos on the GR 51, from the Col du Corps de Garde along a rocky path and the Chemin du Baou de Quatre Ouro track to Le Croupatier"
+    },
+    "provence-pas-d-ouillier-from-mauregard-gr51": {
+      "name": "Pas d’Ouillier from Mauregard",
+      "slug": "pas-d-ouillier-from-mauregard",
+      "gloss": "a long there-and-back on forest tracks of the GR 51 from near Mauregard (Ceyreste), past the Cabanon du Marquis and the Refuge de Roquefort-la-Bédoule, to the Pas d’Ouillier"
+    },
+    "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51": {
+      "name": "Promontoire de l’Escu from the Col de Sormiou",
+      "slug": "promontoire-de-l-escu-from-the-col-de-sormiou",
+      "gloss": "a short there-and-back in the Calanques on the GR 51, from the Col de Sormiou over the Col de Cortiou on a rocky mountain path to the Promontoire de l’Escu"
+    },
+    "provence-col-de-sugiton-from-col-de-sormiou-gr51": {
+      "name": "Col de Sugiton from the Col de Sormiou",
+      "slug": "col-de-sugiton-from-the-col-de-sormiou",
+      "gloss": "a there-and-back across the Calanques on the GR 51, from the Col de Sormiou over the Col des Escourtines, the Col de Morgiou and the Col des Escampons to the Col de Sugiton"
+    },
+    "provence-mont-du-marseillais-from-allauch-grp": {
+      "name": "Mont du Marseillais from the Parking les Micocouliers",
+      "slug": "mont-du-marseillais-from-the-parking-les-micocouliers",
+      "gloss": "a there-and-back above Allauch on a GR de Pays, from the Parking les Micocouliers past the Pueg Auri and along a long mountain path to the summit of the Mont du Marseillais"
+    },
+    "provence-chateau-d-escanin-from-fontvieille-routo": {
+      "name": "Château d’Escanin from Fontvieille",
+      "slug": "chateau-d-escanin-from-fontvieille",
+      "gloss": "a flat there-and-back from a car park in Fontvieille on the GR from Arles to Maussane, along country tracks and the Chemin de la Burlande to the ruins of the Château d’Escanin"
+    },
+    "provence-belvedere-marie-sumian-from-artignosc-gr99": {
+      "name": "Belvédère Marie Sumian from Artignosc-sur-Verdon",
+      "slug": "belvedere-marie-sumian-from-artignosc-sur-verdon",
+      "gloss": "a there-and-back on the GR 99 from Artignosc-sur-Verdon, past the Chapelle Notre-Dame-la-Brune and along the Chemin de Baudinard, to the Belvédère Marie Sumian in Baudinard-sur-Verdon"
     }
   }
 }

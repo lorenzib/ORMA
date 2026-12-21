@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-cascade-du-vegay-maison-du-fondeur",
+  "distanceKm": 7.3,
+  "ascentM": 802,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1415
+    },
+    {
+      "km": 0.6,
+      "elev": 1469
+    },
+    {
+      "km": 1.1,
+      "elev": 1283
+    },
+    {
+      "km": 1.7,
+      "elev": 1129
+    },
+    {
+      "km": 2.2,
+      "elev": 956
+    },
+    {
+      "km": 2.8,
+      "elev": 895
+    },
+    {
+      "km": 3.4,
+      "elev": 796
+    },
+    {
+      "km": 3.7,
+      "elev": 729
+    },
+    {
+      "km": 3.8,
+      "elev": 776
+    },
+    {
+      "km": 4.4,
+      "elev": 866
+    },
+    {
+      "km": 5,
+      "elev": 942
+    },
+    {
+      "km": 5.5,
+      "elev": 1073
+    },
+    {
+      "km": 6.1,
+      "elev": 1283
+    },
+    {
+      "km": 6.6,
+      "elev": 1453
+    },
+    {
+      "km": 6.7,
+      "elev": 1472
+    },
+    {
+      "km": 7.2,
+      "elev": 1420
+    },
+    {
+      "km": 7.3,
+      "elev": 1415
+    }
+  ]
+}

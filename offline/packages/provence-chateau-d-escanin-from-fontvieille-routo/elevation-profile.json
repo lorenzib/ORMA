@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chateau-d-escanin-from-fontvieille-routo",
+  "distanceKm": 12.3,
+  "ascentM": 108,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 57
+    },
+    {
+      "km": 0.9,
+      "elev": 103
+    },
+    {
+      "km": 1.4,
+      "elev": 105
+    },
+    {
+      "km": 1.9,
+      "elev": 92
+    },
+    {
+      "km": 2.8,
+      "elev": 95
+    },
+    {
+      "km": 3.8,
+      "elev": 81
+    },
+    {
+      "km": 4.7,
+      "elev": 59
+    },
+    {
+      "km": 5.6,
+      "elev": 45
+    },
+    {
+      "km": 6.4,
+      "elev": 41
+    },
+    {
+      "km": 6.6,
+      "elev": 40
+    },
+    {
+      "km": 7.3,
+      "elev": 52
+    },
+    {
+      "km": 8.3,
+      "elev": 63
+    },
+    {
+      "km": 9.2,
+      "elev": 90
+    },
+    {
+      "km": 10.2,
+      "elev": 87
+    },
+    {
+      "km": 11.1,
+      "elev": 103
+    },
+    {
+      "km": 12,
+      "elev": 72
+    },
+    {
+      "km": 12.3,
+      "elev": 57
+    }
+  ]
+}

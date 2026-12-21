@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-baisse-de-peluna-col-de-loubaira",
+  "distanceKm": 10.4,
+  "ascentM": 798,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 995
+    },
+    {
+      "km": 0.8,
+      "elev": 874
+    },
+    {
+      "km": 1.6,
+      "elev": 765
+    },
+    {
+      "km": 2.4,
+      "elev": 836
+    },
+    {
+      "km": 3.2,
+      "elev": 980
+    },
+    {
+      "km": 3.9,
+      "elev": 1152
+    },
+    {
+      "km": 4.8,
+      "elev": 1284
+    },
+    {
+      "km": 5.4,
+      "elev": 1283
+    },
+    {
+      "km": 5.8,
+      "elev": 1296
+    },
+    {
+      "km": 6.2,
+      "elev": 1212
+    },
+    {
+      "km": 7,
+      "elev": 1033
+    },
+    {
+      "km": 7.8,
+      "elev": 859
+    },
+    {
+      "km": 8.5,
+      "elev": 774
+    },
+    {
+      "km": 9.3,
+      "elev": 830
+    },
+    {
+      "km": 10.1,
+      "elev": 957
+    },
+    {
+      "km": 10.4,
+      "elev": 995
+    }
+  ]
+}
