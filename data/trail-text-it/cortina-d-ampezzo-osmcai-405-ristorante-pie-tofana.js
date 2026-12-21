@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Ristorante Piè Tofana": "Il parcheggio di Ristorante Piè Tofana",
-  "Route map of Piè Tofana loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Ristorante Piè Tofana da Ristorante Piè Tofana: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow above the town of Cortina, with Dolomite peaks and white clouds around": "Un prato verde sopra Cortina, con le cime delle Dolomiti e nuvole bianche tutt'intorno",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Ristorante Piè Tofana (about 1,678 m), where CAI path 405 begins.": "Parti dal parcheggio di Ristorante Piè Tofana (circa 1.678 m), dove inizia il sentiero CAI 405.",
   "Follow the red and white signs for CAI path 405 towards Ristorante Piè Tofana. On the way the path passes Rifugio Duca D'Aosta after about 4.5 km. The path comes back round to Ristorante Piè Tofana after 6.9 km.": "Segui i segnavia bianco-rossi del sentiero CAI 405 in direzione Ristorante Piè Tofana. Lungo il percorso il sentiero passa per il Rifugio Duca D'Aosta dopo circa 4,5 km. Il sentiero torna a Ristorante Piè Tofana dopo 6,9 km.",
   "CAI 405 signs from Ristorante Piè Tofana; past Rifugio Duca D'Aosta; round to Ristorante Piè Tofana.": "Segnavia CAI 405 da Ristorante Piè Tofana; oltre il Rifugio Duca D'Aosta; giro fino a Ristorante Piè Tofana.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ampezzo valley from above Cortina": "La conca d'Ampezzo sopra Cortina"
 });

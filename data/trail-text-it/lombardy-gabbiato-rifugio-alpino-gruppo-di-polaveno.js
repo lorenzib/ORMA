@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Gabbiato, Polaveno, where waymarked path 309 starts": "Gabbiato, Polaveno, dove parte il sentiero 309",
-  "Route map of Rifugio Alpino Gruppo di Polaveno from Gabbiato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gabbiato al Rifugio Alpino Gruppo di Polaveno: il tracciato e la salita, disegnati da ORMA",
+  "A white statue of the Madonna on a stone base in a fenced meadow, with trees around": "Una statua bianca della Madonna su una base in pietra in un prato recintato, tra gli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gabbiato (Polaveno), at about 485 m. The red and white signs for waymarked path 309 start here.": "Parti da Gabbiato (Polaveno), a circa 485 m. Qui partono i segnavia bianco-rossi del sentiero 309.",
   "Follow the signs for waymarked path 309 past Pozza di Magazzo, Pianazze and Chiesa di Santa Maria del Giogo to Rifugio Alpino Gruppo di Polaveno. Come back the same way.": "Segui i segnavia del sentiero 309 passando per Pozza di Magazzo, Pianazze e Chiesa di Santa Maria del Giogo fino al Rifugio Alpino Gruppo di Polaveno. Torna per la stessa via.",
   "Waymarked path 309 signs at Gabbiato; Pozza di Magazzo; Pianazze; Chiesa di Santa Maria del Giogo; Rifugio Alpino Gruppo di Polaveno; back the same way.": "Segnavia del sentiero 309 a Gabbiato; Pozza di Magazzo; Pianazze; Chiesa di Santa Maria del Giogo; Rifugio Alpino Gruppo di Polaveno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna statue near Rifugio Gruppo di Polaveno": "La statua della Madonna vicino al Rifugio Gruppo di Polaveno"
 });
