@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "montenero-sabino-osmcai-351d-forca-troila",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 161,
+    "highestPointM": 573,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Easy",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 42.266823,
+    "lng": 12.78737,
+    "label": "Cima San Paolo, where CAI path 351D begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forca Troila from Cima San Paolo": "Forca Troila da Cima San Paolo",
+    "Cima San Paolo, where CAI path 351D begins": "La Cima San Paolo, dove inizia il sentiero CAI 351D",
+    "About 2.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

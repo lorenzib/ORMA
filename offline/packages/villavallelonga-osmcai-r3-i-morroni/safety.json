@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villavallelonga-osmcai-r3-i-morroni",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 688,
+    "highestPointM": 1667,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 41.858544,
+    "lng": 13.646017,
+    "label": "Cona Rovara, where CAI path R3 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "I Morroni from Cona Rovara": "I Morroni da Cona Rovara",
+    "Cona Rovara, where CAI path R3 begins": "Cona Rovara, dove inizia il sentiero CAI R3",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

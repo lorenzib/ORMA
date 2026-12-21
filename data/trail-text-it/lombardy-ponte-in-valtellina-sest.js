@@ -1,0 +1,15 @@
+// lombardy-ponte-in-valtellina-sest in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 377 from Ponte in Valtellina up across open slopes and pastures past Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula and Pradàsc to Sest, and back the same way": "il sentiero 377 dal Ponte in Valtellina su pendii aperti e pascoli passando per Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula e Pradàsc fino a Sest, e ritorno per la stessa via",
+  "Waymarked path 377 from Ponte in Valtellina up across open slopes and pastures past Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula and Pradàsc to Sest, and back the same way: 9.1 km there and back with 714 m of climb, about 4 h 55.": "Il sentiero 377 dal Ponte in Valtellina su pendii aperti e pascoli passando per Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula e Pradàsc fino a Sest, e ritorno per la stessa via: 9,1 km andata e ritorno con 714 m di dislivello, circa 4 h 55.",
+  "Start at Ponte in Valtellina: 4.5 km and about 702 m up to Sest, then the same way back, about 4 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Ponte in Valtellina: 4,5 km e circa 702 m di salita fino a Sest, poi ritorno per la stessa via, circa 4 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Ponte in Valtellina, where waymarked path 377 starts": "Ponte in Valtellina, dove parte il sentiero 377",
+  "Route map of Sest from Ponte in Valtellina: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte in Valtellina a Sest: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Ponte in Valtellina, at about 491 m; there is a car park. The red and white signs for waymarked path 377 start here.": "Parti dal Ponte in Valtellina, a circa 491 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 377.",
+  "Follow the signs for waymarked path 377 past Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula and Pradàsc to Sest. Come back the same way.": "Segui i segnavia del sentiero 377 passando per Chiesa parrocchiale di San Maurizio, Berola, Cà di Macula e Pradàsc fino a Sest. Torna per la stessa via.",
+  "Waymarked path 377 signs at Ponte in Valtellina; Chiesa parrocchiale di San Maurizio; Berola; Cà di Macula; Pradàsc; Sest; back the same way.": "Segnavia del sentiero 377 al Ponte in Valtellina; Chiesa parrocchiale di San Maurizio; Berola; Cà di Macula; Pradàsc; Sest; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

@@ -1064,10 +1064,44 @@ describe('the existing-site verification boundary',()=>{
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 24).
     // Then 4030 and 4028 with 60 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 25).
-    // Then 4063 and 4061 with 33 walks on waymarked OSM/CAI paths in the
+    // Then 4072 and 4070 with 42 walks on CAI waymarked paths in Abruzzo,
+    // Lazio and Molise, measured by ORMA on the OpenStreetMap line
+    // Then 4093 and 4091 with walks on the CAI paths of the Tuscan
+    // Apennines.
+    // Then 4103 and 4101 with walks on the CAI paths of the Apuan Alps, the
+    // Lunigiana and the Garfagnana.
+    // Then 4162 and 4160 with 59 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 26).
+    // Then 4222 and 4220 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 27).
+    // Then 4226 and 4224 with more walks in Provence & Côte d’Azur: the
+    // upper Var, the Tinée and the hills behind Nice.
+    // Then 4246 and 4244 with 20 walks on CAI waymarked paths in Lazio and
+    // the Majella, measured by ORMA on the OpenStreetMap line
+    // Then 4251 and 4249 with walks on the CAI paths of the Tuscan
+    // mountains.
+    // Then 4258 and 4256 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 4283 and 4281 with 25 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 28).
+    // Then 4331 and 4329 with 48 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 30).
+    // Then 4354 and 4352 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Alpes-Maritimes hills and
+    // mountains.
+    // Then 4414 and 4412 with 60 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 31).
+    // Then 4440 and 4438 with 26 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 32).
+    // Then 4482 and 4480 with walks on the CAI paths of the Piacenza and
+    // Parma Apennines.
+    // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in Haute-Provence, the Haut-Var, the
+    // Verdon and the Sainte-Victoire.
+    // Then 4537 and 4535 with 33 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 33).
-    expect(catalogue).toHaveLength(4063);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4061);
+    expect(catalogue).toHaveLength(4537);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4535);
   });
 
   test('requires the artwork the public trail page needs',()=>{

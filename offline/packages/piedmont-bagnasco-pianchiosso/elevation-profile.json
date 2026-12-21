@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bagnasco-pianchiosso",
+  "distanceKm": 14,
+  "ascentM": 657,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 501
+    },
+    {
+      "km": 1.1,
+      "elev": 527
+    },
+    {
+      "km": 2.1,
+      "elev": 687
+    },
+    {
+      "km": 3.2,
+      "elev": 821
+    },
+    {
+      "km": 4.3,
+      "elev": 783
+    },
+    {
+      "km": 5.3,
+      "elev": 664
+    },
+    {
+      "km": 6.4,
+      "elev": 554
+    },
+    {
+      "km": 7.3,
+      "elev": 531
+    },
+    {
+      "km": 8.4,
+      "elev": 636
+    },
+    {
+      "km": 9.4,
+      "elev": 760
+    },
+    {
+      "km": 10.2,
+      "elev": 833
+    },
+    {
+      "km": 10.5,
+      "elev": 821
+    },
+    {
+      "km": 11.6,
+      "elev": 713
+    },
+    {
+      "km": 12.6,
+      "elev": 576
+    },
+    {
+      "km": 13.7,
+      "elev": 490
+    },
+    {
+      "km": 13.9,
+      "elev": 488
+    },
+    {
+      "km": 14,
+      "elev": 501
+    }
+  ]
+}

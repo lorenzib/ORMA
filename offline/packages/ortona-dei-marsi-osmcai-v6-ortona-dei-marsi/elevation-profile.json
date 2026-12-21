@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi",
+  "distanceKm": 4.8,
+  "ascentM": 225,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 976
+    },
+    {
+      "km": 0.4,
+      "elev": 956
+    },
+    {
+      "km": 0.7,
+      "elev": 926
+    },
+    {
+      "km": 1.1,
+      "elev": 935
+    },
+    {
+      "km": 1.5,
+      "elev": 910
+    },
+    {
+      "km": 1.6,
+      "elev": 903
+    },
+    {
+      "km": 1.8,
+      "elev": 927
+    },
+    {
+      "km": 2.2,
+      "elev": 964
+    },
+    {
+      "km": 2.4,
+      "elev": 989
+    },
+    {
+      "km": 2.5,
+      "elev": 984
+    },
+    {
+      "km": 2.9,
+      "elev": 937
+    },
+    {
+      "km": 3.2,
+      "elev": 903
+    },
+    {
+      "km": 3.6,
+      "elev": 955
+    },
+    {
+      "km": 3.9,
+      "elev": 924
+    },
+    {
+      "km": 4.3,
+      "elev": 937
+    },
+    {
+      "km": 4.7,
+      "elev": 968
+    },
+    {
+      "km": 4.8,
+      "elev": 976
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-biava-tetto-virutra",
+  "distanceKm": 7.9,
+  "ascentM": 724,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 831
+    },
+    {
+      "km": 0.6,
+      "elev": 854
+    },
+    {
+      "km": 1.2,
+      "elev": 900
+    },
+    {
+      "km": 1.8,
+      "elev": 972
+    },
+    {
+      "km": 2.3,
+      "elev": 1167
+    },
+    {
+      "km": 2.7,
+      "elev": 1263
+    },
+    {
+      "km": 2.9,
+      "elev": 1228
+    },
+    {
+      "km": 3.5,
+      "elev": 1057
+    },
+    {
+      "km": 4.1,
+      "elev": 997
+    },
+    {
+      "km": 4.7,
+      "elev": 1133
+    },
+    {
+      "km": 5.3,
+      "elev": 1239
+    },
+    {
+      "km": 5.9,
+      "elev": 1052
+    },
+    {
+      "km": 6.5,
+      "elev": 937
+    },
+    {
+      "km": 7.1,
+      "elev": 862
+    },
+    {
+      "km": 7.7,
+      "elev": 834
+    },
+    {
+      "km": 7.9,
+      "elev": 831
+    }
+  ]
+}

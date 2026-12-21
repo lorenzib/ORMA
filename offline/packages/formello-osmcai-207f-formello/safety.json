@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "formello-osmcai-207f-formello",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 115,
+    "highestPointM": 292,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 68
+  },
+  "trailhead": {
+    "lat": 42.091613,
+    "lng": 12.40222,
+    "label": "Fosso della Mola di Formello, where CAI path 207F begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Formello from Fosso della Mola di Formello": "Formello da Fosso della Mola di Formello",
+    "Fosso della Mola di Formello, where CAI path 207F begins": "Fosso della Mola di Formello, dove inizia il sentiero CAI 207F"
+  }
+}

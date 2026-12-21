@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-graticelle-dos-del-brol",
+  "distanceKm": 10.8,
+  "ascentM": 718,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 720
+    },
+    {
+      "km": 0.8,
+      "elev": 825
+    },
+    {
+      "km": 1.7,
+      "elev": 958
+    },
+    {
+      "km": 2.5,
+      "elev": 1042
+    },
+    {
+      "km": 3.3,
+      "elev": 1187
+    },
+    {
+      "km": 4.1,
+      "elev": 1191
+    },
+    {
+      "km": 4.9,
+      "elev": 1251
+    },
+    {
+      "km": 5.4,
+      "elev": 1377
+    },
+    {
+      "km": 5.6,
+      "elev": 1333
+    },
+    {
+      "km": 6.4,
+      "elev": 1194
+    },
+    {
+      "km": 7.3,
+      "elev": 1209
+    },
+    {
+      "km": 8.1,
+      "elev": 1104
+    },
+    {
+      "km": 8.9,
+      "elev": 975
+    },
+    {
+      "km": 9.7,
+      "elev": 842
+    },
+    {
+      "km": 10.5,
+      "elev": 758
+    },
+    {
+      "km": 10.8,
+      "elev": 720
+    }
+  ]
+}

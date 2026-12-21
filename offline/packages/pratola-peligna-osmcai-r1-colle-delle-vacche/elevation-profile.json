@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pratola-peligna-osmcai-r1-colle-delle-vacche",
+  "distanceKm": 10.5,
+  "ascentM": 744,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 355
+    },
+    {
+      "km": 0.8,
+      "elev": 430
+    },
+    {
+      "km": 1.6,
+      "elev": 529
+    },
+    {
+      "km": 2.4,
+      "elev": 677
+    },
+    {
+      "km": 3.2,
+      "elev": 807
+    },
+    {
+      "km": 4.1,
+      "elev": 920
+    },
+    {
+      "km": 4.8,
+      "elev": 1033
+    },
+    {
+      "km": 5.3,
+      "elev": 1096
+    },
+    {
+      "km": 5.5,
+      "elev": 1072
+    },
+    {
+      "km": 6.3,
+      "elev": 929
+    },
+    {
+      "km": 7.1,
+      "elev": 843
+    },
+    {
+      "km": 7.9,
+      "elev": 726
+    },
+    {
+      "km": 8.7,
+      "elev": 583
+    },
+    {
+      "km": 9.5,
+      "elev": 445
+    },
+    {
+      "km": 10.4,
+      "elev": 361
+    },
+    {
+      "km": 10.5,
+      "elev": 355
+    }
+  ]
+}
