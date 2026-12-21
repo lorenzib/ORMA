@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cuggine-cappella-della-posa",
+  "distanceKm": 3.9,
+  "ascentM": 198,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 749
+    },
+    {
+      "km": 0.3,
+      "elev": 700
+    },
+    {
+      "km": 0.6,
+      "elev": 676
+    },
+    {
+      "km": 0.9,
+      "elev": 650
+    },
+    {
+      "km": 1.2,
+      "elev": 649
+    },
+    {
+      "km": 1.5,
+      "elev": 675
+    },
+    {
+      "km": 1.8,
+      "elev": 709
+    },
+    {
+      "km": 2,
+      "elev": 725
+    },
+    {
+      "km": 2.3,
+      "elev": 683
+    },
+    {
+      "km": 2.6,
+      "elev": 651
+    },
+    {
+      "km": 2.9,
+      "elev": 652
+    },
+    {
+      "km": 3.3,
+      "elev": 676
+    },
+    {
+      "km": 3.5,
+      "elev": 704
+    },
+    {
+      "km": 3.8,
+      "elev": 727
+    },
+    {
+      "km": 3.9,
+      "elev": 749
+    }
+  ]
+}

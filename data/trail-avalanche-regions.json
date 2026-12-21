@@ -454,6 +454,12 @@
       ],
       "highPoint": 1814
     },
+    "aosta-chanavey-rhemes-notre-dame": {
+      "regions": [
+        "IT-23-AO-21"
+      ],
+      "highPoint": 1763
+    },
     "aosta-chateau-cappella-di-santa-maria-maddalena": {
       "regions": [
         "IT-23-AO-17"
@@ -682,6 +688,13 @@
       ],
       "highPoint": 1693
     },
+    "aosta-l-arset-damon-cappella-champlaisant": {
+      "regions": [
+        "IT-23-AO-03",
+        "IT-23-AO-23"
+      ],
+      "highPoint": 1963
+    },
     "aosta-l-outre-pont-lyveroulaz": {
       "regions": [
         "IT-23-AO-01",
@@ -854,6 +867,12 @@
         "IT-23-AO-17"
       ],
       "highPoint": 2092
+    },
+    "aosta-moron-terme-di-saint-vincent": {
+      "regions": [
+        "IT-23-AO-05"
+      ],
+      "highPoint": 1230
     },
     "aosta-moulin-granges": {
       "regions": [
@@ -1099,6 +1118,12 @@
         "IT-23-AO-08"
       ],
       "highPoint": 1472
+    },
+    "aosta-signayes-le-ru-chiesa-di-san-nicola": {
+      "regions": [
+        "IT-23-AO-01"
+      ],
+      "highPoint": 1044
     },
     "aosta-soudara-prima-cascata-del-rutor": {
       "regions": [
@@ -5239,6 +5264,12 @@
       ],
       "highPoint": 980
     },
+    "lombardy-claone-lavenone": {
+      "regions": [
+        "IT-25-BS-02"
+      ],
+      "highPoint": 965
+    },
     "lombardy-col-croce-chiesa-di-sant-antonio-abate": {
       "regions": [
         "IT-25-BG-02"
@@ -5370,6 +5401,12 @@
         "IT-25-VA-01"
       ],
       "highPoint": 956
+    },
+    "lombardy-cugliate-monte-la-nave": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 975
     },
     "lombardy-cugno-di-sotto-il-collino": {
       "regions": [
@@ -5909,6 +5946,12 @@
         "IT-25-LC-01"
       ],
       "highPoint": 704
+    },
+    "lombardy-magnavacche-colle-dei-gatti": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 767
     },
     "lombardy-maicco-il-casino": {
       "regions": [
@@ -7348,6 +7391,13 @@
         "IT-25-BS-02"
       ],
       "highPoint": 919
+    },
+    "lombardy-suretta-passo-di-emet": {
+      "regions": [
+        "CH-5223",
+        "IT-25-SO-01"
+      ],
+      "highPoint": 2287
     },
     "lombardy-tabbiadello-montalto": {
       "regions": [
@@ -9551,6 +9601,12 @@
       ],
       "highPoint": 842
     },
+    "piedmont-arto-cappella-ossario": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 967
+    },
     "piedmont-arzo-alpe-del-dino": {
       "regions": [
         "IT-21-VC-01"
@@ -9760,6 +9816,14 @@
       ],
       "highPoint": 1516
     },
+    "piedmont-besse-colle-fontane": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1580
+    },
     "piedmont-boale-cima-cucco": {
       "regions": [
         "IT-21-VC-01"
@@ -9811,6 +9875,12 @@
         "IT-21-VC-01"
       ],
       "highPoint": 860
+    },
+    "piedmont-bolco-cappella-del-group": {
+      "regions": [
+        "IT-21-VB-03"
+      ],
+      "highPoint": 1539
     },
     "piedmont-boleto-santuario-della-madonna-del-sasso": {
       "regions": [
@@ -10452,6 +10522,13 @@
       ],
       "highPoint": 1081
     },
+    "piedmont-chanasalso-gros-passet": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1467
+    },
     "piedmont-chateau-beaulard-san-michele": {
       "regions": [
         "IT-21-TO-02",
@@ -10501,6 +10578,13 @@
         "IT-21-CN-04"
       ],
       "highPoint": 2332
+    },
+    "piedmont-chiappi-colle-viribianc": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 2171
     },
     "piedmont-chiappi-passo-viridio": {
       "regions": [
@@ -10693,6 +10777,13 @@
       ],
       "highPoint": 1194
     },
+    "piedmont-crissolo-frazione-villa": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1490
+    },
     "piedmont-crivella-cappella-di-santa-caterina": {
       "regions": [
         "IT-21-CN-01",
@@ -10744,6 +10835,12 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1577
+    },
+    "piedmont-cuggine-cappella-della-posa": {
+      "regions": [
+        "IT-21-VB-02"
+      ],
+      "highPoint": 749
     },
     "piedmont-curdumpero-colle-san-giacomo": {
       "regions": [
@@ -11086,6 +11183,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1739
+    },
+    "piedmont-gioset-trappa-di-sordevolo": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1156
     },
     "piedmont-giro-di-martin-baccano": {
       "regions": [
@@ -11513,6 +11616,13 @@
       ],
       "highPoint": 745
     },
+    "piedmont-marmora-santa-maria": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1515
+    },
     "piedmont-mars-pla-d-mez": {
       "regions": [
         "IT-21-TO-01",
@@ -11848,6 +11958,13 @@
       ],
       "highPoint": 2053
     },
+    "piedmont-morelli-susa": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 748
+    },
     "piedmont-mottera-le-mulere": {
       "regions": [
         "IT-21-TO-03",
@@ -11971,6 +12088,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1404
+    },
+    "piedmont-olagniers-ponte-maira": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1592
     },
     "piedmont-ollasca-di-mezzo-colle-ollasca": {
       "regions": [
@@ -12218,6 +12342,12 @@
       ],
       "highPoint": 886
     },
+    "piedmont-piane-bocchetta-di-foscale": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1235
+    },
     "piedmont-pianezze-chiesa-parrocchiale-di-san-grato": {
       "regions": [
         "IT-21-VC-01"
@@ -12299,6 +12429,12 @@
         "IT-21-VC-01"
       ],
       "highPoint": 688
+    },
+    "piedmont-pioglio-goghero": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 728
     },
     "piedmont-pioi-oratorio-di-san-rocco": {
       "regions": [
@@ -12449,6 +12585,13 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1237
+    },
+    "piedmont-prazzo-inferiore-san-michele": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1351
     },
     "piedmont-prazzo-san-michele": {
       "regions": [
@@ -13124,6 +13267,12 @@
       ],
       "highPoint": 1572
     },
+    "piedmont-solgia-gre": {
+      "regions": [
+        "IT-21-VB-03"
+      ],
+      "highPoint": 690
+    },
     "piedmont-sommavilla-bose": {
       "regions": [
         "IT-21-TO-03",
@@ -13176,6 +13325,13 @@
         "IT-21-VB-03"
       ],
       "highPoint": 1334
+    },
+    "piedmont-stabioli-chiesa-della-beata-vergine-della-neve": {
+      "regions": [
+        "IT-21-VB-01",
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1191
     },
     "piedmont-staffa-macugnaga": {
       "regions": [

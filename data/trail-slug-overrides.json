@@ -19627,6 +19627,136 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "piedmont-besse-colle-fontane": {
+      "name": "Colle Fontane from Bessè",
+      "slug": "colle-fontane-from-besse",
+      "gloss": "waymarked path 223 from Bessè up through the woods past Rivoira to Colle Fontane, and back the same way"
+    },
+    "lombardy-claone-lavenone": {
+      "name": "Lavenone from Claone",
+      "slug": "lavenone-from-claone",
+      "gloss": "the waymarked path from Claone up through the woods to Lavenone, and back the same way"
+    },
+    "piedmont-pioglio-goghero": {
+      "name": "Goghero from Pioglio",
+      "slug": "goghero-from-pioglio",
+      "gloss": "waymarked path G15A from Pioglio along across open slopes and pastures past Chiesa di Sant'Antonio and Rifugio Moglietti to Goghero, and back the same way"
+    },
+    "piedmont-olagniers-ponte-maira": {
+      "name": "Ponte Maira from Olagniers",
+      "slug": "ponte-maira-from-olagniers",
+      "gloss": "waymarked path S44 from Olagniers along across open slopes and pastures past San Pietro e Paolo to Ponte Maira, and back the same way"
+    },
+    "piedmont-stabioli-chiesa-della-beata-vergine-della-neve": {
+      "name": "Chiesa della Beata Vergine della Neve from Stabioli",
+      "slug": "chiesa-della-beata-vergine-della-neve-from-stabioli",
+      "gloss": "waymarked path B30 from Stabioli up through the woods past Oratorio di San Bartolomeo - Stabioli to Chiesa della Beata Vergine della Neve, and back the same way"
+    },
+    "piedmont-gioset-trappa-di-sordevolo": {
+      "name": "Trappa di Sordevolo from Gioset",
+      "slug": "trappa-di-sordevolo-from-gioset",
+      "gloss": "waymarked path C20 from Gioset up across open slopes and pastures to Trappa di Sordevolo, and back the same way"
+    },
+    "piedmont-bolco-cappella-del-group": {
+      "name": "Cappella del Group from Bolco",
+      "slug": "cappella-del-group-from-bolco",
+      "gloss": "waymarked path M16 from Bolco up across open slopes and pastures past Cappella Pianezza to Cappella del Group, and back the same way"
+    },
+    "piedmont-vendersi-monte-giarolo": {
+      "name": "Monte Giarolo from Vendersi",
+      "slug": "monte-giarolo-from-vendersi",
+      "gloss": "waymarked path 210 from Vendersi up through the woods to Monte Giarolo, and back the same way"
+    },
+    "piedmont-piane-bocchetta-di-foscale": {
+      "name": "Bocchetta di Foscale from Piane",
+      "slug": "bocchetta-di-foscale-from-piane",
+      "gloss": "waymarked path G01B from Piane up through woods and clearings to Bocchetta di Foscale, and back the same way"
+    },
+    "aosta-l-arset-damon-cappella-champlaisant": {
+      "name": "Cappella Champlaisant from L'Arset Damon",
+      "slug": "cappella-champlaisant-from-l-arset-damon",
+      "gloss": "waymarked path 14 from L'Arset Damon along across open slopes and pastures past Porliod, L'Arset Desot, Alpe La Nouva and Champ Combre to Cappella Champlaisant, and back the same way"
+    },
+    "aosta-chanavey-rhemes-notre-dame": {
+      "name": "Rhêmes-Notre-Dame from Chanavey",
+      "slug": "rhemes-notre-dame-from-chanavey",
+      "gloss": "waymarked path 15A from Chanavey along across open slopes and pastures to Rhêmes-Notre-Dame, and back the same way"
+    },
+    "piedmont-prazzo-inferiore-san-michele": {
+      "name": "San Michele from Prazzo inferiore",
+      "slug": "san-michele-from-prazzo-inferiore",
+      "gloss": "waymarked path T24 from Prazzo inferiore up through the woods past Parrocchiale di Santa Maria Assunta and Grangia to San Michele, and back the same way"
+    },
+    "piedmont-solgia-gre": {
+      "name": "Grè from Solgia",
+      "slug": "gre-from-solgia",
+      "gloss": "waymarked path S01D from Solgia up through the woods past Chiesa della Natività di Maria Vergine, La Valle and Chiesa di San Giuseppe to Grè, and back the same way"
+    },
+    "lombardy-cugliate-monte-la-nave": {
+      "name": "Monte la Nave from Cugliate",
+      "slug": "monte-la-nave-from-cugliate",
+      "gloss": "waymarked path 451 from Cugliate up across open slopes and pastures past Alpe Paci to Monte la Nave, and back the same way"
+    },
+    "piedmont-morelli-susa": {
+      "name": "Susa from Morelli",
+      "slug": "susa-from-morelli",
+      "gloss": "waymarked path 831A from Morelli along through the woods to Susa, and back the same way"
+    },
+    "aosta-moron-terme-di-saint-vincent": {
+      "name": "Terme di Saint-Vincent from Moron",
+      "slug": "terme-di-saint-vincent-from-moron",
+      "gloss": "waymarked path 4 from Moron up through the woods past Moron-le-Treuil, Moron-Toules, Valmignanaz and Cretamiana to Terme di Saint-Vincent, and back the same way"
+    },
+    "piedmont-marmora-santa-maria": {
+      "name": "Santa Maria from Marmora",
+      "slug": "santa-maria-from-marmora",
+      "gloss": "waymarked path S25B from Marmora up through the woods past Vernetti, Brieis, Serre and Borgata Superiore to Santa Maria, and back the same way"
+    },
+    "piedmont-crissolo-frazione-villa": {
+      "name": "Frazione Villa from Crissolo",
+      "slug": "frazione-villa-from-crissolo",
+      "gloss": "waymarked path V41A from Crissolo along across open slopes and pastures past Santuario di San Chiaffredo to Frazione Villa, and back the same way"
+    },
+    "lombardy-suretta-passo-di-emet": {
+      "name": "Passo di Emet from Suretta",
+      "slug": "passo-di-emet-from-suretta",
+      "gloss": "waymarked path N511 from Suretta up across open slopes and pastures past Lago di Emet to Passo di Emet, and back the same way"
+    },
+    "piedmont-chiappi-colle-viribianc": {
+      "name": "Colle Viribianc from Chiappi",
+      "slug": "colle-viribianc-from-chiappi",
+      "gloss": "waymarked path R05 from Chiappi up across open slopes and pastures to Colle Viribianc, and back the same way"
+    },
+    "piedmont-cuggine-cappella-della-posa": {
+      "name": "Cappella della Posa from Cuggine",
+      "slug": "cappella-della-posa-from-cuggine",
+      "gloss": "waymarked path H00A from Cuggine along across open slopes and pastures past Cappella grande (Stazione XIV ), Oratorio di Sant'Antonio di Padova, Oratorio della Beata Vergine Addolorata and Baceno to Cappella della Posa, and back the same way"
+    },
+    "lombardy-oneta-passo-della-pertulena": {
+      "name": "Passo della Pertulena from Oneta",
+      "slug": "passo-della-pertulena-from-oneta",
+      "gloss": "waymarked path 802 from Oneta up across open slopes and pastures past Erola, Fontanella and Carenno to Passo della Pertulena, and back the same way"
+    },
+    "piedmont-chanasalso-gros-passet": {
+      "name": "Gros Passet from Chanasalso",
+      "slug": "gros-passet-from-chanasalso",
+      "gloss": "waymarked path 237B from Chanasalso up through the woods past Caire, Ciaberso, Porrence and Occie to Gros Passet, and back the same way"
+    },
+    "piedmont-arto-cappella-ossario": {
+      "name": "Cappella ossario from Artò",
+      "slug": "cappella-ossario-from-arto",
+      "gloss": "waymarked path T36 from Artò along through the woods past Oratorio di San Giuseppe, Passo di Cambocciolo, Cappella del Turlo and Chiesa di Santa Maria Assunta to Cappella ossario, and back the same way"
+    },
+    "aosta-signayes-le-ru-chiesa-di-san-nicola": {
+      "name": "Chiesa di San Nicola from Signayes-Le Ru",
+      "slug": "chiesa-di-san-nicola-from-signayes-le-ru",
+      "gloss": "waymarked path 7 from Signayes-Le Ru up across open slopes and pastures past Signayes-Seissinod to Chiesa di San Nicola, and back the same way"
+    },
+    "lombardy-magnavacche-colle-dei-gatti": {
+      "name": "Colle dei Gatti from Magnavacche",
+      "slug": "colle-dei-gatti-from-magnavacche",
+      "gloss": "CAI path 592A from Magnavacche up across open slopes and pastures past Chiesa di San Martino to Colle dei Gatti, and back the same way"
     }
   }
 }
