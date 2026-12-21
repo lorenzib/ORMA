@@ -18822,6 +18822,18 @@
         "highPoint": 1048
       }
     },
+    "liguria-osm-lavagna-monte-capenardo": {
+      "highPoint": 674,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 674
+      }
+    },
     "liguria-osm-le-grazie-la-martina": {
       "highPoint": 313,
       "snow": {
@@ -19014,6 +19026,18 @@
         "highPoint": 259
       }
     },
+    "liguria-osm-montepegli-monte-pegge": {
+      "highPoint": 726,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 726
+      }
+    },
     "liguria-osm-montoggio-casa-teitin": {
       "highPoint": 888,
       "snow": {
@@ -19120,6 +19144,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 621
+      }
+    },
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": {
+      "highPoint": 907,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 907
       }
     },
     "liguria-osm-passo-dell-incisa-monte-buio": {
@@ -19326,6 +19362,18 @@
         "highPoint": 812
       }
     },
+    "liguria-osm-rapallo-monte-pegge": {
+      "highPoint": 725,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 725
+      }
+    },
     "liguria-osm-rebocco-sant-anna": {
       "highPoint": 300,
       "snow": {
@@ -19444,6 +19492,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 190
+      }
+    },
+    "liguria-osm-san-benedetto-aia-del-cane": {
+      "highPoint": 685,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 685
       }
     },
     "liguria-osm-san-benedetto-beverino-loop": {
@@ -19712,6 +19772,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 539
+      }
+    },
+    "liguria-osm-sella-rifugio-ciae": {
+      "highPoint": 721,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 721
+      }
+    },
+    "liguria-osm-sestri-levante-monte-capenardo": {
+      "highPoint": 674,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 674
       }
     },
     "liguria-osm-sottocolle-bragalla": {

@@ -18727,6 +18727,41 @@
       "name": "Coast path from Plage Miramar along the Vieux Salins d’Hyères, La Londe-les-Maures",
       "slug": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
       "gloss": "a flat there-and-back on the yellow-waymarked coast path from the west end of Plage Miramar along the protected Vieux Salins d’Hyères, with views of Porquerolles and Port-Cros"
+    },
+    "liguria-osm-lavagna-monte-capenardo": {
+      "name": "Lavagna to Monte Capenardo",
+      "slug": "lavagna-to-monte-capenardo",
+      "gloss": "path 401 from Lavagna up through the woods and open slopes of the hills above the Tigullio to Monte Capenardo, and back the same way"
+    },
+    "liguria-osm-sestri-levante-monte-capenardo": {
+      "name": "Sestri Levante to Monte Capenardo",
+      "slug": "sestri-levante-to-monte-capenardo",
+      "gloss": "path 403 from Sestri Levante up through the woods and open slopes of the hills above the Tigullio to Monte Capenardo, and back the same way"
+    },
+    "liguria-osm-san-benedetto-aia-del-cane": {
+      "name": "San Benedetto to Aia del Cane",
+      "slug": "san-benedetto-to-aia-del-cane",
+      "gloss": "path 505 from San Benedetto up through the woods and open slopes of the lower Val di Vara to Aia del Cane, past Quaratica and Sella del Termo, and back the same way"
+    },
+    "liguria-osm-sella-rifugio-ciae": {
+      "name": "Sella to Rifugio Ciaè",
+      "slug": "sella-to-rifugio-ciae",
+      "gloss": "path 353C from Sella down through the woods and open slopes of the hills above Genoa to Rifugio Ciaè, and back the same way"
+    },
+    "liguria-osm-rapallo-monte-pegge": {
+      "name": "Rapallo to Monte Pegge",
+      "slug": "rapallo-to-monte-pegge",
+      "gloss": "path 127 from Rapallo up through the woods and open slopes of the hills above the Tigullio to Monte Pegge, and back the same way"
+    },
+    "liguria-osm-montepegli-monte-pegge": {
+      "name": "Montepegli to Monte Pegge",
+      "slug": "montepegli-to-monte-pegge",
+      "gloss": "the waymarked path from Montepegli up through the woods and open slopes of the hills above the Tigullio to Monte Pegge, and back the same way"
+    },
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": {
+      "name": "Passo del Bocco di Bargone to Bargone",
+      "slug": "passo-del-bocco-di-bargone-to-bargone",
+      "gloss": "path 406 from Passo del Bocco di Bargone up through the woods and open slopes of the hills behind Moneglia to Bargone, and back the same way"
     }
   }
 }

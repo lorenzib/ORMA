@@ -20823,6 +20823,21 @@
       }
     },
     {
+      "id": "liguria-osm-lavagna-monte-capenardo",
+      "approvedReviewId": "orma-route-map-liguria-osm-lavagna-monte-capenardo",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-lavagna-monte-capenardo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-lavagna-monte-capenardo-route-map.jpg",
+        "imageAlt": "Route map of Lavagna to Monte Capenardo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-osm-le-grazie-la-martina",
       "approvedReviewId": "orma-route-map-liguria-osm-le-grazie-la-martina",
       "approvedAt": "2026-12-12T10:00:00.000Z",
@@ -21063,6 +21078,21 @@
       }
     },
     {
+      "id": "liguria-osm-montepegli-monte-pegge",
+      "approvedReviewId": "orma-route-map-liguria-osm-montepegli-monte-pegge",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-montepegli-monte-pegge-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-montepegli-monte-pegge-route-map.jpg",
+        "imageAlt": "Route map of Montepegli to Monte Pegge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-osm-montoggio-casa-teitin",
       "approvedReviewId": "orma-route-map-liguria-osm-montoggio-casa-teitin",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -21190,6 +21220,21 @@
         "imageIcon": "images/trails/liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo-route-map.jpg",
         "heroImage": "images/trails/liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo-route-map.jpg",
         "imageAlt": "Route map of Passo dei Giovi to Pendici ovest del Bric Montaldo: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-passo-del-bocco-di-bargone-bargone",
+      "approvedReviewId": "orma-route-map-liguria-osm-passo-del-bocco-di-bargone-bargone",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-passo-del-bocco-di-bargone-bargone-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-passo-del-bocco-di-bargone-bargone-route-map.jpg",
+        "imageAlt": "Route map of Passo del Bocco di Bargone to Bargone: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -21453,6 +21498,21 @@
       }
     },
     {
+      "id": "liguria-osm-rapallo-monte-pegge",
+      "approvedReviewId": "orma-route-map-liguria-osm-rapallo-monte-pegge",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-rapallo-monte-pegge-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-rapallo-monte-pegge-route-map.jpg",
+        "imageAlt": "Route map of Rapallo to Monte Pegge: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "liguria-osm-rebocco-sant-anna",
       "approvedReviewId": "orma-route-map-liguria-osm-rebocco-sant-anna",
       "approvedAt": "2026-12-12T10:00:00.000Z",
@@ -21595,6 +21655,21 @@
         "imageIcon": "images/trails/liguria-osm-s-anna-ponte-negrone-route-map.jpg",
         "heroImage": "images/trails/liguria-osm-s-anna-ponte-negrone-route-map.jpg",
         "imageAlt": "Route map of S. Anna to Ponte Negrone: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-san-benedetto-aia-del-cane",
+      "approvedReviewId": "orma-route-map-liguria-osm-san-benedetto-aia-del-cane",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-san-benedetto-aia-del-cane-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-san-benedetto-aia-del-cane-route-map.jpg",
+        "imageAlt": "Route map of San Benedetto to Aia del Cane: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -21925,6 +22000,36 @@
         "imageIcon": "images/trails/liguria-osm-santuario-dell-acquasanta-pietra-di-issel-route-map.jpg",
         "heroImage": "images/trails/liguria-osm-santuario-dell-acquasanta-pietra-di-issel-route-map.jpg",
         "imageAlt": "Route map of Santuario dell’Acquasanta to Pietra di Issel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-sella-rifugio-ciae",
+      "approvedReviewId": "orma-route-map-liguria-osm-sella-rifugio-ciae",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-sella-rifugio-ciae-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-sella-rifugio-ciae-route-map.jpg",
+        "imageAlt": "Route map of Sella to Rifugio Ciaè: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-sestri-levante-monte-capenardo",
+      "approvedReviewId": "orma-route-map-liguria-osm-sestri-levante-monte-capenardo",
+      "approvedAt": "2026-12-19T19:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/liguria-osm-sestri-levante-monte-capenardo-route-map.jpg",
+        "heroImage": "images/trails/liguria-osm-sestri-levante-monte-capenardo-route-map.jpg",
+        "imageAlt": "Route map of Sestri Levante to Monte Capenardo: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -30609,6 +30609,62 @@
       "quote": "Départ : extrémité ouest de la plage Miramar · Aller-retour · Distance : 7,0 km · Durée : 2 h",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-19T18:00:00.000Z"
+    },
+    "liguria-osm-lavagna-monte-capenardo": {
+      "url": "https://www.openstreetmap.org/relation/7077334",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "401: Lavagna – Monte Capenardo",
+      "quote": "401 · Lavagna – Monte Capenardo · difficoltà E · codice GGEB40108PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-sestri-levante-monte-capenardo": {
+      "url": "https://www.openstreetmap.org/relation/7108162",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "403: Sestri Levante – Monte Capenardo",
+      "quote": "403 · Sestri Levante – Monte Capenardo · difficoltà E · codice GGEB40333PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-san-benedetto-aia-del-cane": {
+      "url": "https://www.openstreetmap.org/relation/3943655",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "505: Aia del Cane – San Benedetto",
+      "quote": "505 · Aia del Cane – San Benedetto · difficoltà E · 4.1 km · salita 510 m · tempo 2:15 · codice GSPA50509PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-sella-rifugio-ciae": {
+      "url": "https://www.openstreetmap.org/relation/3631073",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "353C: Rifugio Ciaè – Sella",
+      "quote": "353C · Rifugio Ciaè – Sella · difficoltà E · 3.9 km · salita 495 m · tempo 1:00 · codice GGEA35303CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-rapallo-monte-pegge": {
+      "url": "https://www.openstreetmap.org/relation/395356",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "127: Rapallo – Monte Pegge",
+      "quote": "127 · Rapallo – Monte Pegge · difficoltà E · 5.572 km · salita 747 m · tempo 2:00 · codice GGEB12727PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-montepegli-monte-pegge": {
+      "url": "https://www.openstreetmap.org/relation/15621986",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "Montepegli – Monte Pegge",
+      "quote": "Montepegli – Monte Pegge · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
+    },
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": {
+      "url": "https://www.openstreetmap.org/relation/6818282",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "406: Passo del Bocco di Bargone – Bargone",
+      "quote": "406 · Passo del Bocco di Bargone – Bargone · difficoltà E · 4.3 km · salita 610 m · tempo 2:00 · codice GGEB40607PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-19T19:00:00.000Z"
     }
   }
 }

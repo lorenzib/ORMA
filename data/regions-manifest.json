@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T19:41:09.495Z",
+  "generatedAt": "2026-12-20T22:39:03.132Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -2771,8 +2771,8 @@
       "optional": []
     },
     "liguria": {
-      "trailCount": 200,
-      "trails": "data/regions/liguria-trails.js?v=a42ed1607815",
+      "trailCount": 207,
+      "trails": "data/regions/liguria-trails.js?v=2edef30e2d93",
       "details": {
         "liguria-beigua-vara-monte-argentea": "data/trail-details/liguria-beigua-vara-monte-argentea.js?v=fab05922f442",
         "liguria-beigua-piampaludo-monte-rama": "data/trail-details/liguria-beigua-piampaludo-monte-rama.js?v=3ef0487272a9",
@@ -2973,7 +2973,14 @@
         "liguria-cinque-terre-termine-cigoletta": "data/trail-details/liguria-cinque-terre-termine-cigoletta.js?v=6642e20cc00f",
         "liguria-san-romolo-monte-bignone": "data/trail-details/liguria-san-romolo-monte-bignone.js?v=883c01516b39",
         "apennines-levaglie-tarsogno-localita-la-breva-853a": "data/trail-details/apennines-levaglie-tarsogno-localita-la-breva-853a.js?v=df39663dbdfd",
-        "apennines-casone-vaserdi-albareto-846": "data/trail-details/apennines-casone-vaserdi-albareto-846.js?v=f2f16a751aa7"
+        "apennines-casone-vaserdi-albareto-846": "data/trail-details/apennines-casone-vaserdi-albareto-846.js?v=f2f16a751aa7",
+        "liguria-osm-lavagna-monte-capenardo": "data/trail-details/liguria-osm-lavagna-monte-capenardo.js?v=1b86f1d78f6a",
+        "liguria-osm-sestri-levante-monte-capenardo": "data/trail-details/liguria-osm-sestri-levante-monte-capenardo.js?v=e741f7583f88",
+        "liguria-osm-san-benedetto-aia-del-cane": "data/trail-details/liguria-osm-san-benedetto-aia-del-cane.js?v=cc413cd2fad7",
+        "liguria-osm-sella-rifugio-ciae": "data/trail-details/liguria-osm-sella-rifugio-ciae.js?v=2d409296672c",
+        "liguria-osm-rapallo-monte-pegge": "data/trail-details/liguria-osm-rapallo-monte-pegge.js?v=10d104c5b400",
+        "liguria-osm-montepegli-monte-pegge": "data/trail-details/liguria-osm-montepegli-monte-pegge.js?v=9d4b26686ad5",
+        "liguria-osm-passo-del-bocco-di-bargone-bargone": "data/trail-details/liguria-osm-passo-del-bocco-di-bargone-bargone.js?v=b6848ba99a87"
       },
       "water": "data/regions/liguria-water.geojson",
       "hutsBars": "data/regions/liguria-huts-bars.geojson",
@@ -6882,6 +6889,13 @@
     "liguria-san-romolo-monte-bignone": "liguria",
     "apennines-levaglie-tarsogno-localita-la-breva-853a": "liguria",
     "apennines-casone-vaserdi-albareto-846": "liguria",
+    "liguria-osm-lavagna-monte-capenardo": "liguria",
+    "liguria-osm-sestri-levante-monte-capenardo": "liguria",
+    "liguria-osm-san-benedetto-aia-del-cane": "liguria",
+    "liguria-osm-sella-rifugio-ciae": "liguria",
+    "liguria-osm-rapallo-monte-pegge": "liguria",
+    "liguria-osm-montepegli-monte-pegge": "liguria",
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": "liguria",
     "osttirol-rundwanderung-schloss-weissenstein": "tyrol",
     "osttirol-naturkraftweg-umbalfaelle": "tyrol",
     "osttirol-kulturweg-koednitz": "tyrol",
@@ -11695,6 +11709,13 @@
     "provence-sentier-littoral-miramar-vieux-salins": "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures",
     "provence-lac-du-trapan-bormes": "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas",
     "provence-sainte-christine-cuers": "sainte-christine-loop-from-the-chapels-car-park-cuers",
+    "liguria-osm-lavagna-monte-capenardo": "lavagna-to-monte-capenardo",
+    "liguria-osm-sestri-levante-monte-capenardo": "sestri-levante-to-monte-capenardo",
+    "liguria-osm-san-benedetto-aia-del-cane": "san-benedetto-to-aia-del-cane",
+    "liguria-osm-sella-rifugio-ciae": "sella-to-rifugio-ciae",
+    "liguria-osm-rapallo-monte-pegge": "rapallo-to-monte-pegge",
+    "liguria-osm-montepegli-monte-pegge": "montepegli-to-monte-pegge",
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": "passo-del-bocco-di-bargone-to-bargone",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -15547,6 +15568,13 @@
     "coast-path-from-plage-miramar-along-the-vieux-salins-dhyeres-la-londe-les-maures": "provence-sentier-littoral-miramar-vieux-salins",
     "lac-du-trapan-loop-from-the-dam-car-park-bormes-les-mimosas": "provence-lac-du-trapan-bormes",
     "sainte-christine-loop-from-the-chapels-car-park-cuers": "provence-sainte-christine-cuers",
+    "lavagna-to-monte-capenardo": "liguria-osm-lavagna-monte-capenardo",
+    "sestri-levante-to-monte-capenardo": "liguria-osm-sestri-levante-monte-capenardo",
+    "san-benedetto-to-aia-del-cane": "liguria-osm-san-benedetto-aia-del-cane",
+    "sella-to-rifugio-ciae": "liguria-osm-sella-rifugio-ciae",
+    "rapallo-to-monte-pegge": "liguria-osm-rapallo-monte-pegge",
+    "montepegli-to-monte-pegge": "liguria-osm-montepegli-monte-pegge",
+    "passo-del-bocco-di-bargone-to-bargone": "liguria-osm-passo-del-bocco-di-bargone-bargone",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

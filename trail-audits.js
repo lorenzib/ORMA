@@ -305118,6 +305118,483 @@
       ],
       startPoint: { lat: 43.115793, lng: 6.244894, label: "The west end of Plage Miramar, parking Baie des Isles (La Londe-les-Maures), the published start" },
       desc: "A flat there-and-back on the coast path from Plage Miramar along the Vieux Salins d’Hyères, with flamingos in the salt pans and views of Porquerolles: 7.0 km, 2 h as the Méditerranée Porte des Maures tourist office lists."
+    },
+    'liguria-osm-lavagna-monte-capenardo': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “401: Lavagna – Monte Capenardo”, drawn there and back on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Lavagna, Sestri Levante (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 2.0 km of quiet lanes (33%); the rest path and track. OSM sac_scale: 2.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 401 (relation 7077334, register code GGEB40108PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 6.0 km one way, chained with no gaps and drawn from the other end, so it starts at Lavagna; figures measured by ORMA (EU-DEM 25 m: 10 to 670 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Lavagna – Monte Capenardo (Lavagna, Sestri Levante)",
+      distance: 12.03,
+      elevation: 690,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 401 runs one way, from Lavagna to Monte Capenardo (6.0 km). ORMA walks it there and back on the same path: 12.0 km with 690 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Lavagna. Path 401 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 401 to Monte Capenardo. Come back the same way.",
+        "switches": "Path 401 waymarks from Lavagna; Monte Capenardo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 401 (relation 7077334), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7077334",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6 km from Lavagna, where path 401 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 55 OSM ways along the published line out and back, 12 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 401 from Lavagna to Monte Capenardo, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 401 one way: 6.0 km from Lavagna (about 10 m) to Monte Capenardo (about 670 m), grade E. There and back on the same path: 12.0 km with 690 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 401 (relation 7077334), 401: Lavagna – Monte Capenardo",
+          "Comune di Lavagna: Regolamento Comunale di Polizia Urbana, CC delibera n. 59 del 30/11/2023, Art. 31 c.3: “Nel condurre all'aperto, sulla pubblica via, ovvero nelle aree condominiali, i cani devono essere tenuti al guinzaglio da persona capace di custodirli”",
+          "Comune di Sestri Levante: Comune di Sestri Levante, Regolamento di Polizia Urbana art. 44 and ordinanza 40/2023: dogs on a lead in public areas, as reported on the commune’s own news page (the texts themselves are not online)",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 2.3 km of path 401 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 2.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 401, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Lavagna (about 10 m) to Monte Capenardo (about 670 m), between 10 m and 670 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Lavagna’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
+      tips: "Start at Lavagna: 6.0 km and about 680 m up to Monte Capenardo, then the same way back, about 5 h 10 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 401: 401: Lavagna – Monte Capenardo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7077334" },
+        { label: "Comune di Lavagna: Regolamento di Polizia Urbana", url: "https://comune.lavagna.ge.it/wp-content/uploads/2025/04/Regolamento-Comunale-di-Polizia-urbana.pdf" },
+        { label: "Comune di Sestri Levante: news on the dog rules (Polizia Urbana art. 44, ordinance 40/2023)", url: "https://www.comune.sestri-levante.ge.it/novita/controlli-in-borghese-sulle-norme-per-la-detenzione-di-animali-domestici-in-area-pubblica/" },
+        { label: "OpenStreetMap hiking route 401 (relation 7077334), the waymarked line", url: "https://www.openstreetmap.org/relation/7077334" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.307703, lng: 9.349662, label: "Lavagna, where path 401 starts" },
+      desc: "Path 401 from Lavagna to Monte Capenardo, through the woods and open slopes of the hills above the Tigullio: 12.0 km there and back with 690 m of climb, about 5 h 10."
+    },
+    'liguria-osm-sestri-levante-monte-capenardo': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “403: Sestri Levante – Monte Capenardo”, drawn there and back on 51 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Sestri Levante, Lavagna (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.4 km of quiet lanes (25%); the rest path and track. OSM sac_scale: 0.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 403 (relation 7108162, register code GGEB40333PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 5.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 10 to 670 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sestri Levante – Monte Capenardo (Sestri Levante, Lavagna)",
+      distance: 10.96,
+      elevation: 726,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 403 runs one way, from Sestri Levante to Monte Capenardo (5.5 km). ORMA walks it there and back on the same path: 11.0 km with 726 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sestri Levante. Path 403 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 403 to Monte Capenardo. Come back the same way.",
+        "switches": "Path 403 waymarks from Sestri Levante; Monte Capenardo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 403 (relation 7108162), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7108162",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.5 km from Sestri Levante, where path 403 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 51 OSM ways along the published line out and back, 10.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 403 from Sestri Levante to Monte Capenardo, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 403 one way: 5.5 km from Sestri Levante (about 20 m) to Monte Capenardo (about 670 m), grade E. There and back on the same path: 11.0 km with 726 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 403 (relation 7108162), 403: Sestri Levante – Monte Capenardo",
+          "Comune di Sestri Levante: Comune di Sestri Levante, Regolamento di Polizia Urbana art. 44 and ordinanza 40/2023: dogs on a lead in public areas, as reported on the commune’s own news page (the texts themselves are not online)",
+          "Comune di Lavagna: Regolamento Comunale di Polizia Urbana, CC delibera n. 59 del 30/11/2023, Art. 31 c.3: “Nel condurre all'aperto, sulla pubblica via, ovvero nelle aree condominiali, i cani devono essere tenuti al guinzaglio da persona capace di custodirli”",
+          "OpenStreetMap ways along the board’s line (51 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.6 km of path 403 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 403, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Sestri Levante (about 20 m) to Monte Capenardo (about 670 m), between 10 m and 670 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Sestri Levante requires a lead in public areas (Polizia Urbana art. 44 and ordinance 40/2023, as the commune itself reports).",
+      tips: "Start at Sestri Levante: 5.5 km and about 690 m up to Monte Capenardo, then the same way back, about 5 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 403: 403: Sestri Levante – Monte Capenardo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7108162" },
+        { label: "Comune di Sestri Levante: news on the dog rules (Polizia Urbana art. 44, ordinance 40/2023)", url: "https://www.comune.sestri-levante.ge.it/novita/controlli-in-borghese-sulle-norme-per-la-detenzione-di-animali-domestici-in-area-pubblica/" },
+        { label: "Comune di Lavagna: Regolamento di Polizia Urbana", url: "https://comune.lavagna.ge.it/wp-content/uploads/2025/04/Regolamento-Comunale-di-Polizia-urbana.pdf" },
+        { label: "OpenStreetMap hiking route 403 (relation 7108162), the waymarked line", url: "https://www.openstreetmap.org/relation/7108162" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.276981, lng: 9.405478, label: "Sestri Levante, where path 403 starts" },
+      desc: "Path 403 from Sestri Levante to Monte Capenardo, through the woods and open slopes of the hills above the Tigullio: 11.0 km there and back with 726 m of climb, about 5 h 15."
+    },
+    'liguria-osm-san-benedetto-aia-del-cane': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “505: Aia del Cane – San Benedetto”, drawn there and back on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Riccò del Golfo di Spezia (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 50 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.1 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 1.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 505 (relation 3943655, register code GSPA50509PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 4.1 km one way, chained with no gaps and drawn from the other end, so it starts at San Benedetto; figures measured by ORMA (EU-DEM 25 m: 240 to 690 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "San Benedetto – Aia del Cane (Riccò del Golfo di Spezia)",
+      distance: 8.23,
+      elevation: 505,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 505 runs one way, from San Benedetto to Aia del Cane (4.1 km). ORMA walks it there and back on the same path: 8.2 km with 505 m of climb, about 3 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at San Benedetto. Path 505 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 505 to Aia del Cane. Come back the same way.",
+        "switches": "Path 505 waymarks from San Benedetto; Aia del Cane; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 505 (relation 3943655), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3943655",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.1 km from San Benedetto, where path 505 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 41 OSM ways along the published line out and back, 8.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 505 from San Benedetto to Aia del Cane, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 505 one way: 4.1 km from San Benedetto (about 240 m) to Aia del Cane (about 690 m), grade E. There and back on the same path: 8.2 km with 505 m of climb in all, about 3 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.1 km, 510 m of climb, 2:15 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 505 (relation 3943655), 505: Aia del Cane – San Benedetto",
+          "Comune di Riccò del Golfo di Spezia: Regolamento comunale sulla detenzione e la tutela degli animali (page updated 12-02-2026; deliberation not shown in the text), Art. 18 c.1 a): “utilizzare sempre il guinzaglio ad una misura non superiore a mt 1,50 durante la conduzione dell'animale nelle aree urbane e nei luoghi aperti al pubblico”",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km of path 505 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","The path crosses or briefly follows a road (about 50 m): keep your dog on a short lead there"],
+      terrainType: "Path and stone steps",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and stone steps on path 505, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from San Benedetto (about 240 m) to Aia del Cane (about 690 m), between 240 m and 690 m, past Quaratica and Sella del Termo.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Riccò del Golfo di Spezia’s regolamento sugli animali requires a lead in public places, paths included.",
+      tips: "Start at San Benedetto: 4.1 km and about 470 m up to Aia del Cane, then the same way back, about 3 h 45 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 505: 505: Aia del Cane – San Benedetto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3943655" },
+        { label: "Comune di Riccò del Golfo di Spezia: regolamento sugli animali", url: "https://www.comune.riccodelgolfo.sp.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_56.html" },
+        { label: "OpenStreetMap hiking route 505 (relation 3943655), the waymarked line", url: "https://www.openstreetmap.org/relation/3943655" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.133228, lng: 9.773722, label: "San Benedetto, where path 505 starts" },
+      desc: "Path 505 from San Benedetto to Aia del Cane, through the woods and open slopes of the lower Val di Vara: 8.2 km there and back with 505 m of climb, about 3 h 45."
+    },
+    'liguria-osm-sella-rifugio-ciae': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “353C: Rifugio Ciaè – Sella”, drawn there and back on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Sant’Olcese, Montoggio (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.0 km of quiet lanes (24%); the rest path and track. OSM sac_scale: 1.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 353C (relation 3631073, register code GGEA35303CE, kept by the Club Alpino Italiano (CAI)), 4.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 250 to 720 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sella – Rifugio Ciaè (Sant'Olcese, Montoggio)",
+      distance: 7.91,
+      elevation: 493,
+      hours: '3.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 353C runs one way, from Sella to Rifugio Ciaè (4.0 km). ORMA walks it there and back on the same path: 7.9 km with 493 m of climb, about 3 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sella. Path 353C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 353C to Rifugio Ciaè. Come back the same way.",
+        "switches": "Path 353C waymarks from Sella; Rifugio Ciaè; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 353C (relation 3631073), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/3631073",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4 km from Sella, where path 353C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 29 OSM ways along the published line out and back, 7.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 353C from Sella to Rifugio Ciaè, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 353C one way: 4.0 km from Sella (about 720 m) to Rifugio Ciaè (about 250 m), grade E. There and back on the same path: 7.9 km with 493 m of climb in all, about 3 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 3.9 km, 495 m of climb, 1:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 353C (relation 3631073), 353C: Rifugio Ciaè – Sella",
+          "Comune di Montoggio: Regolamento di Polizia Urbana, art. 12: “in luogo pubblico o aperto al pubblico o di pubblico uso [...] è fatto obbligo a detentori di cani di utilizzare il guinzaglio”",
+          "No commune dog rule found online for Sant’Olcese, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of path 353C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path, forest track and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path, forest track and quiet lanes on path 353C, waymarked by the Club Alpino Italiano (CAI), grade E: from Sella (about 720 m) to Rifugio Ciaè (about 250 m), between 250 m and 720 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Montoggio’s Regolamento di Polizia Urbana requires a lead in all public places, paths included (art. 12), and a muzzle for medium and large dogs.",
+      tips: "Start at Sella: 4.0 km and about 10 m down to Rifugio Ciaè, then the same way back, about 3 h 35 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 353C: 353C: Rifugio Ciaè – Sella (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3631073" },
+        { label: "Comune di Montoggio: Regolamento di Polizia Urbana", url: "https://comune.montoggio.ge.it/documento_pubblico/regolamento-polizia-urbana/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 353C (relation 3631073), the waymarked line", url: "https://www.openstreetmap.org/relation/3631073" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.500238, lng: 9.000344, label: "Sella, where path 353C starts" },
+      desc: "Path 353C from Sella to Rifugio Ciaè, through the woods and open slopes of the hills above Genoa: 7.9 km there and back with 493 m of climb, about 3 h 35."
+    },
+    'liguria-osm-rapallo-monte-pegge': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “127: Rapallo – Monte Pegge”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Rapallo (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.1 km of quiet lanes (22%); the rest path and track. OSM sac_scale: 3.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 127 (relation 395356, register code GGEB12727PE, kept by the Comune di Rapallo), 5.2 km one way, chained with no gaps and drawn from the other end, so it starts at Rapallo; figures measured by ORMA (EU-DEM 25 m: 10 to 720 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rapallo – Monte Pegge (Rapallo)",
+      distance: 10.47,
+      elevation: 732,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 127 runs one way, from Rapallo to Monte Pegge (5.2 km). ORMA walks it there and back on the same path: 10.5 km with 732 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Rapallo. Path 127 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 127 past Passo San Quirico to Monte Pegge. Come back the same way.",
+        "switches": "Path 127 waymarks from Rapallo; Passo San Quirico; Monte Pegge; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 127 (relation 395356), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/395356",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 5.2 km from Rapallo, where path 127 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 10.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 127 from Rapallo to Monte Pegge, as the Comune di Rapallo numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 127 one way: 5.2 km from Rapallo (about 10 m) to Monte Pegge (about 720 m), grade E. There and back on the same path: 10.5 km with 732 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 5.572 km, 747 m of climb, 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 127 (relation 395356), 127: Rapallo – Monte Pegge",
+          "Comune di Rapallo: Regolamento Comunale per la tutela, detenzione e circolazione di animali, Del. C.C. n. 105 del 24/03/2005 (Città di Rapallo, Ufficio Politiche Animali), Art. 15 (Conduzione e accesso ai giardini ed aree pubbliche); see also art. 14 (public transport) and art. 18 (dog areas): “Ai cani al guinzaglio accompagnati dal proprietario o da altro detentore è consentito l'accesso a tutte le aree pubbliche e di uso pubblico, compresi i giardini, salvo diversa segnalazione in loco.” (copy published by ENPA Genova; the commune’s own transparency page is behind a bot check)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.3 km of path 127 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 127, waymarked by the Comune di Rapallo, grade E: from Rapallo (about 10 m) to Monte Pegge (about 720 m), between 10 m and 720 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Rapallo’s animal regulation lets dogs into public areas only on a lead, paths included.",
+      tips: "Start at Rapallo: 5.2 km and about 720 m up to Monte Pegge, then the same way back, about 5 h 15 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 127: 127: Rapallo – Monte Pegge (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/395356" },
+        { label: "Comune di Rapallo: regolamento sugli animali, art. 15 (ENPA Genova copy)", url: "https://www.enpagenova.org/wp/wp-content/uploads/2014/02/RE_Rapallo.pdf" },
+        { label: "OpenStreetMap hiking route 127 (relation 395356), the waymarked line", url: "https://www.openstreetmap.org/relation/395356" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.351497, lng: 9.230987, label: "Rapallo, where path 127 starts" },
+      desc: "Path 127 from Rapallo to Monte Pegge, through the woods and open slopes of the hills above the Tigullio: 10.5 km there and back with 732 m of climb, about 5 h 15."
+    },
+    'liguria-osm-montepegli-monte-pegge': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “Montepegli – Monte Pegge”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Rapallo, Coreglia Ligure (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route  (relation 15621986, kept by the Federazione Italiana Escursionismo (FIE)), 3.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 320 to 720 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Montepegli – Monte Pegge (Rapallo, Coreglia Ligure)",
+      distance: 6.56,
+      elevation: 403,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Montepegli to Monte Pegge (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 403 m of climb, about 3 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Montepegli. The waymarked path starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of the waymarked path to Monte Pegge. Come back the same way.",
+        "switches": "The waymarked path waymarks from Montepegli; Monte Pegge; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route (relation 15621986), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15621986",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.3 km from Montepegli, where the waymarked path starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of the waymarked path from Montepegli to Monte Pegge, as the Federazione Italiana Escursionismo (FIE) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.3 km from Montepegli (about 320 m) to Monte Pegge (about 720 m), grade E. There and back on the same path: 6.6 km with 403 m of climb in all, about 3 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route (relation 15621986), Montepegli – Monte Pegge",
+          "Comune di Rapallo: Regolamento Comunale per la tutela, detenzione e circolazione di animali, Del. C.C. n. 105 del 24/03/2005 (Città di Rapallo, Ufficio Politiche Animali), Art. 15 (Conduzione e accesso ai giardini ed aree pubbliche); see also art. 14 (public transport) and art. 18 (dog areas): “Ai cani al guinzaglio accompagnati dal proprietario o da altro detentore è consentito l'accesso a tutte le aree pubbliche e di uso pubblico, compresi i giardini, salvo diversa segnalazione in loco.” (copy published by ENPA Genova; the commune’s own transparency page is behind a bot check)",
+          "No commune dog rule found online for Coreglia Ligure, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.2 km of the waymarked path is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path on the waymarked path, waymarked by the Federazione Italiana Escursionismo (FIE), grade E: from Montepegli (about 320 m) to Monte Pegge (about 720 m), between 320 m and 720 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead: Rapallo’s animal regulation lets dogs into public areas only on a lead, paths included.",
+      tips: "Start at Montepegli: 3.3 km and about 400 m up to Monte Pegge, then the same way back, about 3 h in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Waymarked path: Montepegli – Monte Pegge (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15621986" },
+        { label: "Comune di Rapallo: regolamento sugli animali, art. 15 (ENPA Genova copy)", url: "https://www.enpagenova.org/wp/wp-content/uploads/2014/02/RE_Rapallo.pdf" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route (relation 15621986), the waymarked line", url: "https://www.openstreetmap.org/relation/15621986" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.387883, lng: 9.22131, label: "Montepegli, where the waymarked path starts" },
+      desc: "The waymarked path from Montepegli to Monte Pegge, through the woods and open slopes of the hills above the Tigullio: 6.6 km there and back with 403 m of climb, about 3 h."
+    },
+    'liguria-osm-passo-del-bocco-di-bargone-bargone': {
+      // Hand audit: 19 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 7).
+      // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “406: Passo del Bocco di Bargone – Bargone”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Casarza Ligure (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (15%); the rest path and track. OSM sac_scale: 3.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 406 (relation 6818282, register code GGEB40607PE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 4.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 300 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Passo del Bocco di Bargone – Bargone (Casarza Ligure)",
+      distance: 8.65,
+      elevation: 609,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 406 runs one way, from Passo del Bocco di Bargone to Bargone (4.3 km). ORMA walks it there and back on the same path: 8.7 km with 609 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Passo del Bocco di Bargone. Path 406 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 406 to Bargone. Come back the same way.",
+        "switches": "Path 406 waymarks from Passo del Bocco di Bargone; Bargone; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 406 (relation 6818282), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/6818282",
+            "authority": "Regione Liguria’s path register (Rete Escursionistica Ligure), whose paths the CAI, the FIE and the parks waymark",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-19"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-19',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.3 km from Passo del Bocco di Bargone, where path 406 starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 406 from Passo del Bocco di Bargone to Bargone, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 406 one way: 4.3 km from Passo del Bocco di Bargone (about 300 m) to Bargone (about 900 m), grade E. There and back on the same path: 8.7 km with 609 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 4.3 km, 610 m of climb, 2:00 h one way."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 406 (relation 6818282), 406: Passo del Bocco di Bargone – Bargone",
+          "No commune dog rule found online for Casarza Ligure, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-19'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.4 km of path 406 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed","About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass"],
+      terrainType: "Path and quiet lanes",
+      shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
+      terrainDescription: "Path and quiet lanes on path 406, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Passo del Bocco di Bargone (about 300 m) to Bargone (about 900 m), between 300 m and 910 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Casarza Ligure publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Passo del Bocco di Bargone: 4.3 km and about 610 m up to Bargone, then the same way back, about 4 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 406: 406: Passo del Bocco di Bargone – Bargone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6818282" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 406 (relation 6818282), the waymarked line", url: "https://www.openstreetmap.org/relation/6818282" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.299264, lng: 9.479812, label: "Passo del Bocco di Bargone, where path 406 starts" },
+      desc: "Path 406 from Passo del Bocco di Bargone to Bargone, through the woods and open slopes of the hills behind Moneglia: 8.7 km there and back with 609 m of climb, about 4 h 20."
     }
   };
 

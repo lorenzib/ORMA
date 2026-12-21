@@ -6701,6 +6701,11 @@
       "noSunShare": 0,
       "points": 18
     },
+    "liguria-osm-lavagna-monte-capenardo": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-le-grazie-la-martina": {
       "hours": 6.7,
       "noSunShare": 0,
@@ -6781,6 +6786,11 @@
       "noSunShare": 0,
       "points": 8
     },
+    "liguria-osm-montepegli-monte-pegge": {
+      "hours": 7.8,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-montoggio-casa-teitin": {
       "hours": 4.7,
       "noSunShare": 0,
@@ -6823,6 +6833,11 @@
     },
     "liguria-osm-passo-dei-giovi-pendici-ovest-del-bric-montaldo": {
       "hours": 7.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-passo-del-bocco-di-bargone-bargone": {
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },
@@ -6911,6 +6926,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "liguria-osm-rapallo-monte-pegge": {
+      "hours": 8.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "liguria-osm-rebocco-sant-anna": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -6958,6 +6978,11 @@
     },
     "liguria-osm-s-anna-ponte-negrone": {
       "hours": 6.4,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-san-benedetto-aia-del-cane": {
+      "hours": 4.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -7068,6 +7093,16 @@
     },
     "liguria-osm-santuario-dell-acquasanta-pietra-di-issel": {
       "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-sella-rifugio-ciae": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "liguria-osm-sestri-levante-monte-capenardo": {
+      "hours": 8.4,
       "noSunShare": 0,
       "points": 20
     },
