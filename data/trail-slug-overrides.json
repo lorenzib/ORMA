@@ -19627,6 +19627,121 @@
       "name": "Baite Caronno from Vedello",
       "slug": "baite-caronno-from-vedello",
       "gloss": "waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way"
+    },
+    "provence-colle-basse-le-bar-sur-loup": {
+      "name": "Colle Basse from Le Bar-sur-Loup",
+      "slug": "colle-basse-from-le-bar-sur-loup",
+      "gloss": "a there-and-back from Le Bar-sur-Loup on the GR along the Canal du Loup and up the Chemin du Paradis to Gourdon, then on to the top of Colle Basse"
+    },
+    "provence-croix-de-cabris-cabris": {
+      "name": "Croix de Cabris from Cabris",
+      "slug": "croix-de-cabris-from-cabris",
+      "gloss": "a short there-and-back from Cabris on the GR, along two lanes and an unpaved track past a tumulus to the Croix de Cabris"
+    },
+    "provence-mont-gros-roquebrune-cap-martin": {
+      "name": "Mont Gros from Roquebrune-Cap-Martin",
+      "slug": "mont-gros-from-roquebrune-cap-martin",
+      "gloss": "a there-and-back from a car park above Roquebrune-Cap-Martin on the GR, along a track and a path to Mont Gros"
+    },
+    "provence-eglise-sainte-rosalie-cantaron": {
+      "name": "Église Sainte-Rosalie from Cantaron",
+      "slug": "eglise-sainte-rosalie-from-cantaron",
+      "gloss": "a there-and-back from a car park in Cantaron on the GR, over the Baisse de Bordinas and along hill paths to the Église Sainte-Rosalie"
+    },
+    "provence-eglise-saint-michel-seranon": {
+      "name": "Église Saint-Michel from Séranon",
+      "slug": "eglise-saint-michel-from-seranon",
+      "gloss": "a short there-and-back from Séranon on the GR 406, along paths and the Chemin de Curnier past the Chapelle Sainte-Brigitte to the ruined Église Saint-Michel"
+    },
+    "provence-chapelle-saint-martin-saint-vallier-de-thiey": {
+      "name": "Chapelle Saint-Martin from Saint-Vallier-de-Thiey",
+      "slug": "chapelle-saint-martin-from-saint-vallier-de-thiey",
+      "gloss": "a there-and-back from a car park at Saint-Vallier-de-Thiey on the GR 406, along the Chemin de la Siagne and the old Route Napoléon track to the Chapelle Saint-Martin"
+    },
+    "provence-belvedere-du-chateau-valderoure": {
+      "name": "Belvédère du Château from Valderoure",
+      "slug": "belvedere-du-chateau-from-valderoure",
+      "gloss": "a there-and-back from Valderoure on the GR 510, along a dirt track and a path to the ruined Église Saint-Michel and the Belvédère du Château"
+    },
+    "provence-vue-sur-la-vallee-de-collongues-sallagriffon": {
+      "name": "Vue sur la vallée de Collongues from Sallagriffon",
+      "slug": "vue-sur-la-vallee-de-collongues-from-sallagriffon",
+      "gloss": "a there-and-back on the GR 510 from Sallagriffon over the Montagne des Miolans and along forest tracks to the viewpoint over the valley at Collongues"
+    },
+    "provence-pont-du-riolan-sallagriffon": {
+      "name": "Pont du Riolan from Sallagriffon",
+      "slug": "pont-du-riolan-from-sallagriffon",
+      "gloss": "a short there-and-back on the GR 510 from Sallagriffon past the Oratoire St Antoine and along forest tracks to the Pont du Riolan viewpoint"
+    },
+    "provence-eglise-saint-pierre-saint-antonin": {
+      "name": "Église Saint-Pierre de La Penne from Saint-Antonin",
+      "slug": "eglise-saint-pierre-de-la-penne-from-saint-antonin",
+      "gloss": "a there-and-back on the GR 510 from Saint-Antonin on hill paths and quiet lanes past the Château de la Penne to the Église Saint-Pierre in the village of La Penne"
+    },
+    "provence-chapelle-notre-dame-du-plan-besseuges": {
+      "name": "Chapelle Notre-Dame-du-Plan from the Hameau de Besseuges",
+      "slug": "chapelle-notre-dame-du-plan-from-the-hameau-de-besseuges",
+      "gloss": "a there-and-back on the GR 510 from the Hameau de Besseuges over the Col de Besseuges and down a long track to La Penne and its Chapelle Notre-Dame-du-Plan"
+    },
+    "provence-eglise-saint-antoine-ermite-cuebris": {
+      "name": "Église Saint-Antoine-Ermite de Saint-Antonin from Cuébris",
+      "slug": "eglise-saint-antoine-ermite-de-saint-antonin-from-cuebris",
+      "gloss": "a there-and-back on the GR 510 from Cuébris over the Baisse des Gauthiers on long earth paths to the church of the hill village of Saint-Antonin"
+    },
+    "provence-chabanas-puget-rostang": {
+      "name": "Chabanas from Puget-Rostang",
+      "slug": "chabanas-from-puget-rostang",
+      "gloss": "a there-and-back on the GR 510 from the village of Puget-Rostang past the Sainte-Catherine shrine and up a long mountain path to the summit of Chabanas"
+    },
+    "provence-col-de-mairola-rigaud": {
+      "name": "Col de Mairola from Rigaud",
+      "slug": "col-de-mairola-from-rigaud",
+      "gloss": "a there-and-back on the GR 510 from the hill village of Rigaud on a track and a long climbing path to the Col de Mairola"
+    },
+    "provence-baisse-du-pape-col-de-braus": {
+      "name": "Baisse du Pape from the Col de Braus",
+      "slug": "baisse-du-pape-from-the-col-de-braus",
+      "gloss": "a short there-and-back on the GR 510 from the Col de Braus along a hill path and a track past Mont Scardélans to the Baisse du Pape"
+    },
+    "provence-chapelle-saint-jean-baptiste-la-tour": {
+      "name": "Chapelle Saint-Jean-Baptiste from La Tour",
+      "slug": "chapelle-saint-jean-baptiste-from-la-tour",
+      "gloss": "a there-and-back from La Tour on the GR 510, along a hillside path to the Chapelle Saint-Jean-Baptiste"
+    },
+    "provence-eglise-saint-pierre-auvare-puget-rostang": {
+      "name": "Église Saint-Pierre in Auvare from Puget-Rostang",
+      "slug": "eglise-saint-pierre-in-auvare-from-puget-rostang",
+      "gloss": "a there-and-back from Puget-Rostang on the GR 510, along the Chemin du Facteur path to the church of Auvare"
+    },
+    "provence-eglise-saint-cesaire-le-content": {
+      "name": "Église Saint-Césaire from Le Content",
+      "slug": "eglise-saint-cesaire-from-le-content",
+      "gloss": "a there-and-back from the hamlet of Le Content on the GR 510, on hill paths past the Canal de la Siagne up to the church of Saint-Cézaire-sur-Siagne"
+    },
+    "provence-belvedere-des-chamois-roya": {
+      "name": "Belvédère des Chamois from Roya",
+      "slug": "belvedere-des-chamois-from-roya",
+      "gloss": "a there-and-back from the hamlet of Roya on the GR from Saint-Étienne-de-Tinée to Nice, up a long mountain path over the Col du Blainon to the Belvédère des Chamois"
+    },
+    "provence-col-du-blainon-saint-etienne-de-tinee": {
+      "name": "Col du Blainon from Saint-Étienne-de-Tinée",
+      "slug": "col-du-blainon-from-saint-etienne-de-tinee",
+      "gloss": "a there-and-back from a car park at about 1,600 m above Saint-Étienne-de-Tinée on the GR to Nice, up the Chemin du Puy, over the Riou d’Auron and on tracks and paths past the Belvédère des Chamois to the Col du Blainon"
+    },
+    "provence-chapelle-des-salettes-levens": {
+      "name": "Chapelle des Salettes from Levens",
+      "slug": "chapelle-des-salettes-from-levens",
+      "gloss": "a there-and-back from a car park in the commune of Levens on the GR from Saint-Étienne-de-Tinée to Nice, on tracks and hill paths to the Chapelle des Salettes"
+    },
+    "provence-chapelle-saint-antoine-du-desert-la-madone": {
+      "name": "Chapelle Saint-Antoine du Désert from La Madone",
+      "slug": "chapelle-saint-antoine-du-desert-from-la-madone",
+      "gloss": "a there-and-back from the hamlet of La Madone in Utelle on the GR from Saint-Étienne-de-Tinée to Nice, through Le Cros d’Utelle and up the Chemin du Cros à Utelle to the Chapelle Saint-Antoine du Désert"
+    },
+    "provence-chapelle-saint-claude-nice": {
+      "name": "Chapelle Saint-Claude from Nice",
+      "slug": "chapelle-saint-claude-from-nice",
+      "gloss": "a there-and-back from the Aire Saint-Michel above Nice on the GR from Saint-Étienne-de-Tinée to Nice, on hill paths past the Cabane des Graus to the Chapelle Saint-Claude in Aspremont"
     }
   }
 }

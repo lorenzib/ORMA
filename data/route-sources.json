@@ -32049,6 +32049,190 @@
       "quote": "OpenStreetMap hiking route 14682650 · ref 251 · from Innesto Sentiero 254 · to Passo Scaletta · source survey:CAI;REL;survey:CAIOSM · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "provence-colle-basse-le-bar-sur-loup": {
+      "url": "https://www.openstreetmap.org/relation/15966600",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Cipières – Mandelieu",
+      "quote": "Itinéraire balisé «GR, Cipières – Mandelieu» · FFRP (réseau GR) · OpenStreetMap relation 15966600",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-croix-de-cabris-cabris": {
+      "url": "https://www.openstreetmap.org/relation/15966600",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Cipières – Mandelieu",
+      "quote": "Itinéraire balisé «GR, Cipières – Mandelieu» · FFRP (réseau GR) · OpenStreetMap relation 15966600",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-mont-gros-roquebrune-cap-martin": {
+      "url": "https://www.openstreetmap.org/relation/11862674",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Roquebrune – Cipières",
+      "quote": "Itinéraire balisé «GR, Roquebrune – Cipières» · FFRP (réseau GR) · OpenStreetMap relation 11862674",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-sainte-rosalie-cantaron": {
+      "url": "https://www.openstreetmap.org/relation/11862674",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Roquebrune – Cipières",
+      "quote": "Itinéraire balisé «GR, Roquebrune – Cipières» · FFRP (réseau GR) · OpenStreetMap relation 11862674",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-saint-michel-seranon": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 406 – Route Napoléon à pied",
+      "quote": "Itinéraire balisé «GR 406 – Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-saint-martin-saint-vallier-de-thiey": {
+      "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 406 – Route Napoléon à pied",
+      "quote": "Itinéraire balisé «GR 406 – Route Napoléon à pied» · FFRP · OpenStreetMap relation 6062350",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-belvedere-du-chateau-valderoure": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 510 – Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «GR 510 – Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-vue-sur-la-vallee-de-collongues-sallagriffon": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-pont-du-riolan-sallagriffon": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-saint-pierre-saint-antonin": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-notre-dame-du-plan-besseuges": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-saint-antoine-ermite-cuebris": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chabanas-puget-rostang": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-col-de-mairola-rigaud": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-baisse-du-pape-col-de-braus": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-saint-jean-baptiste-la-tour": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 510 – Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «GR 510 – Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-saint-pierre-auvare-puget-rostang": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 510 – Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «GR 510 – Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-eglise-saint-cesaire-le-content": {
+      "url": "https://www.openstreetmap.org/relation/2366584",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR 510 – Sentier des Huit Vallées",
+      "quote": "Itinéraire balisé «GR 510 – Sentier des Huit Vallées» · FFRP · OpenStreetMap relation 2366584",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-belvedere-des-chamois-roya": {
+      "url": "https://www.openstreetmap.org/relation/18813517",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Saint-Étienne-de-Tinée – Nice",
+      "quote": "Itinéraire balisé «GR, Saint-Étienne-de-Tinée – Nice» · FFRP (réseau GR) · OpenStreetMap relation 18813517",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-col-du-blainon-saint-etienne-de-tinee": {
+      "url": "https://www.openstreetmap.org/relation/18813517",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Saint-Étienne-de-Tinée – Nice",
+      "quote": "Itinéraire balisé «GR, Saint-Étienne-de-Tinée – Nice» · FFRP (réseau GR) · OpenStreetMap relation 18813517",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-des-salettes-levens": {
+      "url": "https://www.openstreetmap.org/relation/18813517",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Saint-Étienne-de-Tinée – Nice",
+      "quote": "Itinéraire balisé «GR, Saint-Étienne-de-Tinée – Nice» · FFRP (réseau GR) · OpenStreetMap relation 18813517",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-saint-antoine-du-desert-la-madone": {
+      "url": "https://www.openstreetmap.org/relation/18813517",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Saint-Étienne-de-Tinée – Nice",
+      "quote": "Itinéraire balisé «GR, Saint-Étienne-de-Tinée – Nice» · FFRP (réseau GR) · OpenStreetMap relation 18813517",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
+    },
+    "provence-chapelle-saint-claude-nice": {
+      "url": "https://www.openstreetmap.org/relation/18813517",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Saint-Étienne-de-Tinée – Nice",
+      "quote": "Itinéraire balisé «GR, Saint-Étienne-de-Tinée – Nice» · FFRP (réseau GR) · OpenStreetMap relation 18813517",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-20T22:00:00.000Z"
     }
   }
 }

@@ -42306,6 +42306,18 @@
         "highPoint": 836
       }
     },
+    "provence-baisse-du-pape-col-de-braus": {
+      "highPoint": 1106,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1106
+      }
+    },
     "provence-balade-de-l-observatoire": {
       "highPoint": 635,
       "snow": {
@@ -42400,6 +42412,34 @@
         ],
         "likelihood": "occasional",
         "highPoint": 738
+      }
+    },
+    "provence-belvedere-des-chamois-roya": {
+      "highPoint": 2013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2013
+      }
+    },
+    "provence-belvedere-du-chateau-valderoure": {
+      "highPoint": 1290,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1290
       }
     },
     "provence-bergerie-de-marignol-moustiers-sainte-marie": {
@@ -42642,6 +42682,30 @@
         "highPoint": 331
       }
     },
+    "provence-chabanas-puget-rostang": {
+      "highPoint": 1478,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1478
+      }
+    },
+    "provence-chapelle-des-salettes-levens": {
+      "highPoint": 756,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 756
+      }
+    },
     "provence-chapelle-du-saint-pilon": {
       "highPoint": 969,
       "snow": {
@@ -42652,6 +42716,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 969
+      }
+    },
+    "provence-chapelle-notre-dame-du-plan-besseuges": {
+      "highPoint": 1076,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1076
       }
     },
     "provence-chapelle-notre-dame-mezel": {
@@ -42666,6 +42742,18 @@
         "highPoint": 746
       }
     },
+    "provence-chapelle-saint-antoine-du-desert-la-madone": {
+      "highPoint": 682,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 682
+      }
+    },
     "provence-chapelle-saint-auxile": {
       "highPoint": 444,
       "snow": {
@@ -42678,6 +42766,30 @@
         "highPoint": 444
       }
     },
+    "provence-chapelle-saint-claude-nice": {
+      "highPoint": 684,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 684
+      }
+    },
+    "provence-chapelle-saint-jean-baptiste-la-tour": {
+      "highPoint": 676,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 676
+      }
+    },
     "provence-chapelle-saint-jean-villars": {
       "highPoint": 757,
       "snow": {
@@ -42688,6 +42800,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 757
+      }
+    },
+    "provence-chapelle-saint-martin-saint-vallier-de-thiey": {
+      "highPoint": 913,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 913
       }
     },
     "provence-chapelle-saint-pons-valbelle": {
@@ -43032,6 +43156,18 @@
         "highPoint": 893
       }
     },
+    "provence-col-de-mairola-rigaud": {
+      "highPoint": 1298,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1298
+      }
+    },
     "provence-col-des-cloches-barles": {
       "highPoint": 1716,
       "snow": {
@@ -43044,6 +43180,34 @@
         ],
         "likelihood": "likely",
         "highPoint": 1716
+      }
+    },
+    "provence-col-du-blainon-saint-etienne-de-tinee": {
+      "highPoint": 2016,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2016
+      }
+    },
+    "provence-colle-basse-le-bar-sur-loup": {
+      "highPoint": 843,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 843
       }
     },
     "provence-combe-de-curnier": {
@@ -43104,6 +43268,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 237
+      }
+    },
+    "provence-croix-de-cabris-cabris": {
+      "highPoint": 716,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 716
       }
     },
     "provence-cucuron-vaugines-pelerinage": {
@@ -43176,6 +43352,78 @@
         ],
         "likelihood": "occasional",
         "highPoint": 765
+      }
+    },
+    "provence-eglise-saint-antoine-ermite-cuebris": {
+      "highPoint": 858,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 858
+      }
+    },
+    "provence-eglise-saint-cesaire-le-content": {
+      "highPoint": 473,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 473
+      }
+    },
+    "provence-eglise-saint-michel-seranon": {
+      "highPoint": 1289,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1289
+      }
+    },
+    "provence-eglise-saint-pierre-auvare-puget-rostang": {
+      "highPoint": 1098,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1098
+      }
+    },
+    "provence-eglise-saint-pierre-saint-antonin": {
+      "highPoint": 853,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 853
+      }
+    },
+    "provence-eglise-sainte-rosalie-cantaron": {
+      "highPoint": 477,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 477
       }
     },
     "provence-elephant-de-pierre-siou-blanc": {
@@ -43928,6 +44176,18 @@
         "highPoint": 1301
       }
     },
+    "provence-mont-gros-roquebrune-cap-martin": {
+      "highPoint": 641,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 641
+      }
+    },
     "provence-mont-lachens-la-bastide": {
       "highPoint": 1664,
       "snow": {
@@ -44376,6 +44636,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 390
+      }
+    },
+    "provence-pont-du-riolan-sallagriffon": {
+      "highPoint": 731,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 731
       }
     },
     "provence-pre-du-bois-verdaches": {
@@ -45184,6 +45456,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 611
+      }
+    },
+    "provence-vue-sur-la-vallee-de-collongues-sallagriffon": {
+      "highPoint": 884,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 884
       }
     },
     "pulfero-cai-723-chiesa-di-santandrea": {

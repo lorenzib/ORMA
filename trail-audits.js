@@ -317887,6 +317887,1506 @@
       ],
       startPoint: { lat: 46.108137, lng: 9.902491, label: "Vedello, Piateda, where waymarked path 251 starts" },
       desc: "Waymarked path 251 from Vedello up across open slopes and pastures past San Agostino, Agneda, Case di Scais and Capanna Messa to Baite Caronno, and back the same way: 11.0 km there and back with 570 m of climb, about 4 h 25."
+    },
+    'provence-colle-basse-le-bar-sur-loup': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Cipières – Mandelieu”, drawn on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 15966600, the GR (red-and-white waymarks) from Cipières to Mandelieu (network nwn, no ref or name on the relation), cut from Le Bar-sur-Loup to the summit of Colle Basse (856 m) at 4.9 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 9.8 km, 478 m and 3:45 h are measured by ORMA on the doubled line, between 421 m and 844 m. Communes: Le Bar-sur-Loup and Gourdon (Alpes-Maritimes). Protected areas: none on the line. Roads: 269 m of tertiary or bigger counting both ways, the Route de Caussols in Gourdon (tertiary, about 120 m each way); lanes 13% of the walk; the rest is the Canal du Loup path and the Chemin du Paradis mule path. OSM: no mountain_hiking (T2) on the line (4.25 km hiking one-way), so no caution line. The line crosses the village of Gourdon at about 3.9 km. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Bar-sur-Loup – Canal du Loup – Chemin du Paradis – Gourdon – Colle Basse (Le Bar-sur-Loup, Gourdon)",
+      distance: 9.8,
+      elevation: 478,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Cipières to Mandelieu: out to Colle Basse and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the GR in Le Bar-sur-Loup, about 240 m from the village centre.",
+        "sequence": "From the start, follow the red-and-white waymarks along the Canal du Loup, a pebbly path, for about 2.2 km. Then take the Chemin du Paradis, a gravel mule path that climbs for about 1.7 km to Gourdon; its last few metres are tarmac. At about 3.9 km you reach the village of Gourdon, by the Château de Gourdon and its cafés and restaurants. Follow the Montée du Village lane for about 150 m and the Route de Caussols, a road with traffic, for about 120 m. At about 4.2 km a short path leads to the Chemin du Colombier, a lane, and the Chemin de la Carraire, for about 360 m together. The last 250 m are a path up to the top of Colle Basse (856 m), about 4.9 km from the start: turn round at Colle Basse and walk back the same way.",
+        "switches": "Canal du Loup path (2.2 km); Chemin du Paradis up to Gourdon (about 3.9 km); Montée du Village and about 120 m of the Route de Caussols; short path, Chemin du Colombier and Chemin de la Carraire; path to Colle Basse (4.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Cipières – Mandelieu (waymarked route, OpenStreetMap relation 15966600)",
+            "url": "https://www.openstreetmap.org/relation/15966600",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chemin du Paradis mule path climbing to Gourdon, or the view from the top of Colle Basse): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.8 km from Le Bar-sur-Loup, on the GR about 240 m from the village centre, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 45 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Le Bar-sur-Loup, follow the red-and-white waymarks of the GR from Cipières to Mandelieu along the Canal du Loup, up the Chemin du Paradis to Gourdon, then on to Colle Basse; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.8 km there and back, 478 m of climb, 3:45 h, between 421 m and 844 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Cipières to Mandelieu in OpenStreetMap (relation 15966600), walked out to Colle Basse and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Cipières – Mandelieu” (OpenStreetMap relation 15966600)",
+          "OpenStreetMap relation 15966600 «GR, Cipières – Mandelieu» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 61,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","In Gourdon the route follows the Route de Caussols, a road with traffic, for about 120 m: keep your dog on a short lead there"],
+      terrainType: "Canal path, mule path, a short village stretch",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "The first part follows the Canal du Loup on a pebbly path, then the old Chemin du Paradis mule path climbs on gravel to the hilltop village of Gourdon. Beyond the village, short lanes and a path lead up to Colle Basse, 856 m.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Gourdon is busy with visitors and the route crosses the village and a short stretch of road: clip the lead on before you reach it. The Chemin du Paradis climbs steadily, so take breaks on warm days.",
+      tips: "Start in Le Bar-sur-Loup: 9.8 km with 478 m of climb, 3:45 h there and back, as measured on the waymarked route. Gourdon, at about 3.9 km, has cafés and restaurants.",
+      sourceLinks: [
+        { label: "GR, Cipières – Mandelieu (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/15966600" },
+        { label: "OpenStreetMap: GR, Cipières – Mandelieu", url: "https://www.openstreetmap.org/relation/15966600" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.702521, lng: 6.985931, label: "Le Bar-sur-Loup, on the GR about 240 m from the village centre" },
+      desc: "A there-and-back from Le Bar-sur-Loup along the Canal du Loup and up the Chemin du Paradis to Gourdon and the top of Colle Basse: 9.8 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-croix-de-cabris-cabris': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Cipières – Mandelieu”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 15966600, the GR (red-and-white waymarks) from Cipières to Mandelieu (network nwn, no ref or name on the relation), cut from Cabris to the tumulus by the Croix de Cabris at 2.18 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 4.4 km, 169 m and 1:30 h are measured by ORMA on the doubled line, between 548 m and 716 m. Communes: Cabris and Saint-Vallier-de-Thiey (Alpes-Maritimes). Protected areas: none on the line. Roads: 64 m of tertiary or bigger counting both ways; lanes 43% of the walk (Chemin des Audides and Chemin du Cartinet, residential, about 870 m one-way), under half; the rest is an unpaved track (1.18 km one-way). OSM: no sac_scale on the line, no T2, so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cabris – Chemin des Audides – Chemin du Cartinet – Tumulus – Croix de Cabris (Cabris, Saint-Vallier-de-Thiey)",
+      distance: 4.4,
+      elevation: 169,
+      hours: '1.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Cipières to Mandelieu: out to the Croix de Cabris and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the GR in Cabris, by the village primary school, about 200 m from the village centre.",
+        "sequence": "From the start by the school, follow the red-and-white waymarks onto the Chemin des Audides, a residential lane, for about 230 m, then the Chemin du Cartinet, another lane, for about 630 m. At about 1 km the tarmac ends and the route carries on along an unpaved track. At about 1.9 km the track passes a tumulus, an ancient burial mound, and at about 2.1 km it reaches the Croix de Cabris and its information board (720 m). Turn round at the tumulus just beyond, about 2.2 km from the start, and walk back the same way.",
+        "switches": "Chemin des Audides (0.2 km); Chemin du Cartinet (0.6 km); unpaved track from about 1 km; tumulus at about 1.9 km; Croix de Cabris at about 2.1 km; turn round at about 2.2 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Cipières – Mandelieu (waymarked route, OpenStreetMap relation 15966600)",
+            "url": "https://www.openstreetmap.org/relation/15966600",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the track up to the Croix de Cabris, or the tumulus beside it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.4 km from Cabris, on the GR by the village primary school, about 200 m from the village centre, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 15 OSM ways along the published line, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Cabris, follow the red-and-white waymarks of the GR from Cipières to Mandelieu along the Chemin des Audides and the Chemin du Cartinet, then up the track past the tumulus to the Croix de Cabris; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.4 km there and back, 169 m of climb, 1:30 h, between 548 m and 716 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Cipières to Mandelieu in OpenStreetMap (relation 15966600), walked out to the Croix de Cabris and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Cipières – Mandelieu” (OpenStreetMap relation 15966600)",
+          "OpenStreetMap relation 15966600 «GR, Cipières – Mandelieu» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 34,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The first 900 m or so are on residential lanes out of Cabris: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Village lanes, then an unpaved track",
+      shadeDescription: "Partly shaded: about 35% of the way runs through woodland, the rest is open",
+      terrainDescription: "Two quiet residential lanes lead out of Cabris, then an unpaved track climbs gently to the Croix de Cabris, past a tumulus, an ancient burial mound.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Almost half of this short walk is on lanes out of the village: keep the lead on until the track starts. Please keep your dog off the tumulus.",
+      tips: "Start by the primary school in Cabris: 4.4 km with 169 m of climb, 1:30 h there and back, as measured on the waymarked route. A short walk for a cool morning or evening.",
+      sourceLinks: [
+        { label: "GR, Cipières – Mandelieu (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/15966600" },
+        { label: "OpenStreetMap: GR, Cipières – Mandelieu", url: "https://www.openstreetmap.org/relation/15966600" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.656757, lng: 6.873176, label: "Cabris, on the GR by the village primary school, about 200 m from the village centre" },
+      desc: "A short there-and-back from Cabris along two lanes and an unpaved track, past a tumulus, to the Croix de Cabris: 4.4 km, 1:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-mont-gros-roquebrune-cap-martin': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Roquebrune – Cipières”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 11862674, the GR (red-and-white waymarks) from Roquebrune to Cipières (network nwn, no ref or name on the relation), cut from a car park on the route to Mont Gros (summit marked 686 m) at 2.63 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 5.3 km, 260 m and 2:00 h are measured by ORMA on the doubled line, between 469 m and 638 m (the 30 m terrain model reads lower than the marked summit; the line reaches the summit point). Commune: Roquebrune-Cap-Martin (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; lanes 0%; an unnamed track (874 m one-way), then an unnamed path (1.76 km one-way). OSM: no sac_scale on the line, no T2, so no caution line. No named landmark along the line, so the directions use the track, the path and the summit. No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Car park – Mont Gros (Roquebrune-Cap-Martin)",
+      distance: 5.3,
+      elevation: 260,
+      hours: '2',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Roquebrune to Cipières: out to Mont Gros and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park where the GR from Roquebrune to Cipières passes, above Roquebrune-Cap-Martin.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR along a track for about 900 m. Then the route carries on as a path for about 1.8 km, climbing to Mont Gros (686 m), about 2.6 km from the start. Turn round at Mont Gros and walk back the same way.",
+        "switches": "Track from the car park (0.9 km); path to Mont Gros (about 2.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Roquebrune – Cipières (waymarked route, OpenStreetMap relation 11862674)",
+            "url": "https://www.openstreetmap.org/relation/11862674",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path near the top of Mont Gros with the coast at Roquebrune-Cap-Martin below): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.3 km from A car park on the GR above Roquebrune-Cap-Martin, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 5.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park above Roquebrune-Cap-Martin, follow the red-and-white waymarks of the GR from Roquebrune to Cipières along the track, then up the path to Mont Gros; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.3 km there and back, 260 m of climb, 2:00 h, between 469 m and 638 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Roquebrune to Cipières in OpenStreetMap (relation 11862674), walked out to Mont Gros and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Roquebrune – Cipières” (OpenStreetMap relation 11862674)",
+          "OpenStreetMap relation 11862674 «GR, Roquebrune – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 9,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Track, then a hill path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "A track and then a path climb from a car park above Roquebrune-Cap-Martin to Mont Gros, a 686 m hill above the coast. There are no roads after the car park.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "There is no road after the car park, so this is a quiet walk for your dog. The path climbs to the summit: take it slowly on warm days and carry all the water you need.",
+      tips: "Start at the car park on the GR above Roquebrune-Cap-Martin: 5.3 km with 260 m of climb, 2:00 h there and back, as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "GR, Roquebrune – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862674" },
+        { label: "OpenStreetMap: GR, Roquebrune – Cipières", url: "https://www.openstreetmap.org/relation/11862674" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.774862, lng: 7.446489, label: "A car park on the GR above Roquebrune-Cap-Martin" },
+      desc: "A there-and-back from a car park above Roquebrune-Cap-Martin, along a track and a path to Mont Gros: 5.3 km, 2:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-sainte-rosalie-cantaron': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Roquebrune – Cipières”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 11862674, the GR (red-and-white waymarks) from Roquebrune to Cipières (network nwn, no ref or name on the relation), cut from a car park in Cantaron to the Église Sainte-Rosalie at 3.6 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 7.2 km, 390 m and 3:00 h are measured by ORMA on the doubled line, between 268 m and 477 m. Communes: Cantaron and Tourrette-Levens (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; lanes 12% of the walk (the Chemin de Tralatorre, unclassified, 386 m one-way); the rest is path, a short track and 82 m of footway at the church. OSM: no mountain_hiking (T2) on the line (426 m hiking one-way), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Car park – Baisse de Bordinas – Chemin de Tralatorre – Chemin de la Colette – Église Sainte-Rosalie (Cantaron, Tourrette-Levens)",
+      distance: 7.2,
+      elevation: 390,
+      hours: '3',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Roquebrune to Cipières: out to the Église Sainte-Rosalie and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park where the GR from Roquebrune to Cipières passes in Cantaron, about 440 m below the Baisse de Bordinas.",
+        "sequence": "From the car park, follow the red-and-white waymarks up a dirt path to the Baisse de Bordinas, a saddle at 483 m, after about 440 m. Carry on along a track for about 260 m, then a path for about 1.7 km. At about 2.4 km follow the Chemin de Tralatorre, a lane, for about 390 m, then a path again for about 560 m. At about 3.3 km take the Chemin de la Colette path and a short footway, the Rue Général Joseph Tordo, to the Église Sainte-Rosalie by the village hall, about 3.6 km from the start. Turn round at the church and walk back the same way.",
+        "switches": "Dirt path to the Baisse de Bordinas (0.4 km); track, then path (1.7 km); Chemin de Tralatorre lane (2.4 km); path; Chemin de la Colette and Rue Général Joseph Tordo to the Église Sainte-Rosalie (3.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Roquebrune – Cipières (waymarked route, OpenStreetMap relation 11862674)",
+            "url": "https://www.openstreetmap.org/relation/11862674",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the path at the Baisse de Bordinas, or the Église Sainte-Rosalie at the end of the walk): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.2 km from A car park on the GR in Cantaron, about 440 m below the Baisse de Bordinas, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 27 OSM ways along the published line, 7.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Cantaron, follow the red-and-white waymarks of the GR from Roquebrune to Cipières up to the Baisse de Bordinas, then along the paths and the Chemin de Tralatorre to the Église Sainte-Rosalie; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 7.2 km there and back, 390 m of climb, 3:00 h, between 268 m and 477 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Roquebrune to Cipières in OpenStreetMap (relation 11862674), walked out to the Église Sainte-Rosalie and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Roquebrune – Cipières” (OpenStreetMap relation 11862674)",
+          "OpenStreetMap relation 11862674 «GR, Roquebrune – Cipières» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hill paths, a short track and lane",
+      shadeDescription: "Partly shaded: about 45% of the way runs through woodland, the rest is open",
+      terrainDescription: "Hill paths cross the Baisse de Bordinas saddle and the slopes beyond, with a short track and one lane, the Chemin de Tralatorre. The walk ends at the Église Sainte-Rosalie, by the village hall.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "Almost all of this walk is on paths, with one lane of about 390 m: keep the lead short there. Clip the lead on again as you reach the church and the village hall at the turn-round.",
+      tips: "Start at the car park on the GR in Cantaron: 7.2 km with 390 m of climb, 3:00 h there and back, as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "GR, Roquebrune – Cipières (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11862674" },
+        { label: "OpenStreetMap: GR, Roquebrune – Cipières", url: "https://www.openstreetmap.org/relation/11862674" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.769454, lng: 7.301688, label: "A car park on the GR in Cantaron, about 440 m below the Baisse de Bordinas" },
+      desc: "A there-and-back from Cantaron over the Baisse de Bordinas and along hill paths to the Église Sainte-Rosalie: 7.2 km, 3:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-michel-seranon': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 406 – Route Napoléon à pied”, drawn on 25 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 6062350, GR 406 «Route Napoléon à pied» (Grasse – Sisteron, network nwn, operator FFRP), cut from Séranon to the ruins of the Église Saint-Michel at 2.39 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 4.8 km, 168 m and 1:45 h are measured by ORMA on the doubled line, between 1,122 m and 1,289 m. Commune: Séranon (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; lanes 16% of the walk (the Chemin de Curnier, unclassified, about 310 m one-way, and 80 m of residential lane at the start); the rest is path and short tracks. OSM: no sac_scale on the line, no T2, so no caution line. High point 1,289 m, under the patou threshold and no pastoral landmark. The GR 510 walk from Valderoure (gr2366584-28) turns round at the same ruins. No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Séranon – Chemin de Curnier – Chapelle Sainte-Brigitte – Église Saint-Michel (Séranon)",
+      distance: 4.8,
+      elevation: 168,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 406 Route Napoléon à pied: out to the ruined Église Saint-Michel and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the GR 406 at the car park by the village of Séranon.",
+        "sequence": "From the start, follow the red-and-white waymarks of the GR 406 along a short lane and then a path for about 500 m. At about 0.6 km follow the Chemin de Curnier, a lane, for about 300 m, then a short track. From about 1 km a path runs for about 800 m; after a short track you pass the Chapelle Sainte-Brigitte at about 1.9 km. The last 540 m are a path to the ruins of the Église Saint-Michel, about 2.4 km from the start: turn round at the ruins and walk back the same way.",
+        "switches": "Short lane and path (0.5 km); Chemin de Curnier (0.6 km); path from about 1 km; Chapelle Sainte-Brigitte (1.9 km); path to the ruined Église Saint-Michel (2.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 406 – Route Napoléon à pied (waymarked route, OpenStreetMap relation 6062350)",
+            "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruins of the Église Saint-Michel above Séranon, or the Chapelle Sainte-Brigitte on the way): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 4.8 km from Séranon, on the GR 406 by the village, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 25 OSM ways along the published line, 4.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Séranon, follow the red-and-white waymarks of the GR 406 Route Napoléon à pied along the Chemin de Curnier and the paths past the Chapelle Sainte-Brigitte to the Église Saint-Michel; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 4.8 km there and back, 168 m of climb, 1:45 h, between 1,122 m and 1,289 m. No figures are published for this stretch; the stored line is the GR 406 Route Napoléon à pied in OpenStreetMap (relation 6062350), walked out to the Église Saint-Michel and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 406 – Route Napoléon à pied” (OpenStreetMap relation 6062350)",
+          "OpenStreetMap relation 6062350 «GR 406 – Route Napoléon à pied» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Alpes de Haute-Provence tourism, page on the Route Napoléon walks: https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+          "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go"],
+      terrainType: "Paths, a short lane and tracks",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "Paths and a short lane lead out of Séranon, at about 1,100 m, past the Chapelle Sainte-Brigitte to the ruins of the Église Saint-Michel. This is a short piece of the GR 406, which follows Napoleon’s route from Grasse to Sisteron.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first 400 m or so use a lane out of the village and the Chemin de Curnier: keep the lead on there. Keep your dog off the old walls at the ruins.",
+      tips: "Start by the village of Séranon: 4.8 km with 168 m of climb, 1:45 h there and back, as measured on the waymarked route. At over 1,100 m it stays cooler than the coast in summer.",
+      sourceLinks: [
+        { label: "GR 406 – Route Napoléon à pied (Fédération française de la randonnée pédestre)", url: "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/" },
+        { label: "OpenStreetMap: GR 406 – Route Napoléon à pied", url: "https://www.openstreetmap.org/relation/6062350" },
+        { label: "Tourisme Alpes de Haute-Provence: randonnées de la Route Napoléon", url: "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.773835, lng: 6.704097, label: "Séranon, on the GR 406 by the village" },
+      desc: "A short there-and-back from Séranon on the GR 406, past the Chapelle Sainte-Brigitte to the ruined Église Saint-Michel: 4.8 km, 1:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-martin-saint-vallier-de-thiey': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 406 – Route Napoléon à pied”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 6062350, GR 406 «Route Napoléon à pied» (Grasse – Sisteron, network nwn, operator FFRP), cut from a car park at Saint-Vallier-de-Thiey to the Chapelle Saint-Martin at 4.81 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 9.6 km, 482 m and 3:45 h are measured by ORMA on the doubled line, between 593 m and 922 m. Communes: Saint-Vallier-de-Thiey and Escragnolles (Alpes-Maritimes). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; lanes 34% of the walk (the Chemin de la Siagne, 1.26 km, and 350 m of the Ancienne Route Napoléon, both unclassified, one-way); the rest is the unpaved Ancienne Route Napoléon track (about 3.2 km one-way). OSM: no sac_scale on the line, no T2, so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin de la Siagne – Ancienne Route Napoléon – Chapelle Saint-Martin (Saint-Vallier-de-Thiey, Escragnolles)",
+      distance: 9.6,
+      elevation: 482,
+      hours: '3.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 406 Route Napoléon à pied: out to the Chapelle Saint-Martin and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park where the GR 406 leaves along the Chemin de la Siagne, at Saint-Vallier-de-Thiey.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 406 along the Chemin de la Siagne, a lane, for about 1.3 km. At about 1.3 km carry on along the Ancienne Route Napoléon, the old road, first as a lane for about 350 m, passing near the Chapelle Saint-Jean, and from about 1.6 km as an unpaved track. Follow the track for about 3.2 km to the Chapelle Saint-Martin, about 4.8 km from the start. Turn round at the chapel and walk back the same way.",
+        "switches": "Chemin de la Siagne lane (1.3 km); Ancienne Route Napoléon, lane past the Chapelle Saint-Jean, then track from about 1.6 km; Chapelle Saint-Martin (4.8 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 406 – Route Napoléon à pied (waymarked route, OpenStreetMap relation 6062350)",
+            "url": "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the old Route Napoléon track climbing towards the Chapelle Saint-Martin): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.6 km from A car park on the GR 406 at Saint-Vallier-de-Thiey, at the start of the Chemin de la Siagne, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Saint-Vallier-de-Thiey, follow the red-and-white waymarks of the GR 406 Route Napoléon à pied along the Chemin de la Siagne, then up the Ancienne Route Napoléon track to the Chapelle Saint-Martin; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.6 km there and back, 482 m of climb, 3:45 h, between 593 m and 922 m. No figures are published for this stretch; the stored line is the GR 406 Route Napoléon à pied in OpenStreetMap (relation 6062350), walked out to the Chapelle Saint-Martin and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 406 – Route Napoléon à pied” (OpenStreetMap relation 6062350)",
+          "OpenStreetMap relation 6062350 «GR 406 – Route Napoléon à pied» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Alpes de Haute-Provence tourism, page on the Route Napoléon walks: https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The first 1.6 km or so follow the Chemin de la Siagne and the start of the Ancienne Route Napoléon, both lanes: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Lane, then a wide unpaved track",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "A lane, the Chemin de la Siagne, leads to the Ancienne Route Napoléon, the old road Napoleon followed in 1815, which becomes a wide unpaved track and climbs steadily to the Chapelle Saint-Martin.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "About a third of the walk, at the start, is on lanes: keep the lead on until the track begins. The long track is wide and easy for dogs, but carry water: none is given on the way.",
+      tips: "Start at the car park at the start of the Chemin de la Siagne, Saint-Vallier-de-Thiey: 9.6 km with 482 m of climb, 3:45 h there and back, as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "GR 406 – Route Napoléon à pied (Fédération française de la randonnée pédestre)", url: "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/" },
+        { label: "OpenStreetMap: GR 406 – Route Napoléon à pied", url: "https://www.openstreetmap.org/relation/6062350" },
+        { label: "Tourisme Alpes de Haute-Provence: randonnées de la Route Napoléon", url: "https://www.tourisme-alpes-haute-provence.com/sports-de-pleine-nature/randonnee-pedestre/randonnees-de-la-route-napoleon/" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.699682, lng: 6.804035, label: "A car park on the GR 406 at Saint-Vallier-de-Thiey, at the start of the Chemin de la Siagne" },
+      desc: "A there-and-back from Saint-Vallier-de-Thiey along the Chemin de la Siagne and the old Route Napoléon track to the Chapelle Saint-Martin: 9.6 km, 3:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-belvedere-du-chateau-valderoure': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 510 – Sentier des Huit Vallées”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: OpenStreetMap relation 2366584, GR 510 «Sentier des Huit Vallées» (network nwn, operator FFRP), cut from Valderoure to the Belvédère du Château at 3.68 km and walked back the same way (owner rule: a single stage of a multi-day route as a same-path out-and-back). No figures are published for this piece, so the 7.4 km, 278 m and 2:30 h are measured by ORMA on the doubled line, between 1,053 m and 1,291 m. Communes: Valderoure and Séranon (Alpes-Maritimes). Protected areas: none on the line. Roads: 109 m of tertiary or bigger counting both ways; lanes 14% of the walk (the Rue du Lavoir and short lanes out of the village, about 450 m one-way); the rest is a dirt track (1.81 km one-way) and a path (1.34 km one-way). OSM: no sac_scale on the line, no T2, so no caution line. High point 1,291 m, under the patou threshold and no pastoral landmark. The GR 406 walk from Séranon (gr6062350-26) turns round at the same ruins. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Valderoure – Église Saint-Roch – Église Saint-Michel – Belvédère du Château (Valderoure, Séranon)",
+      distance: 7.4,
+      elevation: 278,
+      hours: '2.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 Sentier des Huit Vallées: out to the Belvédère du Château and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Valderoure, about 130 m from the Église Saint-Roch.",
+        "sequence": "From the village, follow the red-and-white waymarks of the GR 510 along the Rue du Lavoir, past the Église Saint-Roch and the primary school, then along two short lanes for about 300 m. At about 0.5 km the tarmac ends and the route follows a dirt track for about 1.8 km. At about 2.3 km it becomes a path for the last 1.3 km. At about 3.7 km you pass the ruins of the Église Saint-Michel and reach the Belvédère du Château, a viewpoint just beyond. Turn round at the viewpoint and walk back the same way.",
+        "switches": "Rue du Lavoir past the Église Saint-Roch, short lanes (0.5 km); dirt track (1.8 km); path from about 2.3 km; ruined Église Saint-Michel and the Belvédère du Château (3.7 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 510 – Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Belvédère du Château, or the ruined Église Saint-Michel beside it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.4 km from Valderoure village, by the Église Saint-Roch, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 7.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Valderoure, follow the red-and-white waymarks of the GR 510 Sentier des Huit Vallées past the Église Saint-Roch, along the dirt track and then up the path to the Belvédère du Château; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 7.4 km there and back, 278 m of climb, 2:30 h, between 1,053 m and 1,291 m. No figures are published for this stretch; the stored line is the GR 510 Sentier des Huit Vallées in OpenStreetMap (relation 2366584), walked out to the Belvédère du Château and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 510 – Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «GR 510 – Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go"],
+      terrainType: "Dirt track and path, short village lanes",
+      shadeDescription: "Partly shaded: about 35% of the way runs through woodland, the rest is open",
+      terrainDescription: "Short lanes leave the mountain village of Valderoure, at about 1,050 m, for a dirt track and then a path that climbs gently to the ruined Église Saint-Michel and the Belvédère du Château viewpoint.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first 500 m are lanes through the village, past the school: keep the lead on there. Keep your dog off the old walls at the ruins.",
+      tips: "Start in the village of Valderoure: 7.4 km with 278 m of climb, 2:30 h there and back, as measured on the waymarked route. At over 1,000 m it stays cooler than the coast in summer.",
+      sourceLinks: [
+        { label: "GR 510 – Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: GR 510 – Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.7971, lng: 6.709543, label: "Valderoure village, by the Église Saint-Roch" },
+      desc: "A there-and-back from Valderoure along a dirt track and a path to the ruined Église Saint-Michel and the Belvédère du Château: 7.4 km, 2:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-vue-sur-la-vallee-de-collongues-sallagriffon': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from Sallagriffon out to the viewpoint over the Collongues valley at the village of Collongues (5.0 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 9.99 km, 543 m and 4:15 h are measured by ORMA, between 638 m and 883 m. Communes: Sallagriffon (06), La Rochette (04), Collongues (06). Park: none named. Protected areas: none on the line. Roads: 127 m of tertiary or bigger counting both ways (the D 2211A, secondary, about 64 m each way near the start); quiet lanes 6% (the Chemin Clos de Talonis); the rest is path and the Piste des Domaines and Piste du Lavandou tracks. OSM: no mountain_hiking (T2) on the line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sallagriffon – Montagne des Miolans – Les Clots de Miolans – La Pessasse – Collongues (Sallagriffon, La Rochette, Collongues)",
+      distance: 10,
+      elevation: 543,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Vue sur la vallée de Collongues and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the village of Sallagriffon, about 100 m from the Église Sainte-Marguerite, where the GR 510 passes.",
+        "sequence": "From Sallagriffon, follow the red-and-white waymarks of the GR 510 along a path for about 260 m, then for about 60 m along the D 2211A and up the Chemin Clos de Talonis, a lane, for about 200 m. At about 0.6 km a path leaves the lane: follow it for about 1.3 km over the flank of the Montagne des Miolans, past the signpost marked 74 (about 1.2 km), to the Les Clots de Miolans signpost at about 1.9 km. There the route takes the Piste des Domaines, a track, for about 1.3 km, past the La Pessasse signpost (about 2.9 km), then the Piste du Lavandou for about 230 m. At about 3.4 km a path takes over for the last 1.5 km to Collongues, near the Église Saint-Roch. Turn round at the Vue sur la vallée de Collongues at the edge of the village, about 5.0 km from the start, and walk back the same way.",
+        "switches": "Path, then about 60 m along the D 2211A; up the Chemin Clos de Talonis; path over the Montagne des Miolans past signpost 74 to Les Clots de Miolans (1.9 km); Piste des Domaines past La Pessasse (2.9 km); Piste du Lavandou; path to Collongues and the valley viewpoint (5.0 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 path over the Montagne des Miolans, or the view over the Collongues valley at the turn): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10 km from The village of Sallagriffon, about 100 m from the Église Sainte-Marguerite, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 21 OSM ways along the published line, 9.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Sallagriffon, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) up over the Montagne des Miolans, then along the forest tracks to the Vue sur la vallée de Collongues; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.0 km there and back, 543 m of climb, 4:15 h, between 638 m and 883 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Vue sur la vallée de Collongues and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 94,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Near the start the GR follows the D 2211A for about 60 m: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Hill paths and forest tracks",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "From the hill village of Sallagriffon the GR 510 climbs on a path over the flank of the Montagne des Miolans, then follows wide forest tracks, the Piste des Domaines and the Piste du Lavandou. A last stretch of path leads to the village of Collongues and its view over the valley.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The first few hundred metres follow the D 2211A and a village lane: clip the lead on until you reach the path above the lane.",
+      tips: "Start in Sallagriffon: 10.0 km with 543 m of climb, 4:15 h there and back, as measured on the waymarked route. Spring and autumn are the kindest seasons at this height.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.884416, lng: 6.906249, label: "The village of Sallagriffon, about 100 m from the Église Sainte-Marguerite, on the GR 510" },
+      desc: "A there-and-back on the GR 510 from Sallagriffon over the Montagne des Miolans and along forest tracks to the view over the Collongues valley: 10.0 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-pont-du-riolan-sallagriffon': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the car park by Sallagriffon out to the Pont du Riolan viewpoint (2.87 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 5.73 km, 98 m and 1:45 h are measured by ORMA, between 620 m and 727 m. Commune: Sallagriffon (06). Park: none named. Protected areas: none on the line. Roads: 0 m of tertiary or bigger counting both ways; quiet lanes 6% (the first 170 m of the Route de la Caoude); the rest is the Route de la Caoude and Piste du Pin d’Anguiou tracks and a last 170 m of path. OSM: no mountain_hiking (T2) on the line (22 m hiking). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sallagriffon – Oratoire St Antoine – Piste du Pin d’Anguiou – Pont du Riolan (Sallagriffon)",
+      distance: 5.7,
+      elevation: 98,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Pont du Riolan and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by Sallagriffon village, about 100 m from the Église Sainte-Marguerite, where the GR 510 passes.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 along the Route de la Caoude, a lane for the first 170 m, to the Oratoire St Antoine, a wayside shrine. The Route de la Caoude then becomes a track: follow it for about 530 m and carry on along an unnamed track for about 560 m. At about 1.3 km the route joins the Piste du Pin d’Anguiou, a forest track, for about 1.4 km. A short path of about 170 m leads on to the Pont du Riolan viewpoint, about 2.9 km from the start: turn round at the Pont du Riolan and walk back the same way.",
+        "switches": "Route de la Caoude (lane) to the Oratoire St Antoine; Route de la Caoude track and an unnamed track; Piste du Pin d’Anguiou from about 1.3 km; short path to the Pont du Riolan viewpoint (2.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Pont du Riolan, or the Piste du Pin d’Anguiou winding along the hillside): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.7 km from The car park by Sallagriffon village, about 100 m from the Église Sainte-Marguerite, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 13 OSM ways along the published line, 5.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by Sallagriffon, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) along the Route de la Caoude past the shrine, then along the Piste du Pin d’Anguiou to the Pont du Riolan; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.7 km there and back, 98 m of climb, 1:45 h, between 620 m and 727 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Pont du Riolan and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Forest tracks, short path",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "An easy walk on wide forest tracks from Sallagriffon, past a wayside shrine and along the Piste du Pin d’Anguiou, with only gentle rises. A short path at the end leads to the viewpoint at the Pont du Riolan.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The first 170 m are on a village lane from the car park: keep the lead on until the lane turns into a track.",
+      tips: "Start at the car park by Sallagriffon: 5.7 km with 98 m of climb, 1:45 h there and back, as measured on the waymarked route. A short, gentle walk, good for young or older dogs.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.884453, lng: 6.905997, label: "The car park by Sallagriffon village, about 100 m from the Église Sainte-Marguerite, on the GR 510" },
+      desc: "A short there-and-back on the GR 510 from Sallagriffon along forest tracks to the Pont du Riolan viewpoint: 5.7 km, 1:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-pierre-saint-antonin': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the car park by Saint-Antonin out to the Église Saint-Pierre in La Penne (4.7 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 9.4 km, 361 m and 3:15 h are measured by ORMA, between 672 m and 853 m. Communes: Saint-Antonin (06), La Penne (06). Park: none named. Protected areas: none on the line. Roads: 154 m of tertiary or bigger counting both ways (the Route du Chanan, secondary, about 77 m each way below La Penne); quiet lanes 29% (village streets of Saint-Antonin, the Route Champ d’Astier and the tarmac Route de Pinaud, about 1.3 km each way), under half the walk; the rest is earth path, the DFCI Piste de Cumi and short tracks, and 170 m of steps (La Calade des Remises) into La Penne. OSM: no mountain_hiking (T2) on the line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saint-Antonin – Piste de Cumi – Route de Pinaud – Château de la Penne – La Penne (Saint-Antonin, La Penne)",
+      distance: 9.4,
+      elevation: 361,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Église Saint-Pierre in La Penne and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by Saint-Antonin, about 160 m from the Église Saint-Antoine-Ermite, where the GR 510 passes.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 through Saint-Antonin on village streets, the Route de l’Oratoire, Rue du Four, Rue de l’Ubac and Route du Château, past the church and the mairie. At about 0.4 km an earth path leaves the village: follow it for about 1.1 km to the DFCI Piste de Cumi, a track, at about 1.5 km. After about 170 m on it, the route goes on by earth paths and short tracks to about 2.8 km. Then follow two quiet lanes, the Route Champ d’Astier for about 370 m and the tarmac Route de Pinaud for about 480 m. At about 3.7 km an earth path takes over, passing near the Château de la Penne (about 4.0 km), then the Chemin du Puy path. At about 4.4 km the route follows the Route du Chanan for about 80 m and climbs the steps of La Calade des Remises into La Penne, past the Chapelle Notre-Dame-du-Plan. Turn round at the Église Saint-Pierre, about 4.7 km from the start, and walk back the same way.",
+        "switches": "Village streets through Saint-Antonin; earth path from 0.4 km; DFCI Piste de Cumi (1.5 km); paths and short tracks; Route Champ d’Astier and Route de Pinaud (lanes, from 2.8 km); earth path past the Château de la Penne (4.0 km); Chemin du Puy; about 80 m on the Route du Chanan; steps of La Calade des Remises to the Église Saint-Pierre (4.7 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 path on the hillside with the village of La Penne and its castle ahead): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.4 km from The car park by Saint-Antonin village, about 160 m from the Église Saint-Antoine-Ermite, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 37 OSM ways along the published line, 9.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by Saint-Antonin, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) through the village, along hill paths and two quiet lanes, then up the steps into La Penne to the Église Saint-Pierre; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.4 km there and back, 361 m of climb, 3:15 h, between 672 m and 853 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Église Saint-Pierre and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 69,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Below La Penne the route follows the Route du Chanan for about 80 m, and about 1.3 km each way is on quiet lanes and village streets: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Hill paths, quiet lanes, village steps",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "From the hill village of Saint-Antonin the GR 510 follows earth paths and short forest tracks across the hillside, then two quiet lanes. A last path passes near the Château de la Penne before steps climb into the village of La Penne.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts and ends on village streets, and there are quiet lanes in the middle: keep the lead handy and clip it on for the lanes and the short stretch of the Route du Chanan.",
+      tips: "Start at the car park by Saint-Antonin: 9.4 km with 361 m of climb, 3:15 h there and back, as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.909734, lng: 6.982457, label: "The car park by Saint-Antonin village, about 160 m from the Église Saint-Antoine-Ermite, on the GR 510" },
+      desc: "A there-and-back on the GR 510 from Saint-Antonin on hill paths and quiet lanes past the Château de la Penne to the Église Saint-Pierre in La Penne: 9.4 km, 3:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-notre-dame-du-plan-besseuges': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the Hameau de Besseuges over the Col de Besseuges to La Penne and its Chapelle Notre-Dame-du-Plan (4.52 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 9.03 km, 431 m and 3:30 h are measured by ORMA, between 764 m and 1,075 m. Commune: La Penne (06). Park: none named. Protected areas: none on the line. Roads: 49 m of tertiary or bigger counting both ways; quiet lanes 1%; the rest is path, a 2 km track and 170 m of steps (La Calade des Remises) in La Penne. OSM: 343 m of mountain_hiking (T2) each way above La Penne, 686 m (about 0.7 km) there and back → caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Hameau de Besseuges – Col de Besseuges – La Penne – Chapelle Notre-Dame-du-Plan (La Penne)",
+      distance: 9,
+      elevation: 431,
+      hours: '3.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Chapelle Notre-Dame-du-Plan and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Hameau de Besseuges, above La Penne, where the GR 510 passes.",
+        "sequence": "From the hamlet, follow the red-and-white waymarks of the GR 510 along a short track and then a path for about 1.2 km, climbing to the Col de Besseuges signpost (1,056 m) at about 1.3 km. From the col a track leads on for about 2 km. At about 3.3 km the route turns onto a path for about 490 m, then a rougher mountain path for about 340 m, down to La Penne, near the school, the auberge and the Église Saint-Pierre at about 4.3 km. The steps of La Calade des Remises lead on through the village. Turn round at the Chapelle Notre-Dame-du-Plan, about 4.5 km from the start, and walk back the same way, climbing back over the Col de Besseuges.",
+        "switches": "Short track, then path up to the Col de Besseuges signpost (1,056 m, 1.3 km); track for about 2 km; path, then mountain path (T2) down to La Penne (4.3 km); steps of La Calade des Remises to the Chapelle Notre-Dame-du-Plan (4.5 km); back the same way over the col.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 at the Col de Besseuges, or the village of La Penne seen from the path above it): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9 km from The Hameau de Besseuges (La Penne), on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 49 OSM ways along the published line, 9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Hameau de Besseuges, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) up to the Col de Besseuges, then down the long track and the paths to La Penne and the Chapelle Notre-Dame-du-Plan; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.0 km there and back, 431 m of climb, 3:30 h, between 764 m and 1,075 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Chapelle Notre-Dame-du-Plan and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 58,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","About 0.7 km of the walk, out and back, is a mountain path (T2) above La Penne: wear walking shoes, watch your footing and keep your dog close on the rougher ground"],
+      terrainType: "Mountain paths and a long track",
+      shadeDescription: "Partly shaded: about 60% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the hamlet of Besseuges the GR 510 climbs on a path to the Col de Besseuges, just over 1,000 m, then runs down a long track across the hillside. Paths, with a rougher stretch above the village, lead down to La Penne, and steps climb through the village to the chapel.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The rougher path above La Penne is narrow in places: keep your dog close there, and on the lead through the village and its steps.",
+      tips: "Start at the Hameau de Besseuges: 9.0 km with 431 m of climb, 3:30 h there and back, as measured on the waymarked route. Keep some energy for the climb back to the col.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.930925, lng: 6.905042, label: "The Hameau de Besseuges (La Penne), on the GR 510" },
+      desc: "A there-and-back on the GR 510 from the Hameau de Besseuges over the Col de Besseuges and down to La Penne and its Chapelle Notre-Dame-du-Plan: 9.0 km, 3:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-antoine-ermite-cuebris': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 27 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the Parking VL L’Antenne car park by Cuébris over the Baisse des Gauthiers to the Église Saint-Antoine-Ermite in Saint-Antonin (5.61 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 11.22 km, 538 m and 4:15 h are measured by ORMA, between 576 m and 856 m. Communes: Cuébris (06), Saint-Antonin (06). Park: none named. Protected areas: none on the line. Roads: 0 m of tertiary or bigger counting both ways; quiet lanes 6% (the last 260 m on the Route de l’Oratoire into Saint-Antonin); the rest is earth path with short stretches of the DFCI Pistes de Maubonnette, du Gros Bois and de la Pinéa. OSM: no mountain_hiking (T2) on the line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cuébris – Baisse des Gauthiers – Piste du Gros Bois – Saint-Antonin (Cuébris, Saint-Antonin)",
+      distance: 11.2,
+      elevation: 538,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Église Saint-Antoine-Ermite in Saint-Antonin and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start by the Parking VL L’Antenne car park (8 places), about 400 m from the village of Cuébris, where the GR 510 passes.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 along an earth path for about 1 km, cross about 100 m of the DFCI Piste de Maubonnette, a track, and carry on along an earth path to the Baisse des Gauthiers signpost (792 m) at about 1.7 km. From there a long earth path runs for about 2.4 km. At about 4.0 km the route crosses about 80 m of the DFCI Piste du Gros Bois, follows a path for about 700 m, crosses the DFCI Piste de la Pinéa and goes on by path and a short track. At about 5.3 km the Route de l’Oratoire, a lane, leads into Saint-Antonin. Turn round at the Église Saint-Antoine-Ermite, about 5.6 km from the start, and walk back the same way.",
+        "switches": "Earth path; across the DFCI Piste de Maubonnette; path to the Baisse des Gauthiers signpost (792 m, 1.7 km); long earth path; across the DFCI Piste du Gros Bois (4.0 km) and the Piste de la Pinéa; Route de l’Oratoire (lane, 5.3 km) to the Église Saint-Antoine-Ermite (5.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 earth path at the Baisse des Gauthiers, or Saint-Antonin on its hill seen from the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 11.2 km from The Parking VL L’Antenne car park (8 places) by Cuébris, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 27 OSM ways along the published line, 11.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by Cuébris, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) up to the Baisse des Gauthiers, then along the earth paths across the DFCI tracks to Saint-Antonin and its church; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 11.2 km there and back, 538 m of climb, 4:15 h, between 576 m and 856 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Église Saint-Antoine-Ermite and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Earth paths, short forest tracks",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "Almost the whole way is on earth paths across the hills between Cuébris and Saint-Antonin, crossing a few DFCI fire tracks. The route passes the Baisse des Gauthiers and ends on a short lane into the hill village of Saint-Antonin.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "Nearly all of this walk is on paths away from roads; clip the lead on for the last lane into Saint-Antonin, and wherever you cross the DFCI tracks.",
+      tips: "Start by the small Parking VL L’Antenne car park near Cuébris: 11.2 km with 538 m of climb, 4:15 h there and back, as measured on the waymarked route. Best outside the summer heat.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.889778, lng: 7.017596, label: "The Parking VL L’Antenne car park (8 places) by Cuébris, on the GR 510" },
+      desc: "A there-and-back on the GR 510 from Cuébris over the Baisse des Gauthiers on long earth paths to the church of Saint-Antonin: 11.2 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-chabanas-puget-rostang': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the car park by Puget-Rostang out to the summit of Chabanas (1,490 m, 4.88 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 9.76 km, 778 m and 5:15 h are measured by ORMA, between 713 m and 1,478 m. Commune: Puget-Rostang (06). Park: none named. Protected areas: none on the line. Roads: 0 m of tertiary or bigger counting both ways; quiet lanes 3% (about 110 m of the Chemin de Sainte-Catherine); the rest is the Sentier découverte track, 106 m of the DFCI Piste de Mairola Dina and a 3 km path. OSM: no mountain_hiking (T2) on the line (3.0 km hiking). No dog rule found for the communes; no board lead rule. High point near 1,480 m, but no pasture, bergerie or cabane in the facts, so no patou line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Puget-Rostang – Sainte-Catherine – Piste de Mairola Dina – Chabanas (Puget-Rostang)",
+      distance: 9.8,
+      elevation: 778,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the summit of Chabanas and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by Puget-Rostang, about 70 m from the Église de la Trinité, where the GR 510 passes.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 past the Écomusée du pays de la Roudoule and the mairie onto the Chemin de Sainte-Catherine, a tarmac lane, for about 110 m. At about 0.2 km the route takes the Sentier découverte, a track, for about 1.6 km, passing the Sainte-Catherine wayside shrine at about 0.6 km. At about 1.8 km cross about 100 m of the DFCI Piste de Mairola Dina, then follow the path that climbs for about 3 km to the summit of Chabanas (1,490 m). Turn round at Chabanas, about 4.9 km from the start, and walk back the same way.",
+        "switches": "Past the écomusée and the mairie; Chemin de Sainte-Catherine (lane); Sentier découverte track past the Sainte-Catherine shrine (0.6 km); across the DFCI Piste de Mairola Dina (1.8 km); path up to the summit of Chabanas (1,490 m, 4.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the summit of Chabanas over the Roudoule valley, or the GR 510 path on the way up): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.8 km from The car park by Puget-Rostang village, near the Église de la Trinité, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 31 OSM ways along the published line, 9.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by Puget-Rostang, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) along the Sentier découverte past the Sainte-Catherine shrine, then up the long path to the summit of Chabanas; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.8 km there and back, 778 m of climb, 5:15 h, between 713 m and 1,478 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to Chabanas and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 52,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk climbs 778 m in under 5 km to the summit and comes back down the same way: Steep in places, so give your dog rests and water and take the descent slowly"],
+      terrainType: "Track, then a long mountain path",
+      shadeDescription: "Partly shaded: about 50% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the village of Puget-Rostang, above the Roudoule valley, the GR 510 follows the Sentier découverte track past a wayside shrine. A long path then climbs steadily for about 3 km to the summit of Chabanas, at 1,490 m.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The long climb and descent are hard on young, old or heavy dogs: carry plenty of water and let your dog set the pace on the way up.",
+      tips: "Start at the car park by Puget-Rostang: 9.8 km with 778 m of climb, 5:15 h there and back, as measured on the waymarked route. Start early; the summit is open to sun and wind.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.974544, lng: 6.91856, label: "The car park by Puget-Rostang village, near the Église de la Trinité, on the GR 510" },
+      desc: "A there-and-back on the GR 510 from Puget-Rostang past the Sainte-Catherine shrine and up a long path to the summit of Chabanas: 9.8 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-mairola-rigaud': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the car park by Rigaud out to the Col de Mairola (1,286 m, 4.6 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 9.19 km, 751 m and 5:15 h are measured by ORMA, between 612 m and 1,298 m. Communes: Rigaud (06), Puget-Rostang (06). Park: none named. Protected areas: none on the line. Roads: 0 m of tertiary or bigger counting both ways; quiet lanes 2% (about 60 m in the village); the rest is path and a 710 m track. OSM: no sac_scale on the line, no mountain_hiking (T2). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Rigaud – Col de Mairola (Rigaud, Puget-Rostang)",
+      distance: 9.2,
+      elevation: 751,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Col de Mairola and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by Rigaud, by the Chapelle Saint-Sébastien and the Église Saint-Antoine-Ermite, where the GR 510 passes.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 through the edge of the village, past the post office, on a short lane, then a path for about 330 m. At about 0.4 km the route follows a track for about 710 m. At about 1.1 km a path takes over and climbs for about 3.4 km to the Col de Mairola signpost (1,286 m). Turn round at the Col de Mairola, about 4.6 km from the start, and walk back the same way.",
+        "switches": "Short lane past the post office; path (0.1 km); track (0.4 km); path from 1.1 km climbing for 3.4 km to the Col de Mairola signpost (1,286 m, 4.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 path climbing above Rigaud, or the signpost at the Col de Mairola): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.2 km from The car park by Rigaud village, by the Chapelle Saint-Sébastien, on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by Rigaud, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) out of the village on a path and a track, then up the long path to the Col de Mairola; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.2 km there and back, 751 m of climb, 5:15 h, between 612 m and 1,298 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Col de Mairola and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 14,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk climbs about 700 m in 4.6 km to the col and comes back down the same way: Steep in places, so give your dog rests and water and take the descent slowly"],
+      terrainType: "Track, then a long climbing path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 15% of it",
+      terrainDescription: "From the hill village of Rigaud the GR 510 leaves on a short path and a track, then climbs on a long path for about 3.4 km. It ends at the Col de Mairola, at 1,286 m, on the ridge towards Puget-Rostang.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "Almost all of the walk is on a path well away from roads, but the climb is long: carry plenty of water and stop for rests on the way up.",
+      tips: "Start at the car park by Rigaud: 9.2 km with 751 m of climb, 5:15 h there and back, as measured on the waymarked route. Start early on warm days.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.989993, lng: 6.991478, label: "The car park by Rigaud village, by the Chapelle Saint-Sébastien, on the GR 510" },
+      desc: "A there-and-back on the GR 510 from the hill village of Rigaud on a track and a long climbing path to the Col de Mairola: 9.2 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-baisse-du-pape-col-de-braus': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “Sentier des Huit Vallées”, drawn on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage built as a there-and-back: one stretch of the GR 510 «Sentier des Huit Vallées» (OSM relation 2366584, FFRP, red-white waymarks), walked from the Aire René Vietto car park at the Col de Braus out to the Baisse du Pape (1,024 m, 2.57 km) and back the same way (owner rule: single stage of a multi-day route as same-path out-and-back); no figures are published, so the 5.13 km, 172 m and 1:45 h are measured by ORMA, between 996 m and 1,104 m. Communes: Lucéram (06), Sospel (06). Park: Mercantour aire d’adhésion, named as a place only, no rule. Protected areas: Parc national du Mercantour aire d’adhésion (76% of the line): outer zone, no dog rule. Roads: 84 m of tertiary or bigger counting both ways, at the road col at the start; quiet lanes 2%; the rest is about 960 m of path and 1.56 km of track each way. OSM: no mountain_hiking (T2) on the line (0.96 km hiking). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Braus – Mont Scardélans – Baisse du Pape (Lucéram, Sospel)",
+      distance: 5.1,
+      elevation: 172,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Baisse du Pape and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Aire René Vietto car park at the Col de Braus (1,002 m), by the René Vietto memorial, where the GR 510 passes.",
+        "sequence": "From the car park at the Col de Braus, follow the red-and-white waymarks of the GR 510 onto a path for about 960 m along the hillside. At about 1 km the route joins a track and follows it for about 1.6 km, passing below Mont Scardélans (1,056 m) at about 2.3 km. Turn round at the Baisse du Pape (1,024 m), a saddle about 2.6 km from the start, and walk back the same way to the Col de Braus.",
+        "switches": "Path from the Col de Braus (about 1 km); track from about 1 km past Mont Scardélans (2.3 km) to the Baisse du Pape (1,024 m, 2.6 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 track near Mont Scardélans or the saddle of the Baisse du Pape, with the Mercantour hills behind): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.1 km from The Aire René Vietto car park at the Col de Braus (Lucéram), on the GR 510, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 15 OSM ways along the published line, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the Col de Braus, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) along the path and then the track past Mont Scardélans to the Baisse du Pape; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.1 km there and back, 172 m of climb, 1:45 h, between 996 m and 1,104 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Baisse du Pape and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "Parc national du Mercantour, aire d’adhésion (INPN FR3400006): the outer zone of the national park, about three-quarters of the line; no dog rule applies there",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 32,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","The walk starts at the Col de Braus, a road pass: keep your dog on a short lead in the car park and by the road until the path begins"],
+      terrainType: "Hill path and track",
+      shadeDescription: "Partly shaded: about 30% of the way runs through woodland, the rest is open",
+      terrainDescription: "A short, gentle walk at about 1,000 m from the Col de Braus, in the outer zone of the Mercantour national park. A hill path and then a wide track run along the slopes below Mont Scardélans to the saddle of the Baisse du Pape.",
+      waterDescription: "No water point is given for this stretch of the GR. Bring water and a bowl for your dog.",
+      dogNotes: "The start is on the road pass of the Col de Braus, with cars in the car park: clip the lead on until you are on the path.",
+      tips: "Start at the Aire René Vietto car park at the Col de Braus: 5.1 km with 172 m of climb, 1:45 h there and back, as measured on the waymarked route. Gentle and short, with little climbing.",
+      sourceLinks: [
+        { label: "Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.872567, lng: 7.3992, label: "The Aire René Vietto car park at the Col de Braus (Lucéram), on the GR 510" },
+      desc: "A short there-and-back on the GR 510 from the Col de Braus along a hill path and a track past Mont Scardélans to the Baisse du Pape: 5.1 km, 1:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-jean-baptiste-la-tour': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 510 – Sentier des Huit Vallées”, drawn on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 510 (Sentier des Huit Vallées, OSM relation 2366584, FFRP, network nwn) from the M 332 lane about 290 m from La Tour village out to the Chapelle Saint-Jean-Baptiste (3.75 km) and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 7.49 km, 357 m and 2:45 h are measured by ORMA on the waymarked line, between 544 m and 659 m. Commune: La Tour (Alpes-Maritimes). Protected areas: none on the line. Roads: no tertiary or bigger (0 m); the M 332 (unclassified) for about 320 m one way in two pieces at the start, 8% of the walk; the rest is path (about 3.4 km each way). OSM: no mountain_hiking (T2) on the line, so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Tour – GR 510 – Chapelle Saint-Jean-Baptiste (La Tour)",
+      distance: 7.5,
+      elevation: 357,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Chapelle Saint-Jean-Baptiste and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the M 332 lane about 300 m from the village of La Tour, where the red-and-white waymarks of the GR 510 run along it.",
+        "sequence": "From the start, follow the red-and-white waymarks of the GR 510 along the M 332 lane for about 90 m, then on a short path of about 120 m and back on the M 332 for about 230 m. At about 0.4 km the GR leaves the lane on a path: stay on this path, which rises and falls along the hillside, for about 3.3 km. At about 3.75 km you reach the Chapelle Saint-Jean-Baptiste, just beside the path: turn round at the Chapelle Saint-Jean-Baptiste and walk back the same way.",
+        "switches": "M 332 lane and a short path (0.4 km); path along the hillside (3.3 km); Chapelle Saint-Jean-Baptiste at about 3.75 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 510 – Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 path on the hillside near La Tour, or the Chapelle Saint-Jean-Baptiste beside the path): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 7.5 km from The M 332 lane about 300 m from La Tour village (La Tour), where this stretch of the GR 510 starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 13 OSM ways along the published line, 7.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From La Tour, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) along the M 332 lane and then the path all the way to the Chapelle Saint-Jean-Baptiste, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 7.5 km there and back, 357 m of climb, 2:45 h, between 544 m and 659 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Chapelle Saint-Jean-Baptiste and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 510 – Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «GR 510 – Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Hillside path",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 15% of it",
+      terrainDescription: "After a short stretch on the M 332 lane near La Tour, the GR 510 follows a single path along the hillside. The path rises and falls rather than climbing hard, staying between about 540 m and 660 m, and ends at the Chapelle Saint-Jean-Baptiste.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first 400 m follow the M 332 lane: keep your dog on a lead there until the GR turns off onto the path.",
+      tips: "Start on the M 332 about 300 m from La Tour village: 7.5 km with 357 m of climb, 2:45 h there and back as measured on the waymarked route. Spring and autumn are the pleasant seasons at this height.",
+      sourceLinks: [
+        { label: "GR 510 – Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: GR 510 – Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.948645, lng: 7.186056, label: "The M 332 lane about 300 m from La Tour village (La Tour), where this stretch of the GR 510 starts" },
+      desc: "A there-and-back from La Tour on the GR 510, along a hillside path to the Chapelle Saint-Jean-Baptiste: 7.5 km, 2:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-pierre-auvare-puget-rostang': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 510 – Sentier des Huit Vallées”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 510 (Sentier des Huit Vallées, OSM relation 2366584, FFRP, network nwn) from the car park in Puget-Rostang village out to the Église Saint-Pierre in the village of Auvare (2.95 km) and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 5.91 km, 381 m and 2:45 h are measured by ORMA on the waymarked line, between 717 m and 1,102 m. Communes: Puget-Rostang and Auvare (Alpes-Maritimes). Protected areas: none on the line. Roads: no tertiary or bigger (0 m); 84 m of the Chemin de Sainte-Catherine (residential, tarmac) at the start, 4% of the walk with the village streets; the rest is path, 1.87 km of it the Chemin du Facteur. OSM: no mountain_hiking (T2) on the line (40 m tagged hiking), so no caution line. Not a village stroll: the two villages are the ends, the walk between them is a hill path. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Puget-Rostang – Chemin du Facteur – Auvare, Église Saint-Pierre (Puget-Rostang, Auvare)",
+      distance: 5.9,
+      elevation: 381,
+      hours: '2.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Église Saint-Pierre in Auvare and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park in the village of Puget-Rostang, close to the Église de la Trinité and the Place des Maronniers car park.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR 510 through the village past the Mairie, the Église de la Trinité and the Écomusée du pays de la Roudoule, then along the Chemin de Sainte-Catherine, a short tarmac lane. At about 0.2 km the GR leaves the lane on a path. Stay on the path: at about 1 km it becomes the Chemin du Facteur, and at about 1.5 km it passes close to the Torrent de Mayola. Follow the Chemin du Facteur for nearly 1.9 km up to the village of Auvare and its Église Saint-Pierre, about 2.95 km from the start: turn round at the Église Saint-Pierre and walk back the same way.",
+        "switches": "Through Puget-Rostang village and along the Chemin de Sainte-Catherine; path from about 0.2 km; Chemin du Facteur from about 1 km, near the Torrent de Mayola at 1.5 km; Église Saint-Pierre in Auvare at about 2.95 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 510 – Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chemin du Facteur path between Puget-Rostang and Auvare, or Auvare village with its Église Saint-Pierre): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 5.9 km from The car park in Puget-Rostang village, by the Église de la Trinité (Puget-Rostang), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 37 OSM ways along the published line, 5.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Puget-Rostang, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) out of the village and up the Chemin du Facteur all the way to the Église Saint-Pierre in Auvare, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 5.9 km there and back, 381 m of climb, 2:45 h, between 717 m and 1,102 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Église Saint-Pierre in Auvare and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 510 – Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «GR 510 – Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go"],
+      terrainType: "Hill path between two villages",
+      shadeDescription: "Partly shaded: about 35% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the village of Puget-Rostang the GR 510 leaves the lanes almost at once for a hill path. The old Chemin du Facteur climbs past the Torrent de Mayola to the small village of Auvare, at about 1,100 m.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts and ends among village streets: keep your dog on a lead through Puget-Rostang and Auvare.",
+      tips: "Start at the car park in Puget-Rostang village: 5.9 km with 381 m of climb, 2:45 h there and back as measured on the waymarked route.",
+      sourceLinks: [
+        { label: "GR 510 – Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: GR 510 – Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.973901, lng: 6.919878, label: "The car park in Puget-Rostang village, by the Église de la Trinité (Puget-Rostang)" },
+      desc: "A there-and-back from Puget-Rostang on the GR 510, along the Chemin du Facteur path to the Église Saint-Pierre in Auvare: 5.9 km, 2:45 h there and back, as measured on the waymarked route."
+    },
+    'provence-eglise-saint-cesaire-le-content': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR 510 – Sentier des Huit Vallées”, drawn on 55 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR 510 (Sentier des Huit Vallées, OSM relation 2366584, FFRP, network nwn) from the GR about 240 m from the hamlet of Le Content out to the Église Saint-Césaire in the centre of Saint-Cézaire-sur-Siagne (6.81 km) and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 13.63 km, 670 m and 5:15 h are measured by ORMA on the waymarked line, between 186 m and 470 m. Commune: Saint-Cézaire-sur-Siagne (Alpes-Maritimes). Protected areas: none on the line. Roads: no tertiary or bigger (0 m); the Chemin du Content (residential, 320 m), the Chemin de la Valmoura (unclassified, tarmac, 298 m) and 81 m of the Rue du Docteur Aubin at the village end: about 700 m one way, 10% of the walk; the rest is path (about 5.7 km) and 445 m of track. OSM: 1,383 m one way tagged mountain_hiking (T2), 2.77 km counting both ways, in the first 2.5 km (899 m from 0.29 km, and 484 m on rock from 2.02 km): caution line. No variant, ladder, cable or exposed passage in the facts. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Content – Canal de la Siagne – Saint-Cézaire-sur-Siagne, Église Saint-Césaire (Saint-Cézaire-sur-Siagne)",
+      distance: 13.6,
+      elevation: 670,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR 510 (Sentier des Huit Vallées): out to the Église Saint-Césaire in Saint-Cézaire-sur-Siagne and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start on the GR 510 about 250 m from the hamlet of Le Content, in the commune of Saint-Cézaire-sur-Siagne.",
+        "sequence": "From the start, follow the red-and-white waymarks of the GR 510 along a path for about 300 m, then a rougher mountain path for about 900 m. At about 1.2 km the GR follows the Chemin du Content, a residential lane, for about 320 m and then the tarmac Chemin de la Valmoura for about 300 m. At about 1.8 km it leaves the lane on a path, and from about 2 km a rocky mountain path climbs for about 480 m; at about 2.4 km the line passes close to the Canal de la Siagne. A short path leads to a track at about 2.7 km; follow it for about 450 m, then stay on the path for about 3.6 km more up to the edge of Saint-Cézaire-sur-Siagne. The last 80 m follow the Rue du Docteur Aubin into the village, to the Église Saint-Césaire at about 6.8 km: turn round at the Église Saint-Césaire and walk back the same way.",
+        "switches": "Path and mountain path (1.2 km); Chemin du Content and Chemin de la Valmoura lanes (0.6 km); path, then rocky mountain path from about 2 km; near the Canal de la Siagne at 2.4 km; track from about 2.7 km; path for about 3.6 km; Rue du Docteur Aubin to the Église Saint-Césaire at about 6.8 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR 510 – Sentier des Huit Vallées (waymarked route, OpenStreetMap relation 2366584)",
+            "url": "https://www.openstreetmap.org/relation/2366584",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR 510 path on the slopes below Saint-Cézaire-sur-Siagne, or the village with its Église Saint-Césaire): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13.6 km from The GR 510 about 250 m from the hamlet of Le Content (Saint-Cézaire-sur-Siagne), where this stretch starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 55 OSM ways along the published line, 13.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Le Content, follow the red-and-white waymarks of the GR 510 (Sentier des Huit Vallées) along the paths and lanes, past the Canal de la Siagne and up to the Église Saint-Césaire in Saint-Cézaire-sur-Siagne, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 13.6 km there and back, 670 m of climb, 5:15 h, between 186 m and 470 m. No figures are published for this stretch; the stored line is the GR 510 (Sentier des Huit Vallées) in OpenStreetMap (relation 2366584), walked out to the Église Saint-Césaire and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR 510 – Sentier des Huit Vallées” (OpenStreetMap relation 2366584)",
+          "OpenStreetMap relation 2366584 «GR 510 – Sentier des Huit Vallées» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (55 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 85,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 2.8 km of the walk, counting both ways, is mapped as a mountain path (T2), partly on rock, in the first 2.5 km from Le Content: keep your dog close and take the rougher stretches slowly"],
+      terrainType: "Hill paths, some rocky, and short lanes",
+      shadeDescription: "Much of the way runs through woodland, so there is good shade",
+      terrainDescription: "The GR 510 links the hamlet of Le Content with the village of Saint-Cézaire-sur-Siagne on hill paths, with two short lanes and a stretch of track. The first 2.5 km include rough and rocky mountain path, and the line passes close to the Canal de la Siagne before the long path up to the village.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The walk crosses two short lanes near Le Content and ends among village streets in Saint-Cézaire-sur-Siagne: keep your dog on a lead there.",
+      tips: "Start on the GR 510 about 250 m from Le Content: 13.6 km with 670 m of climb, 5:15 h there and back as measured on the waymarked route. A long day: go in spring or autumn, and start early.",
+      sourceLinks: [
+        { label: "GR 510 – Sentier des Huit Vallées (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap: GR 510 – Sentier des Huit Vallées", url: "https://www.openstreetmap.org/relation/2366584" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.634886, lng: 6.828211, label: "The GR 510 about 250 m from the hamlet of Le Content (Saint-Cézaire-sur-Siagne), where this stretch starts" },
+      desc: "A there-and-back from Le Content on the GR 510, on hill paths past the Canal de la Siagne up to the Église Saint-Césaire in Saint-Cézaire-sur-Siagne: 13.6 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-belvedere-des-chamois-roya': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Saint-Étienne-de-Tinée – Nice”, drawn on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice (OSM relation 18813517, network nwn; no ref or name on the relation, so no GR number is given) from the hamlet of Roya, by the Chapelle Saint-Roch, over the Col du Blainon (3.97 km) to the Belvédère des Chamois viewpoint (1,810 m, 5.13 km), and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 10.25 km, 758 m and 5:15 h are measured by ORMA on the waymarked line, between 1,510 m and 2,015 m. Commune: Saint-Étienne-de-Tinée (Alpes-Maritimes). Protected areas: none on the line. Roads: no tertiary or bigger (0 m); 66 m of the Route de Roya (unclassified) at the start, 1% of the walk; the rest is path (4.94 km one way) and 107 m of track. OSM: no mountain_hiking (T2) on the line (5.06 km one way tagged hiking), so no caution line. High open ground at 1,500–2,000 m: patou line. The last 1.2 km (Col du Blainon – Belvédère des Chamois) is shared with gr18813517-7 from the other side. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Roya – Col du Blainon – Belvédère des Chamois (Saint-Étienne-de-Tinée)",
+      distance: 10.3,
+      elevation: 758,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice: out to the Belvédère des Chamois and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of Roya, by the Chapelle Saint-Roch and the memorial plaque of the hamlet.",
+        "sequence": "From the Chapelle Saint-Roch, follow the red-and-white waymarks of the GR along the Route de Roya for about 70 m, past the ND Assomption wayside shrine and the Gîte de Roya. At about 0.1 km the GR leaves the road on a mountain path: stay on this path, a long steady climb, for about 4.7 km. At about 4 km you cross the Col du Blainon, the high point of the walk at about 2,015 m. Beyond the col the path drops; at about 4.8 km it follows a track for about 100 m, then a path again for about 190 m to the Belvédère des Chamois viewpoint (1,810 m), about 5.1 km from Roya: turn round at the Belvédère des Chamois and walk back the same way, over the Col du Blainon again.",
+        "switches": "Route de Roya past the ND Assomption shrine (0.1 km); mountain path up to the Col du Blainon at about 4 km; down on the path, a short track and path to the Belvédère des Chamois at about 5.1 km; back the same way over the col.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Saint-Étienne-de-Tinée – Nice (waymarked route, OpenStreetMap relation 18813517)",
+            "url": "https://www.openstreetmap.org/relation/18813517",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the view from the Belvédère des Chamois, or the GR path at the Col du Blainon): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from The hamlet of Roya, by the Chapelle Saint-Roch (Saint-Étienne-de-Tinée), as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 19 OSM ways along the published line, 10.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From Roya, follow the red-and-white waymarks of the GR from Saint-Étienne-de-Tinée to Nice up the mountain path over the Col du Blainon and down to the Belvédère des Chamois, then come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.3 km there and back, 758 m of climb, 5:15 h, between 1,510 m and 2,015 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice in OpenStreetMap (relation 18813517), walked out to the Belvédère des Chamois and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Saint-Étienne-de-Tinée – Nice” (OpenStreetMap relation 18813517)",
+          "OpenStreetMap relation 18813517 «GR, Saint-Étienne-de-Tinée – Nice» (network nwn: national GR network, waymarked by the FFRP; the relation has no ref or name, only from/to): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 12,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Mountain path over a col",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "From the hamlet of Roya the GR climbs on a single long mountain path to the Col du Blainon at about 2,015 m, then drops a little to the Belvédère des Chamois viewpoint at 1,810 m. Almost all of it is path, with only a few metres of road at Roya and a short track near the viewpoint.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "This is a long climb at altitude with the col to cross twice: let your dog set the pace and stop for water on the way up.",
+      tips: "Start in the hamlet of Roya by the Chapelle Saint-Roch: 10.3 km with 758 m of climb, 5:15 h there and back as measured on the waymarked route. At 1,500–2,000 m the path is under snow in winter: go from late spring to autumn.",
+      sourceLinks: [
+        { label: "GR, Saint-Étienne-de-Tinée – Nice (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap: GR, Saint-Étienne-de-Tinée – Nice", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.189293, lng: 6.928807, label: "The hamlet of Roya, by the Chapelle Saint-Roch (Saint-Étienne-de-Tinée)" },
+      desc: "A there-and-back from Roya on the GR from Saint-Étienne-de-Tinée to Nice, over the Col du Blainon to the Belvédère des Chamois: 10.3 km, 5:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-du-blainon-saint-etienne-de-tinee': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Saint-Étienne-de-Tinée – Nice”, drawn on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice (OSM relation 18813517, network nwn; no ref or name on the relation, so no GR number is given) from a car park at about 1,600 m in the commune of Saint-Étienne-de-Tinée (no named place within 500 m in the facts; the landmarks along the first kilometre are a resort centre with the École départementale de Neige et d’Altitude, hotels, cafés and the Riou d’Auron stream), past the Belvédère des Chamois (1,810 m, 3.99 km) to the Col du Blainon (5.15 km), and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 10.29 km, 605 m and 4:30 h are measured by ORMA on the waymarked line, between 1,600 m and 2,015 m. Commune: Saint-Étienne-de-Tinée (Alpes-Maritimes). Protected areas: none on the line. Roads: 74 m one way of tertiary or bigger (148 m both ways); residential lanes (107 m and the Chemin du Puy, 905 m) and 385 m of service road: 29% of the walk, under half; the rest is footway (195 m), track (877 m) and path (2.54 km) one way. OSM: no mountain_hiking (T2) on the line (4.92 km one way tagged hiking), so no caution line. High open ground at 1,600–2,000 m: patou line. The Belvédère des Chamois – Col du Blainon stretch (1.2 km) is shared with gr18813517-6 from Roya. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chemin du Puy – Riou d’Auron – Belvédère des Chamois – Col du Blainon (Saint-Étienne-de-Tinée)",
+      distance: 10.3,
+      elevation: 605,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice: out to the Col du Blainon and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at about 1,600 m at the foot of the Chemin du Puy, in the commune of Saint-Étienne-de-Tinée.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR along a residential lane for about 100 m and then up the Chemin du Puy, a tarmac lane, for about 900 m, past the École départementale de Neige et d’Altitude. At about 1 km you pass hotels and cafés and the Victor de Cessole artwork; at about 1.1 km the GR takes a footway and crosses the Riou d’Auron at about 1.3 km. Follow a track for about 400 m, a service road for about 400 m and another track for about 350 m, past the Le Fabran restaurant at about 2.3 km. At about 2.5 km the GR becomes a path: climb on it for about 1.7 km to the Belvédère des Chamois viewpoint (1,810 m) at about 4 km. Carry on along a short track and then the path for about 860 m up to the Col du Blainon, about 5.15 km from the start: turn round at the Col du Blainon and walk back the same way.",
+        "switches": "Residential lane and the Chemin du Puy (1 km); footway over the Riou d’Auron (1.3 km); tracks and a service road past Le Fabran (to 2.5 km); path to the Belvédère des Chamois at about 4 km; path to the Col du Blainon at about 5.15 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Saint-Étienne-de-Tinée – Nice (waymarked route, OpenStreetMap relation 18813517)",
+            "url": "https://www.openstreetmap.org/relation/18813517",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path at the Col du Blainon, or the view from the Belvédère des Chamois): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.3 km from A car park at about 1,600 m at the foot of the Chemin du Puy (Saint-Étienne-de-Tinée), where this stretch of the GR starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 33 OSM ways along the published line, 10.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at the foot of the Chemin du Puy, follow the red-and-white waymarks of the GR from Saint-Étienne-de-Tinée to Nice up the lane, then along tracks and the path past the Belvédère des Chamois to the Col du Blainon, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.3 km there and back, 605 m of climb, 4:30 h, between 1,600 m and 2,015 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice in OpenStreetMap (relation 18813517), walked out to the Col du Blainon and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Saint-Étienne-de-Tinée – Nice” (OpenStreetMap relation 18813517)",
+          "OpenStreetMap relation 18813517 «GR, Saint-Étienne-de-Tinée – Nice» (network nwn: national GR network, waymarked by the FFRP; the relation has no ref or name, only from/to): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 38,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Lanes, tracks and mountain path",
+      shadeDescription: "Partly shaded: about 40% of the way runs through woodland, the rest is open",
+      terrainDescription: "The first kilometre climbs the Chemin du Puy, a tarmac lane through a resort with hotels and cafés. After the Riou d’Auron the GR follows tracks and a service road, then a mountain path up to the Belvédère des Chamois viewpoint and on to the Col du Blainon at about 2,015 m.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first kilometre is on tarmac lanes between hotels and cafés, with a short stretch of bigger road: keep your dog on a lead until the tracks beyond the Riou d’Auron.",
+      tips: "Start at the car park at the foot of the Chemin du Puy: 10.3 km with 605 m of climb, 4:30 h there and back as measured on the waymarked route. At 1,600–2,000 m the path is under snow in winter: go from late spring to autumn.",
+      sourceLinks: [
+        { label: "GR, Saint-Étienne-de-Tinée – Nice (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap: GR, Saint-Étienne-de-Tinée – Nice", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.230814, lng: 6.929652, label: "A car park at about 1,600 m at the foot of the Chemin du Puy (Saint-Étienne-de-Tinée), where this stretch of the GR starts" },
+      desc: "A there-and-back on the GR from Saint-Étienne-de-Tinée to Nice, up the Chemin du Puy and on tracks and paths past the Belvédère des Chamois to the Col du Blainon: 10.3 km, 4:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-des-salettes-levens': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Saint-Étienne-de-Tinée – Nice”, drawn on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice (OSM relation 18813517, network nwn; no ref or name on the relation, so no GR number is given) from a car park on the GR in the commune of Levens (no named place within 500 m in the facts) out to the Chapelle des Salettes (5.38 km) and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 10.76 km, 458 m and 4:00 h are measured by ORMA on the waymarked line, between 520 m and 746 m. Communes: Levens, Saint-Blaise, Tourrette-Levens and Aspremont (Alpes-Maritimes). Protected areas: none on the line. Roads: no tertiary or bigger (0 m); 252 m of residential lane at the start and 98 m of the Route de la Cima (residential) at the end: 350 m one way, 8% of the walk; the rest is track (1.54 km) and path (3.3 km) with 71 m of steps one way. OSM: no mountain_hiking (T2) on the line (2.63 km one way tagged hiking), so no caution line. The facts name no landmark between start and chapel and no named way before the end, so the directions follow the ground types and the waymarks. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Levens – Saint-Blaise – Tourrette-Levens – Chapelle des Salettes (Aspremont)",
+      distance: 10.8,
+      elevation: 458,
+      hours: '4',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice: out to the Chapelle des Salettes and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park on the GR in the commune of Levens, where the red-and-white waymarks leave along a residential lane.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR along a residential lane for about 250 m, then onto a track for about 1 km. At about 1.2 km the GR leaves the track on a path: stay on the path, which runs on through the hills for about 2.9 km, crossing into the communes of Saint-Blaise and Tourrette-Levens. At about 4.1 km it follows a track for about 560 m, then a path again for about 400 m and a short flight of steps. The last 100 m follow the Route de la Cima, a residential lane, to the Chapelle des Salettes, about 5.4 km from the start: turn round at the Chapelle des Salettes and walk back the same way.",
+        "switches": "Residential lane (250 m); track (1 km); path for about 2.9 km; track from about 4.1 km (560 m); path and steps; Route de la Cima to the Chapelle des Salettes at about 5.4 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Saint-Étienne-de-Tinée – Nice (waymarked route, OpenStreetMap relation 18813517)",
+            "url": "https://www.openstreetmap.org/relation/18813517",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path in the hills between Levens and Aspremont, or the Chapelle des Salettes): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.8 km from A car park on the GR in the commune of Levens, where this stretch starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 37 OSM ways along the published line, 10.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Levens, follow the red-and-white waymarks of the GR from Saint-Étienne-de-Tinée to Nice along the lane, then on tracks and paths all the way to the Chapelle des Salettes, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.8 km there and back, 458 m of climb, 4:00 h, between 520 m and 746 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice in OpenStreetMap (relation 18813517), walked out to the Chapelle des Salettes and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Saint-Étienne-de-Tinée – Nice” (OpenStreetMap relation 18813517)",
+          "OpenStreetMap relation 18813517 «GR, Saint-Étienne-de-Tinée – Nice» (network nwn: national GR network, waymarked by the FFRP; the relation has no ref or name, only from/to): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac"],
+      terrainType: "Tracks and hill paths",
+      shadeDescription: "Partly shaded: about 30% of the way runs through woodland, the rest is open",
+      terrainDescription: "Between short lanes at each end, the GR follows a track and then a long hill path through the communes of Levens, Saint-Blaise and Tourrette-Levens, with another stretch of track and a few steps before the Chapelle des Salettes. The line stays between about 520 m and 750 m.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The walk starts and ends on residential lanes: keep your dog on a lead for the first 250 m and the last 100 m before the chapel.",
+      tips: "Start at the car park on the GR in Levens: 10.8 km with 458 m of climb, 4:00 h there and back as measured on the waymarked route. Spring and autumn are the best seasons at this height.",
+      sourceLinks: [
+        { label: "GR, Saint-Étienne-de-Tinée – Nice (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap: GR, Saint-Étienne-de-Tinée – Nice", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.829411, lng: 7.24861, label: "A car park on the GR in the commune of Levens, where this stretch starts" },
+      desc: "A there-and-back from Levens on the GR from Saint-Étienne-de-Tinée to Nice, on tracks and hill paths to the Chapelle des Salettes: 10.8 km, 4:00 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-antoine-du-desert-la-madone': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Saint-Étienne-de-Tinée – Nice”, drawn on 29 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice (OSM relation 18813517, network nwn; no ref or name on the relation, so no GR number is given) from the hamlet of La Madone, through the hamlet of Le Cros d’Utelle (0.73 km), up the Chemin du Cros à Utelle to the Chapelle Saint-Antoine du Désert (4.26 km), and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 8.53 km, 649 m and 4:30 h are measured by ORMA on the waymarked line, between 233 m and 682 m. Commune: Utelle (Alpes-Maritimes). Protected areas: none on the line. Roads: 172 m of tertiary or bigger counting both ways (86 m each way), in the gaps between the path pieces before Le Cros d’Utelle; lanes 3% of the walk; the rest is path (4.0 km one way, 3.38 km of it the Chemin du Cros à Utelle) and 88 m of steps. OSM: no mountain_hiking (T2) on the line (3.53 km one way tagged hiking), so no caution line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Madone – Le Cros d’Utelle – Chemin du Cros à Utelle – Chapelle Saint-Antoine du Désert (Utelle)",
+      distance: 8.5,
+      elevation: 649,
+      hours: '4.5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice: out to the Chapelle Saint-Antoine du Désert and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start in the hamlet of La Madone, in the commune of Utelle.",
+        "sequence": "From La Madone, follow the red-and-white waymarks of the GR on a path for about 250 m; the GR then runs beside a road for a short way (about 170 m in all before Le Cros d’Utelle) and back onto a path. At about 0.65 km a flight of steps climbs into the hamlet of Le Cros d’Utelle, past the Mairie annexe, the memorial plaque and the Église de la Sainte-Trinité. Beyond the church the GR takes a path and, at about 0.9 km, the Chemin du Cros à Utelle: follow this path, a steady climb, for about 3.4 km up to the Chapelle Saint-Antoine du Désert, about 4.3 km from the start: turn round at the Chapelle Saint-Antoine du Désert and walk back the same way.",
+        "switches": "Path from La Madone with a short road stretch; steps up into Le Cros d’Utelle past the Église de la Sainte-Trinité (0.75 km); Chemin du Cros à Utelle path from about 0.9 km (3.4 km); Chapelle Saint-Antoine du Désert at about 4.3 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Saint-Étienne-de-Tinée – Nice (waymarked route, OpenStreetMap relation 18813517)",
+            "url": "https://www.openstreetmap.org/relation/18813517",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the Chemin du Cros à Utelle path climbing above Le Cros d’Utelle, or the Chapelle Saint-Antoine du Désert): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 8.5 km from The hamlet of La Madone (Utelle), where this stretch of the GR starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 29 OSM ways along the published line, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From La Madone, follow the red-and-white waymarks of the GR from Saint-Étienne-de-Tinée to Nice up to Le Cros d’Utelle, then along the Chemin du Cros à Utelle path to the Chapelle Saint-Antoine du Désert, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 8.5 km there and back, 649 m of climb, 4:30 h, between 233 m and 682 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice in OpenStreetMap (relation 18813517), walked out to the Chapelle Saint-Antoine du Désert and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Saint-Étienne-de-Tinée – Nice” (OpenStreetMap relation 18813517)",
+          "OpenStreetMap relation 18813517 «GR, Saint-Étienne-de-Tinée – Nice» (network nwn: national GR network, waymarked by the FFRP; the relation has no ref or name, only from/to): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (29 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 3,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","Near the start the GR runs beside a road for about 170 m before Le Cros d’Utelle: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Hill path with a steady climb",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "From the hamlet of La Madone the GR climbs by paths and steps into Le Cros d’Utelle. From there the Chemin du Cros à Utelle, an old path, climbs steadily for about 3.4 km to the Chapelle Saint-Antoine du Désert, some 450 m above the start.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The climb is steady and the low start gets hot early: give your dog water on the way up and keep the lead on through Le Cros d’Utelle.",
+      tips: "Start in the hamlet of La Madone (Utelle): 8.5 km with 649 m of climb, 4:30 h there and back as measured on the waymarked route. Best outside the summer months.",
+      sourceLinks: [
+        { label: "GR, Saint-Étienne-de-Tinée – Nice (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap: GR, Saint-Étienne-de-Tinée – Nice", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.880226, lng: 7.232607, label: "The hamlet of La Madone (Utelle), where this stretch of the GR starts" },
+      desc: "A there-and-back from La Madone on the GR from Saint-Étienne-de-Tinée to Nice, through Le Cros d’Utelle and up the Chemin du Cros à Utelle to the Chapelle Saint-Antoine du Désert: 8.5 km, 4:30 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-saint-claude-nice': {
+      // Hand audit: 20 December 2026, verified on arrival (new-trail Provence batch 17, GR stretches in the Alpes-Maritimes, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Saint-Étienne-de-Tinée – Nice”, drawn on 61 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back: one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice (OSM relation 18813517, network nwn; no ref or name on the relation, so no GR number is given) from a car park by the Auberge de l’aire Saint-Michel in Nice (no named place within 500 m in the facts; the Auberge is 90 m along the line), past the Aire Saint-Michel and the Cabane des Graus to the Chapelle Saint-Claude in the village of Aspremont (6.51 km), and back the same way (owner rule: a single stage of a multi-day route is screened as a same-path out-and-back); no figures are published for this piece, so the 13.03 km, 545 m and 4:45 h are measured by ORMA on the waymarked line, between 315 m and 681 m. Communes: Nice, Falicon and Aspremont (Alpes-Maritimes). Protected areas: none on the line. Roads: 216 m of tertiary or bigger counting both ways (108 m each way), 97 m of it the Route de Nice (tertiary, tarmac) into Aspremont at the turn; the Chemin de Chateaurenard (unclassified, 564 m) at the start and 175 m of the Chemin de Campoun (unclassified): lanes 14% of the walk; the rest is path (5.4 km one way) and 128 m of track. OSM: no mountain_hiking (T2) on the line (4.31 km one way tagged hiking), so no caution line. Overlap: dup check gives 34% shared line with provence-mont-chauve-aspremont. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Aire Saint-Michel – Cabane des Graus – Aspremont, Chapelle Saint-Claude (Nice, Falicon, Aspremont)",
+      distance: 13,
+      elevation: 545,
+      hours: '4.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice: out to the Chapelle Saint-Claude in Aspremont and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Auberge de l’aire Saint-Michel, in the hills of Nice.",
+        "sequence": "From the car park, follow the red-and-white waymarks of the GR past the Auberge de l’aire Saint-Michel and along the Chemin de Chateaurenard, a quiet lane, for about 560 m to the Aire Saint-Michel information point at about 0.7 km. There the GR leaves the lane on a path: stay on it for about 3.4 km, passing the Cabane des Graus at about 2.2 km, and carry on along the path for about 1.8 km more. At about 5.8 km the GR follows the Chemin de Campoun, first a track and then a lane, for about 300 m, then the Chemin de la Vallière path for about 220 m. The last 100 m follow the Route de Nice into Aspremont, to the Chapelle Saint-Claude, about 6.5 km from the start: turn round at the Chapelle Saint-Claude and walk back the same way.",
+        "switches": "Chemin de Chateaurenard lane to the Aire Saint-Michel (0.7 km); path past the Cabane des Graus (2.2 km) for about 5.2 km; Chemin de Campoun track and lane from about 5.8 km; Chemin de la Vallière path; Route de Nice to the Chapelle Saint-Claude at about 6.5 km; back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Saint-Étienne-de-Tinée – Nice (waymarked route, OpenStreetMap relation 18813517)",
+            "url": "https://www.openstreetmap.org/relation/18813517",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-20"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-20',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path in the hills between the Aire Saint-Michel and Aspremont, or the village of Aspremont with the Chapelle Saint-Claude): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 13 km from The car park by the Auberge de l’aire Saint-Michel (Nice), where this stretch of the GR starts, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 61 OSM ways along the published line, 13 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Auberge de l’aire Saint-Michel, follow the red-and-white waymarks of the GR from Saint-Étienne-de-Tinée to Nice along the lane, then the path past the Cabane des Graus to the Chapelle Saint-Claude in Aspremont, and back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 13.0 km there and back, 545 m of climb, 4:45 h, between 315 m and 681 m. No figures are published for this stretch; the stored line is the GR (red-and-white waymarks) from Saint-Étienne-de-Tinée to Nice in OpenStreetMap (relation 18813517), walked out to the Chapelle Saint-Claude and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Saint-Étienne-de-Tinée – Nice” (OpenStreetMap relation 18813517)",
+          "OpenStreetMap relation 18813517 «GR, Saint-Étienne-de-Tinée – Nice» (network nwn: national GR network, waymarked by the FFRP; the relation has no ref or name, only from/to): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (61 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-20'
+      },
+      shadeCoverage: 12,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The last 100 m into Aspremont follow the Route de Nice, a busier road, and there are about 120 m more of bigger road along the way: keep your dog on a short lead there and watch for cars"],
+      terrainType: "Hill paths with lanes at each end",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 10% of it",
+      terrainDescription: "From the Aire Saint-Michel in the hills above Nice, the GR follows a long hill path past the Cabane des Graus through the communes of Nice and Falicon towards Aspremont. Short lanes and a track lead into the village of Aspremont, where the walk turns at the Chapelle Saint-Claude.",
+      waterDescription: "No water point is given for this route. Bring water and a bowl for your dog.",
+      dogNotes: "The first 560 m are on the Chemin de Chateaurenard lane and the turn is on the Route de Nice in Aspremont: keep your dog on a lead on both.",
+      tips: "Start at the car park by the Auberge de l’aire Saint-Michel: 13.0 km with 545 m of climb, 4:45 h there and back as measured on the waymarked route. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR, Saint-Étienne-de-Tinée – Nice (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap: GR, Saint-Étienne-de-Tinée – Nice", url: "https://www.openstreetmap.org/relation/18813517" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.743047, lng: 7.263552, label: "The car park by the Auberge de l’aire Saint-Michel (Nice), where this stretch of the GR starts" },
+      desc: "A there-and-back from the Aire Saint-Michel above Nice on the GR from Saint-Étienne-de-Tinée to Nice, on hill paths past the Cabane des Graus to the Chapelle Saint-Claude in Aspremont: 13.0 km, 4:45 h there and back, as measured on the waymarked route."
     }
   };
 
