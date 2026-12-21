@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mulino-barale-parrocchiale-di-san-nicolao",
+  "distanceKm": 11.3,
+  "ascentM": 160,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 692
+    },
+    {
+      "km": 0.9,
+      "elev": 707
+    },
+    {
+      "km": 1.8,
+      "elev": 733
+    },
+    {
+      "km": 2.6,
+      "elev": 764
+    },
+    {
+      "km": 3.4,
+      "elev": 748
+    },
+    {
+      "km": 4.3,
+      "elev": 776
+    },
+    {
+      "km": 5.2,
+      "elev": 798
+    },
+    {
+      "km": 5.6,
+      "elev": 809
+    },
+    {
+      "km": 5.9,
+      "elev": 784
+    },
+    {
+      "km": 6.7,
+      "elev": 781
+    },
+    {
+      "km": 7.6,
+      "elev": 760
+    },
+    {
+      "km": 8.4,
+      "elev": 755
+    },
+    {
+      "km": 9.3,
+      "elev": 754
+    },
+    {
+      "km": 10.2,
+      "elev": 717
+    },
+    {
+      "km": 11,
+      "elev": 697
+    },
+    {
+      "km": 11.3,
+      "elev": 692
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bene-lario-alpe-bene-di-sotto",
+  "distanceKm": 9.8,
+  "ascentM": 634,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 374
+    },
+    {
+      "km": 0.8,
+      "elev": 430
+    },
+    {
+      "km": 1.5,
+      "elev": 494
+    },
+    {
+      "km": 2.1,
+      "elev": 552
+    },
+    {
+      "km": 2.9,
+      "elev": 685
+    },
+    {
+      "km": 3.6,
+      "elev": 808
+    },
+    {
+      "km": 4.4,
+      "elev": 946
+    },
+    {
+      "km": 4.9,
+      "elev": 1011
+    },
+    {
+      "km": 5.1,
+      "elev": 988
+    },
+    {
+      "km": 5.9,
+      "elev": 844
+    },
+    {
+      "km": 6.6,
+      "elev": 744
+    },
+    {
+      "km": 7.4,
+      "elev": 613
+    },
+    {
+      "km": 8.1,
+      "elev": 506
+    },
+    {
+      "km": 8.9,
+      "elev": 445
+    },
+    {
+      "km": 9.6,
+      "elev": 396
+    },
+    {
+      "km": 9.8,
+      "elev": 374
+    }
+  ]
+}

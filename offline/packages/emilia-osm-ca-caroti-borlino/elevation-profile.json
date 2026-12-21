@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-ca-caroti-borlino",
+  "distanceKm": 3.1,
+  "ascentM": 70,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 777
+    },
+    {
+      "km": 0.2,
+      "elev": 815
+    },
+    {
+      "km": 0.5,
+      "elev": 804
+    },
+    {
+      "km": 0.7,
+      "elev": 794
+    },
+    {
+      "km": 1,
+      "elev": 802
+    },
+    {
+      "km": 1.2,
+      "elev": 805
+    },
+    {
+      "km": 1.4,
+      "elev": 811
+    },
+    {
+      "km": 1.6,
+      "elev": 820
+    },
+    {
+      "km": 1.7,
+      "elev": 811
+    },
+    {
+      "km": 1.9,
+      "elev": 804
+    },
+    {
+      "km": 2.2,
+      "elev": 804
+    },
+    {
+      "km": 2.4,
+      "elev": 794
+    },
+    {
+      "km": 2.6,
+      "elev": 805
+    },
+    {
+      "km": 2.9,
+      "elev": 816
+    },
+    {
+      "km": 3.1,
+      "elev": 780
+    }
+  ]
+}

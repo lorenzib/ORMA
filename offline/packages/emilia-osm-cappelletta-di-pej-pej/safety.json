@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-cappelletta-di-pej-pej",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.75,
+    "ascentM": 257,
+    "highestPointM": 1439,
+    "expectedDuration": "1 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 79
+  },
+  "trailhead": {
+    "lat": 44.682296,
+    "lng": 9.207626,
+    "label": "Cappelletta di Pej, where path 121A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappelletta di Pej to Pej": "Da Cappelletta di Pej a Pej",
+    "Cappelletta di Pej, where path 121A starts": "Cappelletta di Pej, dove parte il sentiero 121A",
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

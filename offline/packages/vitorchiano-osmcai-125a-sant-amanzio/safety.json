@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vitorchiano-osmcai-125a-sant-amanzio",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 18,
+    "highestPointM": 302,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Easy",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 42.474264,
+    "lng": 12.181785,
+    "label": "Campitella, where CAI path 125A begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The walk crosses or briefly follows a main road (about 208 m in all): keep your dog on a short lead there.",
+    "About 514 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sant'Amanzio from Campitella": "Sant'Amanzio da Campitella",
+    "Campitella, where CAI path 125A begins": "Campitella, dove inizia il sentiero CAI 125A",
+    "The walk crosses or briefly follows a main road (about 208 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 208 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 514 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 514 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

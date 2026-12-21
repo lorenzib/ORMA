@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ornica-alpeggio-valletto",
+  "distanceKm": 7.3,
+  "ascentM": 620,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 954
+    },
+    {
+      "km": 0.6,
+      "elev": 1036
+    },
+    {
+      "km": 1.1,
+      "elev": 1118
+    },
+    {
+      "km": 1.7,
+      "elev": 1158
+    },
+    {
+      "km": 2.2,
+      "elev": 1243
+    },
+    {
+      "km": 2.8,
+      "elev": 1367
+    },
+    {
+      "km": 3.3,
+      "elev": 1514
+    },
+    {
+      "km": 3.6,
+      "elev": 1572
+    },
+    {
+      "km": 3.8,
+      "elev": 1556
+    },
+    {
+      "km": 4.4,
+      "elev": 1401
+    },
+    {
+      "km": 4.9,
+      "elev": 1279
+    },
+    {
+      "km": 5.4,
+      "elev": 1179
+    },
+    {
+      "km": 6,
+      "elev": 1144
+    },
+    {
+      "km": 6.6,
+      "elev": 1058
+    },
+    {
+      "km": 7.1,
+      "elev": 974
+    },
+    {
+      "km": 7.3,
+      "elev": 954
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-eglise-saint-pierre-auvare-puget-rostang",
+  "distanceKm": 5.8,
+  "ascentM": 381,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 717
+    },
+    {
+      "km": 0.5,
+      "elev": 792
+    },
+    {
+      "km": 0.9,
+      "elev": 866
+    },
+    {
+      "km": 1.3,
+      "elev": 919
+    },
+    {
+      "km": 1.8,
+      "elev": 960
+    },
+    {
+      "km": 2.2,
+      "elev": 1032
+    },
+    {
+      "km": 2.7,
+      "elev": 1057
+    },
+    {
+      "km": 2.9,
+      "elev": 1098
+    },
+    {
+      "km": 3,
+      "elev": 1080
+    },
+    {
+      "km": 3.5,
+      "elev": 1051
+    },
+    {
+      "km": 3.9,
+      "elev": 969
+    },
+    {
+      "km": 4.4,
+      "elev": 920
+    },
+    {
+      "km": 4.8,
+      "elev": 893
+    },
+    {
+      "km": 5.3,
+      "elev": 813
+    },
+    {
+      "km": 5.7,
+      "elev": 726
+    },
+    {
+      "km": 5.8,
+      "elev": 717
+    }
+  ]
+}

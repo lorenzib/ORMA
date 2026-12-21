@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-martino-grange-natale",
+  "distanceKm": 9.7,
+  "ascentM": 779,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1112
+    },
+    {
+      "km": 0.7,
+      "elev": 1318
+    },
+    {
+      "km": 1.5,
+      "elev": 1374
+    },
+    {
+      "km": 2.2,
+      "elev": 1447
+    },
+    {
+      "km": 3,
+      "elev": 1562
+    },
+    {
+      "km": 3.7,
+      "elev": 1622
+    },
+    {
+      "km": 4.4,
+      "elev": 1761
+    },
+    {
+      "km": 4.8,
+      "elev": 1853
+    },
+    {
+      "km": 5,
+      "elev": 1801
+    },
+    {
+      "km": 5.8,
+      "elev": 1654
+    },
+    {
+      "km": 6.5,
+      "elev": 1579
+    },
+    {
+      "km": 7.2,
+      "elev": 1457
+    },
+    {
+      "km": 7.9,
+      "elev": 1426
+    },
+    {
+      "km": 8.7,
+      "elev": 1374
+    },
+    {
+      "km": 9.4,
+      "elev": 1140
+    },
+    {
+      "km": 9.7,
+      "elev": 1112
+    }
+  ]
+}

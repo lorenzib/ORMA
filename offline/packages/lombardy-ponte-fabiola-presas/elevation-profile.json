@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-fabiola-presas",
+  "distanceKm": 8.7,
+  "ascentM": 730,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 651
+    },
+    {
+      "km": 0.7,
+      "elev": 804
+    },
+    {
+      "km": 1.3,
+      "elev": 757
+    },
+    {
+      "km": 2,
+      "elev": 879
+    },
+    {
+      "km": 2.6,
+      "elev": 1014
+    },
+    {
+      "km": 3.3,
+      "elev": 1127
+    },
+    {
+      "km": 4,
+      "elev": 1253
+    },
+    {
+      "km": 4.3,
+      "elev": 1314
+    },
+    {
+      "km": 4.5,
+      "elev": 1283
+    },
+    {
+      "km": 5.2,
+      "elev": 1165
+    },
+    {
+      "km": 5.8,
+      "elev": 1030
+    },
+    {
+      "km": 6.5,
+      "elev": 904
+    },
+    {
+      "km": 7.1,
+      "elev": 763
+    },
+    {
+      "km": 7.8,
+      "elev": 760
+    },
+    {
+      "km": 8.4,
+      "elev": 712
+    },
+    {
+      "km": 8.7,
+      "elev": 651
+    }
+  ]
+}

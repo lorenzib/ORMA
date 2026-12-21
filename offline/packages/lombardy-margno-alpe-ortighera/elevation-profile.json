@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-margno-alpe-ortighera",
+  "distanceKm": 6.9,
+  "ascentM": 769,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 716
+    },
+    {
+      "km": 0.6,
+      "elev": 819
+    },
+    {
+      "km": 1.1,
+      "elev": 910
+    },
+    {
+      "km": 1.6,
+      "elev": 1046
+    },
+    {
+      "km": 2.1,
+      "elev": 1166
+    },
+    {
+      "km": 2.6,
+      "elev": 1245
+    },
+    {
+      "km": 3.2,
+      "elev": 1397
+    },
+    {
+      "km": 3.5,
+      "elev": 1485
+    },
+    {
+      "km": 3.6,
+      "elev": 1440
+    },
+    {
+      "km": 4.1,
+      "elev": 1293
+    },
+    {
+      "km": 4.7,
+      "elev": 1182
+    },
+    {
+      "km": 5.2,
+      "elev": 1081
+    },
+    {
+      "km": 5.7,
+      "elev": 942
+    },
+    {
+      "km": 6.3,
+      "elev": 834
+    },
+    {
+      "km": 6.8,
+      "elev": 747
+    },
+    {
+      "km": 6.9,
+      "elev": 716
+    }
+  ]
+}

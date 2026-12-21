@@ -1,0 +1,16 @@
+// piedmont-miande-lausarot-lago-draio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 204 from Miande Lausarot up through woods and clearings past Bivacco 13 Laghi and Ricoveri Perrucchetti to Lago Draio, and back the same way": "il sentiero 204 da Miande Lausarot tra boschi e radure passando per Bivacco 13 Laghi e Ricoveri Perrucchetti fino al Lago Draio, e ritorno per la stessa via",
+  "Waymarked path 204 from Miande Lausarot up through woods and clearings past Bivacco 13 Laghi and Ricoveri Perrucchetti to Lago Draio, and back the same way: 9.2 km there and back with 741 m of climb, about 5 h 05.": "Il sentiero 204 da Miande Lausarot tra boschi e radure passando per Bivacco 13 Laghi e Ricoveri Perrucchetti fino al Lago Draio, e ritorno per la stessa via: 9,2 km andata e ritorno con 741 m di dislivello, circa 5 h 05.",
+  "Start at Miande Lausarot: 4.6 km and about 741 m up to Lago Draio, then the same way back, about 5 h 05 in all, measured by ORMA. The top is at about 2,374 m, where snow lies late: a walk for summer and early autumn.": "Parti da Miande Lausarot: 4,6 km e circa 741 m di salita fino al Lago Draio, poi ritorno per la stessa via, circa 5 h 05 in tutto, misurati da ORMA. Il punto più alto è a circa 2.374 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Miande Lausarot, Prali, where waymarked path 204 starts": "Miande Lausarot, Prali, dove parte il sentiero 204",
+  "Route map of Lago Draio from Miande Lausarot: its line and its climb, drawn by ORMA": "Mappa del percorso Da Miande Lausarot al Lago Draio: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Miande Lausarot (Prali), at about 1,627 m. The red and white signs for waymarked path 204 start here.": "Parti da Miande Lausarot (Prali), a circa 1.627 m. Qui partono i segnavia bianco-rossi del sentiero 204.",
+  "Follow the signs for waymarked path 204 past Bivacco 13 Laghi and Ricoveri Perrucchetti to Lago Draio. Come back the same way.": "Segui i segnavia del sentiero 204 passando per Bivacco 13 Laghi e Ricoveri Perrucchetti fino al Lago Draio. Torna per la stessa via.",
+  "Waymarked path 204 signs at Miande Lausarot; Bivacco 13 Laghi; Ricoveri Perrucchetti; Lago Draio; back the same way.": "Segnavia del sentiero 204 a Miande Lausarot; Bivacco 13 Laghi; Ricoveri Perrucchetti; Lago Draio; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

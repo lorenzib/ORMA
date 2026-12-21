@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mazzano-romano-osmcai-1-mola-di-monte-gelato",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 143,
+    "highestPointM": 186,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 42.202065,
+    "lng": 12.401634,
+    "label": "Parcheggio Ortaccio at Mazzano Romano"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 146 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Mola di Monte Gelato from Mazzano Romano": "Mola di Monte Gelato da Mazzano Romano",
+    "Parcheggio Ortaccio at Mazzano Romano": "Parcheggio Ortaccio a Mazzano Romano",
+    "About 146 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 146 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

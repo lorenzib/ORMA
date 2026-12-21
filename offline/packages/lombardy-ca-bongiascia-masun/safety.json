@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-bongiascia-masun",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 424,
+    "highestPointM": 1238,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.185288,
+    "lng": 9.905924,
+    "label": "Cà Bongiascia, Montagna in Valtellina, where waymarked path 369 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Masùn from Cà Bongiascia": "Da Cà Bongiascia a Masùn",
+    "Cà Bongiascia, Montagna in Valtellina, where waymarked path 369 starts": "Cà Bongiascia, Montagna in Valtellina, dove parte il sentiero 369",
+    "About 0.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}
