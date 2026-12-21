@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-trucco-bivacco-fratelli-chiaberto",
+  "distanceKm": 12,
+  "ascentM": 492,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1711
+    },
+    {
+      "km": 0.9,
+      "elev": 1656
+    },
+    {
+      "km": 1.8,
+      "elev": 1618
+    },
+    {
+      "km": 2,
+      "elev": 1593
+    },
+    {
+      "km": 2.7,
+      "elev": 1635
+    },
+    {
+      "km": 3.7,
+      "elev": 1748
+    },
+    {
+      "km": 4.6,
+      "elev": 1665
+    },
+    {
+      "km": 5.5,
+      "elev": 1654
+    },
+    {
+      "km": 6.3,
+      "elev": 1651
+    },
+    {
+      "km": 7.2,
+      "elev": 1669
+    },
+    {
+      "km": 8.1,
+      "elev": 1749
+    },
+    {
+      "km": 8.2,
+      "elev": 1754
+    },
+    {
+      "km": 9,
+      "elev": 1660
+    },
+    {
+      "km": 10,
+      "elev": 1597
+    },
+    {
+      "km": 10.8,
+      "elev": 1643
+    },
+    {
+      "km": 11.7,
+      "elev": 1705
+    },
+    {
+      "km": 12,
+      "elev": 1711
+    }
+  ]
+}

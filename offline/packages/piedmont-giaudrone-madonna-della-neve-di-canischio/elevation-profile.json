@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-giaudrone-madonna-della-neve-di-canischio",
+  "distanceKm": 15,
+  "ascentM": 598,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 609
+    },
+    {
+      "km": 1.1,
+      "elev": 650
+    },
+    {
+      "km": 2.3,
+      "elev": 732
+    },
+    {
+      "km": 3.4,
+      "elev": 691
+    },
+    {
+      "km": 4.6,
+      "elev": 740
+    },
+    {
+      "km": 5.7,
+      "elev": 836
+    },
+    {
+      "km": 6.9,
+      "elev": 887
+    },
+    {
+      "km": 7.8,
+      "elev": 885
+    },
+    {
+      "km": 8,
+      "elev": 891
+    },
+    {
+      "km": 8.9,
+      "elev": 834
+    },
+    {
+      "km": 10.1,
+      "elev": 765
+    },
+    {
+      "km": 11.2,
+      "elev": 687
+    },
+    {
+      "km": 12.3,
+      "elev": 715
+    },
+    {
+      "km": 13.5,
+      "elev": 659
+    },
+    {
+      "km": 14.6,
+      "elev": 658
+    },
+    {
+      "km": 15,
+      "elev": 609
+    }
+  ]
+}

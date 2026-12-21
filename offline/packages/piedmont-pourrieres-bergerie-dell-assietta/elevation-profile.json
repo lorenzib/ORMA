@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pourrieres-bergerie-dell-assietta",
+  "distanceKm": 6.8,
+  "ascentM": 722,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1439
+    },
+    {
+      "km": 0.5,
+      "elev": 1584
+    },
+    {
+      "km": 1,
+      "elev": 1715
+    },
+    {
+      "km": 1.6,
+      "elev": 1835
+    },
+    {
+      "km": 2.1,
+      "elev": 1893
+    },
+    {
+      "km": 2.6,
+      "elev": 2037
+    },
+    {
+      "km": 3.1,
+      "elev": 2146
+    },
+    {
+      "km": 3.3,
+      "elev": 2189
+    },
+    {
+      "km": 3.5,
+      "elev": 2173
+    },
+    {
+      "km": 4.1,
+      "elev": 2084
+    },
+    {
+      "km": 4.6,
+      "elev": 1932
+    },
+    {
+      "km": 5.1,
+      "elev": 1853
+    },
+    {
+      "km": 5.6,
+      "elev": 1744
+    },
+    {
+      "km": 6.1,
+      "elev": 1636
+    },
+    {
+      "km": 6.6,
+      "elev": 1463
+    },
+    {
+      "km": 6.8,
+      "elev": 1439
+    }
+  ]
+}

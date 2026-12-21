@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pirone-aisone",
+  "distanceKm": 3,
+  "ascentM": 254,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 863
+    },
+    {
+      "km": 0.2,
+      "elev": 898
+    },
+    {
+      "km": 0.5,
+      "elev": 896
+    },
+    {
+      "km": 0.7,
+      "elev": 920
+    },
+    {
+      "km": 0.9,
+      "elev": 912
+    },
+    {
+      "km": 1.2,
+      "elev": 884
+    },
+    {
+      "km": 1.4,
+      "elev": 903
+    },
+    {
+      "km": 1.6,
+      "elev": 908
+    },
+    {
+      "km": 1.8,
+      "elev": 890
+    },
+    {
+      "km": 2,
+      "elev": 892
+    },
+    {
+      "km": 2.2,
+      "elev": 903
+    },
+    {
+      "km": 2.3,
+      "elev": 923
+    },
+    {
+      "km": 2.4,
+      "elev": 885
+    },
+    {
+      "km": 2.7,
+      "elev": 888
+    },
+    {
+      "km": 2.9,
+      "elev": 879
+    },
+    {
+      "km": 3,
+      "elev": 863
+    }
+  ]
+}

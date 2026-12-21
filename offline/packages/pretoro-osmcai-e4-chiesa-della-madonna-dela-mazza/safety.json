@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pretoro-osmcai-e4-chiesa-della-madonna-dela-mazza",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.7,
+    "ascentM": 342,
+    "highestPointM": 999,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 42.208502,
+    "lng": 14.131205,
+    "label": "Piana del Calvario, where CAI path E4 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 6.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa della Madonna della Mazza from Piana del Calvario": "Chiesa della Madonna della Mazza da Piana del Calvario",
+    "Piana del Calvario, where CAI path E4 begins": "La Piana del Calvario, dove inizia il sentiero CAI E4",
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 6.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 6,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

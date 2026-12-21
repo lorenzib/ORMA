@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-mesenzana-osservatorio-buco-di-diavolo",
+  "distanceKm": 7.1,
+  "ascentM": 613,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 291
+    },
+    {
+      "km": 0.5,
+      "elev": 361
+    },
+    {
+      "km": 1.1,
+      "elev": 441
+    },
+    {
+      "km": 1.6,
+      "elev": 485
+    },
+    {
+      "km": 2.2,
+      "elev": 592
+    },
+    {
+      "km": 2.7,
+      "elev": 765
+    },
+    {
+      "km": 3.1,
+      "elev": 757
+    },
+    {
+      "km": 3.5,
+      "elev": 784
+    },
+    {
+      "km": 3.7,
+      "elev": 767
+    },
+    {
+      "km": 4.2,
+      "elev": 782
+    },
+    {
+      "km": 4.8,
+      "elev": 645
+    },
+    {
+      "km": 5.3,
+      "elev": 530
+    },
+    {
+      "km": 5.8,
+      "elev": 463
+    },
+    {
+      "km": 6.4,
+      "elev": 374
+    },
+    {
+      "km": 6.9,
+      "elev": 306
+    },
+    {
+      "km": 7.1,
+      "elev": 291
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetto-masue-case-ule",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.4,
+    "ascentM": 105,
+    "highestPointM": 1197,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 44.324608,
+    "lng": 7.361763,
+    "label": "Tetto Masué, Moiola, where waymarked path P75A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case Ule from Tetto Masué": "Dal Tetto Masué alle Case Ule",
+    "Tetto Masué, Moiola, where waymarked path P75A starts": "Tetto Masué, Moiola, dove parte il sentiero P75A",
+    "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

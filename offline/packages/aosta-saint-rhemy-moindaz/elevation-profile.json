@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-saint-rhemy-moindaz",
+  "distanceKm": 14.3,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1632
+    },
+    {
+      "km": 1.1,
+      "elev": 1639
+    },
+    {
+      "km": 2.2,
+      "elev": 1646
+    },
+    {
+      "km": 3.3,
+      "elev": 1669
+    },
+    {
+      "km": 4.4,
+      "elev": 1724
+    },
+    {
+      "km": 5.4,
+      "elev": 1900
+    },
+    {
+      "km": 6.5,
+      "elev": 1920
+    },
+    {
+      "km": 7.2,
+      "elev": 1978
+    },
+    {
+      "km": 7.4,
+      "elev": 1950
+    },
+    {
+      "km": 8.5,
+      "elev": 1940
+    },
+    {
+      "km": 9.6,
+      "elev": 1768
+    },
+    {
+      "km": 10.7,
+      "elev": 1666
+    },
+    {
+      "km": 11.7,
+      "elev": 1643
+    },
+    {
+      "km": 12.8,
+      "elev": 1658
+    },
+    {
+      "km": 13.9,
+      "elev": 1607
+    },
+    {
+      "km": 14.3,
+      "elev": 1632
+    }
+  ]
+}

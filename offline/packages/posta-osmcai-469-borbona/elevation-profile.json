@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "posta-osmcai-469-borbona",
+  "distanceKm": 9.5,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 720
+    },
+    {
+      "km": 0.7,
+      "elev": 811
+    },
+    {
+      "km": 1.4,
+      "elev": 855
+    },
+    {
+      "km": 2.2,
+      "elev": 875
+    },
+    {
+      "km": 2.9,
+      "elev": 868
+    },
+    {
+      "km": 3.6,
+      "elev": 816
+    },
+    {
+      "km": 4.3,
+      "elev": 761
+    },
+    {
+      "km": 5.1,
+      "elev": 769
+    },
+    {
+      "km": 5.8,
+      "elev": 798
+    },
+    {
+      "km": 6.5,
+      "elev": 873
+    },
+    {
+      "km": 7.2,
+      "elev": 877
+    },
+    {
+      "km": 7.7,
+      "elev": 889
+    },
+    {
+      "km": 7.9,
+      "elev": 868
+    },
+    {
+      "km": 8.7,
+      "elev": 808
+    },
+    {
+      "km": 9.4,
+      "elev": 722
+    },
+    {
+      "km": 9.5,
+      "elev": 720
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-cirignone-poggio-tre-vescovi",
+  "distanceKm": 6.9,
+  "ascentM": 400,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 847
+    },
+    {
+      "km": 0.5,
+      "elev": 906
+    },
+    {
+      "km": 1.1,
+      "elev": 990
+    },
+    {
+      "km": 1.6,
+      "elev": 965
+    },
+    {
+      "km": 2.1,
+      "elev": 1002
+    },
+    {
+      "km": 2.7,
+      "elev": 1096
+    },
+    {
+      "km": 3.2,
+      "elev": 1142
+    },
+    {
+      "km": 3.4,
+      "elev": 1165
+    },
+    {
+      "km": 3.6,
+      "elev": 1160
+    },
+    {
+      "km": 4.1,
+      "elev": 1082
+    },
+    {
+      "km": 4.6,
+      "elev": 1038
+    },
+    {
+      "km": 5.2,
+      "elev": 968
+    },
+    {
+      "km": 5.7,
+      "elev": 964
+    },
+    {
+      "km": 6.2,
+      "elev": 937
+    },
+    {
+      "km": 6.7,
+      "elev": 847
+    },
+    {
+      "km": 6.8,
+      "elev": 846
+    },
+    {
+      "km": 6.9,
+      "elev": 847
+    }
+  ]
+}

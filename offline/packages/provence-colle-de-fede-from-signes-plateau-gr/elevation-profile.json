@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-colle-de-fede-from-signes-plateau-gr",
+  "distanceKm": 9.4,
+  "ascentM": 223,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 705
+    },
+    {
+      "km": 0.7,
+      "elev": 699
+    },
+    {
+      "km": 1.4,
+      "elev": 742
+    },
+    {
+      "km": 2.2,
+      "elev": 742
+    },
+    {
+      "km": 2.9,
+      "elev": 722
+    },
+    {
+      "km": 3.6,
+      "elev": 796
+    },
+    {
+      "km": 4.3,
+      "elev": 786
+    },
+    {
+      "km": 4.7,
+      "elev": 816
+    },
+    {
+      "km": 5.1,
+      "elev": 786
+    },
+    {
+      "km": 5.7,
+      "elev": 795
+    },
+    {
+      "km": 6.4,
+      "elev": 722
+    },
+    {
+      "km": 7.1,
+      "elev": 734
+    },
+    {
+      "km": 7.9,
+      "elev": 747
+    },
+    {
+      "km": 8.5,
+      "elev": 701
+    },
+    {
+      "km": 8.8,
+      "elev": 691
+    },
+    {
+      "km": 9.3,
+      "elev": 706
+    },
+    {
+      "km": 9.4,
+      "elev": 705
+    }
+  ]
+}

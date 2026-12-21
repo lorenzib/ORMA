@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-pietralavezzara-passo-della-bocchetta",
+  "distanceKm": 4.9,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.4,
+      "elev": 495
+    },
+    {
+      "km": 0.8,
+      "elev": 543
+    },
+    {
+      "km": 1.1,
+      "elev": 652
+    },
+    {
+      "km": 1.5,
+      "elev": 691
+    },
+    {
+      "km": 1.9,
+      "elev": 758
+    },
+    {
+      "km": 2.2,
+      "elev": 795
+    },
+    {
+      "km": 2.6,
+      "elev": 789
+    },
+    {
+      "km": 3,
+      "elev": 757
+    },
+    {
+      "km": 3.4,
+      "elev": 701
+    },
+    {
+      "km": 3.7,
+      "elev": 656
+    },
+    {
+      "km": 4.1,
+      "elev": 556
+    },
+    {
+      "km": 4.5,
+      "elev": 508
+    },
+    {
+      "km": 4.6,
+      "elev": 495
+    },
+    {
+      "km": 4.9,
+      "elev": 512
+    }
+  ]
+}

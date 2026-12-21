@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-girodera-presa-piancera",
+  "distanceKm": 3.8,
+  "ascentM": 141,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1271
+    },
+    {
+      "km": 0.3,
+      "elev": 1252
+    },
+    {
+      "km": 0.6,
+      "elev": 1239
+    },
+    {
+      "km": 0.9,
+      "elev": 1255
+    },
+    {
+      "km": 1.2,
+      "elev": 1252
+    },
+    {
+      "km": 1.5,
+      "elev": 1270
+    },
+    {
+      "km": 1.7,
+      "elev": 1299
+    },
+    {
+      "km": 1.9,
+      "elev": 1308
+    },
+    {
+      "km": 2,
+      "elev": 1305
+    },
+    {
+      "km": 2.3,
+      "elev": 1269
+    },
+    {
+      "km": 2.6,
+      "elev": 1259
+    },
+    {
+      "km": 2.9,
+      "elev": 1242
+    },
+    {
+      "km": 3.2,
+      "elev": 1249
+    },
+    {
+      "km": 3.3,
+      "elev": 1220
+    },
+    {
+      "km": 3.5,
+      "elev": 1246
+    },
+    {
+      "km": 3.7,
+      "elev": 1258
+    },
+    {
+      "km": 3.8,
+      "elev": 1271
+    }
+  ]
+}

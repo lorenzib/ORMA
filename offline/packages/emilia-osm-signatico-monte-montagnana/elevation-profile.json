@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-signatico-monte-montagnana",
+  "distanceKm": 6.9,
+  "ascentM": 425,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 879
+    },
+    {
+      "km": 0.5,
+      "elev": 969
+    },
+    {
+      "km": 1.1,
+      "elev": 1069
+    },
+    {
+      "km": 1.6,
+      "elev": 1115
+    },
+    {
+      "km": 2.1,
+      "elev": 1193
+    },
+    {
+      "km": 2.6,
+      "elev": 1243
+    },
+    {
+      "km": 3.2,
+      "elev": 1271
+    },
+    {
+      "km": 3.5,
+      "elev": 1302
+    },
+    {
+      "km": 3.6,
+      "elev": 1282
+    },
+    {
+      "km": 4.1,
+      "elev": 1253
+    },
+    {
+      "km": 4.6,
+      "elev": 1205
+    },
+    {
+      "km": 5.2,
+      "elev": 1144
+    },
+    {
+      "km": 5.7,
+      "elev": 1073
+    },
+    {
+      "km": 6.2,
+      "elev": 987
+    },
+    {
+      "km": 6.8,
+      "elev": 899
+    },
+    {
+      "km": 6.9,
+      "elev": 879
+    }
+  ]
+}

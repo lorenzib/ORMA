@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "monte-san-biagio-osmcai-536-mandra-di-riccitiello",
+  "distanceKm": 8.2,
+  "ascentM": 628,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 316
+    },
+    {
+      "km": 0.6,
+      "elev": 441
+    },
+    {
+      "km": 1.3,
+      "elev": 560
+    },
+    {
+      "km": 1.9,
+      "elev": 704
+    },
+    {
+      "km": 2.5,
+      "elev": 807
+    },
+    {
+      "km": 3.1,
+      "elev": 854
+    },
+    {
+      "km": 3.6,
+      "elev": 872
+    },
+    {
+      "km": 4.2,
+      "elev": 933
+    },
+    {
+      "km": 4.9,
+      "elev": 911
+    },
+    {
+      "km": 5.5,
+      "elev": 843
+    },
+    {
+      "km": 6.1,
+      "elev": 715
+    },
+    {
+      "km": 6.7,
+      "elev": 638
+    },
+    {
+      "km": 7.4,
+      "elev": 502
+    },
+    {
+      "km": 8,
+      "elev": 355
+    },
+    {
+      "km": 8.2,
+      "elev": 316
+    }
+  ]
+}

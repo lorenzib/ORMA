@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-parcheggio-sestaione-lago-nero",
+  "distanceKm": 5.5,
+  "ascentM": 376,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1347
+    },
+    {
+      "km": 0.5,
+      "elev": 1380
+    },
+    {
+      "km": 0.8,
+      "elev": 1420
+    },
+    {
+      "km": 1.3,
+      "elev": 1478
+    },
+    {
+      "km": 1.7,
+      "elev": 1554
+    },
+    {
+      "km": 2.1,
+      "elev": 1630
+    },
+    {
+      "km": 2.5,
+      "elev": 1697
+    },
+    {
+      "km": 2.7,
+      "elev": 1731
+    },
+    {
+      "km": 2.9,
+      "elev": 1724
+    },
+    {
+      "km": 3.3,
+      "elev": 1649
+    },
+    {
+      "km": 3.7,
+      "elev": 1580
+    },
+    {
+      "km": 4.1,
+      "elev": 1493
+    },
+    {
+      "km": 4.5,
+      "elev": 1440
+    },
+    {
+      "km": 4.9,
+      "elev": 1385
+    },
+    {
+      "km": 5.4,
+      "elev": 1361
+    },
+    {
+      "km": 5.5,
+      "elev": 1347
+    }
+  ]
+}

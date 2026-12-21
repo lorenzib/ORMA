@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "colledimezzo-osmcai-505-casanatura-fontecampana",
+  "distanceKm": 7.2,
+  "ascentM": 295,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 524
+    },
+    {
+      "km": 0.5,
+      "elev": 474
+    },
+    {
+      "km": 0.6,
+      "elev": 478
+    },
+    {
+      "km": 1.1,
+      "elev": 503
+    },
+    {
+      "km": 1.7,
+      "elev": 557
+    },
+    {
+      "km": 2.2,
+      "elev": 607
+    },
+    {
+      "km": 2.8,
+      "elev": 699
+    },
+    {
+      "km": 3.3,
+      "elev": 714
+    },
+    {
+      "km": 3.7,
+      "elev": 723
+    },
+    {
+      "km": 3.8,
+      "elev": 712
+    },
+    {
+      "km": 4.5,
+      "elev": 689
+    },
+    {
+      "km": 5,
+      "elev": 607
+    },
+    {
+      "km": 5.5,
+      "elev": 565
+    },
+    {
+      "km": 6,
+      "elev": 504
+    },
+    {
+      "km": 6.6,
+      "elev": 480
+    },
+    {
+      "km": 7.1,
+      "elev": 521
+    },
+    {
+      "km": 7.2,
+      "elev": 524
+    }
+  ]
+}

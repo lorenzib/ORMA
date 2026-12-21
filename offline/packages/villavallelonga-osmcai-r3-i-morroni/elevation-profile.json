@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "villavallelonga-osmcai-r3-i-morroni",
+  "distanceKm": 8.9,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1007
+    },
+    {
+      "km": 0.7,
+      "elev": 1055
+    },
+    {
+      "km": 1.4,
+      "elev": 1166
+    },
+    {
+      "km": 2,
+      "elev": 1370
+    },
+    {
+      "km": 2.7,
+      "elev": 1455
+    },
+    {
+      "km": 3.4,
+      "elev": 1586
+    },
+    {
+      "km": 4.1,
+      "elev": 1657
+    },
+    {
+      "km": 4.7,
+      "elev": 1659
+    },
+    {
+      "km": 4.8,
+      "elev": 1667
+    },
+    {
+      "km": 5.3,
+      "elev": 1602
+    },
+    {
+      "km": 6,
+      "elev": 1494
+    },
+    {
+      "km": 6.7,
+      "elev": 1385
+    },
+    {
+      "km": 7.4,
+      "elev": 1228
+    },
+    {
+      "km": 8.1,
+      "elev": 1081
+    },
+    {
+      "km": 8.7,
+      "elev": 1012
+    },
+    {
+      "km": 8.9,
+      "elev": 1007
+    }
+  ]
+}
