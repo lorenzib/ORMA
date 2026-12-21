@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rodis-almaio",
+  "distanceKm": 5.3,
+  "ascentM": 648,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 806
+    },
+    {
+      "km": 0.4,
+      "elev": 873
+    },
+    {
+      "km": 0.8,
+      "elev": 945
+    },
+    {
+      "km": 1.2,
+      "elev": 983
+    },
+    {
+      "km": 1.6,
+      "elev": 1123
+    },
+    {
+      "km": 2,
+      "elev": 1187
+    },
+    {
+      "km": 2.4,
+      "elev": 1233
+    },
+    {
+      "km": 2.5,
+      "elev": 1258
+    },
+    {
+      "km": 2.8,
+      "elev": 1253
+    },
+    {
+      "km": 3.2,
+      "elev": 1184
+    },
+    {
+      "km": 3.6,
+      "elev": 1176
+    },
+    {
+      "km": 4,
+      "elev": 1024
+    },
+    {
+      "km": 4.4,
+      "elev": 931
+    },
+    {
+      "km": 4.8,
+      "elev": 887
+    },
+    {
+      "km": 5.2,
+      "elev": 831
+    },
+    {
+      "km": 5.3,
+      "elev": 806
+    }
+  ]
+}

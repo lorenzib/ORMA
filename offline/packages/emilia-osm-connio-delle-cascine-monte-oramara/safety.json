@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-connio-delle-cascine-monte-oramara",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.88,
+    "ascentM": 468,
+    "highestPointM": 1508,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.595848,
+    "lng": 9.385672,
+    "label": "Connio delle Cascine, where path 131 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.9 km of path 131 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Connio delle Cascine to Monte Oramara": "Da Connio delle Cascine al Monte Oramara",
+    "Connio delle Cascine, where path 131 starts": "Connio delle Cascine, dove parte il sentiero 131",
+    "About 2.9 km of path 131 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,9 km del sentiero 131 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

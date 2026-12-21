@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.09,
+    "ascentM": 569,
+    "highestPointM": 1432,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 42.898275,
+    "lng": 11.628028,
+    "label": "Rifugio Cantore, where path 682 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km of path 682 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Cantore to Vivo d’Orcia": "Dal Rifugio Cantore a Vivo d'Orcia",
+    "Rifugio Cantore, where path 682 starts": "Rifugio Cantore, dove parte il sentiero 682",
+    "About 0.3 km of path 682 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,3 km del sentiero 682 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

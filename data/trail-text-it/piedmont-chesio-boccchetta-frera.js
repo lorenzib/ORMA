@@ -1,0 +1,16 @@
+// piedmont-chesio-boccchetta-frera in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path Z04 from Chesio up through woods and clearings past Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia and Alpe Frera to Boccchetta Frera, and back the same way": "il sentiero Z04 da Chesio tra boschi e radure passando per Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia e Alpe Frera fino a Boccchetta Frera, e ritorno per la stessa via",
+  "Waymarked path Z04 from Chesio up through woods and clearings past Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia and Alpe Frera to Boccchetta Frera, and back the same way: 7.7 km there and back with 728 m of climb, about 4 h 50.": "Il sentiero Z04 da Chesio tra boschi e radure passando per Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia e Alpe Frera fino a Boccchetta Frera, e ritorno per la stessa via: 7,7 km andata e ritorno con 728 m di dislivello, circa 4 h 50.",
+  "Start at Chesio: 3.9 km and about 712 m up to Boccchetta Frera, then the same way back, about 4 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti da Chesio: 3,9 km e circa 712 m di salita fino a Boccchetta Frera, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 5.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Chesio, Loreglia, where waymarked path Z04 starts": "Chesio, Loreglia, dove parte il sentiero Z04",
+  "Route map of Boccchetta Frera from Chesio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chesio a Boccchetta Frera: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Chesio (Loreglia), at about 690 m. The red and white signs for waymarked path Z04 start here.": "Parti da Chesio (Loreglia), a circa 690 m. Qui partono i segnavia bianco-rossi del sentiero Z04.",
+  "Follow the signs for waymarked path Z04 past Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia and Alpe Frera to Boccchetta Frera. Come back the same way.": "Segui i segnavia del sentiero Z04 passando per Alpe Loccia Inferiore, Chiesa della Visitazione, Alpe Vecchia e Alpe Frera fino a Boccchetta Frera. Torna per la stessa via.",
+  "Waymarked path Z04 signs at Chesio; Alpe Loccia Inferiore; Chiesa della Visitazione; Alpe Vecchia; Alpe Frera; Boccchetta Frera; back the same way.": "Segnavia del sentiero Z04 a Chesio; Alpe Loccia Inferiore; Chiesa della Visitazione; Alpe Vecchia; Alpe Frera; Boccchetta Frera; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

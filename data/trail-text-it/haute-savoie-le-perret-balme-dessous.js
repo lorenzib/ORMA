@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 36% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Le Perret, Sixt-Fer-à-Cheval, where the waymarked path starts": "Le Perret, Sixt-Fer-à-Cheval, dove parte il sentiero segnato",
-  "Route map of Balme Dessous from Le Perret: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Perret a Balme Dessous: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track curving across a mown meadow below wooded mountains": "Una pista di ghiaia che curva su un prato falciato sotto montagne boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Perret (Sixt-Fer-à-Cheval), at about 736 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Perret (Sixt-Fer-à-Cheval), a circa 736 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Faix to Balme Dessous. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Faix fino a Balme Dessous. Torna per la stessa via.",
   "The waymarked path signs at Le Perret; Les Faix; Balme Dessous; back the same way.": "Segnavia del sentiero segnato a Le Perret; Les Faix; Balme Dessous; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track across the meadows near Balme Dessous": "La pista sui prati vicino a Balme Dessous"
 });

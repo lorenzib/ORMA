@@ -15556,11 +15556,6 @@
       "noSunShare": 0,
       "points": 19
     },
-    "provence-belvedere-gorges-baudinard": {
-      "hours": 6.3,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "provence-bergerie-de-marignol-moustiers-sainte-marie": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -15656,11 +15651,6 @@
       "noSunShare": 0.05,
       "points": 20
     },
-    "provence-cascade-du-latay-from-signes-gr9": {
-      "hours": 6.9,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-casteldiaou-les-arcs": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -15675,11 +15665,6 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 13
-    },
-    "provence-chapelle-notre-dame-senez": {
-      "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
     },
     "provence-chapelle-saint-auxile": {
       "hours": 7.8,
@@ -15707,11 +15692,6 @@
       "points": 20
     },
     "provence-chateau-de-tourris": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-chateau-des-graves-le-riau-jabron": {
       "hours": 7.3,
       "noSunShare": 0,
       "points": 20
@@ -15836,38 +15816,8 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-col-de-pierre-basse-entrages": {
-      "hours": 6.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-col-de-saint-vincent-lange": {
-      "hours": 2.4,
-      "noSunShare": 0.3,
-      "points": 20
-    },
-    "provence-col-de-theoule-from-col-notre-dame-esterel": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-col-des-cloches-barles": {
       "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-col-des-morts-chemin-de-signes-au-revest": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-colle-de-fede-from-signes-plateau-gr": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-colle-de-terre-blanche-from-carnoules-gr9": {
-      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -16076,23 +16026,8 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-haut-montsalier-banon": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-huveaune-mantelette-nans-les-pins": {
       "hours": 5.9,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-jabron-trigance": {
-      "hours": 7.5,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-jas-des-agneaux-le-contadour": {
-      "hours": 7.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -16291,11 +16226,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-moulin-de-bargeme-barlet": {
-      "hours": 6.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "provence-moulin-de-gournie-le-muy": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -16321,11 +16251,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-notre-dame-de-bethleem-les-bastides-bevons": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-notre-dame-de-consolation-jouques": {
       "hours": 8.1,
       "noSunShare": 0,
@@ -16335,16 +16260,6 @@
       "hours": 8.5,
       "noSunShare": 0,
       "points": 17
-    },
-    "provence-notre-dame-de-vauvert-rougon": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-notre-dame-des-anges-from-pignans-gr9": {
-      "hours": 6.4,
-      "noSunShare": 0.1,
-      "points": 20
     },
     "provence-ocres-des-blaces": {
       "hours": 7.5,
@@ -16366,11 +16281,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "provence-pas-d-entrages-digne": {
-      "hours": 5.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "hours": 4.5,
       "noSunShare": 0.1,
@@ -16385,11 +16295,6 @@
       "hours": 8.7,
       "noSunShare": 0,
       "points": 16
-    },
-    "provence-pic-des-mouches-puyloubier": {
-      "hours": 8.5,
-      "noSunShare": 0,
-      "points": 20
     },
     "provence-pic-du-puy-aiglun": {
       "hours": 7.9,
@@ -16413,11 +16318,6 @@
     },
     "provence-pierre-du-coucou-bagnols-en-foret": {
       "hours": 7.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-pilon-saint-clement-from-rocbaron-gr9": {
-      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -16553,11 +16453,6 @@
     },
     "provence-saint-pierre-l-escale": {
       "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "provence-saint-pierre-mirabeau": {
-      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -16800,11 +16695,6 @@
       "hours": 7.5,
       "noSunShare": 0,
       "points": 11
-    },
-    "provence-vieux-redortiers-le-contadour": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
     },
     "pulfero-cai-723-chiesa-di-santandrea": {
       "hours": 5.3,

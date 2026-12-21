@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borbona-osmcai-467-sigillo",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 417,
+    "highestPointM": 1030,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 42.495616,
+    "lng": 13.082917,
+    "label": "Vallemare, where CAI path 467 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Borbona asks for every dog to be on a lead and muzzled in places open to the public.",
+    "The walk crosses or briefly follows a main road (about 144 m in all): keep your dog on a short lead there.",
+    "About 650 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sigillo from Vallemare": "Sigillo da Vallemare",
+    "Vallemare, where CAI path 467 begins": "Vallemare, dove inizia il sentiero CAI 467",
+    "Borbona asks for every dog to be on a lead and muzzled in places open to the public.": "Borbona chiede che ogni cane sia al guinzaglio e con la museruola nei luoghi aperti al pubblico.",
+    "The walk crosses or briefly follows a main road (about 144 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 144 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 650 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 650 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ortona-dei-marsi-osmcai-v6-ortona-dei-marsi",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.8,
+    "ascentM": 225,
+    "highestPointM": 989,
+    "expectedDuration": "1 h 50 min",
+    "difficulty": "Moderate",
+    "shadePercent": 15
+  },
+  "trailhead": {
+    "lat": 41.982994,
+    "lng": 13.737191,
+    "label": "Casalotto, where CAI path V6 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.",
+    "About 760 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Ortona dei Marsi from Casalotto": "Ortona dei Marsi da Casalotto",
+    "Casalotto, where CAI path V6 begins": "Casalotto, dove inizia il sentiero CAI V6",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri.",
+    "About 760 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 760 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "salle-osmcai-a1-salle",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 174,
+    "highestPointM": 465,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 72
+  },
+  "trailhead": {
+    "lat": 42.15697,
+    "lng": 13.995697,
+    "label": "Caramanico Terme, where CAI path A1 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "About 6.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Salle from Caramanico Terme": "Salle da Caramanico Terme",
+    "Caramanico Terme, where CAI path A1 begins": "Caramanico Terme, dove inizia il sentiero CAI A1",
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "About 6.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 6,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

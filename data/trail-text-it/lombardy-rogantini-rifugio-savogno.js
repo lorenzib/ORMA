@@ -1,0 +1,15 @@
+// lombardy-rogantini-rifugio-savogno in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path N561 from Rogantini up through the woods past Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino and Savogno to Rifugio Savogno, and back the same way": "il sentiero CAI N561 da Rogantini nel bosco passando per Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino e Savogno fino al Rifugio Savogno, e ritorno per la stessa via",
+  "CAI path N561 from Rogantini up through the woods past Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino and Savogno to Rifugio Savogno, and back the same way: 3.1 km there and back with 475 m of climb, about 2 h 55.": "Il sentiero CAI N561 da Rogantini nel bosco passando per Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino e Savogno fino al Rifugio Savogno, e ritorno per la stessa via: 3,1 km andata e ritorno con 475 m di dislivello, circa 2 h 55.",
+  "Start at Rogantini: 1.6 km and about 475 m up to Rifugio Savogno, then the same way back, about 2 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Rogantini: 1,6 km e circa 475 m di salita fino al Rifugio Savogno, poi ritorno per la stessa via, circa 2 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Rogantini, Piuro, where CAI path N561 starts": "Rogantini, Piuro, dove parte il sentiero CAI N561",
+  "Route map of Rifugio Savogno from Rogantini: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rogantini al Rifugio Savogno: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Rogantini (Piuro), at about 460 m. The red and white signs for CAI path N561 start here.": "Parti da Rogantini (Piuro), a circa 460 m. Qui partono i segnavia bianco-rossi del sentiero CAI N561.",
+  "Follow the signs for CAI path N561 past Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino and Savogno to Rifugio Savogno. Come back the same way.": "Segui i segnavia del sentiero CAI N561 passando per Stalle dei Ronchi, Chiesa dei Santi Antonio e Bernardino e Savogno fino al Rifugio Savogno. Torna per la stessa via.",
+  "CAI path N561 signs at Rogantini; Stalle dei Ronchi; Chiesa dei Santi Antonio e Bernardino; Savogno; Rifugio Savogno; back the same way.": "Segnavia del sentiero CAI N561 a Rogantini; Stalle dei Ronchi; Chiesa dei Santi Antonio e Bernardino; Savogno; Rifugio Savogno; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

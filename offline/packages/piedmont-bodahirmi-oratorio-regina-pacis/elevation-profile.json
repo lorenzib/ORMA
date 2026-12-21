@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bodahirmi-oratorio-regina-pacis",
+  "distanceKm": 9.7,
+  "ascentM": 804,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 493
+    },
+    {
+      "km": 0.7,
+      "elev": 658
+    },
+    {
+      "km": 1.5,
+      "elev": 783
+    },
+    {
+      "km": 2.2,
+      "elev": 897
+    },
+    {
+      "km": 3,
+      "elev": 1014
+    },
+    {
+      "km": 3.7,
+      "elev": 1168
+    },
+    {
+      "km": 4.4,
+      "elev": 1263
+    },
+    {
+      "km": 4.9,
+      "elev": 1297
+    },
+    {
+      "km": 5,
+      "elev": 1285
+    },
+    {
+      "km": 5.8,
+      "elev": 1228
+    },
+    {
+      "km": 6.5,
+      "elev": 1046
+    },
+    {
+      "km": 7.3,
+      "elev": 929
+    },
+    {
+      "km": 8,
+      "elev": 804
+    },
+    {
+      "km": 8.8,
+      "elev": 694
+    },
+    {
+      "km": 9.5,
+      "elev": 545
+    },
+    {
+      "km": 9.7,
+      "elev": 493
+    }
+  ]
+}

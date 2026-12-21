@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Pedescala, where CAI path 635 begins": "Pedescala, dove inizia il sentiero CAI 635",
-  "Route map of Forte Corbin from Pedescala: its line and its climb, drawn by ORMA": "Mappa del percorso Forte Corbin da Pedescala: il tracciato e la salita, disegnati da ORMA",
+  "A deep green valley between steep wooded slopes and pale limestone cliffs": "Una profonda valle verde tra ripidi versanti boscosi e pareti calcaree chiare",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Pedescala (about 330 m), where CAI path 635 begins by the road; park with care where parking is allowed.": "Parti da Pedescala (circa 330 m), dove il sentiero CAI 635 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 635 towards Forte Corbin. It reaches Forte Corbin (about 1,075 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 635 in direzione del Forte Corbin. Arriva al Forte Corbin (circa 1.075 m) dopo 3,2 km. Torna per la stessa via.",
   "CAI 635 signs from Pedescala; on to Forte Corbin; back the same way.": "Segnavia CAI 635 da Pedescala; fino al Forte Corbin; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val d’Astico from the path to Forte Corbin": "La Val d’Astico dal sentiero per il Forte Corbin"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-vanini-passo-di-pian-pintardo",
+  "distanceKm": 6.9,
+  "ascentM": 417,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 857
+    },
+    {
+      "km": 0.5,
+      "elev": 953
+    },
+    {
+      "km": 1.1,
+      "elev": 1064
+    },
+    {
+      "km": 1.6,
+      "elev": 1117
+    },
+    {
+      "km": 2.1,
+      "elev": 1123
+    },
+    {
+      "km": 2.6,
+      "elev": 1147
+    },
+    {
+      "km": 3.2,
+      "elev": 1151
+    },
+    {
+      "km": 3.6,
+      "elev": 1135
+    },
+    {
+      "km": 4,
+      "elev": 1165
+    },
+    {
+      "km": 4.1,
+      "elev": 1153
+    },
+    {
+      "km": 4.7,
+      "elev": 1116
+    },
+    {
+      "km": 5.2,
+      "elev": 1114
+    },
+    {
+      "km": 5.7,
+      "elev": 1072
+    },
+    {
+      "km": 6.2,
+      "elev": 972
+    },
+    {
+      "km": 6.8,
+      "elev": 895
+    },
+    {
+      "km": 6.9,
+      "elev": 857
+    }
+  ]
+}

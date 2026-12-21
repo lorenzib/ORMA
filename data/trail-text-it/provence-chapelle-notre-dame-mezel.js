@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are hot here: walk early in the morning and carry plenty of water for your dog": "D’estate qui fa caldo: cammina la mattina presto e porta molta acqua per il cane",
   "Woodland paths and a village lane": "Sentieri nel bosco e una stradina di paese",
   "The town hall (Mairie) of Mézel (Mézel), the published start": "Il municipio (Mairie) di Mézel (Mézel), la partenza ufficiale",
-  "Route map of Chapelle Notre-Dame loop from Mézel: its line and its climb, drawn by ORMA": "Mappa del percorso Anello della Chapelle Notre-Dame da Mézel: il tracciato e la salita, disegnati da ORMA",
+  "Tiled roofs and a bell tower of a village above a green valley and a wide river bed": "Tetti di tegole e un campanile di un paese sopra una valle verde e un ampio greto",
   "Mostly shaded: much of the path runs under trees; the chapel and some slopes are open.": "Per lo più all’ombra: buona parte del sentiero passa sotto gli alberi; la cappella e alcuni pendii sono aperti.",
   "Start at the town hall (Mairie) of Mézel, by the Église Saint-Vincent, the board’s start.": "Parti dal municipio (Mairie) di Mézel, accanto all’Église Saint-Vincent, la partenza indicata dal sito.",
   "From the village of Mézel take the path up the hill to the Chapelle Notre-Dame, perched above the Asse valley with a wide view. The path carries on through woods and then more open ground. Come back by the Chemin de Bimont, lined with olive trees, and the Rue Pied de Ville into the village.": "Dal paese di Mézel prendi il sentiero che sale sulla collina fino alla Chapelle Notre-Dame, arroccata sopra la valle dell’Asse con un’ampia vista. Il sentiero prosegue nel bosco e poi su terreno più aperto. Torna per il Chemin de Bimont, fiancheggiato da ulivi, e la Rue Pied de Ville fino al paese.",
   "Path up from Mézel to the Chapelle Notre-Dame; on through woods and open ground; Chemin de Bimont past the olive trees; Rue Pied de Ville back into the village.": "Sentiero in salita da Mézel fino alla Chapelle Notre-Dame; avanti nel bosco e su terreno aperto; Chemin de Bimont tra gli ulivi; Rue Pied de Ville fino al paese.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mézel and its valley from the path to the chapel": "Mézel e la sua valle dal sentiero per la cappella"
 });

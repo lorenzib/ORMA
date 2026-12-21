@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpeggio-chatelan-lago-patare",
+  "distanceKm": 8.7,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2144
+    },
+    {
+      "km": 0.7,
+      "elev": 2237
+    },
+    {
+      "km": 1.3,
+      "elev": 2404
+    },
+    {
+      "km": 2,
+      "elev": 2521
+    },
+    {
+      "km": 2.6,
+      "elev": 2568
+    },
+    {
+      "km": 3.3,
+      "elev": 2598
+    },
+    {
+      "km": 3.9,
+      "elev": 2701
+    },
+    {
+      "km": 4.3,
+      "elev": 2795
+    },
+    {
+      "km": 4.5,
+      "elev": 2750
+    },
+    {
+      "km": 5.2,
+      "elev": 2605
+    },
+    {
+      "km": 5.8,
+      "elev": 2569
+    },
+    {
+      "km": 6.5,
+      "elev": 2557
+    },
+    {
+      "km": 7.1,
+      "elev": 2431
+    },
+    {
+      "km": 7.8,
+      "elev": 2277
+    },
+    {
+      "km": 8.5,
+      "elev": 2147
+    },
+    {
+      "km": 8.7,
+      "elev": 2144
+    }
+  ]
+}
