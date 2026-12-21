@@ -96,10 +96,17 @@ Owner: "make sure that the scouting is considering mountain walks from now on, w
 - **Trail-running pages (owner, 2 Dec 2026):** a board's trail-running page for a route that is also a walk uses the board's line, km and climb, with an ORMA-measured walking time (the running time is never shown). The page says the time is measured.
 
 ## Photo
-- One photo taken **on the walk**: within about 30 m of the line, in season (no snow on a summer walk), and showing the path or what the walker sees.
-- It must be openly licensed: CC BY, CC BY-SA or CC0. Wikimedia Commons or Mapillary.
+- **Location (owner, 21 Dec 2026: "yes, relax the location rule"):** the photo must show the walk's own area. It counts if:
+  - it is geotagged within 500 m of the line (the limit was 30 m); or
+  - with or without a geotag, its subject is a named place within 500 m of the line: the lake, hut, chapel, peak, pasture or valley the walk reaches or passes. This holds even when the photo was taken from farther away, for example a peak seen from the valley.
+- **Say what it shows.** When the photo is not on the path itself, the caption and alt text say what it shows, for example "Lago di X, the lake the walk reaches" or "Monte Y above the valley". Never imply that such a photo shows the path.
+- In season: taken when the walk is open, and no snow on a summer-only walk.
+- It must be openly licensed: CC BY, CC BY-SA, CC0, or written permission. Full credit: author, licence and source link. Sources: Wikimedia Commons, Mapillary, Panoramax, Flickr, or a board page whose licence allows it.
+- One photo per walk: a photo already used as a hero or gallery photo on another walk is not used again.
 - These don't count:
-  - photos taken away from the walk;
+  - photos of somewhere else: neither within 500 m of the line nor showing a named place within 500 m of it;
+  - signposts, interiors or town squares as the subject;
+  - identifiable people or number plates;
   - car or dashcam frames on roads;
   - a Panoramax or other frame shot from a vehicle, even on a lane the walk uses (owner, 3 Dec 2026);
   - blurred or tilted frames;
