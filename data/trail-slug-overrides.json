@@ -21997,6 +21997,21 @@
       "name": "Col de Théoule from the Col Notre-Dame",
       "slug": "col-de-theoule-from-the-col-notre-dame",
       "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
+    },
+    "lombardy-codogna-chiesa-di-san-rocco": {
+      "name": "Chiesa di San Rocco from Codogna",
+      "slug": "chiesa-di-san-rocco-from-codogna",
+      "gloss": "the waymarked path from Codogna up across open slopes and pastures past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco, and back the same way"
+    },
+    "lombardy-pighe-casniolo": {
+      "name": "Casniolo from Pighè",
+      "slug": "casniolo-from-pighe",
+      "gloss": "the waymarked path from Pighè down across open slopes and pastures past Trobbio, Puii and Barro to Casniolo, and back the same way"
+    },
+    "lombardy-mapello-monte-canto": {
+      "name": "Monte Canto from Mapello",
+      "slug": "monte-canto-from-mapello",
+      "gloss": "CAI path 891 from Mapello up across open slopes and pastures past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto, and back the same way"
     }
   }
 }

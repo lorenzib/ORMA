@@ -23900,6 +23900,18 @@
         "highPoint": 965
       }
     },
+    "lombardy-codogna-chiesa-di-san-rocco": {
+      "highPoint": 848,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 848
+      }
+    },
     "lombardy-col-croce-chiesa-di-sant-antonio-abate": {
       "highPoint": 928,
       "snow": {
@@ -25641,6 +25653,18 @@
         "highPoint": 2047
       }
     },
+    "lombardy-mapello-monte-canto": {
+      "highPoint": 683,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 683
+      }
+    },
     "lombardy-maralla-colma-del-bosco": {
       "highPoint": 1231,
       "snow": {
@@ -27360,6 +27384,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 955
+      }
+    },
+    "lombardy-pighe-casniolo": {
+      "highPoint": 1055,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1055
       }
     },
     "lombardy-pigra-alpe-di-colonno": {

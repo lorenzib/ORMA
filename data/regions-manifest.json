@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T13:10:13.369Z",
+  "generatedAt": "2026-12-21T16:16:49.370Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -1258,8 +1258,8 @@
       "optional": []
     },
     "lombardy": {
-      "trailCount": 692,
-      "trails": "data/regions/lombardy-trails.js?v=151d5ebb2d1e",
+      "trailCount": 695,
+      "trails": "data/regions/lombardy-trails.js?v=5839b7969b49",
       "details": {
         "lario-brunate-e-le-sue-chiese": "data/trail-details/lario-brunate-e-le-sue-chiese.js?v=d1c25e423324",
         "lario-alla-ricerca-di-un-panorama-unico": "data/trail-details/lario-alla-ricerca-di-un-panorama-unico.js?v=54bbab5636a2",
@@ -1952,7 +1952,10 @@
         "lombardy-cugliate-monte-la-nave": "data/trail-details/lombardy-cugliate-monte-la-nave.js?v=3f8cc5336ac6",
         "lombardy-suretta-passo-di-emet": "data/trail-details/lombardy-suretta-passo-di-emet.js?v=1bedeb533900",
         "lombardy-oneta-passo-della-pertulena": "data/trail-details/lombardy-oneta-passo-della-pertulena.js?v=bda63ecae0f1",
-        "lombardy-magnavacche-colle-dei-gatti": "data/trail-details/lombardy-magnavacche-colle-dei-gatti.js?v=4095f120ec23"
+        "lombardy-magnavacche-colle-dei-gatti": "data/trail-details/lombardy-magnavacche-colle-dei-gatti.js?v=4095f120ec23",
+        "lombardy-codogna-chiesa-di-san-rocco": "data/trail-details/lombardy-codogna-chiesa-di-san-rocco.js?v=12c8178e4603",
+        "lombardy-pighe-casniolo": "data/trail-details/lombardy-pighe-casniolo.js?v=94d064e1613c",
+        "lombardy-mapello-monte-canto": "data/trail-details/lombardy-mapello-monte-canto.js?v=80c6998f26fe"
       },
       "water": "data/regions/lombardy-water.geojson",
       "hutsBars": "data/regions/lombardy-huts-bars.geojson",
@@ -6565,6 +6568,9 @@
     "lombardy-suretta-passo-di-emet": "lombardy",
     "lombardy-oneta-passo-della-pertulena": "lombardy",
     "lombardy-magnavacche-colle-dei-gatti": "lombardy",
+    "lombardy-codogna-chiesa-di-san-rocco": "lombardy",
+    "lombardy-pighe-casniolo": "lombardy",
+    "lombardy-mapello-monte-canto": "lombardy",
     "fvg-laghi-di-fusine": "friuli",
     "fvg-ta-lipa-pot-corto": "friuli",
     "fvg-borgo-stavoli-moggio": "friuli",
@@ -13657,6 +13663,9 @@
     "provence-colle-de-fede-from-signes-plateau-gr": "colle-de-fede-from-the-car-park-south-of-signes",
     "provence-col-des-morts-chemin-de-signes-au-revest": "col-des-morts-from-the-chemin-de-signes-au-revest-car-park",
     "provence-col-de-theoule-from-col-notre-dame-esterel": "col-de-theoule-from-the-col-notre-dame",
+    "lombardy-codogna-chiesa-di-san-rocco": "chiesa-di-san-rocco-from-codogna",
+    "lombardy-pighe-casniolo": "casniolo-from-pighe",
+    "lombardy-mapello-monte-canto": "monte-canto-from-mapello",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -18163,6 +18172,9 @@
     "colle-de-fede-from-the-car-park-south-of-signes": "provence-colle-de-fede-from-signes-plateau-gr",
     "col-des-morts-from-the-chemin-de-signes-au-revest-car-park": "provence-col-des-morts-chemin-de-signes-au-revest",
     "col-de-theoule-from-the-col-notre-dame": "provence-col-de-theoule-from-col-notre-dame-esterel",
+    "chiesa-di-san-rocco-from-codogna": "lombardy-codogna-chiesa-di-san-rocco",
+    "casniolo-from-pighe": "lombardy-pighe-casniolo",
+    "monte-canto-from-mapello": "lombardy-mapello-monte-canto",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

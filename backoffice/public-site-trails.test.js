@@ -1098,8 +1098,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    expect(catalogue).toHaveLength(4504);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4502);
+    // Then 4507 and 4505 with 3 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 37).
+    expect(catalogue).toHaveLength(4507);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4505);
   });
 
   test('requires the artwork the public trail page needs',()=>{

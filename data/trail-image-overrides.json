@@ -27211,6 +27211,21 @@
       }
     },
     {
+      "id": "lombardy-codogna-chiesa-di-san-rocco",
+      "approvedReviewId": "orma-route-map-lombardy-codogna-chiesa-di-san-rocco",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-codogna-chiesa-di-san-rocco-route-map.jpg",
+        "heroImage": "images/trails/lombardy-codogna-chiesa-di-san-rocco-route-map.jpg",
+        "imageAlt": "Route map of Chiesa di San Rocco from Codogna: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "lombardy-col-croce-chiesa-di-sant-antonio-abate",
       "approvedReviewId": "commons-lombardy-col-croce-chiesa-di-sant-antonio-abate-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -29298,6 +29313,21 @@
         "imageIcon": "images/trails/lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette-route-map.jpg",
         "heroImage": "images/trails/lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette-route-map.jpg",
         "imageAlt": "Route map of Passo delle Sette Crocette from Malga Rosello di Sopra: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-mapello-monte-canto",
+      "approvedReviewId": "orma-route-map-lombardy-mapello-monte-canto",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-mapello-monte-canto-route-map.jpg",
+        "heroImage": "images/trails/lombardy-mapello-monte-canto-route-map.jpg",
+        "imageAlt": "Route map of Monte Canto from Mapello: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -31442,6 +31472,21 @@
         "imageIcon": "images/trails/lombardy-pieve-vecchia-passo-di-costa-verde-route-map.jpg",
         "heroImage": "images/trails/lombardy-pieve-vecchia-passo-di-costa-verde-route-map.jpg",
         "imageAlt": "Route map of Passo di Costa Verde from Pieve Vecchia: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "lombardy-pighe-casniolo",
+      "approvedReviewId": "orma-route-map-lombardy-pighe-casniolo",
+      "approvedAt": "2026-12-10T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/lombardy-pighe-casniolo-route-map.jpg",
+        "heroImage": "images/trails/lombardy-pighe-casniolo-route-map.jpg",
+        "imageAlt": "Route map of Casniolo from Pighè: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

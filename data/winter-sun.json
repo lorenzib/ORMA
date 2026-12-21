@@ -8731,6 +8731,11 @@
       "noSunShare": 0.1,
       "points": 20
     },
+    "lombardy-codogna-chiesa-di-san-rocco": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "lombardy-col-croce-chiesa-di-sant-antonio-abate": {
       "hours": 5.1,
       "noSunShare": 0.1,
@@ -9414,6 +9419,11 @@
     "lombardy-malga-rosello-di-sopra-passo-delle-sette-crocette": {
       "hours": 6.5,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "lombardy-mapello-monte-canto": {
+      "hours": 8.1,
+      "noSunShare": 0,
       "points": 20
     },
     "lombardy-maralla-colma-del-bosco": {
@@ -10113,6 +10123,11 @@
     },
     "lombardy-pieve-vecchia-passo-di-costa-verde": {
       "hours": 7.1,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "lombardy-pighe-casniolo": {
+      "hours": 4.9,
       "noSunShare": 0,
       "points": 20
     },

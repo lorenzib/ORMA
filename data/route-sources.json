@@ -35841,6 +35841,30 @@
       "quote": "Itinéraire balisé «Via Aurelia, Théoule - Col Notre-Dame» · FFRP (réseau GR) · OpenStreetMap relation 15966602",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "lombardy-codogna-chiesa-di-san-rocco": {
+      "url": "https://www.openstreetmap.org/relation/14634626",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Via dei Monti Lariani (Bocchetta di Nava - Luina)",
+      "quote": "OpenStreetMap hiking route 14634626 · name Via dei Monti Lariani (Bocchetta di Nava - Luina) · from Bocchetta di Nava · to Luina · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-pighe-casniolo": {
+      "url": "https://www.openstreetmap.org/relation/14637219",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Via dei Monti Lariani (Monti Vercana-Dosso del Liro)",
+      "quote": "OpenStreetMap hiking route 14637219 · name Via dei Monti Lariani (Monti Vercana-Dosso del Liro) · from Pian delle Castagne · to Tabbiadello · source survey:CAI;REL · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "lombardy-mapello-monte-canto": {
+      "url": "https://www.openstreetmap.org/relation/11375222",
+      "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete Escursionistica Lombarda), as mapped on OpenStreetMap",
+      "name": "Mapello – Monte Canto",
+      "quote": "OpenStreetMap hiking route 11375222 · ref 891 · from Mapello · to Villa d'Adda (traghetto) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA8910 · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-10T22:00:00.000Z"
     }
   }
 }

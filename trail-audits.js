@@ -350850,6 +350850,223 @@
       ],
       startPoint: { lat: 43.480504, lng: 6.911698, label: "The car park at the Col Notre-Dame (Saint-Raphaël), on the Via Aurelia" },
       desc: "A there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down to the Col de Théoule: 7.4 km, 2:45 h there and back, as measured on the waymarked route."
+    },
+    'lombardy-codogna-chiesa-di-san-rocco': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 37).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Via dei Monti Lariani (Bocchetta di Nava - Luina)”, drawn there and back on 115 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Grandola ed Uniti, Plesio and San Siro (commune rules: Plesio muzzle; none online for Grandola ed Uniti and San Siro). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 10%; 4.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 14634626, source survey:CAI;REL, cai_scale E), 22.6 km one way in all; ORMA uses its first 6.8 km, to Chiesa di San Rocco (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 436–855 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods. Road cut: the relation's first 5.7 km follow a tertiary-or-bigger road (OSM class) and are left out of the walk.
+      // The stored line follows the board’s own line, 100% and 99%.
+      area: "Codogna – Chiesa di San Rocco (Grandola ed Uniti)",
+      distance: 13.7,
+      elevation: 765,
+      hours: '5.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs on past Chiesa di San Rocco (22.6 km one way in all). Its first 5.7 km run along a main road, so ORMA starts where the path leaves the road. ORMA walks only its first part, from Codogna to Chiesa di San Rocco (6.8 km), and back on the same path: 13.7 km with 765 m of climb, about 5 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Codogna (Grandola ed Uniti), at about 461 m; there is a car park. The red and white signs for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco. Come back the same way.",
+        "switches": "The waymarked path signs at Codogna; Mulino Chioderia; Barna; Barì; Carcente; Chiesa di San Rocco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14634626 (relation 14634626), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14634626",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.8 km from Codogna, Grandola ed Uniti, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 115 OSM ways along the published line out and back, 13.7 km, with 100% of the published line within 25 m of it and 99% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white waymarks from Codogna to Chiesa di San Rocco and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 6.8 km from Codogna (about 461 m) to Chiesa di San Rocco (about 682 m), grade E. There and back on the same path: 13.7 km with 765 m of climb in all, about 5 h 45, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14634626 (relation 14634626): OpenStreetMap hiking route 14634626 · name Via dei Monti Lariani (Bocchetta di Nava - Luina) · from Bocchetta di Nava · to Luina · source survey:CAI;REL · cai_scale E · network lwn",
+          "Comune di Plesio, Regolamento di Polizia Rurale (C.C. 5 of 26 Feb 2002), Art. 10: in rural zones “I cani non condotti al guinzaglio, quando si trovino in luogo pubblico, devono essere muniti di museruola” (lead or muzzle); the older Regolamento di Polizia Urbana, Art. 56, asks for lead and muzzle in public places.",
+          "No dog rule found online for the Comune di Grandola ed Uniti and the Comune di San Siro, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (115 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Lake Como): from Codogna (about 461 m) the waymarked path climbs across open slopes and pastures past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco (about 682 m).",
+      waterDescription: "OSM maps 10 fountains or springs on the way (Chiarella); check they are running. Bring a bowl for your dog.",
+      dogNotes: "Comune di Plesio, Regolamento di Polizia Rurale (C.C. 5 of 26 Feb 2002), Art. 10: in rural zones “I cani non condotti al guinzaglio, quando si trovino in luogo pubblico, devono essere muniti di museruola” (lead or muzzle); the older Regolamento di Polizia Urbana, Art. 56, asks for lead and muzzle in public places. Grandola ed Uniti and San Siro publish no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Codogna: 6.8 km and about 493 m up to Chiesa di San Rocco, then the same way back, about 5 h 45 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14634626: Via dei Monti Lariani (Bocchetta di Nava - Luina) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14634626" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regolamento di Polizia Rurale (C.C. 5/2002)", url: "https://www.comune.plesio.co.it/amministrazione/documenti_e_dati/atti_normativi/documento_79.html" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route (relation 14634626), the waymarked line", url: "https://www.openstreetmap.org/relation/14634626" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.031133, lng: 9.208436, label: "Codogna, Grandola ed Uniti, where the waymarked path starts" },
+      desc: "The waymarked path from Codogna up across open slopes and pastures past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco, and back the same way: 13.7 km there and back with 765 m of climb, about 5 h 45."
+    },
+    'lombardy-pighe-casniolo': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 37).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Via dei Monti Lariani (Monti Vercana-Dosso del Liro)”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Vercana and Livo (no commune dog rule found online: national rule). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 0%; 9.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 14637219, source survey:CAI;REL, cai_scale E), 14.5 km one way in all; ORMA uses its first 6.1 km, to Casniolo (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 573–1,056 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 0% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pighè – Casniolo (Vercana)",
+      distance: 12.3,
+      elevation: 740,
+      hours: '5.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs on past Casniolo (14.5 km one way in all). ORMA walks only its first part, from Pighè to Casniolo (6.1 km), and back on the same path: 12.3 km with 740 m of climb, about 5 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Pighè (Vercana), at about 1,052 m. The red and white signs for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Trobbio, Puii and Barro to Casniolo. Come back the same way.",
+        "switches": "The waymarked path signs at Pighè; Trobbio; Puii; Barro; Casniolo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14637219 (relation 14637219), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14637219",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 6.1 km from Pighè, Vercana, where the waymarked path starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 12.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white waymarks from Pighè to Casniolo and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 6.1 km from Pighè (about 1,052 m) to Casniolo (about 680 m), grade E. There and back on the same path: 12.3 km with 740 m of climb in all, about 5 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14637219 (relation 14637219): OpenStreetMap hiking route 14637219 · name Via dei Monti Lariani (Monti Vercana-Dosso del Liro) · from Pian delle Castagne · to Tabbiadello · source survey:CAI;REL · cai_scale E · network lwn",
+          "No dog rule found online for the Comune di Vercana and the Comune di Livo, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 9.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Lake Como – Grigne): from Pighè (about 1,052 m) the waymarked path drops across open slopes and pastures past Trobbio, Puii and Barro to Casniolo (about 680 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Vercana and Livo publish no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Pighè: 6.1 km and about 184 m up to Casniolo, then the same way back, about 5 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 14637219: Via dei Monti Lariani (Monti Vercana-Dosso del Liro) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14637219" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route (relation 14637219), the waymarked line", url: "https://www.openstreetmap.org/relation/14637219" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.177874, lng: 9.333704, label: "Pighè, Vercana, where the waymarked path starts" },
+      desc: "The waymarked path from Pighè down across open slopes and pastures past Trobbio, Puii and Barro to Casniolo, and back the same way: 12.3 km there and back with 740 m of climb, about 5 h 30."
+    },
+    'lombardy-mapello-monte-canto': {
+      // Hand audit: 10 December 2026, verified on arrival (new-trail Lombardy, waymarked OSM routes batch 37).
+      // the waymarked path network on OpenStreetMap (CAI and regional path registers): “Mapello – Monte Canto”, drawn there and back on 75 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Mapello, Sotto il Monte Giovanni XXIII and Pontida (commune rules: Mapello lead, Sotto il Monte Giovanni XXIII lead, Pontida muzzle). No park or reserve on the line (OSM protected areas). No Natura 2000 site. Roads: none tertiary or bigger; lanes 28%; 0.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route 891 (relation 11375222, operator Club Alpino Italiano, source survey:CAI, RPE code DBGA8910, cai_scale E), 12.5 km one way in all; ORMA uses its first 7.6 km, to Monte Canto (a named place on the line), chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 251–685 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (10% shared cells; ends checked against every catalogue walk). Shade 11% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mapello – Monte Canto (Mapello)",
+      distance: 15.2,
+      elevation: 559,
+      hours: '5.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "CAI path 891 runs on past Monte Canto (12.5 km one way in all). ORMA walks only its first part, from Mapello to Monte Canto (7.6 km), and back on the same path: 15.2 km with 559 m of climb, about 5 h 15, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Mapello, at about 253 m. The red and white signs for CAI path 891 start here.",
+        "sequence": "Follow the signs for CAI path 891 past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto. Come back the same way.",
+        "switches": "CAI path 891 signs at Mapello; Santuario della Madonna di Prada; Cà Bolis; Abbazia Rettoria di Sant'Egidio; Canto; Monte Canto; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 891 (relation 11375222), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11375222",
+            "authority": "the body that keeps and waymarks the path (CAI section, commune or region), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-10"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-10',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 7.6 km from Mapello, where CAI path 891 starts, as the waymarked path network on OpenStreetMap (CAI and regional path registers) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 75 OSM ways along the published line out and back, 15.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 891 from Mapello to Monte Canto, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "CAI path 891 one way: 7.6 km from Mapello (about 253 m) to Monte Canto (about 685 m), grade E. There and back on the same path: 15.2 km with 559 m of climb in all, about 5 h 15, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 891 (relation 11375222): OpenStreetMap hiking route 11375222 · ref 891 · from Mapello · to Villa d'Adda (traghetto) · operator Club Alpino Italiano · source survey:CAI · RPE/REI code DBGA8910 · cai_scale E · network lwn",
+          "Comune di Mapello, Regolamento di Polizia Urbana (D.C.C. n. 24 of 29/04/2019), Art. 8: in any public place or place open to the public, except designated dog areas, dogs must be on a lead, and owners of dangerous dogs must carry a muzzle; the regulation applies to the whole commune (Art. 1(4)).",
+          "Comune di Sotto il Monte Giovanni XXIII, Regolamento di polizia urbana (DCC 30 of 27 June 1996, amended DCC 13 of 10 March 2003), Art. 37-bis: in public places or places open to public passage dogs may only go on a lead and with a muzzle (“è vietato far circolare cani od altri animali se non assicurati al guinzaglio e muniti di idonea museruola”).",
+          "Comune di Pontida, Regolamento di Polizia Urbana e Rurale (DCC 15 of 14 July 2011, amended 2016 and 2018), Art. 93: a dog must be kept on a lead or, if free, wear a basket muzzle; large or aggressive dogs need both a lead of at most 70 cm and a muzzle (“Deve essere tenuto costantemente al guinzaglio o, se libero, con la museruola a paniere”).",
+          "OpenStreetMap protected areas (Geofabrik extract of 10 Dec 2026): no park or reserve on the line",
+          "Regione Lombardia, Rete Natura 2000 layer (SIC/ZSC and ZPS, cartografia.servizirl.it): no Natura 2000 site on the line",
+          "OpenStreetMap ways along the board’s line (75 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-10'
+      },
+      shadeCoverage: 11,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 0.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Valle Imagna): from Mapello (about 253 m) CAI path 891 climbs across open slopes and pastures past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto (about 685 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Comune di Mapello, Regolamento di Polizia Urbana (D.C.C. n. 24 of 29/04/2019), Art. 8: in any public place or place open to the public, except designated dog areas, dogs must be on a lead, and owners of dangerous dogs must carry a muzzle; the regulation applies to the whole commune (Art. 1(4)). Comune di Sotto il Monte Giovanni XXIII, Regolamento di polizia urbana (DCC 30 of 27 June 1996, amended DCC 13 of 10 March 2003), Art. 37-bis: in public places or places open to public passage dogs may only go on a lead and with a muzzle (“è vietato far circolare cani od altri animali se non assicurati al guinzaglio e muniti di idonea museruola”). Comune di Pontida, Regolamento di Polizia Urbana e Rurale (DCC 15 of 14 July 2011, amended 2016 and 2018), Art. 93: a dog must be kept on a lead or, if free, wear a basket muzzle; large or aggressive dogs need both a lead of at most 70 cm and a muzzle (“Deve essere tenuto costantemente al guinzaglio o, se libero, con la museruola a paniere”).",
+      tips: "Start at Mapello: 7.6 km and about 495 m up to Monte Canto, then the same way back, about 5 h 15 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 891: Mapello – Monte Canto (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/11375222" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Regolamento di Polizia Urbana di Mapello", url: "https://www.comune.mapello.bg.it/export/sites/default/.galleries/documenti/allegati_servizi_mapello/464idc163regolamentodipoliziaurbanamapello_163_464.pdf" },
+        { label: "Regolamento di polizia urbana (PDF)", url: "https://www.comune.sottoilmontegiovannixxiii.bg.it/sites/default/files/2023-09/reg_polizia_urbana.pdf" },
+        { label: "Regolamento di polizia urbana e rurale (PDF)", url: "https://www.comune.pontida.bg.it/sites/default/files/2023-06/regolamento-di-polizia-urbana-e-rurale.pdf" },
+        { label: "Regione Lombardia, Rete Natura 2000 (geoportale)", url: "https://www.cartografia.servizirl.it/arcgis2/rest/services/ambiente/Rete_Natura_2000/MapServer" },
+        { label: "OpenStreetMap hiking route 891 (relation 11375222), the waymarked line", url: "https://www.openstreetmap.org/relation/11375222" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.705287, lng: 9.540418, label: "Mapello, where CAI path 891 starts" },
+      desc: "CAI path 891 from Mapello up across open slopes and pastures past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto, and back the same way: 15.2 km there and back with 559 m of climb, about 5 h 15."
     }
   };
 
