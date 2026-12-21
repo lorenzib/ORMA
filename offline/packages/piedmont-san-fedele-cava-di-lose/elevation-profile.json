@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-fedele-cava-di-lose",
+  "distanceKm": 6.4,
+  "ascentM": 426,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1260
+    },
+    {
+      "km": 0.5,
+      "elev": 1267
+    },
+    {
+      "km": 1,
+      "elev": 1454
+    },
+    {
+      "km": 1.5,
+      "elev": 1533
+    },
+    {
+      "km": 2,
+      "elev": 1547
+    },
+    {
+      "km": 2.5,
+      "elev": 1555
+    },
+    {
+      "km": 2.9,
+      "elev": 1638
+    },
+    {
+      "km": 3.2,
+      "elev": 1668
+    },
+    {
+      "km": 3.3,
+      "elev": 1655
+    },
+    {
+      "km": 3.8,
+      "elev": 1575
+    },
+    {
+      "km": 4.3,
+      "elev": 1544
+    },
+    {
+      "km": 4.8,
+      "elev": 1556
+    },
+    {
+      "km": 5.3,
+      "elev": 1466
+    },
+    {
+      "km": 5.8,
+      "elev": 1293
+    },
+    {
+      "km": 6.3,
+      "elev": 1262
+    },
+    {
+      "km": 6.4,
+      "elev": 1260
+    }
+  ]
+}

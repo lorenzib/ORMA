@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-cretaz-crot-de-labies",
+  "distanceKm": 5.3,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2024
+    },
+    {
+      "km": 0.4,
+      "elev": 2080
+    },
+    {
+      "km": 0.8,
+      "elev": 2110
+    },
+    {
+      "km": 1.2,
+      "elev": 2181
+    },
+    {
+      "km": 1.6,
+      "elev": 2310
+    },
+    {
+      "km": 2,
+      "elev": 2386
+    },
+    {
+      "km": 2.4,
+      "elev": 2472
+    },
+    {
+      "km": 2.6,
+      "elev": 2506
+    },
+    {
+      "km": 2.7,
+      "elev": 2494
+    },
+    {
+      "km": 3.1,
+      "elev": 2405
+    },
+    {
+      "km": 3.5,
+      "elev": 2323
+    },
+    {
+      "km": 4,
+      "elev": 2198
+    },
+    {
+      "km": 4.3,
+      "elev": 2132
+    },
+    {
+      "km": 4.7,
+      "elev": 2095
+    },
+    {
+      "km": 5.1,
+      "elev": 2045
+    },
+    {
+      "km": 5.3,
+      "elev": 2024
+    }
+  ]
+}

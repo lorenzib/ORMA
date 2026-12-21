@@ -1,0 +1,15 @@
+// lombardy-chiesa-di-san-erasmo-torrente-val-cancano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 145A from Chiesa di San Erasmo up across open slopes and pastures past Chiesa di San Erasmo to Torrente Val Cancano, and back the same way": "il sentiero 145A dalla Chiesa di San Erasmo su pendii aperti e pascoli passando per Chiesa di San Erasmo fino al Torrente Val Cancano, e ritorno per la stessa via",
+  "Waymarked path 145A from Chiesa di San Erasmo up across open slopes and pastures past Chiesa di San Erasmo to Torrente Val Cancano, and back the same way: 6.4 km there and back with 440 m of climb, about 3 h 10.": "Il sentiero 145A dalla Chiesa di San Erasmo su pendii aperti e pascoli passando per Chiesa di San Erasmo fino al Torrente Val Cancano, e ritorno per la stessa via: 6,4 km andata e ritorno con 440 m di dislivello, circa 3 h 10.",
+  "Start at Chiesa di San Erasmo: 3.2 km and about 440 m up to Torrente Val Cancano, then the same way back, about 3 h 10 in all, measured by ORMA. The top is at about 2,390 m, where snow lies late: a walk for summer and early autumn.": "Parti dalla Chiesa di San Erasmo: 3,2 km e circa 440 m di salita fino al Torrente Val Cancano, poi ritorno per la stessa via, circa 3 h 10 in tutto, misurati da ORMA. Il punto più alto è a circa 2.390 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Chiesa di San Erasmo, Valdidentro, where waymarked path 145A starts": "Chiesa di San Erasmo, Valdidentro, dove parte il sentiero 145A",
+  "Route map of Torrente Val Cancano from Chiesa di San Erasmo: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di San Erasmo al Torrente Val Cancano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Chiesa di San Erasmo (Valdidentro), at about 1,948 m. The red and white signs for waymarked path 145A start here.": "Parti dalla Chiesa di San Erasmo (Valdidentro), a circa 1.948 m. Qui partono i segnavia bianco-rossi del sentiero 145A.",
+  "Follow the signs for waymarked path 145A past Chiesa di San Erasmo to Torrente Val Cancano. Come back the same way.": "Segui i segnavia del sentiero 145A passando per Chiesa di San Erasmo fino al Torrente Val Cancano. Torna per la stessa via.",
+  "Waymarked path 145A signs at Chiesa di San Erasmo; Chiesa di San Erasmo; Torrente Val Cancano; back the same way.": "Segnavia del sentiero 145A alla Chiesa di San Erasmo; Chiesa di San Erasmo; Torrente Val Cancano; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
