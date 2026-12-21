@@ -159614,7 +159614,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “180: Val Seranaia – Orto di Donna”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Minucciano (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (11%); the rest path and track. OSM sac_scale: 2.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 180 (relation 2733078, register code LLUA1800, kept by the Club Alpino Italiano (CAI)), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1080 to 1490 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Minucciano (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.3 km of quiet lanes (11%); the rest path and track. OSM sac_scale: 2.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 180 (relation 2733078, register code LLUA1800, kept by the Club Alpino Italiano (CAI)), 2.3 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1080 to 1490 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Val Seranaia – Orto di Donna (Minucciano)",
       distance: 4.49,
@@ -159653,7 +159653,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 180 (relation 2733078), 180: Val Seranaia – Orto di Donna",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Minucciano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
         ],
@@ -159667,11 +159667,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 180, waymarked by the Club Alpino Italiano (CAI), grade E: from Val Seranaia (about 1080 m) to Orto di Donna (about 1490 m), between 1080 m and 1490 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Val Seranaia: 2.3 km and about 420 m up to Orto di Donna, then the same way back, about 2 h 55 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
       sourceLinks: [
         { label: "Path 180: 180: Val Seranaia – Orto di Donna (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2733078" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 180 (relation 2733078), the waymarked line", url: "https://www.openstreetmap.org/relation/2733078" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -159683,7 +159683,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “175: Vinca – Foce di Giovo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Fivizzano, Minucciano (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 175 (relation 6181842, register code LMSA1750, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 810 to 1480 m; DIN 33466). No overlap with any ORMA walk. Shade 72%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Fivizzano, Minucciano (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.8 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 175 (relation 6181842, register code LMSA1750, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 810 to 1480 m; DIN 33466). No overlap with any ORMA walk. Shade 72%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Vinca – Foce di Giovo (Fivizzano, Minucciano)",
       distance: 5.65,
@@ -159722,7 +159722,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 175 (relation 6181842), 175: Vinca – Foce di Giovo",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Fivizzano and Minucciano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
         ],
@@ -159736,11 +159736,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 175, waymarked by the Club Alpino Italiano (CAI), grade E: from Vinca (about 810 m) to Foce di Giovo (about 1480 m), between 810 m and 1480 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Vinca: 2.8 km and about 690 m up to Foce di Giovo, then the same way back, about 4 h 30 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
       sourceLinks: [
         { label: "Path 175: 175: Vinca – Foce di Giovo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6181842" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 175 (relation 6181842), the waymarked line", url: "https://www.openstreetmap.org/relation/6181842" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -159752,7 +159752,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “129: Ponte Merletti – Fociomboli”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema, Seravezza (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.5 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 129 (relation 3007500, kept by the Club Alpino Italiano (CAI)), 2.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 820 to 1280 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema, Seravezza (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.5 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 129 (relation 3007500, kept by the Club Alpino Italiano (CAI)), 2.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 820 to 1280 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Ponte Merletti – Fociomboli (Stazzema, Seravezza)",
       distance: 5.17,
@@ -159791,7 +159791,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 129 (relation 3007500), 129: Ponte Merletti – Fociomboli",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Seravezza: Regolamento di Polizia Urbana (DCC 44/1998, mod. DCC 4/99, 34/2004, 21/2005, 16/2006, 8/2009); also Regolamento comunale tutela animali (Art. 28, lead in all public areas incl. parks; amended DCC 11 of 07/03/2017), PU Art. 41 (Animali); Tutela animali Art. 28: “Nelle pubbliche vie o in altri luoghi aperti al pubblico devono essere condotti al guinzaglio.”",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
@@ -159806,11 +159806,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and forest track on path 129, waymarked by the Club Alpino Italiano (CAI), grade E: from Ponte Merletti (about 820 m) to Fociomboli (about 1280 m), between 820 m and 1280 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead for the whole walk: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Seravezza’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Ponte Merletti: 2.6 km and about 470 m up to Fociomboli, then the same way back, about 3 h 15 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 129: 129: Ponte Merletti – Fociomboli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3007500" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Seravezza: Regolamento di Polizia Urbana", url: "https://www.comune.seravezza.lucca.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_54.html" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 129 (relation 3007500), the waymarked line", url: "https://www.openstreetmap.org/relation/3007500" },
@@ -159823,7 +159823,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “189: Gramolazzo – Poggio Baldozzana”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Minucciano, Casola in Lunigiana (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 189 (relation 6654715, register code LLUA1890, kept by the Club Alpino Italiano (CAI)), 4.6 km one way, chained with no gaps and drawn from the other end, so it starts at Gramolazzo; figures measured by ORMA (EU-DEM 25 m: 650 to 1270 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Minucciano, Casola in Lunigiana (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 189 (relation 6654715, register code LLUA1890, kept by the Club Alpino Italiano (CAI)), 4.6 km one way, chained with no gaps and drawn from the other end, so it starts at Gramolazzo; figures measured by ORMA (EU-DEM 25 m: 650 to 1270 m; DIN 33466). No overlap with any ORMA walk. Shade 98%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Gramolazzo – Poggio Baldozzana (Minucciano, Casola in Lunigiana)",
       distance: 9.11,
@@ -159862,7 +159862,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 189 (relation 6654715), 189: Gramolazzo – Poggio Baldozzana",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Casola in Lunigiana: Regolamento di Igiene e Sanità (DCC 47 of 27/05/1992, mod. DCC 57/1994, 15/2010, 34/2010), Art. 13 Misure antirabbiche: “i cani, nei luoghi pubblici e nei mezzi di trasporto pubblico, devono portare la museruola e devono essere tenuti al guinzaglio”",
           "No commune dog rule found online for Minucciano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
@@ -159877,11 +159877,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and forest track on path 189, waymarked by the Club Alpino Italiano (CAI), grade E: from Gramolazzo (about 650 m) to Poggio Baldozzana (about 1270 m), between 650 m and 1270 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Casola in Lunigiana’s Regolamento di igiene requires a lead in public places, paths included.",
       tips: "Start at Gramolazzo: 4.6 km and about 630 m up to Poggio Baldozzana, then the same way back, about 4 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 189: 189: Gramolazzo – Poggio Baldozzana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6654715" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Casola in Lunigiana: Regolamento di igiene", url: "https://servizionline.hspromilaprod.hypersicapp.net/cmscasolalunigiana/portale/trasparenza/trasparenzaamministrativadettaglio.aspx?CP=5&CDOC=18" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 189 (relation 6654715), the waymarked line", url: "https://www.openstreetmap.org/relation/6654715" },
@@ -159894,7 +159894,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “130: Fornovolasco – Foce di Valli”, drawn there and back on 27 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Fabbriche di Vergemoli, Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 40 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.1 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 2.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 130 (relation 6341705, register code LLUA1300, kept by the Club Alpino Italiano (CAI)), 3.7 km one way, chained with no gaps and drawn from the other end, so it starts at Fornovolasco; figures measured by ORMA (EU-DEM 25 m: 510 to 1250 m; DIN 33466). No overlap with any ORMA walk. Shade 76%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Fabbriche di Vergemoli, Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: 40 m on tertiary or bigger roads in all (crossings and short stretches, under the 300 m limit); about 0.1 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 2.9 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 130 (relation 6341705, register code LLUA1300, kept by the Club Alpino Italiano (CAI)), 3.7 km one way, chained with no gaps and drawn from the other end, so it starts at Fornovolasco; figures measured by ORMA (EU-DEM 25 m: 510 to 1250 m; DIN 33466). No overlap with any ORMA walk. Shade 76%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Fornovolasco – Foce di Valli (Fabbriche di Vergemoli, Stazzema)",
       distance: 7.31,
@@ -159933,7 +159933,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 130 (relation 6341705), 130: Fornovolasco – Foce di Valli",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Fabbriche di Vergemoli and Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (27 ways), road, surface, woodland and water data"
         ],
@@ -159947,11 +159947,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 130, waymarked by the Club Alpino Italiano (CAI), grade E: from Fornovolasco (about 510 m) to Foce di Valli (about 1250 m), between 510 m and 1250 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead for the whole walk: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Fornovolasco: 3.7 km and about 760 m up to Foce di Valli, then the same way back, about 5 h 05 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 130: 130: Fornovolasco – Foce di Valli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6341705" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 130 (relation 6341705), the waymarked line", url: "https://www.openstreetmap.org/relation/6341705" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -159963,7 +159963,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “188: Colle della Tecchia – Passo della Greppia”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Massa, Seravezza (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 188 (relation 3237301, register code LMSA1880, kept by the Club Alpino Italiano (CAI)), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 870 to 1210 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Massa, Seravezza (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.4 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 188 (relation 3237301, register code LMSA1880, kept by the Club Alpino Italiano (CAI)), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 870 to 1210 m; DIN 33466). No overlap with any ORMA walk. Shade 89%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Colle della Tecchia – Passo della Greppia (Massa, Seravezza)",
       distance: 3.1,
@@ -160002,7 +160002,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 188 (relation 3237301), 188: Colle della Tecchia – Passo della Greppia",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Seravezza: Regolamento di Polizia Urbana (DCC 44/1998, mod. DCC 4/99, 34/2004, 21/2005, 16/2006, 8/2009); also Regolamento comunale tutela animali (Art. 28, lead in all public areas incl. parks; amended DCC 11 of 07/03/2017), PU Art. 41 (Animali); Tutela animali Art. 28: “Nelle pubbliche vie o in altri luoghi aperti al pubblico devono essere condotti al guinzaglio.”",
           "No commune dog rule found online for Massa, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
@@ -160017,11 +160017,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 188, waymarked by the Club Alpino Italiano (CAI), grade E: from Colle della Tecchia (about 870 m) to Passo della Greppia (about 1210 m), between 870 m and 1210 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead for the whole walk: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Seravezza’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Colle della Tecchia: 1.6 km and about 360 m up to Passo della Greppia, then the same way back, about 2 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 188: 188: Colle della Tecchia – Passo della Greppia (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/3237301" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Seravezza: Regolamento di Polizia Urbana", url: "https://www.comune.seravezza.lucca.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_54.html" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 188 (relation 3237301), the waymarked line", url: "https://www.openstreetmap.org/relation/3237301" },
@@ -160034,7 +160034,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “119: Levigliani – Foce di Mosceta”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.4 km of quiet lanes (36%); the rest path and track. OSM sac_scale: 2.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 119 (relation 18116989, register code LLUA1190, kept by the Club Alpino Italiano (CAI)), 4.0 km one way, chained with no gaps and drawn from the other end, so it starts at Levigliani; figures measured by ORMA (EU-DEM 25 m: 600 to 1200 m; DIN 33466). No overlap with any ORMA walk. Shade 65%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 1.4 km of quiet lanes (36%); the rest path and track. OSM sac_scale: 2.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 119 (relation 18116989, register code LLUA1190, kept by the Club Alpino Italiano (CAI)), 4.0 km one way, chained with no gaps and drawn from the other end, so it starts at Levigliani; figures measured by ORMA (EU-DEM 25 m: 600 to 1200 m; DIN 33466). No overlap with any ORMA walk. Shade 65%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Levigliani – Foce di Mosceta (Stazzema)",
       distance: 8.03,
@@ -160073,7 +160073,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 119 (relation 18116989), 119: Levigliani – Foce di Mosceta",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
         ],
@@ -160087,11 +160087,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and quiet lanes on path 119, waymarked by the Club Alpino Italiano (CAI), grade E: from Levigliani (about 600 m) to Foce di Mosceta (about 1180 m), between 600 m and 1200 m, past Passo dell’Alpino.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Levigliani: 4.0 km and about 690 m up to Foce di Mosceta, then the same way back, about 5 h 20 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 119: 119: Levigliani – Foce di Mosceta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18116989" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 119 (relation 18116989), the waymarked line", url: "https://www.openstreetmap.org/relation/18116989" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160103,7 +160103,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “9: Isola Santa – Foce di Mosceta”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema, Careggine (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 4.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 9 (relation 2733083, kept by the Club Alpino Italiano (CAI)), 4.8 km one way, chained with no gaps and drawn from the other end, so it starts at Isola Santa; figures measured by ORMA (EU-DEM 25 m: 540 to 1180 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema, Careggine (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 4.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 9 (relation 2733083, kept by the Club Alpino Italiano (CAI)), 4.8 km one way, chained with no gaps and drawn from the other end, so it starts at Isola Santa; figures measured by ORMA (EU-DEM 25 m: 540 to 1180 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Isola Santa – Foce di Mosceta (Stazzema, Careggine)",
       distance: 9.52,
@@ -160131,18 +160131,18 @@
       reviewedAt: '2026-12-11',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "The lake at Isola Santa (Luciano_Bernardi on Wikimedia Commons, CC BY-SA 4.0), 2022-11-13, 8 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 4.8 km from Isola Santa, where path 9 starts, as the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 9.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the waymarks of path 9 from Isola Santa to Foce di Mosceta, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path 9 one way: 4.8 km from Isola Santa (about 560 m) to Foce di Mosceta (about 1180 m), grade E. There and back on the same path: 9.5 km with 715 m of climb in all, about 5 h, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 9 (relation 2733083), 9: Isola Santa – Foce di Mosceta",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema and Careggine, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
         ],
@@ -160156,11 +160156,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 9, waymarked by the Club Alpino Italiano (CAI), grade E: from Isola Santa (about 560 m) to Foce di Mosceta (about 1180 m), between 540 m and 1180 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Isola Santa: 4.8 km and about 670 m up to Foce di Mosceta, then the same way back, about 5 h in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 9: 9: Isola Santa – Foce di Mosceta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/2733083" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 9 (relation 2733083), the waymarked line", url: "https://www.openstreetmap.org/relation/2733083" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160172,7 +160172,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “184: Gabellaccia – Case Respettolo”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Fivizzano (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.1 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 184 (relation 5742585, register code LMSA1840, kept by the Club Alpino Italiano (CAI)), 5.6 km one way, chained with no gaps and drawn from the other end, so it starts at Gabellaccia; figures measured by ORMA (EU-DEM 25 m: 770 to 1150 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Fivizzano (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.1 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 184 (relation 5742585, register code LMSA1840, kept by the Club Alpino Italiano (CAI)), 5.6 km one way, chained with no gaps and drawn from the other end, so it starts at Gabellaccia; figures measured by ORMA (EU-DEM 25 m: 770 to 1150 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Gabellaccia – Case Respettolo (Fivizzano)",
       distance: 11.12,
@@ -160211,7 +160211,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 184 (relation 5742585), 184: Gabellaccia – Case Respettolo",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Fivizzano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
         ],
@@ -160225,11 +160225,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 184, waymarked by the Club Alpino Italiano (CAI), grade E: from Gabellaccia (about 880 m) to Case Respettolo (about 1060 m), between 770 m and 1150 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Gabellaccia: 5.6 km and about 440 m up to Case Respettolo, then the same way back, about 5 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 184: 184: Gabellaccia – Case Respettolo (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5742585" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 184 (relation 5742585), the waymarked line", url: "https://www.openstreetmap.org/relation/5742585" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160308,7 +160308,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “122: Pruno – Passo dell’Alpino”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (7%); the rest path and track. OSM sac_scale: 1.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 122 (relation 1610792, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps and drawn from the other end, so it starts at Pruno; figures measured by ORMA (EU-DEM 25 m: 480 to 1090 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (7%); the rest path and track. OSM sac_scale: 1.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 122 (relation 1610792, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps and drawn from the other end, so it starts at Pruno; figures measured by ORMA (EU-DEM 25 m: 480 to 1090 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Pruno – Passo dell’Alpino (Stazzema)",
       distance: 5.66,
@@ -160347,7 +160347,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 122 (relation 1610792), 122: Pruno – Passo dell’Alpino",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
         ],
@@ -160361,11 +160361,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 122, waymarked by the Club Alpino Italiano (CAI), grade E: from Pruno (about 480 m) to Passo dell’Alpino (about 1090 m), between 480 m and 1090 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Pruno: 2.8 km and about 600 m up to Passo dell’Alpino, then the same way back, about 3 h 55 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 122: 122: Pruno – Passo dell’Alpino (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1610792" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 122 (relation 1610792), the waymarked line", url: "https://www.openstreetmap.org/relation/1610792" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160377,7 +160377,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “113: Palagnana – Foce del Pallone”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (21%); the rest path and track. OSM sac_scale: 1.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 113 (relation 18113078, register code LLUA1130, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps and drawn from the other end, so it starts at Palagnana; figures measured by ORMA (EU-DEM 25 m: 750 to 1070 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (21%); the rest path and track. OSM sac_scale: 1.0 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 113 (relation 18113078, register code LLUA1130, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps and drawn from the other end, so it starts at Palagnana; figures measured by ORMA (EU-DEM 25 m: 750 to 1070 m; DIN 33466). No overlap with any ORMA walk. Shade 87%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Palagnana – Foce del Pallone (Stazzema)",
       distance: 6.72,
@@ -160416,7 +160416,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 113 (relation 18113078), 113: Palagnana – Foce del Pallone",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
         ],
@@ -160430,11 +160430,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path, forest track and quiet lanes on path 113, waymarked by the Club Alpino Italiano (CAI), grade E: from Palagnana (about 750 m) to Foce del Pallone (about 1070 m), between 750 m and 1070 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Palagnana: 3.4 km and about 320 m up to Foce del Pallone, then the same way back, about 2 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 113: 113: Palagnana – Foce del Pallone (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/18113078" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 113 (relation 18113078), the waymarked line", url: "https://www.openstreetmap.org/relation/18113078" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160446,7 +160446,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “103: Groppa – Foce del Crocione”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Pescaglia (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 2.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 103 (relation 6801292, register code LLUA1030, kept by the Club Alpino Italiano (CAI)), 3.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 890 to 1070 m; DIN 33466). No overlap with any ORMA walk. Shade 78%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Pescaglia (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. OSM sac_scale: 2.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 103 (relation 6801292, register code LLUA1030, kept by the Club Alpino Italiano (CAI)), 3.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 890 to 1070 m; DIN 33466). No overlap with any ORMA walk. Shade 78%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Groppa – Foce del Crocione (Pescaglia)",
       distance: 7.39,
@@ -160485,7 +160485,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 103 (relation 6801292), 103: Groppa – Foce del Crocione",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Pescaglia: Regolamento comunale sulla tutela degli animali (DCC n. 28 of 20/05/2016); scanned PDF, read by OCR, Art. 27 c. 6 a)-b): “utilizzare sempre il guinzaglio ad una misura non superiore a mt 1,50 durante la conduzione dell'animale nelle aree urbane e nei luoghi aperti al pubblico”",
           "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
         ],
@@ -160499,11 +160499,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 103, waymarked by the Club Alpino Italiano (CAI), grade E: from Groppa (about 890 m) to Foce del Crocione (about 960 m), between 890 m and 1070 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Pescaglia’s animal regulation requires a lead of at most 1.5 m in places open to the public (art. 27).",
       tips: "Start at Groppa: 3.7 km and about 210 m up to Foce del Crocione, then the same way back, about 2 h 45 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 103: 103: Groppa – Foce del Crocione (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6801292" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Pescaglia: regolamento sugli animali", url: "https://www.comune.pescaglia.lu.it/wp-content/uploads/2024/10/regolamento-tutela-animali.pdf" },
         { label: "OpenStreetMap hiking route 103 (relation 6801292), the waymarked line", url: "https://www.openstreetmap.org/relation/6801292" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160515,7 +160515,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “134: Boscaccio (Fornovolasco) – Le Rocchette”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Fabbriche di Vergemoli, Molazzana (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 134 (relation 6653828, register code LLUA1340, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 450 to 1000 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Fabbriche di Vergemoli, Molazzana (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (2%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 134 (relation 6653828, register code LLUA1340, kept by the Club Alpino Italiano (CAI)), 3.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 450 to 1000 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Fornovolasco – Le Rocchette (Fabbriche di Vergemoli, Molazzana)",
       distance: 6.76,
@@ -160554,7 +160554,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 134 (relation 6653828), 134: Boscaccio (Fornovolasco) – Le Rocchette",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Fabbriche di Vergemoli and Molazzana, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
         ],
@@ -160568,11 +160568,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 134, waymarked by the Club Alpino Italiano (CAI), grade E: from Fornovolasco (about 450 m) to Le Rocchette (about 990 m), between 450 m and 1000 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead for the whole walk: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Fornovolasco: 3.4 km and about 560 m up to Le Rocchette, then the same way back, about 3 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 134: 134: Boscaccio (Fornovolasco) – Le Rocchette (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6653828" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 134 (relation 6653828), the waymarked line", url: "https://www.openstreetmap.org/relation/6653828" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160650,7 +160650,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “2: Pascoso – Casoli”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Pescaglia (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.8 km of quiet lanes (20%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 2 (relation 4147954, kept by the Club Alpino Italiano (CAI)), 3.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 660 to 960 m; DIN 33466). No overlap with any ORMA walk. Shade 90%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Pescaglia (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.8 km of quiet lanes (20%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 2 (relation 4147954, kept by the Club Alpino Italiano (CAI)), 3.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 660 to 960 m; DIN 33466). No overlap with any ORMA walk. Shade 90%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Pascoso – Casoli (Pescaglia)",
       distance: 7.65,
@@ -160689,7 +160689,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 2 (relation 4147954), 2: Pascoso – Casoli",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Pescaglia: Regolamento comunale sulla tutela degli animali (DCC n. 28 of 20/05/2016); scanned PDF, read by OCR, Art. 27 c. 6 a)-b): “utilizzare sempre il guinzaglio ad una misura non superiore a mt 1,50 durante la conduzione dell'animale nelle aree urbane e nei luoghi aperti al pubblico”",
           "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
         ],
@@ -160703,11 +160703,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and quiet lanes on path 2, waymarked by the Club Alpino Italiano (CAI), grade E: from Pascoso (about 660 m) to Casoli (about 960 m), between 660 m and 960 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Pescaglia’s animal regulation requires a lead of at most 1.5 m in places open to the public (art. 27).",
       tips: "Start at Pascoso: 3.8 km and about 310 m up to Casoli, then the same way back, about 2 h 50 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 2: 2: Pascoso – Casoli (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4147954" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Pescaglia: regolamento sugli animali", url: "https://www.comune.pescaglia.lu.it/wp-content/uploads/2024/10/regolamento-tutela-animali.pdf" },
         { label: "OpenStreetMap hiking route 2 (relation 4147954), the waymarked line", url: "https://www.openstreetmap.org/relation/4147954" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160719,7 +160719,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “5a: Stazzema – Alpe della Grotta”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 5a (relation 6267086, kept by the Club Alpino Italiano (CAI)), 1.7 km one way, chained with no gaps and drawn from the other end, so it starts at Stazzema; figures measured by ORMA (EU-DEM 25 m: 610 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 1.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 5a (relation 6267086, kept by the Club Alpino Italiano (CAI)), 1.7 km one way, chained with no gaps and drawn from the other end, so it starts at Stazzema; figures measured by ORMA (EU-DEM 25 m: 610 to 910 m; DIN 33466). No overlap with any ORMA walk. Shade 100%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Stazzema – Alpe della Grotta (Stazzema)",
       distance: 3.41,
@@ -160758,7 +160758,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 5a (relation 6267086), 5a: Stazzema – Alpe della Grotta",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
         ],
@@ -160772,11 +160772,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 5a, waymarked by the Club Alpino Italiano (CAI), grade E: from Stazzema (about 610 m) to Alpe della Grotta (about 890 m), between 610 m and 910 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Stazzema: 1.7 km and about 380 m up to Alpe della Grotta, then the same way back, about 2 h 55 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 5a: 5a: Stazzema – Alpe della Grotta (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6267086" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 5a (relation 6267086), the waymarked line", url: "https://www.openstreetmap.org/relation/6267086" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -160855,7 +160855,7 @@
       // Hand audit: 11 December 2026, verified on arrival (new-trail Apuan Alps, waymarked paths (OSM) batch 1).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “SAV T06: Retignano – Levigliani”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (17%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route SAV T06 (relation 6440944, kept by the the CAI path network of the Apuan Alps (Rete Escursionistica Toscana)), 4.2 km one way, chained with no gaps and drawn from the other end, so it starts at Retignano; figures measured by ORMA (EU-DEM 25 m: 450 to 760 m; DIN 33466). No overlap with any ORMA walk. Shade 92%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Stazzema (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.7 km of quiet lanes (17%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route SAV T06 (relation 6440944, kept by the the CAI path network of the Apuan Alps (Rete Escursionistica Toscana)), 4.2 km one way, chained with no gaps and drawn from the other end, so it starts at Retignano; figures measured by ORMA (EU-DEM 25 m: 450 to 760 m; DIN 33466). No overlap with any ORMA walk. Shade 92%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Retignano – Levigliani (Stazzema)",
       distance: 8.46,
@@ -160894,7 +160894,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route SAV T06 (relation 6440944), SAV T06: Retignano – Levigliani",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "No commune dog rule found online for Stazzema, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
           "OpenStreetMap ways along the board’s line (25 ways), road, surface, woodland and water data"
         ],
@@ -160908,11 +160908,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path and quiet lanes on path SAV T06, waymarked by the the CAI path network of the Apuan Alps (Rete Escursionistica Toscana), grade E: from Retignano (about 450 m) to Levigliani (about 590 m), between 450 m and 760 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead inside the park.",
       tips: "Start at Retignano: 4.2 km and about 390 m up to Levigliani, then the same way back, about 4 h 30 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path SAV T06: SAV T06: Retignano – Levigliani (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6440944" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route SAV T06 (relation 6440944), the waymarked line", url: "https://www.openstreetmap.org/relation/6440944" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
@@ -161423,13 +161423,13 @@
       reviewedAt: '2026-12-11',
       reviewedBy: 'ORMA route audit',
       routeAudit: {
-        photo: "The old stone path above Basati (Marco Barbieri70 on Wikimedia Commons, CC BY-SA 4.0), 2016-09-27, 1 m from the line. Added by the photo lane on 2026-12-20, in place of the route map.",
+        photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 5.8 km from Basati, where path SAV T04 starts, as the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 11.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
         routeNumbers: "Follow the waymarks of path SAV T04 from Basati to Terrinca, as the the CAI path network of the Apuan Alps (Rete Escursionistica Toscana) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
         elevation: "Path SAV T04 one way: 5.8 km from Basati (about 420 m) to Terrinca (about 520 m), grade E. There and back on the same path: 11.6 km with 467 m of climb in all, about 4 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 100 m of climb, 2:30 h one way."
       },
-      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
@@ -322172,7 +322172,7 @@
     'apuane-osm-azzano-cava-delle-cervaiole': {
       // Hand audit: 19 December 2026, verified on arrival (new-trail Apuan Alps and Lunigiana, waymarked paths (OSM) batch 2).
       // the waymarked path network kept by the CAI sections of the Apuan Alps and the Parco Regionale delle Alpi Apuane (OpenStreetMap waymarked routes): “142: Azzano – Cava delle Cervaiole”, drawn on 8 OSM ways along its published line (data/board-line-routes.geojson).
-      // Communes: Seravezza (Parco naturale regionale delle Alpi Apuane: lead). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (6%); the rest path and track. OSM sac_scale: 2.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 142 (relation 6642130, register code LLUA1420, kept by the Club Alpino Italiano (CAI)), 2.9 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 440 to 1110 m; DIN 33466). No overlap with any ORMA walk. Shade 84%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Seravezza (Parco naturale regionale delle Alpi Apuane: lead advised). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (6%); the rest path and track. OSM sac_scale: 2.6 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 142 (relation 6642130, register code LLUA1420, kept by the Club Alpino Italiano (CAI)), 2.9 km round, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 440 to 1110 m; DIN 33466). No overlap with any ORMA walk. Shade 84%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Azzano – Cava delle Cervaiole (Seravezza)",
       distance: 2.87,
@@ -322211,7 +322211,7 @@
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
           "OpenStreetMap hiking route 142 (relation 6642130), 142: Azzano – Cava delle Cervaiole",
-          "Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park (\"È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco\")",
+          "Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park",
           "Comune di Seravezza: Regolamento di Polizia Urbana (DCC 44/1998, mod. DCC 4/99, 34/2004, 21/2005, 16/2006, 8/2009); also Regolamento comunale tutela animali (Art. 28, lead in all public areas incl. parks; amended DCC 11 of 07/03/2017), PU Art. 41 (Animali); Tutela animali Art. 28: “Nelle pubbliche vie o in altri luoghi aperti al pubblico devono essere condotti al guinzaglio.”",
           "OpenStreetMap ways along the board’s line (8 ways), road, surface, woodland and water data"
         ],
@@ -322225,11 +322225,11 @@
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
       terrainDescription: "Path on path 142, waymarked by the Club Alpino Italiano (CAI), grade E: a loop from Azzano (about 440 m), between 440 m and 1110 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
-      dogNotes: "Keep your dog on a lead where the walk is in the park: the Parco naturale regionale delle Alpi Apuane requires a lead in the park, all year.",
+      dogNotes: "Keep your dog on a lead: Seravezza’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
       tips: "Start at Azzano: the loop is 2.9 km with about 670 m of climb, about 2 h 35 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 142: 142: Azzano – Cava delle Cervaiole (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6642130" },
-        { label: "Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
+        { label: "Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)", url: "https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf" },
         { label: "Comune di Seravezza: Regolamento di Polizia Urbana", url: "https://www.comune.seravezza.lucca.it/amministrazione/trasparenza/atti_generali/atti_amministrativi_generali/atto_generale_54.html" },
         { label: "OpenStreetMap hiking route 142 (relation 6642130), the waymarked line", url: "https://www.openstreetmap.org/relation/6642130" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }

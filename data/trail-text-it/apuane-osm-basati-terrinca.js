@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Basati, where path SAV T04 starts": "Basati, dove parte il sentiero SAV T04",
-  "A worn stone-paved path between tufts of grass and heather, climbing towards rocky peaks": "Una vecchia via lastricata in pietra tra ciuffi d’erba e erica, che sale verso cime rocciose",
+  "Route map of Basati to Terrinca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Basati a Terrinca: il tracciato e la salita, disegnati da ORMA",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Basati. Path SAV T04 starts here: follow its red and white waymarks.": "Parti da Basati. Il sentiero SAV T04 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T04 to Terrinca. Come back the same way.": "Segui i segnavia del sentiero SAV T04 fino a Terrinca. Torna per la stessa via.",
   "Path SAV T04 waymarks from Basati; Terrinca; back the same way.": "Segnavia del sentiero SAV T04 da Basati; Terrinca; ritorno per la stessa via.",
-  "The old stone path above Basati": "La vecchia via lastricata sopra Basati"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

@@ -34,9 +34,9 @@ const PARKS = [
   { match: /Porto ?Venere|Portovenere/i, name: 'Parco naturale regionale di Porto Venere', nameIt: 'Parco naturale regionale di Porto Venere',
     source: 'Parco naturale regionale di Porto Venere, Regolamento – Norme di fruizione (DCC 24 of 31 May 2011) art. 8 c. 1: dogs on a lead everywhere in the park ("I cani devono essere condotti al guinzaglio su tutto il territorio del Parco"), and a muzzle on busy streets and steps',
     link: { label: 'Parco di Porto Venere, Regolamento – Norme di fruizione (art. 8: dogs)', url: 'https://www.parconaturaleportovenere.it/wp-content/uploads/2016/08/Regolamento-fruizione.pdf' } },
-  { match: /Alpi Apuane/i, name: 'Parco naturale regionale delle Alpi Apuane', nameIt: 'Parco naturale regionale delle Alpi Apuane',
-    source: 'Parco delle Alpi Apuane, Regolamento del Parco (adopted by Consiglio direttivo deliberation 64 of 17 December 2010) art. 60 c. 1: no dogs off the lead in the park ("È vietato introdurre e condurre cani, senza guinzaglio all’interno del Parco")',
-    link: { label: 'Parco delle Alpi Apuane, Regolamento del Parco (art. 60: dogs on a lead)', url: 'https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf' } },
+  { match: /Alpi Apuane/i, name: 'Parco naturale regionale delle Alpi Apuane', nameIt: 'Parco naturale regionale delle Alpi Apuane', advisory: true,
+    source: 'Parco delle Alpi Apuane: park regulation adopted 2010 (Consiglio direttivo deliberation 64 of 17 December 2010, art. 60: dogs on a lead), never approved; ORMA advises a lead inside the park',
+    link: { label: 'Parco delle Alpi Apuane, park regulation adopted 2010, never approved (art. 60)', url: 'https://www.parcapuane.toscana.it/DOCUMENTI/TRASPARENZA/pianificazione_governo_territorio/regolamento_2010/regolamento_parco_adottato_2010.pdf' } },
   { match: /Capanne di Marcarolo/i, name: 'Parco naturale delle Capanne di Marcarolo', nameIt: 'Parco naturale delle Capanne di Marcarolo',
     source: 'Aree Protette dell’Appennino Piemontese, Regolamento di fruizione (Council deliberation 39 of 11 September 2023) art. 16: dogs only on a lead, on roads and hiking paths, and not into the streams',
     link: { label: 'Aree Protette dell’Appennino Piemontese, Regolamento di fruizione (art. 16: dogs)', url: 'https://www.areeprotetteappenninopiemontese.it/wp-content/uploads/2024/01/REGOLAMENTO-FRUIZIONE-APAP.pdf' } },
@@ -59,6 +59,16 @@ function rule(p) {
   const sources = [], links = [];
   let en = '', it = '';
   if (parks.length) {
+    const k = parks[0];
+    const binding = withRule.length > 0;
+    if (k.advisory && binding) { /* a commune rule in force gives the line; the park advice goes to sources */ }
+    else if (k.advisory) {
+      en = 'Keep your dog on a lead inside the park.';
+      it = 'Tieni il cane al guinzaglio dentro il parco.';
+    }
+    if (k.advisory) { for (const x of parks) { sources.push(x.source); links.push(x.link); } }
+  }
+  if (parks.length && !parks[0].advisory) {
     const k = parks[0];
     const share = Object.values(p.protected || {}).filter(v => k.match.test(v[0])).map(v => v[1].split('/').map(Number)).map(([a, b]) => a / b);
     const whole = share.length && Math.max(...share) >= 0.99;
@@ -83,7 +93,7 @@ function rule(p) {
       it = `${listIt} non ${without.length > 1 ? 'pubblicano' : 'pubblica'} online un proprio regolamento sui cani, quindi vale la regola nazionale: ${NATIONAL_IT}.`;
     }
   }
-  const short = parks.length ? `${parks.map(k => k.name).join(', ')}: lead` : withRule.some(([, r]) => !r.villageOnly) ? 'commune lead rule' : withRule.length ? 'commune lead rule in the village only; national rule on the paths' : 'no commune rule found: national rule';
+  const short = parks.length ? `${parks.map(k => k.name).join(', ')}: ${parks[0].advisory ? 'lead advised' : 'lead'}` : withRule.some(([, r]) => !r.villageOnly) ? 'commune lead rule' : withRule.length ? 'commune lead rule in the village only; national rule on the paths' : 'no commune rule found: national rule';
   return { en, it, sources, links: dedupe(links), short };
 }
 function dedupe(a) { const s = new Set(); return a.filter(x => !s.has(x.url) && s.add(x.url)); }

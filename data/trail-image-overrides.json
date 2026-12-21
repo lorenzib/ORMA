@@ -6514,19 +6514,17 @@
     },
     {
       "id": "apuane-osm-basati-terrinca",
-      "approvedReviewId": "commons-apuane-osm-basati-terrinca-on-route",
-      "approvedAt": "2026-12-20T12:00:00.000Z",
+      "approvedReviewId": "orma-route-map-apuane-osm-basati-terrinca",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/apuane-osm-basati-terrinca-basati-stone-path.jpg",
-        "heroImage": "images/trails/apuane-osm-basati-terrinca-basati-stone-path.jpg",
-        "imageAlt": "A worn stone-paved path between tufts of grass and heather, climbing towards rocky peaks",
-        "imageCredit": "The old stone path above Basati",
-        "imageCreditText": "The old stone path above Basati by Marco Barbieri70",
-        "imageCreator": "Marco Barbieri70",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Sentiero_Alta_Versilia_-_Tappa_4_-_Vista_su_antica_mulattiera_pavimentata.jpg",
-        "imageSourceType": "licensed-source"
+        "imageIcon": "images/trails/apuane-osm-basati-terrinca-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-basati-terrinca-route-map.jpg",
+        "imageAlt": "Route map of Basati to Terrinca: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -6741,19 +6739,17 @@
     },
     {
       "id": "apuane-osm-isola-santa-foce-di-mosceta",
-      "approvedReviewId": "commons-apuane-osm-isola-santa-foce-di-mosceta-on-route",
-      "approvedAt": "2026-12-20T12:00:00.000Z",
+      "approvedReviewId": "orma-route-map-apuane-osm-isola-santa-foce-di-mosceta",
+      "approvedAt": "2026-12-11T09:00:00.000Z",
       "fields": {
-        "imageIcon": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-isola-santa-lake.jpg",
-        "heroImage": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-isola-santa-lake.jpg",
-        "imageAlt": "A small dark lake below a stone hamlet and autumn-coloured wooded slopes, with rocky peaks behind",
-        "imageCredit": "The lake at Isola Santa",
-        "imageCreditText": "The lake at Isola Santa by Luciano_Bernardi",
-        "imageCreator": "Luciano_Bernardi",
-        "imageLicence": "CC BY-SA 4.0",
-        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Careggine_-_chiesa_di_San_Jacopo_-_2026-09-24_10-39-49_010.JPG",
-        "imageSourceType": "licensed-source"
+        "imageIcon": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-route-map.jpg",
+        "heroImage": "images/trails/apuane-osm-isola-santa-foce-di-mosceta-route-map.jpg",
+        "imageAlt": "Route map of Isola Santa to Foce di Mosceta: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
