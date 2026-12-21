@@ -367,6 +367,12 @@
       ],
       "highPoint": 1811
     },
+    "aosta-bibian-bacino-di-entrebin": {
+      "regions": [
+        "IT-23-AO-01"
+      ],
+      "highPoint": 944
+    },
     "aosta-blanchard-lago-blu": {
       "regions": [
         "IT-23-AO-06",
@@ -616,6 +622,18 @@
       ],
       "highPoint": 1938
     },
+    "aosta-giancan-joux": {
+      "regions": [
+        "IT-23-AO-05"
+      ],
+      "highPoint": 1606
+    },
+    "aosta-gignod-les-maisonnettes": {
+      "regions": [
+        "IT-23-AO-01"
+      ],
+      "highPoint": 1019
+    },
     "aosta-gimillan-tsavanis": {
       "regions": [
         "IT-23-AO-12"
@@ -756,6 +774,12 @@
         "IT-23-AO-24"
       ],
       "highPoint": 2104
+    },
+    "aosta-le-pre-avise": {
+      "regions": [
+        "IT-23-AO-01"
+      ],
+      "highPoint": 1206
     },
     "aosta-le-revers-boregne": {
       "regions": [
@@ -5153,6 +5177,12 @@
       ],
       "highPoint": 1598
     },
+    "lombardy-cavagnano-bocchetta-dei-frati": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 954
+    },
     "lombardy-cavallaro-piazz": {
       "regions": [
         "IT-25-BG-01",
@@ -5195,6 +5225,13 @@
       ],
       "highPoint": 1106
     },
+    "lombardy-chevrio-parco-monte-san-primo": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1107
+    },
     "lombardy-chi-de-aca-chiesa": {
       "regions": [
         "IT-25-BG-02"
@@ -5212,6 +5249,12 @@
         "IT-25-BG-02"
       ],
       "highPoint": 1483
+    },
+    "lombardy-ciar-alpe-giumello": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1542
     },
     "lombardy-cimaschi-quarone-di-sopra": {
       "regions": [
@@ -5457,6 +5500,12 @@
         "IT-25-SO-04"
       ],
       "highPoint": 925
+    },
+    "lombardy-duno-cuveglio": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 869
     },
     "lombardy-eira-monte-della-neve": {
       "regions": [
@@ -5943,11 +5992,24 @@
       ],
       "highPoint": 2047
     },
+    "lombardy-maralla-colma-del-bosco": {
+      "regions": [
+        "IT-25-CO-01",
+        "IT-25-LC-01"
+      ],
+      "highPoint": 1231
+    },
     "lombardy-marasino-croce-di-pezzolo": {
       "regions": [
         "IT-25-BS-02"
       ],
       "highPoint": 931
+    },
+    "lombardy-marchirolo-pian-della-nave": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 905
     },
     "lombardy-mazzunno-colle": {
       "regions": [
@@ -5973,6 +6035,12 @@
         "IT-25-LC-01"
       ],
       "highPoint": 773
+    },
+    "lombardy-mesenzana-osservatorio-buco-di-diavolo": {
+      "regions": [
+        "IT-25-VA-01"
+      ],
+      "highPoint": 784
     },
     "lombardy-mezzegra-sasso-di-piazzo": {
       "regions": [
@@ -6766,6 +6834,12 @@
       ],
       "highPoint": 2301
     },
+    "lombardy-ponti-castignola-di-la": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 959
+    },
     "lombardy-ponzate-baita-fabrizio": {
       "regions": [
         "IT-25-CO-01",
@@ -6915,6 +6989,12 @@
         "IT-25-SO-04"
       ],
       "highPoint": 1211
+    },
+    "lombardy-ramponio-chiesa-di-san-michele": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 737
     },
     "lombardy-ranzanico-chiesa-di-san-rocco": {
       "regions": [
@@ -7465,6 +7545,13 @@
       ],
       "highPoint": 2153
     },
+    "lombardy-tresenda-vespi": {
+      "regions": [
+        "IT-25-BG-01",
+        "IT-25-SO-04"
+      ],
+      "highPoint": 1028
+    },
     "lombardy-trevasco-monte-cereto": {
       "regions": [
         "IT-25-BG-02"
@@ -7525,6 +7612,12 @@
         "IT-25-BG-01"
       ],
       "highPoint": 1132
+    },
+    "lombardy-valpiana-monte-castello": {
+      "regions": [
+        "IT-25-BG-02"
+      ],
+      "highPoint": 1401
     },
     "lombardy-valroba-forcolino-di-torcola-vaga": {
       "regions": [
@@ -7588,6 +7681,12 @@
         "IT-25-BS-02"
       ],
       "highPoint": 930
+    },
+    "lombardy-vestreno-chiesa-di-sant-agata": {
+      "regions": [
+        "IT-25-LC-01"
+      ],
+      "highPoint": 872
     },
     "lombardy-vetto-brusada": {
       "regions": [
@@ -9258,6 +9357,13 @@
       ],
       "highPoint": 1878
     },
+    "piedmont-aimoni-rifugio-quarzina": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1509
+    },
     "piedmont-airetta-alboni": {
       "regions": [
         "IT-21-TO-03",
@@ -9570,6 +9676,13 @@
       ],
       "highPoint": 1732
     },
+    "piedmont-bagnasco-pianchiosso": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 833
+    },
     "piedmont-bagni-santuario-di-graglia": {
       "regions": [
         "IT-21-VC-01"
@@ -9625,6 +9738,13 @@
         "IT-21-VC-01"
       ],
       "highPoint": 641
+    },
+    "piedmont-bals-grange-espeirea": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1911
     },
     "piedmont-banche-punta-cialma": {
       "regions": [
@@ -9759,6 +9879,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1516
+    },
+    "piedmont-bironi-bondi": {
+      "regions": [
+        "IT-21-VB-03"
+      ],
+      "highPoint": 643
     },
     "piedmont-boale-cima-cucco": {
       "regions": [
@@ -9900,6 +10026,13 @@
       ],
       "highPoint": 1371
     },
+    "piedmont-borgata-saretto-borgata-orcino": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 976
+    },
     "piedmont-borgata-superiore-grance-chiot": {
       "regions": [
         "IT-21-CN-03",
@@ -9939,6 +10072,13 @@
         "IT-21-VC-01"
       ],
       "highPoint": 1366
+    },
+    "piedmont-borgone-susa-parrocchia-santo-stefano": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1016
     },
     "piedmont-boschi-oratorio-di-san-bernardo": {
       "regions": [
@@ -9996,6 +10136,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 872
+    },
+    "piedmont-brecco-santa-anastasia": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 812
     },
     "piedmont-bricchiolero-alpe-ciurella": {
       "regions": [
@@ -10081,6 +10228,20 @@
       ],
       "highPoint": 926
     },
+    "piedmont-caldane-borgata-torrette": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1276
+    },
+    "piedmont-caldane-serre-di-bertines": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1427
+    },
     "piedmont-calea-alto-chiesa-del-gesu": {
       "regions": [
         "IT-21-TO-03",
@@ -10126,12 +10287,25 @@
       ],
       "highPoint": 1336
     },
+    "piedmont-campolungo-monte-briasco": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1149
+    },
     "piedmont-camporossetto-baraccone": {
       "regions": [
         "IT-21-TO-02",
         "IT-21-TO-04"
       ],
       "highPoint": 1171
+    },
+    "piedmont-canae-colle-san-bartolomeo": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1449
     },
     "piedmont-canfinello-la-loccia": {
       "regions": [
@@ -10151,6 +10325,12 @@
         "IT-21-VC-01"
       ],
       "highPoint": 734
+    },
+    "piedmont-canza-chiesa-di-sant-anna": {
+      "regions": [
+        "IT-21-VB-02"
+      ],
+      "highPoint": 1745
     },
     "piedmont-cappella-del-crocifisso-colma-galmanna": {
       "regions": [
@@ -10374,6 +10554,13 @@
       ],
       "highPoint": 852
     },
+    "piedmont-castelletto-malciaussia": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-05"
+      ],
+      "highPoint": 1842
+    },
     "piedmont-castello-di-pontechianale-lago-artificiale-di-castello": {
       "regions": [
         "IT-21-CN-01",
@@ -10386,6 +10573,12 @@
         "IT-21-VB-02"
       ],
       "highPoint": 1254
+    },
+    "piedmont-cavaglia-sterna-monte-carrue": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 957
     },
     "piedmont-cavaglio-san-donnino-alpe-rombiago": {
       "regions": [
@@ -10536,6 +10729,13 @@
       ],
       "highPoint": 1066
     },
+    "piedmont-chionea-chiesa-san-giovanni-battista": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1499
+    },
     "piedmont-chiosso-superiore-alpeggio-gias-vecchio": {
       "regions": [
         "IT-21-CN-01",
@@ -10564,6 +10764,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1494
+    },
+    "piedmont-coggiola-chiesa-parrocchiale-madonna-della-neve": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 741
     },
     "piedmont-col-san-giovanni-punta-sourela": {
       "regions": [
@@ -10832,6 +11038,13 @@
       ],
       "highPoint": 1074
     },
+    "piedmont-fedio-massolo-borgata-pons": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1061
+    },
     "piedmont-fenestrelle-pequerel": {
       "regions": [
         "IT-21-TO-02",
@@ -10928,6 +11141,13 @@
         "IT-21-VC-01"
       ],
       "highPoint": 1605
+    },
+    "piedmont-fornelli-colle-san-giacomo": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 1457
     },
     "piedmont-fosseno-giogo-del-cornaggia": {
       "regions": [
@@ -11037,12 +11257,26 @@
       ],
       "highPoint": 1659
     },
+    "piedmont-garessio-colle-san-bernardo": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 976
+    },
     "piedmont-garino-san-giovanni-battista": {
       "regions": [
         "IT-21-CN-03",
         "IT-21-CN-04"
       ],
       "highPoint": 1296
+    },
+    "piedmont-garzino-superiore-torello": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1513
     },
     "piedmont-gena-rua-della-chiesa": {
       "regions": [
@@ -11071,6 +11305,13 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1060
+    },
+    "piedmont-germagnano-la-volta": {
+      "regions": [
+        "IT-21-TO-03",
+        "IT-21-TO-04"
+      ],
+      "highPoint": 876
     },
     "piedmont-giasset-colle-battaglia": {
       "regions": [
@@ -11324,6 +11565,13 @@
       ],
       "highPoint": 1027
     },
+    "piedmont-la-sulia-colle-del-morte": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 768
+    },
     "piedmont-la-volta-tortore": {
       "regions": [
         "IT-21-TO-03",
@@ -11506,6 +11754,20 @@
         "IT-21-CN-05"
       ],
       "highPoint": 1173
+    },
+    "piedmont-margherita-la-pritta": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 824
+    },
+    "piedmont-margone-lago-di-malciaussia": {
+      "regions": [
+        "IT-21-TO-01",
+        "IT-21-TO-05"
+      ],
+      "highPoint": 1789
     },
     "piedmont-marmitte-dei-giganti-oratorio-sant-antonio-abate": {
       "regions": [
@@ -11855,6 +12117,19 @@
       ],
       "highPoint": 1474
     },
+    "piedmont-mozzio-passo-della-colmine": {
+      "regions": [
+        "IT-21-VB-02"
+      ],
+      "highPoint": 1607
+    },
+    "piedmont-mulino-barale-parrocchiale-di-san-nicolao": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 809
+    },
     "piedmont-mulino-pianelli-riabella": {
       "regions": [
         "IT-21-VC-01"
@@ -12160,6 +12435,12 @@
       ],
       "highPoint": 1069
     },
+    "piedmont-pian-dei-sali-alpe-laurenzo": {
+      "regions": [
+        "IT-21-VB-03"
+      ],
+      "highPoint": 1129
+    },
     "piedmont-pian-del-buco-addolorata": {
       "regions": [
         "IT-21-VC-01"
@@ -12366,6 +12647,12 @@
       ],
       "highPoint": 859
     },
+    "piedmont-ponte-teia-casa-san-carlo": {
+      "regions": [
+        "IT-21-VB-03"
+      ],
+      "highPoint": 797
+    },
     "piedmont-ponte-terribile-cima-del-bosco": {
       "regions": [
         "IT-21-TO-02",
@@ -12541,6 +12828,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1941
+    },
+    "piedmont-resacco-rifugio-alpe-cavanna": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1500
     },
     "piedmont-riabella-campello": {
       "regions": [
@@ -12951,6 +13244,13 @@
       ],
       "highPoint": 1262
     },
+    "piedmont-san-martino-grange-natale": {
+      "regions": [
+        "IT-21-TO-02",
+        "IT-21-TO-03"
+      ],
+      "highPoint": 1853
+    },
     "piedmont-san-michele-tuffald-alpe-matli": {
       "regions": [
         "IT-21-VB-02"
@@ -12999,6 +13299,12 @@
         "IT-21-CN-05"
       ],
       "highPoint": 1501
+    },
+    "piedmont-santa-maria-colle-di-baranca": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1811
     },
     "piedmont-santuario-di-graglia-chiesa-di-san-carlo": {
       "regions": [
@@ -13077,12 +13383,26 @@
       ],
       "highPoint": 1809
     },
+    "piedmont-serre-uberto-pian-della-regina": {
+      "regions": [
+        "IT-21-CN-03",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1731
+    },
     "piedmont-serremorello-sant-anna": {
       "regions": [
         "IT-21-CN-03",
         "IT-21-CN-04"
       ],
       "highPoint": 1420
+    },
+    "piedmont-serro-colla-del-prel": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1612
     },
     "piedmont-serui-colletto-ramonda": {
       "regions": [
@@ -13137,6 +13457,13 @@
         "IT-21-CN-04"
       ],
       "highPoint": 1280
+    },
+    "piedmont-sorba-pian-bernardo": {
+      "regions": [
+        "IT-21-CN-01",
+        "IT-21-CN-05"
+      ],
+      "highPoint": 1033
     },
     "piedmont-sorie-del-caudano-rifugio-balma": {
       "regions": [
@@ -13241,6 +13568,13 @@
         "IT-21-CN-05"
       ],
       "highPoint": 735
+    },
+    "piedmont-tetto-biava-tetto-virutra": {
+      "regions": [
+        "IT-21-CN-02",
+        "IT-21-CN-04"
+      ],
+      "highPoint": 1263
     },
     "piedmont-tetto-cesa-tetto-barat": {
       "regions": [
@@ -13600,6 +13934,12 @@
       ],
       "highPoint": 1671
     },
+    "piedmont-veglio-zerbola": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 924
+    },
     "piedmont-venasca-maria-vergine-assunta": {
       "regions": [
         "IT-21-CN-03",
@@ -13614,11 +13954,29 @@
       ],
       "highPoint": 815
     },
+    "piedmont-verampio-sasso-di-premia": {
+      "regions": [
+        "IT-21-VB-02"
+      ],
+      "highPoint": 738
+    },
     "piedmont-vercengio-alpe-agrello": {
       "regions": [
         "IT-21-VB-01"
       ],
       "highPoint": 1316
+    },
+    "piedmont-viceno-alpe-voma": {
+      "regions": [
+        "IT-21-VB-02"
+      ],
+      "highPoint": 1384
+    },
+    "piedmont-viera-superiore-chiesa-di-san-giovanni": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1173
     },
     "piedmont-vigino-oratorio-della-madonna-del-carmine": {
       "regions": [
@@ -13709,6 +14067,12 @@
         "IT-21-TO-04"
       ],
       "highPoint": 1162
+    },
+    "piedmont-zagro-monte-avigno": {
+      "regions": [
+        "IT-21-VC-01"
+      ],
+      "highPoint": 1109
     },
     "pieve-di-cadore-cai-bl254-forcella-antracisa": {
       "regions": [
