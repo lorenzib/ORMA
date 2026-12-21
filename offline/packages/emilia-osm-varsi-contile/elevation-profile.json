@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-varsi-contile",
+  "distanceKm": 14.8,
+  "ascentM": 795,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 425
+    },
+    {
+      "km": 0.2,
+      "elev": 421
+    },
+    {
+      "km": 1.1,
+      "elev": 464
+    },
+    {
+      "km": 2.3,
+      "elev": 583
+    },
+    {
+      "km": 3.4,
+      "elev": 731
+    },
+    {
+      "km": 4.5,
+      "elev": 812
+    },
+    {
+      "km": 5.6,
+      "elev": 939
+    },
+    {
+      "km": 6.7,
+      "elev": 832
+    },
+    {
+      "km": 7.7,
+      "elev": 747
+    },
+    {
+      "km": 8.8,
+      "elev": 910
+    },
+    {
+      "km": 9.2,
+      "elev": 939
+    },
+    {
+      "km": 9.9,
+      "elev": 859
+    },
+    {
+      "km": 11,
+      "elev": 796
+    },
+    {
+      "km": 12.1,
+      "elev": 620
+    },
+    {
+      "km": 13.3,
+      "elev": 499
+    },
+    {
+      "km": 14.4,
+      "elev": 438
+    },
+    {
+      "km": 14.8,
+      "elev": 425
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cappella-di-santo-stefano-la-marmorera",
+  "distanceKm": 3.6,
+  "ascentM": 125,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 543
+    },
+    {
+      "km": 0.3,
+      "elev": 584
+    },
+    {
+      "km": 0.6,
+      "elev": 612
+    },
+    {
+      "km": 0.9,
+      "elev": 609
+    },
+    {
+      "km": 1.1,
+      "elev": 626
+    },
+    {
+      "km": 1.4,
+      "elev": 639
+    },
+    {
+      "km": 1.6,
+      "elev": 666
+    },
+    {
+      "km": 1.8,
+      "elev": 668
+    },
+    {
+      "km": 1.9,
+      "elev": 668
+    },
+    {
+      "km": 2.2,
+      "elev": 638
+    },
+    {
+      "km": 2.5,
+      "elev": 626
+    },
+    {
+      "km": 2.7,
+      "elev": 609
+    },
+    {
+      "km": 3,
+      "elev": 612
+    },
+    {
+      "km": 3.3,
+      "elev": 590
+    },
+    {
+      "km": 3.5,
+      "elev": 551
+    },
+    {
+      "km": 3.6,
+      "elev": 543
+    }
+  ]
+}

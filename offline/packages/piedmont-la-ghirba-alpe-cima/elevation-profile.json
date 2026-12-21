@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-ghirba-alpe-cima",
+  "distanceKm": 5.8,
+  "ascentM": 665,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 815
+    },
+    {
+      "km": 0.2,
+      "elev": 810
+    },
+    {
+      "km": 0.5,
+      "elev": 826
+    },
+    {
+      "km": 0.9,
+      "elev": 892
+    },
+    {
+      "km": 1.4,
+      "elev": 1002
+    },
+    {
+      "km": 1.8,
+      "elev": 1135
+    },
+    {
+      "km": 2.2,
+      "elev": 1269
+    },
+    {
+      "km": 2.7,
+      "elev": 1450
+    },
+    {
+      "km": 2.9,
+      "elev": 1482
+    },
+    {
+      "km": 3.1,
+      "elev": 1455
+    },
+    {
+      "km": 3.6,
+      "elev": 1286
+    },
+    {
+      "km": 4,
+      "elev": 1139
+    },
+    {
+      "km": 4.4,
+      "elev": 1001
+    },
+    {
+      "km": 4.9,
+      "elev": 894
+    },
+    {
+      "km": 5.3,
+      "elev": 829
+    },
+    {
+      "km": 5.8,
+      "elev": 812
+    }
+  ]
+}

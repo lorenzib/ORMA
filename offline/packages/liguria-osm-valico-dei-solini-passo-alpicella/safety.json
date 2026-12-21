@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-valico-dei-solini-passo-alpicella",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.5,
+    "ascentM": 211,
+    "highestPointM": 750,
+    "expectedDuration": "2 h 40 min",
+    "difficulty": "Moderate",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.216959,
+    "lng": 9.885277,
+    "label": "Valico dei Solini, where path AV42 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Valico dei Solini to Passo Alpicella": "Da Valico dei Solini al Passo Alpicella",
+    "Valico dei Solini, where path AV42 starts": "Valico dei Solini, dove parte il sentiero AV42",
+    "The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 40 m): lì tieni il cane al guinzaglio corto."
+  }
+}

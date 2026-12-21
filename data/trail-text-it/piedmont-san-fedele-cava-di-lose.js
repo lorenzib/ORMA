@@ -1,0 +1,16 @@
+// piedmont-san-fedele-cava-di-lose in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 140 from San Fedele up through woods and clearings past Cappella della Madonna della Neve, Andriera and Traversat to Cava di lose, and back the same way": "il sentiero CAI 140 da San Fedele tra boschi e radure passando per Cappella della Madonna della Neve, Andriera e Traversat fino alla Cava di lose, e ritorno per la stessa via",
+  "CAI path 140 from San Fedele up through woods and clearings past Cappella della Madonna della Neve, Andriera and Traversat to Cava di lose, and back the same way: 6.4 km there and back with 426 m of climb, about 3 h 05.": "Il sentiero CAI 140 da San Fedele tra boschi e radure passando per Cappella della Madonna della Neve, Andriera e Traversat fino alla Cava di lose, e ritorno per la stessa via: 6,4 km andata e ritorno con 426 m di dislivello, circa 3 h 05.",
+  "Start at San Fedele: 3.2 km and about 416 m up to Cava di lose, then the same way back, about 3 h 05 in all, measured by ORMA. The top is at about 1,668 m, where snow lies late: a walk for summer and early autumn.": "Parti da San Fedele: 3,2 km e circa 416 m di salita fino alla Cava di lose, poi ritorno per la stessa via, circa 3 h 05 in tutto, misurati da ORMA. Il punto più alto è a circa 1.668 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "San Fedele, Usseglio, where CAI path 140 starts": "San Fedele, Usseglio, dove parte il sentiero CAI 140",
+  "Route map of Cava di lose from San Fedele: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Fedele alla Cava di lose: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at San Fedele (Usseglio), at about 1,260 m. The red and white signs for CAI path 140 start here.": "Parti da San Fedele (Usseglio), a circa 1.260 m. Qui partono i segnavia bianco-rossi del sentiero CAI 140.",
+  "Follow the signs for CAI path 140 past Cappella della Madonna della Neve, Andriera and Traversat to Cava di lose. Come back the same way.": "Segui i segnavia del sentiero CAI 140 passando per Cappella della Madonna della Neve, Andriera e Traversat fino alla Cava di lose. Torna per la stessa via.",
+  "CAI path 140 signs at San Fedele; Cappella della Madonna della Neve; Andriera; Traversat; Cava di lose; back the same way.": "Segnavia del sentiero CAI 140 a San Fedele; Cappella della Madonna della Neve; Andriera; Traversat; Cava di lose; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});
