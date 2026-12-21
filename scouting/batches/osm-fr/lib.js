@@ -55,7 +55,8 @@ function names(f) {
 }
 
 // Waymark colours in France: GR red and white, GRP yellow and red, PR and the département networks yellow.
-const marks = (f, it) => /^GRP/i.test(f.ref || '') ? (it ? 'giallo-rossi' : 'yellow and red') : /^GR/i.test(f.ref || '') ? (it ? 'bianco-rossi' : 'red and white') : (it ? 'gialli' : 'yellow');
+// The Drôme's PDIPR network is waymarked yellow over green (osmc yellow_upper:green_lower; added 21 Dec 2026, Drôme only).
+const marks = (f, it) => /^GRP/i.test(f.ref || '') ? (it ? 'giallo-rossi' : 'yellow and red') : /^GR/i.test(f.ref || '') ? (it ? 'bianco-rossi' : 'red and white') : f.dept === 'Drôme' ? (it ? 'giallo-verdi' : 'yellow and green') : (it ? 'gialli' : 'yellow');
 const climbWord = (f, it) => (f.e1 - f.e0 > 120 ? (it ? 'sale' : 'climbs') : (f.e0 - f.e1 > 120 ? (it ? 'scende' : 'drops') : (it ? 'corre' : 'runs')));
 const through = (f, it) => (f.shade >= 55 ? (it ? 'nel bosco' : 'through the woods') : f.shade >= 30 ? (it ? 'tra boschi e radure' : 'through woods and clearings') : (it ? 'su pendii aperti e pascoli' : 'across open slopes and pastures'));
 

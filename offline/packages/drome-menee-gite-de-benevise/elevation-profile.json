@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-menee-gite-de-benevise",
+  "distanceKm": 4.5,
+  "ascentM": 354,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 651
+    },
+    {
+      "km": 0.4,
+      "elev": 707
+    },
+    {
+      "km": 0.7,
+      "elev": 766
+    },
+    {
+      "km": 1.1,
+      "elev": 839
+    },
+    {
+      "km": 1.4,
+      "elev": 873
+    },
+    {
+      "km": 1.7,
+      "elev": 914
+    },
+    {
+      "km": 2.1,
+      "elev": 980
+    },
+    {
+      "km": 2.3,
+      "elev": 1010
+    },
+    {
+      "km": 2.4,
+      "elev": 1000
+    },
+    {
+      "km": 2.7,
+      "elev": 931
+    },
+    {
+      "km": 3,
+      "elev": 895
+    },
+    {
+      "km": 3.4,
+      "elev": 830
+    },
+    {
+      "km": 3.7,
+      "elev": 769
+    },
+    {
+      "km": 4.1,
+      "elev": 708
+    },
+    {
+      "km": 4.4,
+      "elev": 666
+    },
+    {
+      "km": 4.5,
+      "elev": 651
+    }
+  ]
+}

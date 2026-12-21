@@ -35841,6 +35841,262 @@
       "quote": "Itinéraire balisé «Via Aurelia, Théoule - Col Notre-Dame» · FFRP (réseau GR) · OpenStreetMap relation 15966602",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T12:00:00.000Z"
+    },
+    "drome-chafalier-la-combette": {
+      "url": "https://www.openstreetmap.org/relation/17490814",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Chafalier – La Combette",
+      "quote": "OpenStreetMap hiking route 17490814 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-mitallons-source-de-l-adouin": {
+      "url": "https://www.openstreetmap.org/relation/17467832",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Mitallons – Source de l'Adouin",
+      "quote": "OpenStreetMap hiking route 17467832 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-beaurepaire-le-moulin": {
+      "url": "https://www.openstreetmap.org/relation/23093643",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Clappe - Le Moulin",
+      "quote": "OpenStreetMap hiking route 23093643 · name La Clappe - Le Moulin · to Le Moulin · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-col-de-carri-crobache": {
+      "url": "https://www.openstreetmap.org/relation/17448921",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Col de Carri – Crobache",
+      "quote": "OpenStreetMap hiking route 17448921 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-rousset-col-de-saint-alexis": {
+      "url": "https://www.openstreetmap.org/relation/17502153",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Rousset – Col de Saint-Alexis",
+      "quote": "OpenStreetMap hiking route 17502153 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-nonieres-grange-de-rachier": {
+      "url": "https://www.openstreetmap.org/relation/17449869",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Nonières – Grange de Rachier",
+      "quote": "OpenStreetMap hiking route 17449869 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-chambards-cabane-de-clos-hubert": {
+      "url": "https://www.openstreetmap.org/relation/17561627",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chambards – Cabane de Clos Hubert",
+      "quote": "OpenStreetMap hiking route 17561627 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus": {
+      "url": "https://www.openstreetmap.org/relation/23093589",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Blachus - Les Bannettes",
+      "quote": "OpenStreetMap hiking route 23093589 · name Les Blachus - Les Bannettes · to Les Bannettes · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-eygluy-escoulin-col-de-fonteuse": {
+      "url": "https://www.openstreetmap.org/relation/17491443",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Eygluy-Escoulin – Col de Fonteuse",
+      "quote": "OpenStreetMap hiking route 17491443 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-cottes-champ-romey": {
+      "url": "https://www.openstreetmap.org/relation/17444236",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Cottes – Champ Romey",
+      "quote": "OpenStreetMap hiking route 17444236 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-la-rollandiere-col-de-vassieux": {
+      "url": "https://www.openstreetmap.org/relation/17561471",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Rollandière – Col de Vassieux",
+      "quote": "OpenStreetMap hiking route 17561471 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-mazet-lac-artificiel-de-roaffan": {
+      "url": "https://www.openstreetmap.org/relation/23093858",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Lac de Roaffan - Sur les Blachus",
+      "quote": "OpenStreetMap hiking route 23093858 · name Lac de Roaffan - Sur les Blachus · to Sur les Blachus · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-la-motte-et-clos-rabier-les-tolliers": {
+      "url": "https://www.openstreetmap.org/relation/18753006",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Motte et Clos Rabier – Les Tolliers",
+      "quote": "OpenStreetMap hiking route 18753006 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-lombards-abri-de-la-pousterle": {
+      "url": "https://www.openstreetmap.org/relation/18752876",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Lombards – Abri de la Pousterle",
+      "quote": "OpenStreetMap hiking route 18752876 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-patins-hameau-de-revoulat": {
+      "url": "https://www.openstreetmap.org/relation/17445175",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Patins – Hameau de Revoulat",
+      "quote": "OpenStreetMap hiking route 17445175 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-le-serre-les-mondains": {
+      "url": "https://www.openstreetmap.org/relation/17444230",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Serre – Les Mondains",
+      "quote": "OpenStreetMap hiking route 17444230 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-talivieres-les-griffes": {
+      "url": "https://www.openstreetmap.org/relation/17445769",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Talivières – Les Griffes",
+      "quote": "OpenStreetMap hiking route 17445769 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-revoux-combe-guilhaume-et-parian": {
+      "url": "https://www.openstreetmap.org/relation/17445179",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Revoux – Combe Guilhaume et Parian",
+      "quote": "OpenStreetMap hiking route 17445179 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-alberts-les-combettes": {
+      "url": "https://www.openstreetmap.org/relation/17558056",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Alberts – Les Combettes",
+      "quote": "OpenStreetMap hiking route 17558056 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-merciers-les-mondains": {
+      "url": "https://www.openstreetmap.org/relation/17444229",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Merciers – Les Mondains",
+      "quote": "OpenStreetMap hiking route 17444229 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-le-moulin-col-de-ponet-et-marignac": {
+      "url": "https://www.openstreetmap.org/relation/17654190",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Moulin – Col de Ponet et Marignac",
+      "quote": "OpenStreetMap hiking route 17654190 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
+      "url": "https://www.openstreetmap.org/relation/23114729",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Chapelle Saint-Étienne - Les Chaups",
+      "quote": "OpenStreetMap hiking route 23114729 · name Chapelle Saint-Étienne - Les Chaups · to Chapelle Saint-Étienne · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-menee-gite-de-benevise": {
+      "url": "https://www.openstreetmap.org/relation/17607459",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Menée – Gîte de Bénevise",
+      "quote": "OpenStreetMap hiking route 17607459 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-les-farelles-les-selliers": {
+      "url": "https://www.openstreetmap.org/relation/23114714",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chaumattes - Les Selliers",
+      "quote": "OpenStreetMap hiking route 23114714 · name Les Chaumattes - Les Selliers · to Les Selliers · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-maillefauds-col-des-aiguilles": {
+      "url": "https://www.openstreetmap.org/relation/17610724",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Maillefauds – Col des Aiguilles",
+      "quote": "OpenStreetMap hiking route 17610724 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-marne-et-roche-blache": {
+      "url": "https://www.openstreetmap.org/relation/17444223",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Marne et Roche – Blache",
+      "quote": "OpenStreetMap hiking route 17444223 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-eglise-saint-michel-passage-de-garde-grosse": {
+      "url": "https://www.openstreetmap.org/relation/18765976",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Église Saint-Michel – Passage de Garde Grosse",
+      "quote": "OpenStreetMap hiking route 18765976 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-ponet-et-saint-auban-col-de-ponet-et-marignac": {
+      "url": "https://www.openstreetmap.org/relation/17489705",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Ponet-et-Saint-Auban – Col de Ponet et Marignac",
+      "quote": "OpenStreetMap hiking route 17489705 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-reveille-crobache": {
+      "url": "https://www.openstreetmap.org/relation/17448922",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Réveille – Crobache",
+      "quote": "OpenStreetMap hiking route 17448922 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas": {
+      "url": "https://www.openstreetmap.org/relation/23093587",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Bannettes - ?",
+      "quote": "OpenStreetMap hiking route 23093587 · name Les Bannettes - ? · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-les-martins-col-de-marignac": {
+      "url": "https://www.openstreetmap.org/relation/17561465",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Martins – Col de Marignac",
+      "quote": "OpenStreetMap hiking route 17561465 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "drome-glandage-les-maillefauds": {
+      "url": "https://www.openstreetmap.org/relation/17610119",
+      "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Glandage – Les Maillefauds",
+      "quote": "OpenStreetMap hiking route 17610119 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
     }
   }
 }

@@ -10077,6 +10077,318 @@
         "highPoint": 1481
       }
     },
+    "drome-chafalier-la-combette": {
+      "highPoint": 778,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 778
+      }
+    },
+    "drome-col-de-carri-crobache": {
+      "highPoint": 1353,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1353
+      }
+    },
+    "drome-eglise-saint-michel-passage-de-garde-grosse": {
+      "highPoint": 770,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 770
+      }
+    },
+    "drome-eygluy-escoulin-col-de-fonteuse": {
+      "highPoint": 821,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 821
+      }
+    },
+    "drome-glandage-les-maillefauds": {
+      "highPoint": 1026,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1026
+      }
+    },
+    "drome-la-motte-et-clos-rabier-les-tolliers": {
+      "highPoint": 799,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 799
+      }
+    },
+    "drome-la-rollandiere-col-de-vassieux": {
+      "highPoint": 1324,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1324
+      }
+    },
+    "drome-le-moulin-col-de-ponet-et-marignac": {
+      "highPoint": 882,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 882
+      }
+    },
+    "drome-le-serre-les-mondains": {
+      "highPoint": 957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 957
+      }
+    },
+    "drome-les-alberts-les-combettes": {
+      "highPoint": 1026,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1026
+      }
+    },
+    "drome-les-chambards-cabane-de-clos-hubert": {
+      "highPoint": 999,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 999
+      }
+    },
+    "drome-les-cottes-champ-romey": {
+      "highPoint": 872,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 872
+      }
+    },
+    "drome-les-lombards-abri-de-la-pousterle": {
+      "highPoint": 827,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 827
+      }
+    },
+    "drome-les-maillefauds-col-des-aiguilles": {
+      "highPoint": 1352,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1352
+      }
+    },
+    "drome-les-martins-col-de-marignac": {
+      "highPoint": 740,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 740
+      }
+    },
+    "drome-les-merciers-les-mondains": {
+      "highPoint": 961,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 961
+      }
+    },
+    "drome-les-mitallons-source-de-l-adouin": {
+      "highPoint": 817,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 817
+      }
+    },
+    "drome-les-nonieres-grange-de-rachier": {
+      "highPoint": 1529,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1529
+      }
+    },
+    "drome-les-patins-hameau-de-revoulat": {
+      "highPoint": 1087,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1087
+      }
+    },
+    "drome-les-revoux-combe-guilhaume-et-parian": {
+      "highPoint": 1092,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1092
+      }
+    },
+    "drome-les-talivieres-les-griffes": {
+      "highPoint": 930,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 930
+      }
+    },
+    "drome-marne-et-roche-blache": {
+      "highPoint": 713,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 713
+      }
+    },
+    "drome-menee-gite-de-benevise": {
+      "highPoint": 1010,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1010
+      }
+    },
+    "drome-ponet-et-saint-auban-col-de-ponet-et-marignac": {
+      "highPoint": 761,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 761
+      }
+    },
+    "drome-reveille-crobache": {
+      "highPoint": 1352,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1352
+      }
+    },
+    "drome-rousset-col-de-saint-alexis": {
+      "highPoint": 1232,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1232
+      }
+    },
     "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
       "highPoint": 71,
       "snow": {
@@ -15180,6 +15492,18 @@
         "highPoint": 994
       }
     },
+    "hautes-alpes-beaurepaire-le-moulin": {
+      "highPoint": 1013,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1013
+      }
+    },
     "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
       "highPoint": 1800,
       "snow": {
@@ -15481,6 +15805,30 @@
         ],
         "likelihood": "likely",
         "highPoint": 2194
+      }
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas": {
+      "highPoint": 1058,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1058
+      }
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus": {
+      "highPoint": 1065,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1065
       }
     },
     "hautes-alpes-espinasses-le-trente-pas": {
@@ -16209,6 +16557,18 @@
         "highPoint": 1966
       }
     },
+    "hautes-alpes-les-farelles-les-selliers": {
+      "highPoint": 1309,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1309
+      }
+    },
     "hautes-alpes-les-gerards-torrent-des-eyssirolles": {
       "highPoint": 1406,
       "snow": {
@@ -16348,6 +16708,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1605
+      }
+    },
+    "hautes-alpes-mazet-lac-artificiel-de-roaffan": {
+      "highPoint": 1223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1223
       }
     },
     "hautes-alpes-moissiere-la-pinouse": {
@@ -16752,6 +17124,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2018
+      }
+    },
+    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
+      "highPoint": 1247,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1247
       }
     },
     "hautes-alpes-saint-veran-draye-de-ville": {

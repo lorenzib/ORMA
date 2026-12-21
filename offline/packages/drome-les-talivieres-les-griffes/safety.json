@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-talivieres-les-griffes",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.5,
+    "ascentM": 43,
+    "highestPointM": 929,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 81
+  },
+  "trailhead": {
+    "lat": 44.957159,
+    "lng": 5.399624,
+    "label": "Les Talivières, La Chapelle-en-Vercors, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 180 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Griffes from Les Talivières": "Da Les Talivières a Les Griffes",
+    "Les Talivières, La Chapelle-en-Vercors, where the waymarked path starts": "Les Talivières, La Chapelle-en-Vercors, dove parte il sentiero segnato",
+    "The path crosses or follows a road for about 180 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

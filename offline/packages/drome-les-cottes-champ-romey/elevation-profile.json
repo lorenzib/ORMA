@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-cottes-champ-romey",
+  "distanceKm": 2.6,
+  "ascentM": 23,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 847
+    },
+    {
+      "km": 0.2,
+      "elev": 854
+    },
+    {
+      "km": 0.4,
+      "elev": 857
+    },
+    {
+      "km": 0.6,
+      "elev": 867
+    },
+    {
+      "km": 0.8,
+      "elev": 864
+    },
+    {
+      "km": 1,
+      "elev": 865
+    },
+    {
+      "km": 1.2,
+      "elev": 867
+    },
+    {
+      "km": 1.3,
+      "elev": 872
+    },
+    {
+      "km": 1.4,
+      "elev": 867
+    },
+    {
+      "km": 1.6,
+      "elev": 865
+    },
+    {
+      "km": 1.8,
+      "elev": 864
+    },
+    {
+      "km": 2,
+      "elev": 868
+    },
+    {
+      "km": 2.2,
+      "elev": 857
+    },
+    {
+      "km": 2.4,
+      "elev": 854
+    },
+    {
+      "km": 2.6,
+      "elev": 847
+    }
+  ]
+}

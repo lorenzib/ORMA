@@ -3681,6 +3681,136 @@
       "noSunShare": 0.5,
       "points": 20
     },
+    "drome-chafalier-la-combette": {
+      "hours": 5.5,
+      "noSunShare": 0.22,
+      "points": 18
+    },
+    "drome-col-de-carri-crobache": {
+      "hours": 1.3,
+      "noSunShare": 0.63,
+      "points": 16
+    },
+    "drome-eglise-saint-michel-passage-de-garde-grosse": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "drome-eygluy-escoulin-col-de-fonteuse": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-glandage-les-maillefauds": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "drome-la-motte-et-clos-rabier-les-tolliers": {
+      "hours": 7.9,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "drome-la-rollandiere-col-de-vassieux": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-le-moulin-col-de-ponet-et-marignac": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-le-serre-les-mondains": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 19
+    },
+    "drome-les-alberts-les-combettes": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "drome-les-chambards-cabane-de-clos-hubert": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-les-cottes-champ-romey": {
+      "hours": 5.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "drome-les-lombards-abri-de-la-pousterle": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "drome-les-maillefauds-col-des-aiguilles": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "drome-les-martins-col-de-marignac": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-les-merciers-les-mondains": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 11
+    },
+    "drome-les-mitallons-source-de-l-adouin": {
+      "hours": 4.6,
+      "noSunShare": 0.17,
+      "points": 12
+    },
+    "drome-les-nonieres-grange-de-rachier": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-les-patins-hameau-de-revoulat": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "drome-les-revoux-combe-guilhaume-et-parian": {
+      "hours": 6.8,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "drome-les-talivieres-les-griffes": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "drome-marne-et-roche-blache": {
+      "hours": 3.6,
+      "noSunShare": 0.18,
+      "points": 11
+    },
+    "drome-menee-gite-de-benevise": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "drome-ponet-et-saint-auban-col-de-ponet-et-marignac": {
+      "hours": 6.7,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "drome-reveille-crobache": {
+      "hours": 6.4,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "drome-rousset-col-de-saint-alexis": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 12
+    },
     "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad": {
       "hours": 8,
       "noSunShare": 0,
@@ -5321,6 +5451,11 @@
       "noSunShare": 0,
       "points": 13
     },
+    "hautes-alpes-beaurepaire-le-moulin": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 12
+    },
     "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
       "hours": 4,
       "noSunShare": 0,
@@ -5425,6 +5560,16 @@
       "hours": 3.5,
       "noSunShare": 0,
       "points": 13
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 14
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 14
     },
     "hautes-alpes-espinasses-le-trente-pas": {
       "hours": 6.4,
@@ -5681,6 +5826,11 @@
       "noSunShare": 0,
       "points": 12
     },
+    "hautes-alpes-les-farelles-les-selliers": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 16
+    },
     "hautes-alpes-les-gerards-torrent-des-eyssirolles": {
       "hours": 6.4,
       "noSunShare": 0,
@@ -5730,6 +5880,11 @@
       "hours": 4.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "hautes-alpes-mazet-lac-artificiel-de-roaffan": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 17
     },
     "hautes-alpes-moissiere-la-pinouse": {
       "hours": 6.3,
@@ -5870,6 +6025,11 @@
       "hours": 6.2,
       "noSunShare": 0,
       "points": 13
+    },
+    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
+      "hours": 2.7,
+      "noSunShare": 0,
+      "points": 12
     },
     "hautes-alpes-saint-veran-draye-de-ville": {
       "hours": 5.9,

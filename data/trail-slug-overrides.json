@@ -21997,6 +21997,166 @@
       "name": "Col de Théoule from the Col Notre-Dame",
       "slug": "col-de-theoule-from-the-col-notre-dame",
       "gloss": "a there-and-back in the Estérel on the Via Aurelia, from the Col Notre-Dame along forest tracks to the Col du Trayas and down a path to the Col de Théoule"
+    },
+    "drome-chafalier-la-combette": {
+      "name": "La Combette from Chafalier",
+      "slug": "la-combette-from-chafalier",
+      "gloss": "the waymarked path from Chafalier along across open slopes and pastures past Le Naille and Chaffois to La Combette, and back the same way"
+    },
+    "drome-les-mitallons-source-de-l-adouin": {
+      "name": "Source de l'Adouin from Les Mitallons",
+      "slug": "source-de-l-adouin-from-les-mitallons",
+      "gloss": "the waymarked path from Les Mitallons along across open slopes and pastures past Les Jaunes to Source de l'Adouin, and back the same way"
+    },
+    "hautes-alpes-beaurepaire-le-moulin": {
+      "name": "Le Moulin from Beaurepaire",
+      "slug": "le-moulin-from-beaurepaire",
+      "gloss": "the waymarked path from Beaurepaire along through woods and clearings to Le Moulin, and back the same way"
+    },
+    "drome-col-de-carri-crobache": {
+      "name": "Crobache from Col de Carri",
+      "slug": "crobache-from-col-de-carri",
+      "gloss": "the waymarked path from Col de Carri up through the woods past Col de Carri to Crobache, and back the same way"
+    },
+    "drome-rousset-col-de-saint-alexis": {
+      "name": "Col de Saint-Alexis from Rousset",
+      "slug": "col-de-saint-alexis-from-rousset",
+      "gloss": "the waymarked path from Rousset up through woods and clearings to Col de Saint-Alexis, and back the same way"
+    },
+    "drome-les-nonieres-grange-de-rachier": {
+      "name": "Grange de Rachier from Les Nonières",
+      "slug": "grange-de-rachier-from-les-nonieres",
+      "gloss": "the waymarked path from Les Nonières up through the woods past Église Saint-Martin to Grange de Rachier, and back the same way"
+    },
+    "drome-les-chambards-cabane-de-clos-hubert": {
+      "name": "Cabane de Clos Hubert from Les Chambards",
+      "slug": "cabane-de-clos-hubert-from-les-chambards",
+      "gloss": "the waymarked path from Les Chambards up across open slopes and pastures to Cabane de Clos Hubert, and back the same way"
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus": {
+      "name": "Les Blachus from Dessus les Bois et Belle Carre",
+      "slug": "les-blachus-from-dessus-les-bois-et-belle-carre",
+      "gloss": "the waymarked path from Dessus les Bois et Belle Carre along through the woods past Le Lauzon to Les Blachus, and back the same way"
+    },
+    "drome-eygluy-escoulin-col-de-fonteuse": {
+      "name": "Col de Fonteuse from Eygluy-Escoulin",
+      "slug": "col-de-fonteuse-from-eygluy-escoulin",
+      "gloss": "the waymarked path from Eygluy-Escoulin up through the woods to Col de Fonteuse, and back the same way"
+    },
+    "drome-les-cottes-champ-romey": {
+      "name": "Champ Romey from Les Cottes",
+      "slug": "champ-romey-from-les-cottes",
+      "gloss": "the waymarked path from Les Cottes along across open slopes and pastures to Champ Romey, and back the same way"
+    },
+    "drome-la-rollandiere-col-de-vassieux": {
+      "name": "Col de Vassieux from La Rollandière",
+      "slug": "col-de-vassieux-from-la-rollandiere",
+      "gloss": "the waymarked path from La Rollandière up across open slopes and pastures to Col de Vassieux, and back the same way"
+    },
+    "hautes-alpes-mazet-lac-artificiel-de-roaffan": {
+      "name": "Lac artificiel de Roaffan from Mazet",
+      "slug": "lac-artificiel-de-roaffan-from-mazet",
+      "gloss": "the waymarked path from Mazet up through the woods past Clot de Raofam to Lac artificiel de Roaffan, and back the same way"
+    },
+    "drome-la-motte-et-clos-rabier-les-tolliers": {
+      "name": "Les Tolliers from La Motte et Clos Rabier",
+      "slug": "les-tolliers-from-la-motte-et-clos-rabier",
+      "gloss": "the waymarked path from La Motte et Clos Rabier along through woods and clearings past La Motte to Les Tolliers, and back the same way"
+    },
+    "drome-les-lombards-abri-de-la-pousterle": {
+      "name": "Abri de la Pousterle from Les Lombards",
+      "slug": "abri-de-la-pousterle-from-les-lombards",
+      "gloss": "the waymarked path from Les Lombards up through the woods to Abri de la Pousterle, and back the same way"
+    },
+    "drome-les-patins-hameau-de-revoulat": {
+      "name": "Hameau de Revoulat from Les Patins",
+      "slug": "hameau-de-revoulat-from-les-patins",
+      "gloss": "the waymarked path from Les Patins along across open slopes and pastures to Hameau de Revoulat, and back the same way"
+    },
+    "drome-le-serre-les-mondains": {
+      "name": "Les Mondains from Le Serre",
+      "slug": "les-mondains-from-le-serre",
+      "gloss": "the waymarked path from Le Serre up through woods and clearings past Les Bérards to Les Mondains, and back the same way"
+    },
+    "drome-les-talivieres-les-griffes": {
+      "name": "Les Griffes from Les Talivières",
+      "slug": "les-griffes-from-les-talivieres",
+      "gloss": "the waymarked path from Les Talivières along through the woods to Les Griffes, and back the same way"
+    },
+    "drome-les-revoux-combe-guilhaume-et-parian": {
+      "name": "Combe Guilhaume et Parian from Les Revoux",
+      "slug": "combe-guilhaume-et-parian-from-les-revoux",
+      "gloss": "the waymarked path from Les Revoux up through the woods to Combe Guilhaume et Parian, and back the same way"
+    },
+    "drome-les-alberts-les-combettes": {
+      "name": "Les Combettes from Les Alberts",
+      "slug": "les-combettes-from-les-alberts",
+      "gloss": "the waymarked path from Les Alberts up through the woods to Les Combettes, and back the same way"
+    },
+    "drome-les-merciers-les-mondains": {
+      "name": "Les Mondains from Les Merciers",
+      "slug": "les-mondains-from-les-merciers",
+      "gloss": "the waymarked path from Les Merciers up across open slopes and pastures to Les Mondains, and back the same way"
+    },
+    "drome-le-moulin-col-de-ponet-et-marignac": {
+      "name": "Col de Ponet et Marignac from Le Moulin",
+      "slug": "col-de-ponet-et-marignac-from-le-moulin",
+      "gloss": "the waymarked path from Le Moulin up through the woods to Col de Ponet et Marignac, and back the same way"
+    },
+    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
+      "name": "Chapelle Saint-Étienne from Saint-Étienne",
+      "slug": "chapelle-saint-etienne-from-saint-etienne",
+      "gloss": "the waymarked path from Saint-Étienne along through the woods past Les Chaups to Chapelle Saint-Étienne, and back the same way"
+    },
+    "drome-menee-gite-de-benevise": {
+      "name": "Gîte de Bénevise from Menée",
+      "slug": "gite-de-benevise-from-menee",
+      "gloss": "the waymarked path from Menée up through woods and clearings past Église Saint-Jean-Baptiste to Gîte de Bénevise, and back the same way"
+    },
+    "hautes-alpes-les-farelles-les-selliers": {
+      "name": "Les Selliers from Les Farelles",
+      "slug": "les-selliers-from-les-farelles",
+      "gloss": "the waymarked path from Les Farelles up through the woods to Les Selliers, and back the same way"
+    },
+    "drome-les-maillefauds-col-des-aiguilles": {
+      "name": "Col des Aiguilles from Les Maillefauds",
+      "slug": "col-des-aiguilles-from-les-maillefauds",
+      "gloss": "the waymarked path from Les Maillefauds up through the woods to Col des Aiguilles, and back the same way"
+    },
+    "drome-marne-et-roche-blache": {
+      "name": "Blache from Marne et Roche",
+      "slug": "blache-from-marne-et-roche",
+      "gloss": "the waymarked path from Marne et Roche along through the woods to Blache, and back the same way"
+    },
+    "drome-eglise-saint-michel-passage-de-garde-grosse": {
+      "name": "Passage de Garde Grosse from Église Saint-Michel",
+      "slug": "passage-de-garde-grosse-from-eglise-saint-michel",
+      "gloss": "the waymarked path from Église Saint-Michel up through the woods to Passage de Garde Grosse, and back the same way"
+    },
+    "drome-ponet-et-saint-auban-col-de-ponet-et-marignac": {
+      "name": "Col de Ponet et Marignac from Ponet-et-Saint-Auban",
+      "slug": "col-de-ponet-et-marignac-from-ponet-et-saint-auban",
+      "gloss": "the waymarked path from Ponet-et-Saint-Auban up through the woods past Temple and Église Sainte-Catherine to Col de Ponet et Marignac, and back the same way"
+    },
+    "drome-reveille-crobache": {
+      "name": "Crobache from Réveille",
+      "slug": "crobache-from-reveille",
+      "gloss": "the waymarked path from Réveille up through the woods to Crobache, and back the same way"
+    },
+    "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas": {
+      "name": "Le Cloutas from Dessus les Bois et Belle Carre",
+      "slug": "le-cloutas-from-dessus-les-bois-et-belle-carre",
+      "gloss": "the waymarked path from Dessus les Bois et Belle Carre along across open slopes and pastures to Le Cloutas, and back the same way"
+    },
+    "drome-les-martins-col-de-marignac": {
+      "name": "Col de Marignac from Les Martins",
+      "slug": "col-de-marignac-from-les-martins",
+      "gloss": "the waymarked path from Les Martins along across open slopes and pastures past Floquin to Col de Marignac, and back the same way"
+    },
+    "drome-glandage-les-maillefauds": {
+      "name": "Les Maillefauds from Glandage",
+      "slug": "les-maillefauds-from-glandage",
+      "gloss": "the waymarked path from Glandage up across open slopes and pastures past Église Saint-Pierre et Saint-Paul to Les Maillefauds, and back the same way"
     }
   }
 }

@@ -11407,6 +11407,396 @@
       }
     },
     {
+      "id": "drome-chafalier-la-combette",
+      "approvedReviewId": "orma-route-map-drome-chafalier-la-combette",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-chafalier-la-combette-route-map.jpg",
+        "heroImage": "images/trails/drome-chafalier-la-combette-route-map.jpg",
+        "imageAlt": "Route map of La Combette from Chafalier: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-col-de-carri-crobache",
+      "approvedReviewId": "orma-route-map-drome-col-de-carri-crobache",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-col-de-carri-crobache-route-map.jpg",
+        "heroImage": "images/trails/drome-col-de-carri-crobache-route-map.jpg",
+        "imageAlt": "Route map of Crobache from Col de Carri: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-eglise-saint-michel-passage-de-garde-grosse",
+      "approvedReviewId": "orma-route-map-drome-eglise-saint-michel-passage-de-garde-grosse",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-eglise-saint-michel-passage-de-garde-grosse-route-map.jpg",
+        "heroImage": "images/trails/drome-eglise-saint-michel-passage-de-garde-grosse-route-map.jpg",
+        "imageAlt": "Route map of Passage de Garde Grosse from Église Saint-Michel: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-eygluy-escoulin-col-de-fonteuse",
+      "approvedReviewId": "orma-route-map-drome-eygluy-escoulin-col-de-fonteuse",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-eygluy-escoulin-col-de-fonteuse-route-map.jpg",
+        "heroImage": "images/trails/drome-eygluy-escoulin-col-de-fonteuse-route-map.jpg",
+        "imageAlt": "Route map of Col de Fonteuse from Eygluy-Escoulin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-glandage-les-maillefauds",
+      "approvedReviewId": "orma-route-map-drome-glandage-les-maillefauds",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-glandage-les-maillefauds-route-map.jpg",
+        "heroImage": "images/trails/drome-glandage-les-maillefauds-route-map.jpg",
+        "imageAlt": "Route map of Les Maillefauds from Glandage: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-la-motte-et-clos-rabier-les-tolliers",
+      "approvedReviewId": "orma-route-map-drome-la-motte-et-clos-rabier-les-tolliers",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-la-motte-et-clos-rabier-les-tolliers-route-map.jpg",
+        "heroImage": "images/trails/drome-la-motte-et-clos-rabier-les-tolliers-route-map.jpg",
+        "imageAlt": "Route map of Les Tolliers from La Motte et Clos Rabier: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-la-rollandiere-col-de-vassieux",
+      "approvedReviewId": "orma-route-map-drome-la-rollandiere-col-de-vassieux",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-la-rollandiere-col-de-vassieux-route-map.jpg",
+        "heroImage": "images/trails/drome-la-rollandiere-col-de-vassieux-route-map.jpg",
+        "imageAlt": "Route map of Col de Vassieux from La Rollandière: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-le-moulin-col-de-ponet-et-marignac",
+      "approvedReviewId": "orma-route-map-drome-le-moulin-col-de-ponet-et-marignac",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-le-moulin-col-de-ponet-et-marignac-route-map.jpg",
+        "heroImage": "images/trails/drome-le-moulin-col-de-ponet-et-marignac-route-map.jpg",
+        "imageAlt": "Route map of Col de Ponet et Marignac from Le Moulin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-le-serre-les-mondains",
+      "approvedReviewId": "orma-route-map-drome-le-serre-les-mondains",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-le-serre-les-mondains-route-map.jpg",
+        "heroImage": "images/trails/drome-le-serre-les-mondains-route-map.jpg",
+        "imageAlt": "Route map of Les Mondains from Le Serre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-alberts-les-combettes",
+      "approvedReviewId": "orma-route-map-drome-les-alberts-les-combettes",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-alberts-les-combettes-route-map.jpg",
+        "heroImage": "images/trails/drome-les-alberts-les-combettes-route-map.jpg",
+        "imageAlt": "Route map of Les Combettes from Les Alberts: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-chambards-cabane-de-clos-hubert",
+      "approvedReviewId": "orma-route-map-drome-les-chambards-cabane-de-clos-hubert",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-chambards-cabane-de-clos-hubert-route-map.jpg",
+        "heroImage": "images/trails/drome-les-chambards-cabane-de-clos-hubert-route-map.jpg",
+        "imageAlt": "Route map of Cabane de Clos Hubert from Les Chambards: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-cottes-champ-romey",
+      "approvedReviewId": "orma-route-map-drome-les-cottes-champ-romey",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-cottes-champ-romey-route-map.jpg",
+        "heroImage": "images/trails/drome-les-cottes-champ-romey-route-map.jpg",
+        "imageAlt": "Route map of Champ Romey from Les Cottes: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-lombards-abri-de-la-pousterle",
+      "approvedReviewId": "orma-route-map-drome-les-lombards-abri-de-la-pousterle",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-lombards-abri-de-la-pousterle-route-map.jpg",
+        "heroImage": "images/trails/drome-les-lombards-abri-de-la-pousterle-route-map.jpg",
+        "imageAlt": "Route map of Abri de la Pousterle from Les Lombards: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-maillefauds-col-des-aiguilles",
+      "approvedReviewId": "orma-route-map-drome-les-maillefauds-col-des-aiguilles",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-maillefauds-col-des-aiguilles-route-map.jpg",
+        "heroImage": "images/trails/drome-les-maillefauds-col-des-aiguilles-route-map.jpg",
+        "imageAlt": "Route map of Col des Aiguilles from Les Maillefauds: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-martins-col-de-marignac",
+      "approvedReviewId": "orma-route-map-drome-les-martins-col-de-marignac",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-martins-col-de-marignac-route-map.jpg",
+        "heroImage": "images/trails/drome-les-martins-col-de-marignac-route-map.jpg",
+        "imageAlt": "Route map of Col de Marignac from Les Martins: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-merciers-les-mondains",
+      "approvedReviewId": "orma-route-map-drome-les-merciers-les-mondains",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-merciers-les-mondains-route-map.jpg",
+        "heroImage": "images/trails/drome-les-merciers-les-mondains-route-map.jpg",
+        "imageAlt": "Route map of Les Mondains from Les Merciers: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-mitallons-source-de-l-adouin",
+      "approvedReviewId": "orma-route-map-drome-les-mitallons-source-de-l-adouin",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-mitallons-source-de-l-adouin-route-map.jpg",
+        "heroImage": "images/trails/drome-les-mitallons-source-de-l-adouin-route-map.jpg",
+        "imageAlt": "Route map of Source de l'Adouin from Les Mitallons: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-nonieres-grange-de-rachier",
+      "approvedReviewId": "orma-route-map-drome-les-nonieres-grange-de-rachier",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-nonieres-grange-de-rachier-route-map.jpg",
+        "heroImage": "images/trails/drome-les-nonieres-grange-de-rachier-route-map.jpg",
+        "imageAlt": "Route map of Grange de Rachier from Les Nonières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-patins-hameau-de-revoulat",
+      "approvedReviewId": "orma-route-map-drome-les-patins-hameau-de-revoulat",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-patins-hameau-de-revoulat-route-map.jpg",
+        "heroImage": "images/trails/drome-les-patins-hameau-de-revoulat-route-map.jpg",
+        "imageAlt": "Route map of Hameau de Revoulat from Les Patins: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-revoux-combe-guilhaume-et-parian",
+      "approvedReviewId": "orma-route-map-drome-les-revoux-combe-guilhaume-et-parian",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-revoux-combe-guilhaume-et-parian-route-map.jpg",
+        "heroImage": "images/trails/drome-les-revoux-combe-guilhaume-et-parian-route-map.jpg",
+        "imageAlt": "Route map of Combe Guilhaume et Parian from Les Revoux: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-les-talivieres-les-griffes",
+      "approvedReviewId": "orma-route-map-drome-les-talivieres-les-griffes",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-les-talivieres-les-griffes-route-map.jpg",
+        "heroImage": "images/trails/drome-les-talivieres-les-griffes-route-map.jpg",
+        "imageAlt": "Route map of Les Griffes from Les Talivières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-marne-et-roche-blache",
+      "approvedReviewId": "orma-route-map-drome-marne-et-roche-blache",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-marne-et-roche-blache-route-map.jpg",
+        "heroImage": "images/trails/drome-marne-et-roche-blache-route-map.jpg",
+        "imageAlt": "Route map of Blache from Marne et Roche: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-menee-gite-de-benevise",
+      "approvedReviewId": "orma-route-map-drome-menee-gite-de-benevise",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-menee-gite-de-benevise-route-map.jpg",
+        "heroImage": "images/trails/drome-menee-gite-de-benevise-route-map.jpg",
+        "imageAlt": "Route map of Gîte de Bénevise from Menée: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-ponet-et-saint-auban-col-de-ponet-et-marignac",
+      "approvedReviewId": "orma-route-map-drome-ponet-et-saint-auban-col-de-ponet-et-marignac",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-ponet-et-saint-auban-col-de-ponet-et-marignac-route-map.jpg",
+        "heroImage": "images/trails/drome-ponet-et-saint-auban-col-de-ponet-et-marignac-route-map.jpg",
+        "imageAlt": "Route map of Col de Ponet et Marignac from Ponet-et-Saint-Auban: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-reveille-crobache",
+      "approvedReviewId": "orma-route-map-drome-reveille-crobache",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-reveille-crobache-route-map.jpg",
+        "heroImage": "images/trails/drome-reveille-crobache-route-map.jpg",
+        "imageAlt": "Route map of Crobache from Réveille: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "drome-rousset-col-de-saint-alexis",
+      "approvedReviewId": "orma-route-map-drome-rousset-col-de-saint-alexis",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/drome-rousset-col-de-saint-alexis-route-map.jpg",
+        "heroImage": "images/trails/drome-rousset-col-de-saint-alexis-route-map.jpg",
+        "imageAlt": "Route map of Col de Saint-Alexis from Rousset: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad",
       "approvedReviewId": "orma-route-map-duino-aurisina-devin-nabrezina-cai-1a-castello-di-duino-devinski-grad",
       "approvedAt": "2026-12-11T17:49:00.000Z",
@@ -16601,6 +16991,21 @@
       }
     },
     {
+      "id": "hautes-alpes-beaurepaire-le-moulin",
+      "approvedReviewId": "orma-route-map-hautes-alpes-beaurepaire-le-moulin",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-beaurepaire-le-moulin-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-beaurepaire-le-moulin-route-map.jpg",
+        "imageAlt": "Route map of Le Moulin from Beaurepaire: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedReviewId": "orma-route-map-hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -16924,6 +17329,36 @@
         "imageIcon": "images/trails/hautes-alpes-cucha-ravin-des-chalmettes-route-map.jpg",
         "heroImage": "images/trails/hautes-alpes-cucha-ravin-des-chalmettes-route-map.jpg",
         "imageAlt": "Route map of Ravin des Chalmettes from Cucha: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas",
+      "approvedReviewId": "orma-route-map-hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas-route-map.jpg",
+        "imageAlt": "Route map of Le Cloutas from Dessus les Bois et Belle Carre: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus",
+      "approvedReviewId": "orma-route-map-hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus-route-map.jpg",
+        "imageAlt": "Route map of Les Blachus from Dessus les Bois et Belle Carre: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -17743,6 +18178,21 @@
       }
     },
     {
+      "id": "hautes-alpes-les-farelles-les-selliers",
+      "approvedReviewId": "orma-route-map-hautes-alpes-les-farelles-les-selliers",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-les-farelles-les-selliers-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-les-farelles-les-selliers-route-map.jpg",
+        "imageAlt": "Route map of Les Selliers from Les Farelles: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "hautes-alpes-les-gerards-torrent-des-eyssirolles",
       "approvedReviewId": "panoramax-hautes-alpes-les-gerards-torrent-des-eyssirolles-on-route",
       "approvedAt": "2026-12-21T12:00:00.000Z",
@@ -17896,6 +18346,21 @@
         "imageLicenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Chemin_à_Crots_et_l'abbaye_de_Boscodon_au_second_plan_(mai_2021).jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "hautes-alpes-mazet-lac-artificiel-de-roaffan",
+      "approvedReviewId": "orma-route-map-hautes-alpes-mazet-lac-artificiel-de-roaffan",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-mazet-lac-artificiel-de-roaffan-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-mazet-lac-artificiel-de-roaffan-route-map.jpg",
+        "imageAlt": "Route map of Lac artificiel de Roaffan from Mazet: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -18323,6 +18788,21 @@
         "imageIcon": "images/trails/hautes-alpes-saint-antoine-le-queyras-route-map.jpg",
         "heroImage": "images/trails/hautes-alpes-saint-antoine-le-queyras-route-map.jpg",
         "imageAlt": "Route map of Le Queyras from Saint-Antoine: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "hautes-alpes-saint-etienne-chapelle-saint-etienne",
+      "approvedReviewId": "orma-route-map-hautes-alpes-saint-etienne-chapelle-saint-etienne",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/hautes-alpes-saint-etienne-chapelle-saint-etienne-route-map.jpg",
+        "heroImage": "images/trails/hautes-alpes-saint-etienne-chapelle-saint-etienne-route-map.jpg",
+        "imageAlt": "Route map of Chapelle Saint-Étienne from Saint-Étienne: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-beaurepaire-le-moulin",
+  "distanceKm": 2.6,
+  "ascentM": 71,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1012
+    },
+    {
+      "km": 0.2,
+      "elev": 1009
+    },
+    {
+      "km": 0.4,
+      "elev": 999
+    },
+    {
+      "km": 0.6,
+      "elev": 978
+    },
+    {
+      "km": 0.8,
+      "elev": 959
+    },
+    {
+      "km": 1,
+      "elev": 950
+    },
+    {
+      "km": 1.1,
+      "elev": 946
+    },
+    {
+      "km": 1.2,
+      "elev": 970
+    },
+    {
+      "km": 1.4,
+      "elev": 979
+    },
+    {
+      "km": 1.6,
+      "elev": 947
+    },
+    {
+      "km": 1.8,
+      "elev": 955
+    },
+    {
+      "km": 2,
+      "elev": 972
+    },
+    {
+      "km": 2.2,
+      "elev": 996
+    },
+    {
+      "km": 2.3,
+      "elev": 1005
+    },
+    {
+      "km": 2.5,
+      "elev": 1010
+    },
+    {
+      "km": 2.6,
+      "elev": 1012
+    }
+  ]
+}

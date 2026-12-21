@@ -1,0 +1,2548 @@
+[
+ {
+  "rel": 17490814,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Chafalier",
+   "parking": false
+  },
+  "dest": {
+   "name": "La Combette",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Naille",
+    "it": null,
+    "kind": "place=locality",
+    "at": 108
+   },
+   {
+    "name": "Chaffois",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 154
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 29,
+  "lanePct": 24,
+  "mainm": 0,
+  "trackPct": 76,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Eygluy-Escoulin"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.07,
+  "km1": 2.04,
+  "up": 205,
+  "up1": 112,
+  "timeMin": 96,
+  "emin": 676,
+  "emax": 776,
+  "e0": 691,
+  "e1": 711,
+  "id": "drome-chafalier-la-combette",
+  "slug": "la-combette-from-chafalier",
+  "valley": "Gervanne",
+  "area": "Chafalier – La Combette (Eygluy-Escoulin)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Eygluy-Escoulin": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17467832,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Mitallons",
+   "parking": false
+  },
+  "dest": {
+   "name": "Source de l'Adouin",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Jaunes",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 50
+   }
+  ],
+  "water": [],
+  "lakeEnd": true,
+  "shade": 21,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 72,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Martin-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.57,
+  "km1": 1.28,
+  "up": 51,
+  "up1": 51,
+  "timeMin": 47,
+  "emin": 766,
+  "emax": 817,
+  "e0": 766,
+  "e1": 811,
+  "id": "drome-les-mitallons-source-de-l-adouin",
+  "slug": "source-de-l-adouin-from-les-mitallons",
+  "valley": "Vercors",
+  "area": "Les Mitallons – Source de l'Adouin (Saint-Martin-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Saint-Martin-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://stmartinenvercors.fr/la-mairie/la-municipalite/les-bulletins-municipaux/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23093643,
+  "ref": null,
+  "osmName": "La Clappe - Le Moulin",
+  "from_": "La Clappe",
+  "to": "Le Moulin",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Beaurepaire",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Moulin",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 53,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Aubessagne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.6,
+  "km1": 1.3,
+  "up": 71,
+  "up1": 14,
+  "timeMin": 50,
+  "emin": 951,
+  "emax": 1012,
+  "e0": 1012,
+  "e1": 976,
+  "id": "hautes-alpes-beaurepaire-le-moulin",
+  "slug": "le-moulin-from-beaurepaire",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Beaurepaire – Le Moulin (Aubessagne)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Aubessagne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://aubessagne.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17448921,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Col de Carri",
+   "parking": true
+  },
+  "dest": {
+   "name": "Crobache",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Col de Carri",
+    "it": null,
+    "kind": "natural=saddle",
+    "at": 0
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 99,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.72,
+  "km1": 1.86,
+  "up": 139,
+  "up1": 139,
+  "timeMin": 78,
+  "emin": 1213,
+  "emax": 1351,
+  "e0": 1213,
+  "e1": 1351,
+  "id": "drome-col-de-carri-crobache",
+  "slug": "crobache-from-col-de-carri",
+  "valley": "Vercors",
+  "area": "Col de Carri – Crobache (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17502153,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Rousset",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Saint-Alexis",
+   "kind": "mountain_pass=yes",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 31,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 1,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Agnan-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.63,
+  "km1": 1.31,
+  "up": 307,
+  "up1": 307,
+  "timeMin": 118,
+  "emin": 915,
+  "emax": 1229,
+  "e0": 919,
+  "e1": 1228,
+  "id": "drome-rousset-col-de-saint-alexis",
+  "slug": "col-de-saint-alexis-from-rousset",
+  "valley": "Diois",
+  "area": "Rousset – Col de Saint-Alexis (Saint-Agnan-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Saint-Agnan-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintagnanenvercors.fr/accueil/bulletin-municipal/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17449869,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Nonières",
+   "parking": true
+  },
+  "dest": {
+   "name": "Grange de Rachier",
+   "kind": "namefix nearest place=isolated_dwelling",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Église Saint-Martin",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "Fontaine Morte",
+    "kind": "natural=spring"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 60,
+  "lanePct": 2,
+  "mainm": 65,
+  "trackPct": 22,
+  "t2m": 860,
+  "t3m": 0,
+  "communes": [
+   "Châtillon-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Alpage du Jardin du Roy",
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 9.46,
+  "km1": 4.73,
+  "up": 794,
+  "up1": 650,
+  "timeMin": 325,
+  "emin": 873,
+  "emax": 1528,
+  "e0": 873,
+  "e1": 1370,
+  "id": "drome-les-nonieres-grange-de-rachier",
+  "slug": "grange-de-rachier-from-les-nonieres",
+  "valley": "Haut-Diois",
+  "area": "Les Nonières – Grange de Rachier (Châtillon-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Châtillon-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-chatillonendiois.fr"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17561627,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Chambards",
+   "parking": false
+  },
+  "dest": {
+   "name": "Cabane de Clos Hubert",
+   "kind": "tourism=wilderness_hut",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 67,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Marignac-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.94,
+  "km1": 2.47,
+  "up": 390,
+  "up1": 390,
+  "timeMin": 162,
+  "emin": 610,
+  "emax": 1000,
+  "e0": 610,
+  "e1": 1000,
+  "id": "drome-les-chambards-cabane-de-clos-hubert",
+  "slug": "cabane-de-clos-hubert-from-les-chambards",
+  "valley": "Diois",
+  "area": "Les Chambards – Cabane de Clos Hubert (Marignac-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Marignac-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://marignacendiois.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23093589,
+  "ref": null,
+  "osmName": "Les Blachus - Les Bannettes",
+  "from_": "Les Blachus",
+  "to": "Les Bannettes",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Dessus les Bois et Belle Carre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Blachus",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Le Lauzon",
+    "it": null,
+    "kind": "place=locality",
+    "at": 50
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 75,
+  "lanePct": 5,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Aubessagne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.2,
+  "km1": 1.6,
+  "up": 111,
+  "up1": 69,
+  "timeMin": 66,
+  "emin": 993,
+  "emax": 1063,
+  "e0": 993,
+  "e1": 1023,
+  "id": "hautes-alpes-dessus-les-bois-et-belle-carre-les-blachus",
+  "slug": "les-blachus-from-dessus-les-bois-et-belle-carre",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Dessus les Bois et Belle Carre – Les Blachus (Aubessagne)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Aubessagne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://aubessagne.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17491443,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Eygluy-Escoulin",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de Fonteuse",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 90,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Eygluy-Escoulin"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 4.66,
+  "km1": 2.33,
+  "up": 313,
+  "up1": 313,
+  "timeMin": 135,
+  "emin": 508,
+  "emax": 821,
+  "e0": 508,
+  "e1": 821,
+  "id": "drome-eygluy-escoulin-col-de-fonteuse",
+  "slug": "col-de-fonteuse-from-eygluy-escoulin",
+  "valley": "Gervanne",
+  "area": "Eygluy-Escoulin – Col de Fonteuse (Eygluy-Escoulin)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Eygluy-Escoulin": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17444236,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Cottes",
+   "parking": false
+  },
+  "dest": {
+   "name": "Champ Romey",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 13,
+  "lanePct": 14,
+  "mainm": 0,
+  "trackPct": 74,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.64,
+  "km1": 1.32,
+  "up": 23,
+  "up1": 23,
+  "timeMin": 43,
+  "emin": 848,
+  "emax": 872,
+  "e0": 848,
+  "e1": 872,
+  "id": "drome-les-cottes-champ-romey",
+  "slug": "champ-romey-from-les-cottes",
+  "valley": "Vercors",
+  "area": "Les Cottes – Champ Romey (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17561471,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Rollandière",
+   "parking": true
+  },
+  "dest": {
+   "name": "Col de Vassieux",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 28,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Marignac-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 7.36,
+  "km1": 3.68,
+  "up": 696,
+  "up1": 696,
+  "timeMin": 278,
+  "emin": 619,
+  "emax": 1324,
+  "e0": 619,
+  "e1": 1324,
+  "id": "drome-la-rollandiere-col-de-vassieux",
+  "slug": "col-de-vassieux-from-la-rollandiere",
+  "valley": "Diois",
+  "area": "La Rollandière – Col de Vassieux (Marignac-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Marignac-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://marignacendiois.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23093858,
+  "ref": null,
+  "osmName": "Lac de Roaffan - Sur les Blachus",
+  "from_": "Lac de Roaffan",
+  "to": "Sur les Blachus",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mazet",
+   "parking": false
+  },
+  "dest": {
+   "name": "Lac artificiel de Roaffan",
+   "kind": "natural=water",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Clot de Raofam",
+    "it": null,
+    "kind": "place=locality",
+    "at": 102
+   }
+  ],
+  "water": [],
+  "lakeEnd": true,
+  "shade": 75,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 94,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Jacques-en-Valgodemard",
+   "Aubessagne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.97,
+  "km1": 1.99,
+  "up": 146,
+  "up1": 146,
+  "timeMin": 83,
+  "emin": 1066,
+  "emax": 1221,
+  "e0": 1066,
+  "e1": 1219,
+  "id": "hautes-alpes-mazet-lac-artificiel-de-roaffan",
+  "slug": "lac-artificiel-de-roaffan-from-mazet",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Mazet – Lac artificiel de Roaffan (Saint-Jacques-en-Valgodemard)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Saint-Jacques-en-Valgodemard": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.banatic.interieur.gouv.fr/commune/05144-Saint-Jacques-en-Valgodemard"
+   },
+   "Aubessagne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://aubessagne.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 18753006,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "La Motte et Clos Rabier",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Tolliers",
+   "kind": "namefix nearest place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "La Motte",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 70
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 44,
+  "lanePct": 48,
+  "mainm": 0,
+  "trackPct": 52,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Comps"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.38,
+  "km1": 1.69,
+  "up": 63,
+  "up1": 63,
+  "timeMin": 61,
+  "emin": 727,
+  "emax": 798,
+  "e0": 727,
+  "e1": 786,
+  "id": "drome-la-motte-et-clos-rabier-les-tolliers",
+  "slug": "les-tolliers-from-la-motte-et-clos-rabier",
+  "valley": "Pays de Dieulefit",
+  "area": "La Motte et Clos Rabier – Les Tolliers (Comps)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Comps": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.comps.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 18752876,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Lombards",
+   "parking": false
+  },
+  "dest": {
+   "name": "Abri de la Pousterle",
+   "kind": "amenity=shelter",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 81,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 40,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Comps"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.8,
+  "km1": 1.4,
+  "up": 197,
+  "up1": 197,
+  "timeMin": 84,
+  "emin": 623,
+  "emax": 827,
+  "e0": 630,
+  "e1": 827,
+  "id": "drome-les-lombards-abri-de-la-pousterle",
+  "slug": "abri-de-la-pousterle-from-les-lombards",
+  "valley": "Pays de Dieulefit",
+  "area": "Les Lombards – Abri de la Pousterle (Comps)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Comps": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://www.comps.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17445175,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Patins",
+   "parking": false
+  },
+  "dest": {
+   "name": "Hameau de Revoulat",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 8,
+  "mainm": 0,
+  "trackPct": 75,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.89,
+  "km1": 1.95,
+  "up": 86,
+  "up1": 86,
+  "timeMin": 72,
+  "emin": 1001,
+  "emax": 1087,
+  "e0": 1001,
+  "e1": 1087,
+  "id": "drome-les-patins-hameau-de-revoulat",
+  "slug": "hameau-de-revoulat-from-les-patins",
+  "valley": "Vercors",
+  "area": "Les Patins – Hameau de Revoulat (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17444230,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Serre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Mondains",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Bérards",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 33
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 30,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 29,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Agnan-en-Vercors",
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.38,
+  "km1": 2.19,
+  "up": 275,
+  "up1": 213,
+  "timeMin": 121,
+  "emin": 744,
+  "emax": 957,
+  "e0": 807,
+  "e1": 957,
+  "id": "drome-le-serre-les-mondains",
+  "slug": "les-mondains-from-le-serre",
+  "valley": "Vercors",
+  "area": "Le Serre – Les Mondains (Saint-Agnan-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Saint-Agnan-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://saintagnanenvercors.fr/accueil/bulletin-municipal/"
+   },
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17445769,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Talivières",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Griffes",
+   "kind": "place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 81,
+  "lanePct": 0,
+  "mainm": 90,
+  "trackPct": 16,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.52,
+  "km1": 1.26,
+  "up": 43,
+  "up1": 43,
+  "timeMin": 45,
+  "emin": 884,
+  "emax": 930,
+  "e0": 884,
+  "e1": 930,
+  "id": "drome-les-talivieres-les-griffes",
+  "slug": "les-griffes-from-les-talivieres",
+  "valley": "Vercors",
+  "area": "Les Talivières – Les Griffes (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17445179,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Revoux",
+   "parking": false
+  },
+  "dest": {
+   "name": "Combe Guilhaume et Parian",
+   "kind": "namefix nearest place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 96,
+  "lanePct": 1,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.91,
+  "km1": 1.46,
+  "up": 224,
+  "up1": 224,
+  "timeMin": 93,
+  "emin": 861,
+  "emax": 1092,
+  "e0": 861,
+  "e1": 1088,
+  "id": "drome-les-revoux-combe-guilhaume-et-parian",
+  "slug": "combe-guilhaume-et-parian-from-les-revoux",
+  "valley": "Vercors",
+  "area": "Les Revoux – Combe Guilhaume et Parian (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17558056,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Alberts",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Combettes",
+   "kind": "namefix nearest place=isolated_dwelling",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 99,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 19,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Julien-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.68,
+  "km1": 1.34,
+  "up": 122,
+  "up1": 122,
+  "timeMin": 60,
+  "emin": 895,
+  "emax": 1026,
+  "e0": 895,
+  "e1": 1026,
+  "id": "drome-les-alberts-les-combettes",
+  "slug": "les-combettes-from-les-alberts",
+  "valley": "Vercors",
+  "area": "Les Alberts – Les Combettes (Saint-Julien-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Saint-Julien-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://stjulienenvercors.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17444229,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Merciers",
+   "parking": true
+  },
+  "dest": {
+   "name": "Les Mondains",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 2,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.45,
+  "km1": 1.23,
+  "up": 177,
+  "up1": 177,
+  "timeMin": 75,
+  "emin": 778,
+  "emax": 962,
+  "e0": 778,
+  "e1": 962,
+  "id": "drome-les-merciers-les-mondains",
+  "slug": "les-mondains-from-les-merciers",
+  "valley": "Vercors",
+  "area": "Les Merciers – Les Mondains (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17654190,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Le Moulin",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de Ponet et Marignac",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 82,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Marignac-en-Diois",
+   "Ponet-et-Saint-Auban"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 7.55,
+  "km1": 3.77,
+  "up": 385,
+  "up1": 279,
+  "timeMin": 180,
+  "emin": 593,
+  "emax": 881,
+  "e0": 593,
+  "e1": 767,
+  "id": "drome-le-moulin-col-de-ponet-et-marignac",
+  "slug": "col-de-ponet-et-marignac-from-le-moulin",
+  "valley": "Diois",
+  "area": "Le Moulin – Col de Ponet et Marignac (Marignac-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Marignac-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://marignacendiois.fr/?s=chien"
+   },
+   "Ponet-et-Saint-Auban": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23114729,
+  "ref": null,
+  "osmName": "Chapelle Saint-Étienne - Les Chaups",
+  "from_": "Les Chaups",
+  "to": "Chapelle Saint-Étienne",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Saint-Étienne",
+   "parking": false
+  },
+  "dest": {
+   "name": "Chapelle Saint-Étienne",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Les Chaups",
+    "it": null,
+    "kind": "place=locality",
+    "at": 40
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 88,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Poligny",
+   "Le Noyer"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.62,
+  "km1": 1.31,
+  "up": 116,
+  "up1": 116,
+  "timeMin": 58,
+  "emin": 1130,
+  "emax": 1248,
+  "e0": 1130,
+  "e1": 1248,
+  "id": "hautes-alpes-saint-etienne-chapelle-saint-etienne",
+  "slug": "chapelle-saint-etienne-from-saint-etienne",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Saint-Étienne – Chapelle Saint-Étienne (Poligny)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Poligny": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.banatic.interieur.gouv.fr/commune/05104-Poligny"
+   },
+   "Le Noyer": {
+    "verdict": "village-only",
+    "en": "Commune du Noyer, arrêté municipal 'Interdiction de divagation des chiens' of 17 October 2022, art. 1: dogs on public roads must be on a lead even when accompanied (“Les chiens circulant sur la voie publique même accompagnés doivent être tenus en laisse”).",
+    "it": "Comune di Le Noyer, arrêté municipal 'Interdiction de divagation des chiens' del 17 ottobre 2022, art. 1: i cani sulla via pubblica devono stare al guinzaglio anche se accompagnati (“Les chiens circulant sur la voie publique même accompagnés doivent être tenus en laisse”).",
+    "url": "https://d645193b9d.clvaw-cdnwnd.com/15f0a414972df1dd23d7045c919884cb/200001660-3bd9b3bd9c/2022-10%20Arr%C3%AAt%C3%A9%20Interdiction%20de%20divagation%20des%20chiens.pdf?ph=d645193b9d"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17607459,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Menée",
+   "parking": false
+  },
+  "dest": {
+   "name": "Gîte de Bénevise",
+   "kind": "tourism=alpine_hut",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Église Saint-Jean-Baptiste",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 39,
+  "lanePct": 4,
+  "mainm": 0,
+  "trackPct": 45,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Châtillon-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.52,
+  "km1": 2.26,
+  "up": 354,
+  "up1": 354,
+  "timeMin": 147,
+  "emin": 652,
+  "emax": 1011,
+  "e0": 652,
+  "e1": 1011,
+  "id": "drome-menee-gite-de-benevise",
+  "slug": "gite-de-benevise-from-menee",
+  "valley": "Haut-Diois",
+  "area": "Menée – Gîte de Bénevise (Châtillon-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Châtillon-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.mairie-chatillonendiois.fr"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23114714,
+  "ref": null,
+  "osmName": "Les Chaumattes - Les Selliers",
+  "from_": "Les Chaumattes",
+  "to": "Les Selliers",
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Farelles",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Selliers",
+   "kind": "to-tag",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Fare-en-Champsaur",
+   "Laye"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.68,
+  "km1": 1.84,
+  "up": 164,
+  "up1": 146,
+  "timeMin": 81,
+  "emin": 1181,
+  "emax": 1309,
+  "e0": 1181,
+  "e1": 1309,
+  "id": "hautes-alpes-les-farelles-les-selliers",
+  "slug": "les-selliers-from-les-farelles",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Les Farelles – Les Selliers (La Fare-en-Champsaur)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "La Fare-en-Champsaur": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://lafareenchampsaur.fr/la-mairie/conseil-municipal/arretes-municipaux/"
+   },
+   "Laye": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.laye.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17610724,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Maillefauds",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col des Aiguilles",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 65,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Glandage"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.74,
+  "km1": 1.37,
+  "up": 321,
+  "up1": 321,
+  "timeMin": 123,
+  "emin": 1026,
+  "emax": 1352,
+  "e0": 1026,
+  "e1": 1352,
+  "id": "drome-les-maillefauds-col-des-aiguilles",
+  "slug": "col-des-aiguilles-from-les-maillefauds",
+  "valley": "Haut-Diois",
+  "area": "Les Maillefauds – Col des Aiguilles (Glandage)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Glandage": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairieglandage.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17444223,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Marne et Roche",
+   "parking": false
+  },
+  "dest": {
+   "name": "Blache",
+   "kind": "namefix nearest place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 80,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 100,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Saint-Martin-en-Vercors",
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 2.37,
+  "km1": 1.19,
+  "up": 30,
+  "up1": 17,
+  "timeMin": 40,
+  "emin": 693,
+  "emax": 710,
+  "e0": 693,
+  "e1": 698,
+  "id": "drome-marne-et-roche-blache",
+  "slug": "blache-from-marne-et-roche",
+  "valley": "Vercors",
+  "area": "Marne et Roche – Blache (Saint-Martin-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Saint-Martin-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://stmartinenvercors.fr/la-mairie/la-municipalite/les-bulletins-municipaux/"
+   },
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 18765976,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Église Saint-Michel",
+   "parking": false
+  },
+  "dest": {
+   "name": "Passage de Garde Grosse",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 73,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 22,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Châteauneuf-de-Bordette"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 2.83,
+  "km1": 1.42,
+  "up": 247,
+  "up1": 236,
+  "timeMin": 100,
+  "emin": 541,
+  "emax": 770,
+  "e0": 541,
+  "e1": 770,
+  "id": "drome-eglise-saint-michel-passage-de-garde-grosse",
+  "slug": "passage-de-garde-grosse-from-eglise-saint-michel",
+  "valley": "Baronnies",
+  "area": "Église Saint-Michel – Passage de Garde Grosse (Châteauneuf-de-Bordette)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Châteauneuf-de-Bordette": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://www.la-mairie.com/chateauneuf-de-bordette"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17489705,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Ponet-et-Saint-Auban",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de Ponet et Marignac",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Temple",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Église Sainte-Catherine",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 8
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 92,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Ponet-et-Saint-Auban",
+   "Marignac-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.91,
+  "km1": 1.96,
+  "up": 291,
+  "up1": 291,
+  "timeMin": 123,
+  "emin": 470,
+  "emax": 762,
+  "e0": 470,
+  "e1": 762,
+  "id": "drome-ponet-et-saint-auban-col-de-ponet-et-marignac",
+  "slug": "col-de-ponet-et-marignac-from-ponet-et-saint-auban",
+  "valley": "Diois",
+  "area": "Ponet-et-Saint-Auban – Col de Ponet et Marignac (Ponet-et-Saint-Auban)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Ponet-et-Saint-Auban": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": null
+   },
+   "Marignac-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://marignacendiois.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17448922,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Réveille",
+   "parking": false
+  },
+  "dest": {
+   "name": "Crobache",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 100,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 0,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "La Chapelle-en-Vercors"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 4.03,
+  "km1": 2.02,
+  "up": 375,
+  "up1": 375,
+  "timeMin": 150,
+  "emin": 973,
+  "emax": 1350,
+  "e0": 973,
+  "e1": 1349,
+  "id": "drome-reveille-crobache",
+  "slug": "crobache-from-reveille",
+  "valley": "Vercors",
+  "area": "Réveille – Crobache (La Chapelle-en-Vercors)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "La Chapelle-en-Vercors": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "http://lachapelleenvercors.fr/section-22-reglements-et-arretes"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 23093587,
+  "ref": null,
+  "osmName": "Les Bannettes - ?",
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Dessus les Bois et Belle Carre",
+   "parking": false
+  },
+  "dest": {
+   "name": "Le Cloutas",
+   "kind": "namefix nearest place=locality",
+   "it": null
+  },
+  "via": [],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 11,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 33,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Aubessagne"
+  ],
+  "region": "frenchalps",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 3.02,
+  "km1": 1.51,
+  "up": 87,
+  "up1": 75,
+  "timeMin": 59,
+  "emin": 981,
+  "emax": 1057,
+  "e0": 993,
+  "e1": 1057,
+  "id": "hautes-alpes-dessus-les-bois-et-belle-carre-le-cloutas",
+  "slug": "le-cloutas-from-dessus-les-bois-et-belle-carre",
+  "valley": "Champsaur – Valgaudemar",
+  "area": "Dessus les Bois et Belle Carre – Le Cloutas (Aubessagne)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Hautes-Alpes",
+  "communeRules": {
+   "Aubessagne": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://aubessagne.fr/"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17561465,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Les Martins",
+   "parking": false
+  },
+  "dest": {
+   "name": "Col de Marignac",
+   "kind": "natural=saddle",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Floquin",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 30
+   }
+  ],
+  "water": [],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 7,
+  "mainm": 0,
+  "trackPct": 9,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Marignac-en-Diois"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 5.29,
+  "km1": 2.65,
+  "up": 141,
+  "up1": 128,
+  "timeMin": 102,
+  "emin": 625,
+  "emax": 740,
+  "e0": 625,
+  "e1": 740,
+  "id": "drome-les-martins-col-de-marignac",
+  "slug": "col-de-marignac-from-les-martins",
+  "valley": "Diois",
+  "area": "Les Martins – Col de Marignac (Marignac-en-Diois)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Marignac-en-Diois": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://marignacendiois.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ },
+ {
+  "rel": 17610119,
+  "ref": null,
+  "osmName": null,
+  "from_": null,
+  "to": null,
+  "op": null,
+  "off": "département network",
+  "rei": null,
+  "sc": "",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Glandage",
+   "parking": false
+  },
+  "dest": {
+   "name": "Les Maillefauds",
+   "kind": "place=hamlet",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Église Saint-Pierre et Saint-Paul",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 11,
+  "lanePct": 9,
+  "mainm": 0,
+  "trackPct": 91,
+  "t2m": 0,
+  "t3m": 0,
+  "communes": [
+   "Glandage"
+  ],
+  "region": "frenchalps",
+  "parks": [
+   "Parc naturel régional du Vercors"
+  ],
+  "overlap": 0,
+  "why": [],
+  "km": 3.5,
+  "km1": 1.75,
+  "up": 160,
+  "up1": 160,
+  "timeMin": 78,
+  "emin": 866,
+  "emax": 1026,
+  "e0": 866,
+  "e1": 1026,
+  "id": "drome-glandage-les-maillefauds",
+  "slug": "les-maillefauds-from-glandage",
+  "valley": "Haut-Diois",
+  "area": "Glandage – Les Maillefauds (Glandage)",
+  "loopName": null,
+  "checked": "15 Dec 2026",
+  "official": "département network",
+  "net": "lwn",
+  "dept": "Drôme",
+  "communeRules": {
+   "Glandage": {
+    "verdict": "none-found",
+    "en": null,
+    "it": null,
+    "url": "https://mairieglandage.fr/?s=chien"
+   }
+  },
+  "dogRule": null,
+  "dogRuleLine": null,
+  "dogRuleLineIt": null,
+  "dogRuleUrl": null,
+  "dogRuleOperator": null,
+  "ens": [],
+  "ensNames": [],
+  "photo": null,
+  "photoWanted": "no openly licensed photo checked for this walk yet (21 Dec 2026)"
+ }
+]

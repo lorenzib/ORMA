@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "hautes-alpes-les-farelles-les-selliers",
+  "distanceKm": 3.7,
+  "ascentM": 164,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1181
+    },
+    {
+      "km": 0.4,
+      "elev": 1215
+    },
+    {
+      "km": 0.6,
+      "elev": 1218
+    },
+    {
+      "km": 0.8,
+      "elev": 1226
+    },
+    {
+      "km": 1.1,
+      "elev": 1239
+    },
+    {
+      "km": 1.4,
+      "elev": 1281
+    },
+    {
+      "km": 1.7,
+      "elev": 1293
+    },
+    {
+      "km": 1.8,
+      "elev": 1309
+    },
+    {
+      "km": 1.9,
+      "elev": 1296
+    },
+    {
+      "km": 2.2,
+      "elev": 1279
+    },
+    {
+      "km": 2.5,
+      "elev": 1246
+    },
+    {
+      "km": 2.8,
+      "elev": 1255
+    },
+    {
+      "km": 3,
+      "elev": 1230
+    },
+    {
+      "km": 3.3,
+      "elev": 1215
+    },
+    {
+      "km": 3.6,
+      "elev": 1193
+    },
+    {
+      "km": 3.7,
+      "elev": 1181
+    }
+  ]
+}

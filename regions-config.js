@@ -1157,6 +1157,22 @@
     // holds-mixed-1 (Nominatim, 16 Dec 2026): Crest, below the Vercors on the Drôme, 40 km from La Chapelle.
     ['Crest', 44.7283, 5.0237, 'Vallée de la Drôme', 'frenchalps', 'drome'],
     ['Saint-Julien-en-Vercors', 45.0502, 5.4494, 'Vercors', 'frenchalps', 'drome'],
+    // The Drôme side of the Vercors, the Gervanne, the Diois and the Baronnies
+    // (osm-west French pass 2, 21 Dec 2026): village centres from OSM place nodes.
+    ['Bouvante', 44.9650, 5.2709, 'Vercors', 'frenchalps', 'drome'],
+    ['Léoncel', 44.9113, 5.1928, 'Vercors', 'frenchalps', 'drome'],
+    ['Omblèze', 44.8631, 5.2201, 'Gervanne', 'frenchalps', 'drome'],
+    ['Plan-de-Baix', 44.8126, 5.1657, 'Gervanne', 'frenchalps', 'drome'],
+    ['Die', 44.7534, 5.3689, 'Diois', 'frenchalps', 'drome'],
+    ['Saint-Julien-en-Quint', 44.8371, 5.2925, 'Diois', 'frenchalps', 'drome'],
+    ['Châtillon-en-Diois', 44.6951, 5.4852, 'Haut-Diois', 'frenchalps', 'drome'],
+    ['Treschenu-Creyers', 44.7368, 5.5472, 'Haut-Diois', 'frenchalps', 'drome'],
+    ['Glandage', 44.6876, 5.5974, 'Haut-Diois', 'frenchalps', 'drome'],
+    ['Lus-la-Croix-Haute', 44.6656, 5.7062, 'Haut-Diois', 'frenchalps', 'drome'],
+    ['Dieulefit', 44.5237, 5.0664, 'Pays de Dieulefit', 'frenchalps', 'drome'],
+    ['Nyons', 44.3612, 5.1409, 'Baronnies', 'frenchalps', 'drome'],
+    // Chichilianne (Isère), below Mont Aiguille: keeps its Isère walks out of the Haut-Diois rows above.
+    ['Chichilianne', 44.8116, 5.5736, 'Vercors', 'frenchalps', 'isere'],
     ['La Grave', 45.0455, 6.3067, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Le Monêtier-les-Bains', 44.9761, 6.5099, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],
     ['Briançon', 44.8984, 6.6436, 'Briançonnais – Guisane', 'frenchalps', 'hautes-alpes'],

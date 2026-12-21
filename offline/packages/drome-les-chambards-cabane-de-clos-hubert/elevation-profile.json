@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-chambards-cabane-de-clos-hubert",
+  "distanceKm": 5,
+  "ascentM": 390,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 616
+    },
+    {
+      "km": 0.4,
+      "elev": 668
+    },
+    {
+      "km": 0.8,
+      "elev": 711
+    },
+    {
+      "km": 1.2,
+      "elev": 809
+    },
+    {
+      "km": 1.5,
+      "elev": 867
+    },
+    {
+      "km": 1.9,
+      "elev": 883
+    },
+    {
+      "km": 2.3,
+      "elev": 950
+    },
+    {
+      "km": 2.5,
+      "elev": 999
+    },
+    {
+      "km": 2.6,
+      "elev": 983
+    },
+    {
+      "km": 3,
+      "elev": 896
+    },
+    {
+      "km": 3.4,
+      "elev": 865
+    },
+    {
+      "km": 3.7,
+      "elev": 829
+    },
+    {
+      "km": 4.1,
+      "elev": 721
+    },
+    {
+      "km": 4.5,
+      "elev": 675
+    },
+    {
+      "km": 4.9,
+      "elev": 626
+    },
+    {
+      "km": 5,
+      "elev": 616
+    }
+  ]
+}

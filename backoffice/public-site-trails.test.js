@@ -1098,8 +1098,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    expect(catalogue).toHaveLength(4504);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4502);
+    // Then 4536 and 4534 with 32 walks on waymarked FFRandonnée and
+    // département paths in Drôme and Hautes-Alpes (OSM French Alps lane,
+    // batch 7).
+    expect(catalogue).toHaveLength(4536);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4534);
   });
 
   test('requires the artwork the public trail page needs',()=>{
