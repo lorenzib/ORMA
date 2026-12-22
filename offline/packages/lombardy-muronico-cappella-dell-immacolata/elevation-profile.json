@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-muronico-cappella-dell-immacolata",
+  "distanceKm": 6.4,
+  "ascentM": 534,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 319
+    },
+    {
+      "km": 0.5,
+      "elev": 364
+    },
+    {
+      "km": 1,
+      "elev": 430
+    },
+    {
+      "km": 1.5,
+      "elev": 517
+    },
+    {
+      "km": 2,
+      "elev": 621
+    },
+    {
+      "km": 2.4,
+      "elev": 714
+    },
+    {
+      "km": 2.9,
+      "elev": 821
+    },
+    {
+      "km": 3.2,
+      "elev": 861
+    },
+    {
+      "km": 3.4,
+      "elev": 831
+    },
+    {
+      "km": 3.9,
+      "elev": 720
+    },
+    {
+      "km": 4.4,
+      "elev": 625
+    },
+    {
+      "km": 4.9,
+      "elev": 538
+    },
+    {
+      "km": 5.4,
+      "elev": 444
+    },
+    {
+      "km": 5.8,
+      "elev": 369
+    },
+    {
+      "km": 6.3,
+      "elev": 327
+    },
+    {
+      "km": 6.4,
+      "elev": 319
+    }
+  ]
+}

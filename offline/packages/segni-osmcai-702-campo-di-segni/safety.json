@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "segni-osmcai-702-campo-di-segni",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 516,
+    "highestPointM": 1341,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 41.666994,
+    "lng": 12.986426,
+    "label": "The car park at Monte Lupone"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Campo di Segni from Monte Lupone": "Campo di Segni da Monte Lupone",
+    "The car park at Monte Lupone": "Il parcheggio del Monte Lupone",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baite-preguzzon-arnoga",
+  "distanceKm": 4.9,
+  "ascentM": 211,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1712
+    },
+    {
+      "km": 0.4,
+      "elev": 1703
+    },
+    {
+      "km": 0.8,
+      "elev": 1741
+    },
+    {
+      "km": 1.2,
+      "elev": 1734
+    },
+    {
+      "km": 1.5,
+      "elev": 1761
+    },
+    {
+      "km": 1.9,
+      "elev": 1807
+    },
+    {
+      "km": 2.2,
+      "elev": 1854
+    },
+    {
+      "km": 2.5,
+      "elev": 1904
+    },
+    {
+      "km": 2.6,
+      "elev": 1875
+    },
+    {
+      "km": 2.9,
+      "elev": 1824
+    },
+    {
+      "km": 3.3,
+      "elev": 1776
+    },
+    {
+      "km": 3.7,
+      "elev": 1746
+    },
+    {
+      "km": 4.1,
+      "elev": 1747
+    },
+    {
+      "km": 4.5,
+      "elev": 1702
+    },
+    {
+      "km": 4.8,
+      "elev": 1694
+    },
+    {
+      "km": 4.9,
+      "elev": 1712
+    }
+  ]
+}

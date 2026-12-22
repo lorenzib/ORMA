@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-selva-torbiera-le-buche",
+  "distanceKm": 7.8,
+  "ascentM": 360,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1107
+    },
+    {
+      "km": 0.2,
+      "elev": 1101
+    },
+    {
+      "km": 0.6,
+      "elev": 1112
+    },
+    {
+      "km": 1.2,
+      "elev": 1142
+    },
+    {
+      "km": 1.8,
+      "elev": 1160
+    },
+    {
+      "km": 2.4,
+      "elev": 1244
+    },
+    {
+      "km": 3,
+      "elev": 1360
+    },
+    {
+      "km": 3.6,
+      "elev": 1407
+    },
+    {
+      "km": 3.9,
+      "elev": 1466
+    },
+    {
+      "km": 4.1,
+      "elev": 1434
+    },
+    {
+      "km": 4.7,
+      "elev": 1364
+    },
+    {
+      "km": 5.2,
+      "elev": 1257
+    },
+    {
+      "km": 5.8,
+      "elev": 1177
+    },
+    {
+      "km": 6.4,
+      "elev": 1143
+    },
+    {
+      "km": 7,
+      "elev": 1113
+    },
+    {
+      "km": 7.6,
+      "elev": 1103
+    },
+    {
+      "km": 7.8,
+      "elev": 1107
+    }
+  ]
+}
