@@ -202,6 +202,7 @@ window.ORMA_PHRASES_IT = {
   "Back to journal": "Torna al diario",
   "Back to log in": "Torna all'accesso",
   "Back to saved trails": "Torna ai sentieri salvati",
+  "Back to the collection": "Torna alla raccolta",
   "Back to trail results": "Torna ai risultati",
   "Back to your matches": "Torna ai tuoi risultati",
   "Back to {place}": "Torna a {place}",

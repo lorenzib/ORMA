@@ -60,10 +60,22 @@
   back.setAttribute('aria-label', tr('page.trail.backToExplore', 'Back to Explore'));
   back.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>';
   ($('trailMapBox') || mapCard || band).appendChild(back);
-  back.addEventListener('click', function () {
+  back.addEventListener('click', function (event) {
     var crumb = $('tdBreadcrumb');
     var href = crumb && crumb.getAttribute('href');
     if (href && !/^browse-trails\.html(?:[?#]|$)/.test(href)) back.setAttribute('href', href);
+    // Arrived from the very page the arrow goes to: step back in history, so
+    // the list opens where it was left, not at the top (audit, 20 Dec 2026).
+    try {
+      if (!document.referrer || history.length < 2) return;
+      var from = new URL(document.referrer);
+      var to = new URL(back.getAttribute('href'), location.href);
+      var same = function (p) { return p.replace(/index\.html$/, ''); };
+      if (from.origin === location.origin && same(from.pathname) === same(to.pathname) && from.search === to.search) {
+        event.preventDefault();
+        history.back();
+      }
+    } catch (error) {}
   });
 
   tile.addEventListener('click', function () {
