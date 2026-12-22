@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Piazzola, Cannobio, where waymarked path S09 starts": "Piazzola, Cannobio, dove parte il sentiero S09",
-  "Route map of Bocchetta del Tondone from Piazzola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzola alla Bocchetta del Tondone: il tracciato e la salita, disegnati da ORMA",
+  "A small stone hamlet on a wooded slope in a deep green valley under a blue sky": "Una piccola frazione di pietra su un pendio boscoso in una profonda valle verde, sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Piazzola (Cannobio), at about 550 m. The red and white signs for waymarked path S09 start here.": "Parti da Piazzola (Cannobio), a circa 550 m. Qui partono i segnavia bianco-rossi del sentiero S09.",
   "Follow the signs for waymarked path S09 past Il Mottone, Aurasco/Voiasc, Voja and Monti Sommalemna to Bocchetta del Tondone. Come back the same way.": "Segui i segnavia del sentiero S09 passando per Il Mottone, Aurasco/Voiasc, Voja e Monti Sommalemna fino alla Bocchetta del Tondone. Torna per la stessa via.",
   "Waymarked path S09 signs at Piazzola; Il Mottone; Aurasco/Voiasc; Voja; Monti Sommalemna; Bocchetta del Tondone; back the same way.": "Segnavia del sentiero S09 a Piazzola; Il Mottone; Aurasco/Voiasc; Voja; Monti Sommalemna; Bocchetta del Tondone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Socraggio in the Valle Cannobina, near the walk": "La frazione di Socraggio in Valle Cannobina, vicino al percorso"
 });

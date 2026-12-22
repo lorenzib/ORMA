@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bonzo Superiore, Groscavallo, where CAI path 322 starts": "Bonzo Superiore, Groscavallo, dove parte il sentiero CAI 322",
-  "Route map of Benne from Bonzo Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bonzo Superiore a Benne: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows with a few stone houses on a steep slope, high above a valley with a village": "Prati verdi con poche case di pietra su un ripido versante, alti sopra una valle con un paese",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Bonzo Superiore (Groscavallo), at about 976 m; there is a car park. The red and white signs for CAI path 322 start here.": "Parti da Bonzo Superiore (Groscavallo), a circa 976 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 322.",
   "Follow the signs for CAI path 322 past Mogliasso, Chiesa di San Grato and Alboni to Benne. Come back the same way.": "Segui i segnavia del sentiero CAI 322 passando per Mogliasso, Chiesa di San Grato e Alboni fino a Benne. Torna per la stessa via.",
   "CAI path 322 signs at Bonzo Superiore; Mogliasso; Chiesa di San Grato; Alboni; Benne; back the same way.": "Segnavia del sentiero CAI 322 a Bonzo Superiore; Mogliasso; Chiesa di San Grato; Alboni; Benne; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows of Alboni above the Val Grande, near the walk": "I prati di Alboni sopra la Val Grande, vicino al percorso"
 });

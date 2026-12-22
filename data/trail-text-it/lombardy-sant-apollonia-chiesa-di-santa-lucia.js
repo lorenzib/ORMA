@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Sant'Apollonia, Ponte di Legno, where CAI path 161 starts": "Sant'Apollonia, Ponte di Legno, dove parte il sentiero CAI 161",
-  "Route map of Chiesa di Santa Lucia from Sant'Apollonia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Apollonia alla Chiesa di Santa Lucia: il tracciato e la salita, disegnati da ORMA",
+  "A wide green valley with meadows and larches and a small village below wooded mountains": "Un’ampia valle verde con prati e larici e un piccolo paese sotto montagne boscose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sant'Apollonia (Ponte di Legno), at about 1,593 m; there is a car park. The red and white signs for CAI path 161 start here.": "Parti da Sant'Apollonia (Ponte di Legno), a circa 1.593 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 161.",
   "Follow the signs for CAI path 161 to Chiesa di Santa Lucia. Come back the same way.": "Segui i segnavia del sentiero CAI 161 fino alla Chiesa di Santa Lucia. Torna per la stessa via.",
   "CAI path 161 signs at Sant'Apollonia; Chiesa di Santa Lucia; back the same way.": "Segnavia del sentiero CAI 161 a Sant'Apollonia; Chiesa di Santa Lucia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Pezzo among meadows, near the walk": "Il paese di Pezzo tra i prati, vicino al percorso"
 });

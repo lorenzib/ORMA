@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Gabi, Andorno Micca, where waymarked path E98 starts": "Gabi, Andorno Micca, dove parte il sentiero E98",
-  "Route map of Monte Casto from Gabi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gabi al Monte Casto: il tracciato e la salita, disegnati da ORMA",
+  "A rounded green mountain above wooded valleys, with a hazy plain beyond": "Una montagna verde e arrotondata sopra valli boscose, con una pianura nella foschia oltre",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gabi (Andorno Micca), at about 707 m. The red and white signs for waymarked path E98 start here.": "Parti da Gabi (Andorno Micca), a circa 707 m. Qui partono i segnavia bianco-rossi del sentiero E98.",
   "Follow the signs for waymarked path E98 to Monte Casto. Come back the same way.": "Segui i segnavia del sentiero E98 fino al Monte Casto. Torna per la stessa via.",
   "Waymarked path E98 signs at Gabi; Monte Casto; back the same way.": "Segnavia del sentiero E98 a Gabi; Monte Casto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Casto seen from Bocchetto di Sessera, the summit the walk climbs": "Il Monte Casto visto dal Bocchetto di Sessera, la cima su cui sale la passeggiata"
 });

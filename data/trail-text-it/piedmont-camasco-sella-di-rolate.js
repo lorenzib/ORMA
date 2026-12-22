@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Camasco, Varallo, where waymarked path 627B starts": "Camasco, Varallo, dove parte il sentiero 627B",
-  "Route map of Sella di Rolate from Camasco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camasco alla Sella di Rolate: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel on a grassy slope among autumn woods": "Una piccola cappella di pietra su un pendio erboso tra boschi autunnali",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Camasco (Varallo), at about 787 m; there is a car park. The red and white signs for waymarked path 627B start here.": "Parti da Camasco (Varallo), a circa 787 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 627B.",
   "Follow the signs for waymarked path 627B past Chiesa di San Grato, Madonna del Buon Consiglio, Chiesa di Santo Stefano and Rolate to Sella di Rolate. Come back the same way.": "Segui i segnavia del sentiero 627B passando per Chiesa di San Grato, Madonna del Buon Consiglio, Chiesa di Santo Stefano e Rolate fino alla Sella di Rolate. Torna per la stessa via.",
   "Waymarked path 627B signs at Camasco; Chiesa di San Grato; Madonna del Buon Consiglio; Chiesa di Santo Stefano; Rolate; Sella di Rolate; back the same way.": "Segnavia del sentiero 627B a Camasco; Chiesa di San Grato; Madonna del Buon Consiglio; Chiesa di Santo Stefano; Rolate; Sella di Rolate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Grato above Camasco, which the walk passes": "La cappella di San Grato sopra Camasco, lungo la camminata"
 });

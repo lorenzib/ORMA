@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Retignano, where path SAV T06 starts": "Retignano, dove parte il sentiero SAV T06",
-  "Route map of Retignano to Levigliani: its line and its climb, drawn by ORMA": "Mappa del percorso Da Retignano a Levigliani: il tracciato e la salita, disegnati da ORMA",
+  "Wooded mountain slopes and a village of red roofs lit by low golden sunlight": "Versanti montuosi boscosi e un paese di tetti rossi illuminati da una bassa luce dorata",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Retignano. Path SAV T06 starts here: follow its red and white waymarks.": "Parti da Retignano. Il sentiero SAV T06 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path SAV T06 to Levigliani. Come back the same way.": "Segui i segnavia del sentiero SAV T06 fino a Levigliani. Torna per la stessa via.",
   "Path SAV T06 waymarks from Retignano; Levigliani; back the same way.": "Segnavia del sentiero SAV T06 da Retignano; Levigliani; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Retignano on its hillside in the Apuan Alps, where the walk starts": "Retignano sul suo pendio nelle Alpi Apuane, da dove parte il percorso"
 });
