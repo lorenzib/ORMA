@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-arcisate-passo-del-vescovo",
+  "distanceKm": 4,
+  "ascentM": 237,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 385
+    },
+    {
+      "km": 0.4,
+      "elev": 418
+    },
+    {
+      "km": 0.6,
+      "elev": 480
+    },
+    {
+      "km": 0.9,
+      "elev": 529
+    },
+    {
+      "km": 1.2,
+      "elev": 567
+    },
+    {
+      "km": 1.6,
+      "elev": 594
+    },
+    {
+      "km": 1.8,
+      "elev": 615
+    },
+    {
+      "km": 2,
+      "elev": 627
+    },
+    {
+      "km": 2.1,
+      "elev": 619
+    },
+    {
+      "km": 2.5,
+      "elev": 594
+    },
+    {
+      "km": 2.7,
+      "elev": 579
+    },
+    {
+      "km": 3,
+      "elev": 547
+    },
+    {
+      "km": 3.3,
+      "elev": 493
+    },
+    {
+      "km": 3.7,
+      "elev": 418
+    },
+    {
+      "km": 3.9,
+      "elev": 389
+    },
+    {
+      "km": 4,
+      "elev": 385
+    }
+  ]
+}

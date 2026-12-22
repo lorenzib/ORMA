@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sambuci-osmcai-562-saracinesco",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.1,
+    "ascentM": 377,
+    "highestPointM": 832,
+    "expectedDuration": "2 h 55 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 41.98779,
+    "lng": 12.941163,
+    "label": "Sanbuci, where CAI path 562 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Saracinesco from Sanbuci": "Saracinesco da Sanbuci",
+    "Sanbuci, where CAI path 562 begins": "Sanbuci, dove inizia il sentiero CAI 562",
+    "About 3.0 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 3,0 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

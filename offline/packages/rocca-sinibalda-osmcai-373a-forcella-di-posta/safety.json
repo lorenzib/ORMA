@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-sinibalda-osmcai-373a-forcella-di-posta",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.2,
+    "ascentM": 152,
+    "highestPointM": 718,
+    "expectedDuration": "1 h 5 min",
+    "difficulty": "Easy",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 42.240285,
+    "lng": 12.931589,
+    "label": "The car park at Posticciola"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Rocca Sinibalda asks for dogs on a lead or muzzled in every place open to the public, countryside included.",
+    "About 612 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forcella di Posta from Posticciola": "Forcella di Posta da Posticciola",
+    "The car park at Posticciola": "Il parcheggio di Posticciola",
+    "Rocca Sinibalda asks for dogs on a lead or muzzled in every place open to the public, countryside included.": "Rocca Sinibalda chiede i cani al guinzaglio o con la museruola in ogni luogo aperto al pubblico, campagna compresa.",
+    "About 612 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 612 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescorocchiano-osmcai-479c-loc-colle-d-alessio",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.8,
+    "ascentM": 169,
+    "highestPointM": 769,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 86
+  },
+  "trailhead": {
+    "lat": 42.222465,
+    "lng": 13.150906,
+    "label": "Canale, where CAI path 479C begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle d'Alessio from Canale": "Colle d'Alessio da Canale",
+    "Canale, where CAI path 479C begins": "Canale, dove inizia il sentiero CAI 479C"
+  }
+}

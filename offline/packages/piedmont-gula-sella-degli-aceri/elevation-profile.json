@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gula-sella-degli-aceri",
+  "distanceKm": 2.4,
+  "ascentM": 602,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 852
+    },
+    {
+      "km": 0.2,
+      "elev": 880
+    },
+    {
+      "km": 0.4,
+      "elev": 960
+    },
+    {
+      "km": 0.6,
+      "elev": 1071
+    },
+    {
+      "km": 0.7,
+      "elev": 1150
+    },
+    {
+      "km": 0.9,
+      "elev": 1248
+    },
+    {
+      "km": 1.1,
+      "elev": 1394
+    },
+    {
+      "km": 1.2,
+      "elev": 1464
+    },
+    {
+      "km": 1.3,
+      "elev": 1448
+    },
+    {
+      "km": 1.5,
+      "elev": 1278
+    },
+    {
+      "km": 1.6,
+      "elev": 1167
+    },
+    {
+      "km": 1.8,
+      "elev": 1096
+    },
+    {
+      "km": 2,
+      "elev": 996
+    },
+    {
+      "km": 2.2,
+      "elev": 908
+    },
+    {
+      "km": 2.4,
+      "elev": 860
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "velletri-osmcai-523-passo-del-lupo",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.6,
+    "ascentM": 253,
+    "highestPointM": 815,
+    "expectedDuration": "2 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 92
+  },
+  "trailhead": {
+    "lat": 41.717256,
+    "lng": 12.778031,
+    "label": "Fontana Marcaccio, where CAI path 523 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo del Lupo from Fontana Marcaccio": "Passo del Lupo da Fontana Marcaccio",
+    "Fontana Marcaccio, where CAI path 523 begins": "La Fontana Marcaccio, dove inizia il sentiero CAI 523",
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.": "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.": "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco."
+  }
+}

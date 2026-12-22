@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-papa-osmcai-517-la-forcella",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.9,
+    "ascentM": 240,
+    "highestPointM": 810,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 41.744445,
+    "lng": 12.774199,
+    "label": "The car park at Pratoni del Vivaro"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Forcella from Pratoni del Vivaro": "La Forcella da Pratoni del Vivaro",
+    "The car park at Pratoni del Vivaro": "Il parcheggio di Pratoni del Vivaro",
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.": "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.": "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco."
+  }
+}

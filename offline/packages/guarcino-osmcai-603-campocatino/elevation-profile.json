@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "guarcino-osmcai-603-campocatino",
+  "distanceKm": 7.7,
+  "ascentM": 476,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1482
+    },
+    {
+      "km": 0.6,
+      "elev": 1512
+    },
+    {
+      "km": 1.2,
+      "elev": 1500
+    },
+    {
+      "km": 1.8,
+      "elev": 1522
+    },
+    {
+      "km": 2.4,
+      "elev": 1606
+    },
+    {
+      "km": 2.9,
+      "elev": 1722
+    },
+    {
+      "km": 3.4,
+      "elev": 1829
+    },
+    {
+      "km": 4,
+      "elev": 1804
+    },
+    {
+      "km": 4.3,
+      "elev": 1832
+    },
+    {
+      "km": 4.6,
+      "elev": 1778
+    },
+    {
+      "km": 5.2,
+      "elev": 1665
+    },
+    {
+      "km": 5.8,
+      "elev": 1545
+    },
+    {
+      "km": 6.4,
+      "elev": 1511
+    },
+    {
+      "km": 6.6,
+      "elev": 1479
+    },
+    {
+      "km": 6.9,
+      "elev": 1495
+    },
+    {
+      "km": 7.5,
+      "elev": 1496
+    },
+    {
+      "km": 7.7,
+      "elev": 1482
+    }
+  ]
+}

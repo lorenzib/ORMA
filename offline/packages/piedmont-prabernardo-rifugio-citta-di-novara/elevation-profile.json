@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-prabernardo-rifugio-citta-di-novara",
+  "distanceKm": 13.5,
+  "ascentM": 778,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 698
+    },
+    {
+      "km": 1,
+      "elev": 744
+    },
+    {
+      "km": 2.1,
+      "elev": 890
+    },
+    {
+      "km": 3.1,
+      "elev": 907
+    },
+    {
+      "km": 4.1,
+      "elev": 1024
+    },
+    {
+      "km": 5.1,
+      "elev": 1154
+    },
+    {
+      "km": 6.2,
+      "elev": 1341
+    },
+    {
+      "km": 6.8,
+      "elev": 1455
+    },
+    {
+      "km": 7,
+      "elev": 1418
+    },
+    {
+      "km": 8,
+      "elev": 1247
+    },
+    {
+      "km": 9.1,
+      "elev": 1071
+    },
+    {
+      "km": 10.1,
+      "elev": 931
+    },
+    {
+      "km": 11.1,
+      "elev": 907
+    },
+    {
+      "km": 12.1,
+      "elev": 775
+    },
+    {
+      "km": 13.2,
+      "elev": 723
+    },
+    {
+      "km": 13.5,
+      "elev": 698
+    }
+  ]
+}

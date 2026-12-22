@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sala-andosso",
+  "distanceKm": 3.2,
+  "ascentM": 184,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 464
+    },
+    {
+      "km": 0.2,
+      "elev": 503
+    },
+    {
+      "km": 0.5,
+      "elev": 552
+    },
+    {
+      "km": 0.7,
+      "elev": 557
+    },
+    {
+      "km": 1,
+      "elev": 591
+    },
+    {
+      "km": 1.2,
+      "elev": 632
+    },
+    {
+      "km": 1.3,
+      "elev": 653
+    },
+    {
+      "km": 1.5,
+      "elev": 652
+    },
+    {
+      "km": 1.7,
+      "elev": 649
+    },
+    {
+      "km": 1.9,
+      "elev": 644
+    },
+    {
+      "km": 2.1,
+      "elev": 604
+    },
+    {
+      "km": 2.4,
+      "elev": 569
+    },
+    {
+      "km": 2.6,
+      "elev": 549
+    },
+    {
+      "km": 2.9,
+      "elev": 514
+    },
+    {
+      "km": 3.1,
+      "elev": 470
+    },
+    {
+      "km": 3.2,
+      "elev": 464
+    }
+  ]
+}
