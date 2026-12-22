@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 322,
+    "highestPointM": 696,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.931807,
+    "lng": 8.799668,
+    "label": "Ponte Nativo, Cunardo, where waymarked path 477 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa Sant'Onofrio Eremita from Ponte Nativo": "Dal Ponte Nativo alla Chiesa Sant'Onofrio Eremita",
+    "Ponte Nativo, Cunardo, where waymarked path 477 starts": "Ponte Nativo, Cunardo, dove parte il sentiero 477",
+    "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

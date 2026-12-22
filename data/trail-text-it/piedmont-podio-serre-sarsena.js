@@ -1,0 +1,16 @@
+// piedmont-podio-serre-sarsena in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 127 from Podio up through woods and clearings past Genteugna, Rocha dar Pin, Sarsenà Inferiore and Sarsenà Superiore to Serre Sarsenà, and back the same way": "il sentiero 127 da Podio tra boschi e radure passando per Genteugna, Rocha dar Pin, Sarsenà Inferiore e Sarsenà Superiore fino a Serre Sarsenà, e ritorno per la stessa via",
+  "Waymarked path 127 from Podio up through woods and clearings past Genteugna, Rocha dar Pin, Sarsenà Inferiore and Sarsenà Superiore to Serre Sarsenà, and back the same way: 4.4 km there and back with 379 m of climb, about 2 h 35.": "Il sentiero 127 da Podio tra boschi e radure passando per Genteugna, Rocha dar Pin, Sarsenà Inferiore e Sarsenà Superiore fino a Serre Sarsenà, e ritorno per la stessa via: 4,4 km andata e ritorno con 379 m di dislivello, circa 2 h 35.",
+  "Start at Podio: 2.2 km and about 379 m up to Serre Sarsenà, then the same way back, about 2 h 35 in all, measured by ORMA. Part shaded, part open.": "Parti da Podio: 2,2 km e circa 379 m di salita fino a Serre Sarsenà, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 1.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Podio, Bobbio Pellice, where waymarked path 127 starts": "Podio, Bobbio Pellice, dove parte il sentiero 127",
+  "Route map of Serre Sarsenà from Podio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Podio a Serre Sarsenà: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Podio (Bobbio Pellice), at about 939 m. The red and white signs for waymarked path 127 start here.": "Parti da Podio (Bobbio Pellice), a circa 939 m. Qui partono i segnavia bianco-rossi del sentiero 127.",
+  "Follow the signs for waymarked path 127 past Genteugna, Rocha dar Pin, Sarsenà Inferiore and Sarsenà Superiore to Serre Sarsenà. Come back the same way.": "Segui i segnavia del sentiero 127 passando per Genteugna, Rocha dar Pin, Sarsenà Inferiore e Sarsenà Superiore fino a Serre Sarsenà. Torna per la stessa via.",
+  "Waymarked path 127 signs at Podio; Genteugna; Rocha dar Pin; Sarsenà Inferiore; Sarsenà Superiore; Serre Sarsenà; back the same way.": "Segnavia del sentiero 127 a Podio; Genteugna; Rocha dar Pin; Sarsenà Inferiore; Sarsenà Superiore; Serre Sarsenà; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

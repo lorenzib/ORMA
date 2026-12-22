@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-pietro-bompa",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.3,
+    "ascentM": 497,
+    "highestPointM": 1260,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 83
+  },
+  "trailhead": {
+    "lat": 45.184394,
+    "lng": 7.009199,
+    "label": "San Pietro, Novalesa, where waymarked path 586A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bompà from San Pietro": "Da San Pietro a Bompà",
+    "San Pietro, Novalesa, where waymarked path 586A starts": "San Pietro, Novalesa, dove parte il sentiero 586A",
+    "About 3.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

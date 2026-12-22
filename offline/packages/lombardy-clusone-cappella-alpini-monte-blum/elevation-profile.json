@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-clusone-cappella-alpini-monte-blum",
+  "distanceKm": 10.4,
+  "ascentM": 629,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 628
+    },
+    {
+      "km": 0.8,
+      "elev": 681
+    },
+    {
+      "km": 1.6,
+      "elev": 766
+    },
+    {
+      "km": 2.4,
+      "elev": 939
+    },
+    {
+      "km": 3.2,
+      "elev": 1019
+    },
+    {
+      "km": 4,
+      "elev": 1155
+    },
+    {
+      "km": 4.8,
+      "elev": 1228
+    },
+    {
+      "km": 5.2,
+      "elev": 1258
+    },
+    {
+      "km": 5.4,
+      "elev": 1234
+    },
+    {
+      "km": 6.2,
+      "elev": 1211
+    },
+    {
+      "km": 7,
+      "elev": 1086
+    },
+    {
+      "km": 7.8,
+      "elev": 971
+    },
+    {
+      "km": 8.6,
+      "elev": 794
+    },
+    {
+      "km": 9.4,
+      "elev": 707
+    },
+    {
+      "km": 10.1,
+      "elev": 627
+    },
+    {
+      "km": 10.2,
+      "elev": 630
+    },
+    {
+      "km": 10.4,
+      "elev": 628
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-scenini-chiesa-di-san-bernardo",
+  "distanceKm": 5.4,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 513
+    },
+    {
+      "km": 0.4,
+      "elev": 577
+    },
+    {
+      "km": 0.8,
+      "elev": 662
+    },
+    {
+      "km": 1.2,
+      "elev": 732
+    },
+    {
+      "km": 1.6,
+      "elev": 781
+    },
+    {
+      "km": 2.1,
+      "elev": 897
+    },
+    {
+      "km": 2.5,
+      "elev": 969
+    },
+    {
+      "km": 2.7,
+      "elev": 1043
+    },
+    {
+      "km": 2.8,
+      "elev": 1011
+    },
+    {
+      "km": 3.2,
+      "elev": 917
+    },
+    {
+      "km": 3.6,
+      "elev": 807
+    },
+    {
+      "km": 4,
+      "elev": 746
+    },
+    {
+      "km": 4.4,
+      "elev": 677
+    },
+    {
+      "km": 4.9,
+      "elev": 598
+    },
+    {
+      "km": 5.3,
+      "elev": 529
+    },
+    {
+      "km": 5.4,
+      "elev": 513
+    }
+  ]
+}

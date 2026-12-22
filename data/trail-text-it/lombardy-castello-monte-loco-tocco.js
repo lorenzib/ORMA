@@ -1,0 +1,15 @@
+// lombardy-castello-monte-loco-tocco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 618 from Castello up across open slopes and pastures past Chiesa di San Leonardo, Vestreno, San Martino and Chiesa di San Bernardino to Monte Loco Tocco, and back the same way": "il sentiero 618 dal Castello su pendii aperti e pascoli passando per Chiesa di San Leonardo, Vestreno, San Martino e Chiesa di San Bernardino fino al Monte Loco Tocco, e ritorno per la stessa via",
+  "Waymarked path 618 from Castello up across open slopes and pastures past Chiesa di San Leonardo, Vestreno, San Martino and Chiesa di San Bernardino to Monte Loco Tocco, and back the same way: 7.2 km there and back with 677 m of climb, about 4 h 30.": "Il sentiero 618 dal Castello su pendii aperti e pascoli passando per Chiesa di San Leonardo, Vestreno, San Martino e Chiesa di San Bernardino fino al Monte Loco Tocco, e ritorno per la stessa via: 7,2 km andata e ritorno con 677 m di dislivello, circa 4 h 30.",
+  "Start at Castello: 3.6 km and about 677 m up to Monte Loco Tocco, then the same way back, about 4 h 30 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti dal Castello: 3,6 km e circa 677 m di salita fino al Monte Loco Tocco, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Castello, Dervio, where waymarked path 618 starts": "Castello, Dervio, dove parte il sentiero 618",
+  "Route map of Monte Loco Tocco from Castello: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Castello al Monte Loco Tocco: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Castello (Dervio), at about 244 m. The red and white signs for waymarked path 618 start here.": "Parti dal Castello (Dervio), a circa 244 m. Qui partono i segnavia bianco-rossi del sentiero 618.",
+  "Follow the signs for waymarked path 618 past Chiesa di San Leonardo, Vestreno, San Martino and Chiesa di San Bernardino to Monte Loco Tocco. Come back the same way.": "Segui i segnavia del sentiero 618 passando per Chiesa di San Leonardo, Vestreno, San Martino e Chiesa di San Bernardino fino al Monte Loco Tocco. Torna per la stessa via.",
+  "Waymarked path 618 signs at Castello; Chiesa di San Leonardo; Vestreno; San Martino; Chiesa di San Bernardino; Monte Loco Tocco; back the same way.": "Segnavia del sentiero 618 al Castello; Chiesa di San Leonardo; Vestreno; San Martino; Chiesa di San Bernardino; Monte Loco Tocco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

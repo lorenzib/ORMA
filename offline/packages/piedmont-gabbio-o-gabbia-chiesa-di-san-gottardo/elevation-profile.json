@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gabbio-o-gabbia-chiesa-di-san-gottardo",
+  "distanceKm": 2.7,
+  "ascentM": 326,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 478
+    },
+    {
+      "km": 0.2,
+      "elev": 494
+    },
+    {
+      "km": 0.4,
+      "elev": 578
+    },
+    {
+      "km": 0.6,
+      "elev": 622
+    },
+    {
+      "km": 0.9,
+      "elev": 677
+    },
+    {
+      "km": 1,
+      "elev": 724
+    },
+    {
+      "km": 1.3,
+      "elev": 794
+    },
+    {
+      "km": 1.5,
+      "elev": 765
+    },
+    {
+      "km": 1.7,
+      "elev": 724
+    },
+    {
+      "km": 1.9,
+      "elev": 680
+    },
+    {
+      "km": 2.1,
+      "elev": 622
+    },
+    {
+      "km": 2.3,
+      "elev": 580
+    },
+    {
+      "km": 2.5,
+      "elev": 498
+    },
+    {
+      "km": 2.7,
+      "elev": 485
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 7.1,
+    "ascentM": 277,
+    "highestPointM": 935,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 41.759508,
+    "lng": 12.727037,
+    "label": "Via Sacra, Rocca di Papa, where CAI path 509 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Circuito delle Faete loop from Via Sacra, Rocca di Papa": "Anello Circuito delle Faete da Via Sacra, Rocca di Papa",
+    "Via Sacra, Rocca di Papa, where CAI path 509 begins": "Via Sacra, Rocca di Papa, dove inizia il sentiero CAI 509",
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.": "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.": "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco.",
+    "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

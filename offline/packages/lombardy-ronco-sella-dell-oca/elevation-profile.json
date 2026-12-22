@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ronco-sella-dell-oca",
+  "distanceKm": 8.3,
+  "ascentM": 534,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 255
+    },
+    {
+      "km": 0.6,
+      "elev": 308
+    },
+    {
+      "km": 1.3,
+      "elev": 404
+    },
+    {
+      "km": 1.9,
+      "elev": 473
+    },
+    {
+      "km": 2.6,
+      "elev": 558
+    },
+    {
+      "km": 3.2,
+      "elev": 619
+    },
+    {
+      "km": 3.8,
+      "elev": 755
+    },
+    {
+      "km": 4.2,
+      "elev": 790
+    },
+    {
+      "km": 4.3,
+      "elev": 775
+    },
+    {
+      "km": 5,
+      "elev": 631
+    },
+    {
+      "km": 5.6,
+      "elev": 569
+    },
+    {
+      "km": 6.2,
+      "elev": 495
+    },
+    {
+      "km": 6.9,
+      "elev": 417
+    },
+    {
+      "km": 7.5,
+      "elev": 330
+    },
+    {
+      "km": 8.1,
+      "elev": 266
+    },
+    {
+      "km": 8.3,
+      "elev": 255
+    }
+  ]
+}

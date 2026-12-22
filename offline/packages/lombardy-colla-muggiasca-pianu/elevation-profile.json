@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-colla-muggiasca-pianu",
+  "distanceKm": 9.1,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 856
+    },
+    {
+      "km": 0.7,
+      "elev": 927
+    },
+    {
+      "km": 1.4,
+      "elev": 1049
+    },
+    {
+      "km": 2.1,
+      "elev": 1099
+    },
+    {
+      "km": 2.8,
+      "elev": 1092
+    },
+    {
+      "km": 3.5,
+      "elev": 1139
+    },
+    {
+      "km": 3.9,
+      "elev": 1182
+    },
+    {
+      "km": 4.2,
+      "elev": 1149
+    },
+    {
+      "km": 4.7,
+      "elev": 1121
+    },
+    {
+      "km": 5.4,
+      "elev": 1136
+    },
+    {
+      "km": 6.2,
+      "elev": 1117
+    },
+    {
+      "km": 6.8,
+      "elev": 1095
+    },
+    {
+      "km": 7.5,
+      "elev": 1051
+    },
+    {
+      "km": 8.2,
+      "elev": 974
+    },
+    {
+      "km": 8.9,
+      "elev": 876
+    },
+    {
+      "km": 9.1,
+      "elev": 856
+    }
+  ]
+}

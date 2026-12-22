@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-montemaggio-martellona",
+  "distanceKm": 10.4,
+  "ascentM": 576,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 679
+    },
+    {
+      "km": 0.8,
+      "elev": 793
+    },
+    {
+      "km": 1.6,
+      "elev": 908
+    },
+    {
+      "km": 1.9,
+      "elev": 964
+    },
+    {
+      "km": 2.4,
+      "elev": 895
+    },
+    {
+      "km": 3.2,
+      "elev": 867
+    },
+    {
+      "km": 3.9,
+      "elev": 862
+    },
+    {
+      "km": 4.7,
+      "elev": 818
+    },
+    {
+      "km": 5.4,
+      "elev": 782
+    },
+    {
+      "km": 6.2,
+      "elev": 830
+    },
+    {
+      "km": 6.9,
+      "elev": 858
+    },
+    {
+      "km": 7.7,
+      "elev": 863
+    },
+    {
+      "km": 8.5,
+      "elev": 954
+    },
+    {
+      "km": 9.3,
+      "elev": 838
+    },
+    {
+      "km": 10.1,
+      "elev": 715
+    },
+    {
+      "km": 10.4,
+      "elev": 679
+    }
+  ]
+}

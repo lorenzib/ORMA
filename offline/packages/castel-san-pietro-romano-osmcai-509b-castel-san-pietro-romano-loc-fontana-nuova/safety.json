@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.5,
+    "ascentM": 159,
+    "highestPointM": 700,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Easy",
+    "shadePercent": 73
+  },
+  "trailhead": {
+    "lat": 41.842333,
+    "lng": 12.891268,
+    "label": "Parcheggio Belvedere at Palestrina"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The walk crosses or briefly follows a main road (about 248 m in all): keep your dog on a short lead there.",
+    "About 790 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fontana Nuova from Palestrina": "Fontana Nuova da Palestrina",
+    "Parcheggio Belvedere at Palestrina": "Parcheggio Belvedere a Palestrina",
+    "The walk crosses or briefly follows a main road (about 248 m in all): keep your dog on a short lead there.": "Il percorso attraversa o segue per breve tratto una strada principale (circa 248 m in tutto): lì tieni il cane al guinzaglio corto.",
+    "About 790 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 790 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-parrocchia-santa-margherita-meire-pra-erasca",
+  "distanceKm": 15.5,
+  "ascentM": 782,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 606
+    },
+    {
+      "km": 1.2,
+      "elev": 709
+    },
+    {
+      "km": 2.4,
+      "elev": 841
+    },
+    {
+      "km": 3.5,
+      "elev": 965
+    },
+    {
+      "km": 4.7,
+      "elev": 991
+    },
+    {
+      "km": 5.9,
+      "elev": 1127
+    },
+    {
+      "km": 7.1,
+      "elev": 1211
+    },
+    {
+      "km": 7.4,
+      "elev": 1227
+    },
+    {
+      "km": 8,
+      "elev": 1224
+    },
+    {
+      "km": 9.2,
+      "elev": 1159
+    },
+    {
+      "km": 10.4,
+      "elev": 1041
+    },
+    {
+      "km": 11.6,
+      "elev": 1011
+    },
+    {
+      "km": 12.7,
+      "elev": 891
+    },
+    {
+      "km": 13.9,
+      "elev": 744
+    },
+    {
+      "km": 15.1,
+      "elev": 613
+    },
+    {
+      "km": 15.5,
+      "elev": 606
+    }
+  ]
+}

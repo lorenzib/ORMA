@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-erve-pian-munik",
+  "distanceKm": 4.6,
+  "ascentM": 296,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 570
+    },
+    {
+      "km": 0.4,
+      "elev": 577
+    },
+    {
+      "km": 0.7,
+      "elev": 590
+    },
+    {
+      "km": 1.1,
+      "elev": 611
+    },
+    {
+      "km": 1.4,
+      "elev": 665
+    },
+    {
+      "km": 1.8,
+      "elev": 709
+    },
+    {
+      "km": 2.1,
+      "elev": 802
+    },
+    {
+      "km": 2.3,
+      "elev": 859
+    },
+    {
+      "km": 2.4,
+      "elev": 834
+    },
+    {
+      "km": 2.7,
+      "elev": 741
+    },
+    {
+      "km": 3.1,
+      "elev": 672
+    },
+    {
+      "km": 3.5,
+      "elev": 623
+    },
+    {
+      "km": 3.8,
+      "elev": 591
+    },
+    {
+      "km": 4.2,
+      "elev": 584
+    },
+    {
+      "km": 4.5,
+      "elev": 581
+    },
+    {
+      "km": 4.6,
+      "elev": 570
+    }
+  ]
+}
