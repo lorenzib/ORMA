@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Ca' della Selva, Galbiate, where waymarked path 307 starts": "Ca' della Selva, Galbiate, dove parte il sentiero 307",
-  "Route map of Piani di Barra from Ca' della Selva: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ca' della Selva ai Piani di Barra: il tracciato e la salita, disegnati da ORMA",
+  "An old cobbled track between green trees, with a trail signpost and the valley below": "Una vecchia mulattiera acciottolata tra alberi verdi, con un palo segnavia e la valle sotto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ca' della Selva (Galbiate), at about 434 m. The red and white signs for waymarked path 307 start here.": "Parti da Ca' della Selva (Galbiate), a circa 434 m. Qui partono i segnavia bianco-rossi del sentiero 307.",
   "Follow the signs for waymarked path 307 past Località Cappello dell'Alpino to Piani di Barra. Come back the same way.": "Segui i segnavia del sentiero 307 passando per Località Cappello dell'Alpino fino ai Piani di Barra. Torna per la stessa via.",
   "Waymarked path 307 signs at Ca' della Selva; Località Cappello dell'Alpino; Piani di Barra; back the same way.": "Segnavia del sentiero 307 a Ca' della Selva; Località Cappello dell'Alpino; Piani di Barra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cobbled track towards Piani di Barra": "La mulattiera acciottolata verso i Piani di Barra"
 });

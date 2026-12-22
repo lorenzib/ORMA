@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-saint-jacques-des-allemands-alpe-tournalin-inferiore",
+  "distanceKm": 7.3,
+  "ascentM": 567,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1712
+    },
+    {
+      "km": 0.6,
+      "elev": 1803
+    },
+    {
+      "km": 1.1,
+      "elev": 1941
+    },
+    {
+      "km": 1.7,
+      "elev": 2055
+    },
+    {
+      "km": 2.2,
+      "elev": 2096
+    },
+    {
+      "km": 2.8,
+      "elev": 2134
+    },
+    {
+      "km": 3.3,
+      "elev": 2216
+    },
+    {
+      "km": 3.6,
+      "elev": 2264
+    },
+    {
+      "km": 3.8,
+      "elev": 2251
+    },
+    {
+      "km": 4.4,
+      "elev": 2154
+    },
+    {
+      "km": 4.9,
+      "elev": 2100
+    },
+    {
+      "km": 5.4,
+      "elev": 2065
+    },
+    {
+      "km": 6,
+      "elev": 1982
+    },
+    {
+      "km": 6.6,
+      "elev": 1853
+    },
+    {
+      "km": 7.1,
+      "elev": 1740
+    },
+    {
+      "km": 7.3,
+      "elev": 1712
+    }
+  ]
+}

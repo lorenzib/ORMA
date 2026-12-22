@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mondrone-alpe-casias",
+  "distanceKm": 6.6,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1262
+    },
+    {
+      "km": 0.2,
+      "elev": 1253
+    },
+    {
+      "km": 0.5,
+      "elev": 1259
+    },
+    {
+      "km": 1.1,
+      "elev": 1360
+    },
+    {
+      "km": 1.5,
+      "elev": 1434
+    },
+    {
+      "km": 2,
+      "elev": 1593
+    },
+    {
+      "km": 2.5,
+      "elev": 1730
+    },
+    {
+      "km": 3,
+      "elev": 1908
+    },
+    {
+      "km": 3.3,
+      "elev": 1994
+    },
+    {
+      "km": 3.4,
+      "elev": 1953
+    },
+    {
+      "km": 4,
+      "elev": 1784
+    },
+    {
+      "km": 4.5,
+      "elev": 1651
+    },
+    {
+      "km": 5,
+      "elev": 1467
+    },
+    {
+      "km": 5.5,
+      "elev": 1386
+    },
+    {
+      "km": 6,
+      "elev": 1263
+    },
+    {
+      "km": 6.5,
+      "elev": 1257
+    },
+    {
+      "km": 6.6,
+      "elev": 1262
+    }
+  ]
+}

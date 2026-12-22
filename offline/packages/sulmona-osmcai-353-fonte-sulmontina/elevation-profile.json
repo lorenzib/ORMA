@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sulmona-osmcai-353-fonte-sulmontina",
+  "distanceKm": 12.8,
+  "ascentM": 505,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 444
+    },
+    {
+      "km": 1,
+      "elev": 480
+    },
+    {
+      "km": 2,
+      "elev": 578
+    },
+    {
+      "km": 2.9,
+      "elev": 671
+    },
+    {
+      "km": 3.9,
+      "elev": 741
+    },
+    {
+      "km": 4.9,
+      "elev": 861
+    },
+    {
+      "km": 5.9,
+      "elev": 870
+    },
+    {
+      "km": 6.2,
+      "elev": 885
+    },
+    {
+      "km": 6.7,
+      "elev": 879
+    },
+    {
+      "km": 7.6,
+      "elev": 853
+    },
+    {
+      "km": 8.6,
+      "elev": 762
+    },
+    {
+      "km": 9.6,
+      "elev": 700
+    },
+    {
+      "km": 10.5,
+      "elev": 595
+    },
+    {
+      "km": 11.5,
+      "elev": 500
+    },
+    {
+      "km": 12.6,
+      "elev": 440
+    },
+    {
+      "km": 12.8,
+      "elev": 444
+    }
+  ]
+}

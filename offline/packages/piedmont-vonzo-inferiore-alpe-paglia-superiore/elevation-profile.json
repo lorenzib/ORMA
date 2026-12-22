@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vonzo-inferiore-alpe-paglia-superiore",
+  "distanceKm": 5.4,
+  "ascentM": 611,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1235
+    },
+    {
+      "km": 0.1,
+      "elev": 1234
+    },
+    {
+      "km": 0.4,
+      "elev": 1287
+    },
+    {
+      "km": 0.8,
+      "elev": 1356
+    },
+    {
+      "km": 1.2,
+      "elev": 1464
+    },
+    {
+      "km": 1.6,
+      "elev": 1576
+    },
+    {
+      "km": 2,
+      "elev": 1710
+    },
+    {
+      "km": 2.5,
+      "elev": 1806
+    },
+    {
+      "km": 2.7,
+      "elev": 1845
+    },
+    {
+      "km": 2.8,
+      "elev": 1835
+    },
+    {
+      "km": 3.2,
+      "elev": 1751
+    },
+    {
+      "km": 3.6,
+      "elev": 1617
+    },
+    {
+      "km": 4,
+      "elev": 1510
+    },
+    {
+      "km": 4.4,
+      "elev": 1380
+    },
+    {
+      "km": 4.8,
+      "elev": 1306
+    },
+    {
+      "km": 5.2,
+      "elev": 1237
+    },
+    {
+      "km": 5.4,
+      "elev": 1235
+    }
+  ]
+}

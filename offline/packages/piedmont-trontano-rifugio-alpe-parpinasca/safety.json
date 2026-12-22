@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-trontano-rifugio-alpe-parpinasca",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 697,
+    "highestPointM": 1186,
+    "expectedDuration": "4 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 46.122225,
+    "lng": 8.333157,
+    "label": "Trontano, where waymarked path A16 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 5.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Alpe Parpinasca from Trontano": "Da Trontano al Rifugio Alpe Parpinasca",
+    "Trontano, where waymarked path A16 starts": "Trontano, dove parte il sentiero A16",
+    "About 5.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 5,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-dayllon-guet",
+  "distanceKm": 10.5,
+  "ascentM": 440,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1434
+    },
+    {
+      "km": 0.8,
+      "elev": 1551
+    },
+    {
+      "km": 1.6,
+      "elev": 1653
+    },
+    {
+      "km": 2.4,
+      "elev": 1688
+    },
+    {
+      "km": 3.2,
+      "elev": 1684
+    },
+    {
+      "km": 4,
+      "elev": 1702
+    },
+    {
+      "km": 4.8,
+      "elev": 1698
+    },
+    {
+      "km": 5.5,
+      "elev": 1711
+    },
+    {
+      "km": 6,
+      "elev": 1720
+    },
+    {
+      "km": 6.3,
+      "elev": 1703
+    },
+    {
+      "km": 7.1,
+      "elev": 1701
+    },
+    {
+      "km": 7.9,
+      "elev": 1666
+    },
+    {
+      "km": 8.7,
+      "elev": 1651
+    },
+    {
+      "km": 9.5,
+      "elev": 1583
+    },
+    {
+      "km": 10.3,
+      "elev": 1475
+    },
+    {
+      "km": 10.5,
+      "elev": 1434
+    }
+  ]
+}

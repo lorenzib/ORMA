@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-eglise-saint-pierre-saint-antonin",
+  "distanceKm": 9.3,
+  "ascentM": 361,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 853
+    },
+    {
+      "km": 0.7,
+      "elev": 773
+    },
+    {
+      "km": 1.4,
+      "elev": 744
+    },
+    {
+      "km": 2.1,
+      "elev": 699
+    },
+    {
+      "km": 2.7,
+      "elev": 672
+    },
+    {
+      "km": 2.8,
+      "elev": 672
+    },
+    {
+      "km": 3.6,
+      "elev": 705
+    },
+    {
+      "km": 4.3,
+      "elev": 751
+    },
+    {
+      "km": 4.9,
+      "elev": 764
+    },
+    {
+      "km": 5.6,
+      "elev": 706
+    },
+    {
+      "km": 6.3,
+      "elev": 685
+    },
+    {
+      "km": 7,
+      "elev": 686
+    },
+    {
+      "km": 7.7,
+      "elev": 749
+    },
+    {
+      "km": 8.4,
+      "elev": 737
+    },
+    {
+      "km": 9.1,
+      "elev": 833
+    },
+    {
+      "km": 9.3,
+      "elev": 853
+    }
+  ]
+}

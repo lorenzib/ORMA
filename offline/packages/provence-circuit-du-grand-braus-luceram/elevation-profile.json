@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-du-grand-braus-luceram",
+  "distanceKm": 9.7,
+  "ascentM": 740,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 673
+    },
+    {
+      "km": 0.8,
+      "elev": 832
+    },
+    {
+      "km": 1.5,
+      "elev": 945
+    },
+    {
+      "km": 2.2,
+      "elev": 1027
+    },
+    {
+      "km": 3,
+      "elev": 1153
+    },
+    {
+      "km": 3.7,
+      "elev": 1227
+    },
+    {
+      "km": 4.4,
+      "elev": 1207
+    },
+    {
+      "km": 5.2,
+      "elev": 1182
+    },
+    {
+      "km": 5.8,
+      "elev": 1185
+    },
+    {
+      "km": 6,
+      "elev": 1250
+    },
+    {
+      "km": 6.5,
+      "elev": 1191
+    },
+    {
+      "km": 7.2,
+      "elev": 1078
+    },
+    {
+      "km": 8,
+      "elev": 1010
+    },
+    {
+      "km": 8.7,
+      "elev": 829
+    },
+    {
+      "km": 9.4,
+      "elev": 684
+    },
+    {
+      "km": 9.7,
+      "elev": 673
+    }
+  ]
+}

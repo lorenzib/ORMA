@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villanova-cappella-della-sacra-sindone",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.9,
+    "ascentM": 500,
+    "highestPointM": 1036,
+    "expectedDuration": "3 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.479718,
+    "lng": 7.559904,
+    "label": "Villanova, Ronco Canavese, where waymarked path 602 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4799729,
+      "lng": 7.5659931,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4740036,
+      "lng": 7.5777139,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.4739895,
+      "lng": 7.577789,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappella della Sacra Sindone from Villanova": "Da Villanova alla Cappella della Sacra Sindone",
+    "Villanova, Ronco Canavese, where waymarked path 602 starts": "Villanova, Ronco Canavese, dove parte il sentiero 602",
+    "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 43% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

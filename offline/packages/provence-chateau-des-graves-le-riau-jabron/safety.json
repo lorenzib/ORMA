@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chateau-des-graves-le-riau-jabron",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.8,
+    "ascentM": 663,
+    "highestPointM": 1048,
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 44.186505,
+    "lng": 5.789474,
+    "label": "The GR de Pays at Le Riau (Noyers-sur-Jabron), by the hamlet of Les Bonnets"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "In Saint-Vincent-sur-Jabron the route crosses the Route Principale, a D-road, and follows it for about 80 m: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Château des Graves from Le Riau": "Château des Graves da Le Riau",
+    "The GR de Pays at Le Riau (Noyers-sur-Jabron), by the hamlet of Les Bonnets": "Il GR de Pays a Le Riau (Noyers-sur-Jabron), vicino alla frazione di Les Bonnets",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "In Saint-Vincent-sur-Jabron the route crosses the Route Principale, a D-road, and follows it for about 80 m: keep your dog on a short lead there.": "A Saint-Vincent-sur-Jabron il percorso attraversa la Route Principale, una strada dipartimentale, e la segue per circa 80 m: lì tieni il cane al guinzaglio corto."
+  }
+}

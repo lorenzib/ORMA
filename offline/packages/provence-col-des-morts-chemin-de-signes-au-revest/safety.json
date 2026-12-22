@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-des-morts-chemin-de-signes-au-revest",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.7,
+    "ascentM": 245,
+    "highestPointM": 685,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 34
+  },
+  "trailhead": {
+    "lat": 43.230386,
+    "lng": 5.921125,
+    "label": "A car park on the Chemin de Signes au Revest, in Signes commune"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "Several cave openings (avens) lie a few dozen metres off the path in the first 1.6 km: keep your dog close and on the path there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col des Morts from the Chemin de Signes au Revest car park": "Col des Morts dal parcheggio sul Chemin de Signes au Revest",
+    "A car park on the Chemin de Signes au Revest, in Signes commune": "Un parcheggio sul Chemin de Signes au Revest, nel comune di Signes",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "Several cave openings (avens) lie a few dozen metres off the path in the first 1.6 km: keep your dog close and on the path there.": "Nei primi 1,6 km diversi imbocchi di grotte (avens) si trovano a qualche decina di metri dal sentiero: lì tieni il cane vicino e sul sentiero."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-suretta-passo-di-emet",
+  "distanceKm": 10.7,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1895
+    },
+    {
+      "km": 0.8,
+      "elev": 1981
+    },
+    {
+      "km": 1.6,
+      "elev": 2074
+    },
+    {
+      "km": 2.4,
+      "elev": 2130
+    },
+    {
+      "km": 3.3,
+      "elev": 2152
+    },
+    {
+      "km": 4.1,
+      "elev": 2162
+    },
+    {
+      "km": 4.9,
+      "elev": 2235
+    },
+    {
+      "km": 5.4,
+      "elev": 2287
+    },
+    {
+      "km": 5.6,
+      "elev": 2279
+    },
+    {
+      "km": 6.4,
+      "elev": 2169
+    },
+    {
+      "km": 7.2,
+      "elev": 2177
+    },
+    {
+      "km": 8,
+      "elev": 2134
+    },
+    {
+      "km": 8.8,
+      "elev": 2098
+    },
+    {
+      "km": 9.8,
+      "elev": 1997
+    },
+    {
+      "km": 10.4,
+      "elev": 1920
+    },
+    {
+      "km": 10.7,
+      "elev": 1895
+    }
+  ]
+}

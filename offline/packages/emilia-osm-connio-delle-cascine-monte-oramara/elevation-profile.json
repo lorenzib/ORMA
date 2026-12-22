@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-connio-delle-cascine-monte-oramara",
+  "distanceKm": 6.8,
+  "ascentM": 468,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1040
+    },
+    {
+      "km": 0.5,
+      "elev": 1108
+    },
+    {
+      "km": 1,
+      "elev": 1201
+    },
+    {
+      "km": 1.6,
+      "elev": 1250
+    },
+    {
+      "km": 2.1,
+      "elev": 1314
+    },
+    {
+      "km": 2.6,
+      "elev": 1385
+    },
+    {
+      "km": 3.1,
+      "elev": 1437
+    },
+    {
+      "km": 3.4,
+      "elev": 1508
+    },
+    {
+      "km": 3.6,
+      "elev": 1491
+    },
+    {
+      "km": 4.1,
+      "elev": 1415
+    },
+    {
+      "km": 4.6,
+      "elev": 1332
+    },
+    {
+      "km": 5.1,
+      "elev": 1285
+    },
+    {
+      "km": 5.6,
+      "elev": 1206
+    },
+    {
+      "km": 6.2,
+      "elev": 1145
+    },
+    {
+      "km": 6.7,
+      "elev": 1060
+    },
+    {
+      "km": 6.8,
+      "elev": 1040
+    }
+  ]
+}

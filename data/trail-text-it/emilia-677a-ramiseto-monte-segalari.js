@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wolves, deer, roe deer and wild boar live in these mountains: keep your dog close and never let it chase wildlife": "In queste montagne vivono lupi, cervi, caprioli e cinghiali: tieni il cane vicino e non lasciarlo mai inseguire gli animali selvatici",
   "Sheep and cattle graze the open ground from late spring to autumn, sometimes guarded by sheepdogs: keep your dog close and give the flocks a wide berth": "Da fine primavera all’autunno pecore e bovini pascolano nelle radure, a volte sorvegliati da cani da pastore: tieni il cane vicino e gira largo intorno alle greggi",
   "The first stretch out of Ramiseto is on a village lane: keep your dog close": "Il primo tratto fuori da Ramiseto è su una strada del paese: tieni il cane vicino",
-  "Track": "Carrareccia",
+  "Track": "Pista",
   "Ramiseto (Ventasso), where CAI path 677A leaves the village": "Ramiseto (Ventasso), dove il sentiero CAI 677A lascia il paese",
   "Route map of From Ramiseto up CAI path 677A to Monte Segalari and the Bandita: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ramiseto al Monte Segalari e alla Bandita, sentiero CAI 677A: il tracciato e la salita, disegnati da ORMA",
   "Mostly open, with short stretches in the woods.": "Per lo più scoperto, con brevi tratti nel bosco.",

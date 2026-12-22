@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Bardineto, where path 356C starts": "Bardineto, dove parte il sentiero 356C",
-  "Route map of Bardineto to Giogo di Giustenice via Pianfieno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bardineto al Giogo di Giustenice per Pianfieno: il tracciato e la salita, disegnati da ORMA",
+  "A village with a church tower in a green valley, seen through pine branches": "Un paese con un campanile in una valle verde, visto tra i rami dei pini",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bardineto. Path 356C starts here: follow its red and white waymarks.": "Parti da Bardineto. Il sentiero 356C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 356C to Giogo di Giustenice. Come back the same way.": "Segui i segnavia del sentiero 356C fino al Giogo di Giustenice. Torna per la stessa via.",
   "Path 356C waymarks from Bardineto; Giogo di Giustenice; back the same way.": "Segnavia del sentiero 356C da Bardineto; Giogo di Giustenice; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bardineto from the pines above the village": "Bardineto dai pini sopra il paese"
 });

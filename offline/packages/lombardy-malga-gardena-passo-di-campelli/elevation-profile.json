@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-malga-gardena-passo-di-campelli",
+  "distanceKm": 10.2,
+  "ascentM": 646,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1283
+    },
+    {
+      "km": 0.8,
+      "elev": 1411
+    },
+    {
+      "km": 1.6,
+      "elev": 1603
+    },
+    {
+      "km": 2.4,
+      "elev": 1751
+    },
+    {
+      "km": 3.1,
+      "elev": 1801
+    },
+    {
+      "km": 3.9,
+      "elev": 1850
+    },
+    {
+      "km": 4.7,
+      "elev": 1847
+    },
+    {
+      "km": 4.9,
+      "elev": 1876
+    },
+    {
+      "km": 5.3,
+      "elev": 1871
+    },
+    {
+      "km": 6.1,
+      "elev": 1839
+    },
+    {
+      "km": 6.8,
+      "elev": 1806
+    },
+    {
+      "km": 7.6,
+      "elev": 1777
+    },
+    {
+      "km": 8.4,
+      "elev": 1643
+    },
+    {
+      "km": 9.2,
+      "elev": 1478
+    },
+    {
+      "km": 9.9,
+      "elev": 1303
+    },
+    {
+      "km": 10.2,
+      "elev": 1283
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chanavey-rhemes-notre-dame",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3,
+    "ascentM": 68,
+    "highestPointM": 1763,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 45.577342,
+    "lng": 7.121288,
+    "label": "Chanavey, Rhêmes-Notre-Dame, where waymarked path 15A starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5722941,
+      "lng": 7.1183537,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5716144,
+      "lng": 7.1191529,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5694164,
+      "lng": 7.1175707,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5674785,
+      "lng": 7.118816,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.5677796,
+      "lng": 7.1190234,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rhêmes-Notre-Dame from Chanavey": "Da Chanavey a Rhêmes-Notre-Dame",
+    "Chanavey, Rhêmes-Notre-Dame, where waymarked path 15A starts": "Chanavey, Rhêmes-Notre-Dame, dove parte il sentiero 15A",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-collina-via-di-isola",
+  "distanceKm": 3.1,
+  "ascentM": 94,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 329
+    },
+    {
+      "km": 0.2,
+      "elev": 314
+    },
+    {
+      "km": 0.5,
+      "elev": 314
+    },
+    {
+      "km": 0.7,
+      "elev": 299
+    },
+    {
+      "km": 0.9,
+      "elev": 289
+    },
+    {
+      "km": 1.2,
+      "elev": 266
+    },
+    {
+      "km": 1.4,
+      "elev": 246
+    },
+    {
+      "km": 1.6,
+      "elev": 237
+    },
+    {
+      "km": 1.9,
+      "elev": 261
+    },
+    {
+      "km": 2.1,
+      "elev": 278
+    },
+    {
+      "km": 2.3,
+      "elev": 299
+    },
+    {
+      "km": 2.5,
+      "elev": 309
+    },
+    {
+      "km": 2.8,
+      "elev": 314
+    },
+    {
+      "km": 3,
+      "elev": 329
+    },
+    {
+      "km": 3.1,
+      "elev": 331
+    }
+  ]
+}

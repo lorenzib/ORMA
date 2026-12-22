@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Volastra, where path 586 starts": "Volastra, dove parte il sentiero 586",
-  "Route map of Volastra to Case Pianca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Volastra a Case Pianca: il tracciato e la salita, disegnati da ORMA",
+  "Steep green vineyard terraces dropping to the sea, with villages along the coast": "Ripide terrazze verdi di vigneti che scendono verso il mare, con paesi lungo la costa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Volastra. Path 586 starts here: follow its red and white waymarks.": "Parti da Volastra. Il sentiero 586 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 586 to Case Pianca. Come back the same way.": "Segui i segnavia del sentiero 586 fino a Case Pianca. Torna per la stessa via.",
   "Path 586 waymarks from Volastra; Case Pianca; back the same way.": "Segnavia del sentiero 586 da Volastra; Case Pianca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The vineyard terraces above the coast near Volastra": "Le terrazze di vigneti sopra la costa vicino a Volastra"
 });

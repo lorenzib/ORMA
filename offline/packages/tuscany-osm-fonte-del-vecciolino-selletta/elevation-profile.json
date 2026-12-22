@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-fonte-del-vecciolino-selletta",
+  "distanceKm": 9.3,
+  "ascentM": 436,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 506
+    },
+    {
+      "km": 0.7,
+      "elev": 656
+    },
+    {
+      "km": 1.4,
+      "elev": 747
+    },
+    {
+      "km": 2.1,
+      "elev": 799
+    },
+    {
+      "km": 2.8,
+      "elev": 800
+    },
+    {
+      "km": 3.5,
+      "elev": 792
+    },
+    {
+      "km": 4.1,
+      "elev": 833
+    },
+    {
+      "km": 4.6,
+      "elev": 872
+    },
+    {
+      "km": 4.8,
+      "elev": 859
+    },
+    {
+      "km": 5.6,
+      "elev": 807
+    },
+    {
+      "km": 6.2,
+      "elev": 792
+    },
+    {
+      "km": 6.9,
+      "elev": 793
+    },
+    {
+      "km": 7.6,
+      "elev": 753
+    },
+    {
+      "km": 8.3,
+      "elev": 681
+    },
+    {
+      "km": 9.1,
+      "elev": 503
+    },
+    {
+      "km": 9.2,
+      "elev": 494
+    },
+    {
+      "km": 9.3,
+      "elev": 506
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-riva-forcella-rossa",
+  "distanceKm": 9.3,
+  "ascentM": 721,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1317
+    },
+    {
+      "km": 0.7,
+      "elev": 1411
+    },
+    {
+      "km": 1.4,
+      "elev": 1501
+    },
+    {
+      "km": 2.1,
+      "elev": 1651
+    },
+    {
+      "km": 2.8,
+      "elev": 1735
+    },
+    {
+      "km": 3.5,
+      "elev": 1869
+    },
+    {
+      "km": 4.2,
+      "elev": 1980
+    },
+    {
+      "km": 4.5,
+      "elev": 2044
+    },
+    {
+      "km": 4.8,
+      "elev": 2044
+    },
+    {
+      "km": 5.5,
+      "elev": 1906
+    },
+    {
+      "km": 6.2,
+      "elev": 1780
+    },
+    {
+      "km": 6.9,
+      "elev": 1671
+    },
+    {
+      "km": 7.6,
+      "elev": 1528
+    },
+    {
+      "km": 8.3,
+      "elev": 1451
+    },
+    {
+      "km": 9.1,
+      "elev": 1336
+    },
+    {
+      "km": 9.3,
+      "elev": 1317
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roccavione-tetto-angelo-custode",
+  "distanceKm": 13.4,
+  "ascentM": 773,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 667
+    },
+    {
+      "km": 1,
+      "elev": 823
+    },
+    {
+      "km": 2,
+      "elev": 913
+    },
+    {
+      "km": 3.1,
+      "elev": 914
+    },
+    {
+      "km": 4.1,
+      "elev": 937
+    },
+    {
+      "km": 5.1,
+      "elev": 849
+    },
+    {
+      "km": 6.1,
+      "elev": 939
+    },
+    {
+      "km": 6.7,
+      "elev": 981
+    },
+    {
+      "km": 6.9,
+      "elev": 976
+    },
+    {
+      "km": 8,
+      "elev": 828
+    },
+    {
+      "km": 9,
+      "elev": 907
+    },
+    {
+      "km": 10,
+      "elev": 943
+    },
+    {
+      "km": 11,
+      "elev": 890
+    },
+    {
+      "km": 12,
+      "elev": 862
+    },
+    {
+      "km": 13,
+      "elev": 710
+    },
+    {
+      "km": 13.4,
+      "elev": 667
+    }
+  ]
+}
