@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-prato-spilla-monte-sillara",
+  "distanceKm": 10.3,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1354
+    },
+    {
+      "km": 0.8,
+      "elev": 1493
+    },
+    {
+      "km": 1.6,
+      "elev": 1560
+    },
+    {
+      "km": 2.3,
+      "elev": 1682
+    },
+    {
+      "km": 3.1,
+      "elev": 1727
+    },
+    {
+      "km": 3.9,
+      "elev": 1679
+    },
+    {
+      "km": 4.7,
+      "elev": 1731
+    },
+    {
+      "km": 5.1,
+      "elev": 1791
+    },
+    {
+      "km": 5.3,
+      "elev": 1770
+    },
+    {
+      "km": 6.1,
+      "elev": 1698
+    },
+    {
+      "km": 6.9,
+      "elev": 1715
+    },
+    {
+      "km": 7.7,
+      "elev": 1713
+    },
+    {
+      "km": 8.4,
+      "elev": 1631
+    },
+    {
+      "km": 9.2,
+      "elev": 1512
+    },
+    {
+      "km": 10,
+      "elev": 1394
+    },
+    {
+      "km": 10.3,
+      "elev": 1354
+    }
+  ]
+}

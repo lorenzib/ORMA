@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chez-chenoux-la-tza-de-fontaney",
+  "distanceKm": 4.2,
+  "ascentM": 533,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1712
+    },
+    {
+      "km": 0.3,
+      "elev": 1812
+    },
+    {
+      "km": 0.6,
+      "elev": 1893
+    },
+    {
+      "km": 1,
+      "elev": 1967
+    },
+    {
+      "km": 1.3,
+      "elev": 2010
+    },
+    {
+      "km": 1.6,
+      "elev": 2119
+    },
+    {
+      "km": 1.9,
+      "elev": 2209
+    },
+    {
+      "km": 2.1,
+      "elev": 2246
+    },
+    {
+      "km": 2.2,
+      "elev": 2223
+    },
+    {
+      "km": 2.5,
+      "elev": 2162
+    },
+    {
+      "km": 2.8,
+      "elev": 2033
+    },
+    {
+      "km": 3.1,
+      "elev": 1972
+    },
+    {
+      "km": 3.4,
+      "elev": 1906
+    },
+    {
+      "km": 3.8,
+      "elev": 1835
+    },
+    {
+      "km": 4.1,
+      "elev": 1745
+    },
+    {
+      "km": 4.2,
+      "elev": 1712
+    }
+  ]
+}

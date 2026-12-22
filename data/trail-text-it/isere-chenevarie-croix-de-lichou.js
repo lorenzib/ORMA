@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Chenevarie, Lans-en-Vercors, where the waymarked path starts": "Chenevarie, Lans-en-Vercors, dove parte il sentiero segnato",
-  "Route map of Croix de Lichou from Chenevarie: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chenevarie alla Croix de Lichou: il tracciato e la salita, disegnati da ORMA",
+  "A narrow path between tall green grass and a wooden fence, climbing towards the trees": "Uno stretto sentiero tra erba alta e una staccionata, che sale verso gli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chenevarie (Lans-en-Vercors), at about 1,025 m. The yellow waymarks for the waymarked path start here.": "Parti da Chenevarie (Lans-en-Vercors), a circa 1.025 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Croix de Lichou. The path climbs about 90 m to Croix de Lichou, at about 1,116 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Croix de Lichou. Si sale di circa 90 m fino alla Croix de Lichou, a circa 1.116 m. Torna per la stessa via.",
   "The waymarked path signs at Chenevarie; Croix de Lichou; back the same way.": "Segnavia del sentiero segnato a Chenevarie; Croix de Lichou; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy path up from Chenevarie towards the Croix de Lichou": "Il sentiero erboso da Chenevarie verso la Croix de Lichou"
 });

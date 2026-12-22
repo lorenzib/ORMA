@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-chez-les-roset-l-orfeuille",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 489,
+    "highestPointM": 2005,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.670996,
+    "lng": 7.080042,
+    "label": "Chez-les-Roset, Arvier, where waymarked path 19 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.6717108,
+      "lng": 7.0814299,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "L'Orfeuille from Chez-les-Roset": "Da Chez-les-Roset a L'Orfeuille",
+    "Chez-les-Roset, Arvier, where waymarked path 19 starts": "Chez-les-Roset, Arvier, dove parte il sentiero 19",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

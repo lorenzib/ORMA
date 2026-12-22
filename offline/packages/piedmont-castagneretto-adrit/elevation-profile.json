@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-castagneretto-adrit",
+  "distanceKm": 9.7,
+  "ascentM": 743,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 486
+    },
+    {
+      "km": 0.7,
+      "elev": 563
+    },
+    {
+      "km": 1.5,
+      "elev": 631
+    },
+    {
+      "km": 2.2,
+      "elev": 743
+    },
+    {
+      "km": 2.9,
+      "elev": 910
+    },
+    {
+      "km": 3.7,
+      "elev": 1027
+    },
+    {
+      "km": 4.4,
+      "elev": 1078
+    },
+    {
+      "km": 4.8,
+      "elev": 1157
+    },
+    {
+      "km": 5,
+      "elev": 1111
+    },
+    {
+      "km": 5.8,
+      "elev": 1035
+    },
+    {
+      "km": 6.5,
+      "elev": 942
+    },
+    {
+      "km": 7.3,
+      "elev": 789
+    },
+    {
+      "km": 8,
+      "elev": 651
+    },
+    {
+      "km": 8.7,
+      "elev": 593
+    },
+    {
+      "km": 9.4,
+      "elev": 505
+    },
+    {
+      "km": 9.7,
+      "elev": 486
+    }
+  ]
+}

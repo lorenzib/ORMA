@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-canza-chiesa-di-sant-anna",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.3,
+    "ascentM": 333,
+    "highestPointM": 1745,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 7
+  },
+  "trailhead": {
+    "lat": 46.397261,
+    "lng": 8.419617,
+    "label": "Canza, Formazza, where waymarked path G003 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di Sant' Anna from Canza": "Da Canza alla Chiesa di Sant' Anna",
+    "Canza, Formazza, where waymarked path G003 starts": "Canza, Formazza, dove parte il sentiero G003",
+    "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

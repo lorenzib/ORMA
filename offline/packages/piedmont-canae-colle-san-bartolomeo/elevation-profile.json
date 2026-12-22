@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-canae-colle-san-bartolomeo",
+  "distanceKm": 9.7,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 730
+    },
+    {
+      "km": 0.7,
+      "elev": 890
+    },
+    {
+      "km": 1.5,
+      "elev": 1011
+    },
+    {
+      "km": 2.2,
+      "elev": 1143
+    },
+    {
+      "km": 2.9,
+      "elev": 1229
+    },
+    {
+      "km": 3.7,
+      "elev": 1340
+    },
+    {
+      "km": 4.4,
+      "elev": 1391
+    },
+    {
+      "km": 4.8,
+      "elev": 1449
+    },
+    {
+      "km": 5,
+      "elev": 1409
+    },
+    {
+      "km": 5.8,
+      "elev": 1353
+    },
+    {
+      "km": 6.5,
+      "elev": 1268
+    },
+    {
+      "km": 7.2,
+      "elev": 1172
+    },
+    {
+      "km": 8,
+      "elev": 1024
+    },
+    {
+      "km": 8.7,
+      "elev": 944
+    },
+    {
+      "km": 9.4,
+      "elev": 780
+    },
+    {
+      "km": 9.7,
+      "elev": 730
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-bria-alpe-scopello",
+  "distanceKm": 11.6,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 531
+    },
+    {
+      "km": 0.5,
+      "elev": 514
+    },
+    {
+      "km": 0.9,
+      "elev": 538
+    },
+    {
+      "km": 1.8,
+      "elev": 669
+    },
+    {
+      "km": 2.7,
+      "elev": 728
+    },
+    {
+      "km": 3.5,
+      "elev": 788
+    },
+    {
+      "km": 4.5,
+      "elev": 747
+    },
+    {
+      "km": 5.3,
+      "elev": 775
+    },
+    {
+      "km": 5.8,
+      "elev": 822
+    },
+    {
+      "km": 6,
+      "elev": 800
+    },
+    {
+      "km": 6.9,
+      "elev": 754
+    },
+    {
+      "km": 7.8,
+      "elev": 791
+    },
+    {
+      "km": 8.7,
+      "elev": 766
+    },
+    {
+      "km": 9.6,
+      "elev": 700
+    },
+    {
+      "km": 10.4,
+      "elev": 576
+    },
+    {
+      "km": 11.3,
+      "elev": 524
+    },
+    {
+      "km": 11.6,
+      "elev": 531
+    }
+  ]
+}

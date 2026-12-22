@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Brunissard, Arvieux, where the waymarked path starts": "Brunissard, Arvieux, dove parte il sentiero segnato",
-  "Route map of Belvédère du coin from Brunissard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brunissard al Belvédère du coin: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track beside a green field, below a slope of golden autumn larches and blue mountains": "Una pista sterrata accanto a un campo verde, sotto un versante di larici dorati d’autunno e montagne azzurre",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Brunissard (Arvieux), at about 1,737 m. The yellow waymarks for the waymarked path start here.": "Parti da Brunissard (Arvieux), a circa 1.737 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Belvédère du coin. The path climbs about 30 m to Belvédère du coin, at about 1,767 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Belvédère du coin. Si sale di circa 30 m fino al Belvédère du coin, a circa 1.767 m. Torna per la stessa via.",
   "The waymarked path signs at Brunissard; Belvédère du coin; back the same way.": "Segnavia del sentiero segnato a Brunissard; Belvédère du coin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track out of Brunissard towards the Belvédère du coin": "La pista da Brunissard verso il Belvédère du coin"
 });

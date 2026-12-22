@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-case-ughi-monte-milano",
+  "distanceKm": 5.4,
+  "ascentM": 224,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 468
+    },
+    {
+      "km": 0.4,
+      "elev": 521
+    },
+    {
+      "km": 0.8,
+      "elev": 559
+    },
+    {
+      "km": 1.2,
+      "elev": 580
+    },
+    {
+      "km": 1.6,
+      "elev": 622
+    },
+    {
+      "km": 2.1,
+      "elev": 657
+    },
+    {
+      "km": 2.5,
+      "elev": 680
+    },
+    {
+      "km": 2.7,
+      "elev": 694
+    },
+    {
+      "km": 2.8,
+      "elev": 688
+    },
+    {
+      "km": 3.2,
+      "elev": 661
+    },
+    {
+      "km": 3.7,
+      "elev": 634
+    },
+    {
+      "km": 4.1,
+      "elev": 589
+    },
+    {
+      "km": 4.5,
+      "elev": 562
+    },
+    {
+      "km": 4.9,
+      "elev": 534
+    },
+    {
+      "km": 5.3,
+      "elev": 485
+    },
+    {
+      "km": 5.4,
+      "elev": 468
+    }
+  ]
+}

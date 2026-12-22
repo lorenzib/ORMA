@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Casere di Maggio, Cremeno, where waymarked path 35 starts": "Casere di Maggio, Cremeno, dove parte il sentiero 35",
-  "Route map of La Foppa from Casere di Maggio: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Casere di Maggio a La Foppa: il tracciato e la salita, disegnati da ORMA",
+  "A grassy path climbing a rolling green meadow beside a wood, with mountains in the distance": "Un sentiero erboso che sale su un prato verde ondulato accanto a un bosco, con montagne in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Casere di Maggio (Cremeno), at about 816 m. The red and white signs for waymarked path 35 start here.": "Parti dalle Casere di Maggio (Cremeno), a circa 816 m. Qui partono i segnavia bianco-rossi del sentiero 35.",
   "Follow the signs for waymarked path 35 past Piazzola to La Foppa. Come back the same way.": "Segui i segnavia del sentiero 35 passando per Piazzola fino a La Foppa. Torna per la stessa via.",
   "Waymarked path 35 signs at Casere di Maggio; Piazzola; La Foppa; back the same way.": "Segnavia del sentiero 35 alle Casere di Maggio; Piazzola; La Foppa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows above Casere di Maggio": "Prati sopra Casere di Maggio"
 });

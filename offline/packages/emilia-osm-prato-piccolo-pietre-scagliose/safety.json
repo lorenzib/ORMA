@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-prato-piccolo-pietre-scagliose",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.33,
+    "ascentM": 129,
+    "highestPointM": 1649,
+    "expectedDuration": "1 h",
+    "difficulty": "Easy",
+    "shadePercent": 94
+  },
+  "trailhead": {
+    "lat": 44.549696,
+    "lng": 9.510296,
+    "label": "Prato Piccolo, where path 821F starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.2 km of path 821F is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prato Piccolo to Pietre Scagliose": "Da Prato Piccolo a Pietre Scagliose",
+    "Prato Piccolo, where path 821F starts": "Prato Piccolo, dove parte il sentiero 821F",
+    "About 0.2 km of path 821F is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,2 km del sentiero 821F sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

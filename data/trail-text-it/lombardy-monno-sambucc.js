@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Monno, where waymarked path 21 starts": "Monno, dove parte il sentiero 21",
-  "Route map of Sambùcc: its line and its climb, drawn by ORMA": "Mappa del percorso Sambùcc: il tracciato e la salita, disegnati da ORMA",
+  "The village of Monno and its church on a green slope among woods turning to autumn": "Il paese di Monno e la sua chiesa su un pendio verde tra boschi che si tingono d'autunno",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Monno, at about 1,071 m. The red and white signs for waymarked path 21 start here.": "Parti da Monno, a circa 1.071 m. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 across open slopes and pastures, past Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno and Dosso, and round back to Monno.": "Segui i segnavia del sentiero 21 su pendii aperti e pascoli, passando per Chiesa dei Santi Sebastiano e Fabiano, Bü de Pothzöl, Framonno e Dosso, e torna a Monno.",
   "Waymarked path 21 signs at Monno; Chiesa dei Santi Sebastiano e Fabiano; Bü de Pothzöl; Framonno; Dosso; back to Monno.": "Segnavia del sentiero 21 a Monno; Chiesa dei Santi Sebastiano e Fabiano; Bü de Pothzöl; Framonno; Dosso; ritorno a Monno.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monno on its sunny slope": "Monno sul suo versante soleggiato"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-valico-dei-solini-passo-alpicella",
+  "distanceKm": 8.5,
+  "ascentM": 211,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 568
+    },
+    {
+      "km": 0.7,
+      "elev": 600
+    },
+    {
+      "km": 1.3,
+      "elev": 594
+    },
+    {
+      "km": 1.9,
+      "elev": 636
+    },
+    {
+      "km": 2.6,
+      "elev": 685
+    },
+    {
+      "km": 3.2,
+      "elev": 712
+    },
+    {
+      "km": 3.9,
+      "elev": 749
+    },
+    {
+      "km": 4.4,
+      "elev": 740
+    },
+    {
+      "km": 4.6,
+      "elev": 750
+    },
+    {
+      "km": 5,
+      "elev": 716
+    },
+    {
+      "km": 5.7,
+      "elev": 682
+    },
+    {
+      "km": 6.3,
+      "elev": 649
+    },
+    {
+      "km": 7,
+      "elev": 620
+    },
+    {
+      "km": 7.6,
+      "elev": 600
+    },
+    {
+      "km": 8.3,
+      "elev": 570
+    },
+    {
+      "km": 8.5,
+      "elev": 568
+    }
+  ]
+}

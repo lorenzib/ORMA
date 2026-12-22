@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-corone-monte-zucchin",
+  "distanceKm": 12.3,
+  "ascentM": 750,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1000
+    },
+    {
+      "km": 0.9,
+      "elev": 979
+    },
+    {
+      "km": 1.6,
+      "elev": 931
+    },
+    {
+      "km": 1.9,
+      "elev": 960
+    },
+    {
+      "km": 2.8,
+      "elev": 936
+    },
+    {
+      "km": 3.8,
+      "elev": 985
+    },
+    {
+      "km": 4.5,
+      "elev": 1108
+    },
+    {
+      "km": 5.3,
+      "elev": 1321
+    },
+    {
+      "km": 5.5,
+      "elev": 1306
+    },
+    {
+      "km": 6.4,
+      "elev": 1182
+    },
+    {
+      "km": 7.3,
+      "elev": 1246
+    },
+    {
+      "km": 8.3,
+      "elev": 1064
+    },
+    {
+      "km": 9.2,
+      "elev": 975
+    },
+    {
+      "km": 10.1,
+      "elev": 955
+    },
+    {
+      "km": 11.1,
+      "elev": 957
+    },
+    {
+      "km": 12,
+      "elev": 1005
+    },
+    {
+      "km": 12.3,
+      "elev": 1000
+    }
+  ]
+}

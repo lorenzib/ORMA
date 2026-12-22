@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-balmalcore-piedilago",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.1,
+    "ascentM": 271,
+    "highestPointM": 807,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 46.253617,
+    "lng": 8.324657,
+    "label": "Balmalcore, Baceno, where waymarked path G002 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piedilago from Balmalcore": "Da Balmalcore a Piedilago",
+    "Balmalcore, Baceno, where waymarked path G002 starts": "Balmalcore, Baceno, dove parte il sentiero G002",
+    "About 39% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 39% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 80 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

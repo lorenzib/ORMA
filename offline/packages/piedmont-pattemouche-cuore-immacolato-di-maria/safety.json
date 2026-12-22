@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pattemouche-cuore-immacolato-di-maria",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 280,
+    "highestPointM": 1858,
+    "expectedDuration": "2 h",
+    "difficulty": "Hard",
+    "shadePercent": 7
+  },
+  "trailhead": {
+    "lat": 44.990325,
+    "lng": 6.921001,
+    "label": "Pattemouche, Pragelato, where waymarked path 379A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cuore Immacolato di Maria from Pattemouche": "Da Pattemouche al Cuore Immacolato di Maria",
+    "Pattemouche, Pragelato, where waymarked path 379A starts": "Pattemouche, Pragelato, dove parte il sentiero 379A",
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

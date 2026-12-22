@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes, with stretches of quiet lane": "Sentiero di montagna su pascoli e pendii aperti, con tratti di stradina tranquilla",
   "The car park at Rifugio Tolazzi": "Il parcheggio del Rifugio Tolazzi",
-  "Route map of Passo Volaia from Rifugio Tolazzi: its line and its climb, drawn by ORMA": "Mappa del percorso Passo Volaia da Rifugio Tolazzi: il tracciato e la salita, disegnati da ORMA",
+  "A rocky path climbing through grass and boulders between grey limestone walls": "Un sentiero roccioso che sale tra erba e massi fra pareti calcaree grigie",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Rifugio Tolazzi (about 1,384 m), where CAI path 144 begins.": "Parti dal parcheggio del Rifugio Tolazzi (circa 1.384 m), dove inizia il sentiero CAI 144.",
   "Follow the red and white signs for CAI path 144 towards Passo Volaia. On the way the path passes Pecol di Sopra after about 2.3 km and Rifugio Lambertenghi Romanin after about 2.7 km. It reaches Passo Volaia (about 1,952 m) after 3.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 144 in direzione del Passo Volaia. Lungo il percorso il sentiero passa per Pecol di Sopra dopo circa 2,3 km e per il Rifugio Lambertenghi Romanin dopo circa 2,7 km. Arriva al Passo Volaia (circa 1.952 m) dopo 3,1 km. Torna per la stessa via.",
   "CAI 144 signs from Rifugio Tolazzi; past Pecol di Sopra; past Rifugio Lambertenghi Romanin; on to Passo Volaia; back the same way.": "Segnavia CAI 144 dal Rifugio Tolazzi; oltre Pecol di Sopra; oltre il Rifugio Lambertenghi Romanin; fino al Passo Volaia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stony path up towards the Passo Volaia": "Il sentiero sassoso verso il Passo Volaia"
 });

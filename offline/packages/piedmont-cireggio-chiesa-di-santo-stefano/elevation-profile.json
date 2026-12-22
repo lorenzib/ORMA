@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cireggio-chiesa-di-santo-stefano",
+  "distanceKm": 5.7,
+  "ascentM": 505,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 368
+    },
+    {
+      "km": 0.4,
+      "elev": 466
+    },
+    {
+      "km": 0.9,
+      "elev": 530
+    },
+    {
+      "km": 1.3,
+      "elev": 636
+    },
+    {
+      "km": 1.7,
+      "elev": 730
+    },
+    {
+      "km": 2.1,
+      "elev": 828
+    },
+    {
+      "km": 2.6,
+      "elev": 840
+    },
+    {
+      "km": 2.8,
+      "elev": 874
+    },
+    {
+      "km": 2.9,
+      "elev": 862
+    },
+    {
+      "km": 3.4,
+      "elev": 833
+    },
+    {
+      "km": 3.8,
+      "elev": 764
+    },
+    {
+      "km": 4.2,
+      "elev": 690
+    },
+    {
+      "km": 4.7,
+      "elev": 557
+    },
+    {
+      "km": 5.1,
+      "elev": 494
+    },
+    {
+      "km": 5.5,
+      "elev": 396
+    },
+    {
+      "km": 5.7,
+      "elev": 368
+    }
+  ]
+}

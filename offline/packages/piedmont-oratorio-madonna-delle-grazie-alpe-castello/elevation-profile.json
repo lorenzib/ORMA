@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oratorio-madonna-delle-grazie-alpe-castello",
+  "distanceKm": 6.3,
+  "ascentM": 748,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 556
+    },
+    {
+      "km": 0.5,
+      "elev": 652
+    },
+    {
+      "km": 1,
+      "elev": 791
+    },
+    {
+      "km": 1.4,
+      "elev": 951
+    },
+    {
+      "km": 1.9,
+      "elev": 1097
+    },
+    {
+      "km": 2.4,
+      "elev": 1129
+    },
+    {
+      "km": 2.9,
+      "elev": 1226
+    },
+    {
+      "km": 3.1,
+      "elev": 1284
+    },
+    {
+      "km": 3.2,
+      "elev": 1244
+    },
+    {
+      "km": 3.7,
+      "elev": 1166
+    },
+    {
+      "km": 4.2,
+      "elev": 1114
+    },
+    {
+      "km": 4.7,
+      "elev": 1009
+    },
+    {
+      "km": 5.2,
+      "elev": 852
+    },
+    {
+      "km": 5.6,
+      "elev": 721
+    },
+    {
+      "km": 6.1,
+      "elev": 588
+    },
+    {
+      "km": 6.3,
+      "elev": 556
+    }
+  ]
+}

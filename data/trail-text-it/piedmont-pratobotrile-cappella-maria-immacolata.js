@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pratobotrile, Condove, where CAI path 552A starts": "Pratobotrile, Condove, dove parte il sentiero CAI 552A",
-  "Route map of Cappella Maria Immacolata from Pratobotrile: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pratobotrile alla Cappella Maria Immacolata: il tracciato e la salita, disegnati da ORMA",
+  "A small pale chapel with a round window, in a sunny grassy clearing beside a stone house and trees": "Una piccola cappella chiara con un rosone, in una radura erbosa al sole accanto a una casa di pietra e agli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pratobotrile (Condove), at about 1,037 m. The red and white signs for CAI path 552A start here.": "Parti da Pratobotrile (Condove), a circa 1.037 m. Qui partono i segnavia bianco-rossi del sentiero CAI 552A.",
   "Follow the signs for CAI path 552A past Cappella Maria Immacolata, Case Breri Inferiori and Le Muande to Cappella Maria Immacolata. Come back the same way.": "Segui i segnavia del sentiero CAI 552A passando per Cappella Maria Immacolata, Case Breri Inferiori e Le Muande fino alla Cappella Maria Immacolata. Torna per la stessa via.",
   "CAI path 552A signs at Pratobotrile; Cappella Maria Immacolata; Case Breri Inferiori; Le Muande; Cappella Maria Immacolata; back the same way.": "Segnavia del sentiero CAI 552A a Pratobotrile; Cappella Maria Immacolata; Case Breri Inferiori; Le Muande; Cappella Maria Immacolata; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cappella Maria Immacolata at Pratobotrile": "La cappella di Maria Immacolata a Pratobotrile"
 });

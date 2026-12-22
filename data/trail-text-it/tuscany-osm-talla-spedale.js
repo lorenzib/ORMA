@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 2,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Talla, where path 950 starts": "Talla, dove parte il sentiero 950",
-  "Route map of Talla to Spedale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Talla a Spedale: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track between grassy banks and trees in soft late-summer light": "Una pista di ghiaia tra scarpate erbose e alberi nella luce morbida di fine estate",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Talla. Path 950 starts here: follow its red and white waymarks.": "Parti da Talla. Il sentiero 950 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 950 to Spedale. Come back the same way.": "Segui i segnavia del sentiero 950 fino a Spedale. Torna per la stessa via.",
   "Path 950 waymarks from Talla; Spedale; back the same way.": "Segnavia del sentiero 950 da Talla; Spedale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track from Talla towards Spedale": "La pista da Talla verso Spedale"
 });

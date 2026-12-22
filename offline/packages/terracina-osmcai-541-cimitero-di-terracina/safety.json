@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terracina-osmcai-541-cimitero-di-terracina",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.8,
+    "ascentM": 516,
+    "highestPointM": 540,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 41.300949,
+    "lng": 13.259765,
+    "label": "The car park at Cimitero di Terracina"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Terracina asks for dogs on a lead in places open to the public.",
+    "About 2.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "About 2.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sentiero Emilio Selvaggi loop from Cimitero di Terracina": "Anello Sentiero Emilio Selvaggi da Cimitero di Terracina",
+    "The car park at Cimitero di Terracina": "Il parcheggio del Cimitero di Terracina",
+    "Terracina asks for dogs on a lead in places open to the public.": "Terracina chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
+    "About 2.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "About 2.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

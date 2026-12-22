@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-salutio-loop",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "One way",
+    "distanceKm": 8.27,
+    "ascentM": 618,
+    "highestPointM": 888,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.62331,
+    "lng": 11.820547,
+    "label": "Salutio, where path 934 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.6 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Salutio loop": "Anello di Salutio",
+    "Salutio, where path 934 starts": "Salutio, dove parte il sentiero 934",
+    "About 1.6 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,6 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}
