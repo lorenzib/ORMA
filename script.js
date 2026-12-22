@@ -248,8 +248,9 @@ let liOpenedByLink = false;
   try {
     const reader = window.DoloPawsDiscoveryState;
     const params = new URLSearchParams(window.location.search);
-    const known = ['search', 'distance', 'terrain', 'heat', 'shade', 'water', 'duration', 'minMatch', 'theme', 'collection', 'risk'];
+    const known = ['search', 'distance', 'terrain', 'heat', 'shade', 'water', 'duration', 'minMatch', 'theme', 'collection', 'risk', 'inseason'];
     if(!reader || typeof reader.normalize !== 'function' || !known.some(key => params.has(key))) return;
+    if(params.get('inseason') === '1') liInSeasonOnly = true;
     const state = reader.normalize(params);
     if(state.search) liQuery = state.search;
     if(['u5', '5to10', '10p'].includes(state.distance)) liFilters.dist = state.distance;
@@ -271,6 +272,30 @@ let liOpenedByLink = false;
     showFullList = true;
   } catch(error){ /* a bad link opens the plain list */ }
 })();
+// The filters are written back to the address with the keys read above, so a
+// reload, a shared link and "back" from a walk open the same list (audit,
+// 20 Dec 2026). The address is replaced, never pushed: Back is not affected.
+function liFilterAddress(search){
+  const params = new URLSearchParams(search || '');
+  ['distance', 'terrain', 'heat', 'shade', 'water', 'duration', 'minMatch', 'risk', 'inseason'].forEach(key => params.delete(key));
+  if(liFilters.dist !== 'any') params.set('distance', liFilters.dist);
+  if(liFilters.terrain !== 'any') params.set('terrain', liFilters.terrain);
+  if(liFilters.shade === '40' || liFilters.shade === '60') params.set('heat', 'shade-' + liFilters.shade);
+  if(liFilters.water) params.set('water', '1');
+  if(liFilters.duration === 'multi') params.set('duration', 'multi');
+  if(liFilters.minMatch > 0) params.set('minMatch', String(liFilters.minMatch));
+  if(liFilters.risk !== 'any') params.set('risk', liFilters.risk);
+  if(liInSeasonOnly) params.set('inseason', '1');
+  const text = params.toString();
+  return text ? '?' + text : '';
+}
+function liWriteAddressState(){
+  try {
+    const next = liFilterAddress(window.location.search);
+    if(next === (window.location.search || '')) return;
+    window.history.replaceState(window.history.state, '', (window.location.pathname || '/') + next + (window.location.hash || ''));
+  } catch(error){}
+}
 // Whether the dog the list is ranked for may ride an open chairlift: declared
 // safe in the profile and light enough to be held. Everything else hides
 // chairlift-assisted routes from the list; the trail page still explains why.
@@ -4105,6 +4130,7 @@ async function renderReturningHomepage(profile, options = {}){
   refreshLiBellBadge();
   renderLiControls();
   liRenderLocationContext(profile);
+  liWriteAddressState();
 
   // Do not calculate, display, map, or remember a personalised match until
   // the owner has supplied an explicit geographic context.
@@ -4303,7 +4329,8 @@ async function renderReturningHomepage(profile, options = {}){
   // or the thumbnail (which locates the trail on the map instead).
   listEl.querySelectorAll('.li-row').forEach(row => {
     row.addEventListener('click', (e) => {
-      if(e.target.closest('a, button, .photo')) return;
+      if(e.target.closest('a, button')) return;
+      if(e.target.closest('.photo') && !liAppExplore()) return;
       const trail = trails.find(item => item.id === row.dataset.id);
       warmTrailDetail(trail);
       window.location.href = liTrailHref(row.dataset.id);
@@ -4346,6 +4373,9 @@ async function renderReturningHomepage(profile, options = {}){
 
   listEl.querySelectorAll('.photo[data-trail-id]').forEach(el => {
     el.addEventListener('click', () => {
+      // On phones and in the app the card's own On the map button does this,
+      // and the photo opens the walk with the rest of the card.
+      if(liAppExplore()) return;
       focusMapOnTrail(el.dataset.trailId, displayList);
     });
   });
