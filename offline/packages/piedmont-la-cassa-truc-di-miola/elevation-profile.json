@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-cassa-truc-di-miola",
+  "distanceKm": 10.4,
+  "ascentM": 611,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 345
+    },
+    {
+      "km": 0.8,
+      "elev": 380
+    },
+    {
+      "km": 1.6,
+      "elev": 472
+    },
+    {
+      "km": 2.4,
+      "elev": 573
+    },
+    {
+      "km": 3,
+      "elev": 669
+    },
+    {
+      "km": 3.8,
+      "elev": 576
+    },
+    {
+      "km": 4.6,
+      "elev": 452
+    },
+    {
+      "km": 5.4,
+      "elev": 408
+    },
+    {
+      "km": 6.2,
+      "elev": 523
+    },
+    {
+      "km": 7,
+      "elev": 660
+    },
+    {
+      "km": 7.2,
+      "elev": 677
+    },
+    {
+      "km": 7.8,
+      "elev": 608
+    },
+    {
+      "km": 8.5,
+      "elev": 509
+    },
+    {
+      "km": 9.4,
+      "elev": 390
+    },
+    {
+      "km": 10.1,
+      "elev": 360
+    },
+    {
+      "km": 10.4,
+      "elev": 345
+    }
+  ]
+}

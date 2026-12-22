@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-casa-malpensata-viganate",
+  "distanceKm": 7.8,
+  "ascentM": 407,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 538
+    },
+    {
+      "km": 0.6,
+      "elev": 543
+    },
+    {
+      "km": 1.2,
+      "elev": 646
+    },
+    {
+      "km": 1.8,
+      "elev": 744
+    },
+    {
+      "km": 2.4,
+      "elev": 751
+    },
+    {
+      "km": 3,
+      "elev": 730
+    },
+    {
+      "km": 3.5,
+      "elev": 742
+    },
+    {
+      "km": 4.1,
+      "elev": 751
+    },
+    {
+      "km": 4.7,
+      "elev": 738
+    },
+    {
+      "km": 5.2,
+      "elev": 755
+    },
+    {
+      "km": 5.7,
+      "elev": 776
+    },
+    {
+      "km": 5.9,
+      "elev": 757
+    },
+    {
+      "km": 6.4,
+      "elev": 671
+    },
+    {
+      "km": 7,
+      "elev": 584
+    },
+    {
+      "km": 7.4,
+      "elev": 516
+    },
+    {
+      "km": 7.6,
+      "elev": 543
+    },
+    {
+      "km": 7.8,
+      "elev": 538
+    }
+  ]
+}

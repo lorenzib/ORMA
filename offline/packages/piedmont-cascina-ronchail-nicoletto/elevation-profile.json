@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-ronchail-nicoletto",
+  "distanceKm": 5.1,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 493
+    },
+    {
+      "km": 0.2,
+      "elev": 492
+    },
+    {
+      "km": 0.4,
+      "elev": 497
+    },
+    {
+      "km": 0.8,
+      "elev": 533
+    },
+    {
+      "km": 1.2,
+      "elev": 590
+    },
+    {
+      "km": 1.6,
+      "elev": 649
+    },
+    {
+      "km": 1.9,
+      "elev": 737
+    },
+    {
+      "km": 2.3,
+      "elev": 821
+    },
+    {
+      "km": 2.5,
+      "elev": 880
+    },
+    {
+      "km": 2.7,
+      "elev": 853
+    },
+    {
+      "km": 3,
+      "elev": 767
+    },
+    {
+      "km": 3.4,
+      "elev": 682
+    },
+    {
+      "km": 3.8,
+      "elev": 617
+    },
+    {
+      "km": 4.2,
+      "elev": 546
+    },
+    {
+      "km": 4.6,
+      "elev": 502
+    },
+    {
+      "km": 5,
+      "elev": 493
+    },
+    {
+      "km": 5.1,
+      "elev": 493
+    }
+  ]
+}

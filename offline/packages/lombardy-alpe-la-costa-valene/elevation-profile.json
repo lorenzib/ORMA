@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-alpe-la-costa-valene",
+  "distanceKm": 4.6,
+  "ascentM": 318,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1628
+    },
+    {
+      "km": 0.4,
+      "elev": 1589
+    },
+    {
+      "km": 0.7,
+      "elev": 1546
+    },
+    {
+      "km": 1.1,
+      "elev": 1509
+    },
+    {
+      "km": 1.4,
+      "elev": 1470
+    },
+    {
+      "km": 1.8,
+      "elev": 1420
+    },
+    {
+      "km": 2.1,
+      "elev": 1358
+    },
+    {
+      "km": 2.3,
+      "elev": 1310
+    },
+    {
+      "km": 2.4,
+      "elev": 1358
+    },
+    {
+      "km": 2.8,
+      "elev": 1431
+    },
+    {
+      "km": 3.1,
+      "elev": 1470
+    },
+    {
+      "km": 3.5,
+      "elev": 1508
+    },
+    {
+      "km": 3.8,
+      "elev": 1545
+    },
+    {
+      "km": 4.2,
+      "elev": 1589
+    },
+    {
+      "km": 4.5,
+      "elev": 1616
+    },
+    {
+      "km": 4.6,
+      "elev": 1628
+    }
+  ]
+}
