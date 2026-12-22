@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of path 609 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,2 km del sentiero 609 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Torriglia, where path 609 starts": "Torriglia, dove parte il sentiero 609",
-  "Route map of Torriglia to Cappella di Garaventa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torriglia alla Cappella di Garaventa: il tracciato e la salita, disegnati da ORMA",
+  "A wide view over rolling wooded hills and valleys under a pale sky": "Un’ampia vista su colline boscose e valli ondulate sotto un cielo chiaro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Torriglia. Path 609 starts here: follow its red and white waymarks.": "Parti da Torriglia. Il sentiero 609 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 609 to Cappella di Garaventa. Come back the same way.": "Segui i segnavia del sentiero 609 fino alla Cappella di Garaventa. Torna per la stessa via.",
   "Path 609 waymarks from Torriglia; Cappella di Garaventa; back the same way.": "Segnavia del sentiero 609 da Torriglia; Cappella di Garaventa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The green hills around Torriglia, where the walk goes": "Le colline verdi intorno a Torriglia, dove passa la passeggiata"
 });

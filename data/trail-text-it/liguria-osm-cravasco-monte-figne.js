@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia",
   "Path": "Sentiero",
   "Cravasco, where path 255C starts": "Cravasco, dove parte il sentiero 255C",
-  "Route map of Cravasco to Monte Figne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cravasco al Monte Figne: il tracciato e la salita, disegnati da ORMA",
+  "A bare rocky mountain above a grassy slope under a clear blue sky": "Una montagna rocciosa e spoglia sopra un pendio erboso sotto un cielo sereno",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cravasco. Path 255C starts here: follow its red and white waymarks.": "Parti da Cravasco. Il sentiero 255C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 255C past Passo Mezzano to Monte Figne. Come back the same way.": "Segui i segnavia del sentiero 255C, passando Passo Mezzano, fino al Monte Figne. Torna per la stessa via.",
   "Path 255C waymarks from Cravasco; Passo Mezzano; Monte Figne; back the same way.": "Segnavia del sentiero 255C da Cravasco; Passo Mezzano; Monte Figne; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Taccone in the Val Polcevera hills, near the walk": "Il Monte Taccone tra i monti della Val Polcevera, vicino alla passeggiata"
 });

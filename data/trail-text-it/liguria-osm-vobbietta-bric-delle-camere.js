@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Vobbietta, where path 508 starts": "Vobbietta, dove parte il sentiero 508",
-  "Route map of Vobbietta to Bric delle Camere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vobbietta al Bric delle Camere: il tracciato e la salita, disegnati da ORMA",
+  "A small hilltop village above dense woods, with a mountain silhouetted in hazy light": "Un piccolo paese in cima a un colle sopra fitti boschi, con una montagna in controluce nella foschia",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Vobbietta. Path 508 starts here: follow its red and white waymarks.": "Parti da Vobbietta. Il sentiero 508 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 508 to Bric delle Camere. Come back the same way.": "Segui i segnavia del sentiero 508 fino al Bric delle Camere. Torna per la stessa via.",
   "Path 508 waymarks from Vobbietta; Bric delle Camere; back the same way.": "Segnavia del sentiero 508 da Vobbietta; Bric delle Camere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Marmassana above its wooded hills in summer, near the walk": "Marmassana sopra le sue colline boscose in estate, vicino al percorso"
 });

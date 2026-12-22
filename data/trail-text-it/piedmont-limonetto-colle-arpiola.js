@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Limonetto, Limone Piemonte, where waymarked path L51 starts": "Limonetto, Limone Piemonte, dove parte il sentiero L51",
-  "Route map of Colle Arpiola from Limonetto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Limonetto al Colle Arpiola: il tracciato e la salita, disegnati da ORMA",
+  "A rocky peak rising above steep slopes thickly covered in green forest": "Una cima rocciosa che si alza sopra ripidi versanti coperti di fitto bosco verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Limonetto (Limone Piemonte), at about 1,335 m. The red and white signs for waymarked path L51 start here.": "Parti da Limonetto (Limone Piemonte), a circa 1.335 m. Qui partono i segnavia bianco-rossi del sentiero L51.",
   "Follow the signs for waymarked path L51 past Tetti Matlas, Patatouc Country House and Tetti Cortassa to Colle Arpiola. Come back the same way.": "Segui i segnavia del sentiero L51 passando per Tetti Matlas, Rifugio Posto Tappa GTA e Tetti Cortassa fino al Colle Arpiola. Torna per la stessa via.",
   "Waymarked path L51 signs at Limonetto; Tetti Matlas; Patatouc Country House; Tetti Cortassa; Colle Arpiola; back the same way.": "Segnavia del sentiero L51 a Limonetto; Tetti Matlas; Rifugio Posto Tappa GTA; Tetti Cortassa; Colle Arpiola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bric Castea seen from the Arpiola valley, which the walk follows": "Il Bric Castea visto dalla valle Arpiola, che la passeggiata segue"
 });

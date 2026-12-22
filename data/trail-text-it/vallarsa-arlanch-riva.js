@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "OSM marks about 230 m of the path each way as a mountain path (T2): wear proper shoes and take it slowly with your dog": "OSM segna circa 230 m del sentiero, a ogni passaggio, come sentiero di montagna (T2): porta scarpe adatte e procedi con calma insieme al cane",
   "Meadow and woodland paths": "Sentieri tra prati e boschi",
   "The hamlet of Arlanch in the Vallarsa, the published start": "La frazione di Arlanch in Vallarsa, la partenza ufficiale",
-  "Route map of From Arlanch to Riva di Vallarsa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Arlanch a Riva di Vallarsa: il tracciato e la salita, disegnati da ORMA",
+  "A white church with a bell tower among trees, with jagged peaks behind under a cloudy sky": "Una chiesa bianca con campanile tra gli alberi, con cime frastagliate dietro sotto un cielo nuvoloso",
   "Open through the meadows; some shade by the Leno and near the reservoir.": "Scoperto tra i prati; un po’ d’ombra lungo il Leno e vicino al bacino.",
   "Start in Arlanch, a hamlet of stone houses in the upper Vallarsa. From Rovereto take the SP89 Sinistra Leno to Aste, turn left for Anghebeni, and just past Sant’Anna turn right for Arlanch. There is a bus stop in Arlanch.": "Parti da Arlanch, frazione di case in pietra nell’alta Vallarsa. Da Rovereto percorri la SP89 Sinistra Leno fino ad Aste, svolta a sinistra per Anghebeni e, appena oltrepassata Sant’Anna, gira a destra per Arlanch. Ad Arlanch c’è una fermata degli autobus extraurbani.",
   "From the houses of Arlanch, with their old mill, follow the path up through the meadows to the Lago della Busa reservoir. From the lake go on along the upper Leno to Riva di Vallarsa, where the walk ends by the Museo della Civiltà Contadina. Come back the same way.": "Dalle case di Arlanch, con il vecchio mulino, segui il sentiero che sale tra i prati fino al bacino del Lago della Busa. Dal lago prosegui lungo l’alto corso del Leno fino a Riva di Vallarsa, dove la passeggiata termina vicino al Museo della Civiltà Contadina. Torna per la stessa via.",
   "Up from Arlanch through the meadows; the Lago della Busa reservoir; along the upper Leno to Riva di Vallarsa; back the same way.": "Su da Arlanch tra i prati; il bacino del Lago della Busa; lungo l’alto Leno fino a Riva di Vallarsa; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santi Pietro e Paolo at Raossi, in the Vallarsa": "La chiesa dei Santi Pietro e Paolo a Raossi, in Vallarsa"
 });

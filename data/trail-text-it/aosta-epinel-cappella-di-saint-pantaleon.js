@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Epinel, Cogne, where waymarked path 23 starts": "Epinel, Cogne, dove parte il sentiero 23",
-  "Route map of Cappella di Saint Pantaleon from Epinel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Epinel alla Cappella di Saint Pantaleon: il tracciato e la salita, disegnati da ORMA",
+  "A stone farm building on a broad grassy ridge under a pale, hazy sky": "Un edificio rurale in pietra su un ampio crinale erboso sotto un cielo chiaro e velato",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Epinel (Cogne), at about 1,486 m; there is a car park. The red and white signs for waymarked path 23 start here.": "Parti da Epinel (Cogne), a circa 1.486 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 23.",
   "Follow the signs for waymarked path 23 to Cappella di Saint Pantaleon. Come back the same way.": "Segui i segnavia del sentiero 23 fino alla Cappella di Saint Pantaleon. Torna per la stessa via.",
   "Waymarked path 23 signs at Epinel; Cappella di Saint Pantaleon; back the same way.": "Segnavia del sentiero 23 a Epinel; Cappella di Saint Pantaleon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Arpisson farm on the high pastures above Gimillan, near the walk": "L’alpeggio di Arpisson sui pascoli alti sopra Gimillan, vicino alla passeggiata"
 });

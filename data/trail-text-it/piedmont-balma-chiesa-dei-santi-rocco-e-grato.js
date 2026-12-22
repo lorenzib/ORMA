@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 60 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 60 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Balma, Campiglia Cervo, where waymarked path E89 starts": "Balma, Campiglia Cervo, dove parte il sentiero E89",
-  "Route map of Chiesa dei Santi Rocco e Grato from Balma: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Balma alla Chiesa dei Santi Rocco e Grato: il tracciato e la salita, disegnati da ORMA",
+  "A row of houses on a steep forested hillside in the Cervo valley": "Una fila di case su un ripido versante boscoso in Valle Cervo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Balma (Campiglia Cervo), at about 696 m; there is a car park. The red and white signs for waymarked path E89 start here.": "Parti dalla Balma (Campiglia Cervo), a circa 696 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero E89.",
   "Follow the signs for waymarked path E89 past Albertazzi and Ballada to Chiesa dei Santi Rocco e Grato. Come back the same way.": "Segui i segnavia del sentiero E89 passando per Albertazzi e Ballada fino alla Chiesa dei Santi Rocco e Grato. Torna per la stessa via.",
   "Waymarked path E89 signs at Balma; Albertazzi; Ballada; Chiesa dei Santi Rocco e Grato; back the same way.": "Segnavia del sentiero E89 alla Balma; Albertazzi; Ballada; Chiesa dei Santi Rocco e Grato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Quittengo on its wooded slope, near the walk": "Quittengo sul suo versante boscoso, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ronchi, Varallo, where waymarked path 632 starts": "Ronchi, Varallo, dove parte il sentiero 632",
-  "Route map of Alpe Lincé from Ronchi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronchi all’Alpe Lincé: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel with a white porch on a sunny meadow, backed by a dark spruce forest": "Una piccola cappella di pietra con portico bianco su un prato soleggiato, davanti a un fitto bosco di abeti",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ronchi (Varallo), at about 895 m; there is a car park. The red and white signs for waymarked path 632 start here.": "Parti da Ronchi (Varallo), a circa 895 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 632.",
   "Follow the signs for waymarked path 632 past Oratorio della Madonna delle pecore, Colma Ballano and Piana di Morondo to Alpe Lincé. Come back the same way.": "Segui i segnavia del sentiero 632 passando per Oratorio della Madonna delle pecore, Colma Ballano e Piana di Morondo fino all’Alpe Lincé. Torna per la stessa via.",
   "Waymarked path 632 signs at Ronchi; Oratorio della Madonna delle pecore; Colma Ballano; Piana di Morondo; Alpe Lincé; back the same way.": "Segnavia del sentiero 632 a Ronchi; Oratorio della Madonna delle pecore; Colma Ballano; Piana di Morondo; Alpe Lincé; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of the Madonna delle Pecore, beside the walk": "L’oratorio della Madonna delle Pecore, lungo la camminata"
 });

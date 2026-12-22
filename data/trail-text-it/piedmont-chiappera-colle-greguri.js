@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chiappera, Acceglio, where CAI path T12 starts": "Chiappera, Acceglio, dove parte il sentiero CAI T12",
-  "Route map of Colle Greguri from Chiappera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiappera al Colle Greguri: il tracciato e la salita, disegnati da ORMA",
+  "A green valley meadow with scattered trees below a sharp rock spire and tall cliffs, under a blue sky": "Un prato verde di fondovalle con alberi sparsi sotto una guglia rocciosa e alte pareti, sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiappera (Acceglio), at about 1,614 m. The red and white signs for CAI path T12 start here.": "Parti da Chiappera (Acceglio), a circa 1.614 m. Qui partono i segnavia bianco-rossi del sentiero CAI T12.",
   "Follow the signs for CAI path T12 past Chiesa di Santa Margherita and Grange Agnelli to Colle Greguri. Come back the same way.": "Segui i segnavia del sentiero CAI T12 passando per Chiesa di Santa Margherita e Grange Agnelli fino al Colle Greguri. Torna per la stessa via.",
   "CAI path T12 signs at Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; back the same way.": "Segnavia del sentiero CAI T12 a Chiappera; Chiesa di Santa Margherita; Grange Agnelli; Colle Greguri; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Maurin valley and Rocca Provenzale near Chiappera, where the walk starts out": "Il vallone del Maurin e la Rocca Provenzale vicino a Chiappera, dove parte la passeggiata"
 });

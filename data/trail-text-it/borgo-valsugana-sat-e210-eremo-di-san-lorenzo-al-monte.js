@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Parcheggio Locanda al Legno at Sella": "Parcheggio Locanda al Legno alla Sella",
-  "Route map of Eremo di San Lorenzo al Monte from Sella: its line and its climb, drawn by ORMA": "Mappa del percorso Eremo di San Lorenzo al Monte da Sella: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church with an open bell cote on a grassy slope, surrounded by trees": "Una piccola chiesa in pietra con campanile a vela su un pendio erboso, circondata da alberi",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Sella (about 842 m), where SAT path 210 begins.": "Parti dal parcheggio della Sella (circa 842 m), dove inizia il sentiero SAT 210.",
   "Follow the red and white signs for SAT path 210 towards Eremo di San Lorenzo al Monte. It reaches Eremo di San Lorenzo al Monte (about 1,164 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 210 in direzione dell'Eremo di San Lorenzo al Monte. Arriva all'Eremo di San Lorenzo al Monte (circa 1.164 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 210 signs from Sella; on to Eremo di San Lorenzo al Monte; back the same way.": "Segnavia SAT 210 dalla Sella; fino all'Eremo di San Lorenzo al Monte; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Lorenzo at the hermitage, which the walk reaches": "La chiesa di San Lorenzo all’eremo, a cui arriva la passeggiata"
 });

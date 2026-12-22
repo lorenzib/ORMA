@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Liarey, Morgex, where waymarked path 8 starts": "Liarey, Morgex, dove parte il sentiero 8",
-  "Route map of Morgex from Liarey: its line and its climb, drawn by ORMA": "Mappa del percorso Da Liarey a Morgex: il tracciato e la salita, disegnati da ORMA",
+  "A rushing river beside a green meadow, with snowy Mont Blanc peaks rising at the end of the valley": "Un fiume impetuoso accanto a un prato verde, con le cime innevate del Monte Bianco in fondo alla valle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Liarey (Morgex), at about 921 m; there is a car park. The red and white signs for waymarked path 8 start here.": "Parti da Liarey (Morgex), a circa 921 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 8.",
   "Follow the signs for waymarked path 8 to Morgex. Come back the same way.": "Segui i segnavia del sentiero 8 fino a Morgex. Torna per la stessa via.",
   "Waymarked path 8 signs at Liarey; Morgex; back the same way.": "Segnavia del sentiero 8 a Liarey; Morgex; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mont Blanc seen from Morgex, above the valley the walk overlooks": "Il Monte Bianco visto da Morgex, sopra la valle su cui si affaccia la passeggiata"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cascina Oro, Civate, where waymarked path 11 starts": "Cascina Oro, Civate, dove parte il sentiero 11",
-  "Route map of Rifugio SEC Marisa Consigliere from Cascina Oro: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cascina Oro al Rifugio SEC Marisa Consigliere: il tracciato e la salita, disegnati da ORMA",
+  "A long green mountain ridge at sunset with a small hut below a summit and rocky peaks beyond": "Una lunga cresta verde al tramonto con un piccolo rifugio sotto la cima e vette rocciose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cascina Oro (Civate), at about 376 m. The red and white signs for waymarked path 11 start here.": "Parti dalla Cascina Oro (Civate), a circa 376 m. Qui partono i segnavia bianco-rossi del sentiero 11.",
   "Follow the signs for waymarked path 11 past Linate, Sason, Pater and Prà Spino to Rifugio SEC Marisa Consigliere. Come back the same way.": "Segui i segnavia del sentiero 11 passando per Linate, Sason, Pater e Prà Spino fino al Rifugio SEC Marisa Consigliere. Torna per la stessa via.",
   "Waymarked path 11 signs at Cascina Oro; Linate; Sason; Pater; Prà Spino; Rifugio SEC Marisa Consigliere; back the same way.": "Segnavia del sentiero 11 alla Cascina Oro; Linate; Sason; Pater; Prà Spino; Rifugio SEC Marisa Consigliere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The ridge of Monte Cornizzolo with the Rifugio SEC, the hut the walk reaches": "La cresta del Monte Cornizzolo con il Rifugio SEC, il rifugio dove arriva la passeggiata"
 });

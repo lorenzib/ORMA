@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Borgata Colle Braida, Valgioie, where waymarked path 503A starts": "Borgata Colle Braida, Valgioie, dove parte il sentiero 503A",
-  "Route map of Croce Rossa from Borgata Colle Braida: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Colle Braida alla Croce Rossa: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a bell cote, set among bushes and a stone wall": "Una piccola cappella bianca con campanile a vela, tra cespugli e un muro in pietra",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Borgata Colle Braida (Valgioie), at about 1,009 m. The red and white signs for waymarked path 503A start here.": "Parti da Borgata Colle Braida (Valgioie), a circa 1.009 m. Qui partono i segnavia bianco-rossi del sentiero 503A.",
   "Follow the signs for waymarked path 503A past Cappella di Santa Rosa da Lima, Colle Braida, Prese di Gianot and Cappella della Madonna della Neve to Croce Rossa. Come back the same way.": "Segui i segnavia del sentiero 503A passando per Cappella di Santa Rosa da Lima, Colle Braida, Prese di Gianot e Cappella della Madonna della Neve fino alla Croce Rossa. Torna per la stessa via.",
   "Waymarked path 503A signs at Borgata Colle Braida; Cappella di Santa Rosa da Lima; Colle Braida; Prese di Gianot; Cappella della Madonna della Neve; Croce Rossa; back the same way.": "Segnavia del sentiero 503A a Borgata Colle Braida; Cappella di Santa Rosa da Lima; Colle Braida; Prese di Gianot; Cappella della Madonna della Neve; Croce Rossa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna della Neve at Basinatto, which the walk passes": "La cappella della Madonna della Neve a Basinatto, lungo la passeggiata"
 });

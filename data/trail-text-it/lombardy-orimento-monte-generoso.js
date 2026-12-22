@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Orimento, Centro Valle Intelvi, where waymarked path 951 starts": "Orimento, Centro Valle Intelvi, dove parte il sentiero 951",
-  "Route map of Monte Generoso from Orimento: its line and its climb, drawn by ORMA": "Mappa del percorso Da Orimento al Monte Generoso: il tracciato e la salita, disegnati da ORMA",
+  "A narrow footpath through golden grass along an open ridge, under white clouds": "Uno stretto sentiero tra l’erba dorata lungo un crinale aperto, sotto nuvole bianche",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Orimento (Centro Valle Intelvi), at about 1,279 m. The red and white signs for waymarked path 951 start here.": "Parti da Orimento (Centro Valle Intelvi), a circa 1.279 m. Qui partono i segnavia bianco-rossi del sentiero 951.",
   "Follow the signs for waymarked path 951 past Bocchetta d'Orimento, Alpeggio delle coccole and Alpe Pesció di mezzo to Monte Generoso. Come back the same way.": "Segui i segnavia del sentiero 951 passando per Bocchetta d'Orimento, Alpeggio delle coccole e Alpe Pesció di mezzo fino al Monte Generoso. Torna per la stessa via.",
   "Waymarked path 951 signs at Orimento; Bocchetta d'Orimento; Alpeggio delle coccole; Alpe Pesció di mezzo; Monte Generoso; back the same way.": "Segnavia del sentiero 951 a Orimento; Bocchetta d'Orimento; Alpeggio delle coccole; Alpe Pesció di mezzo; Monte Generoso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path between Alpe d’Orimento and Monte Generoso": "Il sentiero tra l’Alpe d’Orimento e il Monte Generoso"
 });

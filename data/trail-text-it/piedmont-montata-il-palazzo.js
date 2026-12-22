@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Montata, Varallo, where waymarked path 565 starts": "Montata, Varallo, dove parte il sentiero 565",
-  "Route map of Il Palazzo from Montata: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montata al Palazzo: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone houses on a hillside of autumn trees, under a grey cloudy sky": "Un gruppo di case in pietra su un versante di alberi autunnali, sotto un cielo grigio e nuvoloso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Montata (Varallo), at about 881 m. The red and white signs for waymarked path 565 start here.": "Parti da Montata (Varallo), a circa 881 m. Qui partono i segnavia bianco-rossi del sentiero 565.",
   "Follow the signs for waymarked path 565 past Cascina Magnova, San Gaudenzio, Erbareti and Alpe Giona to Il Palazzo. Come back the same way.": "Segui i segnavia del sentiero 565 passando per Cascina Magnova, San Gaudenzio, Erbareti e Alpe Giona fino al Palazzo. Torna per la stessa via.",
   "Waymarked path 565 signs at Montata; Cascina Magnova; San Gaudenzio; Erbareti; Alpe Giona; Il Palazzo; back the same way.": "Segnavia del sentiero 565 a Montata; Cascina Magnova; San Gaudenzio; Erbareti; Alpe Giona; Il Palazzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Erbareti on its wooded hillside in autumn, on the walk": "Il nucleo di Erbareti sul suo versante boscoso in autunno, lungo la passeggiata"
 });

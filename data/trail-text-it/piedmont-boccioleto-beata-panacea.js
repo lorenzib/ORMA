@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Boccioleto, where waymarked path 372 starts": "Boccioleto, dove parte il sentiero 372",
-  "Route map of Beata Panacea from Boccioleto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boccioleto a Beata Panacea: il tracciato e la salita, disegnati da ORMA",
+  "A tall rock pinnacle rising from a forested ridge against a pale sky": "Un alto pinnacolo di roccia che si alza da un crinale boscoso contro un cielo chiaro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Boccioleto, at about 642 m; there is a car park. The red and white signs for waymarked path 372 start here.": "Parti da Boccioleto, a circa 642 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 372.",
   "Follow the signs for waymarked path 372 past San Quirico e Iulitta, Trà dell'Asino, Colma and Fontana di Cavurgo to Beata Panacea. Come back the same way.": "Segui i segnavia del sentiero 372 passando per San Quirico e Iulitta, Trà dell'Asino, Colma e Fontana di Cavurgo fino a Beata Panacea. Torna per la stessa via.",
   "Waymarked path 372 signs at Boccioleto; San Quirico e Iulitta; Trà dell'Asino; Colma; Fontana di Cavurgo; Beata Panacea; back the same way.": "Segnavia del sentiero 372 a Boccioleto; San Quirico e Iulitta; Trà dell'Asino; Colma; Fontana di Cavurgo; Beata Panacea; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torre delle Giavine rock pinnacle above Boccioleto, near the walk": "Il pinnacolo roccioso della Torre delle Giavine sopra Boccioleto, vicino al percorso"
 });

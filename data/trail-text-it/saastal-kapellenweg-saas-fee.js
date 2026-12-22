@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The old path has stone steps and is slippery when wet: keep your dog close": "Il vecchio sentiero ha gradini di pietra ed è scivoloso col bagnato: tieni il cane vicino",
   "Old stone-paved path through the forest": "Vecchio sentiero lastricato nel bosco",
   "The Zenlauinen bus stop by the Kapellenweg campsite": "La fermata Zenlauinen presso il campeggio del Kapellenweg",
-  "Route map of The Kapellenweg past fifteen chapels up to Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Il Kapellenweg oltre quindici cappelle fino a Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "A sharp rocky peak streaked with snow and glacier against a deep blue sky": "Una cima rocciosa aguzza striata di neve e ghiaccio contro un cielo blu intenso",
   "Half shaded: larch forest with open stretches.": "Per metà all’ombra: bosco di larici con tratti aperti.",
   "Start at the Zenlauinen bus stop by the Kapellenweg campsite below Saas-Fee (Postbus from Saas-Grund towards Saas-Almagell).": "Parti dalla fermata Zenlauinen presso il campeggio del Kapellenweg sotto Saas-Fee (Postbus da Saas-Grund verso Saas-Almagell).",
   "From the campsite follow the historic Kapellenweg up through the forest. The stone path climbs past fifteen small chapels like wayside shrines to the chapel of the Hohe Stiege, and on into Saas-Fee. Come back down the same way.": "Dal campeggio segui lo storico Kapellenweg su nel bosco. Il sentiero lastricato sale oltre quindici piccole cappelle simili a edicole fino alla cappella della Hohe Stiege, e prosegue fino a Saas-Fee. Torna giù per la stessa via.",
   "Up the Kapellenweg from the campsite; past the fifteen chapels to the Hohe Stiege chapel; into Saas-Fee and back the same way.": "Su per il Kapellenweg dal campeggio; oltre le quindici cappelle fino alla cappella della Hohe Stiege; a Saas-Fee e ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ulrichshorn seen from Saas-Fee, above the walk": "L’Ulrichshorn visto da Saas-Fee, sopra la passeggiata"
 });

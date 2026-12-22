@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Roccapietra, Varallo, where waymarked path 730 starts": "Roccapietra, Varallo, dove parte il sentiero 730",
-  "Route map of Rifugio Primatesta from Roccapietra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roccapietra al Rifugio Primatesta: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel with a bell turret and columns in a grassy clearing among bare trees": "Una piccola cappella con campaniletto e colonne in una radura erbosa tra alberi spogli",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Roccapietra (Varallo), at about 432 m; there is a car park. The red and white signs for waymarked path 730 start here.": "Parti da Roccapietra (Varallo), a circa 432 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 730.",
   "Follow the signs for waymarked path 730 past Cappella degli Alpini, Alpe Barche, Alpe Pian del Moro and Alpe Piaggia to Rifugio Primatesta. Come back the same way.": "Segui i segnavia del sentiero 730 passando per Cappella degli Alpini, Alpe Barche, Alpe Pian del Moro e Alpe Piaggia fino al Rifugio Primatesta. Torna per la stessa via.",
   "Waymarked path 730 signs at Roccapietra; Cappella degli Alpini; Alpe Barche; Alpe Pian del Moro; Alpe Piaggia; Rifugio Primatesta; back the same way.": "Segnavia del sentiero 730 a Roccapietra; Cappella degli Alpini; Alpe Barche; Alpe Pian del Moro; Alpe Piaggia; Rifugio Primatesta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Alpini chapel at Roccapietra, in the woods by the walk": "La cappella degli Alpini a Roccapietra, nel bosco lungo la passeggiata"
 });

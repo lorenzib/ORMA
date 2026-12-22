@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "el Dryz del Lyn, Tremezzina, where waymarked path 883 starts": "el Dryz del Lyn, Tremezzina, dove parte il sentiero 883",
-  "Route map of Chiesa di San Benedetto in Val Perlana from el Dryz del Lyn: its line and its climb, drawn by ORMA": "Mappa del percorso Da el Dryz del Lyn alla Chiesa di San Benedetto in Val Perlana: il tracciato e la salita, disegnati da ORMA",
+  "An old stone church with a square bell tower on a grassy slope among trees": "Un’antica chiesa in pietra con campanile quadrato su un pendio erboso tra gli alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at el Dryz del Lyn (Tremezzina), at about 330 m. The red and white signs for waymarked path 883 start here.": "Parti da el Dryz del Lyn (Tremezzina), a circa 330 m. Qui partono i segnavia bianco-rossi del sentiero 883.",
   "Follow the signs for waymarked path 883 past San Benedetto to Chiesa di San Benedetto in Val Perlana. Come back the same way.": "Segui i segnavia del sentiero 883 passando per San Benedetto fino alla Chiesa di San Benedetto in Val Perlana. Torna per la stessa via.",
   "Waymarked path 883 signs at el Dryz del Lyn; San Benedetto; Chiesa di San Benedetto in Val Perlana; back the same way.": "Segnavia del sentiero 883 a el Dryz del Lyn; San Benedetto; Chiesa di San Benedetto in Val Perlana; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Romanesque church of San Benedetto in Val Perlana, which the walk reaches": "La chiesa romanica di San Benedetto in Val Perlana, a cui arriva la passeggiata"
 });

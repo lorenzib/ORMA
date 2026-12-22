@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Località Campocroce, where CAI path 190 begins": "La Località Campocroce, dove inizia il sentiero CAI 190",
-  "Route map of Località Busa from Località Campocroce: its line and its climb, drawn by ORMA": "Mappa del percorso Località Busa da Località Campocroce: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel with an arched front behind a wooden fence, with conifers and a road beside it": "Una piccola cappella di pietra con facciata ad arco dietro una staccionata, con conifere e una strada accanto",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Località Campocroce (about 263 m), where CAI path 190 begins by the road; park with care where parking is allowed.": "Parti dalla Località Campocroce (circa 263 m), dove il sentiero CAI 190 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 190 towards Località Busa. On the way the path passes Casot de Tecia after about 1.8 km and Prati di Borso after about 2.6 km. It reaches Località Busa (about 1,045 m) after 3.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 190 in direzione della Località Busa. Lungo il percorso il sentiero passa per Casot de Tecia dopo circa 1,8 km e per i Prati di Borso dopo circa 2,6 km. Arriva alla Località Busa (circa 1.045 m) dopo 3,3 km. Torna per la stessa via.",
   "CAI 190 signs from Località Campocroce; past Casot de Tecia; past Prati di Borso; on to Località Busa; back the same way.": "Segnavia CAI 190 dalla Località Campocroce; oltre Casot de Tecia; oltre i Prati di Borso; fino alla Località Busa; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Pio X at Campo Croce, near the walk": "La chiesetta di San Pio X a Campo Croce, vicino al percorso"
 });

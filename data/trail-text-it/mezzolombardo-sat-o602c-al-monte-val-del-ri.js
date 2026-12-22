@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The walk crosses or briefly follows a main road (about 122 m in all): keep your dog on a short lead there": "Il percorso attraversa o segue per breve tratto una strada principale (circa 122 m in tutto): lì tieni il cane al guinzaglio corto",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Ai Piani - Al Castagneto": "Il parcheggio di Ai Piani - Al Castagneto",
-  "Route map of Al Monte - Val del Rì from Ai Piani - Al Castagneto: its line and its climb, drawn by ORMA": "Mappa del percorso Al Monte - Val del Rì da Ai Piani - Al Castagneto: il tracciato e la salita, disegnati da ORMA",
+  "A wide green valley floor with villages and fields, ringed by cliffs and wooded mountains": "Un ampio fondovalle verde con paesi e campi, circondato da pareti rocciose e montagne boscose",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Ai Piani - Al Castagneto (about 321 m), where SAT path 602C begins.": "Parti dal parcheggio di Ai Piani - Al Castagneto (circa 321 m), dove inizia il sentiero SAT 602C.",
   "Follow the red and white signs for SAT path 602C towards Al Monte - Val del Rì. On the way the path passes Giuel after about 2.5 km. It reaches Al Monte - Val del Rì (about 646 m) after 3.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 602C in direzione Al Monte - Val del Rì. Lungo il percorso il sentiero passa per Giuel dopo circa 2,5 km. Arriva a Al Monte - Val del Rì (circa 646 m) dopo 3,6 km. Torna per la stessa via.",
   "SAT 602C signs from Ai Piani - Al Castagneto; past Giuel; on to Al Monte - Val del Rì; back the same way.": "Segnavia SAT 602C da Ai Piani - Al Castagneto; oltre Giuel; fino a Al Monte - Val del Rì; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Piana Rotaliana seen from the viewpoint above Mezzolombardo, near the walk": "La Piana Rotaliana vista dal punto panoramico sopra Mezzolombardo, vicino alla passeggiata"
 });

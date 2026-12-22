@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path": "Sentiero",
   "Campori, where path 302 starts": "Campori, dove parte il sentiero 302",
-  "Route map of Campori to Monte Bregaceto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campori al Monte Bregaceto: il tracciato e la salita, disegnati da ORMA",
+  "A clear green-blue lake in the foreground, a dam on the far shore and snow-capped hills beyond": "Un lago verde-azzurro limpido in primo piano, una diga sulla riva opposta e colline innevate oltre",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Campori. Path 302 starts here: follow its red and white waymarks.": "Parti da Campori. Il sentiero 302 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 302 to Monte Bregaceto. Come back the same way.": "Segui i segnavia del sentiero 302 fino al Monte Bregaceto. Torna per la stessa via.",
   "Path 302 waymarks from Campori; Monte Bregaceto; back the same way.": "Segnavia del sentiero 302 da Campori; Monte Bregaceto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Giacopiane and its dam, with Monte Aiona behind, near the walk": "Il lago di Giacopiane con la sua diga e il Monte Aiona sullo sfondo, vicino alla passeggiata"
 });

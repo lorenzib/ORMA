@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The lanes to the Waldhotel Fletschhorn carry hotel vehicles: keep your dog on a short lead there": "Le stradine verso il Waldhotel Fletschhorn sono usate dai mezzi dell’albergo: tieni il cane al guinzaglio corto",
   "Forest paths and quiet lanes": "Sentieri nel bosco e stradine tranquille",
   "The Bidermatten bus stop below Saas-Fee": "La fermata Bidermatten sotto Saas-Fee",
-  "Route map of From Bidermatten by the hamlet of Sengg to Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bidermatten per la frazione di Sengg fino a Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a small spire on green meadows, beside a lane and forest": "Una cappella bianca con un piccolo campanile sui prati verdi, accanto a una stradina e al bosco",
   "Mostly shaded by the larch forest.": "Per lo più all’ombra del bosco di larici.",
   "Start at the Bidermatten bus stop below Saas-Fee (Postbus 511); park in Saas-Grund or Saas-Fee.": "Parti dalla fermata Bidermatten sotto Saas-Fee (Postbus 511); parcheggia a Saas-Grund o a Saas-Fee.",
   "From Bidermatten climb through the larch forest to the old hamlet of Sengg, then on past the Waldhotel Fletschhorn to the Wildi at the edge of Saas-Fee. Come back down the same way.": "Da Bidermatten sali nel bosco di larici fino alla vecchia frazione di Sengg, poi avanti oltre il Waldhotel Fletschhorn fino alla Wildi al margine di Saas-Fee. Torna giù per la stessa via.",
   "Bidermatten; up through the forest to Sengg; past the Waldhotel Fletschhorn to the Wildi; back the same way.": "Bidermatten; su nel bosco fino a Sengg; oltre il Waldhotel Fletschhorn fino alla Wildi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of St Antonius in the hamlet of Bidermatten, where the walk starts": "La cappella di Sant’Antonio nel nucleo di Bidermatten, da dove parte la passeggiata"
 });

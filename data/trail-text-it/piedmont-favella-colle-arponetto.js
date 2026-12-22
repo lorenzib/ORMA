@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Favella, Rubiana, where the waymarked path starts": "Favella, Rubiana, dove parte il sentiero segnato",
-  "Route map of Colle Arponetto from Favella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Favella al Colle Arponetto: il tracciato e la salita, disegnati da ORMA",
+  "A pine-covered hill rising above a dry grassy slope under a clear sky": "Una collina coperta di pini che si alza sopra un pendio d’erba secca, sotto un cielo limpido",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Favella (Rubiana), at about 946 m. The red and white signs for the waymarked path start here.": "Parti da Favella (Rubiana), a circa 946 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Muande Gian Giorgio to Colle Arponetto. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Muande Gian Giorgio fino al Colle Arponetto. Torna per la stessa via.",
   "The waymarked path signs at Favella; Muande Gian Giorgio; Colle Arponetto; back the same way.": "Segnavia del sentiero segnato a Favella; Muande Gian Giorgio; Colle Arponetto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Arpon, near the Colle Arponetto": "Il Monte Arpon, vicino al Colle Arponetto"
 });

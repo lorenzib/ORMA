@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Robilante, where waymarked path L02 starts": "Robilante, dove parte il sentiero L02",
-  "Route map of Cappella Madonna delle Piagge from Robilante: its line and its climb, drawn by ORMA": "Mappa del percorso Da Robilante alla Cappella Madonna delle Piagge: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a bell tower on a sloping meadow, backed by a dense green forest": "Una piccola cappella bianca con campanile su un prato in pendenza, davanti a un fitto bosco verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Robilante, at about 687 m. The red and white signs for waymarked path L02 start here.": "Parti da Robilante, a circa 687 m. Qui partono i segnavia bianco-rossi del sentiero L02.",
   "Follow the signs for waymarked path L02 past Chiesa di San Donato, Tetto Frega sottano, Tetto Lesibel and Le Piagge to Cappella Madonna delle Piagge. Come back the same way.": "Segui i segnavia del sentiero L02 passando per Chiesa di San Donato, Tetto Frega sottano, Tetto Lesibel e Le Piagge fino alla Cappella Madonna delle Piagge. Torna per la stessa via.",
   "Waymarked path L02 signs at Robilante; Chiesa di San Donato; Tetto Frega sottano; Tetto Lesibel; Le Piagge; Cappella Madonna delle Piagge; back the same way.": "Segnavia del sentiero L02 a Robilante; Chiesa di San Donato; Tetto Frega sottano; Tetto Lesibel; Le Piagge; Cappella Madonna delle Piagge; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna delle Piagge above Robilante, which the walk reaches": "La cappella della Madonna delle Piagge sopra Robilante, a cui arriva la passeggiata"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steep climb of about 400 m in under 2.5 km: go at your dog’s pace": "Una salita ripida di circa 400 m in meno di 2,5 km: segui il ritmo del cane",
   "Woodland path and track": "Sentiero nel bosco e pista",
   "The village of Granaglione in the upper Reno valley, where CAI path 133 starts": "Il paese di Granaglione in alta valle del Reno, dove parte il sentiero CAI 133",
-  "Route map of From Granaglione up CAI path 133 past an old lime kiln to the beech woods: its line and its climb, drawn by ORMA": "Mappa del percorso Da Granaglione ai boschi del Monte di Granaglione, sentiero CAI 133: il tracciato e la salita, disegnati da ORMA",
+  "A small village of red-roofed houses on a steep, forested mountainside under a blue sky": "Un piccolo paese dai tetti rossi su un ripido versante coperto di boschi, sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start in Granaglione, a hill village of the upper Reno valley above Porretta Terme, by the old inn, where CAI path 133 leaves the road.": "Parti da Granaglione, paese di collina dell’alta valle del Reno sopra Porretta Terme, presso l’antica locanda, dove il sentiero CAI 133 lascia la strada.",
   "Path 133 leaves Granaglione past a drinking-water point and the fork with path 103A, then climbs on tracks and woodland paths past the ruins of an old lime kiln and Verginina to the junction with path 103, at about 1,120 m on the slopes of Monte di Granaglione. Come back the same way.": "Il sentiero 133 lascia Granaglione oltre un punto acqua e il bivio con il sentiero 103A, poi sale su carrarecce e sentieri nel bosco oltre i ruderi di un’antica fornace da calce e Verginina fino al bivio con il sentiero 103, a circa 1.120 m sulle pendici del Monte di Granaglione. Torna per la stessa via.",
   "CAI 133 signs in Granaglione; the drinking-water point; the 103A/133 fork; the old lime kiln; Verginina; the 103 junction; back the same way.": "Cartelli CAI 133 a Granaglione; il punto acqua; il bivio 103A/133; l’antica fornace da calce; Verginina; il bivio con il 103; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Granaglione on its wooded hillside, where the walk starts": "Granaglione sul suo versante boscoso, da dove parte la passeggiata"
 });

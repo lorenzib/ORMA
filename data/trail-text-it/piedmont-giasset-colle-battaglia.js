@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Giasset, Balme, where waymarked path 221A starts": "Giasset, Balme, dove parte il sentiero 221A",
-  "Route map of Colle Battaglia from Giasset: its line and its climb, drawn by ORMA": "Mappa del percorso Da Giasset al Colle Battaglia: il tracciato e la salita, disegnati da ORMA",
+  "A rocky green ridge in the foreground with snow-streaked mountains and a high peak behind": "Una cresta rocciosa e verde in primo piano, con montagne striate di neve e una cima alta sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Giasset (Balme), at about 1,885 m. The red and white signs for waymarked path 221A start here.": "Parti da Giasset (Balme), a circa 1.885 m. Qui partono i segnavia bianco-rossi del sentiero 221A.",
   "Follow the signs for waymarked path 221A to Colle Battaglia. Come back the same way.": "Segui i segnavia del sentiero 221A fino al Colle Battaglia. Torna per la stessa via.",
   "Waymarked path 221A signs at Giasset; Colle Battaglia; back the same way.": "Segnavia del sentiero 221A a Giasset; Colle Battaglia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rocca Ciarva seen from Pian Ciamarella, above the walk": "La Rocca Ciarva vista dal Pian Ciamarella, sopra la passeggiata"
 });

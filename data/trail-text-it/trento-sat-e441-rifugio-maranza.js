@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Pinara": "Il parcheggio di Pinara",
-  "Route map of Rifugio Maranza from Pinara: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Maranza da Pinara: il tracciato e la salita, disegnati da ORMA",
+  "A long wooden mountain hut on a grassy rise in front of a pine forest, in warm light": "Un lungo rifugio in legno su un rialzo erboso davanti a un bosco di pini, in una luce calda",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Pinara (about 557 m), where SAT path 441 begins.": "Parti dal parcheggio di Pinara (circa 557 m), dove inizia il sentiero SAT 441.",
   "Follow the red and white signs for SAT path 441 towards Rifugio Maranza. On the way the path passes Pin dei Frati after about 0.6 km and Sas del Piocio after about 1.4 km. It reaches Rifugio Maranza (about 1,076 m) after 2.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 441 in direzione del Rifugio Maranza. Lungo il percorso il sentiero passa per Pin dei Frati dopo circa 0,6 km e per Sas del Piocio dopo circa 1,4 km. Arriva al Rifugio Maranza (circa 1.076 m) dopo 2,4 km. Torna per la stessa via.",
   "SAT 441 signs from Pinara; past Pin dei Frati; past Sas del Piocio; on to Rifugio Maranza; back the same way.": "Segnavia SAT 441 da Pinara; oltre Pin dei Frati; oltre Sas del Piocio; fino al Rifugio Maranza; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Maranza, the hut the walk reaches": "Il rifugio Maranza, a cui arriva la passeggiata"
 });

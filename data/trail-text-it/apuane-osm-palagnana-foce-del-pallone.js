@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Palagnana, where path 113 starts": "Palagnana, dove parte il sentiero 113",
-  "Route map of Palagnana to Foce del Pallone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Palagnana alla Foce del Pallone: il tracciato e la salita, disegnati da ORMA",
+  "The red-painted front of a large old mountain hut with green shutters and a gravel forecourt": "La facciata rossa di un grande e vecchio rifugio di montagna con persiane verdi e un piazzale di ghiaia",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Palagnana. Path 113 starts here: follow its red and white waymarks.": "Parti da Palagnana. Il sentiero 113 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 113 to Foce del Pallone. Come back the same way.": "Segui i segnavia del sentiero 113 fino alla Foce del Pallone. Torna per la stessa via.",
   "Path 113 waymarks from Palagnana; Foce del Pallone; back the same way.": "Segnavia del sentiero 113 da Palagnana; Foce del Pallone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Alto Matanna, the mountain hut beside the walk": "Il Rifugio Alto Matanna, il rifugio accanto al percorso"
 });

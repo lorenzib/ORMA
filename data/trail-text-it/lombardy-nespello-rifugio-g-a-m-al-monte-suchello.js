@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Nespello, Costa Serina, where CAI path 519A starts": "Nespello, Costa Serina, dove parte il sentiero CAI 519A",
-  "Route map of Rifugio G.A.M. al monte Suchello from Nespello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Nespello al Rifugio G.A.M. al monte Suchello: il tracciato e la salita, disegnati da ORMA",
+  "A dark wooded peak rising above a valley with a village, under a clear evening sky": "Una cima scura e boscosa che si alza sopra una valle con un paese, sotto un limpido cielo serale",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Nespello (Costa Serina), at about 895 m. The red and white signs for CAI path 519A start here.": "Parti da Nespello (Costa Serina), a circa 895 m. Qui partono i segnavia bianco-rossi del sentiero CAI 519A.",
   "Follow the signs for CAI path 519A past Forcella di Nespello, Santuario Madonna della Neve and bivacco G.A.M. to Rifugio G.A.M. al monte Suchello. Come back the same way.": "Segui i segnavia del sentiero CAI 519A passando per Forcella di Nespello, Santuario Madonna della Neve e bivacco G.A.M. fino al Rifugio G.A.M. al monte Suchello. Torna per la stessa via.",
   "CAI path 519A signs at Nespello; Forcella di Nespello; Santuario Madonna della Neve; bivacco G.A.M.; Rifugio G.A.M. al monte Suchello; back the same way.": "Segnavia del sentiero CAI 519A a Nespello; Forcella di Nespello; Santuario Madonna della Neve; bivacco G.A.M.; Rifugio G.A.M. al monte Suchello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Suchello, the mountain the walk climbs": "Il Monte Suchello, la montagna su cui sale la passeggiata"
 });

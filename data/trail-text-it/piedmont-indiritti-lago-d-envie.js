@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Indiritti, Prali, where waymarked path 226 starts": "Indiritti, Prali, dove parte il sentiero 226",
-  "Route map of Lago d'Envie from Indiritti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Indiritti al Lago d'Envie: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise mountain lake reflecting grassy, rocky slopes and a large boulder under a blue sky with clouds": "Un lago di montagna turchese che riflette pendii erbosi e rocciosi e un grande masso, sotto un cielo azzurro con nuvole",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Indiritti (Prali), at about 1,685 m. The red and white signs for waymarked path 226 start here.": "Parti da Indiritti (Prali), a circa 1.685 m. Qui partono i segnavia bianco-rossi del sentiero 226.",
   "Follow the signs for waymarked path 226 to Lago d'Envie. Come back the same way.": "Segui i segnavia del sentiero 226 fino al Lago d'Envie. Torna per la stessa via.",
   "Waymarked path 226 signs at Indiritti; Lago d'Envie; back the same way.": "Segnavia del sentiero 226 a Indiritti; Lago d'Envie; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago d’Envie, the lake the walk reaches": "Il Lago d’Envie, il lago a cui arriva la passeggiata"
 });

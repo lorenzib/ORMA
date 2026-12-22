@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Volta, Pessinetto, where waymarked path 352B starts": "La Volta, Pessinetto, dove parte il sentiero 352B",
-  "Route map of Tortore from La Volta: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Volta a Tortore: il tracciato e la salita, disegnati da ORMA",
+  "A large sanctuary building on top of a wooded hill, seen over a tiled roof": "Un grande santuario in cima a una collina boscosa, visto oltre un tetto di tegole",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Volta (Pessinetto), at about 871 m. The red and white signs for waymarked path 352B start here.": "Parti da La Volta (Pessinetto), a circa 871 m. Qui partono i segnavia bianco-rossi del sentiero 352B.",
   "Follow the signs for waymarked path 352B to Tortore. Come back the same way.": "Segui i segnavia del sentiero 352B fino a Tortore. Torna per la stessa via.",
   "Waymarked path 352B signs at La Volta; Tortore; back the same way.": "Segnavia del sentiero 352B a La Volta; Tortore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Sant’Ignazio, seen from Tortore": "Il santuario di Sant’Ignazio, visto da Tortore"
 });

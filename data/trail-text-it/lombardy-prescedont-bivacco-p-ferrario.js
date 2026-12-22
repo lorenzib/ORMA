@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Prescedont, Valdidentro, where waymarked path 288 starts": "Prescedont, Valdidentro, dove parte il sentiero 288",
-  "Route map of Bivacco P. Ferrario from Prescedont: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prescedont al Bivacco P. Ferrario: il tracciato e la salita, disegnati da ORMA",
+  "A white mountain stream tumbling over mossy boulders below rocky slopes with patches of snow": "Un torrente di montagna spumeggiante tra massi coperti di muschio, sotto versanti rocciosi con chiazze di neve",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prescedont (Valdidentro), at about 1,752 m; there is a car park. The red and white signs for waymarked path 288 start here.": "Parti da Prescedont (Valdidentro), a circa 1.752 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 288.",
   "Follow the signs for waymarked path 288 past Corna and Belvedere to Bivacco P. Ferrario. Come back the same way.": "Segui i segnavia del sentiero 288 passando per Corna e Belvedere fino al Bivacco P. Ferrario. Torna per la stessa via.",
   "Waymarked path 288 signs at Prescedont; Corna; Belvedere; Bivacco P. Ferrario; back the same way.": "Segnavia del sentiero 288 a Prescedont; Corna; Belvedere; Bivacco P. Ferrario; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Viola stream in Val Viola, near the walk": "Il torrente Viola in Val Viola, vicino al percorso"
 });

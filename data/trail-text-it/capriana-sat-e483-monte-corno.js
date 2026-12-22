@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "The car park at Capriana - Chiesa": "Il parcheggio di Capriana - Chiesa",
-  "Route map of Monte Corno from Capriana - Chiesa: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Corno da Capriana - Chiesa: il tracciato e la salita, disegnati da ORMA",
+  "A small dark pond in a green meadow, edged by tall spruce forest under a blue sky": "Un piccolo laghetto scuro in un prato verde, bordato da un alto bosco di abeti sotto un cielo azzurro",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Capriana - Chiesa (about 1,001 m), where SAT path 483 begins.": "Parti dal parcheggio di Capriana - Chiesa (circa 1.001 m), dove inizia il sentiero SAT 483.",
   "Follow the red and white signs for SAT path 483 towards Monte Corno. On the way the path passes Le Palue after about 1.9 km, Doi Strade after about 3.0 km and Malga Monte Corno - Trudner Horn Alm after about 6.3 km. It reaches Monte Corno (about 1,762 m) after 6.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 483 in direzione del Monte Corno. Lungo il percorso il sentiero passa per Le Palue dopo circa 1,9 km, per Doi Strade dopo circa 3,0 km e per la Malga Monte Corno - Trudner Horn Alm dopo circa 6,3 km. Arriva al Monte Corno (circa 1.762 m) dopo 6,9 km. Torna per la stessa via.",
   "SAT 483 signs from Capriana - Chiesa; past Le Palue; past Doi Strade; past Malga Monte Corno - Trudner Horn Alm; on to Monte Corno; back the same way.": "Segnavia SAT 483 da Capriana - Chiesa; oltre Le Palue; oltre Doi Strade; oltre la Malga Monte Corno - Trudner Horn Alm; fino al Monte Corno; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Nero near Capriana, close to the walk": "Il Lago Nero vicino a Capriana, non lontano dalla passeggiata"
 });

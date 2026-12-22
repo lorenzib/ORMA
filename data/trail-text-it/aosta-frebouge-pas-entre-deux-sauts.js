@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Frébouge, Courmayeur, where waymarked path 27 starts": "Frébouge, Courmayeur, dove parte il sentiero 27",
-  "Route map of Pas-Entre-Deux-Sauts from Frébouge: its line and its climb, drawn by ORMA": "Mappa del percorso Da Frébouge al Pas-Entre-Deux-Sauts: il tracciato e la salita, disegnati da ORMA",
+  "A snowy summit breaking through white clouds above a glacier and dark mountain slopes": "Una vetta innevata che emerge da nuvole bianche sopra un ghiacciaio e scuri versanti montani",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Frébouge (Courmayeur), at about 1,691 m. The red and white signs for waymarked path 27 start here.": "Parti da Frébouge (Courmayeur), a circa 1.691 m. Qui partono i segnavia bianco-rossi del sentiero 27.",
   "Follow the signs for waymarked path 27 past Alpe Sécheron, Sécheron, Arminaz Damon and Tza de Sécheron to Pas-Entre-Deux-Sauts. Come back the same way.": "Segui i segnavia del sentiero 27 passando per Alpe Sécheron, Sécheron, Arminaz Damon e Tza de Sécheron fino al Pas-Entre-Deux-Sauts. Torna per la stessa via.",
   "Waymarked path 27 signs at Frébouge; Alpe Sécheron; Sécheron; Arminaz Damon; Tza de Sécheron; Pas-Entre-Deux-Sauts; back the same way.": "Segnavia del sentiero 27 a Frébouge; Alpe Sécheron; Sécheron; Arminaz Damon; Tza de Sécheron; Pas-Entre-Deux-Sauts; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit of Mont Blanc above the Val Ferret, where the walk runs": "La vetta del Monte Bianco sopra la Val Ferret, dove si svolge la camminata"
 });

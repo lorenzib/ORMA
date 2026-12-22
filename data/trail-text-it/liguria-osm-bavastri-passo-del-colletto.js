@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of path 615 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,6 km del sentiero 615 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Bavastri, where path 615 starts": "Bavastri, dove parte il sentiero 615",
-  "Route map of Bavastri to Passo del Colletto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bavastri al Passo del Colletto: il tracciato e la salita, disegnati da ORMA",
+  "A small village at the foot of a brown wooded hillside with terraces, in early spring": "Un piccolo paese ai piedi di un versante boscoso bruno con terrazzamenti, a inizio primavera",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bavastri. Path 615 starts here: follow its red and white waymarks.": "Parti da Bavastri. Il sentiero 615 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 615 to Passo del Colletto. Come back the same way.": "Segui i segnavia del sentiero 615 fino al Passo del Colletto. Torna per la stessa via.",
   "Path 615 waymarks from Bavastri; Passo del Colletto; back the same way.": "Segnavia del sentiero 615 da Bavastri; Passo del Colletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bavastri on its hillside in early spring, seen from Propata": "Bavastri sul suo versante a inizio primavera, vista da Propata"
 });

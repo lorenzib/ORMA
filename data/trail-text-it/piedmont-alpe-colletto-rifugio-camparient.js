@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 120 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 120 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Alpe Colletto, Scopello, where waymarked path 233A starts": "Alpe Colletto, Scopello, dove parte il sentiero 233A",
-  "Route map of Rifugio Camparient from Alpe Colletto: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Colletto al Rifugio Camparient: il tracciato e la salita, disegnati da ORMA",
+  "A stone church with a tall bell tower on a green meadow, with a gravel track and forest around": "Una chiesa in pietra con un alto campanile su un prato verde, con una strada sterrata e boschi intorno",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe Colletto (Scopello), at about 1,120 m. The red and white signs for waymarked path 233A start here.": "Parti dall’Alpe Colletto (Scopello), a circa 1.120 m. Qui partono i segnavia bianco-rossi del sentiero 233A.",
   "Follow the signs for waymarked path 233A to Rifugio Camparient. Come back the same way.": "Segui i segnavia del sentiero 233A fino al Rifugio Camparient. Torna per la stessa via.",
   "Waymarked path 233A signs at Alpe Colletto; Rifugio Camparient; back the same way.": "Segnavia del sentiero 233A all’Alpe Colletto; Rifugio Camparient; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Madonna della Neve at Mera, on the pastures near the walk": "Il santuario della Madonna della Neve all’Alpe di Mera, sui pascoli vicino alla passeggiata"
 });

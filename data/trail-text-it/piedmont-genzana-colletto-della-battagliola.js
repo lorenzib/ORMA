@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Genzana, Pontechianale, where waymarked path U54 starts": "Genzana, Pontechianale, dove parte il sentiero U54",
-  "Route map of Colletto della Battagliola from Genzana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Genzana al Colletto della Battagliola: il tracciato e la salita, disegnati da ORMA",
+  "A long mountain hut with wooden balconies on a green slope beside a lane, below a rocky peak": "Un lungo rifugio con balconi in legno su un pendio verde accanto a una stradina, sotto una cima rocciosa",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Genzana (Pontechianale), at about 1,670 m. The red and white signs for waymarked path U54 start here.": "Parti da Genzana (Pontechianale), a circa 1.670 m. Qui partono i segnavia bianco-rossi del sentiero U54.",
   "Follow the signs for waymarked path U54 past Cappella dei Santi Rocco e Sebastiano and Forest to Colletto della Battagliola. Come back the same way.": "Segui i segnavia del sentiero U54 passando per Cappella dei Santi Rocco e Sebastiano e Forest fino al Colletto della Battagliola. Torna per la stessa via.",
   "Waymarked path U54 signs at Genzana; Cappella dei Santi Rocco e Sebastiano; Forest; Colletto della Battagliola; back the same way.": "Segnavia del sentiero U54 a Genzana; Cappella dei Santi Rocco e Sebastiano; Forest; Colletto della Battagliola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Savigliano in the upper Varaita valley, near the walk": "Il rifugio Savigliano in alta Valle Varaita, vicino alla passeggiata"
 });

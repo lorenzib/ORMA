@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 280 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 280 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Rusa, Campertogno, where waymarked path 282 starts": "Rusa, Campertogno, dove parte il sentiero 282",
-  "Route map of Madonna Assunta from Rusa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rusa alla Madonna Assunta: il tracciato e la salita, disegnati da ORMA",
+  "A thin waterfall sliding down smooth grey rock into a clear green pool": "Una sottile cascata che scivola su roccia grigia levigata in una limpida pozza verde",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Rusa (Campertogno), at about 876 m; there is a car park. The red and white signs for waymarked path 282 start here.": "Parti da Rusa (Campertogno), a circa 876 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 282.",
   "Follow the signs for waymarked path 282 past Cappella di San Defendente, Madonna di Oropa, Pianaccia and Oratorio della Madonna della Neve to Madonna Assunta. Come back the same way.": "Segui i segnavia del sentiero 282 passando per Cappella di San Defendente, Madonna di Oropa, Pianaccia e Oratorio della Madonna della Neve fino alla Madonna Assunta. Torna per la stessa via.",
   "Waymarked path 282 signs at Rusa; Cappella di San Defendente; Madonna di Oropa; Pianaccia; Oratorio della Madonna della Neve; Madonna Assunta; back the same way.": "Segnavia del sentiero 282 a Rusa; Cappella di San Defendente; Madonna di Oropa; Pianaccia; Oratorio della Madonna della Neve; Madonna Assunta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cros dal Giàri waterfall at Mollia, beside the walk": "La cascata del Cros dal Giàri a Mollia, lungo la camminata"
 });

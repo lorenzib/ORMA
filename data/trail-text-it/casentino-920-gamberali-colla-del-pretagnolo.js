@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steady climb of about 560 m: carry water for your dog": "Una salita costante di circa 560 m: porta acqua per il cane",
   "Tracks and mountain path": "Carrarecce e sentiero di montagna",
   "The hamlet of Gamberali above San Godenzo, where CAI path 920 starts": "La frazione di Gamberali sopra San Godenzo, dove parte il sentiero CAI 920",
-  "Route map of From Gamberali above San Godenzo up CAI path 920 past Casale to the Colla del Pretagnolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gamberali alla Colla del Pretagnolo, sentiero CAI 920: il tracciato e la salita, disegnati da ORMA",
+  "A stone church with a small bell tower on a hilltop among bare trees": "Una chiesa di pietra con piccolo campanile in cima a un colle tra alberi spogli",
   "Partly in the woods; open in the clearings low down.": "In parte nel bosco; scoperto nelle radure in basso.",
   "Start at Gamberali, a hamlet on the road above San Godenzo in the upper Sieve valley, where CAI path 920 leaves the road.": "Parti da Gamberali, frazione sulla strada sopra San Godenzo in alta Val di Sieve, dove il sentiero CAI 920 lascia la strada.",
   "Path 920 climbs on tracks past the chapel of Santa Maria and the old church of San Niccolò at Casale, then on a path through woods and clearings up the slope to the Colla del Pretagnolo, at about 1,090 m on the ridge of the park. Come back the same way.": "Il sentiero 920 sale su carrarecce oltre la cappella di Santa Maria e l’antica chiesa di San Niccolò a Casale, poi su un sentiero tra boschi e radure fino alla Colla del Pretagnolo, a circa 1.090 m sul crinale del parco. Torna per la stessa via.",
   "CAI 920 signs at Gamberali; the chapel of Santa Maria; San Niccolò and Casale; the path through the woods and clearings; the Colla del Pretagnolo; back the same way.": "Cartelli CAI 920 a Gamberali; la cappella di Santa Maria; San Niccolò e Casale; il sentiero tra boschi e radure; la Colla del Pretagnolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Maria a Ficciana near San Godenzo, near the walk": "La chiesa di Santa Maria a Ficciana vicino a San Godenzo, vicino al percorso"
 });
