@@ -182,6 +182,11 @@ html.orma-app .li-rating-kick{display:none;}
   /* Is it right for your dog? comes before the map. */
   html.orma-app body .td2-plan-stack{order:0;}
   html.orma-app body .td2-wrap{padding-top:16px;}
+  /* The four cards of the website's trail page (trail-layout.js; audit, 20
+     Dec 2026). The strip stops under the status bar, and walks nearby stay
+     after the cards. */
+  html.orma-app.tl-app .tl-tabs{top:env(safe-area-inset-top,0px);}
+  html.orma-app.tl-app .td2-workspace #nearbyWalks{order:2;}
 
   /* The big map at the top, with a Photo/Map switch (app-trail.js moves the
      page's own map, back arrow and switch above the header). Its controls sit
