@@ -4988,6 +4988,17 @@
         location.href = '/it/' + match[1].replace(/^index\.html$/, '') + location.search + location.hash;
         return;
       }
+      // A walk's page has an Italian twin under /it/ as well. The footer
+      // link used to reload the English page, which only added a second
+      // link to tap at the top (audit, 20 Dec 2026): go there in one tap,
+      // after checking the twin exists.
+      if (/^\/trails\/[\w-]+\.html$/.test(path) && typeof fetch === 'function') {
+        const twin = '/it' + path;
+        fetch(twin, { method:'HEAD' })
+          .then(response => { if (response && response.ok) location.href = twin + location.search + location.hash; else location.reload(); })
+          .catch(() => location.reload());
+        return;
+      }
     }
     location.reload();
   }
