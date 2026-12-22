@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Crocetta, Borno, where waymarked path 113 starts": "Crocetta, Borno, dove parte il sentiero 113",
-  "Route map of Baita Altissimo from Crocetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crocetta alla Baita Altissimo: il tracciato e la salita, disegnati da ORMA",
+  "A green grassy peak with rocky crags and scattered fir trees under a blue sky with clouds": "Una cima verde ed erbosa con speroni rocciosi e abeti sparsi sotto un cielo azzurro con nuvole",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Crocetta (Borno), at about 904 m; there is a car park. The red and white signs for waymarked path 113 start here.": "Parti da Crocetta (Borno), a circa 904 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 113.",
   "Follow the signs for waymarked path 113 past Chiesetta della Madonna Addolorata, Dosso di Plai, Capanna Plai and Pozza di Paghera to Baita Altissimo. Come back the same way.": "Segui i segnavia del sentiero 113 passando per Chiesetta della Madonna Addolorata, Dosso di Plai, Capanna Plai e Pozza di Paghera fino alla Baita Altissimo. Torna per la stessa via.",
   "Waymarked path 113 signs at Crocetta; Chiesetta della Madonna Addolorata; Dosso di Plai; Capanna Plai; Pozza di Paghera; Baita Altissimo; back the same way.": "Segnavia del sentiero 113 a Crocetta; Chiesetta della Madonna Addolorata; Dosso di Plai; Capanna Plai; Pozza di Paghera; Baita Altissimo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit of Monte Altissimo above the walk": "La vetta del Monte Altissimo sopra il percorso"
 });

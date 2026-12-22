@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pellegrino Parmense, where CAI path 804 starts": "Pellegrino Parmense, dove parte il sentiero CAI 804",
-  "Route map of Monte Santa Cristina from Pellegrino Parmense: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pellegrino Parmense al Monte Santa Cristina: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle with a square tower among green trees, with fields and hills behind": "Un castello in pietra con torre quadrata tra alberi verdi, con campi e colline sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pellegrino Parmense, at about 416 m. The red and white signs for CAI path 804 start here.": "Parti da Pellegrino Parmense, a circa 416 m. Qui partono i segnavia bianco-rossi del sentiero CAI 804.",
   "Follow the signs for CAI path 804 past Santuario della Beata Vergine Assunta to Monte Santa Cristina. Come back the same way.": "Segui i segnavia del sentiero CAI 804 passando per Santuario della Beata Vergine Assunta fino al Monte Santa Cristina. Torna per la stessa via.",
   "CAI path 804 signs at Pellegrino Parmense; Santuario della Beata Vergine Assunta; Monte Santa Cristina; back the same way.": "Segnavia del sentiero CAI 804 a Pellegrino Parmense; Santuario della Beata Vergine Assunta; Monte Santa Cristina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle of Pellegrino Parmense, near the walk": "Il castello di Pellegrino Parmense, vicino al percorso"
 });

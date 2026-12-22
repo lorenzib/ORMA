@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 40 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Montale, where path 670 starts": "Montale, dove parte il sentiero 670",
-  "Route map of Montale to San Gottardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Montale a San Gottardo: il tracciato e la salita, disegnati da ORMA",
+  "A village with a white bell tower on a slope of olive trees, below a steep wooded hillside": "Un paese con un campanile bianco su un pendio di ulivi, sotto un ripido versante boscoso",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Montale. Path 670 starts here: follow its red and white waymarks.": "Parti da Montale. Il sentiero 670 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 670 to San Gottardo. Come back the same way.": "Segui i segnavia del sentiero 670 fino a San Gottardo. Torna per la stessa via.",
   "Path 670 waymarks from Montale; San Gottardo; back the same way.": "Segnavia del sentiero 670 da Montale; San Gottardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Montale on its hillside above Levanto, where the walk starts": "Montale sul suo versante sopra Levanto, dove parte la passeggiata"
 });

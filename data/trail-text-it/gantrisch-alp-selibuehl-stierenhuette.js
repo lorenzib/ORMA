@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The board asks walkers to stay on the track in the crocus season and the alp season: keep your dog on the track too": "L’ente chiede di restare sulla strada nella stagione dei crochi e durante l’alpeggio: tieni anche il cane sulla strada",
   "Alp track over open pasture": "Strada d’alpeggio tra pascoli aperti",
   "The Gurnigel Stierenhütte stop": "La fermata Gurnigel Stierenhütte",
-  "Route map of From the Stierenhütte on the Gurnigel to the Alp Selibühl and back: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Stierenhütte sul Gurnigel all’alpe Selibühl e ritorno: il tracciato e la salita, disegnati da ORMA",
+  "A low inn on green pastures below a line of dark spruce trees": "Una bassa locanda su pascoli verdi sotto una fila di abeti scuri",
   "No shade: open alp pasture all the way.": "Nessuna ombra: pascolo aperto per tutto il percorso.",
   "Start at the Gurnigel Stierenhütte bus stop on the Gurnigel pass road, by the Stierenhütte alp restaurant (car park at the Stierenhütte).": "Parti dalla fermata dell’autobus Gurnigel Stierenhütte sulla strada del passo del Gurnigel, presso il ristorante d’alpeggio Stierenhütte (parcheggio alla Stierenhütte).",
   "From the Stierenhütte cross the pass road and follow the broad alp track over the pastures towards the Alp Selibühl. The track climbs gently, a little more steeply just before the end, with views over Lake Thun, the Bernese Oberland and the limestone peaks of the Gantrisch chain. At the Alp Selibühl turn round and come back the same way to the Stierenhütte.": "Dalla Stierenhütte attraversa la strada del passo e segui l’ampia strada d’alpeggio sui pascoli verso l’alpe Selibühl. La strada sale dolcemente, un po’ più ripida poco prima della fine, con vista sul lago di Thun, sull’Oberland bernese e sulle cime calcaree della catena del Gantrisch. All’alpe Selibühl torna indietro per la stessa via fino alla Stierenhütte.",
   "From the Stierenhütte across the pass road; up the alp track over the pastures to the Alp Selibühl; back the same way.": "Dalla Stierenhütte attraverso la strada del passo; su per la strada d’alpeggio sui pascoli fino all’alpe Selibühl; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Stierenhütte inn on the Gurnigel, where the walk starts": "La locanda Stierenhütte sul Gurnigel, dove parte la passeggiata"
 });

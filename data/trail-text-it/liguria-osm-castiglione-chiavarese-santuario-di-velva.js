@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Castiglione Chiavarese, where path 422 starts": "Castiglione Chiavarese, dove parte il sentiero 422",
-  "Route map of Castiglione Chiavarese to Santuario di Velva: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castiglione Chiavarese al Santuario di Velva: il tracciato e la salita, disegnati da ORMA",
+  "A village with a bell tower on a wooded ridge, with green mountains behind and a winding road": "Un paese con un campanile su un crinale boscoso, con montagne verdi dietro e una strada tortuosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Castiglione Chiavarese. Path 422 starts here: follow its red and white waymarks.": "Parti da Castiglione Chiavarese. Il sentiero 422 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 422 to Santuario di Velva. Come back the same way.": "Segui i segnavia del sentiero 422 fino al Santuario di Velva. Torna per la stessa via.",
   "Path 422 waymarks from Castiglione Chiavarese; Santuario di Velva; back the same way.": "Segnavia del sentiero 422 da Castiglione Chiavarese; Santuario di Velva; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Missano among its green hills, near the walk": "Missano tra le sue colline verdi, vicino al percorso"
 });

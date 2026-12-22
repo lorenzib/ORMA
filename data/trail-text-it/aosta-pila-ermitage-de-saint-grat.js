@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Pila, Gressan, where waymarked path 14I starts": "Pila, Gressan, dove parte il sentiero 14I",
-  "Route map of Ermitage de Saint-Grat from Pila: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pila a Ermitage de Saint-Grat: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a deep wooden roof on a sunny meadow edged by larches": "Una cappella bianca con un ampio tetto in legno su un prato soleggiato bordato di larici",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pila (Gressan), at about 1,789 m; there is a car park. The red and white signs for waymarked path 14I start here.": "Parti da Pila (Gressan), a circa 1.789 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 14I.",
   "Follow the signs for waymarked path 14I to Ermitage de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14I fino all’Eremo di San Grato. Torna per la stessa via.",
   "Waymarked path 14I signs at Pila; Ermitage de Saint-Grat; back the same way.": "Segnavia del sentiero 14I a Pila; Eremo di San Grato; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Ermitage de Saint-Grat, where the walk arrives": "L’eremo di San Grato, dove arriva la passeggiata"
 });

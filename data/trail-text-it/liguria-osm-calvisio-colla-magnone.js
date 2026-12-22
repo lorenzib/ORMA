@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 90 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 90 m): lì tieni il cane al guinzaglio corto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Calvisio, where path 421 starts": "Calvisio, dove parte il sentiero 421",
-  "Route map of Calvisio to Colla Magnone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Calvisio alla Colla Magnone: il tracciato e la salita, disegnati da ORMA",
+  "A mossy arched stone bridge half hidden by green vegetation": "Un ponte ad arco in pietra coperto di muschio, mezzo nascosto dalla vegetazione",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Calvisio. Path 421 starts here: follow its red and white waymarks.": "Parti da Calvisio. Il sentiero 421 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 421 to Colla Magnone. Come back the same way.": "Segui i segnavia del sentiero 421 fino alla Colla Magnone. Torna per la stessa via.",
   "Path 421 waymarks from Calvisio; Colla Magnone; back the same way.": "Segnavia del sentiero 421 da Calvisio; Colla Magnone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old Ponte dell’Acqua in the Val Ponci, on the walk": "L’antico Ponte dell’Acqua in Val Ponci, sulla passeggiata"
 });
