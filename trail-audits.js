@@ -359905,6 +359905,409 @@
       ],
       startPoint: { lat: 45.931807, lng: 8.799668, label: "Ponte Nativo, Cunardo, where waymarked path 477 starts" },
       desc: "Waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way: 9.0 km there and back with 322 m of climb, about 3 h 05."
+    },
+    'cassino-osmcai-802-montecassino': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Cassino – Montecassino”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cassino. Dog rules: Cassino: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 802 (Sezione CAI di Cassino), in no published register: OSM hiking relation 12149707 (ref 802, operator Sezione CAI di Cassino, sac_scale -), chained 1585 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 239 m up and 0 m down one way, high point 454 m. Start access: car park within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Cassino – Montecassino (Cassino, Cassino – Valle del Liri)",
+      distance: 3.2,
+      elevation: 239,
+      hours: '1.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 802 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Cassino and Montecassino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.2 km with 239 m of climb, about 1 h 40, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Cassino (about 215 m), where CAI path 802 begins.",
+        "sequence": "Follow the red and white signs for CAI path 802 towards Montecassino. It reaches Montecassino (about 454 m) after 1.6 km. Come back the same way.",
+        "switches": "CAI 802 signs from Cassino; on to Montecassino; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 802 (relation 12149707), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12149707",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from The car park at Cassino, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 802 and Montecassino from Cassino, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 802 (relation 12149707), between Cassino and Montecassino, there and back on the same path: 3.2 km with 239 m of climb in all, about 1 h 40 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12149707: CAI path 802 “Cassino – Montecassino”",
+          "Comune di Cassino: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Cassino (about 215 m) over open ground to Montecassino (about 454 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cassino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Cassino: 1.6 km and about 239 m of climbing to Montecassino, then the same way back, about 1 h 40 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 802: Cassino – Montecassino", url: "https://www.openstreetmap.org/relation/12149707" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.488166, lng: 13.820358, label: "The car park at Cassino" },
+      desc: "CAI path 802 from Cassino over open ground to Montecassino at about 454 m: 3.2 km there and back with 239 m of climb, about 1 h 40."
+    },
+    'villa-santa-lucia-osmcai-803-cimitero-militare-polacco': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Santa Scolastica – Cimitero Militare Polacco”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Villa Santa Lucia, Cassino. Dog rules: Villa Santa Lucia: no commune rule found, national rule; Cassino: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 158 m of quiet lanes in all; 4.3 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 803 (Sezione CAI di Cassino), in no published register: OSM hiking relation 12252766 (ref 803, operator Sezione CAI di Cassino, sac_scale -), chained 2568 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 334 m up and 0 m down one way, high point 442 m. Start access: public road within 200 m (OSM). Shade 21% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Scolastica – Cimitero Militare Polacco (Villa Santa Lucia, Cassino, Cassino – Valle del Liri)",
+      distance: 5.1,
+      elevation: 334,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 803 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Scolastica and Cimitero Militare Polacco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 5.1 km with 334 m of climb, about 2 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Santa Scolastica (about 107 m), where CAI path 803 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 803 towards Cimitero Militare Polacco. It reaches Cimitero Militare Polacco (about 440 m) after 2.6 km. Come back the same way.",
+        "switches": "CAI 803 signs from Santa Scolastica; on to Cimitero Militare Polacco; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 803 (relation 12252766), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12252766",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.6 km from Santa Scolastica, where CAI path 803 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 803 and Cimitero Militare Polacco from Santa Scolastica, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 803 (relation 12252766), between Santa Scolastica and Cimitero Militare Polacco, there and back on the same path: 5.1 km with 334 m of climb in all, about 2 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12252766: CAI path 803 “Santa Scolastica – Cimitero Militare Polacco”",
+          "Comune di Villa Santa Lucia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Cassino: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 21,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 4.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down","About 158 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Santa Scolastica (about 107 m) over open ground to Cimitero Militare Polacco (about 440 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Villa Santa Lucia and Cassino the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Santa Scolastica: 2.6 km and about 334 m of climbing to Cimitero Militare Polacco, then the same way back, about 2 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 803: Santa Scolastica – Cimitero Militare Polacco", url: "https://www.openstreetmap.org/relation/12252766" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.487246, lng: 13.795639, label: "Santa Scolastica, where CAI path 803 begins" },
+      desc: "CAI path 803 from Santa Scolastica over open ground to Cimitero Militare Polacco at about 440 m: 5.1 km there and back with 334 m of climb, about 2 h 25."
+    },
+    'cervaro-osmcai-806-rudere-castello-monte-trocchio': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Santa Lucia, Cervaro – Castello di Monte Trocchio”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Cervaro. Dog rules: Cervaro: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 806 (Sezione CAI di Cassino), in no published register: OSM hiking relation 12255243 (ref 806, operator Sezione CAI di Cassino, sac_scale -), chained 2212 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 235 m up and 0 m down one way, high point 376 m. Start access: car park within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Santa Lucia, Cervaro – Castello di Monte Trocchio (Cervaro, Cassino – Valle del Liri)",
+      distance: 4.4,
+      elevation: 235,
+      hours: '1.80',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 806 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Cassino), between Santa Lucia, Cervaro and Castello di Monte Trocchio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 235 m of climb, about 1 h 50, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park at Santa Lucia, Cervaro (about 133 m), where CAI path 806 begins.",
+        "sequence": "Follow the red and white signs for CAI path 806 towards Castello di Monte Trocchio. It reaches Castello di Monte Trocchio (about 372 m) after 2.2 km. Come back the same way.",
+        "switches": "CAI 806 signs from Santa Lucia, Cervaro; on to Castello di Monte Trocchio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 806 (relation 12255243), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12255243",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from Parcheggio S. Lucia at Santa Lucia, Cervaro, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 806 and Castello di Monte Trocchio from Santa Lucia, Cervaro, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 806 (relation 12255243), between Santa Lucia, Cervaro and Castello di Monte Trocchio, there and back on the same path: 4.4 km with 235 m of climb in all, about 1 h 50 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12255243: CAI path 806 “Santa Lucia, Cervaro – Castello di Monte Trocchio”",
+          "Comune di Cervaro: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path around Cassino, above the Liri valley: from Santa Lucia, Cervaro (about 133 m) over open ground to Castello di Monte Trocchio (about 372 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Cervaro the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Santa Lucia, Cervaro: 2.2 km and about 235 m of climbing to Castello di Monte Trocchio, then the same way back, about 1 h 50 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 806: Santa Lucia, Cervaro – Castello di Monte Trocchio", url: "https://www.openstreetmap.org/relation/12255243" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 41.458456, lng: 13.867335, label: "Parcheggio S. Lucia at Santa Lucia, Cervaro" },
+      desc: "CAI path 806 from Santa Lucia, Cervaro over open ground to Castello di Monte Trocchio at about 372 m: 4.4 km there and back with 235 m of climb, about 1 h 50."
+    },
+    'sulmona-osmcai-357b-colle-savente': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Sulmona – Colle Savente”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Sulmona. Dog rules: Sulmona: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 357B (CAI Sez. di Sulmona), in no published register: OSM hiking relation 11985400 (ref 357B, operator CAI Sez. di Sulmona, sac_scale -), chained 878 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 52 m up and 0 m down one way, high point 503 m. Start access: public road within 200 m (OSM). Shade 81% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sulmona – Colle Savente (Sulmona, Majella – Morrone)",
+      distance: 1.8,
+      elevation: 52,
+      hours: '0.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 357B is a waymarked path kept by the Club Alpino Italiano (CAI Sez. di Sulmona), between Sulmona and Colle Savente; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.8 km with 52 m of climb, about 0 h 35, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sulmona (about 451 m), where CAI path 357B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 357B towards Colle Savente. It reaches Colle Savente (about 502 m) after 0.9 km. Come back the same way.",
+        "switches": "CAI 357B signs from Sulmona; on to Colle Savente; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 357B (relation 11985400), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/11985400",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.9 km from Sulmona, where CAI path 357B begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 9 OSM ways along the published line out and back, 1.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 357B and Colle Savente from Sulmona, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 357B (relation 11985400), between Sulmona and Colle Savente, there and back on the same path: 1.8 km with 52 m of climb in all, about 0 h 35 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 11985400: CAI path 357B “Sulmona – Colle Savente”",
+          "Comune di Sulmona: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (9 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 81,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: [],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path on the Morrone, in the Majella: from Sulmona (about 451 m) through the woods to Colle Savente (about 502 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Sulmona the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Sulmona: 0.9 km and about 52 m of climbing to Colle Savente, then the same way back, about 0 h 35 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 357B: Sulmona – Colle Savente", url: "https://www.openstreetmap.org/relation/11985400" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.03009, lng: 13.941291, label: "Sulmona, where CAI path 357B begins" },
+      desc: "CAI path 357B from Sulmona through the woods to Colle Savente at about 502 m: 1.8 km there and back with 52 m of climb, about 0 h 35."
+    },
+    'castelnuovo-di-farfa-osmcai-352d-castelluzzo': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Piscine di Farfa – Castelluzzo”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Castelnuovo di Farfa, Montopoli di Sabina. Dog rules: Castelnuovo di Farfa: no commune rule found, national rule; Montopoli di Sabina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 352D (Riserva Naturale Nazzano Tevere Farfa), in no published register: OSM hiking relation 12866368 (ref 352D, operator Riserva Naturale Nazzano Tevere Farfa, sac_scale -), chained 800 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 0 m up and 0 m down one way, high point 105 m. Start access: public road within 200 m (OSM). Shade 5% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Piscine di Farfa – Castelluzzo (Castelnuovo di Farfa, Montopoli di Sabina, Sabina)",
+      distance: 1.6,
+      elevation: 0,
+      hours: '0.40',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 352D is a waymarked path kept by the Club Alpino Italiano (Riserva Naturale Nazzano Tevere Farfa), between Piscine di Farfa and Castelluzzo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.6 km with 0 m of climb, about 0 h 25, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Piscine di Farfa (about 97 m), where CAI path 352D begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 352D towards Castelluzzo. It reaches Castelluzzo (about 105 m) after 0.8 km. Come back the same way.",
+        "switches": "CAI 352D signs from Piscine di Farfa; on to Castelluzzo; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 352D (relation 12866368), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12866368",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 0.8 km from Piscine di Farfa, where CAI path 352D begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 5 OSM ways along the published line out and back, 1.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 352D and Castelluzzo from Piscine di Farfa, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 352D (relation 12866368), between Piscine di Farfa and Castelluzzo, there and back on the same path: 1.6 km with 0 m of climb in all, about 0 h 25 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 12866368: CAI path 352D “Piscine di Farfa – Castelluzzo”",
+          "Comune di Castelnuovo di Farfa: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Montopoli di Sabina: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["Most of the walk is in the open: on warm days start early and carry water for your dog"],
+      terrainType: "Mountain path through woods and meadows",
+      shadeDescription: "Little shade: most of the walk is in the open.",
+      terrainDescription: "A quiet CAI path in the Sabina hills: from Piscine di Farfa (about 97 m) over open ground to Castelluzzo (about 105 m).",
+      waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+      dogNotes: "In Castelnuovo di Farfa and Montopoli di Sabina the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Piscine di Farfa: 0.8 km and about 0 m of climbing to Castelluzzo, then the same way back, about 0 h 25 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 352D: Piscine di Farfa – Castelluzzo", url: "https://www.openstreetmap.org/relation/12866368" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.227514, lng: 12.705468, label: "Piscine di Farfa, where CAI path 352D begins" },
+      desc: "CAI path 352D from Piscine di Farfa over open ground to Castelluzzo at about 105 m: 1.6 km there and back with 0 m of climb, about 0 h 25."
+    },
+    'fagnano-alto-osmcai-20b-cimitero-di-terranera': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 7: the last graded CAI paths (cai_scale E/T) of the southern pool: the hills above Cassino, the Farfa gorge, Colle Savente above Sulmona and the Aterno valley).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Campana – Terranera”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Fagnano Alto, Rocca di Mezzo. Dog rules: Fagnano Alto: no commune rule found, national rule; Rocca di Mezzo: no commune rule found, national rule; Sirente-Velino: 2022 path regulation, no dog rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. Protected areas on the line (OSM): Parco regionale naturale del Sirente - Velino. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 20B (Club Alpino Italiano), in no published register: OSM hiking relation 9864584 (ref 20B, operator Club Alpino Italiano, sac_scale -), chained 4557 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 629 m up and 0 m down one way, high point 1250 m. Start access: public road within 200 m (OSM). Shade 75% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Campana – Terranera (Fagnano Alto, Rocca di Mezzo, Valle dell’Aterno)",
+      distance: 9.1,
+      elevation: 629,
+      hours: '4.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 20B is a waymarked path kept by the Club Alpino Italiano (CAI), between Campana and Terranera; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.1 km with 629 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Campana (about 617 m), where CAI path 20B begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 20B towards Terranera. It reaches Terranera (about 1,250 m) after 4.6 km. Come back the same way.",
+        "switches": "CAI 20B signs from Campana; on to Terranera; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 20B (relation 9864584), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/9864584",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 4.6 km from Campana, where CAI path 20B begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 9.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 20B and Terranera from Campana, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 20B (relation 9864584), between Campana and Terranera, there and back on the same path: 9.1 km with 629 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 9864584: CAI path 20B “Campana – Terranera”",
+          "Comune di Fagnano Alto: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Rocca di Mezzo: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Parco Regionale Sirente-Velino: its 2022 regulation for the use of paths (Consiglio Direttivo deliberation 19/2022) has no dog rule for walkers and only warns about livestock guardian dogs; the park plan is still being drafted, so the national rule applies",
+          "Natura 2000: the line crosses IT7110130 Sirente Velino; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Valle dell’Aterno: from Campana (about 617 m) through the woods to Terranera (about 1,250 m).",
+      waterDescription: "OpenStreetMap shows a fountain at about 4.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Fagnano Alto and Rocca di Mezzo the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
+      tips: "Start at Campana: 4.6 km and about 629 m of climbing to Terranera, then the same way back, about 4 h 30 in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 20B: Campana – Terranera", url: "https://www.openstreetmap.org/relation/9864584" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "Parco Sirente-Velino, Regolamento per la fruizione dei sentieri (PDF)", url: "https://static.parcosirentevelino.it/pdf/REGOL-FRUIZIONE-Sentieri-PRSV.pdf" },
+        { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.244527, lng: 13.566169, label: "Campana, where CAI path 20B begins" },
+      desc: "CAI path 20B from Campana through the woods to Terranera at about 1,250 m: 9.1 km there and back with 629 m of climb, about 4 h 30."
     }
   };
 

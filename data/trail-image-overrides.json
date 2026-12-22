@@ -9802,6 +9802,21 @@
       }
     },
     {
+      "id": "cassino-osmcai-802-montecassino",
+      "approvedReviewId": "orma-route-map-cassino-osmcai-802-montecassino",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cassino-osmcai-802-montecassino-route-map.jpg",
+        "heroImage": "images/trails/cassino-osmcai-802-montecassino-route-map.jpg",
+        "imageAlt": "Route map of Montecassino from Cassino: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "castel-condino-boniprati",
       "approvedReviewId": "mapillary-castel-condino-boniprati-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -9933,6 +9948,21 @@
         "imageIcon": "images/trails/castelnuovo-di-farfa-osmcai-352c-fonte-cisterna-route-map.jpg",
         "heroImage": "images/trails/castelnuovo-di-farfa-osmcai-352c-fonte-cisterna-route-map.jpg",
         "imageAlt": "Route map of Fonte Cisterna from Ponticello Fosso di Rasciano: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
+      "approvedReviewId": "orma-route-map-castelnuovo-di-farfa-osmcai-352d-castelluzzo",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/castelnuovo-di-farfa-osmcai-352d-castelluzzo-route-map.jpg",
+        "heroImage": "images/trails/castelnuovo-di-farfa-osmcai-352d-castelluzzo-route-map.jpg",
+        "imageAlt": "Route map of Castelluzzo from Piscine di Farfa: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -10334,6 +10364,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Grumes,_chiesa_di_Santa_Lucia_1.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "cervaro-osmcai-806-rudere-castello-monte-trocchio",
+      "approvedReviewId": "orma-route-map-cervaro-osmcai-806-rudere-castello-monte-trocchio",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/cervaro-osmcai-806-rudere-castello-monte-trocchio-route-map.jpg",
+        "heroImage": "images/trails/cervaro-osmcai-806-rudere-castello-monte-trocchio-route-map.jpg",
+        "imageAlt": "Route map of Castello di Monte Trocchio from Santa Lucia, Cervaro: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -13386,6 +13431,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://www.mapillary.com/app/?pKey=1446065209885689",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "fagnano-alto-osmcai-20b-cimitero-di-terranera",
+      "approvedReviewId": "orma-route-map-fagnano-alto-osmcai-20b-cimitero-di-terranera",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/fagnano-alto-osmcai-20b-cimitero-di-terranera-route-map.jpg",
+        "heroImage": "images/trails/fagnano-alto-osmcai-20b-cimitero-di-terranera-route-map.jpg",
+        "imageAlt": "Route map of Terranera from Campana: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -64132,6 +64192,21 @@
       }
     },
     {
+      "id": "sulmona-osmcai-357b-colle-savente",
+      "approvedReviewId": "orma-route-map-sulmona-osmcai-357b-colle-savente",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/sulmona-osmcai-357b-colle-savente-route-map.jpg",
+        "heroImage": "images/trails/sulmona-osmcai-357b-colle-savente-route-map.jpg",
+        "imageAlt": "Route map of Colle Savente from Sulmona: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "supino-osmcai-718-monte-malaina",
       "approvedReviewId": "orma-route-map-supino-osmcai-718-monte-malaina",
       "approvedAt": "2026-12-19T12:50:00.000Z",
@@ -70852,6 +70927,21 @@
         "imageIcon": "images/trails/vigolana-torrente-centa-route-map.jpg",
         "heroImage": "images/trails/vigolana-torrente-centa-route-map.jpg",
         "imageAlt": "Route map of Along the Torrente Centa river park: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "villa-santa-lucia-osmcai-803-cimitero-militare-polacco",
+      "approvedReviewId": "orma-route-map-villa-santa-lucia-osmcai-803-cimitero-militare-polacco",
+      "approvedAt": "2026-12-21T18:48:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/villa-santa-lucia-osmcai-803-cimitero-militare-polacco-route-map.jpg",
+        "heroImage": "images/trails/villa-santa-lucia-osmcai-803-cimitero-militare-polacco-route-map.jpg",
+        "imageAlt": "Route map of Cimitero Militare Polacco from Santa Scolastica: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

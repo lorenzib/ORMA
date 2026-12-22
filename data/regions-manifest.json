@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T16:33:57.929Z",
+  "generatedAt": "2026-12-21T19:07:32.535Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -3732,8 +3732,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 617,
-      "trails": "data/regions/apennines-trails.js?v=4312f0ebc746",
+      "trailCount": 623,
+      "trails": "data/regions/apennines-trails.js?v=d2260f751066",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -4351,7 +4351,13 @@
         "emilia-osm-chalet-molinatico-lago-martino-di-sopra": "data/trail-details/emilia-osm-chalet-molinatico-lago-martino-di-sopra.js?v=d113eac6104f",
         "emilia-osm-schia-corno-di-caneto": "data/trail-details/emilia-osm-schia-corno-di-caneto.js?v=6cf2dd783415",
         "emilia-osm-pomarolo-passo-del-mercatello": "data/trail-details/emilia-osm-pomarolo-passo-del-mercatello.js?v=38ab6b124fbb",
-        "emilia-osm-varsi-contile": "data/trail-details/emilia-osm-varsi-contile.js?v=1488e4104a89"
+        "emilia-osm-varsi-contile": "data/trail-details/emilia-osm-varsi-contile.js?v=1488e4104a89",
+        "cassino-osmcai-802-montecassino": "data/trail-details/cassino-osmcai-802-montecassino.js?v=329987e6f286",
+        "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": "data/trail-details/villa-santa-lucia-osmcai-803-cimitero-militare-polacco.js?v=12756cdd7110",
+        "cervaro-osmcai-806-rudere-castello-monte-trocchio": "data/trail-details/cervaro-osmcai-806-rudere-castello-monte-trocchio.js?v=7a5e83ab559a",
+        "sulmona-osmcai-357b-colle-savente": "data/trail-details/sulmona-osmcai-357b-colle-savente.js?v=ec96ddf53bbb",
+        "castelnuovo-di-farfa-osmcai-352d-castelluzzo": "data/trail-details/castelnuovo-di-farfa-osmcai-352d-castelluzzo.js?v=c80a99c06141",
+        "fagnano-alto-osmcai-20b-cimitero-di-terranera": "data/trail-details/fagnano-alto-osmcai-20b-cimitero-di-terranera.js?v=47806c2551af"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -9012,6 +9018,12 @@
     "emilia-osm-schia-corno-di-caneto": "apennines",
     "emilia-osm-pomarolo-passo-del-mercatello": "apennines",
     "emilia-osm-varsi-contile": "apennines",
+    "cassino-osmcai-802-montecassino": "apennines",
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": "apennines",
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": "apennines",
+    "sulmona-osmcai-357b-colle-savente": "apennines",
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": "apennines",
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -14041,6 +14053,12 @@
     "lombardy-baita-san-gemolo-cappella-s-maria-della-croce": "cappella-s-maria-della-croce-from-baita-san-gemolo",
     "lombardy-arcisate-passo-del-vescovo": "passo-del-vescovo-from-arcisate",
     "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
+    "cassino-osmcai-802-montecassino": "montecassino-cassino",
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": "cimitero-militare-polacco-santa-scolastica",
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": "castello-di-monte-trocchio-santa-lucia-cervaro",
+    "sulmona-osmcai-357b-colle-savente": "colle-savente-sulmona",
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": "castelluzzo-piscine-di-farfa",
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": "terranera-campana",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -18675,6 +18693,12 @@
     "cappella-s-maria-della-croce-from-baita-san-gemolo": "lombardy-baita-san-gemolo-cappella-s-maria-della-croce",
     "passo-del-vescovo-from-arcisate": "lombardy-arcisate-passo-del-vescovo",
     "chiesa-sant-onofrio-eremita-from-ponte-nativo": "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita",
+    "montecassino-cassino": "cassino-osmcai-802-montecassino",
+    "cimitero-militare-polacco-santa-scolastica": "villa-santa-lucia-osmcai-803-cimitero-militare-polacco",
+    "castello-di-monte-trocchio-santa-lucia-cervaro": "cervaro-osmcai-806-rudere-castello-monte-trocchio",
+    "colle-savente-sulmona": "sulmona-osmcai-357b-colle-savente",
+    "castelluzzo-piscine-di-farfa": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
+    "terranera-campana": "fagnano-alto-osmcai-20b-cimitero-di-terranera",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

@@ -36865,6 +36865,54 @@
       "quote": "OpenStreetMap hiking route 14468092 · ref 477 · from Cunardo · to Mondonico · source survey:CAI · RPE/REI code DVAA4770 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "cassino-osmcai-802-montecassino": {
+      "url": "https://www.openstreetmap.org/relation/12149707",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Cassino – Montecassino",
+      "quote": "Sezione CAI di Cassino · sentiero 802 · Sentiero storico per Montecassino",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": {
+      "url": "https://www.openstreetmap.org/relation/12252766",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Santa Scolastica – Cimitero Militare Polacco",
+      "quote": "Sezione CAI di Cassino · sentiero 803 · Sentiero di S.Scolastica",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
+      "url": "https://www.openstreetmap.org/relation/12255243",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Santa Lucia, Cervaro – Castello di Monte Trocchio",
+      "quote": "Sezione CAI di Cassino · sentiero 806 · Sentiero Trocchio",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "sulmona-osmcai-357b-colle-savente": {
+      "url": "https://www.openstreetmap.org/relation/11985400",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sulmona – Colle Savente",
+      "quote": "CAI Sez. di Sulmona · sentiero 357B · Impianti sportivi – Colle Savente",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": {
+      "url": "https://www.openstreetmap.org/relation/12866368",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Piscine di Farfa – Castelluzzo",
+      "quote": "Riserva Naturale Nazzano Tevere Farfa · sentiero 352D · Piscine di Farfa (Via Granica per Farfa) – Castelluzzo (Allaccio con 352)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": {
+      "url": "https://www.openstreetmap.org/relation/9864584",
+      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
+      "name": "Campana – Terranera",
+      "quote": "Club Alpino Italiano · sentiero 20B · Campana – Terranera",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-21T18:48:00.000Z"
     }
   }
 }

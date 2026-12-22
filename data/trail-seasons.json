@@ -8662,6 +8662,18 @@
         "highPoint": 481
       }
     },
+    "cassino-osmcai-802-montecassino": {
+      "highPoint": 445,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 445
+      }
+    },
     "castel-condino-boniprati": {
       "highPoint": 1191,
       "snow": {
@@ -8786,6 +8798,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 319
+      }
+    },
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": {
+      "highPoint": 104,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 104
       }
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
@@ -9214,6 +9238,18 @@
           "url": "https://www.outdooractive.com/it/r/36923488",
           "accessedAt": "2026-11-06"
         }
+      }
+    },
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
+      "highPoint": 381,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 381
       }
     },
     "ch-oa-11807480": {
@@ -11983,6 +12019,18 @@
           "url": "https://www.outdooractive.com/de/r/2883210",
           "accessedAt": "2026-12-04"
         }
+      }
+    },
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": {
+      "highPoint": 1249,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1249
       }
     },
     "fagnano-alto-osmcai-20c-pagliare-di-fagnano": {
@@ -55679,6 +55727,18 @@
         "highPoint": 885
       }
     },
+    "sulmona-osmcai-357b-colle-savente": {
+      "highPoint": 503,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 503
+      }
+    },
     "supino-osmcai-718-monte-malaina": {
       "highPoint": 1469,
       "snow": {
@@ -61756,6 +61816,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 664
+      }
+    },
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": {
+      "highPoint": 443,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 443
       }
     },
     "villach-hundsmarhof": {

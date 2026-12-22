@@ -22637,6 +22637,36 @@
       "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
       "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
       "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
+    },
+    "cassino-osmcai-802-montecassino": {
+      "name": "Montecassino from Cassino",
+      "slug": "montecassino-cassino",
+      "gloss": "CAI path 802 from Cassino around Cassino, above the Liri valley, up over open ground to Montecassino, and back the same way"
+    },
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": {
+      "name": "Cimitero Militare Polacco from Santa Scolastica",
+      "slug": "cimitero-militare-polacco-santa-scolastica",
+      "gloss": "CAI path 803 from Santa Scolastica around Cassino, above the Liri valley, up over open ground to Cimitero Militare Polacco, and back the same way"
+    },
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
+      "name": "Castello di Monte Trocchio from Santa Lucia, Cervaro",
+      "slug": "castello-di-monte-trocchio-santa-lucia-cervaro",
+      "gloss": "CAI path 806 from Santa Lucia, Cervaro around Cassino, above the Liri valley, up over open ground to Castello di Monte Trocchio, and back the same way"
+    },
+    "sulmona-osmcai-357b-colle-savente": {
+      "name": "Colle Savente from Sulmona",
+      "slug": "colle-savente-sulmona",
+      "gloss": "CAI path 357B from Sulmona on the Morrone, in the Majella, along through the woods to Colle Savente, and back the same way"
+    },
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": {
+      "name": "Castelluzzo from Piscine di Farfa",
+      "slug": "castelluzzo-piscine-di-farfa",
+      "gloss": "CAI path 352D from Piscine di Farfa in the Sabina hills, along over open ground to Castelluzzo, and back the same way"
+    },
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": {
+      "name": "Terranera from Campana",
+      "slug": "terranera-campana",
+      "gloss": "CAI path 20B from Campana in the Valle dell’Aterno, up through the woods to Terranera, and back the same way"
     }
   }
 }

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
+  "distanceKm": 1.6,
+  "ascentM": 0,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 97
+    },
+    {
+      "km": 0.1,
+      "elev": 97
+    },
+    {
+      "km": 0.2,
+      "elev": 96
+    },
+    {
+      "km": 0.4,
+      "elev": 97
+    },
+    {
+      "km": 0.5,
+      "elev": 95
+    },
+    {
+      "km": 0.6,
+      "elev": 96
+    },
+    {
+      "km": 0.7,
+      "elev": 103
+    },
+    {
+      "km": 0.8,
+      "elev": 104
+    },
+    {
+      "km": 0.9,
+      "elev": 97
+    },
+    {
+      "km": 1.1,
+      "elev": 96
+    },
+    {
+      "km": 1.2,
+      "elev": 97
+    },
+    {
+      "km": 1.3,
+      "elev": 97
+    },
+    {
+      "km": 1.4,
+      "elev": 97
+    },
+    {
+      "km": 1.5,
+      "elev": 97
+    },
+    {
+      "km": 1.6,
+      "elev": 97
+    }
+  ]
+}
