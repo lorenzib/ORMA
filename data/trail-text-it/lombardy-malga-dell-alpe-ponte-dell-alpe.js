@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Malga dell'Alpe, Valfurva, where waymarked path 519B starts": "Malga dell'Alpe, Valfurva, dove parte il sentiero 519B",
-  "Route map of Ponte dell'Alpe from Malga dell'Alpe: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Malga dell'Alpe al Ponte dell'Alpe: il tracciato e la salita, disegnati da ORMA",
+  "A stream runs down a grassy mountain valley beside a dirt track": "Un torrente scende in una valle erbosa di montagna accanto a una strada sterrata",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Malga dell'Alpe (Valfurva), at about 2,306 m; there is a car park. The red and white signs for waymarked path 519B start here.": "Parti dalla Malga dell'Alpe (Valfurva), a circa 2.306 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 519B.",
   "Follow the signs for waymarked path 519B to Ponte dell'Alpe. Come back the same way.": "Segui i segnavia del sentiero 519B fino al Ponte dell'Alpe. Torna per la stessa via.",
   "Waymarked path 519B signs at Malga dell'Alpe; Ponte dell'Alpe; back the same way.": "Segnavia del sentiero 519B alla Malga dell'Alpe; Ponte dell'Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torrente dell’Alpe in Valfurva, near the walk": "Il Torrente dell’Alpe in Valfurva, vicino al percorso"
 });

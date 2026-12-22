@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Arcésaz, Brusson, where waymarked path 1A starts": "Arcésaz, Brusson, dove parte il sentiero 1A",
-  "Route map of Cappella di San Giacomo from Arcésaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Arcésaz alla Cappella di San Giacomo: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake behind a wooden fence, with meadows, a few houses and wooded mountains.": "Un lago turchese dietro una staccionata di legno, con prati, alcune case e montagne boscose.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Arcésaz (Brusson), at about 1,135 m; there is a car park. The red and white signs for waymarked path 1A start here.": "Parti da Arcésaz (Brusson), a circa 1.135 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1A.",
   "Follow the signs for waymarked path 1A to Cappella di San Giacomo. Come back the same way.": "Segui i segnavia del sentiero 1A fino alla Cappella di San Giacomo. Torna per la stessa via.",
   "Waymarked path 1A signs at Arcésaz; Cappella di San Giacomo; back the same way.": "Segnavia del sentiero 1A ad Arcésaz; Cappella di San Giacomo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A turquoise lake in the Aosta Valley, near the walk": "Un lago turchese in Valle d’Aosta, vicino al percorso"
 });

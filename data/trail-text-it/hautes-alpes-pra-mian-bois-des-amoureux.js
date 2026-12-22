@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Pra-Mian, Molines-en-Queyras, where the waymarked path starts": "Pra-Mian, Molines-en-Queyras, dove parte il sentiero segnato",
-  "Route map of Bois des Amoureux from Pra-Mian: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Pra-Mian a Bois des Amoureux: il tracciato e la salita, disegnati da ORMA",
+  "A village of wooden houses spreads along a grassy mountain slope dotted with conifers.": "Un paese di case in legno si allunga su un pendio erboso punteggiato di conifere.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pra-Mian (Molines-en-Queyras), at about 1,970 m. The yellow waymarks for the waymarked path start here.": "Parti dal Pra-Mian (Molines-en-Queyras), a circa 1.970 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Bois des Amoureux. The path climbs about 120 m to Bois des Amoureux, at about 2,092 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Bois des Amoureux. Si sale di circa 120 m fino a Bois des Amoureux, a circa 2.092 m. Torna per la stessa via.",
   "The waymarked path signs at Pra-Mian; Bois des Amoureux; back the same way.": "Segnavia del sentiero segnato al Pra-Mian; Bois des Amoureux; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saint-Véran on its hillside in the Queyras, near the walk": "Saint-Véran sul suo versante, nel Queyras, vicino al percorso"
 });

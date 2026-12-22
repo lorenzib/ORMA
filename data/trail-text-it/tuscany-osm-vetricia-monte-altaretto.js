@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.3 km of path 26 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,3 km del sentiero 26 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Vetricia, where path 26 starts": "Vetricia, dove parte il sentiero 26",
-  "Route map of Vetricia loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Vetricia: il tracciato e la salita, disegnati da ORMA",
+  "A dark round lake between a green forest and a grassy clearing": "Un lago scuro e tondo tra un bosco verde e una radura erbosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vetricia. Path 26 starts here: follow its red and white waymarks.": "Parti da Vetricia. Il sentiero 26 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 26 round the loop and back to Vetricia.": "Segui i segnavia del sentiero 26 lungo tutto l’anello fino a tornare a Vetricia.",
   "Path 26 waymarks from Vetricia; back to Vetricia.": "Segnavia del sentiero 26 da Vetricia; ritorno a Vetricia.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Baccio seen from above, near the walk": "Il Lago Baccio visto dall’alto, vicino al percorso"
 });

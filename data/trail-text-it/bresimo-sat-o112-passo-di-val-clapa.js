@@ -10,11 +10,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "The car park at Malga Bordolona di Sotto": "Il parcheggio della Malga Bordolona di Sotto",
-  "Route map of Passo di Val Clapa from Malga Bordolona di Sotto: its line and its climb, drawn by ORMA": "Mappa del percorso Passo di Val Clapa da Malga Bordolona di Sotto: il tracciato e la salita, disegnati da ORMA",
+  "Long low farm buildings stand in a green pasture below a conifer forest, with pink flowers in front.": "Edifici bassi e lunghi di una malga in un pascolo verde sotto un bosco di conifere, con fiori rosa in primo piano.",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Malga Bordolona di Sotto (about 1,810 m), where SAT path 112 begins.": "Parti dal parcheggio della Malga Bordolona di Sotto (circa 1.810 m), dove inizia il sentiero SAT 112.",
   "Follow the red and white signs for SAT path 112 towards Passo di Val Clapa. On the way the path passes Malga Scalet di Sotto after about 0.5 km and Malga Scalet di Sopra after about 1.4 km. It reaches Passo di Val Clapa (about 2,285 m) after 2.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 112 in direzione del Passo di Val Clapa. Lungo il percorso il sentiero passa per la Malga Scalet di Sotto dopo circa 0,5 km e per la Malga Scalet di Sopra dopo circa 1,4 km. Arriva al Passo di Val Clapa (circa 2.285 m) dopo 2,2 km. Torna per la stessa via.",
   "SAT 112 signs from Malga Bordolona di Sotto; past Malga Scalet di Sotto; past Malga Scalet di Sopra; on to Passo di Val Clapa; back the same way.": "Segnavia SAT 112 dalla Malga Bordolona di Sotto; oltre la Malga Scalet di Sotto; oltre la Malga Scalet di Sopra; fino al Passo di Val Clapa; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Malga Bordolona in its pastures, near the walk": "Malga Bordolona tra i suoi pascoli, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
   "Forest track": "Strada forestale",
   "Cennole, where CAI path 540H begins": "Cennole, dove inizia il sentiero CAI 540H",
-  "Route map of Sorbo from Cennole: its line and its climb, drawn by ORMA": "Mappa del percorso Sorbo da Cennole: il tracciato e la salita, disegnati da ORMA",
+  "A small hamlet of pale houses with red roofs sits among trees below a dry hillside.": "Un piccolo borgo di case chiare con tetti rossi tra gli alberi, sotto un pendio arido.",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Cennole (about 816 m), where CAI path 540H begins by the road; park with care where parking is allowed.": "Parti da Cennole (circa 816 m), dove il sentiero CAI 540H inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 540H towards Sorbo. It reaches Sorbo (about 738 m) after 1.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 540H in direzione Sorbo. Arriva a Sorbo (circa 738 m) dopo 1,3 km. Torna per la stessa via.",
   "CAI 540H signs from Cennole; on to Sorbo; back the same way.": "Segnavia CAI 540H da Cennole; fino a Sorbo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Sorbo, which the walk reaches": "La frazione di Sorbo, meta del percorso"
 });

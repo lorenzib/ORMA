@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Replain, Saint-Paul-sur-Isère, where the waymarked path starts": "Le Replain, Saint-Paul-sur-Isère, dove parte il sentiero segnato",
-  "Route map of Le Cudray from Le Replain: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Replain a Le Cudray: il tracciato e la salita, disegnati da ORMA",
+  "A wide grey-green river between leafy banks with a wooded mountain behind": "Un largo fiume grigio-verde tra rive alberate con una montagna boscosa sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Replain (Saint-Paul-sur-Isère), at about 416 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Replain (Saint-Paul-sur-Isère), a circa 416 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Le Cudray. The path climbs about 350 m to Le Cudray, at about 768 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Le Cudray. Si sale di circa 350 m fino a Le Cudray, a circa 768 m. Torna per la stessa via.",
   "The waymarked path signs at Le Replain; Le Cudray; back the same way.": "Segnavia del sentiero segnato a Le Replain; Le Cudray; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The river Isère between Saint-Paul-sur-Isère and Cevins, near the walk": "Il fiume Isère tra Saint-Paul-sur-Isère e Cevins, vicino al percorso"
 });

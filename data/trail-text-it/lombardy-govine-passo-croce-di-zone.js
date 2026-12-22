@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Gòvine, Pisogne, where CAI path 205 starts": "Gòvine, Pisogne, dove parte il sentiero CAI 205",
-  "Route map of Passo Croce di Zone from Gòvine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gòvine al Passo Croce di Zone: il tracciato e la salita, disegnati da ORMA",
+  "Thin waterfalls drop down steep green cliffs above a village on the water.": "Sottili cascate scendono da ripide pareti verdi sopra un paese in riva all’acqua.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Gòvine (Pisogne), at about 217 m. The red and white signs for CAI path 205 start here.": "Parti da Gòvine (Pisogne), a circa 217 m. Qui partono i segnavia bianco-rossi del sentiero CAI 205.",
   "Follow the signs for CAI path 205 past Ronco Graziolo and Chiesa di San Bartolomeo to Passo Croce di Zone. Come back the same way.": "Segui i segnavia del sentiero CAI 205 passando per Ronco Graziolo e Chiesa di San Bartolomeo fino al Passo Croce di Zone. Torna per la stessa via.",
   "CAI path 205 signs at Gòvine; Ronco Graziolo; Chiesa di San Bartolomeo; Passo Croce di Zone; back the same way.": "Segnavia del sentiero CAI 205 a Gòvine; Ronco Graziolo; Chiesa di San Bartolomeo; Passo Croce di Zone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The waterfalls above Govine, where the walk starts": "Le cascate sopra Govine, dove parte il percorso"
 });

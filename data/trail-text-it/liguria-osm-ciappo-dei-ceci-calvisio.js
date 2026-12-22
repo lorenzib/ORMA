@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Ciappo dei Ceci, where path 419 starts": "Ciappo dei Ceci, dove parte il sentiero 419",
-  "Route map of Ciappo dei Ceci to Calvisio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ciappo dei Ceci a Calvisio: il tracciato e la salita, disegnati da ORMA",
+  "A long limestone cliff crowns a hill covered in dense green woodland under a grey sky.": "Una lunga parete di calcare corona una collina coperta da un fitto bosco verde sotto un cielo grigio.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ciappo dei Ceci. Path 419 starts here: follow its red and white waymarks.": "Parti da Ciappo dei Ceci. Il sentiero 419 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 419 to Calvisio. Come back the same way.": "Segui i segnavia del sentiero 419 fino a Calvisio. Torna per la stessa via.",
   "Path 419 waymarks from Ciappo dei Ceci; Calvisio; back the same way.": "Segnavia del sentiero 419 da Ciappo dei Ceci; Calvisio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca di Corno at Verzi, near the walk": "La Rocca di Corno a Verzi, vicino al percorso"
 });

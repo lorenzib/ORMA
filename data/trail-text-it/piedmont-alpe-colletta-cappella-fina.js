@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Alpe Colletta, Miazzina, where waymarked path P02D starts": "Alpe Colletta, Miazzina, dove parte il sentiero P02D",
-  "Route map of Cappella Fina from Alpe Colletta: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Colletta alla Cappella Fina: il tracciato e la salita, disegnati da ORMA",
+  "Dark mountain ridges fold into a deep valley beyond a slope of golden grass.": "Creste scure si incrociano in una valle profonda oltre un pendio di erba dorata.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Colletta (Miazzina), at about 1,100 m. The red and white signs for waymarked path P02D start here.": "Parti dall’Alpe Colletta (Miazzina), a circa 1.100 m. Qui partono i segnavia bianco-rossi del sentiero P02D.",
   "Follow the signs for waymarked path P02D past Cappella Fina to Cappella Fina. Come back the same way.": "Segui i segnavia del sentiero P02D passando per Cappella Fina fino alla Cappella Fina. Torna per la stessa via.",
   "Waymarked path P02D signs at Alpe Colletta; Cappella Fina; Cappella Fina; back the same way.": "Segnavia del sentiero P02D all’Alpe Colletta; Cappella Fina; Cappella Fina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Val Grande, Cicogna and Pizzo Proman from Pizzo Pernice, near the walk": "La Val Grande, Cicogna e il Pizzo Proman dal Pizzo Pernice, vicino al percorso"
 });

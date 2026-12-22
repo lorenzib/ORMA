@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path over open pastures and slopes": "Sentiero di montagna su pascoli e pendii aperti",
   "The car park at Fedaia - Rifugio Ettore Castiglioni": "Il parcheggio di Fedaia - Rifugio Ettore Castiglioni",
-  "Route map of Rifugio Luigi Gorza from Fedaia - Rifugio Ettore Castiglioni: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Luigi Gorza da Fedaia - Rifugio Ettore Castiglioni: il tracciato e la salita, disegnati da ORMA",
+  "Grey rock peaks and bare slopes with white clouds drifting across them": "Cime di roccia grigia e pendii spogli attraversati da nuvole bianche",
   "Little shade: most of the walk is in the open, much of it above the tree line.": "Poca ombra: gran parte del percorso è allo scoperto, in buona parte sopra il limite del bosco.",
   "Start at the car park at Fedaia - Rifugio Ettore Castiglioni (about 2,053 m), where SAT path 698 begins.": "Parti dal parcheggio di Fedaia - Rifugio Ettore Castiglioni (circa 2.053 m), dove inizia il sentiero SAT 698.",
   "Follow the red and white signs for SAT path 698 towards Rifugio Luigi Gorza. It reaches Rifugio Luigi Gorza (about 2,486 m) after 1.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 698 in direzione del Rifugio Luigi Gorza. Arriva al Rifugio Luigi Gorza (circa 2.486 m) dopo 1,8 km. Torna per la stessa via.",
   "SAT 698 signs from Fedaia - Rifugio Ettore Castiglioni; on to Rifugio Luigi Gorza; back the same way.": "Segnavia SAT 698 da Fedaia - Rifugio Ettore Castiglioni; fino al Rifugio Luigi Gorza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Gran Vernel among the clouds, near the walk": "Il Gran Vernel tra le nuvole, vicino al percorso"
 });

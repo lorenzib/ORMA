@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Ferriere, where path 021 starts": "Ferriere, dove parte il sentiero 021",
-  "Route map of Ferriere to Lago Bino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ferriere al Lago Bino: il tracciato e la salita, disegnati da ORMA",
+  "A wide grassy plain surrounded by wooded hills.": "Un’ampia piana erbosa circondata da colline boscose.",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ferriere. Path 021 starts here: follow its red and white waymarks.": "Parti da Ferriere. Il sentiero 021 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 021 to Lago Bino. Come back the same way.": "Segui i segnavia del sentiero 021 fino al Lago Bino. Torna per la stessa via.",
   "Path 021 waymarks from Ferriere; Lago Bino; back the same way.": "Segnavia del sentiero 021 da Ferriere; Lago Bino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The plateau of Lago Moo, near the walk": "La piana del Lago Moo, vicino al percorso"
 });

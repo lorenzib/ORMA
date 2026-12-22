@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.8 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 2,8 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "Woodland path": "Sentiero nel bosco",
   "Pendici del Piccolo Lanaro, where CAI path 4 begins": "Pendici del Piccolo Lanaro, dove inizia il sentiero CAI 4",
-  "Route map of Belvedere Roberto Buttolo from Pendici del Piccolo Lanaro: its line and its climb, drawn by ORMA": "Mappa del percorso Belvedere Roberto Buttolo da Pendici del Piccolo Lanaro: il tracciato e la salita, disegnati da ORMA",
+  "A wooded valley with a few roofs in front and a line of mountains under a blue sky": "Una valle boscosa con alcuni tetti in primo piano e una fila di montagne sotto il cielo azzurro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Pendici del Piccolo Lanaro (about 600 m), where CAI path 4 begins by the road; park with care where parking is allowed.": "Parti da Pendici del Piccolo Lanaro (circa 600 m), dove il sentiero CAI 4 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 4 towards Belvedere Roberto Buttolo. On the way the path passes Tuurse after about 1.5 km. It reaches Belvedere Roberto Buttolo (about 614 m) after 2.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 4 in direzione del Belvedere Roberto Buttolo. Lungo il percorso il sentiero passa per Tuurse dopo circa 1,5 km. Arriva al Belvedere Roberto Buttolo (circa 614 m) dopo 2,9 km. Torna per la stessa via.",
   "CAI 4 signs from Pendici del Piccolo Lanaro; past Tuurse; on to Belvedere Roberto Buttolo; back the same way.": "Segnavia CAI 4 da Pendici del Piccolo Lanaro; oltre Tuurse; fino al Belvedere Roberto Buttolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val Resia seen from Stolvizza, near the walk": "La Val Resia vista da Stolvizza, vicino al percorso"
 });

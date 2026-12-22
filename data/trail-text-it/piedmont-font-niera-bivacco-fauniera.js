@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Font Niera, Castelmagno, where waymarked path R55A starts": "Font Niera, Castelmagno, dove parte il sentiero R55A",
-  "Route map of Bivacco Fauniera from Font Niera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Font Niera al Bivacco Fauniera: il tracciato e la salita, disegnati da ORMA",
+  "Pale rock faces and scree with green mountains and a pointed peak behind": "Pareti di roccia chiara e ghiaioni con montagne verdi e una cima appuntita sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Font Niera (Castelmagno), at about 2,319 m; there is a car park. The red and white signs for waymarked path R55A start here.": "Parti da Font Niera (Castelmagno), a circa 2.319 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero R55A.",
   "Follow the signs for waymarked path R55A past Bivacco Fauniera to Bivacco Fauniera. Come back the same way.": "Segui i segnavia del sentiero R55A passando per Bivacco Fauniera fino al Bivacco Fauniera. Torna per la stessa via.",
   "Waymarked path R55A signs at Font Niera; Bivacco Fauniera; Bivacco Fauniera; back the same way.": "Segnavia del sentiero R55A a Font Niera; Bivacco Fauniera; Bivacco Fauniera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view north from the Colle d’Esischie, near the walk": "La vista verso nord dal Colle d’Esischie, vicino al percorso"
 });

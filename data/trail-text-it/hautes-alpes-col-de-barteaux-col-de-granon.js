@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 70 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 70 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Col de Barteaux, Saint-Chaffrey, where the waymarked path starts": "Col de Barteaux, Saint-Chaffrey, dove parte il sentiero segnato",
-  "Route map of Col de Granon from Col de Barteaux: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de Barteaux al Col de Granon: il tracciato e la salita, disegnati da ORMA",
+  "A grassy slope with pink flowers above a valley town, with rows of mountains behind": "Un pendio erboso con fiori rosa sopra una città di fondovalle, con file di montagne sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Col de Barteaux (Saint-Chaffrey), at about 2,403 m. The yellow waymarks for the waymarked path start here.": "Parti dal Col de Barteaux (Saint-Chaffrey), a circa 2.403 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col de Granon. The path keeps roughly level to Col de Granon, at about 2,383 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col de Granon. Il percorso resta più o meno in quota fino al Col de Granon, a circa 2.383 m. Torna per la stessa via.",
   "The waymarked path signs at Col de Barteaux; Col de Granon; back the same way.": "Segnavia del sentiero segnato al Col de Barteaux; Col de Granon; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Briançon seen from the Col de Granon, which the walk reaches": "Briançon vista dal Col de Granon, che il percorso raggiunge"
 });

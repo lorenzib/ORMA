@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Ossuccio, Tremezzina, where waymarked path 881 starts": "Ossuccio, Tremezzina, dove parte il sentiero 881",
-  "Route map of Gaggio from Ossuccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ossuccio a Gaggio: il tracciato e la salita, disegnati da ORMA",
+  "A cobbled path with a stone wall leads past a small chapel, with a lake and mountains behind.": "Un viale acciottolato con un muretto in pietra passa accanto a una cappella, con lago e montagne sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ossuccio (Tremezzina), at about 312 m. The red and white signs for waymarked path 881 start here.": "Parti da Ossuccio (Tremezzina), a circa 312 m. Qui partono i segnavia bianco-rossi del sentiero 881.",
   "Follow the signs for waymarked path 881 past Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione and Cappella XIV - Assunzione della Vergine to Gaggio. Come back the same way.": "Segui i segnavia del sentiero 881 passando per Cappella IX - La salita al Calvario, Cappella XII - L'Ascensione, Cappella X - Crocifissione e Cappella XIV - Assunzione della Vergine fino a Gaggio. Torna per la stessa via.",
   "Waymarked path 881 signs at Ossuccio; Cappella IX - La salita al Calvario; Cappella XII - L'Ascensione; Cappella X - Crocifissione; Cappella XIV - Assunzione della Vergine; Gaggio; back the same way.": "Segnavia del sentiero 881 a Ossuccio; Cappella IX - La salita al Calvario; Cappella XII - L'Ascensione; Cappella X - Crocifissione; Cappella XIV - Assunzione della Vergine; Gaggio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cobbled path of the Sacro Monte di Ossuccio above the lake, near the walk": "Il viale acciottolato del Sacro Monte di Ossuccio sopra il lago, vicino al percorso"
 });

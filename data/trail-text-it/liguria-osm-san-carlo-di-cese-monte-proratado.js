@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 40 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 40 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "San Carlo di Cese, where path 204 starts": "San Carlo di Cese, dove parte il sentiero 204",
-  "Route map of San Carlo di Cese to Monte Proratado: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Carlo di Cese al Monte Proratado: il tracciato e la salita, disegnati da ORMA",
+  "A rounded hill with a rocky top above wooded slopes and a green hillside": "Un monte arrotondato con la sommità rocciosa sopra versanti boscosi e un pendio verde",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Carlo di Cese. Path 204 starts here: follow its red and white waymarks.": "Parti da San Carlo di Cese. Il sentiero 204 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 204 to Monte Proratado. Come back the same way.": "Segui i segnavia del sentiero 204 fino al Monte Proratado. Torna per la stessa via.",
   "Path 204 waymarks from San Carlo di Cese; Monte Proratado; back the same way.": "Segnavia del sentiero 204 da San Carlo di Cese; Monte Proratado; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Proratado, the hill the walk reaches": "Il Monte Proratado, la cima che il percorso raggiunge"
 });
