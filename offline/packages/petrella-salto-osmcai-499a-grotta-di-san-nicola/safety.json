@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "petrella-salto-osmcai-499a-grotta-di-san-nicola",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.1,
+    "ascentM": 158,
+    "highestPointM": 982,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 42.312507,
+    "lng": 13.05714,
+    "label": "Grotta di San Michele, where CAI path 499A begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grotta di San Nicola from Grotta di San Michele": "Grotta di San Nicola da Grotta di San Michele",
+    "Grotta di San Michele, where CAI path 499A begins": "La Grotta di San Michele, dove inizia il sentiero CAI 499A"
+  }
+}

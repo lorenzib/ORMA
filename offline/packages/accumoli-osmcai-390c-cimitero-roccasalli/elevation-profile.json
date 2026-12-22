@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "accumoli-osmcai-390c-cimitero-roccasalli",
+  "distanceKm": 5.5,
+  "ascentM": 383,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1075
+    },
+    {
+      "km": 0.4,
+      "elev": 1142
+    },
+    {
+      "km": 0.8,
+      "elev": 1178
+    },
+    {
+      "km": 1.3,
+      "elev": 1287
+    },
+    {
+      "km": 1.7,
+      "elev": 1365
+    },
+    {
+      "km": 2.1,
+      "elev": 1399
+    },
+    {
+      "km": 2.5,
+      "elev": 1433
+    },
+    {
+      "km": 2.7,
+      "elev": 1460
+    },
+    {
+      "km": 2.9,
+      "elev": 1452
+    },
+    {
+      "km": 3.3,
+      "elev": 1401
+    },
+    {
+      "km": 3.7,
+      "elev": 1388
+    },
+    {
+      "km": 4.1,
+      "elev": 1301
+    },
+    {
+      "km": 4.5,
+      "elev": 1217
+    },
+    {
+      "km": 4.9,
+      "elev": 1161
+    },
+    {
+      "km": 5.4,
+      "elev": 1096
+    },
+    {
+      "km": 5.5,
+      "elev": 1075
+    }
+  ]
+}

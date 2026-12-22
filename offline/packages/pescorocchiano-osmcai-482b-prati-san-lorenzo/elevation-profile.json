@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescorocchiano-osmcai-482b-prati-san-lorenzo",
+  "distanceKm": 12.8,
+  "ascentM": 502,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 815
+    },
+    {
+      "km": 1,
+      "elev": 912
+    },
+    {
+      "km": 2,
+      "elev": 1034
+    },
+    {
+      "km": 2.9,
+      "elev": 1124
+    },
+    {
+      "km": 3.9,
+      "elev": 1157
+    },
+    {
+      "km": 4.9,
+      "elev": 1215
+    },
+    {
+      "km": 5.7,
+      "elev": 1273
+    },
+    {
+      "km": 5.8,
+      "elev": 1267
+    },
+    {
+      "km": 6.7,
+      "elev": 1259
+    },
+    {
+      "km": 7.6,
+      "elev": 1249
+    },
+    {
+      "km": 8.6,
+      "elev": 1173
+    },
+    {
+      "km": 9.6,
+      "elev": 1119
+    },
+    {
+      "km": 10.5,
+      "elev": 1040
+    },
+    {
+      "km": 11.5,
+      "elev": 935
+    },
+    {
+      "km": 12.5,
+      "elev": 851
+    },
+    {
+      "km": 12.8,
+      "elev": 815
+    }
+  ]
+}

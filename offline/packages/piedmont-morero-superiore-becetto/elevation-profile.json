@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-morero-superiore-becetto",
+  "distanceKm": 7,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1138
+    },
+    {
+      "km": 0.5,
+      "elev": 1209
+    },
+    {
+      "km": 1.1,
+      "elev": 1180
+    },
+    {
+      "km": 1.6,
+      "elev": 1255
+    },
+    {
+      "km": 2.1,
+      "elev": 1312
+    },
+    {
+      "km": 2.7,
+      "elev": 1317
+    },
+    {
+      "km": 3.1,
+      "elev": 1337
+    },
+    {
+      "km": 3.5,
+      "elev": 1382
+    },
+    {
+      "km": 3.6,
+      "elev": 1374
+    },
+    {
+      "km": 4.2,
+      "elev": 1311
+    },
+    {
+      "km": 4.7,
+      "elev": 1317
+    },
+    {
+      "km": 5.2,
+      "elev": 1296
+    },
+    {
+      "km": 5.8,
+      "elev": 1190
+    },
+    {
+      "km": 6.3,
+      "elev": 1197
+    },
+    {
+      "km": 6.8,
+      "elev": 1154
+    },
+    {
+      "km": 7,
+      "elev": 1138
+    }
+  ]
+}

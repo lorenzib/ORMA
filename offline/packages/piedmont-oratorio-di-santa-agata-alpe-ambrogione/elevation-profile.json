@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oratorio-di-santa-agata-alpe-ambrogione",
+  "distanceKm": 8.3,
+  "ascentM": 772,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 816
+    },
+    {
+      "km": 0.6,
+      "elev": 869
+    },
+    {
+      "km": 1.3,
+      "elev": 982
+    },
+    {
+      "km": 1.9,
+      "elev": 1109
+    },
+    {
+      "km": 2.5,
+      "elev": 1234
+    },
+    {
+      "km": 3.1,
+      "elev": 1373
+    },
+    {
+      "km": 3.7,
+      "elev": 1483
+    },
+    {
+      "km": 3.9,
+      "elev": 1523
+    },
+    {
+      "km": 4.3,
+      "elev": 1514
+    },
+    {
+      "km": 4.9,
+      "elev": 1421
+    },
+    {
+      "km": 5.6,
+      "elev": 1285
+    },
+    {
+      "km": 6.2,
+      "elev": 1156
+    },
+    {
+      "km": 6.8,
+      "elev": 1037
+    },
+    {
+      "km": 7.4,
+      "elev": 898
+    },
+    {
+      "km": 8.1,
+      "elev": 835
+    },
+    {
+      "km": 8.3,
+      "elev": 816
+    }
+  ]
+}

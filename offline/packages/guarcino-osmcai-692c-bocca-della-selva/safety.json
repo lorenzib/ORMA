@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "guarcino-osmcai-692c-bocca-della-selva",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.8,
+    "ascentM": 463,
+    "highestPointM": 967,
+    "expectedDuration": "4 h 25 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 41.860535,
+    "lng": 13.25556,
+    "label": "Ponte San Teodoro, where CAI path 692C begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Trevi nel Lazio asks for dogs on a lead of at most 2 m, and medium and large dogs muzzled.",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.",
+    "About 6.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bocca della Selva from Ponte San Teodoro": "Bocca della Selva da Ponte San Teodoro",
+    "Ponte San Teodoro, where CAI path 692C begins": "Il Ponte San Teodoro, dove inizia il sentiero CAI 692C",
+    "Trevi nel Lazio asks for dogs on a lead of at most 2 m, and medium and large dogs muzzled.": "Trevi nel Lazio chiede i cani al guinzaglio, lungo al massimo 2 m, e la museruola ai cani medi e grandi.",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.": "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco.",
+    "About 6.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 6,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

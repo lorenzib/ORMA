@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-barrera-pian-aschiero",
+  "distanceKm": 4.6,
+  "ascentM": 255,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 913
+    },
+    {
+      "km": 0.4,
+      "elev": 920
+    },
+    {
+      "km": 0.7,
+      "elev": 894
+    },
+    {
+      "km": 1.1,
+      "elev": 927
+    },
+    {
+      "km": 1.4,
+      "elev": 970
+    },
+    {
+      "km": 1.7,
+      "elev": 1015
+    },
+    {
+      "km": 2.1,
+      "elev": 1058
+    },
+    {
+      "km": 2.3,
+      "elev": 1105
+    },
+    {
+      "km": 2.4,
+      "elev": 1092
+    },
+    {
+      "km": 2.7,
+      "elev": 1016
+    },
+    {
+      "km": 3.1,
+      "elev": 1003
+    },
+    {
+      "km": 3.4,
+      "elev": 931
+    },
+    {
+      "km": 3.8,
+      "elev": 894
+    },
+    {
+      "km": 4.1,
+      "elev": 910
+    },
+    {
+      "km": 4.5,
+      "elev": 907
+    },
+    {
+      "km": 4.6,
+      "elev": 913
+    }
+  ]
+}

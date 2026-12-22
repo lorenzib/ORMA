@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "saracinesco-osmcai-563-cerreto-laziale",
+  "distanceKm": 15.3,
+  "ascentM": 652,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 534
+    },
+    {
+      "km": 1.2,
+      "elev": 657
+    },
+    {
+      "km": 2.3,
+      "elev": 860
+    },
+    {
+      "km": 3.5,
+      "elev": 935
+    },
+    {
+      "km": 4.3,
+      "elev": 988
+    },
+    {
+      "km": 4.6,
+      "elev": 961
+    },
+    {
+      "km": 5.8,
+      "elev": 915
+    },
+    {
+      "km": 7,
+      "elev": 849
+    },
+    {
+      "km": 7.9,
+      "elev": 843
+    },
+    {
+      "km": 9.1,
+      "elev": 884
+    },
+    {
+      "km": 10.3,
+      "elev": 934
+    },
+    {
+      "km": 11.4,
+      "elev": 968
+    },
+    {
+      "km": 12.6,
+      "elev": 885
+    },
+    {
+      "km": 13.7,
+      "elev": 712
+    },
+    {
+      "km": 14.9,
+      "elev": 585
+    },
+    {
+      "km": 15.3,
+      "elev": 534
+    }
+  ]
+}

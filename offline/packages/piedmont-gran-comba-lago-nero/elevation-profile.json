@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-gran-comba-lago-nero",
+  "distanceKm": 13.3,
+  "ascentM": 693,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1600
+    },
+    {
+      "km": 1,
+      "elev": 1753
+    },
+    {
+      "km": 2,
+      "elev": 1896
+    },
+    {
+      "km": 3,
+      "elev": 2034
+    },
+    {
+      "km": 4,
+      "elev": 2095
+    },
+    {
+      "km": 5.1,
+      "elev": 2138
+    },
+    {
+      "km": 6.1,
+      "elev": 2237
+    },
+    {
+      "km": 6.7,
+      "elev": 2294
+    },
+    {
+      "km": 6.9,
+      "elev": 2271
+    },
+    {
+      "km": 7.9,
+      "elev": 2168
+    },
+    {
+      "km": 8.9,
+      "elev": 2126
+    },
+    {
+      "km": 9.9,
+      "elev": 2075
+    },
+    {
+      "km": 11,
+      "elev": 1936
+    },
+    {
+      "km": 12,
+      "elev": 1814
+    },
+    {
+      "km": 13,
+      "elev": 1641
+    },
+    {
+      "km": 13.3,
+      "elev": 1600
+    }
+  ]
+}

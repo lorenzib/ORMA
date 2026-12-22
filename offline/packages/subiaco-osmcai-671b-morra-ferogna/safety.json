@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "subiaco-osmcai-671b-morra-ferogna",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 299,
+    "highestPointM": 1019,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Hard",
+    "shadePercent": 90
+  },
+  "trailhead": {
+    "lat": 41.948585,
+    "lng": 13.09592,
+    "label": "Iegli, where CAI path 671B begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.",
+    "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Morra Ferogna from Iegli": "Morra Ferogna da Iegli",
+    "Iegli, where CAI path 671B begins": "Iegli, dove inizia il sentiero CAI 671B",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.": "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco.",
+    "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

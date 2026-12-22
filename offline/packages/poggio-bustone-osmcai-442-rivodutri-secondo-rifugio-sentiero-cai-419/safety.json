@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.9,
+    "ascentM": 189,
+    "highestPointM": 1397,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 42.514556,
+    "lng": 12.900268,
+    "label": "Prato San Giacomo, where CAI path 442 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio Rivodutri II from Prato San Giacomo": "Rifugio Rivodutri II da Prato San Giacomo",
+    "Prato San Giacomo, where CAI path 442 begins": "Prato San Giacomo, dove inizia il sentiero CAI 442",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}
