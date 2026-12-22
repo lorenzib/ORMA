@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-tete-de-bassera-saint-antoine",
+  "distanceKm": 10.8,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 465
+    },
+    {
+      "km": 0.3,
+      "elev": 451
+    },
+    {
+      "km": 0.8,
+      "elev": 561
+    },
+    {
+      "km": 1.7,
+      "elev": 585
+    },
+    {
+      "km": 2.5,
+      "elev": 681
+    },
+    {
+      "km": 3.3,
+      "elev": 628
+    },
+    {
+      "km": 4.1,
+      "elev": 566
+    },
+    {
+      "km": 5,
+      "elev": 637
+    },
+    {
+      "km": 5.4,
+      "elev": 727
+    },
+    {
+      "km": 5.7,
+      "elev": 682
+    },
+    {
+      "km": 6.5,
+      "elev": 563
+    },
+    {
+      "km": 7.3,
+      "elev": 580
+    },
+    {
+      "km": 8.1,
+      "elev": 654
+    },
+    {
+      "km": 8.9,
+      "elev": 608
+    },
+    {
+      "km": 9.8,
+      "elev": 619
+    },
+    {
+      "km": 10.6,
+      "elev": 455
+    },
+    {
+      "km": 10.8,
+      "elev": 465
+    }
+  ]
+}

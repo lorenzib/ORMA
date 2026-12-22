@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "petrella-salto-osmcai-498a-monte-marelli",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.9,
+    "ascentM": 164,
+    "highestPointM": 1221,
+    "expectedDuration": "1 h 25 min",
+    "difficulty": "Moderate",
+    "shadePercent": 43
+  },
+  "trailhead": {
+    "lat": 42.299354,
+    "lng": 13.128807,
+    "label": "Piano dell'Aquilente, where CAI path 498A begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Marelli from Piano dell'Aquilente": "Monte Marelli da Piano dell'Aquilente",
+    "Piano dell'Aquilente, where CAI path 498A begins": "Il Piano dell'Aquilente, dove inizia il sentiero CAI 498A",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

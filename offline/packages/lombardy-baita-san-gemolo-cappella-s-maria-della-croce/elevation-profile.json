@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baita-san-gemolo-cappella-s-maria-della-croce",
+  "distanceKm": 7.4,
+  "ascentM": 285,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 467
+    },
+    {
+      "km": 0.6,
+      "elev": 557
+    },
+    {
+      "km": 1.2,
+      "elev": 618
+    },
+    {
+      "km": 1.7,
+      "elev": 635
+    },
+    {
+      "km": 2.3,
+      "elev": 626
+    },
+    {
+      "km": 2.8,
+      "elev": 635
+    },
+    {
+      "km": 3.4,
+      "elev": 597
+    },
+    {
+      "km": 3.8,
+      "elev": 587
+    },
+    {
+      "km": 4.4,
+      "elev": 628
+    },
+    {
+      "km": 5,
+      "elev": 641
+    },
+    {
+      "km": 5.6,
+      "elev": 627
+    },
+    {
+      "km": 6.2,
+      "elev": 620
+    },
+    {
+      "km": 6.7,
+      "elev": 574
+    },
+    {
+      "km": 7.2,
+      "elev": 482
+    },
+    {
+      "km": 7.4,
+      "elev": 467
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "borgo-velino-osmcai-450a-mellitola",
+  "distanceKm": 2.1,
+  "ascentM": 200,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 608
+    },
+    {
+      "km": 0.2,
+      "elev": 644
+    },
+    {
+      "km": 0.3,
+      "elev": 681
+    },
+    {
+      "km": 0.5,
+      "elev": 714
+    },
+    {
+      "km": 0.7,
+      "elev": 736
+    },
+    {
+      "km": 0.8,
+      "elev": 758
+    },
+    {
+      "km": 1,
+      "elev": 788
+    },
+    {
+      "km": 1.1,
+      "elev": 804
+    },
+    {
+      "km": 1.3,
+      "elev": 766
+    },
+    {
+      "km": 1.5,
+      "elev": 741
+    },
+    {
+      "km": 1.6,
+      "elev": 721
+    },
+    {
+      "km": 1.8,
+      "elev": 689
+    },
+    {
+      "km": 1.9,
+      "elev": 656
+    },
+    {
+      "km": 2.1,
+      "elev": 619
+    }
+  ]
+}

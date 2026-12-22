@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-etienne-maison-du-fondeur",
+  "distanceKm": 13.4,
+  "ascentM": 740,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1415
+    },
+    {
+      "km": 1,
+      "elev": 1476
+    },
+    {
+      "km": 1.9,
+      "elev": 1543
+    },
+    {
+      "km": 2,
+      "elev": 1540
+    },
+    {
+      "km": 3.1,
+      "elev": 1435
+    },
+    {
+      "km": 4.1,
+      "elev": 1388
+    },
+    {
+      "km": 5.1,
+      "elev": 1224
+    },
+    {
+      "km": 6.1,
+      "elev": 1032
+    },
+    {
+      "km": 6.7,
+      "elev": 927
+    },
+    {
+      "km": 7,
+      "elev": 970
+    },
+    {
+      "km": 8,
+      "elev": 1157
+    },
+    {
+      "km": 9,
+      "elev": 1334
+    },
+    {
+      "km": 10,
+      "elev": 1413
+    },
+    {
+      "km": 11.1,
+      "elev": 1507
+    },
+    {
+      "km": 12,
+      "elev": 1501
+    },
+    {
+      "km": 13.1,
+      "elev": 1413
+    },
+    {
+      "km": 13.4,
+      "elev": 1415
+    }
+  ]
+}

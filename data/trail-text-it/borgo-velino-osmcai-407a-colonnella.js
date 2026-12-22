@@ -1,0 +1,15 @@
+// borgo-velino-osmcai-407a-colonnella in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 407A from Borgo Velino in the Monti Reatini, up through the woods, past Madonnella de' Zi Chiccu, to Colonnella, and back the same way": "il sentiero CAI 407A da Borgo Velino sui Monti Reatini, su nel bosco, oltre Madonnella de' Zi Chiccu, fino a Colonnella, e ritorno per la stessa via",
+  "CAI path 407A from Borgo Velino through the woods, past Madonnella de' Zi Chiccu, to Colonnella at about 870 m: 6.2 km there and back with 465 m of climb, about 3 h 15.": "Il sentiero CAI 407A da Borgo Velino nel bosco, oltre Madonnella de' Zi Chiccu, fino a Colonnella a circa 870 m: 6,2 km andata e ritorno con 465 m di dislivello, circa 3 h 15.",
+  "Start at Borgo Velino: 3.1 km and about 432 m of climbing to Colonnella, then the same way back, about 3 h 15 in all, measured by ORMA.": "Parti da Borgo Velino: 3,1 km e circa 432 m di salita fino a Colonnella, poi ritorno per la stessa via, circa 3 h 15 in tutto, misurate da ORMA.",
+  "About 602 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 602 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
+  "Borgo Velino, where CAI path 407A begins": "Borgo Velino, dove inizia il sentiero CAI 407A",
+  "Route map of Colonnella from Borgo Velino: its line and its climb, drawn by ORMA": "Mappa del percorso Colonnella da Borgo Velino: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Borgo Velino (about 467 m), where CAI path 407A begins by the road; park with care where parking is allowed.": "Parti da Borgo Velino (circa 467 m), dove il sentiero CAI 407A inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path 407A towards Colonnella. On the way the path passes Madonnella de' Zi Chiccu after about 1.3 km. It reaches Colonnella (about 870 m) after 3.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 407A in direzione Colonnella. Lungo il percorso il sentiero passa per Madonnella de' Zi Chiccu dopo circa 1,3 km. Arriva a Colonnella (circa 870 m) dopo 3,1 km. Torna per la stessa via.",
+  "CAI 407A signs from Borgo Velino; past Madonnella de' Zi Chiccu; on to Colonnella; back the same way.": "Segnavia CAI 407A da Borgo Velino; oltre Madonnella de' Zi Chiccu; fino a Colonnella; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

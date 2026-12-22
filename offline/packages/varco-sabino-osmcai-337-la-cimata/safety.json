@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "varco-sabino-osmcai-337-la-cimata",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 381,
+    "highestPointM": 1144,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 53
+  },
+  "trailhead": {
+    "lat": 42.242994,
+    "lng": 13.04365,
+    "label": "Rigatti, where CAI path 337 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Cimata from Rigatti": "La Cimata da Rigatti",
+    "Rigatti, where CAI path 337 begins": "Rigatti, dove inizia il sentiero CAI 337",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

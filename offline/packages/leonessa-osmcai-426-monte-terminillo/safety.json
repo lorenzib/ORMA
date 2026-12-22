@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "leonessa-osmcai-426-monte-terminillo",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.8,
+    "ascentM": 655,
+    "highestPointM": 2171,
+    "expectedDuration": "4 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 52
+  },
+  "trailhead": {
+    "lat": 42.488188,
+    "lng": 13.002066,
+    "label": "Strada Turistica del Terminillo, where CAI path 426 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Monte Terminillo from Strada Turistica del Terminillo": "Monte Terminillo da Strada Turistica del Terminillo",
+    "Strada Turistica del Terminillo, where CAI path 426 begins": "Strada Turistica del Terminillo, dove inizia il sentiero CAI 426",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

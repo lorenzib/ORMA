@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescorocchiano-osmcai-478g-la-rocchetta",
+  "distanceKm": 1.9,
+  "ascentM": 90,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 864
+    },
+    {
+      "km": 0.1,
+      "elev": 875
+    },
+    {
+      "km": 0.3,
+      "elev": 881
+    },
+    {
+      "km": 0.4,
+      "elev": 890
+    },
+    {
+      "km": 0.7,
+      "elev": 927
+    },
+    {
+      "km": 0.8,
+      "elev": 955
+    },
+    {
+      "km": 1,
+      "elev": 955
+    },
+    {
+      "km": 1.1,
+      "elev": 944
+    },
+    {
+      "km": 1.2,
+      "elev": 927
+    },
+    {
+      "km": 1.4,
+      "elev": 890
+    },
+    {
+      "km": 1.5,
+      "elev": 881
+    },
+    {
+      "km": 1.8,
+      "elev": 875
+    },
+    {
+      "km": 1.9,
+      "elev": 864
+    }
+  ]
+}

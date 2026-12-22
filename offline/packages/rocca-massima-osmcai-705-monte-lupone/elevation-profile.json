@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-massima-osmcai-705-monte-lupone",
+  "distanceKm": 12.5,
+  "ascentM": 666,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 771
+    },
+    {
+      "km": 1,
+      "elev": 924
+    },
+    {
+      "km": 1.9,
+      "elev": 1078
+    },
+    {
+      "km": 2.9,
+      "elev": 1179
+    },
+    {
+      "km": 3.8,
+      "elev": 1157
+    },
+    {
+      "km": 4.8,
+      "elev": 1263
+    },
+    {
+      "km": 5.7,
+      "elev": 1317
+    },
+    {
+      "km": 6.3,
+      "elev": 1367
+    },
+    {
+      "km": 6.5,
+      "elev": 1332
+    },
+    {
+      "km": 7.5,
+      "elev": 1283
+    },
+    {
+      "km": 8.4,
+      "elev": 1141
+    },
+    {
+      "km": 9.4,
+      "elev": 1188
+    },
+    {
+      "km": 10.3,
+      "elev": 1107
+    },
+    {
+      "km": 11.3,
+      "elev": 955
+    },
+    {
+      "km": 12.2,
+      "elev": 800
+    },
+    {
+      "km": 12.5,
+      "elev": 771
+    }
+  ]
+}

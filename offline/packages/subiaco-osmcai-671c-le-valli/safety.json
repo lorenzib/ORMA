@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "subiaco-osmcai-671c-le-valli",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.3,
+    "ascentM": 610,
+    "highestPointM": 1373,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 41.954366,
+    "lng": 13.08166,
+    "label": "The car park at Contrada Barili"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.",
+    "About 100 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Valli from Contrada Barili": "Le Valli da Contrada Barili",
+    "The car park at Contrada Barili": "Il parcheggio di Contrada Barili",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.": "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco.",
+    "About 100 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 100 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

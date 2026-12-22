@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescorocchiano-osmcai-478g-la-rocchetta",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.9,
+    "ascentM": 90,
+    "highestPointM": 955,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 60
+  },
+  "trailhead": {
+    "lat": 42.208002,
+    "lng": 13.104829,
+    "label": "Roccaberardi, where CAI path 478G begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "La Rocchetta from Roccaberardi": "La Rocchetta da Roccaberardi",
+    "Roccaberardi, where CAI path 478G begins": "Roccaberardi, dove inizia il sentiero CAI 478G"
+  }
+}

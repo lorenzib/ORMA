@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "guarcino-osmcai-692c-bocca-della-selva",
+  "distanceKm": 12.8,
+  "ascentM": 463,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 669
+    },
+    {
+      "km": 1,
+      "elev": 741
+    },
+    {
+      "km": 2,
+      "elev": 815
+    },
+    {
+      "km": 2.9,
+      "elev": 747
+    },
+    {
+      "km": 3.9,
+      "elev": 796
+    },
+    {
+      "km": 4.9,
+      "elev": 912
+    },
+    {
+      "km": 5.4,
+      "elev": 967
+    },
+    {
+      "km": 5.9,
+      "elev": 958
+    },
+    {
+      "km": 6.7,
+      "elev": 942
+    },
+    {
+      "km": 7.6,
+      "elev": 940
+    },
+    {
+      "km": 8.6,
+      "elev": 808
+    },
+    {
+      "km": 9.6,
+      "elev": 753
+    },
+    {
+      "km": 10.6,
+      "elev": 804
+    },
+    {
+      "km": 11.5,
+      "elev": 776
+    },
+    {
+      "km": 12.5,
+      "elev": 676
+    },
+    {
+      "km": 12.8,
+      "elev": 669
+    }
+  ]
+}

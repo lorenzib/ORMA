@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "guarcino-osmcai-vf-campo-catino",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.2,
+    "ascentM": 171,
+    "highestPointM": 1889,
+    "expectedDuration": "2 h",
+    "difficulty": "Moderate",
+    "shadePercent": 10
+  },
+  "trailhead": {
+    "lat": 41.835398,
+    "lng": 13.337536,
+    "label": "Piazzale monti Ernici at Campo Catino"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Filettino asks for dogs on a lead everywhere outside dog areas, and a muzzle on medium and large dogs.",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Via dei Fiori loop from Campo Catino": "Anello Via dei Fiori da Campo Catino",
+    "Piazzale monti Ernici at Campo Catino": "Piazzale monti Ernici a Campo Catino",
+    "Filettino asks for dogs on a lead everywhere outside dog areas, and a muzzle on medium and large dogs.": "Filettino chiede i cani sempre al guinzaglio fuori dalle aree per cani, e la museruola per i cani di media e grossa taglia.",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.": "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco.",
+    "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
+  }
+}

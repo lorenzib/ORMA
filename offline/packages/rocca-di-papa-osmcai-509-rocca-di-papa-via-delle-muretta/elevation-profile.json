@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta",
+  "distanceKm": 7.1,
+  "ascentM": 277,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 787
+    },
+    {
+      "km": 0.5,
+      "elev": 840
+    },
+    {
+      "km": 1.1,
+      "elev": 907
+    },
+    {
+      "km": 1.6,
+      "elev": 894
+    },
+    {
+      "km": 2.2,
+      "elev": 829
+    },
+    {
+      "km": 2.7,
+      "elev": 818
+    },
+    {
+      "km": 3.2,
+      "elev": 916
+    },
+    {
+      "km": 3.6,
+      "elev": 935
+    },
+    {
+      "km": 3.8,
+      "elev": 931
+    },
+    {
+      "km": 4.3,
+      "elev": 919
+    },
+    {
+      "km": 4.9,
+      "elev": 901
+    },
+    {
+      "km": 5.4,
+      "elev": 861
+    },
+    {
+      "km": 5.9,
+      "elev": 892
+    },
+    {
+      "km": 6.4,
+      "elev": 892
+    },
+    {
+      "km": 6.9,
+      "elev": 812
+    },
+    {
+      "km": 7.1,
+      "elev": 786
+    }
+  ]
+}

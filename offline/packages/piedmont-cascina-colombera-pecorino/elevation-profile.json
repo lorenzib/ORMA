@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-colombera-pecorino",
+  "distanceKm": 5.4,
+  "ascentM": 179,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 443
+    },
+    {
+      "km": 0.4,
+      "elev": 439
+    },
+    {
+      "km": 0.5,
+      "elev": 439
+    },
+    {
+      "km": 0.8,
+      "elev": 460
+    },
+    {
+      "km": 1.3,
+      "elev": 478
+    },
+    {
+      "km": 1.6,
+      "elev": 528
+    },
+    {
+      "km": 2.1,
+      "elev": 579
+    },
+    {
+      "km": 2.5,
+      "elev": 614
+    },
+    {
+      "km": 2.7,
+      "elev": 622
+    },
+    {
+      "km": 2.8,
+      "elev": 615
+    },
+    {
+      "km": 3.2,
+      "elev": 588
+    },
+    {
+      "km": 3.6,
+      "elev": 550
+    },
+    {
+      "km": 4,
+      "elev": 490
+    },
+    {
+      "km": 4.4,
+      "elev": 465
+    },
+    {
+      "km": 4.9,
+      "elev": 442
+    },
+    {
+      "km": 5.3,
+      "elev": 448
+    },
+    {
+      "km": 5.4,
+      "elev": 443
+    }
+  ]
+}

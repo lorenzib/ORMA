@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-notre-dame-de-la-roche-chasteuil",
+  "distanceKm": 14.4,
+  "ascentM": 619,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 896
+    },
+    {
+      "km": 1.1,
+      "elev": 1014
+    },
+    {
+      "km": 2.2,
+      "elev": 1097
+    },
+    {
+      "km": 3.3,
+      "elev": 1210
+    },
+    {
+      "km": 4.4,
+      "elev": 1213
+    },
+    {
+      "km": 5.5,
+      "elev": 1200
+    },
+    {
+      "km": 6.6,
+      "elev": 1068
+    },
+    {
+      "km": 7.5,
+      "elev": 1017
+    },
+    {
+      "km": 8.6,
+      "elev": 1174
+    },
+    {
+      "km": 9.6,
+      "elev": 1211
+    },
+    {
+      "km": 10.7,
+      "elev": 1246
+    },
+    {
+      "km": 11.8,
+      "elev": 1141
+    },
+    {
+      "km": 12.9,
+      "elev": 1033
+    },
+    {
+      "km": 14,
+      "elev": 934
+    },
+    {
+      "km": 14.4,
+      "elev": 896
+    }
+  ]
+}

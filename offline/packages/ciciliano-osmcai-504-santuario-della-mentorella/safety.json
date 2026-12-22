@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ciciliano-osmcai-504-santuario-della-mentorella",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.9,
+    "ascentM": 82,
+    "highestPointM": 1087,
+    "expectedDuration": "55 min",
+    "difficulty": "Easy",
+    "shadePercent": 93
+  },
+  "trailhead": {
+    "lat": 41.921739,
+    "lng": 12.932774,
+    "label": "The car park at Tre Confini"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santuario della Mentorella from Tre Confini": "Santuario della Mentorella da Tre Confini",
+    "The car park at Tre Confini": "Il parcheggio di Tre Confini",
+    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

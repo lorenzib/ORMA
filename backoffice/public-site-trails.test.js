@@ -1098,11 +1098,34 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    // Then 4536 and 4534 with 32 walks on waymarked FFRandonnée and
+    // Then 4537 and 4535 with 33 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 33).
+    // Then 4552 and 4550 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 4606 and 4604 with 54 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 34).
+    // Then 4616 and 4614 with 10 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 35).
+    // Then 4632 and 4630 with 16 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 36).
+    // Then 4657 and 4655 with 25 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 29).
+    // Then 4675 and 4673 with 18 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4678 and 4676 with 3 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 37).
+    // Then 4701 and 4699 with 23 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4714 and 4712 with 13 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4744 and 4742 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Roya, the Préalpes d’Azur,
+    // Haute-Provence, the Var and the Calanques.
+    // Then 4776 and 4774 with 32 walks on waymarked FFRandonnée and
     // département paths in Drôme and Hautes-Alpes (OSM French Alps lane,
     // batch 7).
-    expect(catalogue).toHaveLength(4536);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4534);
+    expect(catalogue).toHaveLength(4776);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4774);
   });
 
   test('requires the artwork the public trail page needs',()=>{

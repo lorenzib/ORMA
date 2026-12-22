@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cervara-di-roma-osmcai-663-campaegli",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 273,
+    "highestPointM": 1509,
+    "expectedDuration": "3 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 41
+  },
+  "trailhead": {
+    "lat": 41.970339,
+    "lng": 13.111867,
+    "label": "Campaegli, where CAI path 663 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.",
+    "About 304 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Campaegli loop from Campaegli": "Anello Campaegli da Campaegli",
+    "Campaegli, where CAI path 663 begins": "Campaegli, dove inizia il sentiero CAI 663",
+    "The Monti Simbruini park asks for dogs on a lead everywhere in the park.": "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco.",
+    "About 304 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 304 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

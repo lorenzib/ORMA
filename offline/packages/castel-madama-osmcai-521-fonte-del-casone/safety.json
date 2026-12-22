@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castel-madama-osmcai-521-fonte-del-casone",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.8,
+    "ascentM": 98,
+    "highestPointM": 403,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 41.96622,
+    "lng": 12.908736,
+    "label": "Via Empolitana, where CAI path 521 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fonte del Casone from Via Empolitana": "Fonte del Casone da Via Empolitana",
+    "Via Empolitana, where CAI path 521 begins": "Via Empolitana, dove inizia il sentiero CAI 521"
+  }
+}
