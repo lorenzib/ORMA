@@ -1,7 +1,133 @@
 {
   "contractVersion": "1.0.0",
-  "generatedAt": "2026-12-23T11:15:07.947Z",
+  "generatedAt": "2026-12-23T14:18:04.996Z",
   "hazards": [
+    {
+      "id": "meteoalarm-germany:heavy-persistent-rain:kreis-garmisch-partenkirchen",
+      "state": "active",
+      "severity": "severe",
+      "event": "heavy persistent rain",
+      "area": "Kreis Garmisch-Partenkirchen",
+      "title": "heavy persistent rain warning for Kreis Garmisch-Partenkirchen",
+      "message": "An official severe heavy persistent rain warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-germany",
+      "sourceLabel": "MeteoAlarm Germany",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/d746183d-356f-4b6c-a439-b3ec93846db7",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1798030740000.1a7c6fd3-62f3-4597-8598-9a69c0c47875.MUL",
+      "effectiveAt": "2026-12-23T23:00:00+00:00",
+      "expiresAt": "2026-12-26T05:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "unternogg-hohe-bleick"
+      ],
+      "trailNames": [
+        "From Unternogg to the Niederbleick and the Hohe Bleick"
+      ]
+    },
+    {
+      "id": "meteoalarm-germany:heavy-persistent-rain:kreis-miesbach",
+      "state": "active",
+      "severity": "severe",
+      "event": "heavy persistent rain",
+      "area": "Kreis Miesbach",
+      "title": "heavy persistent rain warning for Kreis Miesbach",
+      "message": "An official severe heavy persistent rain warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-germany",
+      "sourceLabel": "MeteoAlarm Germany",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/d746183d-356f-4b6c-a439-b3ec93846db7",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1798030740000.1a7c6fd3-62f3-4597-8598-9a69c0c47875.MUL",
+      "effectiveAt": "2026-12-23T23:00:00+00:00",
+      "expiresAt": "2026-12-26T05:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "winter-kreuth-schwarzentenn",
+        "spitzingsee-barrierefreier-wanderweg",
+        "hausham-huberspitz-gindelalm",
+        "bayrischzell-bayrischzeller-hoehenweg",
+        "tegernsee-baumgartenschneid",
+        "bayrischzell-soinsee-ursprungtal",
+        "tegernsee-riederstein",
+        "winter-fischbachau-tregleralm",
+        "kreuth-koenigsalm",
+        "spitzingsee-stuempfling"
+      ],
+      "trailNames": [
+        "From Kreuth Klamm up the Schwarzenbach valley to the Schwarzentenn-Alm",
+        "The level path round the Spitzingsee",
+        "From Hausham over the Huberspitz to the Gindelalm",
+        "The Bayrischzell high path over the Seeberg and round the Sillberg",
+        "From the Alpbachtal up the Baumgartenschneid and down by the Riederstein",
+        "From the Ursprungtal up to the Soinsee",
+        "Riederstein chapel and the Galaun from Tegernsee",
+        "From Hundham up to the Tregleralm",
+        "From Siebenhütten to the Geißalm and the Königsalm",
+        "From the Spitzingsee up the Stümpfling"
+      ]
+    },
+    {
+      "id": "meteoalarm-germany:heavy-persistent-rain:kreis-und-stadt-rosenheim",
+      "state": "active",
+      "severity": "severe",
+      "event": "heavy persistent rain",
+      "area": "Kreis und Stadt Rosenheim",
+      "title": "heavy persistent rain warning for Kreis und Stadt Rosenheim",
+      "message": "An official severe heavy persistent rain warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-germany",
+      "sourceLabel": "MeteoAlarm Germany",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-germany/992a1714-ee70-430f-9048-e0e71d1b73e7",
+      "identifier": "2.49.0.0.276.0.DWD.PVW.1798030740000.c102e321-a2d1-4ded-8e1c-3cdd3d584e26.MUL",
+      "effectiveAt": "2026-12-23T23:00:00+00:00",
+      "expiresAt": "2026-12-26T07:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "aschau-baernsee-naturerlebnisweg",
+        "aschau-bankerlweg"
+      ],
+      "trailNames": [
+        "The Bärnsee nature trail near Aschau im Chiemgau",
+        "The Bankerlweg bench path above Aschau im Chiemgau"
+      ]
+    },
+    {
+      "id": "meteoalarm-austria:rainwarning:zell-am-see",
+      "state": "active",
+      "severity": "severe",
+      "event": "Rainwarning",
+      "area": "Zell am See",
+      "title": "rainwarning warning for Zell am See",
+      "message": "An official severe rainwarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-austria",
+      "sourceLabel": "MeteoAlarm Austria",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/2d8d6748-a931-4df9-9a98-1cca43c52595",
+      "identifier": "2.49.0.0.40.0.AT.20261223131655.4905_3_506",
+      "effectiveAt": "2026-12-23T12:16:55+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "neukirchen-trattenbachtal-trattenbachalm",
+        "bramberg-smaragdweg-habachtal",
+        "winter-neukirchen-siggen-hopffeldboden",
+        "winter-neukirchen-rechtegg-steineralm",
+        "krimml-finkau-leitenkammerklamm-plattenkogel",
+        "rauris-bucheben-steinalm-feldereralm"
+      ],
+      "trailNames": [
+        "Up the Trattenbachtal to the Trattenbachalm from the Gasthof Rechtegg",
+        "The Smaragdweg up the Habachtal to the Moa Alm",
+        "The Obersulzbach winter path from the Gasthof Siggen to the Hopffeldboden",
+        "Winter walk from the Rechtegg to the Steineralm",
+        "From the Finkau through the Leitenkammerklamm to the Plattenkogel",
+        "Path 20 from Bucheben to the Steinalm and the Feldereralm"
+      ]
+    },
     {
       "id": "avalanche-aineva:avalanche-3:it-25-bs-01",
       "kind": "avalanche",
@@ -24,7 +150,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-bissina-passo-campo",
@@ -64,7 +190,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-laghi-di-san-giuliano-garzone-e-vacarsa",
@@ -101,7 +227,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "mavignola-valchestria"
@@ -133,7 +259,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-11855879",
@@ -196,7 +322,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "nuvolau",
@@ -230,7 +356,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fvg-sappada-rifugio-calvi"
@@ -262,7 +388,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-ponte-terribile-cima-del-bosco",
@@ -300,7 +426,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-sotto-frua-alpe-freghera-di-sopra",
@@ -336,7 +462,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-alpe-paione-passo-di-variola",
@@ -378,7 +504,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lago-sorapis",
@@ -422,7 +548,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "tre-cime",
@@ -470,7 +596,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-diavolezza-sass-queder",
@@ -508,7 +634,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-7388748",
@@ -549,7 +675,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "cadore-zoppe-cai-471-rifugio-venezia"
@@ -581,7 +707,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "trecime-moso-monte-arnese",
@@ -616,7 +742,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "forni-avoltri-osmcai-144-passo-volaia"
@@ -648,7 +774,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-murtel-fuorcla-surlej",
@@ -686,7 +812,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-saint-oyen-plan-puitz",
@@ -742,7 +868,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-22T02:20:49.900Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-neyron-rifugio-bertone",
@@ -782,7 +908,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-22T02:20:49.900Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-plan-de-lognan-rifugio-elisabetta-soldini-montanaro"
@@ -815,7 +941,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-22T02:20:49.900Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-la-palud-rifugio-pavillon",
@@ -849,7 +975,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "aosta-buillet-colle-della-croce",
@@ -895,7 +1021,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-tessenberger-see"
@@ -928,7 +1054,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-12132169"
@@ -960,7 +1086,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-vogelgrand-passo-stalle",
@@ -994,7 +1120,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "giro-del-sasso-lungo",
@@ -1050,7 +1176,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-15T20:19:24.564Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-lucknerhuette-glocknerwinkel"
@@ -1082,7 +1208,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "heiligenblut-apriach-rundweg"
@@ -1114,7 +1240,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "alpe-siusi",
@@ -1209,7 +1335,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-12142337",
@@ -1244,7 +1370,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-9511973"
@@ -1276,7 +1402,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-schoenwieshuette-obergurgl"
@@ -1308,7 +1434,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg",
@@ -1342,7 +1468,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-19697977",
@@ -1378,7 +1504,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-23T02:20:26.550Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "piedmont-giasset-colle-battaglia",
@@ -1412,7 +1538,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-23T02:20:26.550Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lombardy-ponte-frera-lago-verde"
@@ -1444,7 +1570,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "emberger-alm-nassfeldriegel"
@@ -1476,7 +1602,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T17:19:46.025Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lienz-ederplan-runde-stronach"
@@ -1508,7 +1634,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-10T17:19:05.526Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-zwoelferkoepfl-issbruecke"
@@ -1540,7 +1666,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T17:19:46.025Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-zunigalm-guggenberg",
@@ -1575,7 +1701,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-23T02:20:26.550Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-am-staller-sattel"
@@ -1607,7 +1733,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "dolomitiunesco-lavaze-malga-costa",
@@ -1647,7 +1773,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-karlsbader-huette-normalweg"
@@ -1679,7 +1805,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-lake-tour",
@@ -1715,7 +1841,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ascona-locarno-arcegno-energy-places"
@@ -1749,7 +1875,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6529356"
@@ -1781,7 +1907,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bresimo-sat-bordolona-passo-alplaner",
@@ -1821,7 +1947,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "saastal-mattmark-rundgang"
@@ -1855,7 +1981,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "brixen-alto-sentiero-di-lazfons"
@@ -1887,7 +2013,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-lago-ritorto-nel-blu-dipinto-di-blu",
@@ -1931,7 +2057,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "telve-sat-e310a-malga-cadinello-alta",
@@ -1965,7 +2091,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-22T02:20:49.900Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "orobie-laghi-ponteranica-piani-avaro",
@@ -2005,7 +2131,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "kiens-murmeltierweg-gruensee",
@@ -2039,7 +2165,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "brixen-la-valle-daltafossa-unescursione-per-tutta-la-famiglia",
@@ -2077,7 +2203,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -2109,7 +2235,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "prato-piazza",
@@ -2159,7 +2285,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "primiero-malga-valcigolera",
@@ -2208,7 +2334,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T02:18:44.694Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "fassa-sat-san-pellegrino-passo-valles"
@@ -2240,7 +2366,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valtellina-passo-di-campagneda",
@@ -2274,7 +2400,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valchiavenna-ai-laghi-del-baldiscio",
@@ -2308,7 +2434,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "bormio-da-arnoga-al-rifugio-federico",
@@ -2393,7 +2519,7 @@
       "effectiveAt": "2026-12-22T23:00:00Z",
       "expiresAt": "2026-12-23T23:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "camonica-rifugio-bozzi",
@@ -2439,7 +2565,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lombardy-suretta-passo-di-emet"
@@ -2473,7 +2599,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "antholz-mittertaler-hoehenweg-loop"
@@ -2505,7 +2631,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T17:19:46.025Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "lario-dal-passo-del-giovo-al-rifugio-sommafiume"
@@ -2539,7 +2665,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ch-oa-11807480"
@@ -2573,7 +2699,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-12T02:24:26.014Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "vinschgau-escursione-a-lunga-distanza-4a-tappa-rifugio-sesvenna-malles"
@@ -2605,7 +2731,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "tre-cime",
@@ -2656,7 +2782,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "trecime-monte-elmo-versciaco"
@@ -2688,7 +2814,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valdisole-bivacco-malga-baselga",
@@ -2752,7 +2878,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-19T02:18:01.954Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "malga-bissina-val-di-fumo",
@@ -2798,7 +2924,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "campiglio-val-d-algone-malga-movlina"
@@ -2830,7 +2956,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-17T17:14:11.834Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "engadin-corvatsch-hahnensee-st-moritz"
@@ -2864,7 +2990,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-10T02:26:59.688Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "oetztal-stallwiesalm-winter",
@@ -2898,7 +3024,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-18T02:19:01.385Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "meran-giro-delle-malghe-monte-tramontana",
@@ -2932,7 +3058,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T17:19:46.025Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "valposchiavo-alp-grum-cavaglia-via-stablini",
@@ -2972,7 +3098,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ch-oa-65360968"
@@ -3006,7 +3132,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ascona-locarno-foroglio-calnegia-foroglio"
@@ -3040,7 +3166,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ch-oa-59558787",
@@ -3076,7 +3202,7 @@
       "effectiveAt": "2026-12-23T07:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "unterengadin-s-charl-alp-sesvenna-return"
@@ -3110,7 +3236,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-14T14:21:38.403Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "krimml-finkau-leitenkammerklamm-plattenkogel"
@@ -3143,7 +3269,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-20T08:18:00.630Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-gottschaunalm-forstweg"
@@ -3175,7 +3301,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-10T20:17:33.949Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "katschberg-herzerlweg"
@@ -3207,7 +3333,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-22T02:20:49.900Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "malga-di-fondo-monte-macaion"
@@ -3239,7 +3365,7 @@
       "effectiveAt": "2026-12-22T16:00:00Z",
       "expiresAt": "2026-12-23T16:00:00Z",
       "firstPublishedAt": "2026-12-21T02:20:51.964Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "ahrntal-escursione-rifugio-ponte-di-ghiaccio"
@@ -3264,7 +3390,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-24T23:00:00+00:00",
       "firstPublishedAt": "2026-12-09T17:16:43.330Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -3375,7 +3501,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-24T23:00:00+00:00",
       "firstPublishedAt": "2026-12-17T05:16:10.670Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "hautes-alpes-port-st-pierre",
@@ -3710,7 +3836,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-24T23:00:00+00:00",
       "firstPublishedAt": "2026-12-18T05:14:49.731Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -3889,7 +4015,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-24T23:00:00+00:00",
       "firstPublishedAt": "2026-12-18T05:14:49.731Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -4202,7 +4328,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-22T23:00:00+00:00",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-les-ailes-le-four",
@@ -4233,7 +4359,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-22T23:00:00+00:00",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-6250300",
@@ -4342,7 +4468,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-22T23:00:00+00:00",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "isere-circuit-pedestre-alpage-des-cloutons",
@@ -4521,7 +4647,7 @@
       "effectiveAt": "2026-12-22T15:00:00+00:00",
       "expiresAt": "2026-12-22T23:00:00+00:00",
       "firstPublishedAt": "2026-12-21T17:14:52.655Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osm-3982382",
@@ -4820,6 +4946,108 @@
       "sourceStatus": "available"
     },
     {
+      "id": "meteoalarm-austria:snow-icewarning:imst",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Snow-Icewarning",
+      "area": "Imst",
+      "title": "snow-icewarning warning for Imst",
+      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-austria",
+      "sourceLabel": "MeteoAlarm Austria",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/70e3466b-ebaf-4355-91e5-cf17a43d2d71",
+      "identifier": "2.49.0.0.40.0.AT.20261223135849.4906_2_702",
+      "effectiveAt": "2026-12-23T12:58:49+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "oetztal-stallwiesalm-winter",
+        "oetztal-schoenwieshuette-obergurgl",
+        "oetztal-kleblealm-soelden",
+        "oetztal-zwoelferkoepfl-issbruecke",
+        "oetztal-sattele-runde-ochsengarten",
+        "oetztal-waalweg-mooserstegle-soelden",
+        "winter-sautens-forchetrunde-411"
+      ],
+      "trailNames": [
+        "Up the winter forest road from Sölden to the Stallwiesalm",
+        "From Obergurgl through the stone-pine forest to the Schönwieshütte",
+        "From Sölden up the old alpine path to the Kleblealm",
+        "From the Issbrücke up the steep path to the Zwölferköpfl",
+        "The Sattele round above Ochsengarten, by Marlstein and the Feldringalm",
+        "The Mooserstegle irrigation channel from Sölden into the Windachtal",
+        "The Forchet round from Sautens (no. 411)"
+      ]
+    },
+    {
+      "id": "meteoalarm-austria:snow-icewarning:innsbruck-land",
+      "state": "active",
+      "severity": "moderate",
+      "event": "Snow-Icewarning",
+      "area": "Innsbruck (Land)",
+      "title": "snow-icewarning warning for Innsbruck (Land)",
+      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
+      "sourceKey": "meteoalarm-austria",
+      "sourceLabel": "MeteoAlarm Austria",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/ce5ec8c5-1314-445d-aeba-2e19f95aac4f",
+      "identifier": "2.49.0.0.40.0.AT.20261223135850.4906_2_703",
+      "effectiveAt": "2026-12-23T12:58:50+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
+      "firstPublishedAt": "2026-12-23T14:18:04.996Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
+      "removalRequiresHumanReview": true,
+      "trailIds": [
+        "seefeld-wanderung-zur-haemmermoosalm",
+        "wipptal-zum-obernbergersee",
+        "seefeld-rundwanderung-um-den-weidachsee",
+        "seefeld-rundwanderung-gleirschhoehe",
+        "seefeld-winterrundwanderung-moeserer-see",
+        "seefeld-wanderung-zur-wildmoosalm",
+        "seefeld-winterrundwanderung-hoelltal",
+        "hall-wattens-baumkirchner-tal",
+        "seefeld-wanderung-entlang-dem-achweg",
+        "seefeld-wanderung-zur-gaistalalm-und-tillfussalm",
+        "seefeld-wanderung-zum-hochleithenkopf",
+        "seefeld-w18-winterwanderung-wildmoos",
+        "seefeld-w30-winterwanderung-friedensweg",
+        "seefeld-rundwanderung-wildmoos-lottenseehuette",
+        "seefeld-rundwanderung-aussichtsplattform-brunschkopf",
+        "hall-wattens-st-magdalena-halltal",
+        "hall-wattens-runstboden-runde",
+        "hall-wattens-walderalm-krokus",
+        "hall-wattens-besinnungsweg-absam-gnadenwald",
+        "hall-wattens-gnadenwald-baumpfad",
+        "hall-wattens-piepmatzweg-wattens",
+        "winter-wipptal-waldraster-joechl"
+      ],
+      "trailNames": [
+        "To the Hämmermoosalm",
+        "To the Obernberger See",
+        "Round the Weidachsee",
+        "Over the Gleirschhöhe from Scharnitz",
+        "Round the Möserer See from Mösern",
+        "Up to the Wildmoosalm from Seefeld",
+        "The Hölltal panorama loop above Reith",
+        "Through the Baumkirchner Tal",
+        "Along the Achweg in the Leutasch valley",
+        "Into the Gaistal to the Gaistalalm and the Tillfussalm",
+        "From Seefeld past the Wildsee to the Hochleithenkopf",
+        "From Ostbach through the Muggenmoos to the Wildmoosalm",
+        "The Path of Peace round the Möserer See to the Friedensglocke",
+        "From the Möserer See over the Wildmoos to the Lottenseehütte",
+        "From Mösern round the Brunschkopf to its viewing platform",
+        "Up the Halltal to St. Magdalena by the Fluchtsteig",
+        "The Runstboden round above the Halltal from Absam",
+        "Up to the Walderalm from St. Michael in Gnadenwald",
+        "The Besinnungsweg from Absam to St. Martin in Gnadenwald",
+        "The Gnadenwald tree trail along the forest edge",
+        "The Piepmatzweg up the Vögelsberg above Wattens",
+        "Winter round of the Waldraster Jöchl from Maria Waldrast"
+      ]
+    },
+    {
       "id": "meteoalarm-austria:snow-icewarning:kitzb-hel",
       "state": "active",
       "severity": "moderate",
@@ -4829,12 +5057,12 @@
       "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-austria",
       "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/7cbdf9e9-5f84-4ef3-b614-f925893d940e",
-      "identifier": "2.49.0.0.40.0.AT.20261222102914.4906_0_704",
-      "effectiveAt": "2026-12-22T09:29:14+00:00",
-      "expiresAt": "2026-12-25T12:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/42573314-3a4a-47d0-ada7-080a734f7c16",
+      "identifier": "2.49.0.0.40.0.AT.20261223135850.4906_2_704",
+      "effectiveAt": "2026-12-23T12:58:50+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
       "firstPublishedAt": "2026-12-22T23:15:18.762Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "wilder-kaiser-ellmauer-steinkreis",
@@ -4857,69 +5085,6 @@
       "sourceStatus": "available"
     },
     {
-      "id": "meteoalarm-austria:snow-icewarning:kufstein",
-      "state": "active",
-      "severity": "moderate",
-      "event": "Snow-Icewarning",
-      "area": "Kufstein",
-      "title": "snow-icewarning warning for Kufstein",
-      "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
-      "sourceKey": "meteoalarm-austria",
-      "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/a8d5a634-3ba2-4c9a-8c9a-f4c7c8ade201",
-      "identifier": "2.49.0.0.40.0.AT.20261222102914.4906_0_705",
-      "effectiveAt": "2026-12-22T09:29:14+00:00",
-      "expiresAt": "2026-12-25T12:00:00+00:00",
-      "firstPublishedAt": "2026-12-22T23:15:18.762Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
-      "removalRequiresHumanReview": true,
-      "trailIds": [
-        "kufsteinerland-winterspaziergang-um-den-thiersee",
-        "alpbachtal-berglsteiner-see",
-        "alpbachtal-reintalersee-kramsach",
-        "alpbachtal-alpbacher-heimatweg",
-        "alpbachtal-kultour-burgenweg",
-        "wilder-kaiser-hintersteiner-see-runde",
-        "wilder-kaiser-hochsoell-runde",
-        "wilder-kaiser-kaiseralm-runde",
-        "wilder-kaiser-energieweg-soell",
-        "wilder-kaiser-sonnbichl-runde",
-        "wilder-kaiser-sonnseit-runde-ellmau",
-        "wilder-kaiser-wegscheid-hochalm-runde",
-        "wilder-kaiser-sunnseitweg-soell",
-        "wilder-kaiser-hintersteiner-see-walleralm",
-        "wildschoenau-franziskusweg-niederau-oberau",
-        "wildschoenau-hoesljoch-holzalm-runde",
-        "wildschoenau-eisstein-sonnberg-runde",
-        "wildschoenau-kragenjoch-runde",
-        "wildschoenau-niederau-foisching",
-        "alpbach-farmkehralm"
-      ],
-      "trailNames": [
-        "Around the Thiersee",
-        "Up to the Berglsteiner See",
-        "Round the Reintaler See",
-        "The Heimatweg loop round Alpbach",
-        "The KulTour castles loop from Rattenberg",
-        "Round the Hintersteiner See",
-        "Up to Hochsöll and the Stampfanger chapel from Söll",
-        "The Kaiseralm round from the Jägerwirt above Scheffau",
-        "The Energieweg winter walk from Söll along the Weissache",
-        "The Sonnbichl round from the Franzlhof above Söll",
-        "The Sonnseit round from Ellmau by the Wochenbrunner Alm and the Riedlhütte",
-        "Over the alm meadows to the Wegscheid-Hochalm from the Jägerwirt",
-        "The Sunnseitweg above Söll to the Stallhäusl inn",
-        "From the Hintersteiner See up to the Walleralm",
-        "The Franziskusweg from Niederau to Oberau and back",
-        "Round the Hösljoch and the Brixlegger Holzalm from Hinterthierbach",
-        "Round the Niederauer Sonnberg to the Eisstein",
-        "Round the Kragenjoch from Oberau",
-        "Winter walk from Niederau past Foisching to Little Canada and back",
-        "From Inneralpbach to the Farmkehralm"
-      ],
-      "sourceStatus": "available"
-    },
-    {
       "id": "meteoalarm-austria:snow-icewarning:lienz",
       "state": "active",
       "severity": "moderate",
@@ -4929,12 +5094,12 @@
       "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-austria",
       "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/50493e2c-3054-44b1-8fe0-829cc3798f5d",
-      "identifier": "2.49.0.0.40.0.AT.20261222102914.4906_0_707",
-      "effectiveAt": "2026-12-22T09:29:14+00:00",
-      "expiresAt": "2026-12-25T12:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/3d812473-a657-42e5-9484-77d99b3b38cd",
+      "identifier": "2.49.0.0.40.0.AT.20261223135850.4906_2_707",
+      "effectiveAt": "2026-12-23T12:58:50+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
       "firstPublishedAt": "2026-12-22T23:15:18.762Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "osttirol-rundwanderung-schloss-weissenstein",
@@ -5004,12 +5169,12 @@
       "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-austria",
       "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/1e1644e2-95be-46d6-988d-7771f042fb6b",
-      "identifier": "2.49.0.0.40.0.AT.20261222102913.4906_0_206",
-      "effectiveAt": "2026-12-22T09:29:13+00:00",
-      "expiresAt": "2026-12-25T12:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/26a0b66e-8286-45cd-b08b-6b80b901c8f0",
+      "identifier": "2.49.0.0.40.0.AT.20261223135848.4906_2_206",
+      "effectiveAt": "2026-12-23T12:58:49+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
       "firstPublishedAt": "2026-12-22T23:15:18.762Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "weissensee-nordic-6-rothns-bichl",
@@ -5065,12 +5230,12 @@
       "message": "An official moderate snow-icewarning warning applies to this area. Check the source and local conditions before setting out. This is not a trail-closure notice.",
       "sourceKey": "meteoalarm-austria",
       "sourceLabel": "MeteoAlarm Austria",
-      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/83d01b59-8a12-438f-ae17-3205c6e58c10",
-      "identifier": "2.49.0.0.40.0.AT.20261222102913.4906_0_506",
-      "effectiveAt": "2026-12-22T09:29:13+00:00",
-      "expiresAt": "2026-12-25T12:00:00+00:00",
+      "sourceUrl": "https://feeds.meteoalarm.org/api/v1/warnings/feeds-austria/19770920-01ce-4bf4-9608-364de105b66e",
+      "identifier": "2.49.0.0.40.0.AT.20261223135849.4906_2_506",
+      "effectiveAt": "2026-12-23T12:58:49+00:00",
+      "expiresAt": "2026-12-25T23:00:00+00:00",
       "firstPublishedAt": "2026-12-22T23:15:18.762Z",
-      "lastSeenAt": "2026-12-23T11:15:07.947Z",
+      "lastSeenAt": "2026-12-23T14:18:04.996Z",
       "removalRequiresHumanReview": true,
       "trailIds": [
         "neukirchen-trattenbachtal-trattenbachalm",
