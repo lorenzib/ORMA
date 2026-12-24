@@ -22829,6 +22829,326 @@
       "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
       "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
       "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
+    },
+    "lombardy-san-giovanni-monte-della-pugna": {
+      "name": "Monte della Pugna from San Giovanni",
+      "slug": "monte-della-pugna-from-san-giovanni",
+      "gloss": "waymarked path 308 from San Giovanni along across open slopes and pastures past Chiesa di San Giovanni Battista and Cornelle to Monte della Pugna, and back the same way"
+    },
+    "lombardy-san-martino-serravalle-rocca-di-serravalle": {
+      "name": "Rocca di Serravalle from San Martino Serravalle",
+      "slug": "rocca-di-serravalle-from-san-martino-serravalle",
+      "gloss": "waymarked path 536 from San Martino Serravalle up through the woods to Rocca di Serravalle, and back the same way"
+    },
+    "aosta-la-clusaz-fond": {
+      "name": "Fond from La Clusaz",
+      "slug": "fond-from-la-clusaz",
+      "gloss": "waymarked path 21 from La Clusaz up across open slopes and pastures to Fond, and back the same way"
+    },
+    "piedmont-cavaglia-di-mezzo-rifugio-primatesta": {
+      "name": "Rifugio Primatesta from Cavaglia di Mezzo",
+      "slug": "rifugio-primatesta-from-cavaglia-di-mezzo",
+      "gloss": "waymarked path 734 from Cavaglia di Mezzo up through the woods past Chiesa di San Quirico, Ronchi, Sella Crossiggia and Alpe Crosiggiola to Rifugio Primatesta, and back the same way"
+    },
+    "piedmont-case-serre-servagno": {
+      "name": "Servagno from Case Serre",
+      "slug": "servagno-from-case-serre",
+      "gloss": "waymarked path P35 from Case Serre up across open slopes and pastures to Servagno, and back the same way"
+    },
+    "piedmont-san-carlo-amburnero-di-sopra": {
+      "name": "Amburnero di Sopra from San Carlo",
+      "slug": "amburnero-di-sopra-from-san-carlo",
+      "gloss": "CAI path B07 from San Carlo up across open slopes and pastures to Amburnero di Sopra, and back the same way"
+    },
+    "lombardy-cucinee-passo-del-frecc": {
+      "name": "Passo del Frecc from Cucinée",
+      "slug": "passo-del-frecc-from-cucinee",
+      "gloss": "CAI path 346 from Cucinée up across open slopes and pastures past Cappella dell'Annunziata and Fontana tre sassi to Passo del Frecc, and back the same way"
+    },
+    "piedmont-grondo-crocifissione": {
+      "name": "Crocifissione from Grondo",
+      "slug": "crocifissione-from-grondo",
+      "gloss": "waymarked path 536 from Grondo up through the woods to Crocifissione, and back the same way"
+    },
+    "aosta-palud-alpe-chevalley": {
+      "name": "Alpe Chevalley from Palud",
+      "slug": "alpe-chevalley-from-palud",
+      "gloss": "waymarked path 35 from Palud up across open slopes and pastures past Chevalley to Alpe Chevalley, and back the same way"
+    },
+    "piedmont-gabbio-o-gabbia-chiesa-di-san-gottardo": {
+      "name": "Chiesa di San Gottardo from Gabbio o Gabbia",
+      "slug": "chiesa-di-san-gottardo-from-gabbio-o-gabbia",
+      "gloss": "waymarked path D04 from Gabbio o Gabbia up across open slopes and pastures past Comparione and Monteossolano to Chiesa di San Gottardo, and back the same way"
+    },
+    "lombardy-alpetto-buco-della-pecora": {
+      "name": "Buco della Pecora from Alpetto",
+      "slug": "buco-della-pecora-from-alpetto",
+      "gloss": "waymarked path 409V from Alpetto up across open slopes and pastures past Colle del Ghisallo, Magreglio and Castagneti to Buco della Pecora, and back the same way"
+    },
+    "aosta-chez-chenoux-la-tza-de-fontaney": {
+      "name": "La Tza de Fontaney from Chez-Chenoux",
+      "slug": "la-tza-de-fontaney-from-chez-chenoux",
+      "gloss": "waymarked path 5 from Chez-Chenoux up through woods and clearings past Chanlon to La Tza de Fontaney, and back the same way"
+    },
+    "lombardy-zarri-crisci": {
+      "name": "Crisci from Zarri",
+      "slug": "crisci-from-zarri",
+      "gloss": "waymarked path 363 from Zarri up across open slopes and pastures to Crisci, and back the same way"
+    },
+    "piedmont-buzzo-alpe-giacetto": {
+      "name": "Alpe Giacetto from Buzzo",
+      "slug": "alpe-giacetto-from-buzzo",
+      "gloss": "waymarked path 280 from Buzzo up through the woods past Oratorio della Santa Croce to Alpe Giacetto, and back the same way"
+    },
+    "lombardy-ferrari-baite-colombini": {
+      "name": "Baite Colombini from Ferrari",
+      "slug": "baite-colombini-from-ferrari",
+      "gloss": "waymarked path 310 from Ferrari up across open slopes and pastures past La Rasega, Carro and Campo to Baite Colombini, and back the same way"
+    },
+    "piedmont-gula-sella-degli-aceri": {
+      "name": "Sella degli Aceri from Gula",
+      "slug": "sella-degli-aceri-from-gula",
+      "gloss": "waymarked path 578 from Gula up through the woods to Sella degli Aceri, and back the same way"
+    },
+    "lombardy-malga-dosso-alto-passo-di-paio": {
+      "name": "Passo di Paio from Malga Dosso Alto",
+      "slug": "passo-di-paio-from-malga-dosso-alto",
+      "gloss": "waymarked path 443 from Malga Dosso Alto along across open slopes and pastures past Passo Dosso Alto, Passo delle Portole, Chiesetta Alpina di Cima Caldoline and Capanna Tita Secchi to Passo di Paio, and back the same way"
+    },
+    "aosta-chamein-les-crottes": {
+      "name": "Les Crottes from Chamein",
+      "slug": "les-crottes-from-chamein",
+      "gloss": "waymarked path 6 from Chamein up across open slopes and pastures to Les Crottes, and back the same way"
+    },
+    "lombardy-san-bernardo-ca-di-cutri": {
+      "name": "Cà di Cutri from San Bernardo",
+      "slug": "ca-di-cutri-from-san-bernardo",
+      "gloss": "waymarked path 216A from San Bernardo down across open slopes and pastures past Romeri to Cà di Cutri, and back the same way"
+    },
+    "lombardy-baresi-passo-del-vendulo": {
+      "name": "Passo del Vendulo from Baresi",
+      "slug": "passo-del-vendulo-from-baresi",
+      "gloss": "CAI path 272 from Baresi up across open slopes and pastures past Roccolo Piacezzi to Passo del Vendulo, and back the same way"
+    },
+    "piedmont-otra-rifugio-valmala-cfs": {
+      "name": "Rifugio Valmala CFS from Otra",
+      "slug": "rifugio-valmala-cfs-from-otra",
+      "gloss": "waymarked path 222 from Otra up through the woods past Santuario della Madonna della Neve, Piano della Montàa, Valmala di Sotto and Alpe Valmala di sopra to Rifugio Valmala CFS, and back the same way"
+    },
+    "piedmont-dramo-la-rola": {
+      "name": "La Rola from Dramo",
+      "slug": "la-rola-from-dramo",
+      "gloss": "waymarked path 729 from Dramo along through the woods past Madonna del Rosario, Prà di Sotto, Prà Zanoli and Personale to La Rola, and back the same way"
+    },
+    "lombardy-erve-pian-munik": {
+      "name": "Pian Munik from Erve",
+      "slug": "pian-munik-from-erve",
+      "gloss": "waymarked path 801D from Erve up across open slopes and pastures past Chiesa della Beata Vergine di Lourdes to Pian Munik, and back the same way"
+    },
+    "piedmont-alpe-paione-lago-di-paione-superiore": {
+      "name": "Lago di Paione superiore from Alpe Paione",
+      "slug": "lago-di-paione-superiore-from-alpe-paione",
+      "gloss": "waymarked path D10 from Alpe Paione up across open slopes and pastures past Lago di Paione inferiore and Lago di Paione di mezzo to Lago di Paione superiore, and back the same way"
+    },
+    "piedmont-podio-serre-sarsena": {
+      "name": "Serre Sarsenà from Podio",
+      "slug": "serre-sarsena-from-podio",
+      "gloss": "waymarked path 127 from Podio up through woods and clearings past Genteugna, Rocha dar Pin, Sarsenà Inferiore and Sarsenà Superiore to Serre Sarsenà, and back the same way"
+    },
+    "lombardy-codogna-chiesa-di-san-rocco": {
+      "name": "Chiesa di San Rocco from Codogna",
+      "slug": "chiesa-di-san-rocco-from-codogna",
+      "gloss": "the waymarked path from Codogna up across open slopes and pastures past Mulino Chioderia, Barna, Barì and Carcente to Chiesa di San Rocco, and back the same way"
+    },
+    "lombardy-pighe-casniolo": {
+      "name": "Casniolo from Pighè",
+      "slug": "casniolo-from-pighe",
+      "gloss": "the waymarked path from Pighè down across open slopes and pastures past Trobbio, Puii and Barro to Casniolo, and back the same way"
+    },
+    "lombardy-mapello-monte-canto": {
+      "name": "Monte Canto from Mapello",
+      "slug": "monte-canto-from-mapello",
+      "gloss": "CAI path 891 from Mapello up across open slopes and pastures past Santuario della Madonna di Prada, Cà Bolis, Abbazia Rettoria di Sant'Egidio and Canto to Monte Canto, and back the same way"
+    },
+    "provence-saint-sebastien-viewpoint-monti": {
+      "name": "Chapelle Saint-Sébastien viewpoint from Monti",
+      "slug": "chapelle-saint-sebastien-viewpoint-from-monti",
+      "gloss": "a there-and-back from the hamlet of Monti above Menton on the GR, across the Careï stream and up a long hill path past the Chapelle Saint-Sébastien to a viewpoint"
+    },
+    "provence-col-de-bausson-col-de-la-coupiere": {
+      "name": "Col de Bausson from the Col de la Coupière",
+      "slug": "col-de-bausson-from-the-col-de-la-coupiere",
+      "gloss": "a there-and-back from the car park at the Col de la Coupière above Roquebrune on the GR, down quiet lanes through the village of Gorbio and up a long hill path to the Col de Bausson"
+    },
+    "provence-plan-du-lion-monti": {
+      "name": "Plan du Lion from Monti",
+      "slug": "plan-du-lion-from-monti",
+      "gloss": "a there-and-back from the hamlet of Monti above Menton on the GR, up hill paths to the perched village of Castellar and on by tracks and paths to the Plan du Lion"
+    },
+    "provence-chapelle-saint-etienne-maison-du-fondeur": {
+      "name": "Chapelle Saint-Étienne de Gréolières from the Maison du Fondeur",
+      "slug": "chapelle-saint-etienne-de-greolieres-from-the-maison-du-fondeur",
+      "gloss": "a there-and-back on the GR 4 from the car park by the Maison du Fondeur, high above Gréolières, on a long mountain-side path down to the Chapelle Saint-Étienne de Gréolières"
+    },
+    "provence-cascade-du-vegay-maison-du-fondeur": {
+      "name": "Cascade du Végay from the Maison du Fondeur",
+      "slug": "cascade-du-vegay-from-the-maison-du-fondeur",
+      "gloss": "a there-and-back on the GR 4 from the car park by the Maison du Fondeur, high above Gréolières, down a long stony path past the Vegay information point to the Cascade du Végay waterfall"
+    },
+    "provence-baisse-de-peluna-col-de-loubaira": {
+      "name": "Baisse de Peluna from the Col de Loubaïra",
+      "slug": "baisse-de-peluna-from-the-col-de-loubaira",
+      "gloss": "a there-and-back on the GR 52A from the Col de Loubaïra, down a gravel path into La Brigue and up a mountain path past the Baisse d’Arpèse to the Baisse de Peluna"
+    },
+    "provence-col-de-brouis-breil-sur-roya": {
+      "name": "Col de Brouis from Breil-sur-Roya",
+      "slug": "col-de-brouis-from-breil-sur-roya",
+      "gloss": "a there-and-back on the GR 52A from the village of Breil-sur-Roya, over the Roya and up a quiet lane and a track past the Chapelle Notre-Dame-des-Grâces, then a hill path to the Col de Brouis"
+    },
+    "provence-col-de-paula-col-de-brouis": {
+      "name": "Col de Paula from the Col de Brouis",
+      "slug": "col-de-paula-from-the-col-de-brouis",
+      "gloss": "a gentle there-and-back on the GR 52A from the Col de Brouis along a gravel track past the Croce Celtica cross and a short path to the Col de Paula"
+    },
+    "provence-baisse-de-patronel-piste-de-tardei": {
+      "name": "Baisse de Patronel from the Piste de Tardei",
+      "slug": "baisse-de-patronel-from-the-piste-de-tardei",
+      "gloss": "a gentle high there-and-back on the GR 52A from the car park at the start of the Piste de Tardei, on paths and tracks past the Cime de l’Escaillou to the Baisse de Patronel"
+    },
+    "provence-tete-de-bassera-saint-antoine": {
+      "name": "Tête de Bassèra from Saint Antoine",
+      "slug": "tete-de-bassera-from-saint-antoine",
+      "gloss": "a there-and-back on the GR 52A from near the hamlet of Saint Antoine above Sospel, on hill paths over the Col du Pérus to the summit of the Tête de Bassèra"
+    },
+    "provence-pas-de-la-capelette-moulinet": {
+      "name": "Pas de la Capelette from Moulinet",
+      "slug": "pas-de-la-capelette-from-moulinet",
+      "gloss": "a there-and-back on the GR 52A from the village of Moulinet, up a path past the Chapelle Saint-Michel, along the Piste de Beccas and up a long path to the Pas de la Capelette"
+    },
+    "provence-eglise-saint-pons-soleilhas": {
+      "name": "Église Saint-Pons from Soleilhas",
+      "slug": "eglise-saint-pons-from-soleilhas",
+      "gloss": "a there-and-back on the GR 4 from the car park on the Route de Vauplane above Soleilhas, down paths and a track past Le Touyet to the church of Saint-Pons"
+    },
+    "provence-notre-dame-de-la-roche-chasteuil": {
+      "name": "Notre-Dame de la Roche from Chasteuil",
+      "slug": "notre-dame-de-la-roche-from-chasteuil",
+      "gloss": "a there-and-back on the GR 4 from the hamlet of Chasteuil, along a long track over the Plateau de Suech, to the church of Notre-Dame de la Roche in Rougon"
+    },
+    "provence-source-de-chasteuil-villars-brandis": {
+      "name": "Source de Chasteuil from Villars-Brandis",
+      "slug": "source-de-chasteuil-from-villars-brandis",
+      "gloss": "a there-and-back on the GR 4 from the hamlet of Villars-Brandis, along tracks and a long hillside path past the Ravin de Brandis and Colle Basse, to the Source de Chasteuil"
+    },
+    "provence-la-gomberge-digne": {
+      "name": "La Gomberge from the car park north of Digne-les-Bains",
+      "slug": "la-gomberge-from-the-car-park-north-of-digne-les-bains",
+      "gloss": "a there-and-back on the GR de Pays from Thoard to Digne-les-Bains, from a car park north of Digne up paths and a track past the Baisse des Chatières and the Martignon to the summit of La Gomberge"
+    },
+    "provence-col-de-la-croix-thoard": {
+      "name": "Col de la Croix from Thoard",
+      "slug": "col-de-la-croix-from-thoard",
+      "gloss": "a there-and-back on the GR de Pays from the village of Thoard, along quiet lanes past Le Pré du Riou, then up a track and a path past the Stèle des Résistants to the Col de la Croix"
+    },
+    "provence-sommet-du-corbeau-la-tuiliere": {
+      "name": "Sommet du Corbeau from La Tuilière",
+      "slug": "sommet-du-corbeau-from-la-tuiliere",
+      "gloss": "a there-and-back on the GR de Pays from the hamlet of La Tuilière, along a track and then a path past Vaumuse and up a mountain path to the Sommet du Corbeau"
+    },
+    "provence-col-de-mounis-le-vancon": {
+      "name": "Col de Mounis from Le Vançon",
+      "slug": "col-de-mounis-from-le-vancon",
+      "gloss": "a there-and-back on the GR de Pays from the car park by the Le Vançon signpost below Saint-Geniez, along a track past the Ravin de David and up a long mountain path past Le Cognet to the Col de Mounis"
+    },
+    "provence-abros-saint-geniez": {
+      "name": "Abros from Saint-Geniez",
+      "slug": "abros-from-saint-geniez",
+      "gloss": "a there-and-back on the GR de Pays from the village of Saint-Geniez, past Pré du Bachas and Le Défends, then down tracks and the long Tour de Dromont path to the ruins of Abros"
+    },
+    "provence-chapelle-saint-pierre-saint-geniez": {
+      "name": "Chapelle Saint-Pierre from Saint-Geniez",
+      "slug": "chapelle-saint-pierre-from-saint-geniez",
+      "gloss": "a there-and-back on the GR de Pays from the village of Saint-Geniez, past Le Défends on a mountain path, then along the Route de Sorine past the hamlet of Sorine to the Chapelle Saint-Pierre"
+    },
+    "provence-col-de-boullard-le-grand-chaudol": {
+      "name": "Col de Boullard from Le Grand Chaudol",
+      "slug": "col-de-boullard-from-le-grand-chaudol",
+      "gloss": "a there-and-back on the GR from the hamlet of Le Grand Chaudol, along the Chemin de Bouisse track and a long path past the Ravin de la Grande Pièce, up to the Col de Boullard"
+    },
+    "provence-col-du-labouret-le-villard": {
+      "name": "Col du Labouret from Le Villard",
+      "slug": "col-du-labouret-from-le-villard",
+      "gloss": "a there-and-back on the GR from the hamlet of Le Villard in Verdaches, along a track to the Col du Mal Hiver, then a path and a gravel track to the Col du Labouret"
+    },
+    "provence-capeu-gros-from-ollioules-gr51": {
+      "name": "Capeu Gros from Ollioules",
+      "slug": "capeu-gros-from-ollioules",
+      "gloss": "a there-and-back from Ollioules on the GR 51, past the ruins of the Château d’Ollioules and up a path by the Barre de Taillan and the Télégraphe Chappe to the summit of Capeu Gros"
+    },
+    "provence-le-croupatier-from-col-du-corps-de-garde-gr51": {
+      "name": "Le Croupatier from the Col du Corps de Garde",
+      "slug": "le-croupatier-from-the-col-du-corps-de-garde",
+      "gloss": "a short there-and-back in Évenos on the GR 51, from the Col du Corps de Garde along a rocky path and the Chemin du Baou de Quatre Ouro track to Le Croupatier"
+    },
+    "provence-pas-d-ouillier-from-mauregard-gr51": {
+      "name": "Pas d’Ouillier from Mauregard",
+      "slug": "pas-d-ouillier-from-mauregard",
+      "gloss": "a long there-and-back on forest tracks of the GR 51 from near Mauregard (Ceyreste), past the Cabanon du Marquis and the Refuge de Roquefort-la-Bédoule, to the Pas d’Ouillier"
+    },
+    "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51": {
+      "name": "Promontoire de l’Escu from the Col de Sormiou",
+      "slug": "promontoire-de-l-escu-from-the-col-de-sormiou",
+      "gloss": "a short there-and-back in the Calanques on the GR 51, from the Col de Sormiou over the Col de Cortiou on a rocky mountain path to the Promontoire de l’Escu"
+    },
+    "provence-col-de-sugiton-from-col-de-sormiou-gr51": {
+      "name": "Col de Sugiton from the Col de Sormiou",
+      "slug": "col-de-sugiton-from-the-col-de-sormiou",
+      "gloss": "a there-and-back across the Calanques on the GR 51, from the Col de Sormiou over the Col des Escourtines, the Col de Morgiou and the Col des Escampons to the Col de Sugiton"
+    },
+    "provence-mont-du-marseillais-from-allauch-grp": {
+      "name": "Mont du Marseillais from the Parking les Micocouliers",
+      "slug": "mont-du-marseillais-from-the-parking-les-micocouliers",
+      "gloss": "a there-and-back above Allauch on a GR de Pays, from the Parking les Micocouliers past the Pueg Auri and along a long mountain path to the summit of the Mont du Marseillais"
+    },
+    "provence-chateau-d-escanin-from-fontvieille-routo": {
+      "name": "Château d’Escanin from Fontvieille",
+      "slug": "chateau-d-escanin-from-fontvieille",
+      "gloss": "a flat there-and-back from a car park in Fontvieille on the GR from Arles to Maussane, along country tracks and the Chemin de la Burlande to the ruins of the Château d’Escanin"
+    },
+    "provence-belvedere-marie-sumian-from-artignosc-gr99": {
+      "name": "Belvédère Marie Sumian from Artignosc-sur-Verdon",
+      "slug": "belvedere-marie-sumian-from-artignosc-sur-verdon",
+      "gloss": "a there-and-back on the GR 99 from Artignosc-sur-Verdon, past the Chapelle Notre-Dame-la-Brune and along the Chemin de Baudinard, to the Belvédère Marie Sumian in Baudinard-sur-Verdon"
+    },
+    "cassino-osmcai-802-montecassino": {
+      "name": "Montecassino from Cassino",
+      "slug": "montecassino-cassino",
+      "gloss": "CAI path 802 from Cassino around Cassino, above the Liri valley, up over open ground to Montecassino, and back the same way"
+    },
+    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": {
+      "name": "Cimitero Militare Polacco from Santa Scolastica",
+      "slug": "cimitero-militare-polacco-santa-scolastica",
+      "gloss": "CAI path 803 from Santa Scolastica around Cassino, above the Liri valley, up over open ground to Cimitero Militare Polacco, and back the same way"
+    },
+    "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
+      "name": "Castello di Monte Trocchio from Santa Lucia, Cervaro",
+      "slug": "castello-di-monte-trocchio-santa-lucia-cervaro",
+      "gloss": "CAI path 806 from Santa Lucia, Cervaro around Cassino, above the Liri valley, up over open ground to Castello di Monte Trocchio, and back the same way"
+    },
+    "sulmona-osmcai-357b-colle-savente": {
+      "name": "Colle Savente from Sulmona",
+      "slug": "colle-savente-sulmona",
+      "gloss": "CAI path 357B from Sulmona on the Morrone, in the Majella, along through the woods to Colle Savente, and back the same way"
+    },
+    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": {
+      "name": "Castelluzzo from Piscine di Farfa",
+      "slug": "castelluzzo-piscine-di-farfa",
+      "gloss": "CAI path 352D from Piscine di Farfa in the Sabina hills, along over open ground to Castelluzzo, and back the same way"
+    },
+    "fagnano-alto-osmcai-20b-cimitero-di-terranera": {
+      "name": "Terranera from Campana",
+      "slug": "terranera-campana",
+      "gloss": "CAI path 20B from Campana in the Valle dell’Aterno, up through the woods to Terranera, and back the same way"
     }
   }
 }
