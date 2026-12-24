@@ -172,6 +172,10 @@ const DISTRICT_WARNING_AREA = Object.freeze({
     imst:'Imst', innsbruck:'Innsbruck (Stadt)', 'innsbruck-land':'Innsbruck (Land)', kufstein:'Kufstein',
     kitzbuehel:'Kitzbühel', landeck:'Landeck', reutte:'Reutte', schwaz:'Schwaz', osttirol:'Lienz', lienz:'Lienz',
     spittal:'Spittal an der Drau', hermagor:'Hermagor', villach:'Villach (Stadt)', 'villach-land':'Villach Land',
+    // Feed of 24 December 2026 for Klagenfurt (Land) and Völkermarkt; the other four had no warning
+    // that day, so their names follow the feed's pattern (a wrong name only means no warning).
+    'klagenfurt-land':'Klagenfurt (Land)', voelkermarkt:'Völkermarkt', klagenfurt:'Klagenfurt (Stadt)',
+    wolfsberg:'Wolfsberg', feldkirchen:'Feldkirchen', 'st-veit-an-der-glan':'Sankt Veit an der Glan',
     'zell-am-see':'Zell am See', 'st-johann-im-pongau':'Sankt Johann im Pongau', pongau:'Sankt Johann im Pongau',
     tamsweg:'Tamsweg', hallein:'Hallein', 'salzburg-umgebung':'Salzburg-Umgebung',
   }),
