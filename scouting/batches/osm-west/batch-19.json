@@ -2036,32 +2036,17 @@
   "rei": null,
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Canè",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Ponte della Valle",
-    "it": null,
-    "kind": "place=locality",
-    "at": 12
-   },
-   {
-    "name": "Stodegarda",
-    "it": null,
-    "kind": "place=locality",
-    "at": 22
-   },
-   {
-    "name": "Cortebona",
-    "it": null,
-    "kind": "place=locality",
-    "at": 134
-   }
-  ],
+  "dest": {
+   "name": "Cortebona",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [
    {
     "name": "",
@@ -2086,19 +2071,19 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 3.2,
-  "km1": 3.2,
-  "up": 258,
-  "up1": 258,
-  "timeMin": 76,
+  "km": 6.42,
+  "km1": 3.21,
+  "up": 257,
+  "up1": 257,
+  "timeMin": 137,
   "emin": 1513,
   "emax": 1771,
   "e0": 1513,
   "e1": 1765,
   "src": null,
   "id": "lombardy-cane-pe-de-corf",
-  "slug": "pe-de-corf",
-  "area": "Canè (Vione)",
+  "slug": "cortebona-from-cane",
+  "area": "Canè – Cortebona (Vione)",
   "valley": "Val Camonica",
   "parkKeys": [],
   "n2k": [
@@ -2108,16 +2093,14 @@
    }
   ],
   "checked": "10 Dec 2026",
-  "loopName": "Pè de corf",
-  "nameEn": "Pè de corf",
-  "nameIt": "Pè de corf",
   "stelvio": "cd",
   "stelvioZones": {
    "outside": 1749,
    "C": 1461
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "osmLoopName": "Pè de corf"
  },
  {
   "rel": 14750831,

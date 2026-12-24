@@ -123,15 +123,15 @@
   "regRef": "LPTN257A",
   "A": "Macchino",
   "B": "Vellano",
-  "loop": true,
+  "loop": false,
   "reversed": false,
-  "km1": 4.99,
-  "km": 4.99,
-  "up": 84,
-  "up1": 84,
-  "din": 103,
+  "km1": 4.81,
+  "km": 9.62,
+  "up": 417,
+  "up1": 332,
+  "din": 211,
   "e0": 752,
-  "e1": 508,
+  "e1": 505,
   "emin": 467,
   "emax": 752,
   "scale": "E",
@@ -142,18 +142,11 @@
   ],
   "protected": {},
   "ground": {
-   "path": 1445,
-   "track": 2979,
-   "road": 172,
-   "roadnames": [
-    "Borgo Giacomo Matteotti"
-   ],
-   "roadrefs": [
-    "SP3bis"
-   ],
-   "lane": 260,
-   "footway": 60,
-   "unpaved": 74
+   "track": 2973,
+   "path": 1443,
+   "unpaved": 74,
+   "lane": 250,
+   "footway": 60
   },
   "shade": 50,
   "via": [
@@ -166,7 +159,6 @@
   "areaNameIt": "delle colline della Valdinievole",
   "area": "Macchino – Vellano (Pescia, Massa e Cozzile)",
   "quote": "257A · Macchino – Vellano · difficoltà E · codice LPTN257A",
-  "official": null,
   "startNote": null,
   "startNoteIt": null,
   "photoWanted": "no openly licensed photo taken on the line yet",
@@ -178,7 +170,8 @@
   "parkNames": [],
   "pageName": "257A: Macchino – Vellano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "slug": "macchino-to-vellano"
  },
  {
   "id": "tuscany-osm-certosa-di-calci-prato-a-giovo",

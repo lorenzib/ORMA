@@ -8,13 +8,13 @@
   "B": "Cornalba",
   "loop": true,
   "reversed": false,
-  "km1": 7.86,
-  "km": 7.86,
-  "up": 698,
-  "up1": 698,
-  "din": 277,
-  "e0": 897,
-  "e1": 939,
+  "km1": 8.5,
+  "km": 8.5,
+  "up": 711,
+  "up1": 711,
+  "din": 291,
+  "e0": 899,
+  "e1": 899,
   "emin": 897,
   "emax": 1568,
   "scale": "E",
@@ -27,7 +27,7 @@
    "path": 6951,
    "T2": 5751,
    "track": 714,
-   "lane": 199
+   "lane": 398
   },
   "shade": 86,
   "via": [
@@ -40,7 +40,6 @@
   "areaNameIt": "delle Prealpi bergamasche",
   "area": "Cornalba – Cornalba (Cornalba)",
   "quote": "503 · Cornalba – Cornalba · difficoltà E · codice DBGA5030",
-  "official": null,
   "startNote": null,
   "startNoteIt": null,
   "photoWanted": "no openly licensed photo taken on the line yet",
@@ -52,7 +51,11 @@
   "parkNames": [],
   "pageName": "503: Cornalba – Cornalba",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "name": "Cornalba loop",
+  "itName": "Anello di Cornalba",
+  "shape": "lollipop",
+  "slug": "cornalba-loop"
  },
  {
   "id": "lombardy-osm-brumano-fuipiano-bocchetta-di-palio",

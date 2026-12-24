@@ -267,8 +267,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Casa Crescentini",
-   "kind": "tag",
+   "name": "Fosso delle Genghe",
+   "kind": "waterway",
    "it": null
   },
   "via": [],
@@ -302,8 +302,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-pian-del-monte-casa-crescentini-333",
-  "slug": "casa-crescentini-from-pian-del-monte",
-  "area": "Pian del Monte – Casa Crescentini (Urbino)"
+  "slug": "fosso-delle-genghe-from-pian-del-monte",
+  "area": "Pian del Monte – Fosso delle Genghe (Urbino)"
  },
  {
   "rel": 3225017,
@@ -320,8 +320,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Casa Nuova Pianello",
-   "kind": "tag",
+   "name": "Casa Crescentini",
+   "kind": "natural=peak",
    "it": null
   },
   "via": [
@@ -362,8 +362,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-san-vitale-casa-nuova-pianello-331",
-  "slug": "san-vitale-casa-nuova-pianello",
-  "area": "San Vitale – Casa Nuova Pianello (Urbino)"
+  "slug": "casa-crescentini-from-san-vitale",
+  "area": "San Vitale – Casa Crescentini (Urbino)"
  },
  {
   "rel": 3834419,
