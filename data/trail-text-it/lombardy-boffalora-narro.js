@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Boffalora, Tremezzina, where waymarked path 850 starts": "Boffalora, Tremezzina, dove parte il sentiero 850",
-  "Route map of Narro from Boffalora: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boffalora a Narro: il tracciato e la salita, disegnati da ORMA",
+  "A few houses among trees on a steep green meadow below a wooded hillside.": "Poche case tra gli alberi su un ripido prato verde, sotto un versante boscoso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Boffalora (Tremezzina), at about 1,231 m. The red and white signs for waymarked path 850 start here.": "Parti da Boffalora (Tremezzina), a circa 1.231 m. Qui partono i segnavia bianco-rossi del sentiero 850.",
   "Follow the signs for waymarked path 850 past Rifugio Boffalora, Pioda, Piazza Alta and Cumulo to Narro. Come back the same way.": "Segui i segnavia del sentiero 850 passando per Rifugio Boffalora, Pioda, Piazza Alta e Cumulo fino a Narro. Torna per la stessa via.",
   "Waymarked path 850 signs at Boffalora; Rifugio Boffalora; Pioda; Piazza Alta; Cumulo; Narro; back the same way.": "Segnavia del sentiero 850 a Boffalora; Rifugio Boffalora; Pioda; Piazza Alta; Cumulo; Narro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Boffalora above Tremezzina, where the walk starts": "La frazione di Boffalora sopra Tremezzina, dove inizia il percorso"
 });

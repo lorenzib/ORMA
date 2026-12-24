@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Tre Capitelli, Idro, where CAI path 458V starts": "Tre Capitelli, Idro, dove parte il sentiero CAI 458V",
-  "Route map of Passo di Costa Verde from Tre Capitelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tre Capitelli al Passo di Costa Verde: il tracciato e la salita, disegnati da ORMA",
+  "Steep green mountains are reflected in the still water of a lake.": "Ripide montagne verdi si riflettono nell’acqua calma di un lago.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Tre Capitelli (Idro), at about 395 m. The red and white signs for CAI path 458V start here.": "Parti da Tre Capitelli (Idro), a circa 395 m. Qui partono i segnavia bianco-rossi del sentiero CAI 458V.",
   "Follow the signs for CAI path 458V to Passo di Costa Verde. Come back the same way.": "Segui i segnavia del sentiero CAI 458V fino al Passo di Costa Verde. Torna per la stessa via.",
   "CAI path 458V signs at Tre Capitelli; Passo di Costa Verde; back the same way.": "Segnavia del sentiero CAI 458V a Tre Capitelli; Passo di Costa Verde; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mountains reflected in Lake Idro, near the walk": "Montagne riflesse nel Lago d’Idro, vicino al percorso"
 });

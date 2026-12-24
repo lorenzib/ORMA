@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Clot Napoléon et Clot Mélèze, Crots, where the waymarked path starts": "Clot Napoléon et Clot Mélèze, Crots, dove parte il sentiero segnato",
-  "Route map of Abri de l'Ours from Clot Napoléon et Clot Mélèze: its line and its climb, drawn by ORMA": "Mappa del percorso Da Clot Napoléon et Clot Mélèze ad Abri de l'Ours: il tracciato e la salita, disegnati da ORMA",
+  "A wooded ridge drops towards a lake, with snow-capped mountains behind.": "Una cresta boscosa scende verso un lago, con montagne innevate sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Clot Napoléon et Clot Mélèze (Crots), at about 1,420 m. The yellow waymarks for the waymarked path start here.": "Parti da Clot Napoléon et Clot Mélèze (Crots), a circa 1.420 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Abri de l'Ours. The path climbs about 180 m to Abri de l'Ours, at about 1,597 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino ad Abri de l'Ours. Si sale di circa 180 m fino ad Abri de l'Ours, a circa 1.597 m. Torna per la stessa via.",
   "The waymarked path signs at Clot Napoléon et Clot Mélèze; Abri de l'Ours; back the same way.": "Segnavia del sentiero segnato a Clot Napoléon et Clot Mélèze; Abri de l'Ours; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the Belvédère du Colombier, near the walk": "La vista dal Belvédère du Colombier, vicino al percorso"
 });

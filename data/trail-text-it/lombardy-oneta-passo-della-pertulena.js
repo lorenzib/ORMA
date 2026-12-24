@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Oneta, Calolziocorte, where waymarked path 802 starts": "Oneta, Calolziocorte, dove parte il sentiero 802",
-  "Route map of Passo della Pertulena from Oneta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Oneta al Passo della Pertulena: il tracciato e la salita, disegnati da ORMA",
+  "A rounded wooded mountain with pale cliffs on its lower side.": "Una montagna boscosa e arrotondata con pareti di roccia chiara nella parte bassa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oneta (Calolziocorte), at about 422 m. The red and white signs for waymarked path 802 start here.": "Parti da Oneta (Calolziocorte), a circa 422 m. Qui partono i segnavia bianco-rossi del sentiero 802.",
   "Follow the signs for waymarked path 802 past Erola, Fontanella and Carenno to Passo della Pertulena. Come back the same way.": "Segui i segnavia del sentiero 802 passando per Erola, Fontanella e Carenno fino al Passo della Pertulena. Torna per la stessa via.",
   "Waymarked path 802 signs at Oneta; Erola; Fontanella; Carenno; Passo della Pertulena; back the same way.": "Segnavia del sentiero 802 a Oneta; Erola; Fontanella; Carenno; Passo della Pertulena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Mudarga seen from Oneta, where the walk starts": "Il Monte Mudarga visto da Oneta, dove parte il percorso"
 });

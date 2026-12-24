@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Valpiana, Serina, where waymarked path H01A starts": "Valpiana, Serina, dove parte il sentiero H01A",
-  "Route map of Monte Castello from Valpiana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valpiana al Monte Castello: il tracciato e la salita, disegnati da ORMA",
+  "A village in a green valley with meadows and wooded mountains, seen from above": "Un paese in una valle verde con prati e montagne boscose, visto dall’alto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Valpiana (Serina), at about 1,012 m. The red and white signs for waymarked path H01A start here.": "Parti da Valpiana (Serina), a circa 1.012 m. Qui partono i segnavia bianco-rossi del sentiero H01A.",
   "Follow the signs for waymarked path H01A to Monte Castello. Come back the same way.": "Segui i segnavia del sentiero H01A fino al Monte Castello. Torna per la stessa via.",
   "Waymarked path H01A signs at Valpiana; Monte Castello; back the same way.": "Segnavia del sentiero H01A a Valpiana; Monte Castello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Serina seen from Monte Castello, near the walk": "Serina vista dal Monte Castello, vicino al percorso"
 });

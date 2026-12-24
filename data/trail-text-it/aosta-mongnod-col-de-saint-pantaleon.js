@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Mongnod, Torgnon, where waymarked path 13 starts": "Mongnod, Torgnon, dove parte il sentiero 13",
-  "Route map of Col de Saint-Pantaléon from Mongnod: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mongnod al Col de Saint-Pantaléon: il tracciato e la salita, disegnati da ORMA",
+  "A snowy pyramid-shaped peak rises at the end of a deep valley with autumn-coloured slopes.": "Una cima innevata a forma di piramide chiude una valle profonda dai versanti color autunno.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Mongnod (Torgnon), at about 1,534 m; there is a car park. The red and white signs for waymarked path 13 start here.": "Parti da Mongnod (Torgnon), a circa 1.534 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 13.",
   "Follow the signs for waymarked path 13 past Fontin and Cappella di Saint-Pantaléon to Col de Saint-Pantaléon. Come back the same way.": "Segui i segnavia del sentiero 13 passando per Fontin e Cappella di Saint-Pantaléon fino al Colle di Saint-Pantaléon. Torna per la stessa via.",
   "Waymarked path 13 signs at Mongnod; Fontin; Cappella di Saint-Pantaléon; Col de Saint-Pantaléon; back the same way.": "Segnavia del sentiero 13 a Mongnod; Fontin; Cappella di Saint-Pantaléon; Colle di Saint-Pantaléon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Matterhorn at the head of the Valtournenche, near the walk": "Il Cervino in fondo alla Valtournenche, vicino al percorso"
 });

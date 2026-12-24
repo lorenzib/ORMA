@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Villanova Pellice, Bobbio Pellice, where waymarked path 115 starts": "Villanova Pellice, Bobbio Pellice, dove parte il sentiero 115",
-  "Route map of Rifugio Willy Jervis from Villanova Pellice: its line and its climb, drawn by ORMA": "Mappa del percorso Da Villanova Pellice al Rifugio Willy Jervis: il tracciato e la salita, disegnati da ORMA",
+  "A stone and wood mountain hut stands in green pasture below a forested slope.": "Un rifugio in pietra e legno in un pascolo verde sotto un versante boscoso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villanova Pellice (Bobbio Pellice), at about 1,246 m. The red and white signs for waymarked path 115 start here.": "Parti da Villanova Pellice (Bobbio Pellice), a circa 1.246 m. Qui partono i segnavia bianco-rossi del sentiero 115.",
   "Follow the signs for waymarked path 115 past Trattoria Villanova and Case Brunel to Rifugio Willy Jervis. Come back the same way.": "Segui i segnavia del sentiero 115 passando per Trattoria Villanova e Case Brunel fino al Rifugio Willy Jervis. Torna per la stessa via.",
   "Waymarked path 115 signs at Villanova Pellice; Trattoria Villanova; Case Brunel; Rifugio Willy Jervis; back the same way.": "Segnavia del sentiero 115 a Villanova Pellice; Trattoria Villanova; Case Brunel; Rifugio Willy Jervis; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Willy Jervis, which the walk reaches": "Il Rifugio Willy Jervis, meta del percorso"
 });

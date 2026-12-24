@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A long climb of about 600 m: carry water for your dog": "Una lunga salita di circa 600 m: porta acqua per il cane",
   "Woodland path and track": "Sentiero nel bosco e pista",
   "The Lago Pontini above San Piero in Bagno, where CAI path 153 starts": "Il Lago Pontini sopra San Piero in Bagno, dove parte il sentiero CAI 153",
-  "Route map of From the Lago Pontini up CAI path 153 through the forest to the top of Monte Comero: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Lago Pontini alla cima del Monte Comero, sentiero CAI 153: il tracciato e la salita, disegnati da ORMA",
+  "Fallen leaves cover the grass by a small lake edged with orange autumn woodland.": "Foglie cadute coprono l’erba accanto a un laghetto circondato da un bosco arancione in autunno.",
   "Shaded almost all the way in the woods.": "All’ombra del bosco quasi per tutto il percorso.",
   "Start at the Lago Pontini, a small lake with a trattoria on the slopes above San Piero in Bagno in the upper Savio valley, where CAI path 153 starts.": "Parti dal Lago Pontini, piccolo lago con una trattoria sui pendii sopra San Piero in Bagno in alta valle del Savio, dove parte il sentiero CAI 153.",
   "Path 153 climbs steadily from the Lago Pontini on woodland paths and tracks past the old farmsteads of Rivoloni and Cà Poggio Piccioni, past La Croce and Ronco dell’Asino, to the top of Monte Comero, at about 1,360 m. Come back the same way.": "Il sentiero 153 sale con costanza dal Lago Pontini su sentieri e carrarecce nel bosco oltre i vecchi poderi di Rivoloni e Cà Poggio Piccioni, oltre La Croce e Ronco dell’Asino, fino alla cima del Monte Comero, a circa 1.360 m. Torna per la stessa via.",
   "CAI 153 signs at the Lago Pontini; Rivoloni; Cà Poggio Piccioni; La Croce; Ronco dell’Asino; the top of Monte Comero; back the same way.": "Cartelli CAI 153 al Lago Pontini; Rivoloni; Cà Poggio Piccioni; La Croce; Ronco dell’Asino; la cima del Monte Comero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Lungo at Bagno di Romagna in autumn, near the walk": "Il Lago Lungo a Bagno di Romagna in autunno, vicino al percorso"
 });

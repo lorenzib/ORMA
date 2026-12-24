@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Gora, Bellano, where waymarked path 680 starts": "Gora, Bellano, dove parte il sentiero 680",
-  "Route map of Chiesetta di San Girolamo from Gora: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gora alla Chiesetta di San Girolamo: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel on a grassy slope high above a blue lake, with mountains behind.": "Una piccola cappella in pietra su un pendio erboso, alta sopra un lago blu, con le montagne sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Gora (Bellano), at about 432 m. The red and white signs for waymarked path 680 start here.": "Parti da Gora (Bellano), a circa 432 m. Qui partono i segnavia bianco-rossi del sentiero 680.",
   "Follow the signs for waymarked path 680 past Tiin, Ronchi, Chiesa di San Gregorio and Monte Basso di Camaggiore to Chiesetta di San Girolamo. Come back the same way.": "Segui i segnavia del sentiero 680 passando per Tiin, Ronchi, Chiesa di San Gregorio e Monte Basso di Camaggiore fino alla Chiesetta di San Girolamo. Torna per la stessa via.",
   "Waymarked path 680 signs at Gora; Tiin; Ronchi; Chiesa di San Gregorio; Monte Basso di Camaggiore; Chiesetta di San Girolamo; back the same way.": "Segnavia del sentiero 680 a Gora; Tiin; Ronchi; Chiesa di San Gregorio; Monte Basso di Camaggiore; Chiesetta di San Girolamo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel at Camaggiore above Lake Como, near the walk": "La cappella di Camaggiore sopra il Lago di Como, vicino al percorso"
 });

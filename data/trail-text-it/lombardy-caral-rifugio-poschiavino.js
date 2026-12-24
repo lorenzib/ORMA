@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Caral, Lanzada, where CAI path 342 starts": "Caral, Lanzada, dove parte il sentiero CAI 342",
-  "Route map of Rifugio Poschiavino from Caral: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caral al Rifugio Poschiavino: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise lake between steep mountain slopes with scattered trees": "Un lago turchese tra ripidi versanti di montagna con alberi sparsi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Caral (Lanzada), at about 1,514 m. The red and white signs for CAI path 342 start here.": "Parti da Caral (Lanzada), a circa 1.514 m. Qui partono i segnavia bianco-rossi del sentiero CAI 342.",
   "Follow the signs for CAI path 342 past Foppa to Rifugio Poschiavino. Come back the same way.": "Segui i segnavia del sentiero CAI 342 passando per Foppa fino al Rifugio Poschiavino. Torna per la stessa via.",
   "CAI path 342 signs at Caral; Foppa; Rifugio Poschiavino; back the same way.": "Segnavia del sentiero CAI 342 a Caral; Foppa; Rifugio Poschiavino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Campo Moro, near the walk": "Il Lago di Campo Moro, vicino al percorso"
 });

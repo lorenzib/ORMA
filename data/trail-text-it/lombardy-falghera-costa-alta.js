@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Falghera, Lecco, where waymarked path 903 starts": "Falghera, Lecco, dove parte il sentiero 903",
-  "Route map of Costa Alta from Falghera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Falghera alla Costa Alta: il tracciato e la salita, disegnati da ORMA",
+  "A steep green meadow with trees and a stone building near the top under a blue sky": "Un ripido prato verde con alberi e un edificio in pietra verso l’alto sotto il cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Falghera (Lecco), at about 315 m. The red and white signs for waymarked path 903 start here.": "Parti da Falghera (Lecco), a circa 315 m. Qui partono i segnavia bianco-rossi del sentiero 903.",
   "Follow the signs for waymarked path 903 past Costa to Costa Alta. Come back the same way.": "Segui i segnavia del sentiero 903 passando per Costa fino alla Costa Alta. Torna per la stessa via.",
   "Waymarked path 903 signs at Falghera; Costa; Costa Alta; back the same way.": "Segnavia del sentiero 903 a Falghera; Costa; Costa Alta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows of Alpe Costa above Lecco, near the walk": "I prati dell’Alpe Costa sopra Lecco, vicino al percorso"
 });

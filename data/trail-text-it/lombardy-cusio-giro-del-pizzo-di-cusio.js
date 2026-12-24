@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cusio, where waymarked path 105A starts": "Cusio, dove parte il sentiero 105A",
-  "Route map of Giro del Pizzo di Cusio: its line and its climb, drawn by ORMA": "Mappa del percorso Giro del Pizzo di Cusio: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel stands in an autumn meadow with a picnic table, below a wooded hill.": "Una piccola cappella di pietra in un prato autunnale con un tavolo da picnic, sotto un’altura boscosa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cusio, at about 1,055 m. The red and white signs for waymarked path 105A start here.": "Parti da Cusio, a circa 1.055 m. Qui partono i segnavia bianco-rossi del sentiero 105A.",
   "Follow the signs for waymarked path 105A across open slopes and pastures, past Oratorio di San Giovanni Battista, Colle di Santa Maria Maddalena, Chiesa della Maddalena and Oratorio di Santa Maria Maddalena, and round back to Cusio.": "Segui i segnavia del sentiero 105A su pendii aperti e pascoli, passando per Oratorio di San Giovanni Battista, Colle di Santa Maria Maddalena, Chiesa della Maddalena e Oratorio di Santa Maria Maddalena, e torna a Cusio.",
   "Waymarked path 105A signs at Cusio; Oratorio di San Giovanni Battista; Colle di Santa Maria Maddalena; Chiesa della Maddalena; Oratorio di Santa Maria Maddalena; back to Cusio.": "Segnavia del sentiero 105A a Cusio; Oratorio di San Giovanni Battista; Colle di Santa Maria Maddalena; Chiesa della Maddalena; Oratorio di Santa Maria Maddalena; ritorno a Cusio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Giovanni at Cusio, near the walk": "L’oratorio di San Giovanni a Cusio, vicino al percorso"
 });

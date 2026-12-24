@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Roccolo del Tino, Roncobello, where waymarked path 270A starts": "Roccolo del Tino, Roncobello, dove parte il sentiero 270A",
-  "Route map of Rifugio Alpe Corte from Roccolo del Tino: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Roccolo del Tino al Rifugio Alpe Corte: il tracciato e la salita, disegnati da ORMA",
+  "A mountain hut with wooden walls stands in a green clearing among conifers.": "Un rifugio con pareti in legno in una radura verde tra le conifere.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Roccolo del Tino (Roncobello), at about 1,616 m. The red and white signs for waymarked path 270A start here.": "Parti dal Roccolo del Tino (Roncobello), a circa 1.616 m. Qui partono i segnavia bianco-rossi del sentiero 270A.",
   "Follow the signs for waymarked path 270A past Passo della Marogella to Rifugio Alpe Corte. Come back the same way.": "Segui i segnavia del sentiero 270A passando per Passo della Marogella fino al Rifugio Alpe Corte. Torna per la stessa via.",
   "Waymarked path 270A signs at Roccolo del Tino; Passo della Marogella; Rifugio Alpe Corte; back the same way.": "Segnavia del sentiero 270A al Roccolo del Tino; Passo della Marogella; Rifugio Alpe Corte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Alpe Corte, near the walk": "Il Rifugio Alpe Corte, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Santa Maria del Taro, Tornolo, where waymarked path 867 starts": "Santa Maria del Taro, Tornolo, dove parte il sentiero 867",
-  "Route map of La Rocchetta (Alta Via dei Monti Liguri) from Santa Maria del Taro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santa Maria del Taro a La Rocchetta (Alta Via dei Monti Liguri): il tracciato e la salita, disegnati da ORMA",
+  "A stony river runs between green trees towards a village and low wooded hills.": "Un fiume sassoso scorre tra alberi verdi verso un paese e basse colline boscose.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Santa Maria del Taro (Tornolo), at about 722 m. The red and white signs for waymarked path 867 start here.": "Parti da Santa Maria del Taro (Tornolo), a circa 722 m. Qui partono i segnavia bianco-rossi del sentiero 867.",
   "Follow the signs for waymarked path 867 to La Rocchetta (Alta Via dei Monti Liguri). Come back the same way.": "Segui i segnavia del sentiero 867 fino a La Rocchetta (Alta Via dei Monti Liguri). Torna per la stessa via.",
   "Waymarked path 867 signs at Santa Maria del Taro; La Rocchetta (Alta Via dei Monti Liguri); back the same way.": "Segnavia del sentiero 867 a Santa Maria del Taro; La Rocchetta (Alta Via dei Monti Liguri); ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The river Taro at Santa Maria del Taro, near the walk": "Il fiume Taro a Santa Maria del Taro, vicino al percorso"
 });

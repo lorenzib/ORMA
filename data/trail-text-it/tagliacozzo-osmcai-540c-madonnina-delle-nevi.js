@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "Poggiofilippo Fontanile, where CAI path 540C begins": "Poggiofilippo Fontanile, dove inizia il sentiero CAI 540C",
-  "Route map of Madonnina delle Nevi from Poggiofilippo Fontanile: its line and its climb, drawn by ORMA": "Mappa del percorso Madonnina delle Nevi da Poggiofilippo Fontanile: il tracciato e la salita, disegnati da ORMA",
+  "A village along the top of a wooded hill, with a meadow and a large tree in front": "Un borgo in cima a una collina boscosa, con un prato e un grande albero in primo piano",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Poggiofilippo Fontanile (about 1,029 m), where CAI path 540C begins by the road; park with care where parking is allowed.": "Parti da Poggiofilippo Fontanile (circa 1.029 m), dove il sentiero CAI 540C inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 540C towards Madonnina delle Nevi. On the way the path passes Monte Tagliata after about 1.4 km and Monte Castiglione after about 2.1 km. It reaches Madonnina delle Nevi (about 1,078 m) after 3.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 540C in direzione Madonnina delle Nevi. Lungo il percorso il sentiero passa per il Monte Tagliata dopo circa 1,4 km e per il Monte Castiglione dopo circa 2,1 km. Arriva a Madonnina delle Nevi (circa 1.078 m) dopo 3,2 km. Torna per la stessa via.",
   "CAI 540C signs from Poggiofilippo Fontanile; past Monte Tagliata; past Monte Castiglione; on to Madonnina delle Nevi; back the same way.": "Segnavia CAI 540C da Poggiofilippo Fontanile; oltre il Monte Tagliata; oltre il Monte Castiglione; fino a Madonnina delle Nevi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hill village of Poggio Filippo, near the walk": "Il borgo di Poggio Filippo sulla collina, vicino al percorso"
 });

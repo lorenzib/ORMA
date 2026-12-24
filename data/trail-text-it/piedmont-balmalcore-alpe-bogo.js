@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Balmalcore, Baceno, where waymarked path H02 starts": "Balmalcore, Baceno, dove parte il sentiero H02",
-  "Route map of Alpe Bogo from Balmalcore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Balmalcore all’Alpe Bogo: il tracciato e la salita, disegnati da ORMA",
+  "A green wooded valley below a rocky outcrop, with high mountains in the distance": "Una valle verde e boscosa sotto uno sperone roccioso, con alte montagne in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Balmalcore (Baceno), at about 748 m. The red and white signs for waymarked path H02 start here.": "Parti da Balmalcore (Baceno), a circa 748 m. Qui partono i segnavia bianco-rossi del sentiero H02.",
   "Follow the signs for waymarked path H02 past Cappella della Madonna con Bambino, Cresta and Beulino to Alpe Bogo. Come back the same way.": "Segui i segnavia del sentiero H02 passando per Cappella della Madonna con Bambino, Cresta e Beulino fino all’Alpe Bogo. Torna per la stessa via.",
   "Waymarked path H02 signs at Balmalcore; Cappella della Madonna con Bambino; Cresta; Beulino; Alpe Bogo; back the same way.": "Segnavia del sentiero H02 a Balmalcore; Cappella della Madonna con Bambino; Cresta; Beulino; Alpe Bogo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley around the Orridi di Uriezzo, near the walk": "La valle intorno agli Orridi di Uriezzo, vicino al percorso"
 });

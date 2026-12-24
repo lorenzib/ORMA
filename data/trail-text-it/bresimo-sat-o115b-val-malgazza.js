@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Malga Preghena di Sotto": "Il parcheggio della Malga Preghena di Sotto",
-  "Route map of Val Malgazza from Malga Preghena di Sotto: its line and its climb, drawn by ORMA": "Mappa del percorso Val Malgazza da Malga Preghena di Sotto: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track crosses a grassy slope towards rocky peaks touched by clouds.": "Una strada sterrata attraversa un pendio erboso verso cime rocciose sfiorate dalle nuvole.",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Malga Preghena di Sotto (about 1,920 m), where SAT path 115B begins.": "Parti dal parcheggio della Malga Preghena di Sotto (circa 1.920 m), dove inizia il sentiero SAT 115B.",
   "Follow the red and white signs for SAT path 115B towards Val Malgazza. It reaches Val Malgazza (about 1,616 m) after 1.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 115B in direzione della Val Malgazza. Arriva alla Val Malgazza (circa 1.616 m) dopo 1,9 km. Torna per la stessa via.",
   "SAT 115B signs from Malga Preghena di Sotto; on to Val Malgazza; back the same way.": "Segnavia SAT 115B dalla Malga Preghena di Sotto; fino alla Val Malgazza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val di Bresimo around Malga Preghena, near the walk": "La Val di Bresimo intorno a Malga Preghena, vicino al percorso"
 });

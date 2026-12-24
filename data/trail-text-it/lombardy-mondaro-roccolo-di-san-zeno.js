@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Mondaro, Pezzaze, where waymarked path 328 starts": "Mondaro, Pezzaze, dove parte il sentiero 328",
-  "Route map of Roccolo di San Zeno from Mondaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mondaro al Roccolo di San Zeno: il tracciato e la salita, disegnati da ORMA",
+  "A bright rainbow crosses a cloudy sky above wooded mountains and a green valley.": "Un arcobaleno luminoso attraversa il cielo nuvoloso sopra montagne boscose e una valle verde.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Mondaro (Pezzaze), at about 645 m. The red and white signs for waymarked path 328 start here.": "Parti da Mondaro (Pezzaze), a circa 645 m. Qui partono i segnavia bianco-rossi del sentiero 328.",
   "Follow the signs for waymarked path 328 past Chiesa di San Giovanni Battista, Scuole del Monte, Piazze Vachere and Roccolo del Canella to Roccolo di San Zeno. Come back the same way.": "Segui i segnavia del sentiero 328 passando per Chiesa di San Giovanni Battista, Scuole del Monte, Piazze Vachere e Roccolo del Canella fino al Roccolo di San Zeno. Torna per la stessa via.",
   "Waymarked path 328 signs at Mondaro; Chiesa di San Giovanni Battista; Scuole del Monte; Piazze Vachere; Roccolo del Canella; Roccolo di San Zeno; back the same way.": "Segnavia del sentiero 328 a Mondaro; Chiesa di San Giovanni Battista; Scuole del Monte; Piazze Vachere; Roccolo del Canella; Roccolo di San Zeno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A rainbow over the Val Trompia, near the walk": "Un arcobaleno sulla Val Trompia, vicino al percorso"
 });

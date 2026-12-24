@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km of path 504 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,6 km del sentiero 504 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Forest track": "Strada forestale",
   "Parcheggio Sestaione, where path 504 starts": "Parcheggio Sestaione, dove parte il sentiero 504",
-  "Route map of Parcheggio Sestaione to Lago Nero: its line and its climb, drawn by ORMA": "Mappa del percorso Da Parcheggio Sestaione al Lago Nero: il tracciato e la salita, disegnati da ORMA",
+  "Tall reeds edge a dark mountain lake below grassy and rocky slopes.": "Alte erbe palustri bordano un lago di montagna scuro sotto pendii erbosi e rocciosi.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Parcheggio Sestaione. Path 504 starts here: follow its red and white waymarks.": "Parti da Parcheggio Sestaione. Il sentiero 504 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 504 to Lago Nero. Come back the same way.": "Segui i segnavia del sentiero 504 fino al Lago Nero. Torna per la stessa via.",
   "Path 504 waymarks from Parcheggio Sestaione; Lago Nero; back the same way.": "Segnavia del sentiero 504 da Parcheggio Sestaione; Lago Nero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Nero, near the walk": "Il Lago Nero, vicino al percorso"
 });

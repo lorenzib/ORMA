@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Colma di Sormano, Sormano, where waymarked path 400 starts": "Colma di Sormano, Sormano, dove parte il sentiero 400",
-  "Route map of Monte San Primo from Colma di Sormano: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Colma di Sormano al Monte San Primo: il tracciato e la salita, disegnati da ORMA",
+  "A long blue lake between green mountains, seen from a grassy slope high above.": "Un lungo lago blu tra montagne verdi, visto dall’alto di un pendio erboso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Colma di Sormano (Sormano), at about 1,124 m; there is a car park. The red and white signs for waymarked path 400 start here.": "Parti dalla Colma di Sormano (Sormano), a circa 1.124 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 400.",
   "Follow the signs for waymarked path 400 past Colma dei Cippiei, Bocchetta di Spessola, Alpe Spessola and Bocchetta di Terrabiotta to Monte San Primo. Come back the same way.": "Segui i segnavia del sentiero 400 passando per Colma dei Cippiei, Bocchetta di Spessola, Alpe Spessola e Bocchetta di Terrabiotta fino al Monte San Primo. Torna per la stessa via.",
   "Waymarked path 400 signs at Colma di Sormano; Colma dei Cippiei; Bocchetta di Spessola; Alpe Spessola; Bocchetta di Terrabiotta; Monte San Primo; back the same way.": "Segnavia del sentiero 400 alla Colma di Sormano; Colma dei Cippiei; Bocchetta di Spessola; Alpe Spessola; Bocchetta di Terrabiotta; Monte San Primo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como seen from Monte San Primo, near the walk": "Il Lago di Como visto dal Monte San Primo, vicino al percorso"
 });
