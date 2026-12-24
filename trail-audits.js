@@ -143983,6 +143983,7 @@
     },
     'folgaria-guardia-paese-dipinto': {
       // Hand audit: 10 December 2026, verified on arrival (Photo-held walks, holds-trentino-1: Trentino board walks on Outdooractive, built with their route map).
+      // Line turned round on 24 December 2026: APT Alpe Cimbra draws it from Guardia, but its directions and car park are in Folgaria; the line and the pin now start there.
       // APT Alpe Cimbra on Outdooractive: “8 - A Guardia, il paese dipinto”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466).
       // Built as a there-and-back on the board’s one-way line, as the page says (“Si ritorna per la stessa via”): 9.4 km, 341 m up and down (296 + 45), about 3 h 15 measured by ORMA (DIN 33466). Commune: Folgaria for the whole line (Regolamento di polizia urbana 2019, Art. 36 c.1 b: a lead along streets and in places open to the public, at most 1.5 m in urban areas): lead line. No park, reserve or Natura 2000 site on the line. Roads: the SS350 is crossed in Folgaria and followed round one hairpin below the Longanorbait, about 95 m each way, 190 m in all (under the 300 m limit): hazard line; lanes 0%. Grade Media; OSM tags no T2. High point 1,170 m: not a winter walk. No photo on the walk yet: built with its ORMA route map (owner, 10 December 2026).
@@ -143992,7 +143993,7 @@
       elevation: 341,
       hours: '3.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "There and back on the same way: APT Alpe Cimbra publishes the walk one way to Guardia (4.7 km, 296 m up, 45 m down) and says to come back by the same route; ORMA draws the same line back to Folgaria.",
+      routeShapeNote: "There and back on the same way: APT Alpe Cimbra publishes the walk one way from Folgaria to Guardia (4.7 km) and says to come back by the same route. Its line and figures (296 m up, 45 m down) run from the Guardia end; ORMA’s line starts in Folgaria, as the directions do, so most of the climb is on the way back.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start in Folgaria on the central Via Trento, at the free car park beside the military cemetery.",
@@ -144016,8 +144017,8 @@
         photo: "The church of Sant’Antonio at Guardia, above the valley, near the walk (Syrio on Wikimedia Commons, CC BY-SA 4.0), 2021-05-08, geotagged 114 m from the line (owner's 500 m rule, 21 Dec). Added by the photo lane on 2026-12-22, in place of the route map.",
         route: "Official one-way walk of 4.7 km from The free car park beside the military cemetery on Via Trento in Folgaria, as APT Alpe Cimbra on Outdooractive publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 9.6 km, with 99% of the published line within 25 m of it and 98% of it within 25 m of the published line.",
         routeNumbers: "From Folgaria on the Longanorbait road and the forest road through the Gon forest, past the Stock viewpoint and the Ofentol waterfall, to Guardia, and back the same way.",
-        mapPoints: "Start at the board’s start; drinking water at the start, the start, km 4.2 (OSM nodes 1925670610, 6213011672, 9908155283).",
-        elevation: "Official: 4.7 km one way, 296 m of climb and 45 m of descent, 1:50 h, Media, between 890 m and 1,170 m (APT Alpe Cimbra on Outdooractive). Drawn there and back, the line measures 9.6 km with 341 m up and down; about 3 h 15 there and back measured by ORMA (DIN 33466)."
+        mapPoints: "Start at the board’s start; drinking water at km 0.6 and in Guardia, km 4.8 and km 4.8 (OSM nodes 9908155283, 6213011672, 1925670610).",
+        elevation: "Official: 4.7 km one way, 296 m of climb and 45 m of descent counted from Guardia, 1:50 h, Media, between 890 m and 1,170 m (APT Alpe Cimbra on Outdooractive). Drawn there and back, the line measures 9.6 km with 341 m up and down; about 3 h 15 there and back measured by ORMA (DIN 33466)."
       },
       graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -144039,13 +144040,13 @@
       terrainDescription: "One of the finest walks on the Alpe Cimbra, says the board: through the cool, dark Gon forest, past the Rio Cavallo and Rio Mous streams, to the Stock viewpoint, the Ofentol waterfall and Guardia, the “painted village”, whose houses are covered in murals. Guardia was once a lookout post of Castel Beseno. APT Alpe Cimbra suggests it for families with children over 6–8.",
       waterDescription: "The walk passes several streams and the Ofentol waterfall, where your dog can drink. The board suggests a hat and a bottle of water; bring a bowl for your dog.",
       dogNotes: "Keep your dog on a lead: Folgaria’s police regulation requires one along streets and in places open to the public, at most 1.5 m in urban areas.",
-      tips: "Park by the military cemetery in Folgaria: 9.4 km there and back with 341 m of climb, about 3 h 15 by ORMA’s estimate. The murals of Guardia are worth a slow look before you turn back.",
+      tips: "Park by the military cemetery in Folgaria: 9.4 km there and back with 341 m of climb, about 3 h 15 by ORMA’s estimate. Guardia lies lower, so most of the climb is on the way back. The murals are worth a slow look before you turn.",
       sourceLinks: [
         { label: "APT Alpe Cimbra, 8 - A Guardia, il paese dipinto (Outdooractive)", url: "https://www.outdooractive.com/it/r/18292423" },
         { label: "Comune di Folgaria, Regolamento di polizia urbana (PDF), Art. 36", url: "https://www.comune.folgaria.tn.it/content/download/572/8142/2/21%2B-%2BRegolamento%2BPolizia%2BUrbana.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.906628, lng: 11.134612, label: "The free car park beside the military cemetery on Via Trento in Folgaria, the published start" },
+      startPoint: { lat: 45.914461, lng: 11.165767, label: "The free car park beside the military cemetery on Via Trento in Folgaria, the published start" },
       desc: "A forest walk from Folgaria through the Gon forest, past a viewpoint and the Ofentol waterfall, to Guardia, the village painted with murals, and back the same way. 9.4 km, about 3 h 15."
     },
     'carbonare-giro-del-diaol': {
@@ -154800,21 +154801,22 @@
     },
     'lombardy-osm-miniere-del-paglio-santissima-trinita-dossena': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes): “599C: Miniere del Paglio – Dossena (S.S. Trinità)”, drawn there and back on 25 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
-      // Communes: Dossena, San Giovanni Bianco (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (3%); the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 599C (relation 12214998, register code DBGA599C, kept by the Club Alpino Italiano (CAI)), 4.3 km one way, chained with no gaps and drawn from the other end, so it starts at Miniere del Paglio; figures measured by ORMA (EU-DEM 25 m: 940 to 1050 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
+      // Communes: Dossena, San Giovanni Bianco (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.1 km of quiet lanes (3%); the rest path and track. OSM sac_scale: 2.2 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 599C (relation 12214998, register code DBGA599C, kept by the Club Alpino Italiano (CAI)), 4.3 km one way, chained with no gaps and drawn from the other end, so it starts at Santissima Trinità (Dossena); figures measured by ORMA (EU-DEM 25 m: 940 to 1050 m; DIN 33466). No overlap with any ORMA walk. Shade 99%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Miniere del Paglio – Santissima Trinità (Dossena) (Dossena, San Giovanni Bianco)",
+      area: "Santissima Trinità (Dossena) – Miniere del Paglio (Dossena, San Giovanni Bianco)",
       distance: 8.58,
       elevation: 372,
       hours: '3.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 599C runs one way, from Miniere del Paglio to Santissima Trinità (Dossena) (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 372 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 599C runs one way, from Santissima Trinità (Dossena) to Miniere del Paglio (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 372 m of climb, about 3 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Miniere del Paglio. Path 599C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 599C to Santissima Trinità (Dossena). Come back the same way.",
-        "switches": "Path 599C waymarks from Miniere del Paglio; Santissima Trinità (Dossena); back the same way.",
+        "start": "Start at Santissima Trinità (Dossena). Path 599C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 599C to Miniere del Paglio. Come back the same way.",
+        "switches": "Path 599C waymarks from Santissima Trinità (Dossena); Miniere del Paglio; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 599C (relation 12214998), the waymarked line",
@@ -154831,10 +154833,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 4.3 km from Miniere del Paglio, where path 599C starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 599C from Miniere del Paglio to Santissima Trinità (Dossena), as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 4.3 km from Santissima Trinità (Dossena), where path 599C starts, as the waymarked path network kept by the CAI sections of Bergamo, Lecco, Como and Varese and the Lombard regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 25 OSM ways along the published line out and back, 8.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 599C from Santissima Trinità (Dossena) to Miniere del Paglio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Path 599C one way: 4.3 km from Miniere del Paglio (about 990 m) to Santissima Trinità (Dossena) (about 1040 m), grade E. There and back on the same path: 8.6 km with 372 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1:30 h one way."
+        elevation: "Path 599C one way: 4.3 km from Santissima Trinità (Dossena) (about 990 m) to Miniere del Paglio (about 1040 m), grade E. There and back on the same path: 8.6 km with 372 m of climb in all, about 3 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1:30 h one way."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -154852,18 +154854,18 @@
       surfaceHazards: ["About 2.2 km of path 599C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path",
       shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
-      terrainDescription: "Path on path 599C, waymarked by the Club Alpino Italiano (CAI), grade E: from Miniere del Paglio (about 990 m) to Santissima Trinità (Dossena) (about 1040 m), between 940 m and 1050 m.",
+      terrainDescription: "Path on path 599C, waymarked by the Club Alpino Italiano (CAI), grade E: from Santissima Trinità (Dossena) (about 990 m) to Miniere del Paglio (about 1040 m), between 940 m and 1050 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Dossena and San Giovanni Bianco publish no dog rule of their own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Miniere del Paglio: 4.3 km and about 210 m up to Santissima Trinità (Dossena), then the same way back, about 3 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Santissima Trinità (Dossena): 4.3 km and about 210 m up to Miniere del Paglio, then the same way back, about 3 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 599C: 599C: Miniere del Paglio – Dossena (S.S. Trinità) (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12214998" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 599C (relation 12214998), the waymarked line", url: "https://www.openstreetmap.org/relation/12214998" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 45.873982, lng: 9.681151, label: "Miniere del Paglio, where path 599C starts" },
-      desc: "Path 599C from Miniere del Paglio to Santissima Trinità (Dossena), through the woods and open slopes of the Bergamo pre-Alps: 8.6 km there and back with 372 m of climb, about 3 h 10."
+      startPoint: { lat: 45.873982, lng: 9.681151, label: "Santissima Trinità (Dossena), where path 599C starts" },
+      desc: "Path 599C from Santissima Trinità (Dossena) to Miniere del Paglio, through the woods and open slopes of the Bergamo pre-Alps: 8.6 km there and back with 372 m of climb, about 3 h 10."
     },
     'lombardy-osm-forcella-di-olino-monte-resegone': {
       // Hand audit: 11 December 2026, verified on arrival (new-trail Lombard pre-Alps, waymarked paths (OSM) batch 3).
@@ -201909,21 +201911,22 @@
     },
     'liguria-osm-casun-du-rissu-case-luxiata': {
       // Hand audit: 12 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 3).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes): “621C: Casun du Rissu – Case Luxiata”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
       // Communes: Carro (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 621C (relation 4651424, register code GSPA62151CE, kept by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL)), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 410 to 430 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Casun du Rissu – Case Luxiata (Carro)",
+      area: "Case Luxiata – Casun du Rissu (Carro)",
       distance: 2.41,
       elevation: 21,
       hours: '0.67',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 621C runs one way, from Casun du Rissu to Case Luxiata (1.2 km). ORMA walks it there and back on the same path: 2.4 km with 21 m of climb, about 40 min, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 621C runs one way, from Case Luxiata to Casun du Rissu (1.2 km). ORMA walks it there and back on the same path: 2.4 km with 21 m of climb, about 40 min, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Casun du Rissu. Path 621C starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 621C to Case Luxiata. Come back the same way.",
-        "switches": "Path 621C waymarks from Casun du Rissu; Case Luxiata; back the same way.",
+        "start": "Start at Case Luxiata. Path 621C starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 621C to Casun du Rissu. Come back the same way.",
+        "switches": "Path 621C waymarks from Case Luxiata; Casun du Rissu; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 621C (relation 4651424), the waymarked line",
@@ -201940,10 +201943,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.2 km from Casun du Rissu, where path 621C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 621C from Casun du Rissu to Case Luxiata, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.2 km from Case Luxiata, where path 621C starts, as the waymarked path network kept by Regione Liguria’s path register (REL), the CAI and the regional parks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 621C from Case Luxiata to Casun du Rissu, as the Regione Liguria’s path register (Rete Escursionistica Ligure, REL) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Path 621C one way: 1.2 km from Casun du Rissu (about 430 m) to Case Luxiata (about 430 m), grade E. There and back on the same path: 2.4 km with 21 m of climb in all, about 40 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.2 km, 60 m of climb, 0:30 h one way."
+        elevation: "Path 621C one way: 1.2 km from Case Luxiata (about 430 m) to Casun du Rissu (about 430 m), grade E. There and back on the same path: 2.4 km with 21 m of climb in all, about 40 min, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 1.2 km, 60 m of climb, 0:30 h one way."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -201961,18 +201964,18 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Path",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path on path 621C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Casun du Rissu (about 430 m) to Case Luxiata (about 430 m), between 410 m and 430 m.",
+      terrainDescription: "Path on path 621C, waymarked by the Regione Liguria’s path register (Rete Escursionistica Ligure, REL), grade E: from Case Luxiata (about 430 m) to Casun du Rissu (about 430 m), between 410 m and 430 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Carro publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Casun du Rissu: 1.2 km and about 10 m up to Case Luxiata, then the same way back, about 40 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      tips: "Start at Case Luxiata: 1.2 km and about 10 m up to Casun du Rissu, then the same way back, about 40 min in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
       sourceLinks: [
         { label: "Path 621C: 621C: Casun du Rissu – Case Luxiata (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/4651424" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 621C (relation 4651424), the waymarked line", url: "https://www.openstreetmap.org/relation/4651424" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 44.260968, lng: 9.607376, label: "Casun du Rissu, where path 621C starts" },
-      desc: "Path 621C from Casun du Rissu to Case Luxiata, through the woods and open slopes of the coast and hills of the Riviera spezzina: 2.4 km there and back with 21 m of climb, about 40 min."
+      startPoint: { lat: 44.260968, lng: 9.607376, label: "Case Luxiata, where path 621C starts" },
+      desc: "Path 621C from Case Luxiata to Casun du Rissu, through the woods and open slopes of the coast and hills of the Riviera spezzina: 2.4 km there and back with 21 m of climb, about 40 min."
     },
     'liguria-osm-madonna-di-reggio-san-bernardino': {
       // Hand audit: 12 December 2026, verified on arrival (new-trail Liguria, waymarked paths (OSM) batch 3).
@@ -263789,21 +263792,22 @@
     },
     'tuscany-osm-alpe-di-vitigliano-vitigliano': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “326: Alpe di Vitigliano – Vitigliano”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
       // Communes: Vicchio (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 0.3 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 326 (relation 7727627, register code LFIE3260, kept by the Club Alpino Italiano (CAI)), 6.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 470 to 1060 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Alpe di Vitigliano – Vitigliano (Vicchio)",
+      area: "Vitigliano – Alpe di Vitigliano (Vicchio)",
       distance: 12.12,
       elevation: 684,
       hours: '5.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 326 runs one way, from Alpe di Vitigliano to Vitigliano (6.1 km). ORMA walks it there and back on the same path: 12.1 km with 684 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 326 runs one way, from Vitigliano to Alpe di Vitigliano (6.1 km). ORMA walks it there and back on the same path: 12.1 km with 684 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Alpe di Vitigliano. Path 326 starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 326 to Vitigliano. Come back the same way.",
-        "switches": "Path 326 waymarks from Alpe di Vitigliano; Vitigliano; back the same way.",
+        "start": "Start at Vitigliano. Path 326 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 326 to Alpe di Vitigliano. Come back the same way.",
+        "switches": "Path 326 waymarks from Vitigliano; Alpe di Vitigliano; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 326 (relation 7727627), the waymarked line",
@@ -263820,10 +263824,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 6.1 km from Alpe di Vitigliano, where path 326 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 326 from Alpe di Vitigliano to Vitigliano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 6.1 km from Vitigliano, where path 326 starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 12.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 326 from Vitigliano to Alpe di Vitigliano, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Path 326 one way: 6.1 km from Alpe di Vitigliano (about 470 m) to Vitigliano (about 1060 m), grade E. There and back on the same path: 12.1 km with 684 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.6 km, 805 m of climb."
+        elevation: "Path 326 one way: 6.1 km from Vitigliano (about 470 m) to Alpe di Vitigliano (about 1060 m), grade E. There and back on the same path: 12.1 km with 684 m of climb in all, about 5 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 6.6 km, 805 m of climb."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -263841,18 +263845,18 @@
       surfaceHazards: ["About 0.3 km of path 326 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
       terrainType: "Path and forest track",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Path and forest track on path 326, waymarked by the Club Alpino Italiano (CAI), grade E: from Alpe di Vitigliano (about 470 m) to Vitigliano (about 1060 m), between 470 m and 1060 m.",
+      terrainDescription: "Path and forest track on path 326, waymarked by the Club Alpino Italiano (CAI), grade E: from Vitigliano (about 470 m) to Alpe di Vitigliano (about 1060 m), between 470 m and 1060 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Vicchio publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Alpe di Vitigliano: 6.1 km and about 630 m up to Vitigliano, then the same way back, about 5 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Vitigliano: 6.1 km and about 630 m up to Alpe di Vitigliano, then the same way back, about 5 h 10 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 326: 326: Alpe di Vitigliano – Vitigliano (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7727627" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap hiking route 326 (relation 7727627), the waymarked line", url: "https://www.openstreetmap.org/relation/7727627" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 43.974756, lng: 11.494467, label: "Alpe di Vitigliano, where path 326 starts" },
-      desc: "Path 326 from Alpe di Vitigliano to Vitigliano, through the woods and open slopes of the Mugello: 12.1 km there and back with 684 m of climb, about 5 h 10."
+      startPoint: { lat: 43.974756, lng: 11.494467, label: "Vitigliano, where path 326 starts" },
+      desc: "Path 326 from Vitigliano to Alpe di Vitigliano, through the woods and open slopes of the Mugello: 12.1 km there and back with 684 m of climb, about 5 h 10."
     },
     'tuscany-osm-san-cresci-in-valcava-monte-giovi': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
@@ -280575,21 +280579,21 @@
     'comelico-superiore-osmcai-147-casera-silvella': {
       // Hand audit: 15 December 2026, verified on arrival (new-trail Veneto and Trentino, OSM east lane CAI batch 3 (graded paths)).
       // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
-      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Casera Silvella – Casamazzagno (Le Fdere)”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
+      // CAI and SAT waymarked paths as mapped in OpenStreetMap: “Casera Silvella – Sommo”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Comelico Superiore. Dog rules: Comelico Superiore: lead (primary); N2000 Veneto: DGR 786/2016 Art. 99, no dog rule beyond the national one. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 147 (Club Alpino Italiano), in no published register: OSM hiking relation 13507662 (ref 147, operator Club Alpino Italiano, sac_scale -), chained 7672 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 155 m up and 248 m down one way, high point 1994 m. Start access: car park within 200 m (OSM). Shade 52% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Casera Silvella – Casamazzagno (Le Fdere) (Comelico Superiore, Comelico)",
+      area: "Casera Silvella – Sommo (Comelico Superiore, Comelico)",
       distance: 15.3,
       elevation: 403,
       hours: '4.91',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 147 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Silvella and Casamazzagno (Le Fdere); no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 403 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 147 is a waymarked path kept by the Club Alpino Italiano (CAI), between Casera Silvella and Sommo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 403 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Casera Silvella (about 1,845 m), where CAI path 147 begins.",
-        "sequence": "Follow the red and white signs for CAI path 147 towards Casamazzagno (Le Fdere). On the way the path passes Pian Tabiè after about 1.2 km and Sotto Cavallo after about 3.6 km. It reaches Casamazzagno (Le Fdere) (about 1,755 m) after 7.7 km. Come back the same way.",
-        "switches": "CAI 147 signs from Casera Silvella; past Pian Tabiè; past Sotto Cavallo; on to Casamazzagno (Le Fdere); back the same way.",
+        "sequence": "Follow the red and white signs for CAI path 147 towards Sommo. On the way the path passes Pian Tabiè after about 1.2 km and Sotto Cavallo after about 3.6 km. It reaches Sommo (about 1,755 m) after 7.7 km. Come back the same way.",
+        "switches": "CAI 147 signs from Casera Silvella; past Pian Tabiè; past Sotto Cavallo; on to Sommo; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 147 (relation 13507662), the path’s waymarked line",
@@ -280607,15 +280611,15 @@
       routeAudit: {
         photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
         route: "Official one-way walk of 7.7 km from The car park at Casera Silvella, as CAI and SAT waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 13 OSM ways along the published line out and back, 15.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 147 and Casamazzagno (Le Fdere) from Casera Silvella, as the CAI path network numbers it, and come back the same way.",
+        routeNumbers: "Follow the red and white signs for CAI path 147 and Sommo from Casera Silvella, as the CAI path network numbers it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Measured by ORMA on the OSM line of CAI path 147 (relation 13507662), between Casera Silvella and Casamazzagno (Le Fdere), there and back on the same path: 15.3 km with 403 m of climb in all, about 4 h 55 (EU-DEM 25 m, DIN 33466)."
+        elevation: "Measured by ORMA on the OSM line of CAI path 147 (relation 13507662), between Casera Silvella and Sommo, there and back on the same path: 15.3 km with 403 m of climb in all, about 4 h 55 (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "OpenStreetMap relation 13507662: path 147 “Casera Silvella – Casamazzagno (Le Fdere)”",
+          "OpenStreetMap relation 13507662: path 147 “Casera Silvella – Sommo”",
           "Comune di Comelico Superiore, Regolamento di Polizia Urbana (Delibera CC n. 32 of 31 July 2017), Art. 38 c.1: “Nei luoghi pubblici o comunque aperti al pubblico transito, è vietato far circolare cani od altri animali se non assicurati al guinzaglio eventualmente muniti di idonea museruola”. Exempt (c.11): hunting dogs outside built-up areas with the hunter, sheepdogs with the flock, police and rescue dogs. The commune's own wording, covering all public places and places open to public transit.",
           "Natura 2000: the line crosses IT3230089 Dolomiti del Cadore e del Comelico; Veneto’s conservation measures for its Alpine sites (DGR 786/2016, Allegato A, Art. 99) repeat the national lead rule in urban areas and places open to the public and add no dog rule for walkers",
           "OpenStreetMap ways along the board’s line (13 ways), road, surface, woodland and water data"
@@ -280628,18 +280632,18 @@
       surfaceHazards: ["Comelico Superiore asks for dogs on a lead in places open to the public","Cows may graze around Casera Silvella in summer: keep your dog on a short lead near the herd and walk calmly past","From late autumn to spring the path can hold snow and ice"],
       terrainType: "Forest track and mountain path",
       shadeDescription: "Shaded for more than half the walk, in the woods, with open stretches in between.",
-      terrainDescription: "A quiet CAI path in the Comelico: from Casera Silvella (about 1,845 m) through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casamazzagno (Le Fdere) (about 1,755 m).",
+      terrainDescription: "A quiet CAI path in the Comelico: from Casera Silvella (about 1,845 m) through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Sommo (about 1,755 m).",
       waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
       dogNotes: "Keep your dog on a lead: Comelico Superiore requires one in places open to the public. Keep it on a short lead near grazing cows.",
-      tips: "Start at Casera Silvella: 7.7 km and about 155 m of climbing to Casamazzagno (Le Fdere), then the same way back, about 4 h 55 in all, measured by ORMA.",
+      tips: "Start at Casera Silvella: 7.7 km and about 155 m of climbing to Sommo, then the same way back, about 4 h 55 in all, measured by ORMA.",
       sourceLinks: [
-        { label: "Path 147: Casera Silvella – Casamazzagno (Le Fdere)", url: "https://www.openstreetmap.org/relation/13507662" },
+        { label: "Path 147: Casera Silvella – Sommo", url: "https://www.openstreetmap.org/relation/13507662" },
         { label: "Comune di Comelico Superiore, Regolamento di Polizia Urbana (PDF), Art. 38", url: "https://municipium-images-production.s3-eu-west-1.amazonaws.com/s3/2274/allegati/regolamento-di-polizia-urbana.pdf" },
         { label: "Regione Veneto, DGR 786/2016, Allegato A (Alpine conservation measures, PDF), Art. 99", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Veneto/04_Misure%20di%20Conservazione/DGR%20786_27_05_2016-%20Allegato%20A%20MdC%20Alpina.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
       startPoint: { lat: 46.664274, lng: 12.496441, label: "The car park at Casera Silvella" },
-      desc: "CAI path 147 from Casera Silvella through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casamazzagno (Le Fdere) at about 1,755 m: 15.3 km there and back with 403 m of climb, about 4 h 55."
+      desc: "CAI path 147 from Casera Silvella through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Sommo at about 1,755 m: 15.3 km there and back with 403 m of climb, about 4 h 55."
     },
     'attimis-path-a11-sentiero-dei-folletti': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Friuli, OSM east lane: Attimis–Faedis commune paths).
@@ -281043,21 +281047,22 @@
     },
     'tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
       // the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes): “427A: Faggio di San Giuseppe – Sasso Bibbio”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
       // Communes: Vernio (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 427A (relation 6818501, register code LPON427A, kept by the Club Alpino Italiano (CAI)), 1.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 990 to 1160 m; DIN 33466). No overlap with any ORMA walk. Shade 50%: share of the line in tree cover on ESA WorldCover 2021 (10 m). No photo yet: map picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Sasso di Bibbio – Faggio di San Giuseppe (Vernio)",
+      area: "Faggio di San Giuseppe – Sasso di Bibbio (Vernio)",
       distance: 3.82,
       elevation: 199,
       hours: '1.5',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 427A runs one way, from Sasso di Bibbio to Faggio di San Giuseppe (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 199 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
+      routeShapeNote: "Path 427A runs one way, from Faggio di San Giuseppe to Sasso di Bibbio (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 199 m of climb, about 1 h 30, the length, climb and time measured by ORMA.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Sasso di Bibbio. Path 427A starts here: follow its red and white waymarks.",
-        "sequence": "Follow the waymarks of path 427A to Faggio di San Giuseppe. Come back the same way.",
-        "switches": "Path 427A waymarks from Sasso di Bibbio; Faggio di San Giuseppe; back the same way.",
+        "start": "Start at Faggio di San Giuseppe. Path 427A starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 427A to Sasso di Bibbio. Come back the same way.",
+        "switches": "Path 427A waymarks from Faggio di San Giuseppe; Sasso di Bibbio; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 427A (relation 6818501), the waymarked line",
@@ -281074,10 +281079,10 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no openly licensed photo taken on the line yet): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 1.9 km from Sasso di Bibbio, where path 427A starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the waymarks of path 427A from Sasso di Bibbio to Faggio di San Giuseppe, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        route: "Official one-way walk of 1.9 km from Faggio di San Giuseppe, where path 427A starts, as the waymarked path network kept by the CAI sections of Florence, Prato, Pistoia, Maresca, Lucca, Barga, Faenza, Imola and the Valdarno, and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 427A from Faggio di San Giuseppe to Sasso di Bibbio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Path 427A one way: 1.9 km from Sasso di Bibbio (about 990 m) to Faggio di San Giuseppe (about 1150 m), grade E. There and back on the same path: 3.8 km with 199 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+        elevation: "Path 427A one way: 1.9 km from Faggio di San Giuseppe (about 990 m) to Sasso di Bibbio (about 1150 m), grade E. There and back on the same path: 3.8 km with 199 m of climb in all, about 1 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
@@ -281095,18 +281100,18 @@
       surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
       terrainType: "Forest track",
       shadeDescription: "Partly shaded: stretches in woods alternate with open slopes.",
-      terrainDescription: "Forest track on path 427A, waymarked by the Club Alpino Italiano (CAI), grade E: from Sasso di Bibbio (about 990 m) to Faggio di San Giuseppe (about 1150 m), between 990 m and 1160 m.",
+      terrainDescription: "Forest track on path 427A, waymarked by the Club Alpino Italiano (CAI), grade E: from Faggio di San Giuseppe (about 990 m) to Sasso di Bibbio (about 1150 m), between 990 m and 1160 m.",
       waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
       dogNotes: "Keep your dog on a lead: Vernio’s Regolamento di Polizia Urbana requires a lead in public places, paths included.",
-      tips: "Start at Sasso di Bibbio: 1.9 km and about 180 m up to Faggio di San Giuseppe, then the same way back, about 1 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      tips: "Start at Faggio di San Giuseppe: 1.9 km and about 180 m up to Sasso di Bibbio, then the same way back, about 1 h 30 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
       sourceLinks: [
         { label: "Path 427A: 427A: Faggio di San Giuseppe – Sasso Bibbio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/6818501" },
         { label: "Comune di Vernio: Regolamento di Polizia Urbana", url: "https://www.comune.vernio.po.it/documenti-e-dati/statuto-e-regolamenti/regolamenti/regolamento-comunale-di-polizia-urbana.pdf" },
         { label: "OpenStreetMap hiking route 427A (relation 6818501), the waymarked line", url: "https://www.openstreetmap.org/relation/6818501" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 44.10338, lng: 11.116178, label: "Sasso di Bibbio, where path 427A starts" },
-      desc: "Path 427A from Sasso di Bibbio to Faggio di San Giuseppe, through the woods and open slopes of the Prato hills and the Val di Bisenzio: 3.8 km there and back with 199 m of climb, about 1 h 30."
+      startPoint: { lat: 44.10338, lng: 11.116178, label: "Faggio di San Giuseppe, where path 427A starts" },
+      desc: "Path 427A from Faggio di San Giuseppe to Sasso di Bibbio, through the woods and open slopes of the Prato hills and the Val di Bisenzio: 3.8 km there and back with 199 m of climb, about 1 h 30."
     },
     'tuscany-osm-acquadalto-loop': {
       // Hand audit: 16 December 2026, verified on arrival (new-trail Tuscan Apennines, waymarked paths (OSM) batch 1).
@@ -298657,21 +298662,22 @@
     },
     'cappadocia-osmcai-512-valico-la-serra': {
       // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
-      // CAI waymarked paths as mapped in OpenStreetMap: “Le Fossette – Valico la Serra”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Valico la Serra – Le Fossette”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Cappadocia. Dog rules: Cappadocia: no commune rule found, national rule; N2000 Abruzzo: DGR 877/2016 item 47, dogs vaccinated against distemper. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 512 (Gruppo C.A.I. Tagliacozzo), in no published register: OSM hiking relation 19118843 (ref 512, operator Gruppo C.A.I. Tagliacozzo, sac_scale -), chained 4931 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 264 m up and 324 m down one way, high point 1593 m. Start access: public road within 200 m (OSM). Shade 42% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Le Fossette – Valico la Serra (Cappadocia, Marsica)",
+      area: "Valico la Serra – Le Fossette (Cappadocia, Marsica)",
       distance: 9.9,
       elevation: 588,
       hours: '4.37',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 512 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Le Fossette and Valico la Serra; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 588 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 512 is a waymarked path kept by the Club Alpino Italiano (Gruppo C.A.I. Tagliacozzo), between Valico la Serra and Le Fossette; no length, climb or time is published for it. ORMA walks it there and back on the same path: 9.9 km with 588 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Le Fossette (about 1,428 m), where CAI path 512 begins by the road; park with care where parking is allowed.",
-        "sequence": "Follow the red and white signs for CAI path 512 towards Valico la Serra. On the way the path passes Colle Secco after about 1.0 km and Monte Padiglione after about 3.4 km. It reaches Valico la Serra (about 1,369 m) after 4.9 km. Come back the same way.",
-        "switches": "CAI 512 signs from Le Fossette; past Colle Secco; past Monte Padiglione; on to Valico la Serra; back the same way.",
+        "start": "Start at Valico la Serra (about 1,428 m), where CAI path 512 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 512 towards Le Fossette. On the way the path passes Colle Secco after about 1.0 km and Monte Padiglione after about 3.4 km. It reaches Le Fossette (about 1,369 m) after 4.9 km. Come back the same way.",
+        "switches": "CAI 512 signs from Valico la Serra; past Colle Secco; past Monte Padiglione; on to Le Fossette; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 512 (relation 19118843), the CAI path’s waymarked line",
@@ -298688,16 +298694,16 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 4.9 km from Le Fossette, where CAI path 512 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 512 and Valico la Serra from Le Fossette, as the CAI path network numbers it, and come back the same way.",
+        route: "Official one-way walk of 4.9 km from Valico la Serra, where CAI path 512 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 512 and Le Fossette from Valico la Serra, as the CAI path network numbers it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Measured by ORMA on the OSM line of CAI path 512 (relation 19118843), between Le Fossette and Valico la Serra, there and back on the same path: 9.9 km with 588 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466)."
+        elevation: "Measured by ORMA on the OSM line of CAI path 512 (relation 19118843), between Valico la Serra and Le Fossette, there and back on the same path: 9.9 km with 588 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "OpenStreetMap relation 19118843: CAI path 512 “Le Fossette – Valico la Serra”",
+          "OpenStreetMap relation 19118843: CAI path 512 “Valico la Serra – Le Fossette”",
           "Comune di Cappadocia: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026: the commune’s regulations page and current ordinances), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
           "Natura 2000: the line crosses IT7110207 Monti Simbruini; Abruzzo’s general conservation measures for its SIC, ZSC and ZPS (DGR 877/2016, amended by DGR 279/2017, 562/2017 and 953/2023), bans list item 47: no dogs that are not vaccinated at least against distemper (“cimurro”); no lead rule",
           "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
@@ -298710,18 +298716,18 @@
       surfaceHazards: ["Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper","From late autumn to spring the path can hold snow and ice"],
       terrainType: "Mountain path through woods and meadows",
       shadeDescription: "Some shade: woods for part of the way, open slopes and meadows for the rest.",
-      terrainDescription: "A quiet CAI path in the Marsica: from Le Fossette (about 1,428 m) through woods and open meadows, past Colle Secco and Monte Padiglione, to Valico la Serra (about 1,369 m).",
+      terrainDescription: "A quiet CAI path in the Marsica: from Valico la Serra (about 1,428 m) through woods and open meadows, past Colle Secco and Monte Padiglione, to Le Fossette (about 1,369 m).",
       waterDescription: "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
       dogNotes: "In Cappadocia the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. Your dog must be vaccinated against distemper in the Natura 2000 site.",
-      tips: "Start at Le Fossette: 4.9 km and about 264 m of climbing to Valico la Serra, then the same way back, about 4 h 20 in all, measured by ORMA.",
+      tips: "Start at Valico la Serra: 4.9 km and about 264 m of climbing to Le Fossette, then the same way back, about 4 h 20 in all, measured by ORMA.",
       sourceLinks: [
-        { label: "CAI path 512: Le Fossette – Valico la Serra", url: "https://www.openstreetmap.org/relation/19118843" },
+        { label: "CAI path 512: Valico la Serra – Le Fossette", url: "https://www.openstreetmap.org/relation/19118843" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "Regione Abruzzo, DGR 877/2016, Misure generali di conservazione (PDF), divieti, item 47", url: "https://download.mase.gov.it/Natura2000/Materiale%20Designazione%20ZSC/Abruzzo/04_Misure%20di%20Conservazione/DGR877_2016_%20Misure%20generali.pdf" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 41.997553, lng: 13.270764, label: "Le Fossette, where CAI path 512 begins" },
-      desc: "CAI path 512 from Le Fossette through woods and open meadows, past Colle Secco and Monte Padiglione, to Valico la Serra at about 1,369 m: 9.9 km there and back with 588 m of climb, about 4 h 20."
+      startPoint: { lat: 41.997553, lng: 13.270764, label: "Valico la Serra, where CAI path 512 begins" },
+      desc: "CAI path 512 from Valico la Serra through woods and open meadows, past Colle Secco and Monte Padiglione, to Le Fossette at about 1,369 m: 9.9 km there and back with 588 m of climb, about 4 h 20."
     },
     'sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova': {
       // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
@@ -299350,21 +299356,22 @@
     },
     'fara-in-sabina-osmcai-351a-piazzetta-di-pomonte': {
       // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).
-      // CAI waymarked paths as mapped in OpenStreetMap: “Fontanile Quattroventi – Piazzetta di Pomonte”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // Start and destination names corrected on 24 December 2026: each now names the end of the line it stands at (checked against the line and OSM).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Piazzetta di Pomonte – Fontanile Quattroventi”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
       // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Fara in Sabina. Dog rules: Fara in Sabina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 192 m of quiet lanes in all; no T2 or harder grade. CAI path 351A (C.A.I. SEZ. RIETI), in no published register: OSM hiking relation 12326759 (ref 351A, operator C.A.I. SEZ. RIETI, sac_scale -), chained 2070 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 170 m up and 134 m down one way, high point 480 m. Start access: public road within 200 m (OSM). Shade 11% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
-      area: "Fontanile Quattroventi – Piazzetta di Pomonte (Fara in Sabina, Sabina)",
+      area: "Piazzetta di Pomonte – Fontanile Quattroventi (Fara in Sabina, Sabina)",
       distance: 4.1,
       elevation: 303,
       hours: '2.14',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 351A is a waymarked path kept by the Club Alpino Italiano (C.A.I. SEZ. RIETI), between Fontanile Quattroventi and Piazzetta di Pomonte; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.1 km with 303 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 351A is a waymarked path kept by the Club Alpino Italiano (C.A.I. SEZ. RIETI), between Piazzetta di Pomonte and Fontanile Quattroventi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.1 km with 303 m of climb, about 2 h 10, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
-        "start": "Start at Fontanile Quattroventi (about 311 m), where CAI path 351A begins by the road; park with care where parking is allowed.",
-        "sequence": "Follow the red and white signs for CAI path 351A towards Piazzetta di Pomonte. On the way the path passes Monte Acuziano after about 1.2 km. It reaches Piazzetta di Pomonte (about 347 m) after 2.1 km. Come back the same way.",
-        "switches": "CAI 351A signs from Fontanile Quattroventi; past Monte Acuziano; on to Piazzetta di Pomonte; back the same way.",
+        "start": "Start at Piazzetta di Pomonte (about 311 m), where CAI path 351A begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 351A towards Fontanile Quattroventi. On the way the path passes Monte Acuziano after about 1.2 km. It reaches Fontanile Quattroventi (about 347 m) after 2.1 km. Come back the same way.",
+        "switches": "CAI 351A signs from Piazzetta di Pomonte; past Monte Acuziano; on to Fontanile Quattroventi; back the same way.",
         "sources": [
           {
             "label": "OpenStreetMap hiking route 351A (relation 12326759), the CAI path’s waymarked line",
@@ -299381,16 +299388,16 @@
       reviewedBy: 'ORMA route audit',
       routeAudit: {
         photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.1 km from Fontanile Quattroventi, where CAI path 351A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 351A and Piazzetta di Pomonte from Fontanile Quattroventi, as the CAI path network numbers it, and come back the same way.",
+        route: "Official one-way walk of 2.1 km from Piazzetta di Pomonte, where CAI path 351A begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 351A and Fontanile Quattroventi from Piazzetta di Pomonte, as the CAI path network numbers it, and come back the same way.",
         mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Measured by ORMA on the OSM line of CAI path 351A (relation 12326759), between Fontanile Quattroventi and Piazzetta di Pomonte, there and back on the same path: 4.1 km with 303 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466)."
+        elevation: "Measured by ORMA on the OSM line of CAI path 351A (relation 12326759), between Piazzetta di Pomonte and Fontanile Quattroventi, there and back on the same path: 4.1 km with 303 m of climb in all, about 2 h 10 (EU-DEM 25 m, DIN 33466)."
       },
       graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
       verified: {
         categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
         sources: [
-          "OpenStreetMap relation 12326759: CAI path 351A “Fontanile Quattroventi – Piazzetta di Pomonte”",
+          "OpenStreetMap relation 12326759: CAI path 351A “Piazzetta di Pomonte – Fontanile Quattroventi”",
           "Comune di Fara in Sabina: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
           "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
         ],
@@ -299402,17 +299409,17 @@
       surfaceHazards: ["About 192 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there","Most of the walk is in the open: on warm days start early and carry water for your dog"],
       terrainType: "Mountain path through woods and meadows",
       shadeDescription: "Little shade: most of the walk is in the open.",
-      terrainDescription: "A quiet CAI path in the Sabina hills: from Fontanile Quattroventi (about 311 m) over open ground, past Monte Acuziano, to Piazzetta di Pomonte (about 347 m).",
+      terrainDescription: "A quiet CAI path in the Sabina hills: from Piazzetta di Pomonte (about 311 m) over open ground, past Monte Acuziano, to Fontanile Quattroventi (about 347 m).",
       waterDescription: "OpenStreetMap shows a fountain at about 0.0 km from the start; check it is flowing, and bring water and a bowl for your dog.",
       dogNotes: "In Fara in Sabina the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Fontanile Quattroventi: 2.1 km and about 170 m of climbing to Piazzetta di Pomonte, then the same way back, about 2 h 10 in all, measured by ORMA.",
+      tips: "Start at Piazzetta di Pomonte: 2.1 km and about 170 m of climbing to Fontanile Quattroventi, then the same way back, about 2 h 10 in all, measured by ORMA.",
       sourceLinks: [
-        { label: "CAI path 351A: Fontanile Quattroventi – Piazzetta di Pomonte", url: "https://www.openstreetmap.org/relation/12326759" },
+        { label: "CAI path 351A: Piazzetta di Pomonte – Fontanile Quattroventi", url: "https://www.openstreetmap.org/relation/12326759" },
         { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
         { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
       ],
-      startPoint: { lat: 42.217394, lng: 12.710148, label: "Fontanile Quattroventi, where CAI path 351A begins" },
-      desc: "CAI path 351A from Fontanile Quattroventi over open ground, past Monte Acuziano, to Piazzetta di Pomonte at about 347 m: 4.1 km there and back with 303 m of climb, about 2 h 10."
+      startPoint: { lat: 42.217394, lng: 12.710148, label: "Piazzetta di Pomonte, where CAI path 351A begins" },
+      desc: "CAI path 351A from Piazzetta di Pomonte over open ground, past Monte Acuziano, to Fontanile Quattroventi at about 347 m: 4.1 km there and back with 303 m of climb, about 2 h 10."
     },
     'pescorocchiano-osmcai-478e-colle-staglino': {
       // Hand audit: 19 December 2026, verified on arrival (OSM south lane, CAI batch 1: graded CAI paths (cai_scale E/T) in the Monti Lepini, Ausoni, Aurunci, Simbruini, Reatini, Marsica, Cicolano, Valle dell’Aterno, Altopiano delle Rocche and Alto Sangro).

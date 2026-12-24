@@ -7896,12 +7896,13 @@
       "gloss": "path 735 from San Gregorio up through the woods and open slopes of the mountains above Lake Iseo to Colle del Giogo, and back the same way"
     },
     "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena": {
-      "name": "Miniere del Paglio to Santissima Trinità (Dossena)",
-      "slug": "miniere-del-paglio-to-santissima-trinita-dossena",
-      "gloss": "path 599C from Miniere del Paglio up through the woods and open slopes of the Bergamo pre-Alps to Santissima Trinità (Dossena), and back the same way",
+      "name": "Santissima Trinità (Dossena) to Miniere del Paglio",
+      "slug": "santissima-trinita-dossena-to-miniere-del-paglio",
       "retired": [
-        "miniere-del-paglio-from-casette"
-      ]
+        "miniere-del-paglio-from-casette",
+        "miniere-del-paglio-to-santissima-trinita-dossena"
+      ],
+      "gloss": "path 599C from Santissima Trinità (Dossena) up through the woods and open slopes of the Bergamo pre-Alps to Miniere del Paglio, and back the same way"
     },
     "lombardy-osm-forcella-di-olino-monte-resegone": {
       "name": "Forcella di Olino to Monte Resegone",
@@ -11340,9 +11341,12 @@
       "gloss": "a loop on path 414 from San Desiderio, past Pomà, through the woods and open slopes of the hills above Genoa"
     },
     "liguria-osm-casun-du-rissu-case-luxiata": {
-      "name": "Casun du Rissu to Case Luxiata",
-      "slug": "casun-du-rissu-to-case-luxiata",
-      "gloss": "path 621C from Casun du Rissu across through the woods and open slopes of the coast and hills of the Riviera spezzina to Case Luxiata, and back the same way"
+      "name": "Case Luxiata to Casun du Rissu",
+      "slug": "case-luxiata-to-casun-du-rissu",
+      "retired": [
+        "casun-du-rissu-to-case-luxiata"
+      ],
+      "gloss": "path 621C from Case Luxiata across through the woods and open slopes of the coast and hills of the Riviera spezzina to Casun du Rissu, and back the same way"
     },
     "liguria-osm-madonna-di-reggio-san-bernardino": {
       "name": "Madonna di Reggio to San Bernardino",
@@ -16204,9 +16208,12 @@
       "gloss": "path 316 from Corella up through the woods and open slopes of the Mugello to Giogo di Corella, and back the same way"
     },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
-      "name": "Alpe di Vitigliano to Vitigliano",
-      "slug": "alpe-di-vitigliano-to-vitigliano",
-      "gloss": "path 326 from Alpe di Vitigliano up through the woods and open slopes of the Mugello to Vitigliano, and back the same way"
+      "name": "Vitigliano to Alpe di Vitigliano",
+      "slug": "vitigliano-to-alpe-di-vitigliano",
+      "retired": [
+        "alpe-di-vitigliano-to-vitigliano"
+      ],
+      "gloss": "path 326 from Vitigliano up through the woods and open slopes of the Mugello to Alpe di Vitigliano, and back the same way"
     },
     "tuscany-osm-san-cresci-in-valcava-monte-giovi": {
       "name": "San Cresci in Valcava to Monte Giovi",
@@ -17482,12 +17489,13 @@
       "gloss": "CAI path 405, a loop from Ristorante Piè Tofana through woods and open meadows, past Rifugio Duca D'Aosta, and back to the start"
     },
     "comelico-superiore-osmcai-147-casera-silvella": {
-      "name": "Casamazzagno (Le Fdere) from Casera Silvella",
-      "slug": "casamazzagno-le-fdere-casera-silvella",
+      "name": "Sommo from Casera Silvella",
+      "slug": "sommo-casera-silvella",
       "retired": [
-        "casera-silvella-casamazzagno"
+        "casera-silvella-casamazzagno",
+        "casamazzagno-le-fdere-casera-silvella"
       ],
-      "gloss": "CAI path 147 from Casera Silvella in the Comelico, down through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Casamazzagno (Le Fdere), and back the same way"
+      "gloss": "CAI path 147 from Casera Silvella in the Comelico, down through woods and clearings, past Pian Tabiè and Sotto Cavallo, to Sommo, and back the same way"
     },
     "attimis-path-a11-sentiero-dei-folletti": {
       "name": "Sentiero dei Folletti loop from Subit",
@@ -17520,9 +17528,12 @@
       "gloss": "path 255 from Pietrabuona up through the woods and open slopes of the Svizzera Pesciatina to Sant’Anna, past Medicina, and back the same way"
     },
     "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe": {
-      "name": "Sasso di Bibbio to Faggio di San Giuseppe",
-      "slug": "sasso-di-bibbio-to-faggio-di-san-giuseppe",
-      "gloss": "path 427A from Sasso di Bibbio up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Faggio di San Giuseppe, and back the same way"
+      "name": "Faggio di San Giuseppe to Sasso di Bibbio",
+      "slug": "faggio-di-san-giuseppe-to-sasso-di-bibbio",
+      "retired": [
+        "sasso-di-bibbio-to-faggio-di-san-giuseppe"
+      ],
+      "gloss": "path 427A from Faggio di San Giuseppe up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Sasso di Bibbio, and back the same way"
     },
     "tuscany-osm-acquadalto-loop": {
       "name": "Acquadalto loop",
@@ -18832,9 +18843,12 @@
       "gloss": "CAI path 582, a loop from Cappadocia over open ground, past Santa Margherita and Grotta di Mallalate, and back to the start"
     },
     "cappadocia-osmcai-512-valico-la-serra": {
-      "name": "Valico la Serra from Le Fossette",
-      "slug": "valico-la-serra-le-fossette",
-      "gloss": "CAI path 512 from Le Fossette in the Marsica, along through woods and open meadows, past Colle Secco and Monte Padiglione, to Valico la Serra, and back the same way"
+      "name": "Le Fossette from Valico la Serra",
+      "slug": "le-fossette-valico-la-serra",
+      "retired": [
+        "valico-la-serra-le-fossette"
+      ],
+      "gloss": "CAI path 512 from Valico la Serra in the Marsica, along through woods and open meadows, past Colle Secco and Monte Padiglione, to Le Fossette, and back the same way"
     },
     "sante-marie-osmcai-518-parrocchia-di-sant-antonio-da-padova": {
       "name": "Tremonti from Via delle Dolomiti",
@@ -18894,9 +18908,12 @@
       "gloss": "CAI path 441 from Poggio Bustone in the Monti Reatini, up through woods and clearings, past Colle la Forca, to Monte Ceresa, and back the same way"
     },
     "fara-in-sabina-osmcai-351a-piazzetta-di-pomonte": {
-      "name": "Piazzetta di Pomonte from Fontanile Quattroventi",
-      "slug": "piazzetta-di-pomonte-fontanile-quattroventi",
-      "gloss": "CAI path 351A from Fontanile Quattroventi in the Sabina hills, along over open ground, past Monte Acuziano, to Piazzetta di Pomonte, and back the same way"
+      "name": "Fontanile Quattroventi from Piazzetta di Pomonte",
+      "slug": "fontanile-quattroventi-piazzetta-di-pomonte",
+      "retired": [
+        "piazzetta-di-pomonte-fontanile-quattroventi"
+      ],
+      "gloss": "CAI path 351A from Piazzetta di Pomonte in the Sabina hills, along over open ground, past Monte Acuziano, to Fontanile Quattroventi, and back the same way"
     },
     "pescorocchiano-osmcai-478e-colle-staglino": {
       "name": "Colle Staglino from Santa Lucia Giove Rotondo",
