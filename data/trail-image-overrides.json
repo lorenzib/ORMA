@@ -41010,21 +41010,6 @@
       }
     },
     {
-      "id": "pescorocchiano-osmcai-482b-prati-san-lorenzo",
-      "approvedReviewId": "orma-route-map-pescorocchiano-osmcai-482b-prati-san-lorenzo",
-      "approvedAt": "2026-12-21T16:12:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/pescorocchiano-osmcai-482b-prati-san-lorenzo-route-map.jpg",
-        "heroImage": "images/trails/pescorocchiano-osmcai-482b-prati-san-lorenzo-route-map.jpg",
-        "imageAlt": "Route map of Prati San Lorenzo from Sant'Elpidio: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "petrella-salto-osmcai-498a-monte-marelli",
       "approvedReviewId": "orma-route-map-petrella-salto-osmcai-498a-monte-marelli",
       "approvedAt": "2026-12-21T16:12:00.000Z",
@@ -64867,21 +64852,6 @@
         "imageIcon": "images/trails/storo-sat-o443-fienili-di-spessa-route-map.jpg",
         "heroImage": "images/trails/storo-sat-o443-fienili-di-spessa-route-map.jpg",
         "imageAlt": "Route map of Fienili di Spessa from Ponte Regà: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "subiaco-osmcai-671b-morra-ferogna",
-      "approvedReviewId": "orma-route-map-subiaco-osmcai-671b-morra-ferogna",
-      "approvedAt": "2026-12-21T16:12:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/subiaco-osmcai-671b-morra-ferogna-route-map.jpg",
-        "heroImage": "images/trails/subiaco-osmcai-671b-morra-ferogna-route-map.jpg",
-        "imageAlt": "Route map of Morra Ferogna from Iegli: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

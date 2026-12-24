@@ -35752,18 +35752,6 @@
         "highPoint": 1111
       }
     },
-    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
-      "highPoint": 1273,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1273
-      }
-    },
     "petrella-salto-osmcai-498a-monte-marelli": {
       "highPoint": 1221,
       "snow": {
@@ -55839,18 +55827,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1298
-      }
-    },
-    "subiaco-osmcai-671b-morra-ferogna": {
-      "highPoint": 1019,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1019
       }
     },
     "subiaco-osmcai-671c-le-valli": {

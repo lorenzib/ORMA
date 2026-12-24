@@ -36866,14 +36866,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
     },
-    "subiaco-osmcai-671b-morra-ferogna": {
-      "url": "https://www.openstreetmap.org/relation/12040386",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Iegli – Morra Ferogna",
-      "quote": "Club Alpino Italiano · sentiero 671B · Iegli – Morra Ferogna",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T16:12:00.000Z"
-    },
     "sambuci-osmcai-562-saracinesco": {
       "url": "https://www.openstreetmap.org/relation/14235218",
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
@@ -36991,14 +36983,6 @@
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
       "name": "Rigatti – La Cimata",
       "quote": "Riserva Naturale Monte Navegna e Monte Cervia · sentiero 337 · Rigatti-La Cimata",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T16:12:00.000Z"
-    },
-    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
-      "url": "https://www.openstreetmap.org/relation/12711167",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Sant'Elpidio – Prati San Lorenzo",
-      "quote": "Club Alpino Italiano · sentiero 482B · Sant'Elpidio-Prati San Lorenzo",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T16:12:00.000Z"
     },

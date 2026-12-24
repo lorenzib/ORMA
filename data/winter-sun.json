@@ -13051,11 +13051,6 @@
       "noSunShare": 0,
       "points": 14
     },
-    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
-      "hours": 6.6,
-      "noSunShare": 0.1,
-      "points": 20
-    },
     "petrella-salto-osmcai-498a-monte-marelli": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -20765,11 +20760,6 @@
       "hours": 0.5,
       "noSunShare": 0.7,
       "points": 20
-    },
-    "subiaco-osmcai-671b-morra-ferogna": {
-      "hours": 8.3,
-      "noSunShare": 0,
-      "points": 17
     },
     "subiaco-osmcai-671c-le-valli": {
       "hours": 8.5,

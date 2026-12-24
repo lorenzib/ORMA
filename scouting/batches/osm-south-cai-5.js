@@ -7,95 +7,6 @@
 
 const walks = [
  {
-  "id": "subiaco-osmcai-671b-morra-ferogna",
-  "code": "671B",
-  "rel": 12040386,
-  "page": "https://www.openstreetmap.org/relation/12040386",
-  "name": "Morra Ferogna from Iegli",
-  "slug": "morra-ferogna-iegli",
-  "gloss": "CAI path 671B from Iegli in the Monti Simbruini, up through the woods to Morra Ferogna, and back the same way",
-  "pageName": "Iegli – Morra Ferogna",
-  "loop": false,
-  "quote": "Club Alpino Italiano · sentiero 671B · Iegli – Morra Ferogna",
-  "area": "Iegli – Morra Ferogna (Subiaco, Monti Simbruini)",
-  "km1": 1.9,
-  "distance": 3.9,
-  "elevation": 299,
-  "hours": "2.08",
-  "comment": "Communes: Subiaco. Dog rules: Subiaco: no commune rule found, national rule; Simbruini: Regolamento Art. 80, lead in the whole park; N2000 Lazio/Molise: no walker dog rule. Protected areas on the line (OSM): Parco naturale regionale Monti Simbruini. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 671B (Club Alpino Italiano), in no published register: OSM hiking relation 12040386 (ref 671B, operator Club Alpino Italiano, sac_scale -), chained 1925 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 274 m up and 25 m down one way, high point 1016 m. Start access: public road within 200 m (OSM). Shade 90% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Iegli, where CAI path 671B begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Iegli (about 751 m), where CAI path 671B begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 671B towards Morra Ferogna. It reaches Morra Ferogna (about 1,004 m) after 1.9 km. Come back the same way.",
-   "switches": "CAI 671B signs from Iegli; on to Morra Ferogna; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 671B and Morra Ferogna from Iegli, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 671B is a waymarked path kept by the Club Alpino Italiano (CAI), between Iegli and Morra Ferogna; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.9 km with 299 m of climb, about 2 h 05, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 671B (relation 12040386), between Iegli and Morra Ferogna, there and back on the same path: 3.9 km with 299 m of climb in all, about 2 h 05 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 90,
-  "heat": "low",
-  "hazards": [
-   "The Monti Simbruini park asks for dogs on a lead everywhere in the park",
-   "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI path in the Monti Simbruini: from Iegli (about 751 m) through the woods to Morra Ferogna (about 1,004 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Keep your dog on a lead: the Monti Simbruini park rules require one everywhere in the park.",
-  "tips": "Start at Iegli: 1.9 km and about 274 m of climbing to Morra Ferogna, then the same way back, about 2 h 05 in all, measured by ORMA.",
-  "desc": "CAI path 671B from Iegli through the woods to Morra Ferogna at about 1,004 m: 3.9 km there and back with 299 m of climb, about 2 h 05.",
-  "sources": [
-   "Comune di Subiaco: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Searched the commune's PalItalsoft Amministrazione trasparente, both the Regolamenti comunali (71 items) and Atti amministrativi generali sections, for polizia, urbana, rurale, animali, cani, tutela, benessere and guinzaglio. The only hits were polizia mortuaria, polizia locale (organisation) and th), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Parco naturale regionale dei Monti Simbruini, Regolamento del Parco (Deliberazione del Commissario Straordinario n. 58 of 14 August 2015, rev. 3), Art. 80: “è fatto divieto di introdurre cani non tenuti al guinzaglio, su tutto il territorio del parco”",
-   "Natura 2000: the line crosses IT6050008 Monti Simbruini ed Ernici; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   },
-   {
-    "label": "Parco dei Monti Simbruini, Regolamento del Parco (PDF), Art. 80",
-    "url": "https://www.parchilazio.it/documenti/schede/reg_generaleente_det_168_2007.pdf"
-   },
-   {
-    "label": "Regione Lazio, DGR 612/2011 (PDF)",
-    "url": "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-5/osm-671B-12040386.gpx",
-   "km": 3.9,
-   "ascent": 299,
-   "time": "2:05"
-  },
-  "itName": "Morra Ferogna da Iegli",
-  "it": {
-   "gloss": "il sentiero CAI 671B da Iegli sui Monti Simbruini, su nel bosco fino a Morra Ferogna, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 671B da Iegli nel bosco fino a Morra Ferogna a circa 1.004 m: 3,9 km andata e ritorno con 299 m di dislivello, circa 2 h 05.",
-   "tips": "Parti da Iegli: 1,9 km e circa 274 m di salita fino a Morra Ferogna, poi ritorno per la stessa via, circa 2 h 05 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero CAI sui Monti Simbruini: da Iegli (circa 751 m) nel bosco fino a Morra Ferogna (circa 1.004 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane al guinzaglio: il regolamento del Parco dei Monti Simbruini lo richiede in tutto il parco.",
-   "startLabel": "Iegli, dove inizia il sentiero CAI 671B",
-   "start": "Parti da Iegli (circa 751 m), dove il sentiero CAI 671B inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 671B in direzione Morra Ferogna. Arriva a Morra Ferogna (circa 1.004 m) dopo 1,9 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 671B da Iegli; fino a Morra Ferogna; ritorno per la stessa via.",
-   "hazards": [
-    "Il Parco dei Monti Simbruini chiede i cani al guinzaglio in tutto il parco",
-    "Circa 1,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "sambuci-osmcai-562-saracinesco",
   "code": "562",
   "rel": 14235218,
@@ -120,7 +31,7 @@ const walks = [
    "switches": "CAI 562 signs from Sanbuci; on to Saracinesco; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 562 and Saracinesco from Sanbuci, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 562 is a waymarked path kept by the Club Alpino Italiano (Sez. CAI Tivoli), between Sanbuci and Saracinesco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.1 km with 377 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 562 is a waymarked path kept by the Club Alpino Italiano (Sez. CAI Tivoli), between Sanbuci and Saracinesco. ORMA walks it there and back on the same path: 7.1 km with 377 m of climb, about 2 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 562 (relation 14235218), between Sanbuci and Saracinesco, there and back on the same path: 7.1 km with 377 m of climb in all, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -200,7 +111,7 @@ const walks = [
    "switches": "CAI 561 signs from Anticoli Corrado; past Fonte Ianni; on to Saracinesco; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 561 and Saracinesco from Anticoli Corrado, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 561 is a waymarked path kept by the Club Alpino Italiano (CAI Tivoli), between Anticoli Corrado and Saracinesco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.3 km with 521 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 561 is a waymarked path kept by the Club Alpino Italiano (CAI Tivoli), between Anticoli Corrado and Saracinesco. ORMA walks it there and back on the same path: 10.3 km with 521 m of climb, about 4 h 05, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 561 (relation 14236696), between Anticoli Corrado and Saracinesco, there and back on the same path: 10.3 km with 521 m of climb in all, about 4 h 05 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -280,7 +191,7 @@ const walks = [
    "switches": "CAI 671C signs from Contrada Barili; on to Le Valli; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 671C and Le Valli from Contrada Barili, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 671C is a waymarked path kept by the Club Alpino Italiano (PNR dei Monti Simbruini), between Contrada Barili and Le Valli; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.3 km with 610 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 671C is a waymarked path kept by the Club Alpino Italiano (PNR dei Monti Simbruini), between Contrada Barili and Le Valli. ORMA walks it there and back on the same path: 7.3 km with 610 m of climb, about 4 h 10, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 671C (relation 14248062), between Contrada Barili and Le Valli, there and back on the same path: 7.3 km with 610 m of climb in all, about 4 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -371,7 +282,7 @@ const walks = [
    "switches": "CAI 672C signs from Livata; round to Livata."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 672C from Livata, round the loop and back to Livata, as the CAI path network numbers it.",
-  "shapeNote": "Path 672C is a waymarked loop on a stem walked both ways, from Livata kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 5.2 km with 139 m of climb, about 1 h 40.",
+  "shapeNote": "Path 672C is a waymarked loop on a stem walked both ways, from Livata kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 5.2 km with 139 m of climb, about 1 h 40.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 672C (relation 12036002): 5.2 km with 139 m of climb, about 1 h 40 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -464,7 +375,7 @@ const walks = [
    "switches": "CAI 683B signs from Vallepietra; on to Colle Campitellino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 683B and Colle Campitellino from Vallepietra, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 683B is a waymarked path kept by the Club Alpino Italiano (Parco Naturale Regionale Monti Simbruini), between Vallepietra and Colle Campitellino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.0 km with 701 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 683B is a waymarked path kept by the Club Alpino Italiano (Parco Naturale Regionale Monti Simbruini), between Vallepietra and Colle Campitellino. ORMA walks it there and back on the same path: 12.0 km with 701 m of climb, about 5 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 683B (relation 12088735), between Vallepietra and Colle Campitellino, there and back on the same path: 12.0 km with 701 m of climb in all, about 5 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -554,7 +465,7 @@ const walks = [
    "switches": "CAI VF signs from Campo Catino; past Fonte del Pozzotello; past Vermicano; round to Campo Catino."
   },
   "routeNumbers": "Follow the red and white signs for CAI path VF from Campo Catino, round the loop past Fonte del Pozzotello and back to Campo Catino, as the CAI path network numbers it.",
-  "shapeNote": "Path VF is a waymarked loop on a stem walked both ways, from Campo Catino kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.2 km with 171 m of climb, about 2 h.",
+  "shapeNote": "Path VF is a waymarked loop on a stem walked both ways, from Campo Catino kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 6.2 km with 171 m of climb, about 2 h.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path VF (relation 12118327): 6.2 km with 171 m of climb, about 2 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -650,7 +561,7 @@ const walks = [
    "switches": "CAI 672A signs from Livata; past Pozzo di Monte Calvo; round to Livata."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 672A from Livata, round the loop past Pozzo di Monte Calvo and back to Livata, as the CAI path network numbers it.",
-  "shapeNote": "Path 672A is a waymarked loop from Livata kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.0 km with 254 m of climb, about 2 h 10.",
+  "shapeNote": "Path 672A is a waymarked loop from Livata kept by the Club Alpino Italiano (CAI). ORMA measured them on its OSM line: 6.0 km with 254 m of climb, about 2 h 10.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 672A (relation 12142118): 6.0 km with 254 m of climb, about 2 h 10 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -739,7 +650,7 @@ const walks = [
    "switches": "CAI 673D signs from Campo dell'Osso; past Le Vedute; on to Monte Autore; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 673D and Monte Autore from Campo dell'Osso, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 673D is a waymarked path kept by the Club Alpino Italiano (CAI), between Campo dell'Osso and Monte Autore; no length, climb or time is published for it. ORMA walks it there and back on the same path: 14.4 km with 641 m of climb, about 5 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 673D is a waymarked path kept by the Club Alpino Italiano (CAI), between Campo dell'Osso and Monte Autore. ORMA walks it there and back on the same path: 14.4 km with 641 m of climb, about 5 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 673D (relation 12142200), between Campo dell'Osso and Monte Autore, there and back on the same path: 14.4 km with 641 m of climb in all, about 5 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -834,7 +745,7 @@ const walks = [
    "switches": "CAI 603 signs from Colle Pannunzio; on to Campocatino; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 603 and Campocatino from Colle Pannunzio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 603 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Alatri), between Colle Pannunzio and Campocatino; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 476 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 603 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Alatri), between Colle Pannunzio and Campocatino. ORMA walks it there and back on the same path: 7.7 km with 476 m of climb, about 3 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 603 (relation 12165095), between Colle Pannunzio and Campocatino, there and back on the same path: 7.7 km with 476 m of climb in all, about 3 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -916,7 +827,7 @@ const walks = [
    "switches": "CAI 663 signs from Campaegli; round to Campaegli."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 663 from Campaegli, round the loop and back to Campaegli, as the CAI path network numbers it.",
-  "shapeNote": "Path 663 is a waymarked loop from Campaegli kept by the Club Alpino Italiano (Ente Parco Simbruini); no length, climb or time is published for it. ORMA measured them on its OSM line: 10.3 km with 273 m of climb, about 3 h 20.",
+  "shapeNote": "Path 663 is a waymarked loop from Campaegli kept by the Club Alpino Italiano (Ente Parco Simbruini). ORMA measured them on its OSM line: 10.3 km with 273 m of climb, about 3 h 20.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 663 (relation 12252556): 10.3 km with 273 m of climb, about 3 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1010,7 +921,7 @@ const walks = [
    "switches": "CAI 692C signs from Ponte San Teodoro; past Santa Maria della Portella; past Arco di Trevi; on to Bocca della Selva; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 692C and Bocca della Selva from Ponte San Teodoro, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 692C is a waymarked path kept by the Club Alpino Italiano (Sezione CAI ALATRI), between Ponte San Teodoro and Bocca della Selva; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.8 km with 463 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 692C is a waymarked path kept by the Club Alpino Italiano (Sezione CAI ALATRI), between Ponte San Teodoro and Bocca della Selva. ORMA walks it there and back on the same path: 12.8 km with 463 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 692C (relation 12594635), between Ponte San Teodoro and Bocca della Selva, there and back on the same path: 12.8 km with 463 m of climb in all, about 4 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1104,7 +1015,7 @@ const walks = [
    "switches": "CAI 499 signs from Staffoli; on to Lago della Petrella; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 499 and Lago della Petrella from Staffoli, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 499 is a waymarked path kept by the Club Alpino Italiano (CAI), between Staffoli and Lago della Petrella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.0 km with 634 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 499 is a waymarked path kept by the Club Alpino Italiano (CAI), between Staffoli and Lago della Petrella. ORMA walks it there and back on the same path: 12.0 km with 634 m of climb, about 4 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 499 (relation 12675727), between Staffoli and Lago della Petrella, there and back on the same path: 12.0 km with 634 m of climb in all, about 4 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1179,7 +1090,7 @@ const walks = [
    "switches": "CAI 499A signs from Grotta di San Michele; on to Grotta di San Nicola; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 499A and Grotta di San Nicola from Grotta di San Michele, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 499A is a waymarked path kept by the Club Alpino Italiano (CAI), between Grotta di San Michele and Grotta di San Nicola; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.1 km with 158 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 499A is a waymarked path kept by the Club Alpino Italiano (CAI), between Grotta di San Michele and Grotta di San Nicola. ORMA walks it there and back on the same path: 3.1 km with 158 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 499A (relation 12677588), between Grotta di San Michele and Grotta di San Nicola, there and back on the same path: 3.1 km with 158 m of climb in all, about 1 h 15 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1250,7 +1161,7 @@ const walks = [
    "switches": "CAI 410A signs from Rapelle; on to Chiesetta degli Alpini; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 410A and Chiesetta degli Alpini from Rapelle, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 410A is a waymarked path kept by the Club Alpino Italiano (CAI), between Rapelle and Chiesetta degli Alpini; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.2 km with 663 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 410A is a waymarked path kept by the Club Alpino Italiano (CAI), between Rapelle and Chiesetta degli Alpini. ORMA walks it there and back on the same path: 6.2 km with 663 m of climb, about 4 h 20, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 410A (relation 13887303), between Rapelle and Chiesetta degli Alpini, there and back on the same path: 6.2 km with 663 m of climb in all, about 4 h 20 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1325,7 +1236,7 @@ const walks = [
    "switches": "CAI 337 signs from Rigatti; on to La Cimata; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 337 and La Cimata from Rigatti, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 337 is a waymarked path kept by the Club Alpino Italiano (Riserva Naturale Monte Navegna e Monte Cervia), between Rigatti and La Cimata; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.6 km with 381 m of climb, about 3 h, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 337 is a waymarked path kept by the Club Alpino Italiano (Riserva Naturale Monte Navegna e Monte Cervia), between Rigatti and La Cimata. ORMA walks it there and back on the same path: 7.6 km with 381 m of climb, about 3 h, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 337 (relation 14288952), between Rigatti and La Cimata, there and back on the same path: 7.6 km with 381 m of climb in all, about 3 h (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1381,81 +1292,6 @@ const walks = [
   }
  },
  {
-  "id": "pescorocchiano-osmcai-482b-prati-san-lorenzo",
-  "code": "482B",
-  "rel": 12711167,
-  "page": "https://www.openstreetmap.org/relation/12711167",
-  "name": "Prati San Lorenzo from Sant'Elpidio",
-  "slug": "prati-san-lorenzo-sant-elpidio",
-  "gloss": "CAI path 482B from Sant'Elpidio in the Cicolano, up through woods and clearings, past Portella, to Prati San Lorenzo, and back the same way",
-  "pageName": "Sant'Elpidio – Prati San Lorenzo",
-  "loop": false,
-  "quote": "Club Alpino Italiano · sentiero 482B · Sant'Elpidio-Prati San Lorenzo",
-  "area": "Sant'Elpidio – Prati San Lorenzo (Pescorocchiano, Cicolano)",
-  "km1": 6.4,
-  "distance": 12.8,
-  "elevation": 502,
-  "hours": "4.54",
-  "comment": "Communes: Pescorocchiano. Dog rules: Pescorocchiano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 482B (Club Alpino Italiano), in no published register: OSM hiking relation 12711167 (ref 482B, operator Club Alpino Italiano, sac_scale -), chained 6403 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 471 m up and 31 m down one way, high point 1272 m. Start access: public road within 200 m (OSM). Shade 66% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Sant'Elpidio, where CAI path 482B begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Sant'Elpidio (about 815 m), where CAI path 482B begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 482B towards Prati San Lorenzo. On the way the path passes Portella after about 2.9 km. It reaches Prati San Lorenzo (about 1,256 m) after 6.4 km. Come back the same way.",
-   "switches": "CAI 482B signs from Sant'Elpidio; past Portella; on to Prati San Lorenzo; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 482B and Prati San Lorenzo from Sant'Elpidio, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 482B is a waymarked path kept by the Club Alpino Italiano (CAI), between Sant'Elpidio and Prati San Lorenzo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.8 km with 502 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 482B (relation 12711167), between Sant'Elpidio and Prati San Lorenzo, there and back on the same path: 12.8 km with 502 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 66,
-  "heat": "low",
-  "hazards": [
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Forest track",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet CAI path in the Cicolano: from Sant'Elpidio (about 815 m) through woods and clearings, past Portella, to Prati San Lorenzo (about 1,256 m).",
-  "waterDesc": "OpenStreetMap shows a fountain at about 1.6 km from the start; check it is flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "In Pescorocchiano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Sant'Elpidio: 6.4 km and about 471 m of climbing to Prati San Lorenzo, then the same way back, about 4 h 30 in all, measured by ORMA.",
-  "desc": "CAI path 482B from Sant'Elpidio through woods and clearings, past Portella, to Prati San Lorenzo at about 1,256 m: 12.8 km there and back with 502 m of climb, about 4 h 30.",
-  "sources": [
-   "Comune di Pescorocchiano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-5/osm-482B-12711167.gpx",
-   "km": 12.8,
-   "ascent": 502,
-   "time": "4:32"
-  },
-  "itName": "Prati San Lorenzo da Sant'Elpidio",
-  "it": {
-   "gloss": "il sentiero CAI 482B da Sant'Elpidio nel Cicolano, su tra boschi e radure, oltre Portella, fino ai Prati San Lorenzo, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 482B da Sant'Elpidio tra boschi e radure, oltre Portella, fino ai Prati San Lorenzo a circa 1.256 m: 12,8 km andata e ritorno con 502 m di dislivello, circa 4 h 30.",
-   "tips": "Parti da Sant'Elpidio: 6,4 km e circa 471 m di salita fino ai Prati San Lorenzo, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero CAI nel Cicolano: da Sant'Elpidio (circa 815 m) tra boschi e radure, oltre Portella, fino ai Prati San Lorenzo (circa 1.256 m).",
-   "waterDesc": "OpenStreetMap indica una fontana a circa 1,6 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Pescorocchiano vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Sant'Elpidio, dove inizia il sentiero CAI 482B",
-   "start": "Parti da Sant'Elpidio (circa 815 m), dove il sentiero CAI 482B inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 482B in direzione dei Prati San Lorenzo. Lungo il percorso il sentiero passa per Portella dopo circa 2,9 km. Arriva ai Prati San Lorenzo (circa 1.256 m) dopo 6,4 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 482B da Sant'Elpidio; oltre Portella; fino ai Prati San Lorenzo; ritorno per la stessa via.",
-   "hazards": [
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "fiamignano-osmcai-496-lago-del-salto",
   "code": "496",
   "rel": 12758649,
@@ -1480,7 +1316,7 @@ const walks = [
    "switches": "CAI 496 signs from Peschieta; on to Lago del Salto; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 496 and Lago del Salto from Peschieta, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 496 is a waymarked path kept by the Club Alpino Italiano (CAI), between Peschieta and Lago del Salto; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.4 km with 418 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 496 is a waymarked path kept by the Club Alpino Italiano (CAI), between Peschieta and Lago del Salto. ORMA walks it there and back on the same path: 10.4 km with 418 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 496 (relation 12758649), between Peschieta and Lago del Salto, there and back on the same path: 10.4 km with 418 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1556,7 +1392,7 @@ const walks = [
    "switches": "CAI 498A signs from Piano dell'Aquilente; on to Monte Marelli; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 498A and Monte Marelli from Piano dell'Aquilente, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 498A is a waymarked path kept by the Club Alpino Italiano (CAI), between Piano dell'Aquilente and Monte Marelli; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.9 km with 164 m of climb, about 1 h 25, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 498A is a waymarked path kept by the Club Alpino Italiano (CAI), between Piano dell'Aquilente and Monte Marelli. ORMA walks it there and back on the same path: 3.9 km with 164 m of climb, about 1 h 25, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 498A (relation 13669157), between Piano dell'Aquilente and Monte Marelli, there and back on the same path: 3.9 km with 164 m of climb in all, about 1 h 25 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1632,7 +1468,7 @@ const walks = [
    "switches": "CAI 493A signs from Sant'Angelo; past Colle Alto; on to Colle Ciccone; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 493A and Colle Ciccone from Sant'Angelo, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 493A is a waymarked path kept by the Club Alpino Italiano (CAI), between Sant'Angelo and Colle Ciccone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.0 km with 588 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 493A is a waymarked path kept by the Club Alpino Italiano (CAI), between Sant'Angelo and Colle Ciccone. ORMA walks it there and back on the same path: 6.0 km with 588 m of climb, about 3 h 55, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 493A (relation 13670646), between Sant'Angelo and Colle Ciccone, there and back on the same path: 6.0 km with 588 m of climb in all, about 3 h 55 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1707,7 +1543,7 @@ const walks = [
    "switches": "CAI 563 signs from Cerreto Laziale; past Ara delle Valli Alto; past La Baita; on to Saracinesco; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 563 and Saracinesco from Cerreto Laziale, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 563 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Cerreto Laziale and Saracinesco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 652 m of climb, about 5 h 35, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 563 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Cerreto Laziale and Saracinesco. ORMA walks it there and back on the same path: 15.3 km with 652 m of climb, about 5 h 35, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 563 (relation 13315077), between Cerreto Laziale and Saracinesco, there and back on the same path: 15.3 km with 652 m of climb in all, about 5 h 35 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1783,7 +1619,7 @@ const walks = [
    "switches": "CAI 616A signs from Prato di Campoli; on to Forca Palomba; back the same way."
   },
   "routeNumbers": "Follow the red and white signs for CAI path 616A and Forca Palomba from Prato di Campoli, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 616A is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Prato di Campoli and Forca Palomba; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.3 km with 391 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "shapeNote": "Path 616A is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Prato di Campoli and Forca Palomba. ORMA walks it there and back on the same path: 3.3 km with 391 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
   "elevationText": "Measured by ORMA on the OSM line of CAI path 616A (relation 12499280), between Prato di Campoli and Forca Palomba, there and back on the same path: 3.3 km with 391 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
   "photo": null,
   "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
@@ -1854,12 +1690,12 @@ module.exports = {
     authority: 'Club Alpino Italiano (CAI)',
     tag: 'CAI waymarked paths (OSM)',
     name: 'Sentieri CAI (OpenStreetMap)',
-    oneWayNote: 'and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
+    oneWayNote: 'and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466)',
     pageLabel: w => `OpenStreetMap relation ${w.rel}: CAI path ${w.code} “${w.pageName}”`,
     guideLabel: w => `OpenStreetMap hiking route ${w.code} (relation ${w.rel}), the CAI path’s waymarked line`,
     linkLabel: w => `CAI path ${w.code}: ${w.pageName}`,
     header: () => "OSM south lane, CAI batch 5: graded CAI paths (cai_scale E/T) in the Monti Simbruini and Ernici, the Aniene villages, the Cicolano and Antrodoco",
   },
-  countNote: "with 22 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
+  countNote: "with 20 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
   walks,
 };

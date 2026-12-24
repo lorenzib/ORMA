@@ -22638,11 +22638,6 @@
       "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
       "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
     },
-    "subiaco-osmcai-671b-morra-ferogna": {
-      "name": "Morra Ferogna from Iegli",
-      "slug": "morra-ferogna-iegli",
-      "gloss": "CAI path 671B from Iegli in the Monti Simbruini, up through the woods to Morra Ferogna, and back the same way"
-    },
     "sambuci-osmcai-562-saracinesco": {
       "name": "Saracinesco from Sanbuci",
       "slug": "saracinesco-sanbuci",
@@ -22717,11 +22712,6 @@
       "name": "La Cimata from Rigatti",
       "slug": "la-cimata-rigatti",
       "gloss": "CAI path 337 from Rigatti in the Cicolano, up through woods and clearings to La Cimata, and back the same way"
-    },
-    "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
-      "name": "Prati San Lorenzo from Sant'Elpidio",
-      "slug": "prati-san-lorenzo-sant-elpidio",
-      "gloss": "CAI path 482B from Sant'Elpidio in the Cicolano, up through woods and clearings, past Portella, to Prati San Lorenzo, and back the same way"
     },
     "fiamignano-osmcai-496-lago-del-salto": {
       "name": "Lago del Salto from Peschieta",
