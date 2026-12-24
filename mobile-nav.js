@@ -336,7 +336,9 @@
           other.className = 'footer-lang';
           other.lang = 'it';
           other.href = '/it' + guide[0];
-          other.textContent = 'Italiano';
+          // A language is named in itself, never translated.
+          const ownName = 'Italiano';
+          other.textContent = ownName;
           other.setAttribute('aria-label', 'Leggi ORMA in italiano');
           other.addEventListener('click', () => { try { localStorage.setItem('dolopaws-lang', 'it'); } catch(e){} });
           legal.appendChild(other);
