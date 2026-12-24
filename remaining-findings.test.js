@@ -159,7 +159,7 @@ describe('navigation: Record top bar, Account list, Explore names', () => {
     expect(html).toContain('id="acctUp" data-i18n="acct.backToAccount"');
     expect(html).not.toContain('overflow-x:auto;-webkit-overflow-scrolling:touch;}\n    .aa-side__hd');
     const js = file('account-area.js');
-    expect(js).toContain("setList(!first && !window.location.hash && !window.location.search);");
+    expect(js).toContain("setList(!first && !window.location.hash && (!window.location.search || listAsked));");
     const i18n = file('i18n.js');
     expect(i18n.match(/'acct\.backToAccount'/g)).toHaveLength(2);
   });

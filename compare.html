@@ -41,6 +41,8 @@
   .compare-empty{padding:28px 0;max-width:520px;}
   .compare-empty h2{font-size:var(--text-section);margin:0 0 8px;}
   .compare-empty p{color:var(--ink-soft);margin:0 0 18px;font-size:16px;line-height:1.5;}
+  .compare-empty__phone{display:none;}
+  @media (max-width:700px){ .compare-empty p:has(+ .compare-empty__phone){margin-bottom:8px;} .compare-empty p.compare-empty__phone{display:block;} }
   @media(max-width:700px){
     .compare-table{grid-template-columns:96px repeat(var(--compare-count),minmax(132px,1fr));min-width:calc(96px + var(--compare-count) * 132px);}
     .compare-label,.compare-cell{padding:12px 10px;}
