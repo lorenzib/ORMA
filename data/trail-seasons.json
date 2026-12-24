@@ -49220,6 +49220,18 @@
         "highPoint": 833
       }
     },
+    "provence-chapelle-romane-du-cimetiere-alleins": {
+      "highPoint": 370,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 370
+      }
+    },
     "provence-chapelle-saint-antoine-du-desert-la-madone": {
       "highPoint": 682,
       "snow": {
@@ -49634,6 +49646,22 @@
         "highPoint": 1794
       }
     },
+    "provence-col-de-bernardez-seyne": {
+      "highPoint": 2293,
+      "recommended": {
+        "months": [
+          7,
+          8,
+          9,
+          10
+        ],
+        "source": {
+          "label": "OpenStreetMap relation 14261345 (La Routo, Seyne-les-Alpes – Vallon du Laverq), description: «risque d’enneigement jusqu’au mois de juin rendant le passage du col dangereux voire impraticable»",
+          "url": "https://www.openstreetmap.org/relation/14261345",
+          "accessedAt": "2026-12-21"
+        }
+      }
+    },
     "provence-col-de-clapouse-barles": {
       "highPoint": 1714,
       "snow": {
@@ -49760,6 +49788,20 @@
         ],
         "likelihood": "likely",
         "highPoint": 2016
+      }
+    },
+    "provence-col-du-pre-de-thorame-ondres": {
+      "highPoint": 1782,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1782
       }
     },
     "provence-colle-basse-le-bar-sur-loup": {
@@ -51106,6 +51148,18 @@
         "highPoint": 1187
       }
     },
+    "provence-pas-de-l-aigle-romanin": {
+      "highPoint": 356,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 356
+      }
+    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "highPoint": 1154,
       "snow": {
@@ -51839,6 +51893,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 504
+      }
+    },
+    "provence-table-d-orientation-des-baux-mas-de-pommet": {
+      "highPoint": 252,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 252
       }
     },
     "provence-tete-de-cade": {

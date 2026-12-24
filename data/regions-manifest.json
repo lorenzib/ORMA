@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T09:40:16.491Z",
+  "generatedAt": "2026-12-24T13:22:26.893Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -968,8 +968,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 280,
-      "trails": "data/regions/frenchalps-trails.js?v=5d2e461a1c68",
+      "trailCount": 281,
+      "trails": "data/regions/frenchalps-trails.js?v=15574621b5b4",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=a551eacd8a81",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=00496dbc9671",
@@ -1250,7 +1250,8 @@
         "provence-belvedere-des-chamois-roya": "data/trail-details/provence-belvedere-des-chamois-roya.js?v=23f5ac9c1501",
         "provence-col-du-blainon-saint-etienne-de-tinee": "data/trail-details/provence-col-du-blainon-saint-etienne-de-tinee.js?v=ab873ed7d35b",
         "provence-col-de-saint-vincent-lange": "data/trail-details/provence-col-de-saint-vincent-lange.js?v=7bb146c1cae1",
-        "provence-chateau-des-graves-le-riau-jabron": "data/trail-details/provence-chateau-des-graves-le-riau-jabron.js?v=bf43f7e4f83e"
+        "provence-chateau-des-graves-le-riau-jabron": "data/trail-details/provence-chateau-des-graves-le-riau-jabron.js?v=bf43f7e4f83e",
+        "provence-col-du-pre-de-thorame-ondres": "data/trail-details/provence-col-du-pre-de-thorame-ondres.js?v=2b1d5c94c280"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -4359,8 +4360,8 @@
       "optional": []
     },
     "provence": {
-      "trailCount": 262,
-      "trails": "data/regions/provence-trails.js?v=4a006522d835",
+      "trailCount": 266,
+      "trails": "data/regions/provence-trails.js?v=e080cb30afd8",
       "details": {
         "provence-barre-de-cuers": "data/trail-details/provence-barre-de-cuers.js?v=c60ca9f9c113",
         "provence-bois-de-cavaillon": "data/trail-details/provence-bois-de-cavaillon.js?v=c3797dd6aaad",
@@ -4623,7 +4624,11 @@
         "provence-cascade-du-latay-from-signes-gr9": "data/trail-details/provence-cascade-du-latay-from-signes-gr9.js?v=1bf203ade672",
         "provence-colle-de-fede-from-signes-plateau-gr": "data/trail-details/provence-colle-de-fede-from-signes-plateau-gr.js?v=c56bc7bf1082",
         "provence-col-des-morts-chemin-de-signes-au-revest": "data/trail-details/provence-col-des-morts-chemin-de-signes-au-revest.js?v=9908c840377d",
-        "provence-col-de-theoule-from-col-notre-dame-esterel": "data/trail-details/provence-col-de-theoule-from-col-notre-dame-esterel.js?v=a74e904bd961"
+        "provence-col-de-theoule-from-col-notre-dame-esterel": "data/trail-details/provence-col-de-theoule-from-col-notre-dame-esterel.js?v=a74e904bd961",
+        "provence-table-d-orientation-des-baux-mas-de-pommet": "data/trail-details/provence-table-d-orientation-des-baux-mas-de-pommet.js?v=aa7ea163a0e5",
+        "provence-chapelle-romane-du-cimetiere-alleins": "data/trail-details/provence-chapelle-romane-du-cimetiere-alleins.js?v=d9ce07214ca8",
+        "provence-pas-de-l-aigle-romanin": "data/trail-details/provence-pas-de-l-aigle-romanin.js?v=dc7836f96c87",
+        "provence-col-de-bernardez-seyne": "data/trail-details/provence-col-de-bernardez-seyne.js?v=fdb6890ccd29"
       },
       "water": "data/regions/provence-water.geojson",
       "hutsBars": "data/regions/provence-huts-bars.geojson",
@@ -6001,6 +6006,7 @@
     "provence-col-du-blainon-saint-etienne-de-tinee": "frenchalps",
     "provence-col-de-saint-vincent-lange": "frenchalps",
     "provence-chateau-des-graves-le-riau-jabron": "frenchalps",
+    "provence-col-du-pre-de-thorame-ondres": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
     "lario-anello-ai-piedi-del-monte-oriolo": "lombardy",
@@ -9274,6 +9280,10 @@
     "provence-colle-de-fede-from-signes-plateau-gr": "provence",
     "provence-col-des-morts-chemin-de-signes-au-revest": "provence",
     "provence-col-de-theoule-from-col-notre-dame-esterel": "provence",
+    "provence-table-d-orientation-des-baux-mas-de-pommet": "provence",
+    "provence-chapelle-romane-du-cimetiere-alleins": "provence",
+    "provence-pas-de-l-aigle-romanin": "provence",
+    "provence-col-de-bernardez-seyne": "provence",
     "engadin-around-lake-st-moritz": "switzerland",
     "engadin-sils-chaste-peninsula-sils": "switzerland",
     "engadin-diavolezza-sass-queder": "switzerland",
@@ -14041,6 +14051,11 @@
     "lombardy-baita-san-gemolo-cappella-s-maria-della-croce": "cappella-s-maria-della-croce-from-baita-san-gemolo",
     "lombardy-arcisate-passo-del-vescovo": "passo-del-vescovo-from-arcisate",
     "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
+    "provence-table-d-orientation-des-baux-mas-de-pommet": "table-d-orientation-des-baux-from-mas-de-pommet",
+    "provence-chapelle-romane-du-cimetiere-alleins": "chapelle-romane-du-cimetiere-from-alleins",
+    "provence-pas-de-l-aigle-romanin": "pas-de-l-aigle-from-chateau-de-romanin",
+    "provence-col-de-bernardez-seyne": "col-de-bernardez-from-maison-forestiere-de-bellevue",
+    "provence-col-du-pre-de-thorame-ondres": "col-du-pre-de-thorame-from-ondres",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -18675,6 +18690,11 @@
     "cappella-s-maria-della-croce-from-baita-san-gemolo": "lombardy-baita-san-gemolo-cappella-s-maria-della-croce",
     "passo-del-vescovo-from-arcisate": "lombardy-arcisate-passo-del-vescovo",
     "chiesa-sant-onofrio-eremita-from-ponte-nativo": "lombardy-ponte-nativo-chiesa-sant-onofrio-eremita",
+    "table-d-orientation-des-baux-from-mas-de-pommet": "provence-table-d-orientation-des-baux-mas-de-pommet",
+    "chapelle-romane-du-cimetiere-from-alleins": "provence-chapelle-romane-du-cimetiere-alleins",
+    "pas-de-l-aigle-from-chateau-de-romanin": "provence-pas-de-l-aigle-romanin",
+    "col-de-bernardez-from-maison-forestiere-de-bellevue": "provence-col-de-bernardez-seyne",
+    "col-du-pre-de-thorame-from-ondres": "provence-col-du-pre-de-thorame-ondres",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

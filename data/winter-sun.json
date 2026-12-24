@@ -18251,6 +18251,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-chapelle-romane-du-cimetiere-alleins": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-chapelle-saint-antoine-du-desert-la-madone": {
       "hours": 6,
       "noSunShare": 0,
@@ -18421,6 +18426,11 @@
       "noSunShare": 0.05,
       "points": 20
     },
+    "provence-col-de-bernardez-seyne": {
+      "hours": 7.5,
+      "noSunShare": 0,
+      "points": 20
+    },
     "provence-col-de-clapouse-barles": {
       "hours": 2.1,
       "noSunShare": 0.4,
@@ -18469,6 +18479,11 @@
     "provence-col-du-blainon-saint-etienne-de-tinee": {
       "hours": 4,
       "noSunShare": 0.1,
+      "points": 20
+    },
+    "provence-col-du-pre-de-thorame-ondres": {
+      "hours": 2.6,
+      "noSunShare": 0.4,
       "points": 20
     },
     "provence-colle-basse-le-bar-sur-loup": {
@@ -19026,6 +19041,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "provence-pas-de-l-aigle-romanin": {
+      "hours": 7.5,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "provence-pas-des-portes-noyers-sur-jabron": {
       "hours": 4.5,
       "noSunShare": 0.1,
@@ -19325,6 +19345,11 @@
       "hours": 7.4,
       "noSunShare": 0,
       "points": 8
+    },
+    "provence-table-d-orientation-des-baux-mas-de-pommet": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
     },
     "provence-tete-de-cade": {
       "hours": 8.3,

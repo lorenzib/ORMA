@@ -359905,6 +359905,336 @@
       ],
       startPoint: { lat: 45.931807, lng: 8.799668, label: "Ponte Nativo, Cunardo, where waymarked path 477 starts" },
       desc: "Waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way: 9.0 km there and back with 322 m of climb, about 3 h 05."
+    },
+    'provence-table-d-orientation-des-baux-mas-de-pommet': {
+      // Hand audit: 24 December 2026, verified on arrival (new-trail Provence batch 20, GR stretches in the Alpilles and Haute-Provence, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Prat-Peyrot – Petit Lubéron”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11867252, a GR stage with no ref or name from Prat-Peyrot to the Petit Lubéron (network nwn, no osmc:symbol on the stage; red-and-white GR waymarks); the relation’s start town is far from this piece. Cut from the Mas de Pommet car park to the Table d’orientation des Baux (7.44 km one way; the viewpoint is about 40 m off the line); no figures are published, so the 14.9 km, 205 m and 4:15 h are measured by ORMA, between 67 m and 253 m. Communes: Saint-Étienne-du-Grès and Les Baux-de-Provence (Bouches-du-Rhône). Protected areas: none on the line. Roads: 86 m of tertiary or bigger counting both ways; quiet lanes 6% (about 400 m of asphalt service lane at the end, each way); the rest is track (7.0 km one way). OSM: no sac_scale tags, no mountain_hiking (T2). Alpilles massif: closed on red fire-risk days in summer (FIRE 13 line). No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Mas de Pommet – Roche percée – Table d’orientation des Baux (Saint-Étienne-du-Grès, Les Baux-de-Provence)",
+      distance: 14.9,
+      elevation: 205,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Prat-Peyrot to the Petit Lubéron: out to the Table d’orientation des Baux and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the Mas de Pommet car park in Saint-Étienne-du-Grès, at the northern foot of the Alpilles.",
+        "sequence": "From the Mas de Pommet car park follow the red-and-white waymarks of the GR along a compacted track for about 1.4 km, then another track for about 1.5 km. From about 2.95 km a long earth track runs on for about 4 km. At about 7.05 km an asphalt service lane takes you the last 400 m or so, past the Roche percée rock (7.3 km), to the Table d’orientation des Baux, about 7.4 km from the start. Turn round at the Table d’orientation des Baux and walk back the same way.",
+        "switches": "Compacted track (1.4 km); track (to about 2.95 km); earth track (about 4 km); asphalt service lane past the Roche percée (7.3 km) to the Table d’orientation des Baux (7.4 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Prat-Peyrot – Petit Lubéron (waymarked route, OpenStreetMap relation 11867252)",
+            "url": "https://www.openstreetmap.org/relation/11867252",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR track through the Alpilles, or the view from the Table d’orientation des Baux): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 14.9 km from The Mas de Pommet car park (Saint-Étienne-du-Grès), where the GR passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 14.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the Mas de Pommet car park, follow the red-and-white waymarks of the GR along the tracks through the Alpilles, then up the last lane past the Roche percée to the Table d’orientation des Baux; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 14.9 km there and back, 205 m of climb, 4:15 h, between 67 m and 253 m. No figures are published for this stretch; the stored line is the GR from Prat-Peyrot to the Petit Lubéron in OpenStreetMap (relation 11867252), walked out to the Table d’orientation des Baux and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Prat-Peyrot – Petit Lubéron” (OpenStreetMap relation 11867252)",
+          "OpenStreetMap relation 11867252 «GR, Prat-Peyrot – Petit Lubéron» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 35,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","The last 400 m or so to the viewpoint, each way, are on an asphalt service lane: keep your dog on a lead there and watch for cars"],
+      terrainType: "Forest tracks in the Alpilles",
+      shadeDescription: "Partly shaded: about 35% of the way runs through woodland, the rest is open",
+      terrainDescription: "A long, gentle walk across the Alpilles on tracks, from the plain at Saint-Étienne-du-Grès to the heights above Les Baux-de-Provence. The way rises slowly, about 205 m of climb in all, and ends on a short lane past the Roche percée at the Table d’orientation des Baux.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Tracks almost all the way, with only a short lane at the end. The walk is long, nearly 15 km, and dry: carry plenty of water and let your dog rest in the shade on the way.",
+      tips: "Start at the Mas de Pommet car park: 14.9 km with 205 m of climb, 4:15 h there and back as measured on the waymarked route. In summer the Alpilles massif is closed on red fire-risk days. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR, Prat-Peyrot – Petit Lubéron (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap: GR, Prat-Peyrot – Petit Lubéron", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.768881, lng: 4.732466, label: "The Mas de Pommet car park (Saint-Étienne-du-Grès), where the GR passes" },
+      desc: "A long there-and-back in the Alpilles on the GR, from the Mas de Pommet car park along tracks past the Roche percée to the Table d’orientation des Baux: 14.9 km, 4:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-chapelle-romane-du-cimetiere-alleins': {
+      // Hand audit: 24 December 2026, verified on arrival (new-trail Provence batch 20, GR stretches in the Alpilles and Haute-Provence, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Prat-Peyrot – Petit Lubéron”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11867252, a GR stage with no ref or name from Prat-Peyrot to the Petit Lubéron (network nwn, no osmc:symbol on the stage; red-and-white GR waymarks); the relation’s start town is far from this piece. Cut from a car park about 300 m from the village of Alleins, over the hilltop ruins of Le Vieux Vernègues, to the Chapelle romane du Cimetière (mapped as a ruin; 5.04 km one way); no figures are published, so the 10.1 km, 319 m and 3:15 h are measured by ORMA, between 158 m and 368 m. Communes: Alleins and Vernègues (Bouches-du-Rhône). Protected areas: none on the line. Roads: 241 m of tertiary or bigger counting both ways (the last 120 m to the chapel, on the Embranchement d’Alleins, each way); quiet lanes 15% (about 200 m of village lanes at the start and the Route du Clau, 430 m, each way); the rest is path (1.8 km) and tracks. Nature check: not a village-to-village lane walk; the way is a hill path and tracks over the Vieux Vernègues hill. OSM: no sac_scale tags, no mountain_hiking (T2). Alpilles side: FIRE 13 line. No dog rule found for the communes; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Alleins – Chemin du Clau – Le Vieux Vernègues – Chemin des Veaux – Chapelle romane du Cimetière (Alleins, Vernègues)",
+      distance: 10.1,
+      elevation: 319,
+      hours: '3.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Prat-Peyrot to the Petit Lubéron: out to the Chapelle romane du Cimetière and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park about 300 m from the village of Alleins, where the GR passes.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR along the Chemin du Petit Saint-Anne and the Chemin de Saint-Symphorien, two short village lanes (about 200 m). At about 0.2 km a path leaves the lanes and climbs for about 1.7 km. At about 1.9 km a short track leads to the Route du Clau, a quiet lane, which you follow for about 430 m. At about 2.5 km take the Chemin du Clau, a track, and keep on tracks to the Embranchement du Vieux Vernègues (3.3 km), by the ruins of Le Vieux Vernègues on the hilltop. Carry on past the Les 4 Saisons artwork (3.4 km) and the Le Repaire restaurant (3.5 km), along the Chemin de Tres Moulin, then down the Chemin des Veaux, a rocky then plain track, for about 1.1 km from 3.7 km. At about 4.85 km a short path brings you to the Embranchement d’Alleins road: follow it for the last 120 m to the Chapelle romane du Cimetière, about 5 km from the start. Turn round at the chapel and walk back the same way.",
+        "switches": "Village lanes (0.2 km); path up the hill (to 1.9 km); Route du Clau lane (2.05 to 2.5 km); Chemin du Clau and tracks to Le Vieux Vernègues (3.3 km); Chemin de Tres Moulin and Chemin des Veaux tracks (3.5 to 4.85 km); short path and 120 m of road to the Chapelle romane du Cimetière (5 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Prat-Peyrot – Petit Lubéron (waymarked route, OpenStreetMap relation 11867252)",
+            "url": "https://www.openstreetmap.org/relation/11867252",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the ruins of Le Vieux Vernègues on the hilltop, or the GR path climbing from Alleins): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 10.1 km from A car park on the edge of the village of Alleins, where the GR passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 41 OSM ways along the published line, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in Alleins, follow the red-and-white waymarks of the GR up the hill path and along the Route du Clau and the tracks to Le Vieux Vernègues, then down the Chemin des Veaux to the Chapelle romane du Cimetière; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 10.1 km there and back, 319 m of climb, 3:15 h, between 158 m and 368 m. No figures are published for this stretch; the stored line is the GR from Prat-Peyrot to the Petit Lubéron in OpenStreetMap (relation 11867252), walked out to the Chapelle romane du Cimetière and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Prat-Peyrot – Petit Lubéron” (OpenStreetMap relation 11867252)",
+          "OpenStreetMap relation 11867252 «GR, Prat-Peyrot – Petit Lubéron» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","There are village lanes at the start, the Route du Clau (about 430 m) and 120 m of road just before the chapel, each way: keep your dog on a lead there and watch for cars"],
+      terrainType: "Hill path and tracks",
+      shadeDescription: "Little shade: most of the way is open ground, with woodland on only about 30% of it",
+      terrainDescription: "A path climbs from the edge of Alleins into the hills, then tracks lead over the hilltop with the ruins of Le Vieux Vernègues, the high point at about 370 m. From there the rocky Chemin des Veaux drops to the Chapelle romane du Cimetière, an old Romanesque chapel by the road.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "Most of the way is path and track, but there are short lanes and a stretch of road at both ends: keep your dog on a lead there. The Chemin des Veaux is rocky for about 700 m and gets hot in the sun.",
+      tips: "Start at the car park by the village of Alleins: 10.1 km with 319 m of climb, 3:15 h there and back as measured on the waymarked route. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR, Prat-Peyrot – Petit Lubéron (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap: GR, Prat-Peyrot – Petit Lubéron", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.702611, lng: 5.164902, label: "A car park on the edge of the village of Alleins, where the GR passes" },
+      desc: "A there-and-back on the GR from Alleins, up a hill path and over the ruins of Le Vieux Vernègues to the Chapelle romane du Cimetière: 10.1 km, 3:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-pas-de-l-aigle-romanin': {
+      // Hand audit: 24 December 2026, verified on arrival (new-trail Provence batch 20, GR stretches in the Alpilles and Haute-Provence, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Prat-Peyrot – Petit Lubéron”, drawn on 5 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 11867252, a GR stage with no ref or name from Prat-Peyrot to the Petit Lubéron (network nwn, no osmc:symbol on the stage; red-and-white GR waymarks); the relation’s start town is far from this piece. Cut from a car park in the Alpilles (Saint-Rémy-de-Provence; about 215 m from the Château de Romanin) over the Col de Vallongue to the Pas de l’Aigle (3.14 km one way); no figures are published, so the 6.3 km, 228 m and 2:15 h are measured by ORMA, between 156 m and 358 m. Commune: Saint-Rémy-de-Provence (Bouches-du-Rhône). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; no quiet lanes; the whole line is one gravel path. OSM: mountain_hiking (T2) 3,143 m one way, about 6.3 km both ways → caution line. Alpilles massif: closed on red fire-risk days in summer (FIRE 13 line). No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Col de Vallongue – Pas de l’Aigle (Saint-Rémy-de-Provence)",
+      distance: 6.3,
+      elevation: 228,
+      hours: '2.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Prat-Peyrot to the Petit Lubéron: out to the Pas de l’Aigle and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park about 200 m from the Château de Romanin, in the commune of Saint-Rémy-de-Provence, where the GR leaves for the Col de Vallongue.",
+        "sequence": "From the car park follow the red-and-white waymarks of the GR along a gravel mountain path. At about 0.4 km you cross the Col de Vallongue; keep on the same path for about 2.75 km more to the Pas de l’Aigle, a saddle about 3.1 km from the start. Turn round at the Pas de l’Aigle and walk back the same way.",
+        "switches": "Gravel mountain path to the Col de Vallongue (0.4 km); same path to the Pas de l’Aigle (3.1 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Prat-Peyrot – Petit Lubéron (waymarked route, OpenStreetMap relation 11867252)",
+            "url": "https://www.openstreetmap.org/relation/11867252",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR path at the Col de Vallongue or the Pas de l’Aigle, with the limestone ridges of the Alpilles): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 6.3 km from The car park about 200 m from the Château de Romanin (Saint-Rémy-de-Provence), about 400 m before the Col de Vallongue on the GR, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 5 OSM ways along the published line, 6.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park in the Alpilles, follow the red-and-white waymarks of the GR along the gravel path over the Col de Vallongue and on to the Pas de l’Aigle; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 6.3 km there and back, 228 m of climb, 2:15 h, between 156 m and 358 m. No figures are published for this stretch; the stored line is the GR from Prat-Peyrot to the Petit Lubéron in OpenStreetMap (relation 11867252), walked out to the Pas de l’Aigle and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Prat-Peyrot – Petit Lubéron” (OpenStreetMap relation 11867252)",
+          "OpenStreetMap relation 11867252 «GR, Prat-Peyrot – Petit Lubéron» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "OpenStreetMap ways along the board’s line (5 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 0,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["From 1 June to 30 September the Bouches-du-Rhône prefecture closes the massifs on high fire-risk days (red): check the next day’s map after 6 pm on risque-prevention-incendie.fr/bouches-du-rhone before you go","Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac","About 6.3 km of the walk, there and back, is mapped as a mountain path (T2), the whole way, on gravel: watch your footing and keep your dog close there"],
+      terrainType: "Gravel mountain path",
+      shadeDescription: "Almost no shade: the way runs over open ground",
+      terrainDescription: "A short walk in the hills of the Alpilles on one gravel path, mapped as a mountain path. It crosses the Col de Vallongue soon after the start and runs on over the slopes to the Pas de l’Aigle, a saddle in the ridges.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road at all on this stretch, only one path from the car park, but the gravel is loose and the ground stony: keep your dog close on the steeper bits.",
+      tips: "Start at the car park near the Château de Romanin, Saint-Rémy-de-Provence: 6.3 km with 228 m of climb, 2:15 h there and back as measured on the waymarked route. In summer the Alpilles massif is closed on red fire-risk days. Best from autumn to spring.",
+      sourceLinks: [
+        { label: "GR, Prat-Peyrot – Petit Lubéron (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap: GR, Prat-Peyrot – Petit Lubéron", url: "https://www.openstreetmap.org/relation/11867252" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.762527, lng: 4.897361, label: "The car park about 200 m from the Château de Romanin (Saint-Rémy-de-Provence), about 400 m before the Col de Vallongue on the GR" },
+      desc: "A short there-and-back in the Alpilles on the GR, along a gravel mountain path over the Col de Vallongue to the Pas de l’Aigle: 6.3 km, 2:15 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-de-bernardez-seyne': {
+      // Hand audit: 24 December 2026, verified on arrival (new-trail Provence batch 20, GR stretches in the Alpilles and Haute-Provence, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR, Seyne-les-Alpes – Vallon du Laverq”, drawn on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 14261345, a GR stage with no ref or name from Seyne-les-Alpes to the Vallon du Laverq (network nwn), whose website is the La Routo stage 19 page; cut from the car park by the Maison forestière de Bellevue to the Col de Bernardez (2,304 m; 4.82 km one way). The relation’s 21.6 km and 8:10 h are for the whole stage, not this piece, so the 9.6 km, 726 m and 5:00 h are measured by ORMA, between 1,602 m and 2,292 m. Commune: Seyne (Alpes-de-Haute-Provence). Protected area: the whole line is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence (fossils only, no dog rule). Roads: 0 m of tertiary or bigger; quiet lanes about 1%; path 1.2 km, track 0.6 km and mountain path 2.95 km one way. OSM: mountain_hiking (T2) 2,954 m one way, about 5.9 km both ways → caution line. The relation’s description warns of snow on the col until June that can make the crossing dangerous or impassable → summer walk, July to October, and a snow hazard line. Its second description says a flock is at the Col de Bernardez in August and asks walkers to avoid bringing a dog then, or else keep it on a lead → patou line and dog note (route advice, not an order). No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Maison forestière de Bellevue – La Chaumasse – La Chandelette – Col de Bernardez (Seyne)",
+      distance: 9.6,
+      elevation: 726,
+      hours: '5',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR from Seyne-les-Alpes to the Vallon du Laverq (La Routo, stage 19): out to the Col de Bernardez and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Maison forestière de Bellevue information point, above Seyne.",
+        "sequence": "From the car park by the Maison forestière de Bellevue follow the red-and-white waymarks of the GR (La Routo) along a path for about 900 m. At about 0.95 km a track takes over for about 600 m, up to the La Chaumasse information point (1.5 km). From there a path goes on for about 300 m, and at about 1.85 km the mountain path starts: it climbs for about 2.95 km, past the La Chandelette spring (3.2 km), to the Col de Bernardez (2,304 m), about 4.8 km from the start. Turn round at the Col de Bernardez and walk back the same way.",
+        "switches": "Path from the Maison forestière de Bellevue (to about 0.95 km); track to La Chaumasse (1.5 km); path (to 1.85 km); mountain path past La Chandelette (3.2 km) to the Col de Bernardez (4.8 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR, Seyne-les-Alpes – Vallon du Laverq (waymarked route, OpenStreetMap relation 14261345)",
+            "url": "https://larouto.eu/etape-19-seyne-les-alpes-vallon-du-laverq",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the mountain path above La Chandelette, or the open slopes at the Col de Bernardez): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.6 km from The car park by the Maison forestière de Bellevue (Seyne), where La Routo leaves for the Col de Bernardez, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 17 OSM ways along the published line, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park by the Maison forestière de Bellevue, follow the red-and-white waymarks of the GR from Seyne-les-Alpes to the Vallon du Laverq (La Routo) up the path and track to La Chaumasse, then up the mountain path past La Chandelette to the Col de Bernardez; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.6 km there and back, 726 m of climb, 5:00 h, between 1602 m and 2292 m. No figures are published for this stretch; the stored line is the GR from Seyne-les-Alpes to the Vallon du Laverq (La Routo, stage 19) in OpenStreetMap (relation 14261345), walked out to the Col de Bernardez and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR, Seyne-les-Alpes – Vallon du Laverq” (OpenStreetMap relation 14261345)",
+          "OpenStreetMap relation 14261345 «GR, Seyne-les-Alpes – Vallon du Laverq» (network nwn: national GR network, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back)",
+          "La Routo, stage page Seyne-les-Alpes – Vallon du Laverq (the relation’s website): https://larouto.eu/etape-19-seyne-les-alpes-vallon-du-laverq",
+          "OpenStreetMap relation 14261345, description: snow risk on the col until June, making the crossing dangerous or impassable; description:1: flock at the Col de Bernardez in August, «Evitez de randonner avec votre chien, le cas échéant, tenez-le en laisse» (route advice)",
+          "Réserve naturelle géologique de Haute-Provence protection perimeter: only taking or damaging fossils, minerals and concretions is banned (DREAL PACA scientific council opinion 2022-05); no rule on dogs",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Snow can lie on the Col de Bernardez until June and make the crossing dangerous or even impassable, as the route’s own description warns: walk it from July to October only","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look","About 5.9 km of the walk, there and back, is mapped as a mountain path (T2) on the climb from La Chaumasse to the col: watch your footing and keep your dog close there"],
+      terrainType: "Paths, a track and a high mountain path",
+      shadeDescription: "Partly shaded: about 45% of the way runs through woodland, the rest is open",
+      terrainDescription: "Paths and a track lead up from the Maison forestière de Bellevue to La Chaumasse, then a long mountain path climbs steadily past the La Chandelette spring to the Col de Bernardez at 2,304 m. It is a steep walk, about 690 m of height gain in under 5 km.",
+      waterDescription: "OpenStreetMap shows a spring, La Chandelette, by the path at about 3.2 km; no water point is given by the route, so don’t count on it. Bring water and a bowl for your dog.",
+      dogNotes: "A flock is at the Col de Bernardez in August: the route’s own description asks walkers to avoid bringing a dog then, or else to keep it on a lead. The climb is long and steep, so give your dog rests on the way up. The walk is in the protection perimeter of the Réserve naturelle géologique de Haute-Provence: don’t let your dog dig, and leave fossils and stones where they lie.",
+      tips: "Start at the car park by the Maison forestière de Bellevue above Seyne: 9.6 km with 726 m of climb, 5:00 h there and back as measured on the waymarked route. Walk it from July to October, when the col is clear of snow.",
+      sourceLinks: [
+        { label: "GR, Seyne-les-Alpes – Vallon du Laverq (Fédération française de la randonnée pédestre)", url: "https://larouto.eu/etape-19-seyne-les-alpes-vallon-du-laverq" },
+        { label: "OpenStreetMap: GR, Seyne-les-Alpes – Vallon du Laverq", url: "https://www.openstreetmap.org/relation/14261345" },
+        { label: "La Routo: stage Seyne-les-Alpes – Vallon du Laverq", url: "https://larouto.eu/etape-19-seyne-les-alpes-vallon-du-laverq" },
+        { label: "DREAL PACA: opinion 2022-05 on the Réserve naturelle géologique de Haute-Provence (PDF)", url: "https://www.paca.developpement-durable.gouv.fr/IMG/pdf/avis_2022-05_-_reserve_naurelle_-_avant-projet_extention_rnn_geologique_de_haute-provence_v4_signgc.pdf" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.358259, lng: 6.39122, label: "The car park by the Maison forestière de Bellevue (Seyne), where La Routo leaves for the Col de Bernardez" },
+      desc: "A summer there-and-back on La Routo from the Maison forestière de Bellevue above Seyne, up paths and a long mountain path past La Chandelette to the Col de Bernardez: 9.6 km, 5 h there and back, as measured on the waymarked route."
+    },
+    'provence-col-du-pre-de-thorame-ondres': {
+      // Hand audit: 24 December 2026, verified on arrival (new-trail Provence batch 20, GR stretches in the Alpilles and Haute-Provence, Provence & Côte d’Azur).
+      // OpenStreetMap waymarked routes: “GR de Pays, Tours du Haut Verdon”, drawn on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // GR de Pays stage as a there-and-back (owner rule: a single stage of a multi-day route is walked as a same-path out-and-back): OSM relation 6289126, a regional route with no name, ref, from or to (network rwn, colour yellow-red, osmc:symbol yellow-over-red); its only parent in OpenStreetMap is the superroute 19867985 «Tours du Haut Verdon» (rwn, operator FFRP), so the page name uses that. Cut from the car park by the Ondres information point, about 290 m from the hamlet of Ondres, to the Col du Pré de Thorame (1,778 m; 4.92 km one way); no figures are published, so the 9.8 km, 567 m and 4:15 h are measured by ORMA, between 1,295 m and 1,782 m. Commune: Thorame-Haute (Alpes-de-Haute-Provence). Protected areas: none on the line. Roads: 0 m of tertiary or bigger; no quiet lanes; track 0.5 km, path 4.0 km, track 0.4 km one way. OSM: no sac_scale tags, no mountain_hiking (T2). Open high ground up to the pasture col at about 1,780 m → patou line. No dog rule found for the commune; no board lead rule.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Ondres – Le Pré de Thorame – Col du Pré de Thorame (Thorame-Haute)",
+      distance: 9.8,
+      elevation: 567,
+      hours: '4.25',
+      routeShape: 'out-and-back',
+      routeShapeNote: "A there-and-back on one stretch of the GR de Pays Tours du Haut Verdon: out to the Col du Pré de Thorame and back the same way; figures measured by ORMA on the waymarked line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at the car park by the Ondres information point, near the hamlet of Ondres in Thorame-Haute.",
+        "sequence": "From the Ondres information point follow the yellow-and-red waymarks of the GR de Pays along the Chemin de Ondres, a track, for about 500 m. At about 0.5 km a path takes over and climbs for about 4 km. At about 4.5 km a track leads the last 400 m or so to the Le Pré de Thorame information point (1,779 m) and the Col du Pré de Thorame, about 4.9 km from the start. Turn round at the Col du Pré de Thorame and walk back the same way.",
+        "switches": "Chemin de Ondres track (0.5 km); path up for about 4 km; track to Le Pré de Thorame and the Col du Pré de Thorame (4.9 km); back the same way.",
+        "sources": [
+          {
+            "label": "Fédération française de la randonnée pédestre, GR de Pays, Tours du Haut Verdon (waymarked route, OpenStreetMap relation 6289126)",
+            "url": "https://www.openstreetmap.org/relation/6289126",
+            "authority": "Fédération française de la randonnée pédestre",
+            "tag": "waymarked route in OpenStreetMap",
+            "reviewedAt": "2026-12-24"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-24',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (the GR de Pays path on the climb from Ondres, or the meadow at the Col du Pré de Thorame): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official loop of 9.8 km from The car park by the Ondres information point (Thorame-Haute), where the GR de Pays passes, as OpenStreetMap waymarked routes publishes it; the stored line is drawn on 7 OSM ways along the published line, 9.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "From the car park at Ondres, follow the yellow-and-red waymarks of the GR de Pays Tours du Haut Verdon along the Chemin de Ondres, then up the long path and the last track to the Col du Pré de Thorame; come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the waymarked route: 9.8 km there and back, 567 m of climb, 4:15 h, between 1295 m and 1782 m. No figures are published for this stretch; the stored line is the GR de Pays Tours du Haut Verdon in OpenStreetMap (relation 6289126), walked out to the Col du Pré de Thorame and back."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "Fédération française de la randonnée pédestre, waymarked route “GR de Pays, Tours du Haut Verdon” (OpenStreetMap relation 6289126)",
+          "OpenStreetMap relation 6289126 «GR de Pays, Tours du Haut Verdon» (network rwn: regional GR de Pays route, waymarked by the FFRP): the waymarked line; figures measured by ORMA on that line (owner rules: an officially waymarked OSM route is a source, measured figures allowed; a single stage of a multi-day route is walked there and back); its parent in OpenStreetMap is the superroute 19867985 «Tours du Haut Verdon» (operator FFRP)",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-24'
+      },
+      shadeCoverage: 30,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go","Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look"],
+      terrainType: "Track and a long hill path",
+      shadeDescription: "Partly shaded: about 30% of the way runs through woodland, the rest is open",
+      terrainDescription: "From the hamlet of Ondres in the upper Verdon valley a track and then a long path climb steadily to the Col du Pré de Thorame at 1,778 m. The climb is moderately steep, about 490 m in 5 km.",
+      waterDescription: "No water point is given for this stretch. Bring water and a bowl for your dog.",
+      dogNotes: "No road on the way: track and path from Ondres to the col. Flocks may graze on the high ground near the col in summer, so keep your dog close there.",
+      tips: "Start at the car park by the Ondres information point in Thorame-Haute: 9.8 km with 567 m of climb, 4:15 h there and back as measured on the waymarked route. Best from late spring to autumn.",
+      sourceLinks: [
+        { label: "GR de Pays, Tours du Haut Verdon (Fédération française de la randonnée pédestre)", url: "https://www.openstreetmap.org/relation/6289126" },
+        { label: "OpenStreetMap: GR de Pays, Tours du Haut Verdon", url: "https://www.openstreetmap.org/relation/6289126" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.116236, lng: 6.591407, label: "The car park by the Ondres information point (Thorame-Haute), where the GR de Pays passes" },
+      desc: "A there-and-back on the GR de Pays Tours du Haut Verdon from Ondres in Thorame-Haute, up a long hill path to the Col du Pré de Thorame: 9.8 km, 4:15 h there and back, as measured on the waymarked route."
     }
   };
 

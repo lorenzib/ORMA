@@ -22637,6 +22637,31 @@
       "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
       "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
       "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
+    },
+    "provence-table-d-orientation-des-baux-mas-de-pommet": {
+      "name": "Table d’orientation des Baux from Mas de Pommet",
+      "slug": "table-d-orientation-des-baux-from-mas-de-pommet",
+      "gloss": "a long there-and-back in the Alpilles on the GR, from the Mas de Pommet car park in Saint-Étienne-du-Grès along forest tracks past the Roche percée to the Table d’orientation des Baux"
+    },
+    "provence-chapelle-romane-du-cimetiere-alleins": {
+      "name": "Chapelle romane du Cimetière from Alleins",
+      "slug": "chapelle-romane-du-cimetiere-from-alleins",
+      "gloss": "a there-and-back on the GR from a car park in Alleins, up a hill path and tracks over the ruins of Le Vieux Vernègues and down the Chemin des Veaux to the Chapelle romane du Cimetière"
+    },
+    "provence-pas-de-l-aigle-romanin": {
+      "name": "Pas de l’Aigle from the Château de Romanin",
+      "slug": "pas-de-l-aigle-from-chateau-de-romanin",
+      "gloss": "a short there-and-back in the Alpilles on the GR, from the car park near the Château de Romanin along a gravel mountain path over the Col de Vallongue to the Pas de l’Aigle"
+    },
+    "provence-col-de-bernardez-seyne": {
+      "name": "Col de Bernardez from the Maison forestière de Bellevue",
+      "slug": "col-de-bernardez-from-maison-forestiere-de-bellevue",
+      "gloss": "a summer there-and-back on La Routo from the car park by the Maison forestière de Bellevue above Seyne, up paths and a track past La Chaumasse and a long mountain path past the La Chandelette spring to the Col de Bernardez"
+    },
+    "provence-col-du-pre-de-thorame-ondres": {
+      "name": "Col du Pré de Thorame from Ondres",
+      "slug": "col-du-pre-de-thorame-from-ondres",
+      "gloss": "a there-and-back on the yellow-and-red GR de Pays from the hamlet of Ondres in Thorame-Haute, along the Chemin de Ondres and a long hill path to the Col du Pré de Thorame"
     }
   }
 }

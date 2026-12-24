@@ -56792,6 +56792,21 @@
       }
     },
     {
+      "id": "provence-chapelle-romane-du-cimetiere-alleins",
+      "approvedReviewId": "orma-route-map-provence-chapelle-romane-du-cimetiere-alleins",
+      "approvedAt": "2026-12-24T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-chapelle-romane-du-cimetiere-alleins-route-map.jpg",
+        "heroImage": "images/trails/provence-chapelle-romane-du-cimetiere-alleins-route-map.jpg",
+        "imageAlt": "Route map of Chapelle romane du Cimetière from Alleins: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-chapelle-saint-antoine-du-desert-la-madone",
       "approvedReviewId": "orma-route-map-provence-chapelle-saint-antoine-du-desert-la-madone",
       "approvedAt": "2026-12-20T22:00:00.000Z",
@@ -57314,6 +57329,21 @@
       }
     },
     {
+      "id": "provence-col-de-bernardez-seyne",
+      "approvedReviewId": "orma-route-map-provence-col-de-bernardez-seyne",
+      "approvedAt": "2026-12-24T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-de-bernardez-seyne-route-map.jpg",
+        "heroImage": "images/trails/provence-col-de-bernardez-seyne-route-map.jpg",
+        "imageAlt": "Route map of Col de Bernardez from the Maison forestière de Bellevue: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-col-de-clapouse-barles",
       "approvedReviewId": "orma-route-map-provence-col-de-clapouse-barles",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -57458,6 +57488,21 @@
         "imageIcon": "images/trails/provence-col-du-blainon-saint-etienne-de-tinee-route-map.jpg",
         "heroImage": "images/trails/provence-col-du-blainon-saint-etienne-de-tinee-route-map.jpg",
         "imageAlt": "Route map of Col du Blainon from Saint-Étienne-de-Tinée: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-col-du-pre-de-thorame-ondres",
+      "approvedReviewId": "orma-route-map-provence-col-du-pre-de-thorame-ondres",
+      "approvedAt": "2026-12-24T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-col-du-pre-de-thorame-ondres-route-map.jpg",
+        "heroImage": "images/trails/provence-col-du-pre-de-thorame-ondres-route-map.jpg",
+        "imageAlt": "Route map of Col du Pré de Thorame from Ondres: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -59161,6 +59206,21 @@
       }
     },
     {
+      "id": "provence-pas-de-l-aigle-romanin",
+      "approvedReviewId": "orma-route-map-provence-pas-de-l-aigle-romanin",
+      "approvedAt": "2026-12-24T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-pas-de-l-aigle-romanin-route-map.jpg",
+        "heroImage": "images/trails/provence-pas-de-l-aigle-romanin-route-map.jpg",
+        "imageAlt": "Route map of Pas de l’Aigle from the Château de Romanin: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "provence-pas-des-portes-noyers-sur-jabron",
       "approvedReviewId": "orma-route-map-provence-pas-des-portes-noyers-sur-jabron",
       "approvedAt": "2026-12-14T12:00:00.000Z",
@@ -60071,6 +60131,21 @@
         "imageIcon": "images/trails/provence-sulagran-bauduen-route-map.jpg",
         "heroImage": "images/trails/provence-sulagran-bauduen-route-map.jpg",
         "imageAlt": "Route map of Sulagran loop by Lac de Sainte-Croix from Bauduen: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "provence-table-d-orientation-des-baux-mas-de-pommet",
+      "approvedReviewId": "orma-route-map-provence-table-d-orientation-des-baux-mas-de-pommet",
+      "approvedAt": "2026-12-24T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/provence-table-d-orientation-des-baux-mas-de-pommet-route-map.jpg",
+        "heroImage": "images/trails/provence-table-d-orientation-des-baux-mas-de-pommet-route-map.jpg",
+        "imageAlt": "Route map of Table d’orientation des Baux from Mas de Pommet: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

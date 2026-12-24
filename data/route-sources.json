@@ -36865,6 +36865,46 @@
       "quote": "OpenStreetMap hiking route 14468092 · ref 477 · from Cunardo · to Mondonico · source survey:CAI · RPE/REI code DVAA4770 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "provence-table-d-orientation-des-baux-mas-de-pommet": {
+      "url": "https://www.openstreetmap.org/relation/11867252",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Prat-Peyrot – Petit Lubéron",
+      "quote": "Itinéraire balisé «GR, Prat-Peyrot – Petit Lubéron» · FFRP (réseau GR) · OpenStreetMap relation 11867252",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "provence-chapelle-romane-du-cimetiere-alleins": {
+      "url": "https://www.openstreetmap.org/relation/11867252",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Prat-Peyrot – Petit Lubéron",
+      "quote": "Itinéraire balisé «GR, Prat-Peyrot – Petit Lubéron» · FFRP (réseau GR) · OpenStreetMap relation 11867252",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "provence-pas-de-l-aigle-romanin": {
+      "url": "https://www.openstreetmap.org/relation/11867252",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Prat-Peyrot – Petit Lubéron",
+      "quote": "Itinéraire balisé «GR, Prat-Peyrot – Petit Lubéron» · FFRP (réseau GR) · OpenStreetMap relation 11867252",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "provence-col-de-bernardez-seyne": {
+      "url": "https://larouto.eu/etape-19-seyne-les-alpes-vallon-du-laverq",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR, Seyne-les-Alpes – Vallon du Laverq",
+      "quote": "Itinéraire balisé «GR, Seyne-les-Alpes – Vallon du Laverq» · FFRP (réseau GR) · OpenStreetMap relation 14261345",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "provence-col-du-pre-de-thorame-ondres": {
+      "url": "https://www.openstreetmap.org/relation/6289126",
+      "publisher": "Fédération française de la randonnée pédestre",
+      "name": "GR de Pays, Tours du Haut Verdon",
+      "quote": "Itinéraire balisé «GR de Pays, Tours du Haut Verdon» · FFRP (réseau GR de Pays) · OpenStreetMap relation 6289126",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
     }
   }
 }
