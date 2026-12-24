@@ -2566,6 +2566,11 @@ resting and rejection are unchanged.
    `photo-wrong-place`); a photograph with neither cannot be checked and holds
    it too (`photo-place-unconfirmed`). The photo ledger gains two fields for
    this, `imageGeotag` and `imagePlace`, filled in by hand like the rest.
+   A photograph of a named place within 500 m of the line -- the lake, hut or
+   peak the walk reaches or passes -- passes wherever the camera stood (owner,
+   21 December 2026). Its record says so in `imageSubjectPlace`, the place's
+   `name` and its `metresFromLine`; without both, or beyond 500 m, the
+   kilometre limit on the camera stands.
 6. **Where to look, and when to stop.** Every agent is told to prefer the
    official page over OpenStreetMap; to read the Open Data Hub tourism data and
    its `routes-hikingtrails` register and cite them without copying their
