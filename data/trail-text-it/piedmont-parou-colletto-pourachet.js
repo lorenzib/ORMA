@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Paròu, Oulx, where waymarked path 713 starts": "Paròu, Oulx, dove parte il sentiero 713",
-  "Route map of Colletto Pourachet from Paròu: its line and its climb, drawn by ORMA": "Mappa del percorso Da Paròu al Colletto Pourachet: il tracciato e la salita, disegnati da ORMA",
+  "A small village of stone houses in a green valley, with grey peaks and a wooded mountain behind": "Un piccolo paese di case in pietra in una valle verde, con cime grigie e una montagna boscosa sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Paròu (Oulx), at about 1,437 m. The red and white signs for waymarked path 713 start here.": "Parti da Paròu (Oulx), a circa 1.437 m. Qui partono i segnavia bianco-rossi del sentiero 713.",
   "Follow the signs for waymarked path 713 to Colletto Pourachet. Come back the same way.": "Segui i segnavia del sentiero 713 fino al Colletto Pourachet. Torna per la stessa via.",
   "Waymarked path 713 signs at Paròu; Colletto Pourachet; back the same way.": "Segnavia del sentiero 713 a Paròu; Colletto Pourachet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Château Beaulard below the mountains of the upper Susa valley, seen from the balcony path": "Il borgo di Château Beaulard sotto le montagne dell’alta Val di Susa, visto dal sentiero balcone"
 });

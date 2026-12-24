@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-saint-rhemy-eternod-dessus",
+  "distanceKm": 9.2,
+  "ascentM": 420,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1638
+    },
+    {
+      "km": 0.7,
+      "elev": 1655
+    },
+    {
+      "km": 1.4,
+      "elev": 1728
+    },
+    {
+      "km": 2.1,
+      "elev": 1806
+    },
+    {
+      "km": 2.8,
+      "elev": 1845
+    },
+    {
+      "km": 3.5,
+      "elev": 1819
+    },
+    {
+      "km": 4.2,
+      "elev": 1752
+    },
+    {
+      "km": 4.8,
+      "elev": 1699
+    },
+    {
+      "km": 5.5,
+      "elev": 1809
+    },
+    {
+      "km": 6.2,
+      "elev": 1861
+    },
+    {
+      "km": 6.9,
+      "elev": 1820
+    },
+    {
+      "km": 7.6,
+      "elev": 1754
+    },
+    {
+      "km": 8.3,
+      "elev": 1660
+    },
+    {
+      "km": 8.9,
+      "elev": 1617
+    },
+    {
+      "km": 9,
+      "elev": 1627
+    },
+    {
+      "km": 9.2,
+      "elev": 1638
+    }
+  ]
+}

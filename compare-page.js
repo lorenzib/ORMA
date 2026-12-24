@@ -131,7 +131,8 @@
     if(!selected.length){
       notice.hidden = true;
       root.innerHTML = '<div class="compare-empty"><h2>' + tx('No trails selected') + '</h2>' +
-        '<p>' + tx('Choose two or three trails from Browse to compare them here.') + '</p>' +
+        '<p>' + tx('Choose two or three trails from Explore to compare them here.') + '</p>' +
+        '<p class="compare-empty__phone">' + tx('On a phone: open a walk, tap ⋯ and choose Compare.') + '</p>' +
         `<a class="btn btn--primary" href="${esc(returnTarget)}">${tx('Choose trails')}</a></div>`;
       return;
     }

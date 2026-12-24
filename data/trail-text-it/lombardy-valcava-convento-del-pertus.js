@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Valcava, Costa Valle Imagna, where waymarked path 801C starts": "Valcava, Costa Valle Imagna, dove parte il sentiero 801C",
-  "Route map of Convento del Pertus from Valcava: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valcava a Convento del Pertus: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a porch on a sunny green slope with wooded hills behind": "Una cappella bianca con portico su un pendio verde soleggiato con colline boscose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Valcava (Costa Valle Imagna), at about 1,333 m. The red and white signs for waymarked path 801C start here.": "Parti da Valcava (Costa Valle Imagna), a circa 1.333 m. Qui partono i segnavia bianco-rossi del sentiero 801C.",
   "Follow the signs for waymarked path 801C past Passo di Valcava, Forcella Alta, Cappella degli Alpini and Laghetto to Convento del Pertus. Come back the same way.": "Segui i segnavia del sentiero 801C passando per Passo di Valcava, Forcella Alta, Cappella degli Alpini e Laghetto fino a Convento del Pertus. Torna per la stessa via.",
   "Waymarked path 801C signs at Valcava; Passo di Valcava; Forcella Alta; Cappella degli Alpini; Laghetto; Convento del Pertus; back the same way.": "Segnavia del sentiero 801C a Valcava; Passo di Valcava; Forcella Alta; Cappella degli Alpini; Laghetto; Convento del Pertus; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna della Cintura at the Forcella, near the walk": "La chiesa della Madonna della Cintura alla Forcella, vicino al percorso"
 });

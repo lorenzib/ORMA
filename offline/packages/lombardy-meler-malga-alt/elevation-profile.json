@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-meler-malga-alt",
+  "distanceKm": 10.1,
+  "ascentM": 748,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1443
+    },
+    {
+      "km": 0.8,
+      "elev": 1546
+    },
+    {
+      "km": 1.6,
+      "elev": 1628
+    },
+    {
+      "km": 2.3,
+      "elev": 1742
+    },
+    {
+      "km": 3.1,
+      "elev": 1808
+    },
+    {
+      "km": 3.9,
+      "elev": 1960
+    },
+    {
+      "km": 4.6,
+      "elev": 2048
+    },
+    {
+      "km": 5.1,
+      "elev": 2085
+    },
+    {
+      "km": 5.3,
+      "elev": 2068
+    },
+    {
+      "km": 6,
+      "elev": 1974
+    },
+    {
+      "km": 6.8,
+      "elev": 1859
+    },
+    {
+      "km": 7.6,
+      "elev": 1788
+    },
+    {
+      "km": 8.3,
+      "elev": 1658
+    },
+    {
+      "km": 9.1,
+      "elev": 1562
+    },
+    {
+      "km": 9.9,
+      "elev": 1472
+    },
+    {
+      "km": 10.1,
+      "elev": 1443
+    }
+  ]
+}

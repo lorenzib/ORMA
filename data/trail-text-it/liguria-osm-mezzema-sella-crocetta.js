@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Mezzema, where path 641 starts": "Mezzema, dove parte il sentiero 641",
-  "Route map of Mezzema to Sella Crocetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mezzema alla Sella Crocetta: il tracciato e la salita, disegnati da ORMA",
+  "A small village of stone houses among trees, with green hills rising behind": "Un piccolo paese di case in pietra tra gli alberi, con colline verdi alle spalle",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Mezzema. Path 641 starts here: follow its red and white waymarks.": "Parti da Mezzema. Il sentiero 641 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 641 to Sella Crocetta. Come back the same way.": "Segui i segnavia del sentiero 641 fino alla Sella Crocetta. Torna per la stessa via.",
   "Path 641 waymarks from Mezzema; Sella Crocetta; back the same way.": "Segnavia del sentiero 641 da Mezzema; Sella Crocetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Mezzema in its green valley, where the walk begins": "Mezzema nella sua valle verde, dove comincia la passeggiata"
 });

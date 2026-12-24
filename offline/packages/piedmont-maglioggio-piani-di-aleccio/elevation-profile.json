@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-maglioggio-piani-di-aleccio",
+  "distanceKm": 6.7,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 656
+    },
+    {
+      "km": 0.5,
+      "elev": 756
+    },
+    {
+      "km": 1,
+      "elev": 882
+    },
+    {
+      "km": 1.5,
+      "elev": 954
+    },
+    {
+      "km": 2,
+      "elev": 1072
+    },
+    {
+      "km": 2.5,
+      "elev": 1210
+    },
+    {
+      "km": 3.1,
+      "elev": 1344
+    },
+    {
+      "km": 3.3,
+      "elev": 1400
+    },
+    {
+      "km": 3.5,
+      "elev": 1372
+    },
+    {
+      "km": 4,
+      "elev": 1257
+    },
+    {
+      "km": 4.5,
+      "elev": 1093
+    },
+    {
+      "km": 5,
+      "elev": 984
+    },
+    {
+      "km": 5.5,
+      "elev": 888
+    },
+    {
+      "km": 6,
+      "elev": 780
+    },
+    {
+      "km": 6.5,
+      "elev": 691
+    },
+    {
+      "km": 6.7,
+      "elev": 656
+    }
+  ]
+}

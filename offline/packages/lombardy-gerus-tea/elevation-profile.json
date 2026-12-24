@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gerus-tea",
+  "distanceKm": 4,
+  "ascentM": 163,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2020
+    },
+    {
+      "km": 0.2,
+      "elev": 2028
+    },
+    {
+      "km": 0.3,
+      "elev": 1996
+    },
+    {
+      "km": 0.7,
+      "elev": 1974
+    },
+    {
+      "km": 1,
+      "elev": 1973
+    },
+    {
+      "km": 1.3,
+      "elev": 1969
+    },
+    {
+      "km": 1.5,
+      "elev": 1949
+    },
+    {
+      "km": 1.8,
+      "elev": 1941
+    },
+    {
+      "km": 1.9,
+      "elev": 1925
+    },
+    {
+      "km": 2.2,
+      "elev": 1941
+    },
+    {
+      "km": 2.4,
+      "elev": 1938
+    },
+    {
+      "km": 2.7,
+      "elev": 1969
+    },
+    {
+      "km": 3,
+      "elev": 1973
+    },
+    {
+      "km": 3.4,
+      "elev": 1988
+    },
+    {
+      "km": 3.7,
+      "elev": 1996
+    },
+    {
+      "km": 4,
+      "elev": 2020
+    }
+  ]
+}

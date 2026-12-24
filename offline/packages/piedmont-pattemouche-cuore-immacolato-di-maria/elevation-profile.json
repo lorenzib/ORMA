@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pattemouche-cuore-immacolato-di-maria",
+  "distanceKm": 4.4,
+  "ascentM": 280,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1578
+    },
+    {
+      "km": 0.4,
+      "elev": 1586
+    },
+    {
+      "km": 0.7,
+      "elev": 1614
+    },
+    {
+      "km": 1,
+      "elev": 1656
+    },
+    {
+      "km": 1.3,
+      "elev": 1697
+    },
+    {
+      "km": 1.7,
+      "elev": 1741
+    },
+    {
+      "km": 2,
+      "elev": 1802
+    },
+    {
+      "km": 2.2,
+      "elev": 1858
+    },
+    {
+      "km": 2.3,
+      "elev": 1837
+    },
+    {
+      "km": 2.6,
+      "elev": 1744
+    },
+    {
+      "km": 2.9,
+      "elev": 1714
+    },
+    {
+      "km": 3.3,
+      "elev": 1664
+    },
+    {
+      "km": 3.6,
+      "elev": 1634
+    },
+    {
+      "km": 3.9,
+      "elev": 1588
+    },
+    {
+      "km": 4.3,
+      "elev": 1579
+    },
+    {
+      "km": 4.4,
+      "elev": 1578
+    }
+  ]
+}

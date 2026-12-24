@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-viggiu-monte-pravello",
+  "distanceKm": 9.4,
+  "ascentM": 564,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 497
+    },
+    {
+      "km": 0.1,
+      "elev": 486
+    },
+    {
+      "km": 0.7,
+      "elev": 529
+    },
+    {
+      "km": 1.4,
+      "elev": 632
+    },
+    {
+      "km": 2.2,
+      "elev": 701
+    },
+    {
+      "km": 2.9,
+      "elev": 803
+    },
+    {
+      "km": 3.6,
+      "elev": 931
+    },
+    {
+      "km": 4.3,
+      "elev": 919
+    },
+    {
+      "km": 4.8,
+      "elev": 979
+    },
+    {
+      "km": 4.9,
+      "elev": 965
+    },
+    {
+      "km": 5.7,
+      "elev": 951
+    },
+    {
+      "km": 6.3,
+      "elev": 822
+    },
+    {
+      "km": 7.1,
+      "elev": 716
+    },
+    {
+      "km": 7.8,
+      "elev": 661
+    },
+    {
+      "km": 8.5,
+      "elev": 548
+    },
+    {
+      "km": 9.2,
+      "elev": 488
+    },
+    {
+      "km": 9.4,
+      "elev": 497
+    }
+  ]
+}
