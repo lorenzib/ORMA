@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 41.597057,
     "lng": 13.081555,
-    "label": "Valle della Fota, where CAI path 713 begins"
+    "label": "Ciroletto, where CAI path 713 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -39,7 +39,7 @@
     }
   ],
   "textIt": {
-    "Ciroletto from Valle della Fota": "Ciroletto da Valle della Fota",
-    "Valle della Fota, where CAI path 713 begins": "La Valle della Fota, dove inizia il sentiero CAI 713"
+    "Valle della Fota from Ciroletto": "Valle della Fota da Ciroletto",
+    "Ciroletto, where CAI path 713 begins": "La Ciroletto, dove inizia il sentiero CAI 713"
   }
 }

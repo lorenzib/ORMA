@@ -964,12 +964,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Lanzo d'Intelvi",
+   "name": "Crotto Dogana",
    "parking": true
   },
   "dest": {
    "name": "Bocchetta d'Orimento",
-   "kind": "natural=saddle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1025,8 +1025,8 @@
   "e1": 1279,
   "src": "survey:CAI",
   "id": "lombardy-lanzo-d-intelvi-bocchetta-d-orimento",
-  "slug": "bocchetta-d-orimento-from-lanzo-d-intelvi",
-  "area": "Lanzo d'Intelvi – Bocchetta d'Orimento (Alta Valle Intelvi)",
+  "slug": "bocchetta-d-orimento-from-crotto-dogana",
+  "area": "Crotto Dogana – Bocchetta d'Orimento (Alta Valle Intelvi)",
   "valley": "Lake Como",
   "parkKeys": [],
   "n2k": [
@@ -1868,13 +1868,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Malga dell'Alpe",
+   "name": "Ponte dell'Alpe",
    "parking": true
   },
   "dest": {
-   "name": "Ponte dell'Alpe",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path 519 junction near Passo dell'Alpe",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 519 presso il Passo dell'Alpe"
   },
   "via": [],
   "water": [],
@@ -1903,8 +1903,8 @@
   "e1": 2441,
   "src": "survey:CAI;REL;survey:CAIOSM",
   "id": "lombardy-malga-dell-alpe-ponte-dell-alpe",
-  "slug": "ponte-dell-alpe-from-malga-dell-alpe",
-  "area": "Malga dell'Alpe – Ponte dell'Alpe (Valfurva)",
+  "slug": "ponte-dell-alpe-to-path-519-junction-near-passo-dell-alpe",
+  "area": "Ponte dell'Alpe – path 519 junction near Passo dell'Alpe (Valfurva)",
   "valley": "Bormio – Livigno",
   "parkKeys": [],
   "n2k": [
@@ -1921,7 +1921,8 @@
    "outside": 32
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe"
  },
  {
   "rel": 14758942,

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-villa-miniere-del-paglio",
-  "name": "Villa to Miniere del Paglio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:39:59.741Z",
+  "name": "Miniere del Paglio to Villa",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.742Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 669509,
+  "packageBytes": 669548,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87948,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Villa to Miniere del Paglio OSM offline map",
+      "label": "Miniere del Paglio to Villa OSM offline map",
       "url": "map.svg",
       "bytes": 389674,
-      "sha256": "0e3036590ca66b39929fb439ed8b9ea2f264c1b028d6c21c3f486192ea2e74d3"
+      "sha256": "5aa1d46a444ec96f6ff41b963f644dbe37f437caf67fb5bd746c898c085c8b72"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Villa to Miniere del Paglio route",
+      "label": "Miniere del Paglio to Villa route",
       "url": "route.geojson",
       "bytes": 34089,
-      "sha256": "9189e9358ccfda7ef77e1204f4a87b02bea563c9aacd6e5ba532a72863fcceb7"
+      "sha256": "6c31f09c57948f32960dfc806357394c535a576bfd95a53b0d2c78a3eb4e7bba"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Villa to Miniere del Paglio routable footpath corridor",
+      "label": "Miniere del Paglio to Villa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 122050,
       "sha256": "f89bb18fcf1c439769c7b6be2fb1bafc8279cb47390a7200c15b8dadd1f371f3"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Villa to Miniere del Paglio stored route elevation profile",
+      "label": "Miniere del Paglio to Villa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 899,
       "sha256": "5caf145183f1db9c59e9d72695e13cca5ee15464b3fd51f042faad5b3d156bcc"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Villa to Miniere del Paglio safety information",
+      "label": "Miniere del Paglio to Villa safety information",
       "url": "safety.json",
-      "bytes": 1564,
-      "sha256": "1f19062b5aae21d6b228f08c63c76817f57c4cdfa5d02bee058bdd0a42525c1c"
+      "bytes": 1603,
+      "sha256": "8bbb76f5a783898a07e5388011786e586a62f4d578bd3a87328fe88e79c0f259"
     }
   ]
 }

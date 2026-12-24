@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-piazzatorre-torcola-vaga",
-  "name": "Torcola Vaga from Piazzatorre",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:06:27.673Z",
+  "name": "Torcola Vaga from Piazzo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.850Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 396268,
+  "packageBytes": 396267,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98522,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Torcola Vaga from Piazzatorre OSM offline map",
+      "label": "Torcola Vaga from Piazzo OSM offline map",
       "url": "map.svg",
-      "bytes": 152630,
-      "sha256": "e0a21f56af58ff50f5806d7b9bde2fae99a8b2c52967a78e47271223ad274f77"
+      "bytes": 152620,
+      "sha256": "dd9a5697521785a653347b890644d525ee75b46f0ad5f8cfa1dafe43d252d21b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Torcola Vaga from Piazzatorre route",
+      "label": "Torcola Vaga from Piazzo route",
       "url": "route.geojson",
-      "bytes": 43982,
-      "sha256": "804c98514842ace4171136f749ce2986c20a0313b88e8b581459c819dfb1dd3f"
+      "bytes": 43977,
+      "sha256": "42fc37332602c1550fe5d4fa436b49c7be7cecbde59036fc96795cb02bc538b0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Torcola Vaga from Piazzatorre routable footpath corridor",
+      "label": "Torcola Vaga from Piazzo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75469,
       "sha256": "17579b4dd64a1b0f8d97662328e82a4ce48cbd1a3b93170955460eff5a60a255"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Torcola Vaga from Piazzatorre stored route elevation profile",
+      "label": "Torcola Vaga from Piazzo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 942,
       "sha256": "e8db1a003223ddc6783aafbf2a8ec79922fd58845485f8e4162b5e724616677c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Torcola Vaga from Piazzatorre safety information",
+      "label": "Torcola Vaga from Piazzo safety information",
       "url": "safety.json",
-      "bytes": 2012,
-      "sha256": "4704c9a77ea0cf683818c53b233c3a2a4cbf6ad91174ef8079737df1cafb6055"
+      "bytes": 2026,
+      "sha256": "3fd1643502ab67de0118e6dacefbb2658595d480f95f01ec542f0ae790d13d54"
     }
   ]
 }

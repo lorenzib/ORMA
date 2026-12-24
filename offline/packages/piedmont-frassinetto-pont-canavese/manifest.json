@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-frassinetto-pont-canavese",
-  "name": "Pont Canavese from Frassinetto",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T15:34:41.677Z",
+  "name": "Alpe Piazza from Frassinetto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.668Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 496172,
+  "packageBytes": 496166,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.43236,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pont Canavese from Frassinetto OSM offline map",
+      "label": "Alpe Piazza from Frassinetto OSM offline map",
       "url": "map.svg",
-      "bytes": 187673,
-      "sha256": "49fe966d147ab049036825d7a2c61d1a64d637afce3191089628cb216ebc734a"
+      "bytes": 187669,
+      "sha256": "3f6ad3046cc505ac2b340f303d44d56a87643470a9dcecf3e84956dc3ba03fdb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pont Canavese from Frassinetto route",
+      "label": "Alpe Piazza from Frassinetto route",
       "url": "route.geojson",
-      "bytes": 51980,
-      "sha256": "3f510b08644d5bcb752f2520f0d3e1febffa307db5233a492ef9e4ef78d45e8a"
+      "bytes": 51978,
+      "sha256": "593c03f73320d7da2eece9c8fcd9f69b70fb9138d0703748b5cc39c6b864737c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pont Canavese from Frassinetto routable footpath corridor",
+      "label": "Alpe Piazza from Frassinetto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 132352,
       "sha256": "ebde9689ff2fc8e8a2ef8adfcd211e0240e88a48723ae7088613bae9c2b495e2"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pont Canavese from Frassinetto stored route elevation profile",
+      "label": "Alpe Piazza from Frassinetto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 945,
       "sha256": "9586ec1979275edf50b11e9e8ca99725f0e861b58dbffbbea7b015375b5d7018"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pont Canavese from Frassinetto safety information",
+      "label": "Alpe Piazza from Frassinetto safety information",
       "url": "safety.json",
       "bytes": 1989,
-      "sha256": "120558759ebcf03c618b4f20fe75d13b758ec53ba7d7fbf2839fe24521fdf75f"
+      "sha256": "644441889cd6c9996d60a2acdc4da914c5865ec695c00343cd0b6716a158bbaa"
     }
   ]
 }

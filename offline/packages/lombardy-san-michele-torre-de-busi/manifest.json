@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-san-michele-torre-de-busi",
-  "name": "Torre de' Busi from San Michele",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:24:54.885Z",
+  "name": "Carenno from Torre de' Busi",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.912Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 945411,
+  "packageBytes": 945349,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.77179,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Torre de' Busi from San Michele OSM offline map",
+      "label": "Carenno from Torre de' Busi OSM offline map",
       "url": "map.svg",
-      "bytes": 514118,
-      "sha256": "2284a844a2f6dca840c3cdcef3c7a36a5d229f52e82b35fab5af4e0ce4a714c7"
+      "bytes": 514110,
+      "sha256": "2d77dfd149eb619f8dbddb0dd7038edb7c8429b4869cba50de4c76aca4621773"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Torre de' Busi from San Michele route",
+      "label": "Carenno from Torre de' Busi route",
       "url": "route.geojson",
-      "bytes": 48228,
-      "sha256": "523fc564a48b734e07bf0d2f08661ae1e8689458939ed0d199452fc419177203"
+      "bytes": 48224,
+      "sha256": "0638cdecbdbce3fe3b13cf23590804478a3e8b315ce45758f83014f83c942947"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Torre de' Busi from San Michele routable footpath corridor",
+      "label": "Carenno from Torre de' Busi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 258827,
       "sha256": "266de06befd501e54076ef42f56dcca7ceee5a277f0e9b972e41c6cf15b72b34"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Torre de' Busi from San Michele stored route elevation profile",
+      "label": "Carenno from Torre de' Busi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 927,
       "sha256": "7b1640f499dec0536a369103d885e5a04aa24ca44df231b029a79a427ec1d6ab"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Torre de' Busi from San Michele safety information",
+      "label": "Carenno from Torre de' Busi safety information",
       "url": "safety.json",
-      "bytes": 2078,
-      "sha256": "abe7cd7c6e17857f66a478fcb85d83b262cab3ecad45448738759c35a7368a7e"
+      "bytes": 2028,
+      "sha256": "36a6a6c3a8949a03c3361dcae6c01032af81c380de3994cb1dc0fa5973303bd1"
     }
   ]
 }

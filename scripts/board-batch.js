@@ -22,6 +22,9 @@
 //   count     the catalogue count in backoffice/public-site-trails.test.js
 //   checks    git add -A, check:generated, check:seal-seasons, the walk bar and the catalogue test
 //
+// Before the lines step it refuses a batch that reuses the id of another walk
+// (another spec, main or an open pull request).
+//
 // Run it in your own worktree: it stages everything there (check:generated
 // copies only tracked files).
 
@@ -122,6 +125,73 @@ function loadSpec(file) {
   }
   if (problems.length) throw new Error(`The spec ${file} is not complete:\n  ${problems.join('\n  ')}`);
   return spec;
+}
+
+// ---------------------------------------------------------------- reused ids
+
+// A walk's id belongs to one batch. Two Tuscan batches once shared an id, and
+// the second put its own text and figures on the first one's line (found live
+// on 24 December 2026). So a batch is refused when another spec, main or an
+// open pull request already has one of its ids. A batch that rewrites live
+// walks on purpose says so: `corrects: true`, or `corrects: ['id', …]`.
+const BATCH_DIR = 'scouting/batches';
+const AUDIT_ID = /^ {4}'([a-z0-9-]+)': \{$/gm;
+const mayRewrite = (spec, id) => spec.corrects === true || (Array.isArray(spec.corrects) && spec.corrects.includes(id));
+
+// { spec file name: spec } of every batch in the tree. One that cannot be read is an error, not a gap.
+function allSpecs(root) {
+  const dir = path.join(root, BATCH_DIR);
+  return Object.fromEntries(fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort()
+    .map(f => [f, require(path.join(dir, f))]).filter(([, s]) => s && Array.isArray(s.walks)));
+}
+
+// The ids that more than one spec has and that no spec claims with `corrects`: [id, [files]].
+function sharedIds(specs) {
+  const files = new Map();
+  for (const [f, s] of Object.entries(specs)) for (const w of s.walks) files.set(w.id, [...(files.get(w.id) || []), f]);
+  return [...files].filter(([id, fs_]) => fs_.filter(f => !mayRewrite(specs[f], id)).length > 1);
+}
+
+// The ids of this spec that another spec, main or an open batch has, as readable lines.
+// `main` and each of `open` are { name, ids: Set, hasSpec(file) }: one that holds
+// this very spec file is the same batch, built before.
+function reusedIds(spec, file, { specs = {}, main: live = null, open = [] } = {}) {
+  const out = [];
+  for (const { id } of spec.walks) {
+    if (mayRewrite(spec, id)) continue;
+    const other = Object.keys(specs).find(f => f !== file && !mayRewrite(specs[f], id) && specs[f].walks.some(w => w.id === id));
+    if (other) { out.push(`${id} is in ${BATCH_DIR}/${other}`); continue; }
+    if (live && live.ids.has(id)) { if (!live.hasSpec(file)) out.push(`${id} is already on main`); continue; }
+    const pr = open.find(o => o.ids.has(id) && !o.hasSpec(file));
+    if (pr) out.push(`${id} is in the open batch ${pr.name}`);
+  }
+  return out;
+}
+
+function checkReusedIds(spec, root, log, { withOpen }) {
+  const git = (...args) => spawnSync('git', args, { cwd: root, encoding: 'utf8', maxBuffer: 1 << 28 });
+  const side = (name, ref) => {
+    const audits = git('show', `${ref}:${AUDITS}`);
+    if (audits.status !== 0) return null;
+    return { name, ids: new Set([...audits.stdout.matchAll(AUDIT_ID)].map(m => m[1])),
+      hasSpec: f => git('cat-file', '-e', `${ref}:${BATCH_DIR}/${f}`).status === 0 };
+  };
+  let live = null; let open = [];
+  if (withOpen) {
+    if (git('fetch', '-q', 'origin', 'main').status !== 0) log('[ids] main could not be fetched: comparing with the copy on this machine');
+    live = side('main', 'origin/main');
+    const prs = spawnSync('gh', ['pr', 'list', '--state', 'open', '--limit', '200', '--json', 'number,headRefName,isCrossRepository'], { cwd: root, encoding: 'utf8' });
+    if (prs.status !== 0) log('[ids] WARNING: the open pull requests could not be read, so ids are not compared with open batches');
+    else for (const p of JSON.parse(prs.stdout).filter(x => !x.isCrossRepository)) {
+      const ref = `refs/remotes/origin/${p.headRefName}`;
+      const ok = git('fetch', '-q', 'origin', `+refs/heads/${p.headRefName}:${ref}`).status === 0;
+      const s = ok && side(`#${p.number} (${p.headRefName})`, ref);
+      if (s) open.push(s); else log(`[ids] WARNING: #${p.number} could not be read, so ids are not compared with it`);
+    }
+  } else live = side('main', 'origin/main');
+  const reused = reusedIds(spec, path.basename(spec.file), { specs: allSpecs(root), main: live, open });
+  if (reused.length) throw new Error(`${reused.length} id(s) of this batch belong to another walk, whose text it would overwrite:\n  ${reused.join('\n  ')}\nGive each walk a new id, or name it in the spec's \`corrects\` when the batch rewrites that live walk on purpose.`);
+  log(`[ids] no id of this batch is used elsewhere${withOpen ? ` (main and ${open.length} open pull requests read)` : ''}`);
 }
 
 // ---------------------------------------------------------------- dog standards
@@ -748,6 +818,11 @@ async function main(argv = process.argv.slice(2), { root = ROOT, log = console.l
     if (perBatch.length || argv.includes('--resolve')) throw new Error(`several specs at once run only ${TRAIN_STEPS.join(', ')}, without --resolve (the merge train)`);
   }
   const spec = specs.length > 1 ? combineSpecs(specs) : specs[0];
+  // The train settles its riders with --resolve: they are open batches themselves, so only the tree and main are read then.
+  if (specs.length > 1) {
+    const shared = sharedIds(Object.fromEntries(specs.map(s => [path.basename(s.file), s])));
+    if (shared.length) throw new Error(`batches of this train share walk ids:\n  ${shared.map(([id, files]) => `${id}: ${files.join(', ')}`).join('\n  ')}`);
+  } else if (steps.includes('lines')) checkReusedIds(spec, root, log, { withOpen: !argv.includes('--resolve') });
   let seasonKeep = {};
   if (argv.includes('--resolve')) ({ keep: seasonKeep } = resolveMerge(spec, root, log));
   log(`[board-batch] ${spec.batch}: ${spec.walks.length} walks; steps ${steps.join(', ')}`);
@@ -775,4 +850,4 @@ if (require.main === module) {
   main().then(code => { process.exitCode = code; }).catch(error => { console.error(`[board-batch] ${error.message}`); process.exitCode = 1; });
 }
 
-module.exports = { ROUTE_MAP_TYPE, REGION_DOG_DEFAULTS, applyDogStandards, GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };
+module.exports = { allSpecs, sharedIds, reusedIds, ROUTE_MAP_TYPE, REGION_DOG_DEFAULTS, applyDogStandards, GENERATED, ADD_ONLY_TEXT, unionJson, unionTextFile, ADD_ONLY_JSON, combineSpecs, TRAIN_STEPS, keepIfOnlyRestamped, loadSpec, renderRecord, upsertAudit, upsertItName, upsertSorted, upsertCount, italianDict, imageEntry, lineArgs, seasonFor, STEPS, main };

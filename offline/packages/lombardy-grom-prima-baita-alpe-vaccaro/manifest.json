@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-grom-prima-baita-alpe-vaccaro",
-  "name": "Prima Baita Alpe Vaccaro from Grom",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:02.007Z",
+  "name": "Prima Baita Alpe Vaccaro to the path 240 junction",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.897Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359825,
+  "packageBytes": 359945,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89724,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Prima Baita Alpe Vaccaro from Grom OSM offline map",
+      "label": "Prima Baita Alpe Vaccaro to the path 240 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 183941,
-      "sha256": "f590d9530241d10a6ab2d442f2ae4c315b4ff60e980bbe6b46f1948c6df6f745"
+      "bytes": 183971,
+      "sha256": "e37844d7d6eb6616274c7693e85bc424cab60b9ca5182d544a2227da14186d58"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Prima Baita Alpe Vaccaro from Grom route",
+      "label": "Prima Baita Alpe Vaccaro to the path 240 junction route",
       "url": "route.geojson",
-      "bytes": 20732,
-      "sha256": "8ae6660b09365d8a52e234eb6bc15ae89f1f5973047b5a598700e6728e604909"
+      "bytes": 20747,
+      "sha256": "1d7165708163a300e9a4b2878ebedfae1dedec1cdf88c327ba8e5ce376c9df6b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Prima Baita Alpe Vaccaro from Grom routable footpath corridor",
+      "label": "Prima Baita Alpe Vaccaro to the path 240 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31274,
       "sha256": "1a8a02915136f85853cc131c2f563840352a29e4c4deaf3c69a4153a4d7de309"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Prima Baita Alpe Vaccaro from Grom stored route elevation profile",
+      "label": "Prima Baita Alpe Vaccaro to the path 240 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 951,
       "sha256": "70a398a3b0978a9c742992e956b91273aef75e56fd5820a883aa31834b600d63"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Prima Baita Alpe Vaccaro from Grom safety information",
+      "label": "Prima Baita Alpe Vaccaro to the path 240 junction safety information",
       "url": "safety.json",
-      "bytes": 1694,
-      "sha256": "2fe10073d03f0f10dce11c4d59b8f3035ceff338f82e114033657874a174176a"
+      "bytes": 1769,
+      "sha256": "b12dc759607ddc15ab468612ee1418634bfa21faa7baff8a5011620dbee927e9"
     }
   ]
 }

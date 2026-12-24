@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1322" role="img" aria-labelledby="title desc">
-  <title id="title">Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Santuario Maria Santissima Assunta in Monte Oliveto from Vilmorone route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Vilmorone to the path 701 junction near Ducone Alto offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Vilmorone to the path 701 junction near Ducone Alto route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

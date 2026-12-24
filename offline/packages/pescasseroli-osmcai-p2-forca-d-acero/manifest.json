@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "pescasseroli-osmcai-p2-forca-d-acero",
-  "name": "Forca d'Acero from Macchiarvana",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:45:44.194Z",
+  "name": "Forca d'Acero from Strada Regionale 509",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.788Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 311285,
+  "packageBytes": 311352,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.74866,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Forca d'Acero from Macchiarvana OSM offline map",
+      "label": "Forca d'Acero from Strada Regionale 509 OSM offline map",
       "url": "map.svg",
-      "bytes": 159305,
-      "sha256": "9ec072aac53965a5d09f52bb77d1f1d13eea2e75b9f9a4f9a9ccd2adbd5b613a"
+      "bytes": 159321,
+      "sha256": "cd5b47f8df11f53a8bacac74ab50916e3e12dfe26a36c5374d265a1a64823f63"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Forca d'Acero from Macchiarvana route",
+      "label": "Forca d'Acero from Strada Regionale 509 route",
       "url": "route.geojson",
-      "bytes": 11827,
-      "sha256": "644a554ea1e40cd7da515dbe5c1ed648c508b1e99d67b6971b7dd663a27237ff"
+      "bytes": 11835,
+      "sha256": "117a1e47118037060b5bb1b3d0955d1299fca8f81a2e0a42f8b9e267e3639e2c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Forca d'Acero from Macchiarvana routable footpath corridor",
+      "label": "Forca d'Acero from Strada Regionale 509 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 15763,
       "sha256": "f2ca086a6f857fbc3f83c01cee82e0f342b36fb49b2a48b0d175021a711fa82c"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Forca d'Acero from Macchiarvana stored route elevation profile",
+      "label": "Forca d'Acero from Strada Regionale 509 stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 899,
       "sha256": "e41c7cca8aa3bce33d95f9262a7761b7e05754737b2a0e730be947330fc5f657"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Forca d'Acero from Macchiarvana safety information",
+      "label": "Forca d'Acero from Strada Regionale 509 safety information",
       "url": "safety.json",
-      "bytes": 2258,
-      "sha256": "af56c22895e3c9dca37664eadb281233af4dc802821b53ebe7756ae0847d82f8"
+      "bytes": 2301,
+      "sha256": "a98f9553cc4b9acaceae2869caed7892f4c38b63abdfe29403ee82f142c062c0"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-saint-veran-draye-de-ville",
-  "name": "Draye de Ville from Saint-Véran",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:00:10.158Z",
+  "name": "Sagnières from Saint-Véran",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.121Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 301380,
+  "packageBytes": 301360,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.68812,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Draye de Ville from Saint-Véran OSM offline map",
+      "label": "Sagnières from Saint-Véran OSM offline map",
       "url": "map.svg",
-      "bytes": 86151,
-      "sha256": "09de858d3d5abd0cfb5524f8ce78e555e859d352f4c7063ff6456efc78332e1e"
+      "bytes": 86143,
+      "sha256": "77a9a4e7facf46fd333b22e7d6a17af5b8881949a8da3b369da943c8d64791ad"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Draye de Ville from Saint-Véran route",
+      "label": "Sagnières from Saint-Véran route",
       "url": "route.geojson",
-      "bytes": 25538,
-      "sha256": "e3a1c8a2b03723afd8037f6a8d312e37acd3165a421c1a4d2e04ea649813b856"
+      "bytes": 25534,
+      "sha256": "f2efa6cb4999f0389013880b6f9cc4d3070c68f509818200c6b53798632e1348"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Draye de Ville from Saint-Véran routable footpath corridor",
+      "label": "Sagnières from Saint-Véran routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65764,
       "sha256": "4899a192d0f2aa2837fb542760af5977178735eb71ba16e815b7ff8dc4ee5153"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Draye de Ville from Saint-Véran stored route elevation profile",
+      "label": "Sagnières from Saint-Véran stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1000,
       "sha256": "92f83ea54d71f06e1d077cf83a6a4fa57887aebb353bdd1ecca8f0b044e558ab"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Draye de Ville from Saint-Véran safety information",
+      "label": "Sagnières from Saint-Véran safety information",
       "url": "safety.json",
-      "bytes": 1694,
-      "sha256": "b498fed48e4c037ae4fb2e225b4cfd4145d660585197c91c0511b466a9e2adc4"
+      "bytes": 1686,
+      "sha256": "97b847588f900800e5c00e48e793af587ab047fefa5e9dbd1d2eb47eb0e2cfae"
     }
   ]
 }

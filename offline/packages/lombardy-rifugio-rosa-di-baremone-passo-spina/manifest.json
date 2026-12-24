@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-rifugio-rosa-di-baremone-passo-spina",
-  "name": "Passo Spina from Rifugio Rosa di Baremone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:29:06.265Z",
+  "name": "Casinello di Baremone from Passo della Spina",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.706Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 277316,
+  "packageBytes": 277309,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78892,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Passo Spina from Rifugio Rosa di Baremone OSM offline map",
+      "label": "Casinello di Baremone from Passo della Spina OSM offline map",
       "url": "map.svg",
-      "bytes": 123678,
-      "sha256": "34f5816d5c137682a36be18dbf17e07dbdb0c77e9408a1651de80ef071241cd1"
+      "bytes": 123684,
+      "sha256": "edb99f415c7dd1d3982a8f549490a1c7f4bb0abbf29ffbeab3cd5c8a580c2b31"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Passo Spina from Rifugio Rosa di Baremone route",
+      "label": "Casinello di Baremone from Passo della Spina route",
       "url": "route.geojson",
-      "bytes": 10489,
-      "sha256": "caf2b3f725bef1931639d3c4a2e7072fba7a9e327701152c4f1868c6f0ae8cb5"
+      "bytes": 10492,
+      "sha256": "ce1f9f39c09ab7ac4b9bc15656eb180149fdd55642be9350e43332bcaee8bbf2"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Passo Spina from Rifugio Rosa di Baremone routable footpath corridor",
+      "label": "Casinello di Baremone from Passo della Spina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 19179,
       "sha256": "e881961347bd09372bb65145415e38f2129e8bff8fdd1c263834d8e12849f923"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Passo Spina from Rifugio Rosa di Baremone stored route elevation profile",
+      "label": "Casinello di Baremone from Passo della Spina stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 956,
       "sha256": "7f69fac85c4e6174f5e22830153da4cb8cc956ca4728b6c3919be765279d20e1"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Passo Spina from Rifugio Rosa di Baremone safety information",
+      "label": "Casinello di Baremone from Passo della Spina safety information",
       "url": "safety.json",
-      "bytes": 1781,
-      "sha256": "bdd8dae4da8994efa553b0b9a6debed4172f0f4b03c948ffd74b7e467e47a060"
+      "bytes": 1765,
+      "sha256": "1162804d5cb7648de2f2efa0b6c4d2999d3b5038f820830deaaa5f2e29bd447e"
     }
   ]
 }

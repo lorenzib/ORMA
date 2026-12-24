@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-cai-bl430-lago-de-pianozes",
-  "name": "Lago de Pianozes from Ra Sapada",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:42:45.882Z",
+  "name": "Ra Sapada from Lago de Pianozes",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 338563,
+  "packageBytes": 338586,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.50938,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lago de Pianozes from Ra Sapada OSM offline map",
+      "label": "Ra Sapada from Lago de Pianozes OSM offline map",
       "url": "map.svg",
       "bytes": 128748,
-      "sha256": "33d1b96369f61b6107565227e30a571853615c25506a1b0f188d823b25d57fd5"
+      "sha256": "1d7218c54172cd5d5710ed3387b145ed849484e71b4a41718494ede90a61acd3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lago de Pianozes from Ra Sapada route",
+      "label": "Ra Sapada from Lago de Pianozes route",
       "url": "route.geojson",
       "bytes": 16693,
-      "sha256": "e4a46f0f119719413e7cf1943eb06da0e998f76fe425c0e5422e312460be6042"
+      "sha256": "d5b940bf75bbd6a9082dd34831c782fd58088451bd31ef080ab5e68ef619f3e8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lago de Pianozes from Ra Sapada routable footpath corridor",
+      "label": "Ra Sapada from Lago de Pianozes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68807,
       "sha256": "18ea4f511981695efb23ae351afeb7a15dc289f614afa412def660b9b475994a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lago de Pianozes from Ra Sapada stored route elevation profile",
+      "label": "Ra Sapada from Lago de Pianozes stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 959,
       "sha256": "4f3703f513b748044fd958dc13470c978bf40324aebf3229f3a9a4f44dd40a01"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lago de Pianozes from Ra Sapada safety information",
+      "label": "Ra Sapada from Lago de Pianozes safety information",
       "url": "safety.json",
-      "bytes": 2123,
-      "sha256": "17066e41c98862239c564b54d61176ca01ff57919ff466f328ce4a10df2aa2d2"
+      "bytes": 2146,
+      "sha256": "2059ecae8ad541273410992249258c79ccdc50a38cd4300ab86d675f4a54cd0a"
     }
   ]
 }

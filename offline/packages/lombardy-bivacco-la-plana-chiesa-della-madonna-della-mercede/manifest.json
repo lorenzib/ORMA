@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-bivacco-la-plana-chiesa-della-madonna-della-mercede",
-  "name": "Chiesa della Madonna della Mercede from Bivacco la Plana",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:48:21.619Z",
+  "name": "Chiesa della Madonna della Mercede from Colzate",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.925Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 835644,
+  "packageBytes": 835544,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82723,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa della Madonna della Mercede from Bivacco la Plana OSM offline map",
+      "label": "Chiesa della Madonna della Mercede from Colzate OSM offline map",
       "url": "map.svg",
-      "bytes": 515440,
-      "sha256": "1a3eea444d599a9e783875948564a128e293686047cb7ce2c877eb0ec7472efb"
+      "bytes": 515422,
+      "sha256": "9ab7a8281306600f42c20b0a1a8e17563758500ddecabe619695ff3eb32abd63"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa della Madonna della Mercede from Bivacco la Plana route",
+      "label": "Chiesa della Madonna della Mercede from Colzate route",
       "url": "route.geojson",
-      "bytes": 52302,
-      "sha256": "0ad660a6bc5227e56ae8bdbbcd3b32253b811427070c7bb5cbee359678fecc6a"
+      "bytes": 52293,
+      "sha256": "25f53a01b35d1cff558325a7c5c2b8e469e60fd1da8fe5dc180872bcd2f005e6"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa della Madonna della Mercede from Bivacco la Plana routable footpath corridor",
+      "label": "Chiesa della Madonna della Mercede from Colzate routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 143573,
       "sha256": "694bf1074dd48a6a0ab6f15befdc6018f01b3f340277396ef2a163a0b4e7efb1"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa della Madonna della Mercede from Bivacco la Plana stored route elevation profile",
+      "label": "Chiesa della Madonna della Mercede from Colzate stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 953,
       "sha256": "c1dfc5cc47cedff9870e1790a44639cc4384f6b5b933c54ef4fcfcd15d201bf1"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa della Madonna della Mercede from Bivacco la Plana safety information",
+      "label": "Chiesa della Madonna della Mercede from Colzate safety information",
       "url": "safety.json",
-      "bytes": 2143,
-      "sha256": "449325bb7841c1ebfd0f6f8de447375b2597e1d46f886ee447f3a6b8f5f1d9e0"
+      "bytes": 2070,
+      "sha256": "79233e047d5269d604f4fbd5cfc7e7d1b12de12619e38b28349ea695f3e7fb97"
     }
   ]
 }

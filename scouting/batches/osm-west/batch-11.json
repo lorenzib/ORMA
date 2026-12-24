@@ -2562,7 +2562,7 @@
   "overlap": 0,
   "why": [],
   "km": 9.99,
-  "km1": 5.0,
+  "km1": 5,
   "up": 593,
   "up1": 553,
   "timeMin": 265,
@@ -3093,8 +3093,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Tortore",
-   "kind": "to-tag"
+   "name": "Prevet",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [],
   "water": [],
@@ -3123,8 +3124,8 @@
   "e1": 752,
   "src": "survey:CAI",
   "id": "piedmont-la-volta-tortore",
-  "slug": "tortore-from-la-volta",
-  "area": "La Volta – Tortore (Pessinetto)",
+  "slug": "prevet-from-la-volta",
+  "area": "La Volta – Prevet (Pessinetto)",
   "valley": "Valli di Lanzo",
   "parkKeys": [],
   "n2k": null,

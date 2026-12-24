@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tagliacozzo-osmcai-540h-sorbo",
-  "name": "Sorbo from Cennole",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:43:51.044Z",
+  "name": "Cennole from Sorbo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.408Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 234114,
+  "packageBytes": 234108,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.066,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sorbo from Cennole OSM offline map",
+      "label": "Cennole from Sorbo OSM offline map",
       "url": "map.svg",
       "bytes": 90274,
-      "sha256": "9ffd380d6d0e3eb41593377cb7ace808735484eba60958c91a3e97737f006b5c"
+      "sha256": "0ec2b3e2b224b7c76c2e93aec13e7283a5b5b3071c27ab54683ef79dbdb94e00"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sorbo from Cennole route",
+      "label": "Cennole from Sorbo route",
       "url": "route.geojson",
       "bytes": 5269,
-      "sha256": "35171cd5560eb8f0da3bccf20349d761fe046c696d476abc26b80857e632ef34"
+      "sha256": "adec6f0247bcee5b4db0ab2156477555118f95ac7c491f13fb3e80d3b712c2d5"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sorbo from Cennole routable footpath corridor",
+      "label": "Cennole from Sorbo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 14835,
       "sha256": "dba292f2181d72a1cdb4e0c22a1ed8815fd33a01bfa9ddb2df3c8b7faa1e5a71"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sorbo from Cennole stored route elevation profile",
+      "label": "Cennole from Sorbo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 877,
       "sha256": "baef2bd7a1210d29c27a4a3ae8ff627795783f036d0e737a417717ab1a76062e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sorbo from Cennole safety information",
+      "label": "Cennole from Sorbo safety information",
       "url": "safety.json",
-      "bytes": 1626,
-      "sha256": "c0b41907fd93f851300204ae935203178fe977b0d28ef529519aa65d46af9915"
+      "bytes": 1620,
+      "sha256": "df66fc5b6b5374e34e1b6584714f10a85d26be398eca49a4956c3856a5eaabc6"
     }
   ]
 }

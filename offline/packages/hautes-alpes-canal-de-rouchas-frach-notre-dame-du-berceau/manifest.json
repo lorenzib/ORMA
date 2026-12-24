@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-canal-de-rouchas-frach-notre-dame-du-berceau",
-  "name": "Notre Dame du Berceau from Canal de Rouchas Frach",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:26:00.012Z",
+  "name": "Canal de Rouchas Frach from Notre Dame du Berceau",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.035Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 263144,
+  "packageBytes": 263141,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.69623,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Notre Dame du Berceau from Canal de Rouchas Frach OSM offline map",
+      "label": "Canal de Rouchas Frach from Notre Dame du Berceau OSM offline map",
       "url": "map.svg",
       "bytes": 85916,
-      "sha256": "45de84f5982c2218810dac3f2720ff378a951215bb22ab3531a2a701384e2d2c"
+      "sha256": "06f19098ae899615ef43d0bb57e9cdedf9db4881ef2776e0e10a9a5ae2a8d579"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Notre Dame du Berceau from Canal de Rouchas Frach route",
+      "label": "Canal de Rouchas Frach from Notre Dame du Berceau route",
       "url": "route.geojson",
       "bytes": 21158,
-      "sha256": "cd780ec4c71503d2c5a3bc57b80b3eb23fa08f9d790211e58b8be6916b3fb462"
+      "sha256": "a74bb2f756905e009d4a477805cd8da0c97b2f67aa6ecec650fff4bd58ad1d4b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Notre Dame du Berceau from Canal de Rouchas Frach routable footpath corridor",
+      "label": "Canal de Rouchas Frach from Notre Dame du Berceau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 32034,
       "sha256": "337dabd3bd08ab2a01e753d390c50b50097e37cbc34a9024f65c1d20fcbf2885"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Notre Dame du Berceau from Canal de Rouchas Frach stored route elevation profile",
+      "label": "Canal de Rouchas Frach from Notre Dame du Berceau stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 969,
       "sha256": "0e3302c56ef48d0f5f1239e00f0ebec31bc64919781e5ee04c31afebe0e4de3e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Notre Dame du Berceau from Canal de Rouchas Frach safety information",
+      "label": "Canal de Rouchas Frach from Notre Dame du Berceau safety information",
       "url": "safety.json",
-      "bytes": 1834,
-      "sha256": "a746c224185fd49f6df752d88d59048c9f29d89b850e6af0c0f48e12a075ec7b"
+      "bytes": 1831,
+      "sha256": "1ca3de12f966425dfe0fd1c7476768113e1b826ee61e0a8bb0297361a5a5dcbf"
     }
   ]
 }

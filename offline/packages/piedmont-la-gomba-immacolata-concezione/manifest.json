@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-la-gomba-immacolata-concezione",
-  "name": "Immacolata Concezione from La Gomba",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:42.139Z",
+  "name": "La Gomba to the path D98 junction near Alpe Oriaccia",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.434Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 321039,
+  "packageBytes": 321134,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12383,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Immacolata Concezione from La Gomba OSM offline map",
+      "label": "La Gomba to the path D98 junction near Alpe Oriaccia OSM offline map",
       "url": "map.svg",
-      "bytes": 117421,
-      "sha256": "77cd444ee98a49a7c03846bf8897c7c02fe9676e6dfb62fc07ed1d38fc4b32b1"
+      "bytes": 117455,
+      "sha256": "cadc65b5be22a51bd4649bf3057b5fd50ce1bdc7e5c98203a1f9aa67e03b6563"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Immacolata Concezione from La Gomba route",
+      "label": "La Gomba to the path D98 junction near Alpe Oriaccia route",
       "url": "route.geojson",
-      "bytes": 10996,
-      "sha256": "c60249fa161e4e22ba2ecf028e39150f545f2d3d1e2d74d16191c8f7440957f6"
+      "bytes": 11013,
+      "sha256": "7a5651b0c50d597481241c47ce5bf2393a8f91a5921b1111ca9cdc067b803c4c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Immacolata Concezione from La Gomba routable footpath corridor",
+      "label": "La Gomba to the path D98 junction near Alpe Oriaccia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68328,
       "sha256": "830e7f61ee9dc990f9bba1cabc0e70c10fd981637a47b3106042e9ccb25cc07d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Immacolata Concezione from La Gomba stored route elevation profile",
+      "label": "La Gomba to the path D98 junction near Alpe Oriaccia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1001,
       "sha256": "e662e63a0ca8900c0357064bab3b1b15146d980108d7dbd53a59416bf0bba1cb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Immacolata Concezione from La Gomba safety information",
+      "label": "La Gomba to the path D98 junction near Alpe Oriaccia safety information",
       "url": "safety.json",
-      "bytes": 2060,
-      "sha256": "192810abfa2a1760a1b1b57352a364caa2b87ac590b9263ba6b3135e85188451"
+      "bytes": 2104,
+      "sha256": "ec07b5893756c6a53b4e954dbebb2e4702052a4445802b8a292fff9e4f285aa4"
     }
   ]
 }

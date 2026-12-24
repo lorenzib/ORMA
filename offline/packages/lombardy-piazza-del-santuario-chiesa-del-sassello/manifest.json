@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-piazza-del-santuario-chiesa-del-sassello",
-  "name": "Chiesa del Sassello from Piazza del Santuario",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:10.596Z",
+  "name": "Uzza from Piazza del Santuario",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437486,
+  "packageBytes": 437408,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.45795,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa del Sassello from Piazza del Santuario OSM offline map",
+      "label": "Uzza from Piazza del Santuario OSM offline map",
       "url": "map.svg",
-      "bytes": 219039,
-      "sha256": "538c286f3aa4dd0525640a80e987468e7785ebc7492ef5dc5acad1ebfe452b7f"
+      "bytes": 219009,
+      "sha256": "403ef98c8e6538652c1b6bec536c9d3a6596b54e5c483050e3696ccace882918"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa del Sassello from Piazza del Santuario route",
+      "label": "Uzza from Piazza del Santuario route",
       "url": "route.geojson",
-      "bytes": 14833,
-      "sha256": "1f0ad72519a32309ee13f749318f6951c31b64071b4edd1079346df5ced40f40"
+      "bytes": 14818,
+      "sha256": "67520dfe34ffec3b512e54063eef2bb7539d215cb22ba7424c3bf4c18d9f0c6b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa del Sassello from Piazza del Santuario routable footpath corridor",
+      "label": "Uzza from Piazza del Santuario routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 79377,
       "sha256": "c582fd5b1a901977c8ce91454c307baa77b9f4b5b9da2b0a3b2154ebe403b6fd"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa del Sassello from Piazza del Santuario stored route elevation profile",
+      "label": "Uzza from Piazza del Santuario stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 912,
       "sha256": "7d64279cbab3d8744bae4ecc4b21cb1f720ac6b685a37abb4bdbbb4b730be086"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa del Sassello from Piazza del Santuario safety information",
+      "label": "Uzza from Piazza del Santuario safety information",
       "url": "safety.json",
-      "bytes": 2092,
-      "sha256": "595393ec396b8b8a4b97f5dcbfc4c9e1f7951f9bdf5f3a4f7adc61dd52be60f2"
+      "bytes": 2059,
+      "sha256": "37f04b414c3d123db635977f3cfe4954cd19060579807c3a7a1c1245ba792ec3"
     }
   ]
 }

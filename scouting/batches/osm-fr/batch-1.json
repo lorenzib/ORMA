@@ -232,12 +232,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Baux",
+   "name": "Le Peyssier",
    "parking": false
   },
   "dest": {
-   "name": "Le Peyssier",
-   "kind": "to-tag",
+   "name": "Serre la Gerle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -266,9 +266,9 @@
   "e0": 1158,
   "e1": 1092,
   "id": "hautes-alpes-les-baux-le-peyssier",
-  "slug": "le-peyssier-from-les-baux",
+  "slug": "serre-la-gerle-from-le-peyssier",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Les Baux – Le Peyssier (La Roche-des-Arnauds)",
+  "area": "Le Peyssier – Serre la Gerle (La Roche-des-Arnauds)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -592,8 +592,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Le Touret",
-   "kind": "to-tag",
+   "name": "Sous les Estronques",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -631,9 +631,9 @@
   "e0": 1952,
   "e1": 2504,
   "id": "hautes-alpes-serre-piston-le-touret",
-  "slug": "le-touret-from-serre-piston",
+  "slug": "sous-les-estronques-from-serre-piston",
   "valley": "Queyras – Guillestrois",
-  "area": "Serre-Piston – Le Touret (Ceillac)",
+  "area": "Serre-Piston – Sous les Estronques (Ceillac)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1090,12 +1090,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Gontards",
+   "name": "Jardins des Gardes",
    "parking": true
   },
   "dest": {
-   "name": "Jardins des Gardes",
-   "kind": "to-tag",
+   "name": "Les Gontards",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1124,9 +1124,9 @@
   "e0": 1694,
   "e1": 1523,
   "id": "hautes-alpes-les-gontards-jardins-des-gardes",
-  "slug": "jardins-des-gardes-from-les-gontards",
+  "slug": "les-gontards-from-jardins-des-gardes",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Les Gontards – Jardins des Gardes (Chorges)",
+  "area": "Jardins des Gardes – Les Gontards (Chorges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1688,7 +1688,7 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 5.0,
+  "km": 5,
   "km1": 2.5,
   "up": 383,
   "up1": 383,
@@ -1877,12 +1877,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Pra-Mian",
+   "name": "Bois des Amoureux",
    "parking": false
   },
   "dest": {
-   "name": "Bois des Amoureux",
-   "kind": "to-tag",
+   "name": "Pra-Mian",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1914,9 +1914,9 @@
   "e0": 1970,
   "e1": 2092,
   "id": "hautes-alpes-pra-mian-bois-des-amoureux",
-  "slug": "bois-des-amoureux-from-pra-mian",
+  "slug": "pra-mian-from-bois-des-amoureux",
   "valley": "Queyras – Guillestrois",
-  "area": "Pra-Mian – Bois des Amoureux (Molines-en-Queyras)",
+  "area": "Bois des Amoureux – Pra-Mian (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2029,12 +2029,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "La Chalp",
+   "name": "Clot Gauthier",
    "parking": false
   },
   "dest": {
-   "name": "Clot Gauthier",
-   "kind": "to-tag",
+   "name": "Pont de Chanterane",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2065,9 +2065,9 @@
   "e0": 1845,
   "e1": 1909,
   "id": "hautes-alpes-la-chalp-clot-gauthier",
-  "slug": "clot-gauthier-from-la-chalp",
+  "slug": "pont-de-chanterane-from-clot-gauthier",
   "valley": "Queyras – Guillestrois",
-  "area": "La Chalp – Clot Gauthier (Molines-en-Queyras)",
+  "area": "Clot Gauthier – Pont de Chanterane (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -4136,12 +4136,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Folletière",
+   "name": "Col de Gleize",
    "parking": true
   },
   "dest": {
-   "name": "Col de Gleize",
-   "kind": "to-tag",
+   "name": "Folletière",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -4170,9 +4170,9 @@
   "e0": 1695,
   "e1": 1640,
   "id": "hautes-alpes-folletiere-col-de-gleize",
-  "slug": "col-de-gleize-from-folletiere",
+  "slug": "folletiere-from-col-de-gleize",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Folletière – Col de Gleize (Gap)",
+  "area": "Col de Gleize – Folletière (Gap)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

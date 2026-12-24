@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-gontards-jardins-des-gardes",
-  "name": "Jardins des Gardes from Les Gontards",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:10.188Z",
+  "name": "Les Gontards from Jardins des Gardes",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.085Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 236201,
+  "packageBytes": 236219,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.57598,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Jardins des Gardes from Les Gontards OSM offline map",
+      "label": "Les Gontards from Jardins des Gardes OSM offline map",
       "url": "map.svg",
       "bytes": 56696,
-      "sha256": "aade0d896c9e386392484ac74d702c79d464efb577354b8a4910371eb0f2d8eb"
+      "sha256": "a7d7b5746fd947e6c0374ba1e61cb7be30a15159a35115a95b6af2cd5aa9d4fb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Jardins des Gardes from Les Gontards route",
+      "label": "Les Gontards from Jardins des Gardes route",
       "url": "route.geojson",
       "bytes": 11278,
-      "sha256": "94a203f7e285ab6113d3253b3f639fbc715a25d7d169b42963d0c86b275fb930"
+      "sha256": "6b22a5af69cb18cb6b8763836a6ae113457e56e6e9325c987ac8b6ea3c847789"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Jardins des Gardes from Les Gontards routable footpath corridor",
+      "label": "Les Gontards from Jardins des Gardes routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 44343,
       "sha256": "55ff7cef3d812921c3a92bd998962fc1622392c0705726c1a285708b40419983"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Jardins des Gardes from Les Gontards stored route elevation profile",
+      "label": "Les Gontards from Jardins des Gardes stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 908,
       "sha256": "f27df9b3929cdbb3ec1b800bede0d1d4cc6df0e8c68b5c114ebc2632402ff5e4"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Jardins des Gardes from Les Gontards safety information",
+      "label": "Les Gontards from Jardins des Gardes safety information",
       "url": "safety.json",
-      "bytes": 1743,
-      "sha256": "ae51bd5ff258ae928325d0af695121910ef2d21e1f2485f12cd99ed820c0d7d2"
+      "bytes": 1761,
+      "sha256": "c6f090b1169f252da55a788462a89f31ae67a2d952d18b4c9b462b13a46f5935"
     }
   ]
 }

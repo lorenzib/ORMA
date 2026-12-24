@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-boleto-santuario-della-madonna-del-sasso",
-  "name": "Santuario della Madonna del Sasso from Boleto",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:21.651Z",
+  "name": "Santuario della Madonna del Sasso to the path T36 junction",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.424Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312792,
+  "packageBytes": 312942,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.78403,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Santuario della Madonna del Sasso from Boleto OSM offline map",
+      "label": "Santuario della Madonna del Sasso to the path T36 junction OSM offline map",
       "url": "map.svg",
-      "bytes": 124059,
-      "sha256": "5ef7e805d194f4c60aa45a53b90687cfc883440e12deeca0cf3c30d43ac670fe"
+      "bytes": 124085,
+      "sha256": "4096d0dca39a6f4672bb371de2e18d6795d7df98303c2768f409d9fe390fd110"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Santuario della Madonna del Sasso from Boleto route",
+      "label": "Santuario della Madonna del Sasso to the path T36 junction route",
       "url": "route.geojson",
-      "bytes": 19014,
-      "sha256": "d9ff76a2c3d858894e89b6561c9d46196f4df26dcd29df64b9fb442d97f043b6"
+      "bytes": 19027,
+      "sha256": "2a529c6b0a1be52d617f7a1aa5ae29606e5a2d711cb0c097a036d96af8de3d80"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Santuario della Madonna del Sasso from Boleto routable footpath corridor",
+      "label": "Santuario della Madonna del Sasso to the path T36 junction routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45621,
       "sha256": "73bf17edcd71b1e689ebdb0f88070c25b65c90eadb216f4695f72a419e606c54"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Santuario della Madonna del Sasso from Boleto stored route elevation profile",
+      "label": "Santuario della Madonna del Sasso to the path T36 junction stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 898,
       "sha256": "98d1567c2605f93af13fe568a51c3bf4408798291337ec200b9b42c36f48a84a"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Santuario della Madonna del Sasso from Boleto safety information",
+      "label": "Santuario della Madonna del Sasso to the path T36 junction safety information",
       "url": "safety.json",
-      "bytes": 1967,
-      "sha256": "40a63e199742cf6f89141ed5cc0f72310aca9439ea20995ba12e2d68984f6321"
+      "bytes": 2078,
+      "sha256": "e6f4c3460523b7fc59b2d6847657a4f14793e37a8fada40510eae9fee659fb6c"
     }
   ]
 }
