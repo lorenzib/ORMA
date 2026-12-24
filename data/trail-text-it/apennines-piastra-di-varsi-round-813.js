@@ -1,16 +1,15 @@
 // apennines-piastra-di-varsi-round-813 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 813, a waymarked loop from Piastra di Varsi through woods and clearings, back to the start": "il sentiero CAI 813, un anello segnato da Piastra di Varsi tra boschi e radure, fino al punto di partenza",
-  "CAI path 813, a waymarked loop from Piastra di Varsi through woods and clearings, back to the start: 7.7 km round with 347 m of climb, about 3 h 15.": "Il sentiero CAI 813, un anello segnato da Piastra di Varsi tra boschi e radure, fino al punto di partenza: 7,7 km ad anello con 347 m di dislivello, circa 3 h 15.",
-  "Start at Piastra di Varsi: 7.7 km round with about 347 m of climb, about 3 h 15, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Piastra di Varsi: 7,7 km ad anello con circa 347 m di dislivello, circa 3 h 15, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
-  "About 29% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 29% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
-  "The path crosses or follows a road for about 200 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 200 m in tutto: lì tieni il cane al guinzaglio",
+  "CAI path 813 from Città d'Umbria down through the woods to Tosca, and back the same way": "il sentiero CAI 813 da Città d'Umbria nel bosco fino a Tosca, e ritorno per la stessa via",
+  "CAI path 813 from Città d'Umbria down through the woods to Tosca, and back the same way: 4.6 km there and back with 330 m of climb, about 2 h 20.": "Il sentiero CAI 813 da Città d'Umbria nel bosco fino a Tosca, e ritorno per la stessa via: 4,6 km andata e ritorno con 330 m di dislivello, circa 2 h 20.",
+  "Start at Città d'Umbria: 2.3 km downhill to Tosca, then the same way back, uphill, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Città d'Umbria: 2,3 km in discesa fino a Tosca, poi ritorno in salita per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
-  "Piastra di Varsi, Varsi, where CAI path 813 starts": "Piastra di Varsi, Varsi, dove parte il sentiero CAI 813",
-  "Route map of Piastra di Varsi round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Piastra di Varsi: il tracciato e la salita, disegnati da ORMA",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
-  "Start at Piastra di Varsi (Varsi), at about 951 m. The red and white signs for CAI path 813 start here.": "Parti da Piastra di Varsi (Varsi), a circa 951 m. Qui partono i segnavia bianco-rossi del sentiero CAI 813.",
-  "Follow the signs for CAI path 813 through woods and clearings and round back to Piastra di Varsi.": "Segui i segnavia del sentiero CAI 813 tra boschi e radure e torna a Piastra di Varsi.",
-  "CAI path 813 signs at Piastra di Varsi; back to Piastra di Varsi.": "Segnavia del sentiero CAI 813 a Piastra di Varsi; ritorno a Piastra di Varsi.",
+  "Città d'Umbria, Varsi, where CAI path 813 starts": "Città d'Umbria, Varsi, dove parte il sentiero CAI 813",
+  "Route map of Tosca from Città d'Umbria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Città d'Umbria a Tosca: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Città d'Umbria (Varsi), at about 951 m. The red and white signs for CAI path 813 start here.": "Parti da Città d'Umbria (Varsi), a circa 951 m. Qui partono i segnavia bianco-rossi del sentiero CAI 813.",
+  "Follow the signs for CAI path 813 to Tosca. Come back the same way.": "Segui i segnavia del sentiero CAI 813 fino a Tosca. Torna per la stessa via.",
+  "CAI path 813 signs at Città d'Umbria; Tosca; back the same way.": "Segnavia del sentiero CAI 813 a Città d'Umbria; Tosca; ritorno per la stessa via.",
   "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

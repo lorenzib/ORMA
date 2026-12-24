@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-lagobisione-loop",
-  "name": "Lagobisione loop",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:34:08.384Z",
+  "name": "Lagobisione to Pianelli",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:58:54.083Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 270982,
+  "packageBytes": 271879,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.80114,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 693,
     "edgeCount": 692,
-    "trailNodeCount": 210,
+    "trailNodeCount": 116,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
-    "distanceKm": 4.5,
-    "ascentM": 420,
+    "pointCount": 15,
+    "distanceKm": 5.2,
+    "ascentM": 354,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lagobisione loop OSM offline map",
+      "label": "Lagobisione to Pianelli OSM offline map",
       "url": "map.svg",
-      "bytes": 98361,
-      "sha256": "913b3ad399033b0b56e061de5eef4211e5ca6538c557162404f6469da2862ae0"
+      "bytes": 98871,
+      "sha256": "2da776867325eb6af92595c4a3b06543fb5638b8e8be9a55ce07c409f3049e94"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lagobisione loop route",
+      "label": "Lagobisione to Pianelli route",
       "url": "route.geojson",
-      "bytes": 14104,
-      "sha256": "ed694b865ad2ba97c1bd0ea244f99c35ea5b97b24ba701008ec4f4404ff2d645"
+      "bytes": 15375,
+      "sha256": "02e9e318939ad1fd7df3c8adc0c0aca362571326eb2b6907874e98bbf4f58f4a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lagobisione loop routable footpath corridor",
+      "label": "Lagobisione to Pianelli routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 34346,
-      "sha256": "7821b3773e49b2763af140c115a73bc5079f1a0d64c08ebc04854e1209cb6dd7"
+      "bytes": 33970,
+      "sha256": "59ce66ace94d186a76cfce89ba495b2dc022eb6e2e1e21b9f5c4b46dc678d1a2"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lagobisione loop stored route elevation profile",
+      "label": "Lagobisione to Pianelli stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 924,
-      "sha256": "0a0f3536a7cdc116f70ac9a21b67bbf8bbda91e5e38fac8f3a2e06ba8c8c50ae"
+      "bytes": 874,
+      "sha256": "f4a27deeaaedede551b4d1d44f4d90c93f1e86310ca93c022b0ce9b12c4a4db8"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Lagobisione loop safety information",
+      "label": "Lagobisione to Pianelli safety information",
       "url": "safety.json",
-      "bytes": 2014,
-      "sha256": "0909c70d828c28d0bfb1e68d254457a465288b24080836e4e20d243c394767af"
+      "bytes": 1556,
+      "sha256": "1f3873b6df1ae4dc20126cdead27966659855b9f2265d0d29a9787ea69fd69fc"
     }
   ]
 }

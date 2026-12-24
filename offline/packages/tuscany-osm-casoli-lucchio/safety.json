@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-casoli-lucchio",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.09,
-    "ascentM": 482,
+    "routeType": "Loop",
+    "distanceKm": 8.18,
+    "ascentM": 629,
     "highestPointM": 691,
-    "expectedDuration": "2 h 25 min",
+    "expectedDuration": "4 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Casoli loop": "Anello di Casoli",
+    "Casoli to Lucchio": "Da Casoli a Lucchio",
     "Casoli, where path 386 starts": "Casoli, dove parte il sentiero 386",
     "About 3.9 km of path 386 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,9 km del sentiero 386 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }

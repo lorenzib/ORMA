@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-cascata-della-brusia-bocconi-423",
-  "name": "Bocconi from Cascata della Brusia",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:41:03.278Z",
+  "name": "Valbura from Cascata della Brusia",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:16:21.134Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 750805,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bocconi from Cascata della Brusia OSM offline map",
+      "label": "Valbura from Cascata della Brusia OSM offline map",
       "url": "map.svg",
       "bytes": 528798,
-      "sha256": "b2472cefdab41eb880d8d119df7e626ed067146d65923e3cec05cb90c47fb054"
+      "sha256": "59d797399fd039e5aa6f74f94a2cb42edb0d9dbbcac088a7064f48d556bfdc46"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bocconi from Cascata della Brusia route",
+      "label": "Valbura from Cascata della Brusia route",
       "url": "route.geojson",
       "bytes": 31339,
-      "sha256": "ab715967b0ed215e2be0fb91630561cdf0ff5e4c343f62c6ddca0fe60c4b884b"
+      "sha256": "6f8d2a38e8500afa3560e94a272f7138758ea44a91d5d6f47a78b9cd25fa2754"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bocconi from Cascata della Brusia routable footpath corridor",
+      "label": "Valbura from Cascata della Brusia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66681,
-      "sha256": "64869ed436a741dfa8870d6309e190ef98580af082405c41c0c0c6fce6b9ab0c"
+      "sha256": "4dc3d592859cee4bc2eabaa93d9cdce459aa7e2b39466b2089b003f3ed0f6c70"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bocconi from Cascata della Brusia stored route elevation profile",
+      "label": "Valbura from Cascata della Brusia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 987,
       "sha256": "0c6cef01c2630c341425ba4c02f97c88b8b1b5536c2c84b7db23057e346316dc"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bocconi from Cascata della Brusia safety information",
+      "label": "Valbura from Cascata della Brusia safety information",
       "url": "safety.json",
       "bytes": 1767,
-      "sha256": "be510ec55c83a2592a76424e385654d157ef918d82ee33d761bfe6c0ef18c437"
+      "sha256": "a514cf6c008f841515527cc4f2cc3780dfc422745267d12ee2223cad5a2dc5d6"
     }
   ]
 }

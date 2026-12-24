@@ -1,21 +1,21 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-dosso-foce-di-dosso-loop",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 1.65,
+    "routeType": "Loop",
+    "distanceKm": 3.3,
     "ascentM": 200,
-    "highestPointM": 424,
-    "expectedDuration": "50 min",
+    "highestPointM": 423,
+    "expectedDuration": "1 h 30 min",
     "difficulty": "Moderate",
     "shadePercent": 50
   },
   "trailhead": {
     "lat": 44.192502,
     "lng": 9.622228,
-    "label": "Dosso - Foce di Dosso, where path 675 starts"
+    "label": "Dosso, where path 675 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -30,18 +30,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Foce di Dosso loop from Dosso": "Anello della Foce di Dosso da Dosso",
-    "Dosso - Foce di Dosso, where path 675 starts": "Dosso - Foce di Dosso, dove parte il sentiero 675",
+    "Dosso to Foce di Dosso": "Da Dosso alla Foce di Dosso",
+    "Dosso, where path 675 starts": "Dosso, dove parte il sentiero 675",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

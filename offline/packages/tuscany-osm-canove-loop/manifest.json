@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-canove-loop",
-  "name": "Canove loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:45:48.631Z",
+  "name": "Canove to Solami",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:01:39.237Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 381255,
+  "packageBytes": 370289,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.01399,
-    "west": 11.63266,
-    "north": 44.03176,
-    "east": 11.6512
+    "south": 44.01501,
+    "west": 11.63625,
+    "north": 44.03023,
+    "east": 11.65214
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 766,
-    "edgeCount": 759,
-    "trailNodeCount": 120,
+    "nodeCount": 575,
+    "edgeCount": 567,
+    "trailNodeCount": 81,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 1.7,
-    "ascentM": 0,
+    "pointCount": 16,
+    "distanceKm": 2.1,
+    "ascentM": 80,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Canove loop OSM offline map",
+      "label": "Canove to Solami OSM offline map",
       "url": "map.svg",
-      "bytes": 213086,
-      "sha256": "ba493d708c13a9ba9e70d22d39d31bc6d2c9847b54c5fb8b4f1b3a9f30373c7c"
+      "bytes": 208465,
+      "sha256": "23b8f4b8e4a46ae030d33a7b670ed41515b0cc5a271e05fe1b676df82ebf4da1"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Canove loop route",
+      "label": "Canove to Solami route",
       "url": "route.geojson",
-      "bytes": 8934,
-      "sha256": "c8f72172281567758e672d95d5e01c8671b843a1679623ccf3b9b1dcedc39e14"
+      "bytes": 11387,
+      "sha256": "fb500433ad9831f593343a36b194385a6ecf8c5f3f7d74fe3a18af75abe29648"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Canove loop routable footpath corridor",
+      "label": "Canove to Solami routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 35589,
-      "sha256": "7c206370a16431d9e7c14bae1e1b48b353fb60e2f979b31bdc3fdffa5b12eb36"
+      "bytes": 26752,
+      "sha256": "3fef4b1cf7f22ed6e45871e9cef8ca3b4d70f2b75abdab2587d2b5e89ce2bb4f"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Canove loop stored route elevation profile",
+      "label": "Canove to Solami stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 870,
-      "sha256": "56b54a8f4adffd2f49b9c00fd74748951a3af63cd2936127fc6f12f772cc9481"
+      "bytes": 917,
+      "sha256": "375dd5025718333747bdbfa333e0fccf318569855b7e5356d1ff2a8521bc1ace"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Canove loop safety information",
+      "label": "Canove to Solami safety information",
       "url": "safety.json",
-      "bytes": 1543,
-      "sha256": "bbced7f17b9d2c1958210edc1d828f839c800759e386ac3825dca7a6131a088c"
+      "bytes": 1535,
+      "sha256": "fcd49ec4b3f290f4bb48426d2f7d7a2ad0c1cf8c2902d169df34308b98bf569f"
     }
   ]
 }

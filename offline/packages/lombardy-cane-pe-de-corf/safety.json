@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-cane-pe-de-corf",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 3.2,
-    "ascentM": 258,
-    "highestPointM": 1770,
-    "expectedDuration": "1 h 15 min",
-    "difficulty": "Hard",
+    "routeType": "Loop",
+    "distanceKm": 6.4,
+    "ascentM": 257,
+    "highestPointM": 1771,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Moderate",
     "shadePercent": 0
   },
   "trailhead": {
@@ -31,16 +31,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-10"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
+    "Cortebona from Canè": "Da Canè a Cortebona",
     "Canè, Vione, where waymarked path 9 starts": "Canè, Vione, dove parte il sentiero 9",
     "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."

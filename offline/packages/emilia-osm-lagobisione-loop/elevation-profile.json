@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-lagobisione-loop",
-  "distanceKm": 4.5,
-  "ascentM": 420,
+  "distanceKm": 5.2,
+  "ascentM": 354,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,64 +10,60 @@
       "elev": 572
     },
     {
-      "km": 0.3,
-      "elev": 594
+      "km": 0.4,
+      "elev": 604
     },
     {
-      "km": 0.7,
-      "elev": 635
+      "km": 0.8,
+      "elev": 630
     },
     {
-      "km": 1,
-      "elev": 669
+      "km": 1.2,
+      "elev": 703
     },
     {
-      "km": 1.4,
-      "elev": 760
+      "km": 1.6,
+      "elev": 794
     },
     {
-      "km": 1.7,
-      "elev": 819
+      "km": 2,
+      "elev": 871
     },
     {
-      "km": 2.1,
-      "elev": 879
+      "km": 2.4,
+      "elev": 854
     },
     {
-      "km": 2.3,
-      "elev": 860
-    },
-    {
-      "km": 2.7,
-      "elev": 817
+      "km": 2.8,
+      "elev": 853
     },
     {
       "km": 3.1,
-      "elev": 822
+      "elev": 882
     },
     {
-      "km": 3.4,
-      "elev": 855
+      "km": 3.2,
+      "elev": 876
     },
     {
-      "km": 3.7,
-      "elev": 911
+      "km": 3.6,
+      "elev": 806
     },
     {
-      "km": 4.1,
-      "elev": 932
-    },
-    {
-      "km": 4.2,
-      "elev": 937
+      "km": 4,
+      "elev": 714
     },
     {
       "km": 4.4,
-      "elev": 910
+      "elev": 633
     },
     {
-      "km": 4.5,
-      "elev": 882
+      "km": 4.8,
+      "elev": 604
+    },
+    {
+      "km": 5.2,
+      "elev": 578
     }
   ]
 }

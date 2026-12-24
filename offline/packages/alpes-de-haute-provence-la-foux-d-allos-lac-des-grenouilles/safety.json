@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 3.9,
-    "ascentM": 273,
-    "highestPointM": 2026,
-    "expectedDuration": "1 h 30 min",
+    "routeType": "Loop",
+    "distanceKm": 7.7,
+    "ascentM": 333,
+    "highestPointM": 2023,
+    "expectedDuration": "2 h 50 min",
     "difficulty": "Hard",
     "shadePercent": 31
   },
@@ -30,16 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-15",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
+    "Lac des Grenouilles from La Foux d'Allos": "Da La Foux d'Allos al Lac des Grenouilles",
     "La Foux d'Allos, Allos, where the waymarked path starts": "La Foux d'Allos, Allos, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

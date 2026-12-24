@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-germagnano-loop",
-  "name": "Germagnano loop",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:39:01.190Z",
+  "name": "Germagnano to La Spinella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:56:56.361Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310275,
+  "packageBytes": 323620,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.61116,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 1053,
     "edgeCount": 1056,
-    "trailNodeCount": 152,
+    "trailNodeCount": 146,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 3,
-    "ascentM": 296,
+    "pointCount": 16,
+    "distanceKm": 6,
+    "ascentM": 392,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Germagnano loop OSM offline map",
+      "label": "Germagnano to La Spinella OSM offline map",
       "url": "map.svg",
-      "bytes": 124274,
-      "sha256": "cd6d8b695812e96efb775b0f31e6f4af1828bfdb2f55395036a16a8d8c17fd85"
+      "bytes": 128082,
+      "sha256": "ac7600911f39e746db2d3cbc710107cbbcedc7f13a08fa19ffbbffcd9b265508"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Germagnano loop route",
+      "label": "Germagnano to La Spinella route",
       "url": "route.geojson",
-      "bytes": 10573,
-      "sha256": "7b3eba94d4ec68369a8777b4c0020f5801d57cbc5668e00c3cad0332ddeff3c2"
+      "bytes": 20073,
+      "sha256": "d12866b401d922f45a5f13ceb05f6b95d29889a31ed76e080aa1d61a755ea426"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Germagnano loop routable footpath corridor",
+      "label": "Germagnano to La Spinella routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 51760,
-      "sha256": "0159e570eab77d428fdeb3e808a8b21895828f2c74852301e57369356e856e33"
+      "bytes": 51736,
+      "sha256": "298d60edc4f7fa98a167ba83b5a43eeca2f4243844df479dcffec762543bd59d"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Germagnano loop stored route elevation profile",
+      "label": "Germagnano to La Spinella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 876,
-      "sha256": "f4cc7011cf817ddf1ab167db3d5b130ae86a7fb9ce3a40b0843c30b9cf99d4eb"
+      "bytes": 923,
+      "sha256": "e9804963b0935d32b837255f410ecaffc24c0d0247d1f024daac7db4c9fc3e38"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Germagnano loop safety information",
+      "label": "Germagnano to La Spinella safety information",
       "url": "safety.json",
-      "bytes": 1559,
-      "sha256": "b2d3a7e9d3c1860b7ee505d7b5d7615a79c3ba42515c552fbd06900cc9998d44"
+      "bytes": 1573,
+      "sha256": "92b9f2122721962d0bf1445511a9e0f1a0efc8cbde6bf3c94d663e1d2fc41530"
     }
   ]
 }

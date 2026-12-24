@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cerreto-maggio-sella-delle-colline",
-  "name": "Cerreto Maggio loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:03.987Z",
+  "name": "Cerreto Maggio to Sella delle Colline",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:37:02.799Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 781458,
+  "packageBytes": 827463,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86262,
-    "west": 11.23178,
+    "west": 11.23191,
     "north": 43.89488,
-    "east": 11.26536
+    "east": 11.26549
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4746,
-    "edgeCount": 4780,
-    "trailNodeCount": 550,
+    "nodeCount": 4745,
+    "edgeCount": 4779,
+    "trailNodeCount": 547,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
-    "distanceKm": 5.9,
-    "ascentM": 333,
+    "pointCount": 17,
+    "distanceKm": 11.8,
+    "ascentM": 342,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cerreto Maggio loop OSM offline map",
+      "label": "Cerreto Maggio to Sella delle Colline OSM offline map",
       "url": "map.svg",
-      "bytes": 392255,
-      "sha256": "91ac963760ea4d6101fe60ecd4d8313c2578e2be5d6c78327be5361fcd3355bf"
+      "bytes": 406067,
+      "sha256": "e06103c6cef4b437f5c04c9d978882e8b228ae7b0afea06b0cdd8236845a63ad"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cerreto Maggio loop route",
+      "label": "Cerreto Maggio to Sella delle Colline route",
       "url": "route.geojson",
-      "bytes": 32902,
-      "sha256": "88a99a2e3e055bab0e30ea9bd0cca8787cb8443fd867079a1a00db9940b22766"
+      "bytes": 64988,
+      "sha256": "eee021f258a880e61244249f7b767008e8081c61b57ed178cda65aff09b78ecc"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cerreto Maggio loop routable footpath corridor",
+      "label": "Cerreto Maggio to Sella delle Colline routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 232530,
-      "sha256": "faa6028f8c88e35f6c94555d990c92d6f5cc0613b89841e02a45cfacf54e7af9"
+      "bytes": 232549,
+      "sha256": "86ae5bd9831f2554864f032b89effde69fefbbc9c10f99ebff1a780b67410a9c"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cerreto Maggio loop stored route elevation profile",
+      "label": "Cerreto Maggio to Sella delle Colline stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 943,
-      "sha256": "df2bd595dd671aa3e12d764fb8dde1108e8089dfa9486c90b8a79cea681542c7"
+      "bytes": 996,
+      "sha256": "2c90b3300aa2194e5b1cf2752bc8ef5435c7eba4fef0b4156afae5ee33472523"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Cerreto Maggio loop safety information",
+      "label": "Cerreto Maggio to Sella delle Colline safety information",
       "url": "safety.json",
-      "bytes": 1595,
-      "sha256": "0a8a746d7d345360448d9a00cf1c1ebd8b55fd0d06d251e5aae9d2c2833bbd59"
+      "bytes": 1630,
+      "sha256": "3c306461a3839c1016fbe1e264e8ce365e1b3703637cbf3f8cb947b34b8755ac"
     }
   ]
 }

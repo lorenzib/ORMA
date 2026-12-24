@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-cappellazzi-gorro-sud-830a",
-  "name": "Gorro Sud from Cappellazzi",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:02:53.716Z",
+  "name": "Riola from Cappellazzi",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:26:49.157Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 323435,
+  "packageBytes": 323415,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.50984,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Gorro Sud from Cappellazzi OSM offline map",
+      "label": "Riola from Cappellazzi OSM offline map",
       "url": "map.svg",
-      "bytes": 127638,
-      "sha256": "bfb77a7c05947607c8ad228eb0ea4fd1397043fad0d3c287355892cfa2aefe22"
+      "bytes": 127630,
+      "sha256": "9c4b3efc1309be3b71b5dbe6ffd12cee72fb73ee8503be8d38ae2ee0a7c7ab84"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Gorro Sud from Cappellazzi route",
+      "label": "Riola from Cappellazzi route",
       "url": "route.geojson",
-      "bytes": 22054,
-      "sha256": "3b46ce10bd3c407855d66efe3f64fcda1bc27f302e29c6d5c700b878a5fd26f8"
+      "bytes": 22050,
+      "sha256": "258af0caa39ba0bd9ce1788487bc762d94d3af4b894e4c2bd42b617c760a4168"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Gorro Sud from Cappellazzi routable footpath corridor",
+      "label": "Riola from Cappellazzi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 49981,
-      "sha256": "06b798ca0b6cde453ebf9909e707178bf0a16604e7ba68f402e938f1ba787a84"
+      "sha256": "abb9cd56163de316956b106c50199a363da5306441eb254e32849f0a43a65ba0"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Gorro Sud from Cappellazzi stored route elevation profile",
+      "label": "Riola from Cappellazzi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 925,
       "sha256": "2bfc0c5619b26cabe980331ae1348f3893efb6c303cd874eaf6ee02e2e2a1c95"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Gorro Sud from Cappellazzi safety information",
+      "label": "Riola from Cappellazzi safety information",
       "url": "safety.json",
-      "bytes": 1604,
-      "sha256": "e9c185eab86e0269d2cb96069f8f5dcbd394eb33787866370e8cc372b6619ee6"
+      "bytes": 1596,
+      "sha256": "7ec4c33ffef9c1dfad59ae1349dfc8b5e99bc5ee5187b5e0fbd5e5d4082cf63c"
     }
   ]
 }

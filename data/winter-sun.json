@@ -144,7 +144,7 @@
     "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles": {
       "hours": 5.7,
       "noSunShare": 0,
-      "points": 17
+      "points": 20
     },
     "alpes-de-haute-provence-les-metairies": {
       "hours": 4.9,
@@ -162,7 +162,7 @@
       "points": 20
     },
     "alpes-de-haute-provence-villard-bas-rochecline-2-415-m": {
-      "hours": 5.6,
+      "hours": 5.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -1429,7 +1429,7 @@
     "apennines-campitello-round-185": {
       "hours": 5.9,
       "noSunShare": 0,
-      "points": 18
+      "points": 20
     },
     "apennines-campodiegoli-passo-croce-d-appennino-126": {
       "hours": 4.1,
@@ -1452,8 +1452,8 @@
       "points": 20
     },
     "apennines-caprareccia-round-116": {
-      "hours": 5.9,
-      "noSunShare": 0.05,
+      "hours": 4.7,
+      "noSunShare": 0.2,
       "points": 20
     },
     "apennines-cariseto-casale-135": {
@@ -1697,7 +1697,7 @@
       "points": 20
     },
     "apennines-forcatura-round-216": {
-      "hours": 7.2,
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -1922,7 +1922,7 @@
       "points": 20
     },
     "apennines-piastra-di-varsi-round-813": {
-      "hours": 6.3,
+      "hours": 4.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2012,7 +2012,7 @@
       "points": 20
     },
     "apennines-san-lorenzo-round-181": {
-      "hours": 5.8,
+      "hours": 5.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2112,7 +2112,7 @@
       "points": 20
     },
     "apennines-tre-croci-round-141": {
-      "hours": 7.5,
+      "hours": 7.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2142,7 +2142,7 @@
       "points": 20
     },
     "apennines-varano-round-svc": {
-      "hours": 6.5,
+      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2162,9 +2162,9 @@
       "points": 20
     },
     "apuane-osm-azzano-cava-delle-cervaiole": {
-      "hours": 6.9,
+      "hours": 6.5,
       "noSunShare": 0,
-      "points": 13
+      "points": 20
     },
     "apuane-osm-basati-minazzana": {
       "hours": 6.9,
@@ -2209,7 +2209,7 @@
     "apuane-osm-fivizzano-chiesina-tergagliana": {
       "hours": 6.8,
       "noSunShare": 0,
-      "points": 12
+      "points": 20
     },
     "apuane-osm-fornovolasco-foce-di-valli": {
       "hours": 4.1,
@@ -2227,9 +2227,9 @@
       "points": 20
     },
     "apuane-osm-giucano-localita-la-vagina": {
-      "hours": 5.7,
-      "noSunShare": 0.08,
-      "points": 12
+      "hours": 5.1,
+      "noSunShare": 0.2,
+      "points": 20
     },
     "apuane-osm-gragnola-equi-terme": {
       "hours": 5.9,
@@ -2339,7 +2339,7 @@
     "apuane-osm-vergemoli-le-rocchette-loop": {
       "hours": 6.8,
       "noSunShare": 0,
-      "points": 10
+      "points": 18
     },
     "apuane-osm-vinca-foce-di-giovo": {
       "hours": 5.6,
@@ -4072,9 +4072,9 @@
       "points": 7
     },
     "emilia-osm-lagobisione-loop": {
-      "hours": 6.1,
-      "noSunShare": 0.11,
-      "points": 19
+      "hours": 5,
+      "noSunShare": 0.2,
+      "points": 20
     },
     "emilia-osm-lagoni-rocca-pumaccioletto": {
       "hours": 5.7,
@@ -4112,9 +4112,9 @@
       "points": 11
     },
     "emilia-osm-prato-spilla-lago-verdarolo": {
-      "hours": 5,
+      "hours": 4.9,
       "noSunShare": 0,
-      "points": 8
+      "points": 14
     },
     "emilia-osm-prato-spilla-monte-sillara": {
       "hours": 5.3,
@@ -7037,7 +7037,7 @@
       "points": 20
     },
     "liguria-osm-arenzano-sentiero-inglesi-loop": {
-      "hours": 8.2,
+      "hours": 8.3,
       "noSunShare": 0,
       "points": 20
     },
@@ -7079,7 +7079,7 @@
     "liguria-osm-bastia-bric-ciappe-loop": {
       "hours": 8.1,
       "noSunShare": 0,
-      "points": 12
+      "points": 20
     },
     "liguria-osm-bastremoli-sella-del-monte-croce": {
       "hours": 7.5,
@@ -7242,7 +7242,7 @@
       "points": 20
     },
     "liguria-osm-case-palazzo-monte-croce-loop": {
-      "hours": 7.9,
+      "hours": 8,
       "noSunShare": 0,
       "points": 20
     },
@@ -7354,7 +7354,7 @@
     "liguria-osm-dosso-foce-di-dosso-loop": {
       "hours": 6.9,
       "noSunShare": 0,
-      "points": 8
+      "points": 15
     },
     "liguria-osm-due-ponti-passo-della-rocca": {
       "hours": 6.7,
@@ -7432,9 +7432,9 @@
       "points": 16
     },
     "liguria-osm-l-ago-monte-pistone-loop": {
-      "hours": 6.7,
+      "hours": 6.5,
       "noSunShare": 0,
-      "points": 19
+      "points": 20
     },
     "liguria-osm-la-chiappa-stra": {
       "hours": 7.1,
@@ -7577,7 +7577,7 @@
       "points": 20
     },
     "liguria-osm-olmarello-monticello-loop": {
-      "hours": 8.2,
+      "hours": 8,
       "noSunShare": 0,
       "points": 20
     },
@@ -7589,7 +7589,7 @@
     "liguria-osm-panaceto-boscaccio-loop": {
       "hours": 6.2,
       "noSunShare": 0,
-      "points": 8
+      "points": 14
     },
     "liguria-osm-pannesi-colle-del-bado": {
       "hours": 5.3,
@@ -7834,7 +7834,7 @@
     "liguria-osm-san-nicolo-castellaro-loop": {
       "hours": 7.7,
       "noSunShare": 0,
-      "points": 11
+      "points": 20
     },
     "liguria-osm-san-pietro-di-masone-sella-ovest-del-bric-del-terma": {
       "hours": 7.2,
@@ -7934,7 +7934,7 @@
     "liguria-osm-torpiana-costa-cavallara-loop": {
       "hours": 8,
       "noSunShare": 0,
-      "points": 16
+      "points": 20
     },
     "liguria-osm-torpiana-foce-di-cavagina": {
       "hours": 7.7,
@@ -8627,9 +8627,9 @@
       "points": 20
     },
     "lombardy-cane-pe-de-corf": {
-      "hours": 5.2,
+      "hours": 5.3,
       "noSunShare": 0,
-      "points": 14
+      "points": 20
     },
     "lombardy-canzanica-pozza-di-ducone": {
       "hours": 6.1,
@@ -8683,8 +8683,8 @@
     },
     "lombardy-caricatore-sentiero-della-valle-gandine": {
       "hours": 4.5,
-      "noSunShare": 0.11,
-      "points": 18
+      "noSunShare": 0.05,
+      "points": 19
     },
     "lombardy-carolo-san-gregorio": {
       "hours": 1,
@@ -8732,8 +8732,8 @@
       "points": 20
     },
     "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini": {
-      "hours": 5.5,
-      "noSunShare": 0.15,
+      "hours": 5.6,
+      "noSunShare": 0.1,
       "points": 20
     },
     "lombardy-cascina-oro-ceppo-della-forcola": {
@@ -9062,8 +9062,8 @@
       "points": 20
     },
     "lombardy-crocetta-percorso-dell-acqua": {
-      "hours": 2.6,
-      "noSunShare": 0.2,
+      "hours": 2.8,
+      "noSunShare": 0.15,
       "points": 20
     },
     "lombardy-cuasso-al-monte-bocchetta-dei-frati": {
@@ -10087,7 +10087,7 @@
       "points": 20
     },
     "lombardy-osm-cornalba-loop": {
-      "hours": 6.6,
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 20
     },
@@ -10177,9 +10177,9 @@
       "points": 20
     },
     "lombardy-osm-san-gregorio-colle-del-giogo": {
-      "hours": 7.4,
+      "hours": 7.5,
       "noSunShare": 0,
-      "points": 10
+      "points": 18
     },
     "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro": {
       "hours": 8,
@@ -10207,8 +10207,8 @@
       "points": 20
     },
     "lombardy-osm-vall-alta-albino-loop": {
-      "hours": 5.5,
-      "noSunShare": 0,
+      "hours": 5.3,
+      "noSunShare": 0.05,
       "points": 20
     },
     "lombardy-osm-valsecca-pertus": {
@@ -10747,7 +10747,7 @@
       "points": 20
     },
     "lombardy-roncacci-sentiero-dei-cervi": {
-      "hours": 4.1,
+      "hours": 4.4,
       "noSunShare": 0.15,
       "points": 20
     },
@@ -18007,7 +18007,7 @@
       "points": 20
     },
     "prossedi-osmcai-739-fontana-dei-papi-prossedi": {
-      "hours": 7.6,
+      "hours": 7.4,
       "noSunShare": 0,
       "points": 20
     },
@@ -21177,9 +21177,9 @@
       "points": 20
     },
     "tuscany-osm-alpe-di-cavarzano-loop": {
-      "hours": 5.9,
+      "hours": 6,
       "noSunShare": 0,
-      "points": 10
+      "points": 18
     },
     "tuscany-osm-alpe-di-vitigliano-vitigliano": {
       "hours": 7.3,
@@ -21212,7 +21212,7 @@
       "points": 20
     },
     "tuscany-osm-biagioni-casoni": {
-      "hours": 4.8,
+      "hours": 4,
       "noSunShare": 0,
       "points": 20
     },
@@ -21222,9 +21222,9 @@
       "points": 20
     },
     "tuscany-osm-biforco-ponte-di-camurano": {
-      "hours": 6.5,
+      "hours": 6.6,
       "noSunShare": 0,
-      "points": 12
+      "points": 20
     },
     "tuscany-osm-buti-piavola": {
       "hours": 7.1,
@@ -21252,14 +21252,14 @@
       "points": 20
     },
     "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina": {
-      "hours": 6.3,
+      "hours": 6.4,
       "noSunShare": 0,
-      "points": 14
+      "points": 20
     },
     "tuscany-osm-canove-loop": {
-      "hours": 7,
+      "hours": 7.1,
       "noSunShare": 0,
-      "points": 8
+      "points": 10
     },
     "tuscany-osm-cantagallo-cerliano": {
       "hours": 6.2,
@@ -21307,9 +21307,9 @@
       "points": 20
     },
     "tuscany-osm-casoli-lucchio": {
-      "hours": 1.8,
-      "noSunShare": 0.39,
-      "points": 18
+      "hours": 2,
+      "noSunShare": 0.3,
+      "points": 20
     },
     "tuscany-osm-castagno-d-andrea-il-casone": {
       "hours": 4.7,
@@ -21317,9 +21317,9 @@
       "points": 19
     },
     "tuscany-osm-castello-di-valenzano-il-casotto": {
-      "hours": 7.6,
+      "hours": 7.7,
       "noSunShare": 0,
-      "points": 19
+      "points": 20
     },
     "tuscany-osm-castelmaggiore-campo-di-croce-cai-133": {
       "hours": 7.3,
@@ -21342,8 +21342,8 @@
       "points": 20
     },
     "tuscany-osm-cerreto-maggio-sella-delle-colline": {
-      "hours": 6.2,
-      "noSunShare": 0.05,
+      "hours": 6,
+      "noSunShare": 0.1,
       "points": 20
     },
     "tuscany-osm-certosa-di-calci-prato-a-giovo": {
@@ -21452,7 +21452,7 @@
       "points": 20
     },
     "tuscany-osm-gattaia-colla-di-casaglia": {
-      "hours": 7.9,
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -21479,7 +21479,7 @@
     "tuscany-osm-germagnano-loop": {
       "hours": 7.4,
       "noSunShare": 0,
-      "points": 14
+      "points": 20
     },
     "tuscany-osm-giogo-di-corella-corella": {
       "hours": 7.8,
@@ -21622,7 +21622,7 @@
       "points": 20
     },
     "tuscany-osm-moraduccio-loop": {
-      "hours": 4.6,
+      "hours": 4.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -21644,7 +21644,7 @@
     "tuscany-osm-ospedaletto-foce-a-giovo": {
       "hours": 7.3,
       "noSunShare": 0,
-      "points": 12
+      "points": 20
     },
     "tuscany-osm-palazzo-del-pero-crocina": {
       "hours": 7.7,
@@ -21802,9 +21802,9 @@
       "points": 20
     },
     "tuscany-osm-rifugio-casentini-fontana-a-troghi": {
-      "hours": 6.3,
-      "noSunShare": 0.06,
-      "points": 18
+      "hours": 6.2,
+      "noSunShare": 0.1,
+      "points": 20
     },
     "tuscany-osm-rigutino-monte-lignano": {
       "hours": 8.6,
@@ -21832,7 +21832,7 @@
       "points": 20
     },
     "tuscany-osm-salutio-loop": {
-      "hours": 7.9,
+      "hours": 7.8,
       "noSunShare": 0,
       "points": 20
     },
@@ -21937,7 +21937,7 @@
       "points": 20
     },
     "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta": {
-      "hours": 5.4,
+      "hours": 5.2,
       "noSunShare": 0,
       "points": 20
     },
@@ -22002,7 +22002,7 @@
       "points": 13
     },
     "tuscany-osm-vetricia-monte-altaretto": {
-      "hours": 7.4,
+      "hours": 7.5,
       "noSunShare": 0,
       "points": 20
     },

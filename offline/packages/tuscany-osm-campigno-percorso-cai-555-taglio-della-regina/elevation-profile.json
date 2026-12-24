@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
-  "distanceKm": 3.2,
-  "ascentM": 441,
+  "distanceKm": 6.4,
+  "ascentM": 477,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,60 +10,64 @@
       "elev": 607
     },
     {
-      "km": 0.3,
-      "elev": 650
-    },
-    {
       "km": 0.5,
       "elev": 684
-    },
-    {
-      "km": 0.7,
-      "elev": 699
     },
     {
       "km": 1,
       "elev": 747
     },
     {
-      "km": 1.2,
-      "elev": 814
-    },
-    {
       "km": 1.5,
-      "elev": 870
-    },
-    {
-      "km": 1.7,
-      "elev": 907
+      "elev": 868
     },
     {
       "km": 2,
       "elev": 942
     },
     {
-      "km": 2.2,
-      "elev": 965
-    },
-    {
-      "km": 2.5,
-      "elev": 989
-    },
-    {
-      "km": 2.7,
-      "elev": 1022
+      "km": 2.4,
+      "elev": 985
     },
     {
       "km": 2.9,
+      "elev": 1046
+    },
+    {
+      "km": 3.4,
+      "elev": 1020
+    },
+    {
+      "km": 3.5,
       "elev": 1048
     },
     {
-      "km": 3,
-      "elev": 1041
+      "km": 3.8,
+      "elev": 1008
     },
     {
-      "km": 3.2,
-      "elev": 1007
+      "km": 4.3,
+      "elev": 964
+    },
+    {
+      "km": 4.8,
+      "elev": 893
+    },
+    {
+      "km": 5.3,
+      "elev": 789
+    },
+    {
+      "km": 5.8,
+      "elev": 693
+    },
+    {
+      "km": 6.3,
+      "elev": 622
+    },
+    {
+      "km": 6.4,
+      "elev": 607
     }
   ]
 }
