@@ -1,0 +1,15 @@
+// piedmont-zagro-monte-avigno in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 754 from Zagro up through the woods past Chiesa di San Giovanni Battista, Piana della Mescia and Passo di Cambocciolo to Monte Avigno, and back the same way": "il sentiero 754 da Zagro nel bosco passando per Chiesa di San Giovanni Battista, Piana della Mescia e Passo di Cambocciolo fino al Monte Avigno, e ritorno per la stessa via",
+  "Waymarked path 754 from Zagro up through the woods past Chiesa di San Giovanni Battista, Piana della Mescia and Passo di Cambocciolo to Monte Avigno, and back the same way: 8.4 km there and back with 445 m of climb, about 3 h 25.": "Il sentiero 754 da Zagro nel bosco passando per Chiesa di San Giovanni Battista, Piana della Mescia e Passo di Cambocciolo fino al Monte Avigno, e ritorno per la stessa via: 8,4 km andata e ritorno con 445 m di dislivello, circa 3 h 25.",
+  "Start at Zagro: 4.2 km and about 445 m up to Monte Avigno, then the same way back, about 3 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Zagro: 4,2 km e circa 445 m di salita fino al Monte Avigno, poi ritorno per la stessa via, circa 3 h 25 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 1.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Zagro, Cellio con Breia, where waymarked path 754 starts": "Zagro, Cellio con Breia, dove parte il sentiero 754",
+  "Route map of Monte Avigno from Zagro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zagro al Monte Avigno: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Zagro (Cellio con Breia), at about 667 m. The red and white signs for waymarked path 754 start here.": "Parti da Zagro (Cellio con Breia), a circa 667 m. Qui partono i segnavia bianco-rossi del sentiero 754.",
+  "Follow the signs for waymarked path 754 past Chiesa di San Giovanni Battista, Piana della Mescia and Passo di Cambocciolo to Monte Avigno. Come back the same way.": "Segui i segnavia del sentiero 754 passando per Chiesa di San Giovanni Battista, Piana della Mescia e Passo di Cambocciolo fino al Monte Avigno. Torna per la stessa via.",
+  "Waymarked path 754 signs at Zagro; Chiesa di San Giovanni Battista; Piana della Mescia; Passo di Cambocciolo; Monte Avigno; back the same way.": "Segnavia del sentiero 754 a Zagro; Chiesa di San Giovanni Battista; Piana della Mescia; Passo di Cambocciolo; Monte Avigno; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

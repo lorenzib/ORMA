@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 130 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 130 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Staffa, Macugnaga, where waymarked path B36 starts": "Staffa, Macugnaga, dove parte il sentiero B36",
-  "Route map of Macugnaga from Staffa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Staffa a Macugnaga: il tracciato e la salita, disegnati da ORMA",
+  "An old stone alp hut on a green slope, with larches and snowy peaks on the horizon": "Una vecchia baita d'alpeggio in pietra su un pendio verde, con larici e cime innevate all'orizzonte",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Staffa (Macugnaga), at about 1,308 m; there is a car park. The red and white signs for waymarked path B36 start here.": "Parti da Staffa (Macugnaga), a circa 1.308 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B36.",
   "Follow the signs for waymarked path B36 past Alpe Meccia and Alpe Sonobierg to Macugnaga. Come back the same way.": "Segui i segnavia del sentiero B36 passando per Alpe Meccia e Alpe Sonobierg fino a Macugnaga. Torna per la stessa via.",
   "Waymarked path B36 signs at Staffa; Alpe Meccia; Alpe Sonobierg; Macugnaga; back the same way.": "Segnavia del sentiero B36 a Staffa; Alpe Meccia; Alpe Sonobierg; Macugnaga; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Alpe Sonobierg above Macugnaga": "L'Alpe Sonobierg sopra Macugnaga"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Moissière, Ancelle, where the waymarked path starts": "Moissière, Ancelle, dove parte il sentiero segnato",
-  "Route map of La Pinouse from Moissière: its line and its climb, drawn by ORMA": "Mappa del percorso Da Moissière a La Pinouse: il tracciato e la salita, disegnati da ORMA",
+  "An earth path turning between pines, with wooden and yellow signposts on a small bank": "Un sentiero di terra che gira tra i pini, con cartelli di legno e gialli su un piccolo rialzo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Moissière (Ancelle), at about 1,527 m. The yellow waymarks for the waymarked path start here.": "Parti da Moissière (Ancelle), a circa 1.527 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Pinouse. The path climbs about 160 m to La Pinouse, at about 1,685 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Pinouse. Si sale di circa 160 m fino a La Pinouse, a circa 1.685 m. Torna per la stessa via.",
   "The waymarked path signs at Moissière; La Pinouse; back the same way.": "Segnavia del sentiero segnato a Moissière; La Pinouse; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A path junction in the woods below La Pinouse": "Un bivio nel bosco sotto La Pinouse"
 });

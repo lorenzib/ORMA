@@ -1,0 +1,16 @@
+// piedmont-cadiano-sella-di-camplasco in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 501 from Cadiano up through woods and clearings past Sant'Antonio Abate, Pian d'Astrè, Oro Negro and Alpe Calchera to Sella di Camplasco, and back the same way": "il sentiero 501 da Cadiano tra boschi e radure passando per Sant'Antonio Abate, Pian d'Astrè, Oro Negro e Alpe Calchera fino alla Sella di Camplasco, e ritorno per la stessa via",
+  "Waymarked path 501 from Cadiano up through woods and clearings past Sant'Antonio Abate, Pian d'Astrè, Oro Negro and Alpe Calchera to Sella di Camplasco, and back the same way: 5.4 km there and back with 471 m of climb, about 3 h 10.": "Il sentiero 501 da Cadiano tra boschi e radure passando per Sant'Antonio Abate, Pian d'Astrè, Oro Negro e Alpe Calchera fino alla Sella di Camplasco, e ritorno per la stessa via: 5,4 km andata e ritorno con 471 m di dislivello, circa 3 h 10.",
+  "Start at Cadiano: 2.7 km and about 413 m up to Sella di Camplasco, then the same way back, about 3 h 10 in all, measured by ORMA. Part shaded, part open.": "Parti da Cadiano: 2,7 km e circa 413 m di salita fino alla Sella di Camplasco, poi ritorno per la stessa via, circa 3 h 10 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 5.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Cadiano, Cervatto, where waymarked path 501 starts": "Cadiano, Cervatto, dove parte il sentiero 501",
+  "Route map of Sella di Camplasco from Cadiano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadiano alla Sella di Camplasco: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Cadiano (Cervatto), at about 1,023 m. The red and white signs for waymarked path 501 start here.": "Parti da Cadiano (Cervatto), a circa 1.023 m. Qui partono i segnavia bianco-rossi del sentiero 501.",
+  "Follow the signs for waymarked path 501 past Sant'Antonio Abate, Pian d'Astrè, Oro Negro and Alpe Calchera to Sella di Camplasco. Come back the same way.": "Segui i segnavia del sentiero 501 passando per Sant'Antonio Abate, Pian d'Astrè, Oro Negro e Alpe Calchera fino alla Sella di Camplasco. Torna per la stessa via.",
+  "Waymarked path 501 signs at Cadiano; Sant'Antonio Abate; Pian d'Astrè; Oro Negro; Alpe Calchera; Sella di Camplasco; back the same way.": "Segnavia del sentiero 501 a Cadiano; Sant'Antonio Abate; Pian d'Astrè; Oro Negro; Alpe Calchera; Sella di Camplasco; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

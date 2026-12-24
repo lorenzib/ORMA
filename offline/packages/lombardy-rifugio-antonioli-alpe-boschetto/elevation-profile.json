@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rifugio-antonioli-alpe-boschetto",
+  "distanceKm": 7.1,
+  "ascentM": 582,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1795
+    },
+    {
+      "km": 0.2,
+      "elev": 1789
+    },
+    {
+      "km": 0.5,
+      "elev": 1864
+    },
+    {
+      "km": 1.1,
+      "elev": 1973
+    },
+    {
+      "km": 1.6,
+      "elev": 2132
+    },
+    {
+      "km": 2.2,
+      "elev": 2215
+    },
+    {
+      "km": 2.7,
+      "elev": 2243
+    },
+    {
+      "km": 3.2,
+      "elev": 2139
+    },
+    {
+      "km": 3.7,
+      "elev": 2113
+    },
+    {
+      "km": 4.2,
+      "elev": 2225
+    },
+    {
+      "km": 4.6,
+      "elev": 2247
+    },
+    {
+      "km": 4.8,
+      "elev": 2226
+    },
+    {
+      "km": 5.3,
+      "elev": 2168
+    },
+    {
+      "km": 5.8,
+      "elev": 2032
+    },
+    {
+      "km": 6.4,
+      "elev": 1887
+    },
+    {
+      "km": 6.9,
+      "elev": 1791
+    },
+    {
+      "km": 7.1,
+      "elev": 1795
+    }
+  ]
+}

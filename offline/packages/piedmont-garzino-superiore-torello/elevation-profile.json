@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-garzino-superiore-torello",
+  "distanceKm": 6.3,
+  "ascentM": 368,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1285
+    },
+    {
+      "km": 0.5,
+      "elev": 1315
+    },
+    {
+      "km": 1,
+      "elev": 1398
+    },
+    {
+      "km": 1.4,
+      "elev": 1474
+    },
+    {
+      "km": 1.6,
+      "elev": 1513
+    },
+    {
+      "km": 2,
+      "elev": 1499
+    },
+    {
+      "km": 2.4,
+      "elev": 1479
+    },
+    {
+      "km": 2.9,
+      "elev": 1407
+    },
+    {
+      "km": 3.3,
+      "elev": 1403
+    },
+    {
+      "km": 3.8,
+      "elev": 1446
+    },
+    {
+      "km": 4.3,
+      "elev": 1494
+    },
+    {
+      "km": 4.7,
+      "elev": 1511
+    },
+    {
+      "km": 5.2,
+      "elev": 1416
+    },
+    {
+      "km": 5.7,
+      "elev": 1344
+    },
+    {
+      "km": 6.2,
+      "elev": 1276
+    },
+    {
+      "km": 6.3,
+      "elev": 1285
+    }
+  ]
+}

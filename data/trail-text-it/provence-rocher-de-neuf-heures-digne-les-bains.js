@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi",
   "Steep forest and mountain path": "Sentiero ripido nel bosco e in montagna",
   "The Rue de Pied Cocu in Digne-les-Bains (Digne-les-Bains), the published start": "La Rue de Pied Cocu a Digne-les-Bains (Digne-les-Bains), la partenza ufficiale",
-  "Route map of Rocher de Neuf Heures from Digne-les-Bains: its line and its climb, drawn by ORMA": "Mappa del percorso Rocher de Neuf Heures da Digne-les-Bains: il tracciato e la salita, disegnati da ORMA",
+  "A narrow earth path across a steep grassy slope, with a rocky crest and green hills beyond": "Uno stretto sentiero di terra su un ripido pendio erboso, con una cresta rocciosa e colline verdi oltre",
   "Partly shaded: the forest at the bottom gives shade, the upper slopes and the summit are open.": "Ombra in parte: il bosco in basso fa ombra, i pendii alti e la cima sono aperti.",
   "Start in the Rue de Pied Cocu in Digne-les-Bains (632 m), the board’s start.": "Parti dalla Rue de Pied Cocu a Digne-les-Bains (632 m), la partenza indicata dal Département.",
   "From the Rue de Pied Cocu, climb a few steps and take the path that goes up through the forest. Higher up the trees thin out and the view opens. At the top of the Rocher de Neuf Heures (867 m) there is a wide view over Digne-les-Bains and the Bléone valley. Come back down the same way.": "Dalla Rue de Pied Cocu sali qualche gradino e prendi il sentiero che sale nel bosco. Più in alto gli alberi si diradano e la vista si apre. In cima al Rocher de Neuf Heures (867 m) c’è un’ampia vista su Digne-les-Bains e sulla valle della Bléone. Scendi per la stessa strada.",
   "Steps from the Rue de Pied Cocu; path up through the forest; open slopes to the Rocher de Neuf Heures; back the same way.": "Gradini dalla Rue de Pied Cocu; sentiero su nel bosco; pendii aperti fino al Rocher de Neuf Heures; ritorno per la stessa strada.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path to the Rocher de Neuf Heures above Digne": "Il sentiero per il Rocher de Neuf Heures sopra Digne"
 });

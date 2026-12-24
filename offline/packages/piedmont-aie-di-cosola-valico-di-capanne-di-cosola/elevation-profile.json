@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-aie-di-cosola-valico-di-capanne-di-cosola",
+  "distanceKm": 11.4,
+  "ascentM": 680,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 991
+    },
+    {
+      "km": 0.9,
+      "elev": 1139
+    },
+    {
+      "km": 1.7,
+      "elev": 1312
+    },
+    {
+      "km": 2.6,
+      "elev": 1422
+    },
+    {
+      "km": 3.5,
+      "elev": 1514
+    },
+    {
+      "km": 4.4,
+      "elev": 1494
+    },
+    {
+      "km": 4.9,
+      "elev": 1540
+    },
+    {
+      "km": 5.2,
+      "elev": 1519
+    },
+    {
+      "km": 5.9,
+      "elev": 1507
+    },
+    {
+      "km": 6.8,
+      "elev": 1506
+    },
+    {
+      "km": 7.7,
+      "elev": 1520
+    },
+    {
+      "km": 8.6,
+      "elev": 1476
+    },
+    {
+      "km": 9.4,
+      "elev": 1353
+    },
+    {
+      "km": 10.3,
+      "elev": 1177
+    },
+    {
+      "km": 11.2,
+      "elev": 1050
+    },
+    {
+      "km": 11.4,
+      "elev": 991
+    }
+  ]
+}

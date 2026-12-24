@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-serro-colla-del-prel",
+  "distanceKm": 14.7,
+  "ascentM": 787,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 877
+    },
+    {
+      "km": 1.1,
+      "elev": 962
+    },
+    {
+      "km": 2.2,
+      "elev": 1101
+    },
+    {
+      "km": 3.4,
+      "elev": 1212
+    },
+    {
+      "km": 4.5,
+      "elev": 1299
+    },
+    {
+      "km": 5.6,
+      "elev": 1389
+    },
+    {
+      "km": 6.7,
+      "elev": 1539
+    },
+    {
+      "km": 7.3,
+      "elev": 1612
+    },
+    {
+      "km": 7.6,
+      "elev": 1577
+    },
+    {
+      "km": 8.7,
+      "elev": 1447
+    },
+    {
+      "km": 9.8,
+      "elev": 1336
+    },
+    {
+      "km": 11,
+      "elev": 1232
+    },
+    {
+      "km": 12.1,
+      "elev": 1128
+    },
+    {
+      "km": 13.2,
+      "elev": 1026
+    },
+    {
+      "km": 14.3,
+      "elev": 897
+    },
+    {
+      "km": 14.7,
+      "elev": 877
+    }
+  ]
+}

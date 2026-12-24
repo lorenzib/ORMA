@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Val Thorens, Les Belleville, where waymarked path 19bis starts": "Val Thorens, Les Belleville, dove parte il sentiero 19bis",
-  "Route map of Lac de la Portette: its line and its climb, drawn by ORMA": "Mappa del percorso Lac de la Portette: il tracciato e la salita, disegnati da ORMA",
+  "Clear shallow water over stones below a scree slope and a green patch of grass": "Acqua limpida e bassa sopra i sassi sotto un ghiaione e una chiazza d’erba verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Val Thorens (Les Belleville), at about 2,323 m. The yellow waymarks for waymarked path 19bis start here.": "Parti dalla Val Thorens (Les Belleville), a circa 2.323 m. Qui partono i segnavia gialli del sentiero 19bis.",
   "Follow the signs for waymarked path 19bis across open slopes and pastures, past Lac des Grenouilles, Lac de la Portette, Lac de Thorens and La Combe de Thorens, and round back to Val Thorens.": "Segui i segnavia del sentiero 19bis su pendii aperti e pascoli, passando per Lac des Grenouilles, Lac de la Portette, Lac de Thorens e La Combe de Thorens, e torna alla Val Thorens.",
   "Waymarked path 19bis signs at Val Thorens; Lac des Grenouilles; Lac de la Portette; Lac de Thorens; La Combe de Thorens; back to Val Thorens.": "Segnavia del sentiero 19bis alla Val Thorens; Lac des Grenouilles; Lac de la Portette; Lac de Thorens; La Combe de Thorens; ritorno alla Val Thorens.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The clear water of the Lac de la Portette": "L’acqua limpida del lago della Portette"
 });

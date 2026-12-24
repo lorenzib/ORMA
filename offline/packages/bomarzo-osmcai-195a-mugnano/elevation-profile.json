@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "bomarzo-osmcai-195a-mugnano",
+  "distanceKm": 5.2,
+  "ascentM": 176,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 124
+    },
+    {
+      "km": 0.4,
+      "elev": 108
+    },
+    {
+      "km": 0.8,
+      "elev": 148
+    },
+    {
+      "km": 1.2,
+      "elev": 189
+    },
+    {
+      "km": 1.6,
+      "elev": 219
+    },
+    {
+      "km": 2,
+      "elev": 252
+    },
+    {
+      "km": 2.4,
+      "elev": 284
+    },
+    {
+      "km": 2.5,
+      "elev": 285
+    },
+    {
+      "km": 2.7,
+      "elev": 284
+    },
+    {
+      "km": 3.1,
+      "elev": 264
+    },
+    {
+      "km": 3.5,
+      "elev": 229
+    },
+    {
+      "km": 3.9,
+      "elev": 190
+    },
+    {
+      "km": 4.3,
+      "elev": 162
+    },
+    {
+      "km": 4.7,
+      "elev": 122
+    },
+    {
+      "km": 5.2,
+      "elev": 123
+    }
+  ]
+}

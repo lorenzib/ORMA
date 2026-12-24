@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pettorano-sul-gizio-osmcai-t5-fonte-pacile",
+  "distanceKm": 7.9,
+  "ascentM": 409,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 624
+    },
+    {
+      "km": 0.2,
+      "elev": 621
+    },
+    {
+      "km": 0.6,
+      "elev": 636
+    },
+    {
+      "km": 1.2,
+      "elev": 690
+    },
+    {
+      "km": 1.8,
+      "elev": 755
+    },
+    {
+      "km": 2.4,
+      "elev": 843
+    },
+    {
+      "km": 3,
+      "elev": 902
+    },
+    {
+      "km": 3.6,
+      "elev": 945
+    },
+    {
+      "km": 3.9,
+      "elev": 983
+    },
+    {
+      "km": 4.1,
+      "elev": 958
+    },
+    {
+      "km": 4.7,
+      "elev": 900
+    },
+    {
+      "km": 5.3,
+      "elev": 841
+    },
+    {
+      "km": 5.9,
+      "elev": 765
+    },
+    {
+      "km": 6.5,
+      "elev": 703
+    },
+    {
+      "km": 7.1,
+      "elev": 651
+    },
+    {
+      "km": 7.7,
+      "elev": 622
+    },
+    {
+      "km": 7.9,
+      "elev": 624
+    }
+  ]
+}

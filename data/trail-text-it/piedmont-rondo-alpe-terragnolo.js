@@ -1,0 +1,15 @@
+// piedmont-rondo-alpe-terragnolo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 608 from Rondo up through the woods past Chiesa di San Michele, Alpe Colletto, Sella del Vallè and Alpe del Vallè to Alpe Terragnolo, and back the same way": "il sentiero 608 da Rondo nel bosco passando per Chiesa di San Michele, Alpe Colletto, Sella del Vallè e Alpe del Vallè fino all’Alpe Terragnolo, e ritorno per la stessa via",
+  "Waymarked path 608 from Rondo up through the woods past Chiesa di San Michele, Alpe Colletto, Sella del Vallè and Alpe del Vallè to Alpe Terragnolo, and back the same way: 6.6 km there and back with 641 m of climb, about 4 h 15.": "Il sentiero 608 da Rondo nel bosco passando per Chiesa di San Michele, Alpe Colletto, Sella del Vallè e Alpe del Vallè fino all’Alpe Terragnolo, e ritorno per la stessa via: 6,6 km andata e ritorno con 641 m di dislivello, circa 4 h 15.",
+  "Start at Rondo: 3.3 km and about 476 m up to Alpe Terragnolo, then the same way back, about 4 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Rondo: 3,3 km e circa 476 m di salita fino all’Alpe Terragnolo, poi ritorno per la stessa via, circa 4 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 6.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Rondo, Varallo, where waymarked path 608 starts": "Rondo, Varallo, dove parte il sentiero 608",
+  "Route map of Alpe Terragnolo from Rondo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rondo all’Alpe Terragnolo: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Rondo (Varallo), at about 742 m; there is a car park. The red and white signs for waymarked path 608 start here.": "Parti da Rondo (Varallo), a circa 742 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 608.",
+  "Follow the signs for waymarked path 608 past Chiesa di San Michele, Alpe Colletto, Sella del Vallè and Alpe del Vallè to Alpe Terragnolo. Come back the same way.": "Segui i segnavia del sentiero 608 passando per Chiesa di San Michele, Alpe Colletto, Sella del Vallè e Alpe del Vallè fino all’Alpe Terragnolo. Torna per la stessa via.",
+  "Waymarked path 608 signs at Rondo; Chiesa di San Michele; Alpe Colletto; Sella del Vallè; Alpe del Vallè; Alpe Terragnolo; back the same way.": "Segnavia del sentiero 608 a Rondo; Chiesa di San Michele; Alpe Colletto; Sella del Vallè; Alpe del Vallè; Alpe Terragnolo; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

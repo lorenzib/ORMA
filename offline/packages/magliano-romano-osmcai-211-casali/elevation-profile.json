@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "magliano-romano-osmcai-211-casali",
+  "distanceKm": 14.8,
+  "ascentM": 331,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 256
+    },
+    {
+      "km": 1.2,
+      "elev": 245
+    },
+    {
+      "km": 2.3,
+      "elev": 249
+    },
+    {
+      "km": 3.4,
+      "elev": 194
+    },
+    {
+      "km": 4.5,
+      "elev": 178
+    },
+    {
+      "km": 5.6,
+      "elev": 211
+    },
+    {
+      "km": 6.8,
+      "elev": 196
+    },
+    {
+      "km": 7.7,
+      "elev": 187
+    },
+    {
+      "km": 8.8,
+      "elev": 228
+    },
+    {
+      "km": 9.9,
+      "elev": 161
+    },
+    {
+      "km": 11.1,
+      "elev": 184
+    },
+    {
+      "km": 12.2,
+      "elev": 243
+    },
+    {
+      "km": 13.3,
+      "elev": 241
+    },
+    {
+      "km": 13.9,
+      "elev": 257
+    },
+    {
+      "km": 14.5,
+      "elev": 232
+    },
+    {
+      "km": 14.8,
+      "elev": 256
+    }
+  ]
+}

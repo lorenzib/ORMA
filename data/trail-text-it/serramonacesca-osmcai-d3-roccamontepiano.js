@@ -1,0 +1,16 @@
+// serramonacesca-osmcai-d3-roccamontepiano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path D3 from Abbazia San Liberatore in the Majella – Guardiagrele, up through the woods, past Emergency shelter, to Roccamontepiano, and back the same way": "il sentiero CAI D3 da Abbazia San Liberatore nella zona Majella – Guardiagrele, su nel bosco, oltre Emergency shelter, fino a Roccamontepiano, e ritorno per la stessa via",
+  "CAI path D3 from Abbazia San Liberatore through the woods, past Emergency shelter, to Roccamontepiano at about 608 m: 7.4 km there and back with 290 m of climb, about 2 h 35.": "Il sentiero CAI D3 da Abbazia San Liberatore nel bosco, oltre Emergency shelter, fino a Roccamontepiano a circa 608 m: 7,4 km andata e ritorno con 290 m di dislivello, circa 2 h 35.",
+  "Start at Abbazia San Liberatore: 3.7 km and about 265 m of climbing to Roccamontepiano, then the same way back, about 2 h 35 in all, measured by ORMA.": "Parti da Abbazia San Liberatore: 3,7 km e circa 265 m di salita fino a Roccamontepiano, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurate da ORMA.",
+  "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Abbazia San Liberatore, where CAI path D3 begins": "Abbazia San Liberatore, dove inizia il sentiero CAI D3",
+  "Route map of Roccamontepiano from Abbazia San Liberatore: its line and its climb, drawn by ORMA": "Mappa del percorso Roccamontepiano da Abbazia San Liberatore: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Abbazia San Liberatore (about 369 m), where CAI path D3 begins by the road; park with care where parking is allowed.": "Parti da Abbazia San Liberatore (circa 369 m), dove il sentiero CAI D3 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path D3 towards Roccamontepiano. On the way the path passes Emergency shelter after about 2.1 km. It reaches Roccamontepiano (about 608 m) after 3.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI D3 in direzione Roccamontepiano. Lungo il percorso il sentiero passa per Emergency shelter dopo circa 2,1 km. Arriva a Roccamontepiano (circa 608 m) dopo 3,7 km. Torna per la stessa via.",
+  "CAI D3 signs from Abbazia San Liberatore; past Emergency shelter; on to Roccamontepiano; back the same way.": "Segnavia CAI D3 da Abbazia San Liberatore; oltre Emergency shelter; fino a Roccamontepiano; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

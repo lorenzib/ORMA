@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-cheggio-alpi-di-teste",
+  "distanceKm": 7.1,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1457
+    },
+    {
+      "km": 0.5,
+      "elev": 1515
+    },
+    {
+      "km": 1.1,
+      "elev": 1670
+    },
+    {
+      "km": 1.6,
+      "elev": 1693
+    },
+    {
+      "km": 2.2,
+      "elev": 1763
+    },
+    {
+      "km": 2.7,
+      "elev": 1759
+    },
+    {
+      "km": 3.2,
+      "elev": 1883
+    },
+    {
+      "km": 3.5,
+      "elev": 1974
+    },
+    {
+      "km": 3.7,
+      "elev": 1938
+    },
+    {
+      "km": 4.2,
+      "elev": 1792
+    },
+    {
+      "km": 4.7,
+      "elev": 1755
+    },
+    {
+      "km": 5.3,
+      "elev": 1736
+    },
+    {
+      "km": 5.8,
+      "elev": 1721
+    },
+    {
+      "km": 6.4,
+      "elev": 1527
+    },
+    {
+      "km": 6.9,
+      "elev": 1484
+    },
+    {
+      "km": 7.1,
+      "elev": 1457
+    }
+  ]
+}

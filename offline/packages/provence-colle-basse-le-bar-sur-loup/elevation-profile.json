@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-colle-basse-le-bar-sur-loup",
+  "distanceKm": 9.8,
+  "ascentM": 478,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 421
+    },
+    {
+      "km": 0.7,
+      "elev": 428
+    },
+    {
+      "km": 1.5,
+      "elev": 427
+    },
+    {
+      "km": 2.2,
+      "elev": 464
+    },
+    {
+      "km": 3,
+      "elev": 578
+    },
+    {
+      "km": 3.7,
+      "elev": 736
+    },
+    {
+      "km": 4.5,
+      "elev": 790
+    },
+    {
+      "km": 4.9,
+      "elev": 843
+    },
+    {
+      "km": 5.1,
+      "elev": 816
+    },
+    {
+      "km": 5.8,
+      "elev": 743
+    },
+    {
+      "km": 6.6,
+      "elev": 634
+    },
+    {
+      "km": 7.3,
+      "elev": 496
+    },
+    {
+      "km": 8,
+      "elev": 455
+    },
+    {
+      "km": 8.3,
+      "elev": 413
+    },
+    {
+      "km": 8.8,
+      "elev": 426
+    },
+    {
+      "km": 9.5,
+      "elev": 434
+    },
+    {
+      "km": 9.8,
+      "elev": 421
+    }
+  ]
+}

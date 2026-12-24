@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "nemi-osmcai-511-cappuccini-di-albano",
+  "generatedAt": "2026-12-24T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.4,
+    "ascentM": 443,
+    "highestPointM": 649,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 41.724245,
+    "lng": 12.714068,
+    "label": "Nemi, where CAI path 511 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.",
+    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-24",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappuccini di Albano from Nemi": "Cappuccini di Albano da Nemi",
+    "Nemi, where CAI path 511 begins": "Nemi, dove inizia il sentiero CAI 511",
+    "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried.": "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito.",
+    "The Castelli Romani regional park asks for dogs on a lead everywhere in the park.": "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco.",
+    "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."
+  }
+}

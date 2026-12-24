@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Sant'Antonio, Valfurva, where waymarked path 569 starts": "Sant'Antonio, Valfurva, dove parte il sentiero 569",
-  "Route map of Plazola from Sant'Antonio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sant'Antonio a Plazola: il tracciato e la salita, disegnati da ORMA",
+  "A gravel path along a fenced river, with a village and green mountains under storm clouds": "Un sentiero sterrato lungo un fiume recintato, con un paese e montagne verdi sotto nuvole di temporale",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sant'Antonio (Valfurva), at about 1,350 m; there is a car park. The red and white signs for waymarked path 569 start here.": "Parti da Sant'Antonio (Valfurva), a circa 1.350 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 569.",
   "Follow the signs for waymarked path 569 past Chiesa di Sant'Antonio, Gottardin and Madonna dei Monti to Plazola. Come back the same way.": "Segui i segnavia del sentiero 569 passando per Chiesa di Sant'Antonio, Gottardin e Madonna dei Monti fino a Plazola. Torna per la stessa via.",
   "Waymarked path 569 signs at Sant'Antonio; Chiesa di Sant'Antonio; Gottardin; Madonna dei Monti; Plazola; back the same way.": "Segnavia del sentiero 569 a Sant'Antonio; Chiesa di Sant'Antonio; Gottardin; Madonna dei Monti; Plazola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path beside the river at Sant'Antonio": "Il sentiero lungo il fiume a Sant'Antonio"
 });

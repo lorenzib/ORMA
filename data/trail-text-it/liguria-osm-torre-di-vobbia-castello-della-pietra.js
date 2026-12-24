@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.0 km of path 503 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 4,0 km del sentiero 503 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Torre di Vobbia, where path 503 starts": "Torre di Vobbia, dove parte il sentiero 503",
-  "Route map of Torre di Vobbia to Castello della Pietra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torre di Vobbia al Castello della Pietra: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle built between two tall grey rock pinnacles with green shrubs": "Un castello in pietra costruito tra due alti pinnacoli di roccia grigia con arbusti verdi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Torre di Vobbia. Path 503 starts here: follow its red and white waymarks.": "Parti dalla Torre di Vobbia. Il sentiero 503 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 503 to Castello della Pietra. Come back the same way.": "Segui i segnavia del sentiero 503 fino al Castello della Pietra. Torna per la stessa via.",
   "Path 503 waymarks from Torre di Vobbia; Castello della Pietra; back the same way.": "Segnavia del sentiero 503 dalla Torre di Vobbia; Castello della Pietra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Castello della Pietra wedged between its rock towers, where the walk arrives": "Il Castello della Pietra incastrato tra le sue torri di roccia, dove arriva la passeggiata"
 });

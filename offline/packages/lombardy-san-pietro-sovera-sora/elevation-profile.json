@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-pietro-sovera-sora",
+  "distanceKm": 11.6,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 300
+    },
+    {
+      "km": 0.9,
+      "elev": 394
+    },
+    {
+      "km": 1.8,
+      "elev": 479
+    },
+    {
+      "km": 2.7,
+      "elev": 489
+    },
+    {
+      "km": 3.5,
+      "elev": 617
+    },
+    {
+      "km": 4.4,
+      "elev": 661
+    },
+    {
+      "km": 5.3,
+      "elev": 632
+    },
+    {
+      "km": 5.8,
+      "elev": 704
+    },
+    {
+      "km": 6.1,
+      "elev": 664
+    },
+    {
+      "km": 7,
+      "elev": 629
+    },
+    {
+      "km": 7.8,
+      "elev": 650
+    },
+    {
+      "km": 8.7,
+      "elev": 502
+    },
+    {
+      "km": 9.6,
+      "elev": 490
+    },
+    {
+      "km": 10.5,
+      "elev": 419
+    },
+    {
+      "km": 11.4,
+      "elev": 321
+    },
+    {
+      "km": 11.6,
+      "elev": 300
+    }
+  ]
+}

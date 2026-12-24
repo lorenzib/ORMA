@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Malga Trat": "Il parcheggio della Malga Trat",
-  "Route map of Bocca di Saval from Malga Trat: its line and its climb, drawn by ORMA": "Mappa del percorso Bocca di Saval da Malga Trat: il tracciato e la salita, disegnati da ORMA",
+  "Rolling grassy slopes with scattered trees and a hut in a hollow, under a blue sky": "Morbidi pendii erbosi con alberi sparsi e una baita in una conca, sotto un cielo azzurro",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Malga Trat (about 1,504 m), where SAT path 435 begins.": "Parti dal parcheggio della Malga Trat (circa 1.504 m), dove inizia il sentiero SAT 435.",
   "Follow the red and white signs for SAT path 435 towards Bocca di Saval. On the way the path passes Bochét de Carét (1,807 m) after about 2.1 km. It reaches Bocca di Saval (about 1,743 m) after 2.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 435 in direzione della Bocca di Saval. Lungo il percorso il sentiero passa per Bochét de Carét (1.807 m) dopo circa 2,1 km. Arriva alla Bocca di Saval (circa 1.743 m) dopo 2,4 km. Torna per la stessa via.",
   "SAT 435 signs from Malga Trat; past Bochét de Carét; on to Bocca di Saval; back the same way.": "Segnavia SAT 435 dalla Malga Trat; oltre Bochét de Carét; fino alla Bocca di Saval; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pastures at the Bocca di Saval, where the walk ends": "I pascoli della Bocca di Saval, dove finisce la passeggiata"
 });

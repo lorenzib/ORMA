@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "acciano-osmcai-577-san-benedetto-in-perillis",
+  "distanceKm": 7,
+  "ascentM": 356,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 876
+    },
+    {
+      "km": 0.5,
+      "elev": 933
+    },
+    {
+      "km": 1.1,
+      "elev": 992
+    },
+    {
+      "km": 1.6,
+      "elev": 1019
+    },
+    {
+      "km": 2,
+      "elev": 1083
+    },
+    {
+      "km": 2.6,
+      "elev": 1105
+    },
+    {
+      "km": 2.9,
+      "elev": 1138
+    },
+    {
+      "km": 3.2,
+      "elev": 1105
+    },
+    {
+      "km": 3.7,
+      "elev": 1064
+    },
+    {
+      "km": 4.2,
+      "elev": 1138
+    },
+    {
+      "km": 4.7,
+      "elev": 1095
+    },
+    {
+      "km": 5.3,
+      "elev": 1036
+    },
+    {
+      "km": 5.8,
+      "elev": 1001
+    },
+    {
+      "km": 6.3,
+      "elev": 953
+    },
+    {
+      "km": 6.9,
+      "elev": 899
+    },
+    {
+      "km": 7,
+      "elev": 876
+    }
+  ]
+}

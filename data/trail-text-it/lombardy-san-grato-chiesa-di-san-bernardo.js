@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Grato, Bellano, where waymarked path 679A starts": "San Grato, Bellano, dove parte il sentiero 679A",
-  "Route map of Chiesa di San Bernardo from San Grato: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Grato alla Chiesa di San Bernardo: il tracciato e la salita, disegnati da ORMA",
+  "A low stone hut with a slate roof and a wide porch among trees": "Una bassa baita in pietra con tetto in ardesia e un ampio portico tra gli alberi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at San Grato (Bellano), at about 933 m; there is a car park. The red and white signs for waymarked path 679A start here.": "Parti da San Grato (Bellano), a circa 933 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 679A.",
   "Follow the signs for waymarked path 679A past Oratorio di San Grato, San Giacomo, Quaia and Costa to Chiesa di San Bernardo. Come back the same way.": "Segui i segnavia del sentiero 679A passando per Oratorio di San Grato, San Giacomo, Quaia e Costa fino alla Chiesa di San Bernardo. Torna per la stessa via.",
   "Waymarked path 679A signs at San Grato; Oratorio di San Grato; San Giacomo; Quaia; Costa; Chiesa di San Bernardo; back the same way.": "Segnavia del sentiero 679A a San Grato; Oratorio di San Grato; San Giacomo; Quaia; Costa; Chiesa di San Bernardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio San Grato above Bellano": "Il Rifugio San Grato sopra Bellano"
 });

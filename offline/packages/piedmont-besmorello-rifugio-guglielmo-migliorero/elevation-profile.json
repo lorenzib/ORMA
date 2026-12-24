@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-besmorello-rifugio-guglielmo-migliorero",
+  "distanceKm": 11.5,
+  "ascentM": 626,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1439
+    },
+    {
+      "km": 0.9,
+      "elev": 1520
+    },
+    {
+      "km": 1.7,
+      "elev": 1574
+    },
+    {
+      "km": 2.6,
+      "elev": 1698
+    },
+    {
+      "km": 3.5,
+      "elev": 1893
+    },
+    {
+      "km": 4.4,
+      "elev": 1946
+    },
+    {
+      "km": 5.2,
+      "elev": 2017
+    },
+    {
+      "km": 5.7,
+      "elev": 2082
+    },
+    {
+      "km": 5.9,
+      "elev": 2066
+    },
+    {
+      "km": 6.8,
+      "elev": 1967
+    },
+    {
+      "km": 7.7,
+      "elev": 1929
+    },
+    {
+      "km": 8.6,
+      "elev": 1741
+    },
+    {
+      "km": 9.4,
+      "elev": 1604
+    },
+    {
+      "km": 10.3,
+      "elev": 1539
+    },
+    {
+      "km": 11.2,
+      "elev": 1472
+    },
+    {
+      "km": 11.5,
+      "elev": 1439
+    }
+  ]
+}

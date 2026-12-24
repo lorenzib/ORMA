@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-dei-giovi-passo-della-bocchetta",
+  "distanceKm": 12.6,
+  "ascentM": 372,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 474
+    },
+    {
+      "km": 1,
+      "elev": 511
+    },
+    {
+      "km": 1.9,
+      "elev": 585
+    },
+    {
+      "km": 2.9,
+      "elev": 628
+    },
+    {
+      "km": 3.8,
+      "elev": 694
+    },
+    {
+      "km": 4.8,
+      "elev": 794
+    },
+    {
+      "km": 5.8,
+      "elev": 797
+    },
+    {
+      "km": 6.6,
+      "elev": 796
+    },
+    {
+      "km": 6.9,
+      "elev": 797
+    },
+    {
+      "km": 7.5,
+      "elev": 784
+    },
+    {
+      "km": 8.5,
+      "elev": 735
+    },
+    {
+      "km": 9.4,
+      "elev": 610
+    },
+    {
+      "km": 10.4,
+      "elev": 586
+    },
+    {
+      "km": 11.3,
+      "elev": 534
+    },
+    {
+      "km": 12.3,
+      "elev": 501
+    },
+    {
+      "km": 12.6,
+      "elev": 474
+    }
+  ]
+}

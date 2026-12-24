@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Roy, Fobello, where waymarked path 505A starts": "Roy, Fobello, dove parte il sentiero 505A",
-  "Route map of San Rocco from Roy: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roy a San Rocco: il tracciato e la salita, disegnati da ORMA",
+  "A few stone houses at the foot of a steep forested mountain under a clear blue sky": "Alcune case in pietra ai piedi di una ripida montagna boscosa sotto un cielo azzurro limpido",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Roy (Fobello), at about 1,011 m. The red and white signs for waymarked path 505A start here.": "Parti da Roy (Fobello), a circa 1.011 m. Qui partono i segnavia bianco-rossi del sentiero 505A.",
   "Follow the signs for waymarked path 505A to San Rocco. Come back the same way.": "Segui i segnavia del sentiero 505A fino a San Rocco. Torna per la stessa via.",
   "Waymarked path 505A signs at Roy; San Rocco; back the same way.": "Segnavia del sentiero 505A a Roy; San Rocco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Roy below a wooded peak, where the walk starts": "La frazione Roy sotto una cima boscosa, da dove parte la passeggiata"
 });

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-marchirolo-pian-della-nave",
+  "distanceKm": 9.8,
+  "ascentM": 530,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 507
+    },
+    {
+      "km": 0.7,
+      "elev": 525
+    },
+    {
+      "km": 1.5,
+      "elev": 646
+    },
+    {
+      "km": 2.2,
+      "elev": 764
+    },
+    {
+      "km": 3,
+      "elev": 881
+    },
+    {
+      "km": 3.7,
+      "elev": 904
+    },
+    {
+      "km": 4.5,
+      "elev": 826
+    },
+    {
+      "km": 5.1,
+      "elev": 813
+    },
+    {
+      "km": 5.8,
+      "elev": 880
+    },
+    {
+      "km": 6.1,
+      "elev": 905
+    },
+    {
+      "km": 6.6,
+      "elev": 883
+    },
+    {
+      "km": 7.3,
+      "elev": 836
+    },
+    {
+      "km": 8,
+      "elev": 684
+    },
+    {
+      "km": 8.8,
+      "elev": 557
+    },
+    {
+      "km": 9.3,
+      "elev": 498
+    },
+    {
+      "km": 9.5,
+      "elev": 505
+    },
+    {
+      "km": 9.8,
+      "elev": 507
+    }
+  ]
+}

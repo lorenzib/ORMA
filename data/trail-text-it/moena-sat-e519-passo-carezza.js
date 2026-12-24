@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Moena - Piaz Scopol": "Il parcheggio di Moena - Piaz Scopol",
-  "Route map of Passo Carezza from Moena - Piaz Scopol: its line and its climb, drawn by ORMA": "Mappa del percorso Passo Carezza da Moena - Piaz Scopol: il tracciato e la salita, disegnati da ORMA",
+  "A green clearing among larches and spruces under a pink evening sky, with distant peaks": "Una radura verde tra larici e abeti sotto un cielo rosa di sera, con cime lontane",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Moena - Piaz Scopol (about 1,182 m), where SAT path 519 begins.": "Parti dal parcheggio di Moena - Piaz Scopol (circa 1.182 m), dove inizia il sentiero SAT 519.",
   "Follow the red and white signs for SAT path 519 towards Passo Carezza. It reaches Passo Carezza (about 1,753 m) after 6.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 519 in direzione del Passo Carezza. Arriva al Passo Carezza (circa 1.753 m) dopo 6,3 km. Torna per la stessa via.",
   "SAT 519 signs from Moena - Piaz Scopol; on to Passo Carezza; back the same way.": "Segnavia SAT 519 da Moena - Piaz Scopol; fino al Passo Carezza; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A clearing in the woods on the way to Passo Carezza": "Una radura nel bosco salendo al Passo Carezza"
 });

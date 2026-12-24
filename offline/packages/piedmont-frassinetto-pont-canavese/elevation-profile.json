@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-frassinetto-pont-canavese",
+  "distanceKm": 8.1,
+  "ascentM": 596,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1049
+    },
+    {
+      "km": 0.6,
+      "elev": 1105
+    },
+    {
+      "km": 1.2,
+      "elev": 1177
+    },
+    {
+      "km": 1.8,
+      "elev": 1254
+    },
+    {
+      "km": 2.5,
+      "elev": 1331
+    },
+    {
+      "km": 3.1,
+      "elev": 1423
+    },
+    {
+      "km": 3.7,
+      "elev": 1554
+    },
+    {
+      "km": 4,
+      "elev": 1649
+    },
+    {
+      "km": 4.2,
+      "elev": 1611
+    },
+    {
+      "km": 4.8,
+      "elev": 1453
+    },
+    {
+      "km": 5.4,
+      "elev": 1371
+    },
+    {
+      "km": 6,
+      "elev": 1267
+    },
+    {
+      "km": 6.6,
+      "elev": 1202
+    },
+    {
+      "km": 7.2,
+      "elev": 1122
+    },
+    {
+      "km": 7.9,
+      "elev": 1064
+    },
+    {
+      "km": 8.1,
+      "elev": 1049
+    }
+  ]
+}

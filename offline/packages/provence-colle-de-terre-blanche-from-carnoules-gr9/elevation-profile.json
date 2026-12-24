@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-colle-de-terre-blanche-from-carnoules-gr9",
+  "distanceKm": 10.4,
+  "ascentM": 300,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 238
+    },
+    {
+      "km": 0.8,
+      "elev": 296
+    },
+    {
+      "km": 1.6,
+      "elev": 320
+    },
+    {
+      "km": 2.4,
+      "elev": 357
+    },
+    {
+      "km": 3.2,
+      "elev": 432
+    },
+    {
+      "km": 4,
+      "elev": 463
+    },
+    {
+      "km": 4.7,
+      "elev": 457
+    },
+    {
+      "km": 5.4,
+      "elev": 458
+    },
+    {
+      "km": 6.1,
+      "elev": 473
+    },
+    {
+      "km": 6.2,
+      "elev": 455
+    },
+    {
+      "km": 7,
+      "elev": 442
+    },
+    {
+      "km": 7.8,
+      "elev": 381
+    },
+    {
+      "km": 8.6,
+      "elev": 311
+    },
+    {
+      "km": 9.4,
+      "elev": 321
+    },
+    {
+      "km": 10.2,
+      "elev": 263
+    },
+    {
+      "km": 10.4,
+      "elev": 238
+    }
+  ]
+}

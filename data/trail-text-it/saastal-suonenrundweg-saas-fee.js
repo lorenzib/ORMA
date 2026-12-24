@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A short stretch beside a channel is narrow: keep your dog close": "Un breve tratto accanto a un canale è stretto: tieni il cane vicino",
   "Channel paths, meadow paths and car-free lanes": "Sentieri lungo i canali, sentieri tra i prati e stradine pedonali",
   "The Postrondell, the bus terminal of Saas-Fee": "Il Postrondell, il terminal degli autobus di Saas-Fee",
-  "Route map of The water-channel round of Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Il giro delle suonen di Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Wooden chalets among trees below green slopes, bare rock and glaciers": "Chalet in legno tra gli alberi, sotto pendii verdi, rocce nude e ghiacciai",
   "Mostly open: meadows round the village, with some larch forest.": "Per lo più aperto: prati attorno al paese, con un po’ di bosco di larici.",
   "Start at the Postrondell, the bus terminal of Saas-Fee.": "Parti dal Postrondell, il terminal degli autobus di Saas-Fee.",
   "From the Postrondell walk to the Wildi and follow the old water channels, the Suonen, past the Zuckmayer house and along the Hohneggweg to the Stafelwald. Carry on by Hyner de Zy and the Felskinn valley station to Wolfsgrüeba and Bifig, and round by Grundbiel back to the Postrondell.": "Dal Postrondell vai alla Wildi e segui gli antichi canali irrigui, le Suonen, oltre la casa di Zuckmayer e lungo l’Hohneggweg fino allo Stafelwald. Prosegui per Hyner de Zy e la stazione a valle del Felskinn fino a Wolfsgrüeba e Bifig, e torna per Grundbiel al Postrondell.",
   "Wildi; along the channels past the Zuckmayer house and the Hohneggweg to the Stafelwald; Hyner de Zy and the Felskinn valley station; Wolfsgrüeba, Bifig and Grundbiel; back to the Postrondell.": "Wildi; lungo i canali oltre la casa di Zuckmayer e l’Hohneggweg fino allo Stafelwald; Hyner de Zy e la stazione a valle del Felskinn; Wolfsgrüeba, Bifig e Grundbiel; ritorno al Postrondell.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saas-Fee below its glaciers and snowy peaks, where the walk starts": "Saas-Fee ai piedi dei ghiacciai e delle cime innevate, dove inizia la passeggiata"
 });

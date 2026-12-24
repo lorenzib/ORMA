@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Dolceacqua, where path 103 starts": "Dolceacqua, dove parte il sentiero 103",
-  "Route map of Dolceacqua to Cima Tramontina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Dolceacqua alla Cima Tramontina: il tracciato e la salita, disegnati da ORMA",
+  "A single high stone arch over a river below old stone houses": "Un unico alto arco di pietra sul fiume sotto vecchie case di pietra",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Dolceacqua. Path 103 starts here: follow its red and white waymarks.": "Parti da Dolceacqua. Il sentiero 103 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 103 to Cima Tramontina. Come back the same way.": "Segui i segnavia del sentiero 103 fino alla Cima Tramontina. Torna per la stessa via.",
   "Path 103 waymarks from Dolceacqua; Cima Tramontina; back the same way.": "Segnavia del sentiero 103 da Dolceacqua; Cima Tramontina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old stone bridge at Dolceacqua": "Il vecchio ponte di pietra di Dolceacqua"
 });

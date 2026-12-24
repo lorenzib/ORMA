@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Area dei Plans - Fortificazioni della I guerra mondiale, where CAI path 651 begins": "Area dei Plans - Fortificazioni della I guerra mondiale, dove inizia il sentiero CAI 651",
-  "Route map of Rifugio Grego from Area dei Plans - Fortificazioni della I guerra mondiale: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Grego da Area dei Plans - Fortificazioni della I guerra mondiale: il tracciato e la salita, disegnati da ORMA",
+  "A grassy slope with young spruces beside a hut, below a rocky peak and white clouds": "Un pendio erboso con giovani abeti accanto a un rifugio, sotto una cima rocciosa e nuvole bianche",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Area dei Plans - Fortificazioni della I guerra mondiale (about 1,018 m), where CAI path 651 begins by the road; park with care where parking is allowed.": "Parti da Area dei Plans - Fortificazioni della I guerra mondiale (circa 1.018 m), dove il sentiero CAI 651 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 651 towards Rifugio Grego. It reaches Rifugio Grego (about 1,389 m) after 5.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 651 in direzione del Rifugio Grego. Arriva al Rifugio Grego (circa 1.389 m) dopo 5,2 km. Torna per la stessa via.",
   "CAI 651 signs from Area dei Plans - Fortificazioni della I guerra mondiale; on to Rifugio Grego; back the same way.": "Segnavia CAI 651 da Area dei Plans - Fortificazioni della I guerra mondiale; fino al Rifugio Grego; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadow by the Grego hut": "Il prato vicino al rifugio Grego"
 });

@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-claude-nice",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13,
+    "ascentM": 545,
+    "highestPointM": 684,
+    "expectedDuration": "4 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 12
+  },
+  "trailhead": {
+    "lat": 43.743047,
+    "lng": 7.263552,
+    "label": "The car park by the Auberge de l’aire Saint-Michel (Nice), where this stretch of the GR starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "The last 100 m into Aspremont follow the Route de Nice, a busier road, and there are about 120 m more of bigger road along the way: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle Saint-Claude from Nice": "Chapelle Saint-Claude da Nizza",
+    "The car park by the Auberge de l’aire Saint-Michel (Nice), where this stretch of the GR starts": "Il parcheggio vicino all’Auberge de l’aire Saint-Michel (Nizza), dove inizia questo tratto del GR",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "Summer days are hot here: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa caldo: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "The last 100 m into Aspremont follow the Route de Nice, a busier road, and there are about 120 m more of bigger road along the way: keep your dog on a short lead there and watch for cars.": "Gli ultimi 100 m dentro Aspremont seguono la Route de Nice, una strada più trafficata, e lungo il percorso ci sono circa 120 m in più di strada più grande: lì tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescasseroli-osmcai-p2-forca-d-acero",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.6,
+    "ascentM": 37,
+    "highestPointM": 1538,
+    "expectedDuration": "45 min",
+    "difficulty": "Easy",
+    "shadePercent": 91
+  },
+  "trailhead": {
+    "lat": 41.759004,
+    "lng": 13.826445,
+    "label": "Macchiarvana, where CAI path P2 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Forca d'Acero from Macchiarvana": "Forca d'Acero da Macchiarvana",
+    "Macchiarvana, where CAI path P2 begins": "Macchiarvana, dove inizia il sentiero CAI P2",
+    "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths.": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

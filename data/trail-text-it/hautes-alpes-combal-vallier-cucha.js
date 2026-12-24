@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Combal Vallier, Cervières, where the waymarked path starts": "Combal Vallier, Cervières, dove parte il sentiero segnato",
-  "Route map of Cucha from Combal Vallier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Combal Vallier a Cucha: il tracciato e la salita, disegnati da ORMA",
+  "A clear stream running over stones between a larch wood and a grassy bank, with a peak behind": "Un torrente limpido che scorre sui sassi tra un bosco di larici e una riva erbosa, con una cima dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Combal Vallier (Cervières), at about 1,960 m. The yellow waymarks for the waymarked path start here.": "Parti da Combal Vallier (Cervières), a circa 1.960 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past La Sagne, Refuge des Fonts de Cervières and Les Fonts to Cucha. Come back the same way.": "Segui i segnavia del sentiero segnato passando per La Sagne, Refuge des Fonts de Cervières e Les Fonts fino a Cucha. Torna per la stessa via.",
   "The waymarked path signs at Combal Vallier; La Sagne; Refuge des Fonts de Cervières; Les Fonts; Cucha; back the same way.": "Segnavia del sentiero segnato a Combal Vallier; La Sagne; Refuge des Fonts de Cervières; Les Fonts; Cucha; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain stream at Cervières": "Un torrente di montagna a Cervières"
 });

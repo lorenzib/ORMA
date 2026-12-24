@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cascina-fornace-rifugio-privato",
+  "distanceKm": 12.6,
+  "ascentM": 547,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 646
+    },
+    {
+      "km": 1,
+      "elev": 662
+    },
+    {
+      "km": 1.9,
+      "elev": 781
+    },
+    {
+      "km": 3,
+      "elev": 895
+    },
+    {
+      "km": 3.9,
+      "elev": 813
+    },
+    {
+      "km": 4.8,
+      "elev": 859
+    },
+    {
+      "km": 5.7,
+      "elev": 921
+    },
+    {
+      "km": 6.2,
+      "elev": 986
+    },
+    {
+      "km": 6.7,
+      "elev": 944
+    },
+    {
+      "km": 7.6,
+      "elev": 867
+    },
+    {
+      "km": 8.6,
+      "elev": 819
+    },
+    {
+      "km": 9.5,
+      "elev": 883
+    },
+    {
+      "km": 10.5,
+      "elev": 796
+    },
+    {
+      "km": 11.5,
+      "elev": 676
+    },
+    {
+      "km": 12.3,
+      "elev": 630
+    },
+    {
+      "km": 12.4,
+      "elev": 637
+    },
+    {
+      "km": 12.6,
+      "elev": 646
+    }
+  ]
+}

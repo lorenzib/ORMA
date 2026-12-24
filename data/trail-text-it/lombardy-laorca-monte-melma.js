@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Laorca, Lecco, where waymarked path 941 starts": "Laorca, Lecco, dove parte il sentiero 941",
-  "Route map of Monte Melma from Laorca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laorca al Monte Melma: il tracciato e la salita, disegnati da ORMA",
+  "Green bushes in the foreground and a wide view over Lake Como, Lake Garlate and the mountains around Lecco": "Cespugli verdi in primo piano e un'ampia vista sul Lago di Como, il Lago di Garlate e le montagne intorno a Lecco",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Laorca (Lecco), at about 435 m. The red and white signs for waymarked path 941 start here.": "Parti da Laorca (Lecco), a circa 435 m. Qui partono i segnavia bianco-rossi del sentiero 941.",
   "Follow the signs for waymarked path 941 to Monte Melma. Come back the same way.": "Segui i segnavia del sentiero 941 fino al Monte Melma. Torna per la stessa via.",
   "Waymarked path 941 signs at Laorca; Monte Melma; back the same way.": "Segnavia del sentiero 941 a Laorca; Monte Melma; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lakes of Lecco from Monte Melma": "I laghi di Lecco dal Monte Melma"
 });

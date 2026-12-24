@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-eglise-saint-antoine-ermite-cuebris",
+  "distanceKm": 11.2,
+  "ascentM": 538,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 576
+    },
+    {
+      "km": 0.9,
+      "elev": 772
+    },
+    {
+      "km": 1.7,
+      "elev": 798
+    },
+    {
+      "km": 2.6,
+      "elev": 820
+    },
+    {
+      "km": 3.4,
+      "elev": 743
+    },
+    {
+      "km": 4.3,
+      "elev": 727
+    },
+    {
+      "km": 5.1,
+      "elev": 854
+    },
+    {
+      "km": 5.2,
+      "elev": 858
+    },
+    {
+      "km": 5.8,
+      "elev": 853
+    },
+    {
+      "km": 6.7,
+      "elev": 769
+    },
+    {
+      "km": 7.5,
+      "elev": 724
+    },
+    {
+      "km": 8.4,
+      "elev": 793
+    },
+    {
+      "km": 9.2,
+      "elev": 813
+    },
+    {
+      "km": 10.1,
+      "elev": 776
+    },
+    {
+      "km": 10.9,
+      "elev": 648
+    },
+    {
+      "km": 11.2,
+      "elev": 576
+    }
+  ]
+}

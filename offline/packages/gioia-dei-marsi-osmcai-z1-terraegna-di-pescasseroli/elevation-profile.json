@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gioia-dei-marsi-osmcai-z1-terraegna-di-pescasseroli",
+  "distanceKm": 10.8,
+  "ascentM": 380,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1358
+    },
+    {
+      "km": 0.9,
+      "elev": 1404
+    },
+    {
+      "km": 1.7,
+      "elev": 1449
+    },
+    {
+      "km": 2.5,
+      "elev": 1502
+    },
+    {
+      "km": 3.3,
+      "elev": 1559
+    },
+    {
+      "km": 4.1,
+      "elev": 1679
+    },
+    {
+      "km": 4.9,
+      "elev": 1745
+    },
+    {
+      "km": 5,
+      "elev": 1747
+    },
+    {
+      "km": 5.7,
+      "elev": 1747
+    },
+    {
+      "km": 6.6,
+      "elev": 1708
+    },
+    {
+      "km": 7.4,
+      "elev": 1570
+    },
+    {
+      "km": 8.2,
+      "elev": 1511
+    },
+    {
+      "km": 9,
+      "elev": 1456
+    },
+    {
+      "km": 9.8,
+      "elev": 1412
+    },
+    {
+      "km": 10.6,
+      "elev": 1366
+    },
+    {
+      "km": 10.8,
+      "elev": 1358
+    }
+  ]
+}

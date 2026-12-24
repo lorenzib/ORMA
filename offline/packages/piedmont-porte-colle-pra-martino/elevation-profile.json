@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-porte-colle-pra-martino",
+  "distanceKm": 15.1,
+  "ascentM": 639,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 448
+    },
+    {
+      "km": 1.2,
+      "elev": 546
+    },
+    {
+      "km": 2.3,
+      "elev": 657
+    },
+    {
+      "km": 3.5,
+      "elev": 761
+    },
+    {
+      "km": 4.6,
+      "elev": 855
+    },
+    {
+      "km": 5.8,
+      "elev": 962
+    },
+    {
+      "km": 6.9,
+      "elev": 928
+    },
+    {
+      "km": 7.9,
+      "elev": 933
+    },
+    {
+      "km": 9,
+      "elev": 945
+    },
+    {
+      "km": 9.2,
+      "elev": 968
+    },
+    {
+      "km": 10.2,
+      "elev": 859
+    },
+    {
+      "km": 11.3,
+      "elev": 816
+    },
+    {
+      "km": 12.5,
+      "elev": 701
+    },
+    {
+      "km": 13.6,
+      "elev": 587
+    },
+    {
+      "km": 14.8,
+      "elev": 475
+    },
+    {
+      "km": 15.1,
+      "elev": 448
+    }
+  ]
+}

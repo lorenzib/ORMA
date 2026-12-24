@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Malga Valtrighetta": "Il parcheggio della Malga Valtrighetta",
-  "Route map of Malga d'Ezze from Malga Valtrighetta: its line and its climb, drawn by ORMA": "Mappa del percorso Malga d'Ezze da Malga Valtrighetta: il tracciato e la salita, disegnati da ORMA",
+  "A wooden hut on a stone base with a wooden fence, on a green meadow among larches": "Una baita di legno su una base in pietra con una staccionata, su un prato verde tra i larici",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Malga Valtrighetta (about 1,440 m), where SAT path 374 begins.": "Parti dal parcheggio della Malga Valtrighetta (circa 1.440 m), dove inizia il sentiero SAT 374.",
   "Follow the red and white signs for SAT path 374 towards Malga d'Ezze. On the way the path passes Orto Botanico after about 2.2 km and Baito Agnelezza after about 3.1 km. It reaches Malga d'Ezze (about 1,996 m) after 4.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 374 in direzione della Malga d'Ezze. Lungo il percorso il sentiero passa per Orto Botanico dopo circa 2,2 km e per il Baito Agnelezza dopo circa 3,1 km. Arriva alla Malga d'Ezze (circa 1.996 m) dopo 4,7 km. Torna per la stessa via.",
   "SAT 374 signs from Malga Valtrighetta; past Orto Botanico; past Baito Agnelezza; on to Malga d'Ezze; back the same way.": "Segnavia SAT 374 dalla Malga Valtrighetta; oltre Orto Botanico; oltre il Baito Agnelezza; fino alla Malga d'Ezze; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden hut in Valtrigona": "Una baita di legno in Valtrigona"
 });

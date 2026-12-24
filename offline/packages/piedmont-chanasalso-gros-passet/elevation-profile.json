@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chanasalso-gros-passet",
+  "distanceKm": 9.8,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1102
+    },
+    {
+      "km": 0.1,
+      "elev": 1098
+    },
+    {
+      "km": 0.7,
+      "elev": 1167
+    },
+    {
+      "km": 1.5,
+      "elev": 1248
+    },
+    {
+      "km": 2.2,
+      "elev": 1340
+    },
+    {
+      "km": 3,
+      "elev": 1372
+    },
+    {
+      "km": 3.7,
+      "elev": 1362
+    },
+    {
+      "km": 4.3,
+      "elev": 1467
+    },
+    {
+      "km": 4.4,
+      "elev": 1441
+    },
+    {
+      "km": 5.1,
+      "elev": 1325
+    },
+    {
+      "km": 5.9,
+      "elev": 1396
+    },
+    {
+      "km": 6.6,
+      "elev": 1357
+    },
+    {
+      "km": 7.3,
+      "elev": 1363
+    },
+    {
+      "km": 8.1,
+      "elev": 1272
+    },
+    {
+      "km": 8.8,
+      "elev": 1203
+    },
+    {
+      "km": 9.6,
+      "elev": 1106
+    },
+    {
+      "km": 9.8,
+      "elev": 1102
+    }
+  ]
+}

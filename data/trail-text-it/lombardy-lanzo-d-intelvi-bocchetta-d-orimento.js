@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lanzo d'Intelvi, Alta Valle Intelvi, where waymarked path 956 starts": "Lanzo d'Intelvi, Alta Valle Intelvi, dove parte il sentiero 956",
-  "Route map of Bocchetta d'Orimento from Lanzo d'Intelvi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lanzo d'Intelvi alla Bocchetta d'Orimento: il tracciato e la salita, disegnati da ORMA",
+  "Old stone houses with slate roofs and a green lawn, under a summer sky": "Vecchie case in pietra con tetti in ardesia e un prato verde, sotto un cielo estivo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Lanzo d'Intelvi (Alta Valle Intelvi), at about 850 m; there is a car park. The red and white signs for waymarked path 956 start here.": "Parti da Lanzo d'Intelvi (Alta Valle Intelvi), a circa 850 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 956.",
   "Follow the signs for waymarked path 956 past Le Baracche, Alpe Boll, Orimento and Alpeggio delle coccole to Bocchetta d'Orimento. Come back the same way.": "Segui i segnavia del sentiero 956 passando per Le Baracche, Alpe Boll, Orimento e Alpeggio delle coccole fino alla Bocchetta d'Orimento. Torna per la stessa via.",
   "Waymarked path 956 signs at Lanzo d'Intelvi; Le Baracche; Alpe Boll; Orimento; Alpeggio delle coccole; Bocchetta d'Orimento; back the same way.": "Segnavia del sentiero 956 a Lanzo d'Intelvi; Le Baracche; Alpe Boll; Orimento; Alpeggio delle coccole; Bocchetta d'Orimento; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old stone buildings at Alpe di Orimento": "Vecchi edifici in pietra all'Alpe di Orimento"
 });

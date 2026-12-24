@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-case-ughi-monte-milano",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.44,
+    "ascentM": 224,
+    "highestPointM": 694,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 44.632302,
+    "lng": 10.212906,
+    "label": "Case Ughi, where path VLA starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Case Ughi to Monte Milano": "Da Case Ughi al Monte Milano",
+    "Case Ughi, where path VLA starts": "Case Ughi, dove parte il sentiero VLA",
+    "Little shade and hot in summer: walk early or late, and carry water for your dog.": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane."
+  }
+}

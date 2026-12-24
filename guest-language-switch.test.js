@@ -9,7 +9,7 @@ describe('a guest can change language from the footer', () => {
   const i18n = fs.readFileSync(path.join(__dirname, 'i18n.js'), 'utf8');
 
   test('every page gets the switch when the translations load', () => {
-    expect(i18n).toMatch(/function init\(\)\{\s+applyTranslations\(\);\s+routeToItalianCopies\(\);\s+injectFooterLanguage\(\);/);
+    expect(i18n).toMatch(/function init\(\)\{\s+try \{[^}]*italianLegalTwin[^}]*\}[^}]*\} catch \(e\) \{\}\s+applyTranslations\(\);\s+routeToItalianCopies\(\);\s+injectFooterLanguage\(\);/);
     expect(i18n).toContain("btn.textContent = other === 'it' ? 'Italiano' : 'English';");
   });
 

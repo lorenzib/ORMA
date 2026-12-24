@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-la-pista-fuere",
+  "distanceKm": 12,
+  "ascentM": 492,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 643
+    },
+    {
+      "km": 0.9,
+      "elev": 697
+    },
+    {
+      "km": 1.8,
+      "elev": 701
+    },
+    {
+      "km": 2.7,
+      "elev": 761
+    },
+    {
+      "km": 3.6,
+      "elev": 806
+    },
+    {
+      "km": 4.6,
+      "elev": 974
+    },
+    {
+      "km": 5.5,
+      "elev": 1030
+    },
+    {
+      "km": 6,
+      "elev": 1077
+    },
+    {
+      "km": 6.2,
+      "elev": 1039
+    },
+    {
+      "km": 7.1,
+      "elev": 992
+    },
+    {
+      "km": 8,
+      "elev": 870
+    },
+    {
+      "km": 9,
+      "elev": 758
+    },
+    {
+      "km": 9.9,
+      "elev": 740
+    },
+    {
+      "km": 10.8,
+      "elev": 704
+    },
+    {
+      "km": 11.7,
+      "elev": 655
+    },
+    {
+      "km": 12,
+      "elev": 643
+    }
+  ]
+}

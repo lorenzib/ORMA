@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-roccia-madonna-della-neve",
+  "distanceKm": 5.5,
+  "ascentM": 637,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1107
+    },
+    {
+      "km": 0.4,
+      "elev": 1180
+    },
+    {
+      "km": 0.8,
+      "elev": 1281
+    },
+    {
+      "km": 1.3,
+      "elev": 1369
+    },
+    {
+      "km": 1.7,
+      "elev": 1496
+    },
+    {
+      "km": 2.1,
+      "elev": 1641
+    },
+    {
+      "km": 2.5,
+      "elev": 1719
+    },
+    {
+      "km": 2.6,
+      "elev": 1728
+    },
+    {
+      "km": 2.9,
+      "elev": 1724
+    },
+    {
+      "km": 3.4,
+      "elev": 1658
+    },
+    {
+      "km": 3.8,
+      "elev": 1502
+    },
+    {
+      "km": 4.2,
+      "elev": 1373
+    },
+    {
+      "km": 4.6,
+      "elev": 1288
+    },
+    {
+      "km": 5,
+      "elev": 1196
+    },
+    {
+      "km": 5.4,
+      "elev": 1111
+    },
+    {
+      "km": 5.5,
+      "elev": 1107
+    }
+  ]
+}

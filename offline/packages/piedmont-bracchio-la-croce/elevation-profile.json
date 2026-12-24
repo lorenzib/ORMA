@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bracchio-la-croce",
+  "distanceKm": 9.2,
+  "ascentM": 771,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 328
+    },
+    {
+      "km": 0.7,
+      "elev": 413
+    },
+    {
+      "km": 1.4,
+      "elev": 584
+    },
+    {
+      "km": 2.1,
+      "elev": 733
+    },
+    {
+      "km": 2.8,
+      "elev": 875
+    },
+    {
+      "km": 3.5,
+      "elev": 938
+    },
+    {
+      "km": 4.2,
+      "elev": 1031
+    },
+    {
+      "km": 4.6,
+      "elev": 1102
+    },
+    {
+      "km": 4.8,
+      "elev": 1070
+    },
+    {
+      "km": 5.5,
+      "elev": 948
+    },
+    {
+      "km": 6.2,
+      "elev": 898
+    },
+    {
+      "km": 6.9,
+      "elev": 761
+    },
+    {
+      "km": 7.6,
+      "elev": 635
+    },
+    {
+      "km": 8.3,
+      "elev": 464
+    },
+    {
+      "km": 9,
+      "elev": 343
+    },
+    {
+      "km": 9.2,
+      "elev": 328
+    }
+  ]
+}

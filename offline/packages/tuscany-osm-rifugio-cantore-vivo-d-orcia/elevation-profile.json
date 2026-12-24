@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
+  "distanceKm": 12.1,
+  "ascentM": 569,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1432
+    },
+    {
+      "km": 0.9,
+      "elev": 1287
+    },
+    {
+      "km": 1.8,
+      "elev": 1196
+    },
+    {
+      "km": 2.8,
+      "elev": 1133
+    },
+    {
+      "km": 3.7,
+      "elev": 1073
+    },
+    {
+      "km": 4.6,
+      "elev": 1015
+    },
+    {
+      "km": 5.5,
+      "elev": 921
+    },
+    {
+      "km": 6,
+      "elev": 887
+    },
+    {
+      "km": 6.3,
+      "elev": 892
+    },
+    {
+      "km": 7.2,
+      "elev": 1022
+    },
+    {
+      "km": 8.1,
+      "elev": 1046
+    },
+    {
+      "km": 9.1,
+      "elev": 1116
+    },
+    {
+      "km": 10,
+      "elev": 1169
+    },
+    {
+      "km": 10.9,
+      "elev": 1268
+    },
+    {
+      "km": 11.8,
+      "elev": 1377
+    },
+    {
+      "km": 12.1,
+      "elev": 1432
+    }
+  ]
+}

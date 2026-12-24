@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villanova-masonaie",
+  "distanceKm": 5,
+  "ascentM": 410,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 809
+    },
+    {
+      "km": 0.4,
+      "elev": 850
+    },
+    {
+      "km": 0.8,
+      "elev": 970
+    },
+    {
+      "km": 1.2,
+      "elev": 1056
+    },
+    {
+      "km": 1.5,
+      "elev": 1100
+    },
+    {
+      "km": 1.9,
+      "elev": 1125
+    },
+    {
+      "km": 2.3,
+      "elev": 1183
+    },
+    {
+      "km": 2.5,
+      "elev": 1225
+    },
+    {
+      "km": 2.6,
+      "elev": 1208
+    },
+    {
+      "km": 3,
+      "elev": 1140
+    },
+    {
+      "km": 3.3,
+      "elev": 1101
+    },
+    {
+      "km": 3.7,
+      "elev": 1065
+    },
+    {
+      "km": 4.1,
+      "elev": 1015
+    },
+    {
+      "km": 4.5,
+      "elev": 887
+    },
+    {
+      "km": 4.9,
+      "elev": 825
+    },
+    {
+      "km": 5,
+      "elev": 809
+    }
+  ]
+}

@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Parcheggio Valate": "Il parcheggio di Parcheggio Valate",
-  "Route map of Rifugio Roda di Vael from Parcheggio Valate: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Roda di Vael da Parcheggio Valate: il tracciato e la salita, disegnati da ORMA",
+  "The wooden-shingled Roda di Vael hut on a grassy shoulder below the pale rock towers of the Catinaccio": "Il rifugio Roda di Vael rivestito di scandole su una spalla erbosa sotto le pallide torri di roccia del Catinaccio",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Parcheggio Valate (about 1,756 m), where SAT path 548 begins.": "Parti dal parcheggio di Parcheggio Valate (circa 1.756 m), dove inizia il sentiero SAT 548.",
   "Follow the red and white signs for SAT path 548 towards Rifugio Roda di Vael. It reaches Rifugio Roda di Vael (about 2,279 m) after 3.5 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 548 in direzione del Rifugio Roda di Vael. Arriva al Rifugio Roda di Vael (circa 2.279 m) dopo 3,5 km. Torna per la stessa via.",
   "SAT 548 signs from Parcheggio Valate; on to Rifugio Roda di Vael; back the same way.": "Segnavia SAT 548 da Parcheggio Valate; fino al Rifugio Roda di Vael; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Roda di Vael": "Il Rifugio Roda di Vael"
 });

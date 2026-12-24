@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-compiano-sambuceto",
+  "distanceKm": 9.5,
+  "ascentM": 374,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 508
+    },
+    {
+      "km": 0.4,
+      "elev": 483
+    },
+    {
+      "km": 0.7,
+      "elev": 498
+    },
+    {
+      "km": 1.4,
+      "elev": 571
+    },
+    {
+      "km": 2.2,
+      "elev": 609
+    },
+    {
+      "km": 2.9,
+      "elev": 642
+    },
+    {
+      "km": 3.6,
+      "elev": 731
+    },
+    {
+      "km": 4.3,
+      "elev": 790
+    },
+    {
+      "km": 4.9,
+      "elev": 788
+    },
+    {
+      "km": 5.7,
+      "elev": 754
+    },
+    {
+      "km": 6.4,
+      "elev": 650
+    },
+    {
+      "km": 7.1,
+      "elev": 624
+    },
+    {
+      "km": 7.8,
+      "elev": 584
+    },
+    {
+      "km": 8.5,
+      "elev": 529
+    },
+    {
+      "km": 9.2,
+      "elev": 503
+    },
+    {
+      "km": 9.5,
+      "elev": 508
+    }
+  ]
+}

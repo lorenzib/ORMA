@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bindo-alpe-besso",
+  "distanceKm": 8.5,
+  "ascentM": 711,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 447
+    },
+    {
+      "km": 0.6,
+      "elev": 558
+    },
+    {
+      "km": 1.3,
+      "elev": 711
+    },
+    {
+      "km": 1.9,
+      "elev": 739
+    },
+    {
+      "km": 2.6,
+      "elev": 887
+    },
+    {
+      "km": 3.2,
+      "elev": 989
+    },
+    {
+      "km": 3.8,
+      "elev": 1039
+    },
+    {
+      "km": 4.3,
+      "elev": 1054
+    },
+    {
+      "km": 4.4,
+      "elev": 1047
+    },
+    {
+      "km": 5.1,
+      "elev": 1010
+    },
+    {
+      "km": 5.7,
+      "elev": 937
+    },
+    {
+      "km": 6.3,
+      "elev": 794
+    },
+    {
+      "km": 7,
+      "elev": 725
+    },
+    {
+      "km": 7.6,
+      "elev": 597
+    },
+    {
+      "km": 8.3,
+      "elev": 467
+    },
+    {
+      "km": 8.5,
+      "elev": 447
+    }
+  ]
+}

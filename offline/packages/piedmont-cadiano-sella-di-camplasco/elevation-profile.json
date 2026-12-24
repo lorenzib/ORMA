@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cadiano-sella-di-camplasco",
+  "distanceKm": 5.4,
+  "ascentM": 471,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1022
+    },
+    {
+      "km": 0.4,
+      "elev": 977
+    },
+    {
+      "km": 0.8,
+      "elev": 990
+    },
+    {
+      "km": 1.2,
+      "elev": 1045
+    },
+    {
+      "km": 1.6,
+      "elev": 1152
+    },
+    {
+      "km": 2,
+      "elev": 1202
+    },
+    {
+      "km": 2.5,
+      "elev": 1341
+    },
+    {
+      "km": 2.7,
+      "elev": 1377
+    },
+    {
+      "km": 2.8,
+      "elev": 1357
+    },
+    {
+      "km": 3.2,
+      "elev": 1236
+    },
+    {
+      "km": 3.6,
+      "elev": 1190
+    },
+    {
+      "km": 4,
+      "elev": 1077
+    },
+    {
+      "km": 4.4,
+      "elev": 1012
+    },
+    {
+      "km": 4.8,
+      "elev": 964
+    },
+    {
+      "km": 5.2,
+      "elev": 1002
+    },
+    {
+      "km": 5.4,
+      "elev": 1022
+    }
+  ]
+}

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Piani di Artavaggio, Moggio, where waymarked path 150A starts": "Piani di Artavaggio, Moggio, dove parte il sentiero 150A",
-  "Route map of Rifugio Gherardi from Piani di Artavaggio: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Piani di Artavaggio al Rifugio Gherardi: il tracciato e la salita, disegnati da ORMA",
+  "A dark stone church with a steep pointed roof on a green pasture, under white clouds": "Una chiesa scura in pietra con un ripido tetto a punta su un pascolo verde, sotto nuvole bianche",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piani di Artavaggio (Moggio), at about 1,637 m. The red and white signs for waymarked path 150A start here.": "Parti dai Piani di Artavaggio (Moggio), a circa 1.637 m. Qui partono i segnavia bianco-rossi del sentiero 150A.",
   "Follow the signs for waymarked path 150A to Rifugio Gherardi. Come back the same way.": "Segui i segnavia del sentiero 150A fino al Rifugio Gherardi. Torna per la stessa via.",
   "Waymarked path 150A signs at Piani di Artavaggio; Rifugio Gherardi; back the same way.": "Segnavia del sentiero 150A ai Piani di Artavaggio; Rifugio Gherardi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church at Piani di Artavaggio": "La chiesa ai Piani di Artavaggio"
 });

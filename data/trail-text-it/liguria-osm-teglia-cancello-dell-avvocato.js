@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,7 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Teglia, where path 306 starts": "Teglia, dove parte il sentiero 306",
-  "Route map of Teglia to Cancello dell’Avvocato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Teglia a Cancello dell’Avvocato: il tracciato e la salita, disegnati da ORMA",
+  "Houses and a white church on a hillside, with autumn woods below and a forested ridge above": "Case e una chiesa bianca su un pendio, con boschi autunnali sotto e una cresta boscosa sopra",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Teglia. Path 306 starts here: follow its red and white waymarks.": "Parti da Teglia. Il sentiero 306 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 306 to Cancello dell’Avvocato. Come back the same way.": "Segui i segnavia del sentiero 306 fino a Cancello dell’Avvocato. Torna per la stessa via.",
   "Path 306 waymarks from Teglia; Cancello dell’Avvocato; back the same way.": "Segnavia del sentiero 306 da Teglia; Cancello dell’Avvocato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Begato and its church on a wooded hillside near the walk": "Begato e la sua chiesa su un versante boscoso vicino alla passeggiata"
 });

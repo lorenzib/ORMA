@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sciano-prat-de-sura",
+  "distanceKm": 3.5,
+  "ascentM": 418,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 362
+    },
+    {
+      "km": 0.3,
+      "elev": 403
+    },
+    {
+      "km": 0.5,
+      "elev": 498
+    },
+    {
+      "km": 0.8,
+      "elev": 561
+    },
+    {
+      "km": 1.1,
+      "elev": 607
+    },
+    {
+      "km": 1.3,
+      "elev": 670
+    },
+    {
+      "km": 1.6,
+      "elev": 745
+    },
+    {
+      "km": 1.7,
+      "elev": 776
+    },
+    {
+      "km": 1.9,
+      "elev": 745
+    },
+    {
+      "km": 2.1,
+      "elev": 681
+    },
+    {
+      "km": 2.4,
+      "elev": 615
+    },
+    {
+      "km": 2.7,
+      "elev": 561
+    },
+    {
+      "km": 2.9,
+      "elev": 515
+    },
+    {
+      "km": 3.2,
+      "elev": 414
+    },
+    {
+      "km": 3.5,
+      "elev": 368
+    }
+  ]
+}

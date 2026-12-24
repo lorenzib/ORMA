@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mozzio-passo-della-colmine",
+  "distanceKm": 9.1,
+  "ascentM": 773,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 827
+    },
+    {
+      "km": 0.7,
+      "elev": 970
+    },
+    {
+      "km": 1.4,
+      "elev": 1088
+    },
+    {
+      "km": 2.1,
+      "elev": 1200
+    },
+    {
+      "km": 2.8,
+      "elev": 1249
+    },
+    {
+      "km": 3.5,
+      "elev": 1385
+    },
+    {
+      "km": 4.2,
+      "elev": 1529
+    },
+    {
+      "km": 4.6,
+      "elev": 1607
+    },
+    {
+      "km": 4.8,
+      "elev": 1570
+    },
+    {
+      "km": 5.4,
+      "elev": 1419
+    },
+    {
+      "km": 6.1,
+      "elev": 1284
+    },
+    {
+      "km": 6.8,
+      "elev": 1216
+    },
+    {
+      "km": 7.6,
+      "elev": 1139
+    },
+    {
+      "km": 8.2,
+      "elev": 1001
+    },
+    {
+      "km": 8.9,
+      "elev": 882
+    },
+    {
+      "km": 9.1,
+      "elev": 827
+    }
+  ]
+}

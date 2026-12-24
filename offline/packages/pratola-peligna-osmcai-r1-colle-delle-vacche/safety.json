@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pratola-peligna-osmcai-r1-colle-delle-vacche",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.6,
+    "ascentM": 744,
+    "highestPointM": 1096,
+    "expectedDuration": "5 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 57
+  },
+  "trailhead": {
+    "lat": 42.094014,
+    "lng": 13.910014,
+    "label": "Le Casette, where CAI path R1 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle delle Vacche from Le Casette": "Colle delle Vacche da Le Casette",
+    "Le Casette, where CAI path R1 begins": "Le Casette, dove inizia il sentiero CAI R1",
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

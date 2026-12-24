@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-colle-scravaion-giogo-di-toirano",
+  "distanceKm": 13.1,
+  "ascentM": 456,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 815
+    },
+    {
+      "km": 1,
+      "elev": 827
+    },
+    {
+      "km": 2,
+      "elev": 909
+    },
+    {
+      "km": 3,
+      "elev": 938
+    },
+    {
+      "km": 3.8,
+      "elev": 966
+    },
+    {
+      "km": 4,
+      "elev": 964
+    },
+    {
+      "km": 5,
+      "elev": 911
+    },
+    {
+      "km": 6,
+      "elev": 872
+    },
+    {
+      "km": 6.5,
+      "elev": 811
+    },
+    {
+      "km": 6.8,
+      "elev": 837
+    },
+    {
+      "km": 7.8,
+      "elev": 881
+    },
+    {
+      "km": 8.8,
+      "elev": 954
+    },
+    {
+      "km": 9.8,
+      "elev": 961
+    },
+    {
+      "km": 10.8,
+      "elev": 923
+    },
+    {
+      "km": 11.8,
+      "elev": 819
+    },
+    {
+      "km": 12.8,
+      "elev": 823
+    },
+    {
+      "km": 13.1,
+      "elev": 815
+    }
+  ]
+}

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "Casera Ramaz, where CAI path 454A begins": "La Casera Ramaz, dove inizia il sentiero CAI 454A",
-  "Route map of Casera Lodin from Casera Ramaz: its line and its climb, drawn by ORMA": "Mappa del percorso Casera Lodin da Casera Ramaz: il tracciato e la salita, disegnati da ORMA",
+  "A pointed grassy summit at the end of a narrow ridge under streaks of white cloud": "Una cima erbosa appuntita in fondo a una cresta stretta sotto strisce di nuvole bianche",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Casera Ramaz (about 1,052 m), where CAI path 454A begins by the road; park with care where parking is allowed.": "Parti dalla Casera Ramaz (circa 1.052 m), dove il sentiero CAI 454A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 454A towards Casera Lodin. It reaches Casera Lodin (about 1,453 m) after 3.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 454A in direzione della Casera Lodin. Arriva alla Casera Lodin (circa 1.453 m) dopo 3,8 km. Torna per la stessa via.",
   "CAI 454A signs from Casera Ramaz; on to Casera Lodin; back the same way.": "Segnavia CAI 454A dalla Casera Ramaz; fino alla Casera Lodin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy ridge of Monte Lodin above the Casera Lodin": "La cresta erbosa del Monte Lodin sopra la Casera Lodin"
 });

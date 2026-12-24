@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "roccaraso-osmcai-n1-quarto-del-barone",
+  "distanceKm": 12.7,
+  "ascentM": 495,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1264
+    },
+    {
+      "km": 1,
+      "elev": 1253
+    },
+    {
+      "km": 2,
+      "elev": 1319
+    },
+    {
+      "km": 2.9,
+      "elev": 1405
+    },
+    {
+      "km": 3.9,
+      "elev": 1529
+    },
+    {
+      "km": 4.8,
+      "elev": 1522
+    },
+    {
+      "km": 5.8,
+      "elev": 1471
+    },
+    {
+      "km": 6.6,
+      "elev": 1414
+    },
+    {
+      "km": 7.6,
+      "elev": 1508
+    },
+    {
+      "km": 8.2,
+      "elev": 1562
+    },
+    {
+      "km": 8.5,
+      "elev": 1551
+    },
+    {
+      "km": 9.5,
+      "elev": 1441
+    },
+    {
+      "km": 10.5,
+      "elev": 1338
+    },
+    {
+      "km": 11.5,
+      "elev": 1258
+    },
+    {
+      "km": 11.8,
+      "elev": 1252
+    },
+    {
+      "km": 12.4,
+      "elev": 1263
+    },
+    {
+      "km": 12.7,
+      "elev": 1264
+    }
+  ]
+}

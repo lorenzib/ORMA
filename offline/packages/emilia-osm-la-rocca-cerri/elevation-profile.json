@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-la-rocca-cerri",
+  "distanceKm": 1.5,
+  "ascentM": 85,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 761
+    },
+    {
+      "km": 0.1,
+      "elev": 773
+    },
+    {
+      "km": 0.2,
+      "elev": 782
+    },
+    {
+      "km": 0.4,
+      "elev": 802
+    },
+    {
+      "km": 0.5,
+      "elev": 804
+    },
+    {
+      "km": 0.6,
+      "elev": 817
+    },
+    {
+      "km": 0.7,
+      "elev": 828
+    },
+    {
+      "km": 0.8,
+      "elev": 828
+    },
+    {
+      "km": 0.9,
+      "elev": 817
+    },
+    {
+      "km": 1,
+      "elev": 804
+    },
+    {
+      "km": 1.2,
+      "elev": 797
+    },
+    {
+      "km": 1.3,
+      "elev": 783
+    },
+    {
+      "km": 1.4,
+      "elev": 774
+    },
+    {
+      "km": 1.5,
+      "elev": 761
+    }
+  ]
+}

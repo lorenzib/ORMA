@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sorico-colorina",
+  "distanceKm": 10.6,
+  "ascentM": 804,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 210
+    },
+    {
+      "km": 0.8,
+      "elev": 315
+    },
+    {
+      "km": 1.6,
+      "elev": 482
+    },
+    {
+      "km": 2.4,
+      "elev": 660
+    },
+    {
+      "km": 3.2,
+      "elev": 767
+    },
+    {
+      "km": 4,
+      "elev": 863
+    },
+    {
+      "km": 4.8,
+      "elev": 961
+    },
+    {
+      "km": 5.4,
+      "elev": 1024
+    },
+    {
+      "km": 5.5,
+      "elev": 1001
+    },
+    {
+      "km": 6.3,
+      "elev": 877
+    },
+    {
+      "km": 7.1,
+      "elev": 804
+    },
+    {
+      "km": 7.9,
+      "elev": 701
+    },
+    {
+      "km": 8.7,
+      "elev": 545
+    },
+    {
+      "km": 9.5,
+      "elev": 374
+    },
+    {
+      "km": 10.3,
+      "elev": 225
+    },
+    {
+      "km": 10.6,
+      "elev": 210
+    }
+  ]
+}

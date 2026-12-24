@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-di-sesa-craper-di-valdaione",
+  "distanceKm": 10.8,
+  "ascentM": 721,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1177
+    },
+    {
+      "km": 0.8,
+      "elev": 1324
+    },
+    {
+      "km": 1.6,
+      "elev": 1439
+    },
+    {
+      "km": 2.5,
+      "elev": 1554
+    },
+    {
+      "km": 3.3,
+      "elev": 1629
+    },
+    {
+      "km": 4.1,
+      "elev": 1725
+    },
+    {
+      "km": 4.9,
+      "elev": 1836
+    },
+    {
+      "km": 5.5,
+      "elev": 1907
+    },
+    {
+      "km": 5.6,
+      "elev": 1890
+    },
+    {
+      "km": 6.4,
+      "elev": 1749
+    },
+    {
+      "km": 7.2,
+      "elev": 1671
+    },
+    {
+      "km": 8.1,
+      "elev": 1561
+    },
+    {
+      "km": 8.9,
+      "elev": 1479
+    },
+    {
+      "km": 9.7,
+      "elev": 1354
+    },
+    {
+      "km": 10.5,
+      "elev": 1217
+    },
+    {
+      "km": 10.8,
+      "elev": 1177
+    }
+  ]
+}

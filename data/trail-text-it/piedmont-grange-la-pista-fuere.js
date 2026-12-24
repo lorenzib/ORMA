@@ -1,0 +1,15 @@
+// piedmont-grange-la-pista-fuere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 408 from Grange la Pista up through woods and clearings past Della Grata, Madonna della Neve, Case Melia and Case Favero to Fuere, and back the same way": "il sentiero CAI 408 dalle Grange la Pista tra boschi e radure passando per Della Grata, Madonna della Neve, Case Melia e Case Favero fino a Fuere, e ritorno per la stessa via",
+  "CAI path 408 from Grange la Pista up through woods and clearings past Della Grata, Madonna della Neve, Case Melia and Case Favero to Fuere, and back the same way: 12.0 km there and back with 492 m of climb, about 4 h 20.": "Il sentiero CAI 408 dalle Grange la Pista tra boschi e radure passando per Della Grata, Madonna della Neve, Case Melia e Case Favero fino a Fuere, e ritorno per la stessa via: 12,0 km andata e ritorno con 492 m di dislivello, circa 4 h 20.",
+  "Start at Grange la Pista: 6.0 km and about 464 m up to Fuere, then the same way back, about 4 h 20 in all, measured by ORMA. Part shaded, part open.": "Parti dalle Grange la Pista: 6,0 km e circa 464 m di salita fino a Fuere, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Grange la Pista, Monastero di Lanzo, where CAI path 408 starts": "Grange la Pista, Monastero di Lanzo, dove parte il sentiero CAI 408",
+  "Route map of Fuere from Grange la Pista: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange la Pista a Fuere: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Grange la Pista (Monastero di Lanzo), at about 640 m. The red and white signs for CAI path 408 start here.": "Parti dalle Grange la Pista (Monastero di Lanzo), a circa 640 m. Qui partono i segnavia bianco-rossi del sentiero CAI 408.",
+  "Follow the signs for CAI path 408 past Della Grata, Madonna della Neve, Case Melia and Case Favero to Fuere. Come back the same way.": "Segui i segnavia del sentiero CAI 408 passando per Della Grata, Madonna della Neve, Case Melia e Case Favero fino a Fuere. Torna per la stessa via.",
+  "CAI path 408 signs at Grange la Pista; Della Grata; Madonna della Neve; Case Melia; Case Favero; Fuere; back the same way.": "Segnavia del sentiero CAI 408 alle Grange la Pista; Della Grata; Madonna della Neve; Case Melia; Case Favero; Fuere; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

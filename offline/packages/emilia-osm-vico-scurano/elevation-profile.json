@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-vico-scurano",
+  "distanceKm": 6.9,
+  "ascentM": 308,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 450
+    },
+    {
+      "km": 0.5,
+      "elev": 532
+    },
+    {
+      "km": 1.1,
+      "elev": 582
+    },
+    {
+      "km": 1.6,
+      "elev": 658
+    },
+    {
+      "km": 2.1,
+      "elev": 683
+    },
+    {
+      "km": 2.3,
+      "elev": 693
+    },
+    {
+      "km": 2.6,
+      "elev": 671
+    },
+    {
+      "km": 3.1,
+      "elev": 628
+    },
+    {
+      "km": 3.7,
+      "elev": 629
+    },
+    {
+      "km": 4.2,
+      "elev": 663
+    },
+    {
+      "km": 4.7,
+      "elev": 683
+    },
+    {
+      "km": 5.2,
+      "elev": 663
+    },
+    {
+      "km": 5.8,
+      "elev": 603
+    },
+    {
+      "km": 6.3,
+      "elev": 537
+    },
+    {
+      "km": 6.8,
+      "elev": 457
+    },
+    {
+      "km": 6.9,
+      "elev": 450
+    }
+  ]
+}

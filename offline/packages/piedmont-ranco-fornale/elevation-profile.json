@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ranco-fornale",
+  "distanceKm": 6.5,
+  "ascentM": 636,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 536
+    },
+    {
+      "km": 0.5,
+      "elev": 639
+    },
+    {
+      "km": 1,
+      "elev": 684
+    },
+    {
+      "km": 1.5,
+      "elev": 839
+    },
+    {
+      "km": 2,
+      "elev": 942
+    },
+    {
+      "km": 2.5,
+      "elev": 1040
+    },
+    {
+      "km": 3,
+      "elev": 1145
+    },
+    {
+      "km": 3.3,
+      "elev": 1176
+    },
+    {
+      "km": 3.4,
+      "elev": 1160
+    },
+    {
+      "km": 3.9,
+      "elev": 1048
+    },
+    {
+      "km": 4.4,
+      "elev": 960
+    },
+    {
+      "km": 4.9,
+      "elev": 854
+    },
+    {
+      "km": 5.4,
+      "elev": 702
+    },
+    {
+      "km": 5.9,
+      "elev": 652
+    },
+    {
+      "km": 6.4,
+      "elev": 545
+    },
+    {
+      "km": 6.5,
+      "elev": 536
+    }
+  ]
+}

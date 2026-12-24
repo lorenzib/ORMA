@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Penìa Pènt de la Sia": "Il parcheggio di Penìa Pènt de la Sia",
-  "Route map of Fedaia Rifugio Ettore Castiglioni from Penìa Pènt de la Sia: its line and its climb, drawn by ORMA": "Mappa del percorso Fedaia Rifugio Ettore Castiglioni da Penìa Pènt de la Sia: il tracciato e la salita, disegnati da ORMA",
+  "The turquoise Lake Fedaia below the grey rock ridges of the Marmolada under a blue sky": "Il Lago di Fedaia color turchese sotto le creste di roccia grigia della Marmolada in un cielo azzurro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Penìa Pènt de la Sia (about 1,489 m), where SAT path 605 begins.": "Parti dal parcheggio di Penìa Pènt de la Sia (circa 1.489 m), dove inizia il sentiero SAT 605.",
   "Follow the red and white signs for SAT path 605 towards Fedaia Rifugio Ettore Castiglioni. On the way the path passes Pian Trevisan after about 3.0 km and Col de Ciampié after about 5.5 km. It reaches Fedaia Rifugio Ettore Castiglioni (about 2,047 m) after 6.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 605 in direzione Fedaia Rifugio Ettore Castiglioni. Lungo il percorso il sentiero passa per il Pian Trevisan dopo circa 3,0 km e per il Col de Ciampié dopo circa 5,5 km. Arriva a Fedaia Rifugio Ettore Castiglioni (circa 2.047 m) dopo 6,8 km. Torna per la stessa via.",
   "SAT 605 signs from Penìa Pènt de la Sia; past Pian Trevisan; past Col de Ciampié; on to Fedaia Rifugio Ettore Castiglioni; back the same way.": "Segnavia SAT 605 da Penìa Pènt de la Sia; oltre il Pian Trevisan; oltre il Col de Ciampié; fino a Fedaia Rifugio Ettore Castiglioni; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Fedaia below the Marmolada": "Il Lago di Fedaia sotto la Marmolada"
 });

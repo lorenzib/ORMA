@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "La Piazza, Barzio, where CAI path S5 starts": "La Piazza, Barzio, dove parte il sentiero CAI S5",
-  "Route map of Masone from La Piazza: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Piazza a Masone: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow falling to a line of trees, with Zucco Angelone and the Valsassina mountains beyond": "Un prato verde che scende verso una fila di alberi, con lo Zucco Angelone e i monti della Valsassina oltre",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Piazza (Barzio), at about 832 m. The red and white signs for CAI path S5 start here.": "Parti da La Piazza (Barzio), a circa 832 m. Qui partono i segnavia bianco-rossi del sentiero CAI S5.",
   "Follow the signs for CAI path S5 to Masone. Come back the same way.": "Segui i segnavia del sentiero CAI S5 fino a Masone. Torna per la stessa via.",
   "CAI path S5 signs at La Piazza; Masone; back the same way.": "Segnavia del sentiero CAI S5 a La Piazza; Masone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from Masone to Zucco Angelone": "La vista da Masone sullo Zucco Angelone"
 });

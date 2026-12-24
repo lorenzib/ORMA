@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-gragnola-equi-terme",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.83,
+    "ascentM": 530,
+    "highestPointM": 459,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 44.191744,
+    "lng": 10.108513,
+    "label": "Gragnola, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Gragnola to Equi Terme": "Da Gragnola a Equi Terme",
+    "Gragnola, where the waymarked path starts": "Gragnola, dove parte il sentiero segnato",
+    "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

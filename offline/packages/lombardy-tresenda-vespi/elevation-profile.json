@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-tresenda-vespi",
+  "distanceKm": 10.2,
+  "ascentM": 657,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 371
+    },
+    {
+      "km": 0.8,
+      "elev": 369
+    },
+    {
+      "km": 1.6,
+      "elev": 456
+    },
+    {
+      "km": 2.3,
+      "elev": 607
+    },
+    {
+      "km": 3.2,
+      "elev": 730
+    },
+    {
+      "km": 3.9,
+      "elev": 852
+    },
+    {
+      "km": 4.7,
+      "elev": 938
+    },
+    {
+      "km": 5.1,
+      "elev": 1028
+    },
+    {
+      "km": 5.3,
+      "elev": 987
+    },
+    {
+      "km": 6.1,
+      "elev": 874
+    },
+    {
+      "km": 6.9,
+      "elev": 767
+    },
+    {
+      "km": 7.7,
+      "elev": 645
+    },
+    {
+      "km": 8.4,
+      "elev": 472
+    },
+    {
+      "km": 9.2,
+      "elev": 369
+    },
+    {
+      "km": 9.3,
+      "elev": 368
+    },
+    {
+      "km": 10,
+      "elev": 370
+    },
+    {
+      "km": 10.2,
+      "elev": 371
+    }
+  ]
+}

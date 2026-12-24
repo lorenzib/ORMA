@@ -14,7 +14,10 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
 (function(){
   if(window.__ormaAppSaved) return;
   window.__ormaAppSaved = true;
-  if(window.location.search || window.location.hash) return;
+  // #drafts (or the older #my-routes) is this same screen on its My routes
+  // tab; it used to open the older, longer page (audit, 20 Dec 2026).
+  const draftsHash = window.location.hash === '#drafts' || window.location.hash === '#my-routes';
+  if(window.location.search || (window.location.hash && !draftsHash)) return;
   // On the website only a phone-width browser gets this screen; it starts when
   // the window becomes that narrow. saved.html's own styles show it then.
   const inApp = document.documentElement.classList.contains('orma-app');
@@ -159,7 +162,7 @@ function trailDisplayName(trail){ var i18n = typeof window !== 'undefined' && wi
 
   // The same three tabs as the website's Saved (owner, 14 Dec 2026: one
   // Saved design): Trails and My routes switch here, Offline maps is its page.
-  let view = 'trails';
+  let view = draftsHash ? 'routes' : 'trails';
   function tabs(count){
     const drafts = window.DoloPawsRouteDrafts ? window.DoloPawsRouteDrafts.read().length : 0;
     const tab = (key, text, n) => `<button type="button" class="app-saved-tab" data-view="${key}"${view === key ? ' aria-current="page"' : ''}>${esc(text)}${n ? ` · ${n}` : ''}</button>`;

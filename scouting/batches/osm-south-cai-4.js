@@ -998,7 +998,7 @@ const walks = [
    }
   ],
   "line": {
-   "guidefile": "fix-4/osm-702-11624159.gpx",
+   "guidefile": "osm-south-cai-4/osm-702-11624159.gpx",
    "km": 7.7,
    "ascent": 516,
    "time": "3:43"
@@ -1075,7 +1075,7 @@ const walks = [
    }
   ],
   "line": {
-   "guidefile": "fix-4/osm-504-3159689.gpx",
+   "guidefile": "osm-south-cai-4/osm-504-3159689.gpx",
    "km": 2.9,
    "ascent": 82,
    "time": "0:56"
@@ -1168,7 +1168,7 @@ const walks = [
    }
   ],
   "line": {
-   "guidefile": "fix-4/osm-511-3328052.gpx",
+   "guidefile": "osm-south-cai-4/osm-511-3328052.gpx",
    "km": 13.4,
    "ascent": 443,
    "time": "4:32"
@@ -1252,7 +1252,7 @@ const walks = [
    }
   ],
   "line": {
-   "guidefile": "fix-4/osm-515A-6286433.gpx",
+   "guidefile": "osm-south-cai-4/osm-515A-6286433.gpx",
    "km": 2.2,
    "ascent": 167,
    "time": "1:10"
@@ -1334,7 +1334,7 @@ const walks = [
    }
   ],
   "line": {
-   "guidefile": "fix-4/osm-01-18069721.gpx",
+   "guidefile": "osm-south-cai-4/osm-01-18069721.gpx",
    "km": 4.4,
    "ascent": 270,
    "time": "1:59"

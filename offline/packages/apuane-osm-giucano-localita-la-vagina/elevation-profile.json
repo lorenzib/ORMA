@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-giucano-localita-la-vagina",
+  "distanceKm": 2.6,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 295
+    },
+    {
+      "km": 0.2,
+      "elev": 310
+    },
+    {
+      "km": 0.4,
+      "elev": 322
+    },
+    {
+      "km": 0.6,
+      "elev": 298
+    },
+    {
+      "km": 0.8,
+      "elev": 288
+    },
+    {
+      "km": 1,
+      "elev": 259
+    },
+    {
+      "km": 1.2,
+      "elev": 287
+    },
+    {
+      "km": 1.4,
+      "elev": 326
+    },
+    {
+      "km": 1.6,
+      "elev": 378
+    },
+    {
+      "km": 1.8,
+      "elev": 391
+    },
+    {
+      "km": 2,
+      "elev": 448
+    },
+    {
+      "km": 2.2,
+      "elev": 484
+    },
+    {
+      "km": 2.4,
+      "elev": 515
+    },
+    {
+      "km": 2.6,
+      "elev": 546
+    }
+  ]
+}

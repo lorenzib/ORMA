@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Antronapiana, Antrona Schieranco, where waymarked path C18 starts": "Antronapiana, Antrona Schieranco, dove parte il sentiero C18",
-  "Route map of Alpe Corticcio from Antronapiana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Antronapiana all’Alpe Corticcio: il tracciato e la salita, disegnati da ORMA",
+  "A painted wayside chapel with a stone roof in a green meadow below steep wooded mountains": "Una cappella votiva dipinta con il tetto in pietra in un prato verde sotto ripide montagne boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Antronapiana (Antrona Schieranco), at about 928 m; there is a car park. The red and white signs for waymarked path C18 start here.": "Parti da Antronapiana (Antrona Schieranco), a circa 928 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero C18.",
   "Follow the signs for waymarked path C18 past Cappella di San Giuseppe, Oratorio della Beata Vergine della Neve and Cappella della Deposizione to Alpe Corticcio. Come back the same way.": "Segui i segnavia del sentiero C18 passando per Cappella di San Giuseppe, Oratorio della Beata Vergine della Neve e Cappella della Deposizione fino all’Alpe Corticcio. Torna per la stessa via.",
   "Waymarked path C18 signs at Antronapiana; Cappella di San Giuseppe; Oratorio della Beata Vergine della Neve; Cappella della Deposizione; Alpe Corticcio; back the same way.": "Segnavia del sentiero C18 ad Antronapiana; Cappella di San Giuseppe; Oratorio della Beata Vergine della Neve; Cappella della Deposizione; Alpe Corticcio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Giuseppe at Antronapiana, beside the walk": "La cappella di San Giuseppe ad Antronapiana, accanto al percorso"
 });

@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 250 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 250 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Verrogne, Saint-Pierre, where waymarked path 12D starts": "Verrogne, Saint-Pierre, dove parte il sentiero 12D",
-  "Route map of Vetan Dessous from Verrogne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Verrogne a Vetan Dessous: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel and stone houses at the edge of a larch forest, with a snowy peak behind": "Una cappella bianca e case in pietra ai margini di un bosco di larici, con una cima innevata dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Verrogne (Saint-Pierre), at about 1,584 m; there is a car park. The red and white signs for waymarked path 12D start here.": "Parti da Verrogne (Saint-Pierre), a circa 1.584 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 12D.",
   "Follow the signs for waymarked path 12D past Chiesetta di Verrogne to Vetan Dessous. Come back the same way.": "Segui i segnavia del sentiero 12D passando per Chiesetta di Verrogne fino a Vetan Dessous. Torna per la stessa via.",
   "Waymarked path 12D signs at Verrogne; Chiesetta di Verrogne; Vetan Dessous; back the same way.": "Segnavia del sentiero 12D a Verrogne; Chiesetta di Verrogne; Vetan Dessous; ritorno per la stessa via.",
   "Fountain": "Fontana",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Verrogne among autumn larches, where the walk starts": "La cappella di Verrogne tra i larici d’autunno, da dove parte la passeggiata"
 });

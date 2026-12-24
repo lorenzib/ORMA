@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Mezzegra, Tremezzina, where waymarked path 886 starts": "Mezzegra, Tremezzina, dove parte il sentiero 886",
-  "Route map of Sasso di Piazzo from Mezzegra: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mezzegra al Sasso di Piazzo: il tracciato e la salita, disegnati da ORMA",
+  "A view over rooftops and gardens to Lake Como, with mountains and a few snowy peaks beyond": "Una vista oltre tetti e orti sul Lago di Como, con montagne e qualche cima innevata sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Mezzegra (Tremezzina), at about 277 m. The red and white signs for waymarked path 886 start here.": "Parti da Mezzegra (Tremezzina), a circa 277 m. Qui partono i segnavia bianco-rossi del sentiero 886.",
   "Follow the signs for waymarked path 886 past Chiesa di Sant'Abbondio and Mugnano to Sasso di Piazzo. Come back the same way.": "Segui i segnavia del sentiero 886 passando per Chiesa di Sant'Abbondio e Mugnano fino al Sasso di Piazzo. Torna per la stessa via.",
   "Waymarked path 886 signs at Mezzegra; Chiesa di Sant'Abbondio; Mugnano; Sasso di Piazzo; back the same way.": "Segnavia del sentiero 886 a Mezzegra; Chiesa di Sant'Abbondio; Mugnano; Sasso di Piazzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como towards Tremezzo, seen from the churchyard of Sant’Abbondio": "Il Lago di Como verso Tremezzo, visto dal sagrato di Sant’Abbondio"
 });

@@ -1,0 +1,18 @@
+// aosta-saint-rhemy-moindaz in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path SI from Saint-Rhémy up across open slopes and pastures past Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot and Alpe Cotes to Moindaz, and back the same way": "il sentiero SI da Saint-Rhémy su pendii aperti e pascoli passando per Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot e Alpe Cotes fino a Moindaz, e ritorno per la stessa via",
+  "Waymarked path SI from Saint-Rhémy up across open slopes and pastures past Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot and Alpe Cotes to Moindaz, and back the same way: 14.3 km there and back with 555 m of climb, about 5 h.": "Il sentiero SI da Saint-Rhémy su pendii aperti e pascoli passando per Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot e Alpe Cotes fino a Moindaz, e ritorno per la stessa via: 14,3 km andata e ritorno con 555 m di dislivello, circa 5 h.",
+  "Start at Saint-Rhémy: 7.1 km and about 443 m up to Moindaz, then the same way back, about 5 h in all, measured by ORMA. The top is at about 1,975 m, where snow lies late: a walk for summer and early autumn.": "Parti da Saint-Rhémy: 7,1 km e circa 443 m di salita fino a Moindaz, poi ritorno per la stessa via, circa 5 h in tutto, misurati da ORMA. Il punto più alto è a circa 1.975 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 4.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 40% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 40% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Saint-Rhémy, Saint-Rhémy-en-Bosses, where waymarked path SI starts": "Saint-Rhémy, Saint-Rhémy-en-Bosses, dove parte il sentiero SI",
+  "Route map of Moindaz from Saint-Rhémy: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Rhémy a Moindaz: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Saint-Rhémy (Saint-Rhémy-en-Bosses), at about 1,632 m; there is a car park. The red and white signs for waymarked path SI start here.": "Parti da Saint-Rhémy (Saint-Rhémy-en-Bosses), a circa 1.632 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero SI.",
+  "Follow the signs for waymarked path SI past Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot and Alpe Cotes to Moindaz. Come back the same way.": "Segui i segnavia del sentiero SI passando per Chiesa di San Remigio, Cuchepache, Alpe Merdeux Desot e Alpe Cotes fino a Moindaz. Torna per la stessa via.",
+  "Waymarked path SI signs at Saint-Rhémy; Chiesa di San Remigio; Cuchepache; Alpe Merdeux Desot; Alpe Cotes; Moindaz; back the same way.": "Segnavia del sentiero SI a Saint-Rhémy; Chiesa di San Remigio; Cuchepache; Alpe Merdeux Desot; Alpe Cotes; Moindaz; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

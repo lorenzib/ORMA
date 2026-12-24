@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 220 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close": "Circa 220 m sono un sentiero di montagna più stretto (T2): porta scarpe adatte e tieni il cane vicino",
   "Forest paths": "Sentieri nel bosco",
   "Saas-Fee, near the Zuckmayer house": "Saas-Fee, vicino alla casa di Zuckmayer",
-  "Route map of The Carl Zuckmayer path above Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Il sentiero Carl Zuckmayer sopra Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Brown and white cows lying on a dry meadow above the roofs of Saas-Fee": "Mucche marroni e bianche sdraiate su un prato secco sopra i tetti di Saas-Fee",
   "Mostly shaded by the larch forest.": "Per lo più all’ombra del bosco di larici.",
   "Start in Saas-Fee near the Zuckmayer house, a few minutes from the bus terminal.": "Parti a Saas-Fee vicino alla casa di Zuckmayer, a pochi minuti dal terminal degli autobus.",
   "From Saas-Fee climb through the larch forest to Bärefalla and Mälchbodu, on the route the writer Carl Zuckmayer loved to walk. Carry on to the Alpenblick restaurant, with its view of the Mischabel peaks and glaciers, and come back down to Saas-Fee.": "Da Saas-Fee sali nel bosco di larici fino a Bärefalla e Mälchbodu, sul percorso che lo scrittore Carl Zuckmayer amava percorrere. Prosegui fino al ristorante Alpenblick, con la sua vista sulle cime e i ghiacciai del Mischabel, e torna giù a Saas-Fee.",
   "Up through the forest to Bärefalla and Mälchbodu; on to the Alpenblick restaurant; back down to Saas-Fee.": "Su nel bosco fino a Bärefalla e Mälchbodu; avanti fino al ristorante Alpenblick; ritorno a Saas-Fee.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cows resting above Saas-Fee on the Carl Zuckmayer path": "Mucche a riposo sopra Saas-Fee sul sentiero Carl Zuckmayer"
 });

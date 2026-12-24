@@ -1,0 +1,17 @@
+// piedmont-grangia-cappella-di-san-mauro in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T30B from Grangia up through woods and clearings past Ruata Valle, Santa Maria di Morinesio and Morinesio to Cappella di San Mauro, and back the same way": "il sentiero T30B dalla Grangia tra boschi e radure passando per Ruata Valle, Santa Maria di Morinesio e Morinesio fino alla Cappella di San Mauro, e ritorno per la stessa via",
+  "Waymarked path T30B from Grangia up through woods and clearings past Ruata Valle, Santa Maria di Morinesio and Morinesio to Cappella di San Mauro, and back the same way: 8.5 km there and back with 563 m of climb, about 4 h 05.": "Il sentiero T30B dalla Grangia tra boschi e radure passando per Ruata Valle, Santa Maria di Morinesio e Morinesio fino alla Cappella di San Mauro, e ritorno per la stessa via: 8,5 km andata e ritorno con 563 m di dislivello, circa 4 h 05.",
+  "Start at Grangia: 4.3 km and about 395 m up to Cappella di San Mauro, then the same way back, about 4 h 05 in all, measured by ORMA. Part shaded, part open.": "Parti dalla Grangia: 4,3 km e circa 395 m di salita fino alla Cappella di San Mauro, poi ritorno per la stessa via, circa 4 h 05 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 2.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Grangia, Stroppo, where waymarked path T30B starts": "Grangia, Stroppo, dove parte il sentiero T30B",
+  "Route map of Cappella di San Mauro from Grangia: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Grangia alla Cappella di San Mauro: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Grangia (Stroppo), at about 1,198 m. The red and white signs for waymarked path T30B start here.": "Parti dalla Grangia (Stroppo), a circa 1.198 m. Qui partono i segnavia bianco-rossi del sentiero T30B.",
+  "Follow the signs for waymarked path T30B past Ruata Valle, Santa Maria di Morinesio and Morinesio to Cappella di San Mauro. Come back the same way.": "Segui i segnavia del sentiero T30B passando per Ruata Valle, Santa Maria di Morinesio e Morinesio fino alla Cappella di San Mauro. Torna per la stessa via.",
+  "Waymarked path T30B signs at Grangia; Ruata Valle; Santa Maria di Morinesio; Morinesio; Cappella di San Mauro; back the same way.": "Segnavia del sentiero T30B alla Grangia; Ruata Valle; Santa Maria di Morinesio; Morinesio; Cappella di San Mauro; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

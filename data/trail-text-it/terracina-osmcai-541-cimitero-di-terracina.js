@@ -1,0 +1,17 @@
+// terracina-osmcai-541-cimitero-di-terracina in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 541, a loop from Cimitero di Terracina through woods and clearings, past Pozzo del Cimitero and Mammolini, and back to the start": "il sentiero CAI 541, un anello dal Cimitero di Terracina tra boschi e radure, oltre Pozzo del Cimitero e oltre Mammolini, e ritorno alla partenza",
+  "CAI path 541, a loop from Cimitero di Terracina through woods and clearings: 13.8 km with 516 m of climb, about 4 h 50.": "Il sentiero CAI 541, un anello dal Cimitero di Terracina tra boschi e radure: 13,8 km con 516 m di dislivello, circa 4 h 50.",
+  "Start at Cimitero di Terracina: the loop is 13.8 km with about 516 m of climbing, about 4 h 50 in all, measured by ORMA.": "Parti dal Cimitero di Terracina: l’anello misura 13,8 km con circa 516 m di salita, circa 4 h 50 in tutto, misurate da ORMA.",
+  "Terracina asks for dogs on a lead in places open to the public": "Terracina chiede i cani al guinzaglio nei luoghi aperti al pubblico",
+  "About 2.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 2,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "About 2.6 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,6 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
+  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "The car park at Cimitero di Terracina": "Il parcheggio del Cimitero di Terracina",
+  "Route map of Sentiero Emilio Selvaggi loop from Cimitero di Terracina: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Sentiero Emilio Selvaggi da Cimitero di Terracina: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at the car park at Cimitero di Terracina (about 167 m), where CAI path 541 begins.": "Parti dal parcheggio del Cimitero di Terracina (circa 167 m), dove inizia il sentiero CAI 541.",
+  "Follow the red and white signs for CAI path 541 towards Cimitero di Terracina. On the way the path passes Pozzo del Cimitero after about 0.6 km and Mammolini after about 4.3 km. The path comes back round to Cimitero di Terracina after 13.8 km.": "Segui i segnavia bianco-rossi del sentiero CAI 541 in direzione del Cimitero di Terracina. Lungo il percorso il sentiero passa per Pozzo del Cimitero dopo circa 0,6 km e per Mammolini dopo circa 4,3 km. Il sentiero torna al Cimitero di Terracina dopo 13,8 km.",
+  "CAI 541 signs from Cimitero di Terracina; past Pozzo del Cimitero; past Mammolini; round to Cimitero di Terracina.": "Segnavia CAI 541 dal Cimitero di Terracina; oltre Pozzo del Cimitero; oltre Mammolini; giro fino al Cimitero di Terracina.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

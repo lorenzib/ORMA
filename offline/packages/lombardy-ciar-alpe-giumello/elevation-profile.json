@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ciar-alpe-giumello",
+  "distanceKm": 9.3,
+  "ascentM": 798,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 772
+    },
+    {
+      "km": 0.7,
+      "elev": 825
+    },
+    {
+      "km": 1.4,
+      "elev": 897
+    },
+    {
+      "km": 2.1,
+      "elev": 1019
+    },
+    {
+      "km": 2.8,
+      "elev": 1168
+    },
+    {
+      "km": 3.5,
+      "elev": 1316
+    },
+    {
+      "km": 4.2,
+      "elev": 1426
+    },
+    {
+      "km": 4.6,
+      "elev": 1542
+    },
+    {
+      "km": 4.8,
+      "elev": 1499
+    },
+    {
+      "km": 5.6,
+      "elev": 1354
+    },
+    {
+      "km": 6.2,
+      "elev": 1217
+    },
+    {
+      "km": 6.9,
+      "elev": 1067
+    },
+    {
+      "km": 7.6,
+      "elev": 952
+    },
+    {
+      "km": 8.3,
+      "elev": 837
+    },
+    {
+      "km": 9,
+      "elev": 777
+    },
+    {
+      "km": 9.3,
+      "elev": 772
+    }
+  ]
+}

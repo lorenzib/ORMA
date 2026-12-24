@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-cascade-du-latay-from-signes-gr9",
+  "distanceKm": 11.3,
+  "ascentM": 490,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 355
+    },
+    {
+      "km": 0.9,
+      "elev": 403
+    },
+    {
+      "km": 1.7,
+      "elev": 478
+    },
+    {
+      "km": 2.6,
+      "elev": 617
+    },
+    {
+      "km": 3.4,
+      "elev": 681
+    },
+    {
+      "km": 3.7,
+      "elev": 711
+    },
+    {
+      "km": 4.3,
+      "elev": 625
+    },
+    {
+      "km": 5.2,
+      "elev": 574
+    },
+    {
+      "km": 5.9,
+      "elev": 581
+    },
+    {
+      "km": 6.8,
+      "elev": 596
+    },
+    {
+      "km": 7.6,
+      "elev": 707
+    },
+    {
+      "km": 8.5,
+      "elev": 619
+    },
+    {
+      "km": 9.3,
+      "elev": 491
+    },
+    {
+      "km": 10.2,
+      "elev": 404
+    },
+    {
+      "km": 11,
+      "elev": 363
+    },
+    {
+      "km": 11.3,
+      "elev": 355
+    }
+  ]
+}

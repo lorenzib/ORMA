@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Piella, Cernobbio, where waymarked path VML1 starts": "Alpe Piella, Cernobbio, dove parte il sentiero VML1",
-  "Route map of Ca' Bossi from Alpe Piella: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Piella a Ca' Bossi: il tracciato e la salita, disegnati da ORMA",
+  "Wooded ridges rolling away under white clouds, seen past a birch on a grassy slope": "Creste boscose che si susseguono sotto nuvole bianche, viste oltre una betulla su un pendio erboso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Piella (Cernobbio), at about 1,156 m. The red and white signs for waymarked path VML1 start here.": "Parti dall’Alpe Piella (Cernobbio), a circa 1.156 m. Qui partono i segnavia bianco-rossi del sentiero VML1.",
   "Follow the signs for waymarked path VML1 past Rifugio Capanna Falco to Ca' Bossi. Come back the same way.": "Segui i segnavia del sentiero VML1 passando per Rifugio Capanna Falco fino a Ca' Bossi. Torna per la stessa via.",
   "Waymarked path VML1 signs at Alpe Piella; Rifugio Capanna Falco; Ca' Bossi; back the same way.": "Segnavia del sentiero VML1 all’Alpe Piella; Rifugio Capanna Falco; Ca' Bossi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from Monte Bisbino into the Valle di Muggio": "La vista dal Monte Bisbino sulla Valle di Muggio"
 });

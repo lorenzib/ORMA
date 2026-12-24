@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-serra-molino-della-ripa",
+  "distanceKm": 9.4,
+  "ascentM": 357,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 785
+    },
+    {
+      "km": 0.7,
+      "elev": 815
+    },
+    {
+      "km": 1.4,
+      "elev": 794
+    },
+    {
+      "km": 2.1,
+      "elev": 767
+    },
+    {
+      "km": 2.9,
+      "elev": 769
+    },
+    {
+      "km": 3.6,
+      "elev": 671
+    },
+    {
+      "km": 4.3,
+      "elev": 581
+    },
+    {
+      "km": 4.7,
+      "elev": 549
+    },
+    {
+      "km": 4.9,
+      "elev": 576
+    },
+    {
+      "km": 5.7,
+      "elev": 645
+    },
+    {
+      "km": 6.3,
+      "elev": 743
+    },
+    {
+      "km": 7,
+      "elev": 780
+    },
+    {
+      "km": 7.8,
+      "elev": 779
+    },
+    {
+      "km": 8.5,
+      "elev": 804
+    },
+    {
+      "km": 8.6,
+      "elev": 823
+    },
+    {
+      "km": 9.2,
+      "elev": 797
+    },
+    {
+      "km": 9.4,
+      "elev": 785
+    }
+  ]
+}

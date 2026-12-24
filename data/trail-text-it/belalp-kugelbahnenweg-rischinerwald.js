@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Children play with wooden marbles at the runs: keep your dog close and on a lead there": "Alle piste i bambini giocano con biglie di legno: lì tieni il cane vicino e al guinzaglio",
   "Forest paths and quiet lanes": "Sentieri nel bosco e stradine tranquille",
   "The trailhead in Blatten bei Naters": "L’inizio del sentiero a Blatten bei Naters",
-  "Route map of The marble-run path through the Rischinerwald at Blatten: its line and its climb, drawn by ORMA": "Mappa del percorso Il sentiero delle piste per biglie nel Rischinerwald a Blatten: il tracciato e la salita, disegnati da ORMA",
+  "A village of chalets on a green alpine slope surrounded by woods, seen from above": "Un paese di chalet su un verde pendio alpino circondato da boschi, visto dall’alto",
   "Mostly shaded by the Rischinerwald.": "Per lo più all’ombra del Rischinerwald.",
   "Start at the trailhead in Blatten bei Naters, near the valley station of the Belalp cable car (PostBus from Brig to Blatten; car park).": "Parti dall’inizio del sentiero a Blatten bei Naters, vicino alla stazione a valle della funivia del Belalp (AutoPostale da Briga a Blatten; parcheggio).",
   "From Blatten follow the marble-run path into the Rischinerwald. The path climbs steadily but gently through the forest past six marble runs built from fallen trunks and deadwood, and loops back down to Blatten.": "Da Blatten segui il sentiero delle piste per biglie nel Rischinerwald. Il sentiero sale regolare ma dolce nel bosco oltre sei piste per biglie costruite con tronchi caduti e legno morto, e torna giù ad anello fino a Blatten.",
   "From Blatten into the Rischinerwald; past the six marble runs; back down to Blatten.": "Da Blatten nel Rischinerwald; oltre le sei piste per biglie; ritorno a Blatten.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Blatten bei Naters among its larch woods": "Blatten bei Naters tra i suoi boschi di larici"
 });

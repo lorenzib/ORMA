@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Novezza": "Il parcheggio di Novezza",
-  "Route map of Baito Novezza from Novezza: its line and its climb, drawn by ORMA": "Mappa del percorso Baito Novezza da Novezza: il tracciato e la salita, disegnati da ORMA",
+  "A wide green meadow with a line of trees and grazing cows in the distance": "Un ampio prato verde con una fila di alberi e mucche al pascolo in lontananza",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Novezza (about 1,414 m), where CAI path 652A begins.": "Parti dal parcheggio di Novezza (circa 1.414 m), dove inizia il sentiero CAI 652A.",
   "Follow the red and white signs for CAI path 652A towards Baito Novezza. It reaches Baito Novezza (about 1,659 m) after 1.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 652A in direzione del Baito Novezza. Arriva al Baito Novezza (circa 1.659 m) dopo 1,0 km. Torna per la stessa via.",
   "CAI 652A signs from Novezza; on to Baito Novezza; back the same way.": "Segnavia CAI 652A da Novezza; fino al Baito Novezza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows at Novezza on Monte Baldo": "I prati di Novezza sul Monte Baldo"
 });

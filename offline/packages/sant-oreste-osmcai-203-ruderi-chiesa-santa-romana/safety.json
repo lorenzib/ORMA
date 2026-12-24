@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sant-oreste-osmcai-203-ruderi-chiesa-santa-romana",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.7,
+    "ascentM": 170,
+    "highestPointM": 415,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 42.234708,
+    "lng": 12.520048,
+    "label": "The car park at Sant'Oreste"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Santa Romana from Sant'Oreste": "Santa Romana da Sant'Oreste",
+    "The car park at Sant'Oreste": "Il parcheggio di Sant'Oreste"
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "fagnano-alto-osmcai-20c-pagliare-di-fagnano",
+  "distanceKm": 9.2,
+  "ascentM": 502,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 617
+    },
+    {
+      "km": 0.8,
+      "elev": 636
+    },
+    {
+      "km": 1.4,
+      "elev": 728
+    },
+    {
+      "km": 2.1,
+      "elev": 861
+    },
+    {
+      "km": 2.8,
+      "elev": 942
+    },
+    {
+      "km": 3.5,
+      "elev": 1002
+    },
+    {
+      "km": 4.1,
+      "elev": 1092
+    },
+    {
+      "km": 4.4,
+      "elev": 1127
+    },
+    {
+      "km": 4.8,
+      "elev": 1126
+    },
+    {
+      "km": 5.5,
+      "elev": 1035
+    },
+    {
+      "km": 6.2,
+      "elev": 953
+    },
+    {
+      "km": 6.9,
+      "elev": 872
+    },
+    {
+      "km": 7.6,
+      "elev": 770
+    },
+    {
+      "km": 8.3,
+      "elev": 640
+    },
+    {
+      "km": 9,
+      "elev": 625
+    },
+    {
+      "km": 9.2,
+      "elev": 617
+    }
+  ]
+}

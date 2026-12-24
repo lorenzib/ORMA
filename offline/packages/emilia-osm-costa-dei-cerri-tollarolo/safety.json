@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-costa-dei-cerri-tollarolo",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.08,
+    "ascentM": 65,
+    "highestPointM": 621,
+    "expectedDuration": "40 min",
+    "difficulty": "Easy",
+    "shadePercent": 76
+  },
+  "trailhead": {
+    "lat": 44.514295,
+    "lng": 9.653778,
+    "label": "Costa dei Cerri, where path 825E starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Costa dei Cerri to Tollarolo": "Da Costa dei Cerri a Tollarolo",
+    "Costa dei Cerri, where path 825E starts": "Costa dei Cerri, dove parte il sentiero 825E",
+    "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

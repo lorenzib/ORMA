@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-pre-avise",
+  "distanceKm": 4.6,
+  "ascentM": 367,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 838
+    },
+    {
+      "km": 0.4,
+      "elev": 882
+    },
+    {
+      "km": 0.7,
+      "elev": 963
+    },
+    {
+      "km": 1.1,
+      "elev": 1064
+    },
+    {
+      "km": 1.5,
+      "elev": 1123
+    },
+    {
+      "km": 1.7,
+      "elev": 1166
+    },
+    {
+      "km": 2.1,
+      "elev": 1196
+    },
+    {
+      "km": 2.3,
+      "elev": 1206
+    },
+    {
+      "km": 2.4,
+      "elev": 1205
+    },
+    {
+      "km": 2.7,
+      "elev": 1168
+    },
+    {
+      "km": 3.1,
+      "elev": 1128
+    },
+    {
+      "km": 3.4,
+      "elev": 1066
+    },
+    {
+      "km": 3.8,
+      "elev": 985
+    },
+    {
+      "km": 4.1,
+      "elev": 894
+    },
+    {
+      "km": 4.5,
+      "elev": 841
+    },
+    {
+      "km": 4.6,
+      "elev": 838
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-pra-del-prevet-peledo",
+  "distanceKm": 6.5,
+  "ascentM": 592,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 230
+    },
+    {
+      "km": 0.5,
+      "elev": 314
+    },
+    {
+      "km": 1,
+      "elev": 424
+    },
+    {
+      "km": 1.5,
+      "elev": 527
+    },
+    {
+      "km": 2,
+      "elev": 639
+    },
+    {
+      "km": 2.5,
+      "elev": 702
+    },
+    {
+      "km": 3,
+      "elev": 788
+    },
+    {
+      "km": 3.2,
+      "elev": 826
+    },
+    {
+      "km": 3.4,
+      "elev": 804
+    },
+    {
+      "km": 3.8,
+      "elev": 743
+    },
+    {
+      "km": 4.3,
+      "elev": 651
+    },
+    {
+      "km": 4.8,
+      "elev": 557
+    },
+    {
+      "km": 5.3,
+      "elev": 445
+    },
+    {
+      "km": 5.8,
+      "elev": 328
+    },
+    {
+      "km": 6.3,
+      "elev": 246
+    },
+    {
+      "km": 6.5,
+      "elev": 230
+    }
+  ]
+}

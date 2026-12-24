@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-arsenale-pozza-di-paer",
+  "distanceKm": 7.4,
+  "ascentM": 786,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 316
+    },
+    {
+      "km": 0.2,
+      "elev": 311
+    },
+    {
+      "km": 0.6,
+      "elev": 404
+    },
+    {
+      "km": 1.1,
+      "elev": 547
+    },
+    {
+      "km": 1.7,
+      "elev": 754
+    },
+    {
+      "km": 2.3,
+      "elev": 859
+    },
+    {
+      "km": 2.8,
+      "elev": 882
+    },
+    {
+      "km": 3.3,
+      "elev": 982
+    },
+    {
+      "km": 3.7,
+      "elev": 1000
+    },
+    {
+      "km": 3.9,
+      "elev": 963
+    },
+    {
+      "km": 4.4,
+      "elev": 909
+    },
+    {
+      "km": 5,
+      "elev": 881
+    },
+    {
+      "km": 5.6,
+      "elev": 777
+    },
+    {
+      "km": 6.1,
+      "elev": 611
+    },
+    {
+      "km": 6.7,
+      "elev": 445
+    },
+    {
+      "km": 7.3,
+      "elev": 312
+    },
+    {
+      "km": 7.4,
+      "elev": 316
+    }
+  ]
+}

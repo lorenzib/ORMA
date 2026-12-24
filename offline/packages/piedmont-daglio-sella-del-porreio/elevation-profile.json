@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-daglio-sella-del-porreio",
+  "distanceKm": 10.2,
+  "ascentM": 459,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 855
+    },
+    {
+      "km": 0.8,
+      "elev": 926
+    },
+    {
+      "km": 1.6,
+      "elev": 951
+    },
+    {
+      "km": 2.3,
+      "elev": 966
+    },
+    {
+      "km": 3.1,
+      "elev": 1030
+    },
+    {
+      "km": 3.9,
+      "elev": 1115
+    },
+    {
+      "km": 4.6,
+      "elev": 1203
+    },
+    {
+      "km": 5.1,
+      "elev": 1255
+    },
+    {
+      "km": 5.3,
+      "elev": 1245
+    },
+    {
+      "km": 6.1,
+      "elev": 1153
+    },
+    {
+      "km": 6.8,
+      "elev": 1073
+    },
+    {
+      "km": 7.6,
+      "elev": 978
+    },
+    {
+      "km": 8.4,
+      "elev": 960
+    },
+    {
+      "km": 9.2,
+      "elev": 940
+    },
+    {
+      "km": 9.9,
+      "elev": 861
+    },
+    {
+      "km": 10.1,
+      "elev": 853
+    },
+    {
+      "km": 10.2,
+      "elev": 855
+    }
+  ]
+}

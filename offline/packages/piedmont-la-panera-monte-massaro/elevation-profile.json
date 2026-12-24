@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-panera-monte-massaro",
+  "distanceKm": 13,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 709
+    },
+    {
+      "km": 1,
+      "elev": 798
+    },
+    {
+      "km": 2,
+      "elev": 944
+    },
+    {
+      "km": 3,
+      "elev": 1014
+    },
+    {
+      "km": 4,
+      "elev": 1093
+    },
+    {
+      "km": 4.9,
+      "elev": 1204
+    },
+    {
+      "km": 5.8,
+      "elev": 1241
+    },
+    {
+      "km": 5.9,
+      "elev": 1225
+    },
+    {
+      "km": 6.8,
+      "elev": 1204
+    },
+    {
+      "km": 7.8,
+      "elev": 1232
+    },
+    {
+      "km": 8.7,
+      "elev": 1101
+    },
+    {
+      "km": 9.7,
+      "elev": 1043
+    },
+    {
+      "km": 10.7,
+      "elev": 987
+    },
+    {
+      "km": 11.7,
+      "elev": 845
+    },
+    {
+      "km": 12.7,
+      "elev": 757
+    },
+    {
+      "km": 13,
+      "elev": 709
+    }
+  ]
+}

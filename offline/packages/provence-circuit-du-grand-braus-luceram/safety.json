@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-circuit-du-grand-braus-luceram",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10,
+    "ascentM": 740,
+    "highestPointM": 1250,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.883768,
+    "lng": 7.362365,
+    "label": "The centre of Lucéram (650 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "The walk starts and ends in the steep streets and steps of Lucéram: keep your dog on a lead in the village.",
+    "The loop crosses the road at the Col de l’Ablé: put your dog on a lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grand Braus and Col de l’Ablé loop from Lucéram": "Anello del Grand Braus e del Col de l’Ablé da Lucéram",
+    "The centre of Lucéram (650 m), the published start": "Il centro di Lucéram (650 m), la partenza ufficiale",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "The walk starts and ends in the steep streets and steps of Lucéram: keep your dog on a lead in the village.": "Il giro parte e finisce tra le vie ripide e le scalinate di Lucéram: tieni il cane al guinzaglio nel villaggio.",
+    "The loop crosses the road at the Col de l’Ablé: put your dog on a lead there.": "L’anello attraversa la strada al Col de l’Ablé: lì metti il cane al guinzaglio."
+  }
+}

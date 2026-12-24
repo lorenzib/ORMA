@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Cappella Olocco, Roccaforte Mondovì, where waymarked path H19E starts": "Cappella Olocco, Roccaforte Mondovì, dove parte il sentiero H19E",
-  "Route map of Seccatoio from Cappella Olocco: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cappella Olocco a Seccatoio: il tracciato e la salita, disegnati da ORMA",
+  "A dry earth track climbing between bushes and trees under a clear summer sky": "Una mulattiera di terra asciutta che sale tra cespugli e alberi sotto un cielo estivo limpido",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cappella Olocco (Roccaforte Mondovì), at about 996 m. The red and white signs for waymarked path H19E start here.": "Parti dalla Cappella Olocco (Roccaforte Mondovì), a circa 996 m. Qui partono i segnavia bianco-rossi del sentiero H19E.",
   "Follow the signs for waymarked path H19E past Cappella Olocco to Seccatoio. Come back the same way.": "Segui i segnavia del sentiero H19E passando per Cappella Olocco fino a Seccatoio. Torna per la stessa via.",
   "Waymarked path H19E signs at Cappella Olocco; Cappella Olocco; Seccatoio; back the same way.": "Segnavia del sentiero H19E alla Cappella Olocco; Cappella Olocco; Seccatoio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track through the woods above Cappella Olocco": "La mulattiera nel bosco sopra la Cappella Olocco"
 });

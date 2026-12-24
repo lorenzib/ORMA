@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-niquidetto-laghetto-del-civrari",
+  "distanceKm": 8,
+  "ascentM": 763,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1189
+    },
+    {
+      "km": 0.6,
+      "elev": 1290
+    },
+    {
+      "km": 1.2,
+      "elev": 1340
+    },
+    {
+      "km": 1.8,
+      "elev": 1468
+    },
+    {
+      "km": 2.4,
+      "elev": 1514
+    },
+    {
+      "km": 3.1,
+      "elev": 1709
+    },
+    {
+      "km": 3.7,
+      "elev": 1894
+    },
+    {
+      "km": 4,
+      "elev": 1952
+    },
+    {
+      "km": 4.2,
+      "elev": 1929
+    },
+    {
+      "km": 4.8,
+      "elev": 1763
+    },
+    {
+      "km": 5.4,
+      "elev": 1580
+    },
+    {
+      "km": 6,
+      "elev": 1491
+    },
+    {
+      "km": 6.6,
+      "elev": 1386
+    },
+    {
+      "km": 7.2,
+      "elev": 1313
+    },
+    {
+      "km": 7.8,
+      "elev": 1222
+    },
+    {
+      "km": 8,
+      "elev": 1189
+    }
+  ]
+}

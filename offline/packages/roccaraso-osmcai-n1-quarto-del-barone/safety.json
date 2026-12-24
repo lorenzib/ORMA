@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "roccaraso-osmcai-n1-quarto-del-barone",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.7,
+    "ascentM": 495,
+    "highestPointM": 1562,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 41.884931,
+    "lng": 14.0793,
+    "label": "Pietransieri, where CAI path N1 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Quarto del Barone from Pietransieri": "Quarto del Barone da Pietransieri",
+    "Pietransieri, where CAI path N1 begins": "Pietransieri, dove inizia il sentiero CAI N1",
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

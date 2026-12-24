@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Folampelle, Embrun, where the waymarked path starts": "Folampelle, Embrun, dove parte il sentiero segnato",
-  "Route map of Refuge des Fontainiers from Folampelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Folampelle al Refuge des Fontainiers: il tracciato e la salita, disegnati da ORMA",
+  "A gravel track entering a tall larch and pine forest beside a small roofed notice board": "Una pista di ghiaia che entra in un alto bosco di larici e pini accanto a una piccola bacheca coperta",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Folampelle (Embrun), at about 1,600 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Folampelle (Embrun), a circa 1.600 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Fontainiers to Refuge des Fontainiers. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Fontainiers fino al Refuge des Fontainiers. Torna per la stessa via.",
   "The waymarked path signs at Folampelle; Les Fontainiers; Refuge des Fontainiers; back the same way.": "Segnavia del sentiero segnato a Folampelle; Les Fontainiers; Refuge des Fontainiers; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The start of the forest track to the Refuge des Fontainiers": "L’inizio della pista nel bosco verso il Refuge des Fontainiers"
 });

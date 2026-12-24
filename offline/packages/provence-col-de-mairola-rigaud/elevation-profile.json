@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-mairola-rigaud",
+  "distanceKm": 9.2,
+  "ascentM": 751,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 650
+    },
+    {
+      "km": 0.4,
+      "elev": 611
+    },
+    {
+      "km": 0.8,
+      "elev": 649
+    },
+    {
+      "km": 1.4,
+      "elev": 714
+    },
+    {
+      "km": 2.1,
+      "elev": 838
+    },
+    {
+      "km": 2.8,
+      "elev": 967
+    },
+    {
+      "km": 3.5,
+      "elev": 1091
+    },
+    {
+      "km": 4.2,
+      "elev": 1250
+    },
+    {
+      "km": 4.8,
+      "elev": 1298
+    },
+    {
+      "km": 4.9,
+      "elev": 1280
+    },
+    {
+      "km": 5.6,
+      "elev": 1115
+    },
+    {
+      "km": 6.3,
+      "elev": 990
+    },
+    {
+      "km": 7,
+      "elev": 831
+    },
+    {
+      "km": 7.7,
+      "elev": 739
+    },
+    {
+      "km": 8.4,
+      "elev": 649
+    },
+    {
+      "km": 9.1,
+      "elev": 636
+    },
+    {
+      "km": 9.2,
+      "elev": 650
+    }
+  ]
+}

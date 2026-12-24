@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-notre-dame-du-plan-besseuges",
+  "distanceKm": 9,
+  "ascentM": 431,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1073
+    },
+    {
+      "km": 0.7,
+      "elev": 1063
+    },
+    {
+      "km": 1.4,
+      "elev": 1040
+    },
+    {
+      "km": 2.1,
+      "elev": 984
+    },
+    {
+      "km": 2.8,
+      "elev": 968
+    },
+    {
+      "km": 3.4,
+      "elev": 935
+    },
+    {
+      "km": 4.1,
+      "elev": 855
+    },
+    {
+      "km": 4.5,
+      "elev": 767
+    },
+    {
+      "km": 4.7,
+      "elev": 808
+    },
+    {
+      "km": 5.3,
+      "elev": 891
+    },
+    {
+      "km": 6,
+      "elev": 949
+    },
+    {
+      "km": 6.7,
+      "elev": 980
+    },
+    {
+      "km": 7.4,
+      "elev": 1034
+    },
+    {
+      "km": 8.1,
+      "elev": 1076
+    },
+    {
+      "km": 8.7,
+      "elev": 1065
+    },
+    {
+      "km": 9,
+      "elev": 1073
+    }
+  ]
+}

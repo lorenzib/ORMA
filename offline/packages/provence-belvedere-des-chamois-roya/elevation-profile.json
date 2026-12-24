@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-belvedere-des-chamois-roya",
+  "distanceKm": 10.2,
+  "ascentM": 758,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1510
+    },
+    {
+      "km": 0.8,
+      "elev": 1671
+    },
+    {
+      "km": 1.6,
+      "elev": 1763
+    },
+    {
+      "km": 2.4,
+      "elev": 1788
+    },
+    {
+      "km": 3.1,
+      "elev": 1893
+    },
+    {
+      "km": 3.9,
+      "elev": 2009
+    },
+    {
+      "km": 4.7,
+      "elev": 1865
+    },
+    {
+      "km": 5.3,
+      "elev": 1839
+    },
+    {
+      "km": 6.1,
+      "elev": 1980
+    },
+    {
+      "km": 6.2,
+      "elev": 2013
+    },
+    {
+      "km": 6.9,
+      "elev": 1949
+    },
+    {
+      "km": 7.6,
+      "elev": 1818
+    },
+    {
+      "km": 8.4,
+      "elev": 1763
+    },
+    {
+      "km": 9.2,
+      "elev": 1687
+    },
+    {
+      "km": 10,
+      "elev": 1559
+    },
+    {
+      "km": 10.2,
+      "elev": 1510
+    }
+  ]
+}

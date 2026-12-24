@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.6,
+    "ascentM": 171,
+    "highestPointM": 319,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Easy",
+    "shadePercent": 58
+  },
+  "trailhead": {
+    "lat": 42.247387,
+    "lng": 12.731546,
+    "label": "Parcheggio fine Gole del Farfa at Ponticello Fosso di Rasciano"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 332 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Fonte Cisterna from Ponticello Fosso di Rasciano": "Fonte Cisterna da Ponticello Fosso di Rasciano",
+    "Parcheggio fine Gole del Farfa at Ponticello Fosso di Rasciano": "Parcheggio fine Gole del Farfa a Ponticello Fosso di Rasciano",
+    "About 332 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 332 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

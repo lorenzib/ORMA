@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-falletti-alpe-mosino",
+  "distanceKm": 11,
+  "ascentM": 707,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 814
+    },
+    {
+      "km": 0.9,
+      "elev": 907
+    },
+    {
+      "km": 1.7,
+      "elev": 1032
+    },
+    {
+      "km": 2.5,
+      "elev": 1138
+    },
+    {
+      "km": 3.3,
+      "elev": 1254
+    },
+    {
+      "km": 4.2,
+      "elev": 1265
+    },
+    {
+      "km": 5,
+      "elev": 1372
+    },
+    {
+      "km": 5.4,
+      "elev": 1453
+    },
+    {
+      "km": 5.7,
+      "elev": 1433
+    },
+    {
+      "km": 6.5,
+      "elev": 1284
+    },
+    {
+      "km": 7.4,
+      "elev": 1229
+    },
+    {
+      "km": 8.2,
+      "elev": 1160
+    },
+    {
+      "km": 9,
+      "elev": 1059
+    },
+    {
+      "km": 9.9,
+      "elev": 945
+    },
+    {
+      "km": 10.7,
+      "elev": 860
+    },
+    {
+      "km": 11,
+      "elev": 814
+    }
+  ]
+}

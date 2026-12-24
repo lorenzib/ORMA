@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-avigliana-case-pogolotti",
+  "distanceKm": 15.1,
+  "ascentM": 578,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 396
+    },
+    {
+      "km": 1.2,
+      "elev": 437
+    },
+    {
+      "km": 2.3,
+      "elev": 406
+    },
+    {
+      "km": 3.5,
+      "elev": 346
+    },
+    {
+      "km": 4.6,
+      "elev": 356
+    },
+    {
+      "km": 5.7,
+      "elev": 529
+    },
+    {
+      "km": 6.9,
+      "elev": 679
+    },
+    {
+      "km": 7.2,
+      "elev": 688
+    },
+    {
+      "km": 7.8,
+      "elev": 688
+    },
+    {
+      "km": 9,
+      "elev": 625
+    },
+    {
+      "km": 10.1,
+      "elev": 394
+    },
+    {
+      "km": 11.3,
+      "elev": 348
+    },
+    {
+      "km": 12.4,
+      "elev": 388
+    },
+    {
+      "km": 13.6,
+      "elev": 430
+    },
+    {
+      "km": 14.7,
+      "elev": 386
+    },
+    {
+      "km": 15.1,
+      "elev": 396
+    }
+  ]
+}

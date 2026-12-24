@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-magnavacche-colle-dei-gatti",
+  "distanceKm": 4.6,
+  "ascentM": 367,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 403
+    },
+    {
+      "km": 0.4,
+      "elev": 447
+    },
+    {
+      "km": 0.7,
+      "elev": 484
+    },
+    {
+      "km": 1.1,
+      "elev": 564
+    },
+    {
+      "km": 1.4,
+      "elev": 630
+    },
+    {
+      "km": 1.8,
+      "elev": 684
+    },
+    {
+      "km": 2.1,
+      "elev": 739
+    },
+    {
+      "km": 2.3,
+      "elev": 767
+    },
+    {
+      "km": 2.4,
+      "elev": 750
+    },
+    {
+      "km": 2.8,
+      "elev": 704
+    },
+    {
+      "km": 3.1,
+      "elev": 655
+    },
+    {
+      "km": 3.5,
+      "elev": 586
+    },
+    {
+      "km": 3.8,
+      "elev": 513
+    },
+    {
+      "km": 4.2,
+      "elev": 462
+    },
+    {
+      "km": 4.5,
+      "elev": 407
+    },
+    {
+      "km": 4.6,
+      "elev": 403
+    }
+  ]
+}

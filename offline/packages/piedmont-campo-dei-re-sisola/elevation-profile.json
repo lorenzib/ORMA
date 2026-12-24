@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-campo-dei-re-sisola",
+  "distanceKm": 9.6,
+  "ascentM": 586,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 492
+    },
+    {
+      "km": 0.7,
+      "elev": 585
+    },
+    {
+      "km": 1.5,
+      "elev": 663
+    },
+    {
+      "km": 2.2,
+      "elev": 768
+    },
+    {
+      "km": 2.9,
+      "elev": 727
+    },
+    {
+      "km": 3.7,
+      "elev": 785
+    },
+    {
+      "km": 4.4,
+      "elev": 880
+    },
+    {
+      "km": 4.9,
+      "elev": 927
+    },
+    {
+      "km": 5,
+      "elev": 901
+    },
+    {
+      "km": 5.7,
+      "elev": 791
+    },
+    {
+      "km": 6.5,
+      "elev": 736
+    },
+    {
+      "km": 7.2,
+      "elev": 760
+    },
+    {
+      "km": 7.9,
+      "elev": 689
+    },
+    {
+      "km": 8.7,
+      "elev": 610
+    },
+    {
+      "km": 9.4,
+      "elev": 512
+    },
+    {
+      "km": 9.6,
+      "elev": 492
+    }
+  ]
+}

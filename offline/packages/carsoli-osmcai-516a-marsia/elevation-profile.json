@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carsoli-osmcai-516a-marsia",
+  "distanceKm": 4.2,
+  "ascentM": 108,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1431
+    },
+    {
+      "km": 0.3,
+      "elev": 1475
+    },
+    {
+      "km": 0.7,
+      "elev": 1475
+    },
+    {
+      "km": 1,
+      "elev": 1472
+    },
+    {
+      "km": 1.3,
+      "elev": 1452
+    },
+    {
+      "km": 1.6,
+      "elev": 1498
+    },
+    {
+      "km": 1.9,
+      "elev": 1509
+    },
+    {
+      "km": 2.1,
+      "elev": 1514
+    },
+    {
+      "km": 2.2,
+      "elev": 1507
+    },
+    {
+      "km": 2.5,
+      "elev": 1491
+    },
+    {
+      "km": 2.9,
+      "elev": 1473
+    },
+    {
+      "km": 3.2,
+      "elev": 1463
+    },
+    {
+      "km": 3.5,
+      "elev": 1476
+    },
+    {
+      "km": 3.8,
+      "elev": 1479
+    },
+    {
+      "km": 4.1,
+      "elev": 1445
+    },
+    {
+      "km": 4.2,
+      "elev": 1431
+    }
+  ]
+}

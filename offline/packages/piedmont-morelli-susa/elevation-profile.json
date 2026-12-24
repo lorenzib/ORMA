@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-morelli-susa",
+  "distanceKm": 3.8,
+  "ascentM": 61,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 687
+    },
+    {
+      "km": 0.3,
+      "elev": 695
+    },
+    {
+      "km": 0.5,
+      "elev": 681
+    },
+    {
+      "km": 0.6,
+      "elev": 685
+    },
+    {
+      "km": 0.9,
+      "elev": 732
+    },
+    {
+      "km": 1.2,
+      "elev": 741
+    },
+    {
+      "km": 1.5,
+      "elev": 740
+    },
+    {
+      "km": 1.8,
+      "elev": 741
+    },
+    {
+      "km": 1.9,
+      "elev": 748
+    },
+    {
+      "km": 2,
+      "elev": 744
+    },
+    {
+      "km": 2.4,
+      "elev": 740
+    },
+    {
+      "km": 2.6,
+      "elev": 742
+    },
+    {
+      "km": 2.9,
+      "elev": 736
+    },
+    {
+      "km": 3.2,
+      "elev": 692
+    },
+    {
+      "km": 3.5,
+      "elev": 695
+    },
+    {
+      "km": 3.8,
+      "elev": 683
+    }
+  ]
+}

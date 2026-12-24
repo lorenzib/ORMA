@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Piani d'Erna, Lecco, where waymarked path 919 starts": "Piani d'Erna, Lecco, dove parte il sentiero 919",
-  "Route map of Rifugio Luigi Azzoni from Piani d'Erna: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Piani d'Erna al Rifugio Luigi Azzoni: il tracciato e la salita, disegnati da ORMA",
+  "Green grassy ridges and wooded valleys under big white clouds, with snowy peaks far off": "Creste erbose verdi e valli boscose sotto grandi nuvole bianche, con cime innevate lontane",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piani d'Erna (Lecco), at about 1,312 m. The red and white signs for waymarked path 919 start here.": "Parti dai Piani d'Erna (Lecco), a circa 1.312 m. Qui partono i segnavia bianco-rossi del sentiero 919.",
   "Follow the signs for waymarked path 919 past Bocca d'Erna, Passo del Giuff, Colletto di Brumano and Bivacco Città di Lecco to Rifugio Luigi Azzoni. Come back the same way.": "Segui i segnavia del sentiero 919 passando per Bocca d'Erna, Passo del Giuff, Colletto di Brumano e Bivacco Città di Lecco fino al Rifugio Luigi Azzoni. Torna per la stessa via.",
   "Waymarked path 919 signs at Piani d'Erna; Bocca d'Erna; Passo del Giuff; Colletto di Brumano; Bivacco Città di Lecco; Rifugio Luigi Azzoni; back the same way.": "Segnavia del sentiero 919 ai Piani d'Erna; Bocca d'Erna; Passo del Giuff; Colletto di Brumano; Bivacco Città di Lecco; Rifugio Luigi Azzoni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the ridge above the Piani d'Erna": "La vista dalla cresta sopra i Piani d'Erna"
 });

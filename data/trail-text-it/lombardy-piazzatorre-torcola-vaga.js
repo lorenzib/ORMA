@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Piazzatorre, where CAI path 121 starts": "Piazzatorre, dove parte il sentiero CAI 121",
-  "Route map of Torcola Vaga from Piazzatorre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzatorre a Torcola Vaga: il tracciato e la salita, disegnati da ORMA",
+  "Green alpine pasture with a long stone trough and an old stone hut, under a blue sky": "Pascolo alpino verde con un lungo abbeveratoio in pietra e una vecchia baita in pietra, sotto un cielo blu",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piazzatorre, at about 1,123 m. The red and white signs for CAI path 121 start here.": "Parti da Piazzatorre, a circa 1.123 m. Qui partono i segnavia bianco-rossi del sentiero CAI 121.",
   "Follow the signs for CAI path 121 to Torcola Vaga. Come back the same way.": "Segui i segnavia del sentiero CAI 121 fino a Torcola Vaga. Torna per la stessa via.",
   "CAI path 121 signs at Piazzatorre; Torcola Vaga; back the same way.": "Segnavia del sentiero CAI 121 a Piazzatorre; Torcola Vaga; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The pastures of Torcola Vaga": "I pascoli della Torcola Vaga"
 });

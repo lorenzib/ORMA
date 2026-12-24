@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-agna-monte-caio",
+  "distanceKm": 10.9,
+  "ascentM": 716,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 779
+    },
+    {
+      "km": 0.8,
+      "elev": 896
+    },
+    {
+      "km": 1.7,
+      "elev": 991
+    },
+    {
+      "km": 2.5,
+      "elev": 1157
+    },
+    {
+      "km": 3.3,
+      "elev": 1279
+    },
+    {
+      "km": 4.1,
+      "elev": 1335
+    },
+    {
+      "km": 5,
+      "elev": 1448
+    },
+    {
+      "km": 5.4,
+      "elev": 1499
+    },
+    {
+      "km": 5.6,
+      "elev": 1471
+    },
+    {
+      "km": 6.5,
+      "elev": 1364
+    },
+    {
+      "km": 7.3,
+      "elev": 1317
+    },
+    {
+      "km": 8.1,
+      "elev": 1193
+    },
+    {
+      "km": 8.9,
+      "elev": 1033
+    },
+    {
+      "km": 9.8,
+      "elev": 937
+    },
+    {
+      "km": 10.6,
+      "elev": 848
+    },
+    {
+      "km": 10.9,
+      "elev": 779
+    }
+  ]
+}

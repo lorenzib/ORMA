@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Ballabio, where waymarked path 943 starts": "Ballabio, dove parte il sentiero 943",
-  "Route map of Sass Quader from Ballabio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ballabio a Sass Quader: il tracciato e la salita, disegnati da ORMA",
+  "The pale rocky peak of the Grigna Meridionale above green wooded slopes, under white clouds": "La chiara cima rocciosa della Grigna Meridionale sopra versanti verdi e boscosi, sotto nuvole bianche",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ballabio, at about 644 m. The red and white signs for waymarked path 943 start here.": "Parti da Ballabio, a circa 644 m. Qui partono i segnavia bianco-rossi del sentiero 943.",
   "Follow the signs for waymarked path 943 to Sass Quader. Come back the same way.": "Segui i segnavia del sentiero 943 fino a Sass Quader. Torna per la stessa via.",
   "Waymarked path 943 signs at Ballabio; Sass Quader; back the same way.": "Segnavia del sentiero 943 a Ballabio; Sass Quader; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Grigna Meridionale from Monte Melma": "La Grigna Meridionale dal Monte Melma"
 });

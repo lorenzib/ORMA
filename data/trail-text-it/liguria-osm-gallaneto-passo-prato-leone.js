@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 60 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 60 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Gallaneto, where path 238 starts": "Gallaneto, dove parte il sentiero 238",
-  "Route map of Gallaneto to Passo Prato Leone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gallaneto al Passo Prato Leone: il tracciato e la salita, disegnati da ORMA",
+  "Wooded slopes falling to far blue hills under big white clouds": "Versanti boscosi che scendono verso lontane colline azzurre sotto grandi nuvole bianche",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Gallaneto. Path 238 starts here: follow its red and white waymarks.": "Parti da Gallaneto. Il sentiero 238 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 238 to Passo Prato Leone. Come back the same way.": "Segui i segnavia del sentiero 238 fino al Passo Prato Leone. Torna per la stessa via.",
   "Path 238 waymarks from Gallaneto; Passo Prato Leone; back the same way.": "Segnavia del sentiero 238 da Gallaneto; Passo Prato Leone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from Prato Leone, where the walk ends": "La vista da Prato Leone, dove finisce la passeggiata"
 });

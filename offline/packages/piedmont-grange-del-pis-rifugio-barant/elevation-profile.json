@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-del-pis-rifugio-barant",
+  "distanceKm": 9.1,
+  "ascentM": 660,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1728
+    },
+    {
+      "km": 0.7,
+      "elev": 1814
+    },
+    {
+      "km": 1.4,
+      "elev": 1903
+    },
+    {
+      "km": 2.1,
+      "elev": 1978
+    },
+    {
+      "km": 2.8,
+      "elev": 2061
+    },
+    {
+      "km": 3.5,
+      "elev": 2154
+    },
+    {
+      "km": 4.1,
+      "elev": 2290
+    },
+    {
+      "km": 4.5,
+      "elev": 2364
+    },
+    {
+      "km": 4.7,
+      "elev": 2328
+    },
+    {
+      "km": 5.4,
+      "elev": 2198
+    },
+    {
+      "km": 6.1,
+      "elev": 2067
+    },
+    {
+      "km": 6.8,
+      "elev": 2008
+    },
+    {
+      "km": 7.5,
+      "elev": 1925
+    },
+    {
+      "km": 8.2,
+      "elev": 1829
+    },
+    {
+      "km": 8.9,
+      "elev": 1755
+    },
+    {
+      "km": 9.1,
+      "elev": 1728
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ramponio-chiesa-di-san-michele",
+  "distanceKm": 3,
+  "ascentM": 64,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 673
+    },
+    {
+      "km": 0.2,
+      "elev": 679
+    },
+    {
+      "km": 0.5,
+      "elev": 677
+    },
+    {
+      "km": 0.7,
+      "elev": 692
+    },
+    {
+      "km": 0.9,
+      "elev": 696
+    },
+    {
+      "km": 1.2,
+      "elev": 706
+    },
+    {
+      "km": 1.4,
+      "elev": 718
+    },
+    {
+      "km": 1.5,
+      "elev": 737
+    },
+    {
+      "km": 1.6,
+      "elev": 731
+    },
+    {
+      "km": 1.8,
+      "elev": 710
+    },
+    {
+      "km": 2,
+      "elev": 699
+    },
+    {
+      "km": 2.3,
+      "elev": 703
+    },
+    {
+      "km": 2.5,
+      "elev": 675
+    },
+    {
+      "km": 2.7,
+      "elev": 681
+    },
+    {
+      "km": 3,
+      "elev": 671
+    }
+  ]
+}

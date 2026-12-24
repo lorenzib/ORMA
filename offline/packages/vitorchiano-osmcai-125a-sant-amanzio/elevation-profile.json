@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vitorchiano-osmcai-125a-sant-amanzio",
+  "distanceKm": 4.3,
+  "ascentM": 18,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 270
+    },
+    {
+      "km": 0.3,
+      "elev": 266
+    },
+    {
+      "km": 0.7,
+      "elev": 275
+    },
+    {
+      "km": 1,
+      "elev": 286
+    },
+    {
+      "km": 1.3,
+      "elev": 297
+    },
+    {
+      "km": 1.6,
+      "elev": 302
+    },
+    {
+      "km": 1.7,
+      "elev": 298
+    },
+    {
+      "km": 2,
+      "elev": 297
+    },
+    {
+      "km": 2.3,
+      "elev": 297
+    },
+    {
+      "km": 2.7,
+      "elev": 296
+    },
+    {
+      "km": 3,
+      "elev": 299
+    },
+    {
+      "km": 3.3,
+      "elev": 283
+    },
+    {
+      "km": 3.6,
+      "elev": 277
+    },
+    {
+      "km": 4,
+      "elev": 267
+    },
+    {
+      "km": 4.3,
+      "elev": 272
+    }
+  ]
+}

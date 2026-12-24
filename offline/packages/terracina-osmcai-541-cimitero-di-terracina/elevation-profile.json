@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "terracina-osmcai-541-cimitero-di-terracina",
+  "distanceKm": 13.8,
+  "ascentM": 516,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 167
+    },
+    {
+      "km": 1.1,
+      "elev": 143
+    },
+    {
+      "km": 1.2,
+      "elev": 119
+    },
+    {
+      "km": 2.2,
+      "elev": 258
+    },
+    {
+      "km": 3.2,
+      "elev": 345
+    },
+    {
+      "km": 4.2,
+      "elev": 411
+    },
+    {
+      "km": 5.3,
+      "elev": 486
+    },
+    {
+      "km": 6.3,
+      "elev": 528
+    },
+    {
+      "km": 6.8,
+      "elev": 540
+    },
+    {
+      "km": 7.2,
+      "elev": 497
+    },
+    {
+      "km": 8.2,
+      "elev": 419
+    },
+    {
+      "km": 9.3,
+      "elev": 310
+    },
+    {
+      "km": 10.3,
+      "elev": 346
+    },
+    {
+      "km": 11.4,
+      "elev": 276
+    },
+    {
+      "km": 12.4,
+      "elev": 143
+    },
+    {
+      "km": 13.5,
+      "elev": 161
+    },
+    {
+      "km": 13.8,
+      "elev": 167
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Carenno, where waymarked path 811 starts": "Carenno, dove parte il sentiero 811",
-  "Route map of Pertüs from Carenno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carenno a Pertüs: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel at the top of stone steps in a lane of Carenno, with mountains behind": "Una piccola cappella in cima a una scalinata in pietra in una via di Carenno, con le montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Carenno, at about 639 m; there is a car park. The red and white signs for waymarked path 811 start here.": "Parti da Carenno, a circa 639 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 811.",
   "Follow the signs for waymarked path 811 past Colle di Sogno, Cappella della Madonna del Rosario, Panchina nana and Cà d'Assa to Pertüs. Come back the same way.": "Segui i segnavia del sentiero 811 passando per Colle di Sogno, Cappella della Madonna del Rosario, Panchina nana e Cà d'Assa fino a Pertüs. Torna per la stessa via.",
   "Waymarked path 811 signs at Carenno; Colle di Sogno; Cappella della Madonna del Rosario; Panchina nana; Cà d'Assa; Pertüs; back the same way.": "Segnavia del sentiero 811 a Carenno; Colle di Sogno; Cappella della Madonna del Rosario; Panchina nana; Cà d'Assa; Pertüs; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna del Rosario at Carenno": "La cappella della Madonna del Rosario a Carenno"
 });

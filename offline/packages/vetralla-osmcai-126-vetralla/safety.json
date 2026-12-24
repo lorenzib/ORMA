@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "vetralla-osmcai-126-vetralla",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 177,
+    "highestPointM": 354,
+    "expectedDuration": "3 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 42.300065,
+    "lng": 12.023792,
+    "label": "Dogane, where CAI path 126 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 4.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Vetralla from Dogane": "Vetralla da Dogane",
+    "Dogane, where CAI path 126 begins": "La Dogane, dove inizia il sentiero CAI 126",
+    "About 4.8 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 4,8 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

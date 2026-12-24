@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelnuovo-di-farfa-osmcai-352c-fonte-cisterna",
+  "distanceKm": 4.5,
+  "ascentM": 171,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 144
+    },
+    {
+      "km": 0.1,
+      "elev": 140
+    },
+    {
+      "km": 0.3,
+      "elev": 147
+    },
+    {
+      "km": 0.7,
+      "elev": 183
+    },
+    {
+      "km": 1.1,
+      "elev": 207
+    },
+    {
+      "km": 1.4,
+      "elev": 243
+    },
+    {
+      "km": 1.7,
+      "elev": 279
+    },
+    {
+      "km": 2.1,
+      "elev": 304
+    },
+    {
+      "km": 2.3,
+      "elev": 319
+    },
+    {
+      "km": 2.4,
+      "elev": 307
+    },
+    {
+      "km": 2.7,
+      "elev": 282
+    },
+    {
+      "km": 3.1,
+      "elev": 251
+    },
+    {
+      "km": 3.4,
+      "elev": 212
+    },
+    {
+      "km": 3.8,
+      "elev": 193
+    },
+    {
+      "km": 4.1,
+      "elev": 157
+    },
+    {
+      "km": 4.4,
+      "elev": 141
+    },
+    {
+      "km": 4.5,
+      "elev": 144
+    }
+  ]
+}

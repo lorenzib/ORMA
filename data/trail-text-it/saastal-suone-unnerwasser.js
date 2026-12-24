@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Saas-Fee is car-free, but electric vehicles use the village lanes: keep your dog on a short lead there": "Saas-Fee è senza auto, ma sulle stradine del paese passano veicoli elettrici: tieni il cane al guinzaglio corto",
   "Channel path, forest path and car-free village lanes": "Sentiero lungo il canale, sentiero nel bosco e stradine pedonali",
   "The Wildi on the north edge of Saas-Fee": "La Wildi al margine nord di Saas-Fee",
-  "Route map of Along the Unnerwasser water channel above Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Lungo la suone Unnerwasser sopra Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "Goats resting on a meadow above the chalets of Saas-Fee, with a cable car and peaks behind": "Capre a riposo su un prato sopra gli chalet di Saas-Fee, con una cabinovia e le cime dietro",
   "Mostly open: the channel runs along sunny meadows, with shade in the Stafelwald.": "Per lo più aperto: il canale corre lungo prati soleggiati, con ombra nello Stafelwald.",
   "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal (Postbus 511 from Visp; car park at the village entrance).": "Parti dalla Wildi al margine nord di Saas-Fee, a pochi minuti a piedi dal terminal degli autobus (Postbus 511 da Visp; autosilo all’ingresso del paese).",
   "From the Wildi follow the Unnerwasser, an old irrigation channel brought back to life, along the slope above Saas-Fee, past the Zuckmayer house and along the Hohneggweg to the Stafelwald, then down to the village square. Walk back the same way.": "Dalla Wildi segui la Unnerwasser, un antico canale irriguo riportato in vita, lungo il pendio sopra Saas-Fee, oltre la casa di Zuckmayer e lungo l’Hohneggweg fino allo Stafelwald, poi giù fino alla piazza del paese. Torna per la stessa via.",
   "Wildi; along the Unnerwasser channel past the Zuckmayer house; Hohneggweg to the Stafelwald; down to the village square and back.": "Wildi; lungo il canale Unnerwasser oltre la casa di Zuckmayer; Hohneggweg fino allo Stafelwald; giù fino alla piazza e ritorno.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saas-Fee from the meadows along the Unnerwasser channel": "Saas-Fee dai prati lungo il canale dell’Unnerwasser"
 });

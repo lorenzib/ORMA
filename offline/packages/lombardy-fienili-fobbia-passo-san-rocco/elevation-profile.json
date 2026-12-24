@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-fienili-fobbia-passo-san-rocco",
+  "distanceKm": 10.6,
+  "ascentM": 733,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1084
+    },
+    {
+      "km": 0.8,
+      "elev": 1146
+    },
+    {
+      "km": 1.6,
+      "elev": 1195
+    },
+    {
+      "km": 2.4,
+      "elev": 1162
+    },
+    {
+      "km": 3.2,
+      "elev": 1186
+    },
+    {
+      "km": 4,
+      "elev": 1152
+    },
+    {
+      "km": 4.8,
+      "elev": 1003
+    },
+    {
+      "km": 5.4,
+      "elev": 939
+    },
+    {
+      "km": 5.5,
+      "elev": 952
+    },
+    {
+      "km": 6.3,
+      "elev": 1141
+    },
+    {
+      "km": 7.1,
+      "elev": 1199
+    },
+    {
+      "km": 7.5,
+      "elev": 1225
+    },
+    {
+      "km": 7.9,
+      "elev": 1188
+    },
+    {
+      "km": 8.7,
+      "elev": 1220
+    },
+    {
+      "km": 9.5,
+      "elev": 1153
+    },
+    {
+      "km": 10.3,
+      "elev": 1136
+    },
+    {
+      "km": 10.6,
+      "elev": 1084
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-du-blainon-saint-etienne-de-tinee",
+  "distanceKm": 10.3,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1690
+    },
+    {
+      "km": 0.8,
+      "elev": 1625
+    },
+    {
+      "km": 1.6,
+      "elev": 1614
+    },
+    {
+      "km": 2.3,
+      "elev": 1620
+    },
+    {
+      "km": 3.2,
+      "elev": 1741
+    },
+    {
+      "km": 3.9,
+      "elev": 1792
+    },
+    {
+      "km": 4.7,
+      "elev": 1941
+    },
+    {
+      "km": 5.1,
+      "elev": 2016
+    },
+    {
+      "km": 5.4,
+      "elev": 1967
+    },
+    {
+      "km": 6.1,
+      "elev": 1834
+    },
+    {
+      "km": 6.9,
+      "elev": 1735
+    },
+    {
+      "km": 7.7,
+      "elev": 1644
+    },
+    {
+      "km": 8.5,
+      "elev": 1635
+    },
+    {
+      "km": 9,
+      "elev": 1598
+    },
+    {
+      "km": 9.2,
+      "elev": 1611
+    },
+    {
+      "km": 10,
+      "elev": 1670
+    },
+    {
+      "km": 10.3,
+      "elev": 1690
+    }
+  ]
+}

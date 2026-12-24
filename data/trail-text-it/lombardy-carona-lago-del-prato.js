@@ -1,0 +1,15 @@
+// lombardy-carona-lago-del-prato in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path 210 from Carona up across open slopes and pastures past Pagliari, Cascata della Val Sambuzza and Il dosso to Lago del Prato, and back the same way": "il sentiero CAI 210 da Carona su pendii aperti e pascoli passando per Pagliari, Cascata della Val Sambuzza e Il dosso fino al Lago del Prato, e ritorno per la stessa via",
+  "CAI path 210 from Carona up across open slopes and pastures past Pagliari, Cascata della Val Sambuzza and Il dosso to Lago del Prato, and back the same way: 9.0 km there and back with 521 m of climb, about 3 h 55.": "Il sentiero CAI 210 da Carona su pendii aperti e pascoli passando per Pagliari, Cascata della Val Sambuzza e Il dosso fino al Lago del Prato, e ritorno per la stessa via: 9,0 km andata e ritorno con 521 m di dislivello, circa 3 h 55.",
+  "Start at Carona: 4.5 km and about 483 m up to Lago del Prato, then the same way back, about 3 h 55 in all, measured by ORMA. The top is at about 1,690 m, where snow lies late: a walk for summer and early autumn.": "Parti da Carona: 4,5 km e circa 483 m di salita fino al Lago del Prato, poi ritorno per la stessa via, circa 3 h 55 in tutto, misurati da ORMA. Il punto più alto è a circa 1.690 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Carona, where CAI path 210 starts": "Carona, dove parte il sentiero CAI 210",
+  "Route map of Lago del Prato from Carona: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carona al Lago del Prato: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Carona, at about 1,245 m; there is a car park. The red and white signs for CAI path 210 start here.": "Parti da Carona, a circa 1.245 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 210.",
+  "Follow the signs for CAI path 210 past Pagliari, Cascata della Val Sambuzza and Il dosso to Lago del Prato. Come back the same way.": "Segui i segnavia del sentiero CAI 210 passando per Pagliari, Cascata della Val Sambuzza e Il dosso fino al Lago del Prato. Torna per la stessa via.",
+  "CAI path 210 signs at Carona; Pagliari; Cascata della Val Sambuzza; Il dosso; Lago del Prato; back the same way.": "Segnavia del sentiero CAI 210 a Carona; Pagliari; Cascata della Val Sambuzza; Il dosso; Lago del Prato; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

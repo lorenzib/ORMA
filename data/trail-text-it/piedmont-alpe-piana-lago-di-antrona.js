@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Alpe Piana, Antrona Schieranco, where waymarked path C00G starts": "Alpe Piana, Antrona Schieranco, dove parte il sentiero C00G",
-  "Route map of Lago di Antrona from Alpe Piana: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Piana al Lago di Antrona: il tracciato e la salita, disegnati da ORMA",
+  "The calm green water of Lago di Antrona, edged by forest and mountains under a summer sky": "L'acqua verde e calma del Lago di Antrona, bordata da boschi e montagne sotto un cielo estivo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Piana (Antrona Schieranco), at about 1,090 m. The red and white signs for waymarked path C00G start here.": "Parti dall’Alpe Piana (Antrona Schieranco), a circa 1.090 m. Qui partono i segnavia bianco-rossi del sentiero C00G.",
   "Follow the signs for waymarked path C00G past Cascata del Sajont, Cascata Sajont and Alpe Ronco to Lago di Antrona. Come back the same way.": "Segui i segnavia del sentiero C00G passando per Cascata del Sajont, Cascata Sajont e Alpe Ronco fino al Lago di Antrona. Torna per la stessa via.",
   "Waymarked path C00G signs at Alpe Piana; Cascata del Sajont; Cascata Sajont; Alpe Ronco; Lago di Antrona; back the same way.": "Segnavia del sentiero C00G all’Alpe Piana; Cascata del Sajont; Cascata Sajont; Alpe Ronco; Lago di Antrona; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Antrona": "Il Lago di Antrona"
 });

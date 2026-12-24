@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "serramonacesca-osmcai-d3-roccamontepiano",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 290,
+    "highestPointM": 635,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 42.235712,
+    "lng": 14.099582,
+    "label": "Abbazia San Liberatore, where CAI path D3 begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Roccamontepiano from Abbazia San Liberatore": "Roccamontepiano da Abbazia San Liberatore",
+    "Abbazia San Liberatore, where CAI path D3 begins": "Abbazia San Liberatore, dove inizia il sentiero CAI D3",
+    "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A.": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A.",
+    "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro."
+  }
+}

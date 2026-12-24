@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Fontaine de l'Ours, Crots, where the waymarked path starts": "Fontaine de l'Ours, Crots, dove parte il sentiero segnato",
-  "Route map of Plat d'Amiens et Lot des Ayourriers from Fontaine de l'Ours: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Fontaine de l'Ours a Plat d'Amiens et Lot des Ayourriers: il tracciato e la salita, disegnati da ORMA",
+  "A narrow earth path between grassy banks and tall larches, with blue sky ahead": "Uno stretto sentiero di terra tra prode erbose e alti larici, con il cielo azzurro davanti",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Fontaine de l'Ours (Crots), at about 1,578 m. The yellow waymarks for the waymarked path start here.": "Parti dalla Fontaine de l'Ours (Crots), a circa 1.578 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Abri de l'Ours to Plat d'Amiens et Lot des Ayourriers. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Abri de l'Ours fino a Plat d'Amiens et Lot des Ayourriers. Torna per la stessa via.",
   "The waymarked path signs at Fontaine de l'Ours; Abri de l'Ours; Plat d'Amiens et Lot des Ayourriers; back the same way.": "Segnavia del sentiero segnato alla Fontaine de l'Ours; Abri de l'Ours; Plat d'Amiens et Lot des Ayourriers; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path through the larches towards the Plat d'Amiens": "Il sentiero tra i larici verso il Plat d'Amiens"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Forgnengo, Campiglia Cervo, where waymarked path E80 starts": "Forgnengo, Campiglia Cervo, dove parte il sentiero E80",
-  "Route map of Bassa del Campo from Forgnengo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Forgnengo a Bassa del Campo: il tracciato e la salita, disegnati da ORMA",
+  "Twin rocky peaks with patches of snow above old stone houses and green trees": "Due cime rocciose gemelle con chiazze di neve sopra vecchie case in pietra e alberi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Forgnengo (Campiglia Cervo), at about 938 m. The red and white signs for waymarked path E80 start here.": "Parti da Forgnengo (Campiglia Cervo), a circa 938 m. Qui partono i segnavia bianco-rossi del sentiero E80.",
   "Follow the signs for waymarked path E80 past Oratorio dei Santi Fabiano e Sebastiano, Dretto, Alpe Balmaccia and Prainz to Bassa del Campo. Come back the same way.": "Segui i segnavia del sentiero E80 passando per Oratorio dei Santi Fabiano e Sebastiano, Dretto, Alpe Balmaccia e Prainz fino a Bassa del Campo. Torna per la stessa via.",
   "Waymarked path E80 signs at Forgnengo; Oratorio dei Santi Fabiano e Sebastiano; Dretto; Alpe Balmaccia; Prainz; Bassa del Campo; back the same way.": "Segnavia del sentiero E80 a Forgnengo; Oratorio dei Santi Fabiano e Sebastiano; Dretto; Alpe Balmaccia; Prainz; Bassa del Campo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Gemelli di Mologna seen from Valmosca, near the walk": "I Gemelli di Mologna visti da Valmosca, vicino al percorso"
 });

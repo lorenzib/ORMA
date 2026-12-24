@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-elevaz-miallay",
+  "distanceKm": 7,
+  "ascentM": 576,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1292
+    },
+    {
+      "km": 0.6,
+      "elev": 1329
+    },
+    {
+      "km": 1.1,
+      "elev": 1378
+    },
+    {
+      "km": 1.6,
+      "elev": 1487
+    },
+    {
+      "km": 2.1,
+      "elev": 1622
+    },
+    {
+      "km": 2.6,
+      "elev": 1744
+    },
+    {
+      "km": 3.1,
+      "elev": 1849
+    },
+    {
+      "km": 3.5,
+      "elev": 1869
+    },
+    {
+      "km": 3.7,
+      "elev": 1863
+    },
+    {
+      "km": 4.2,
+      "elev": 1810
+    },
+    {
+      "km": 4.7,
+      "elev": 1656
+    },
+    {
+      "km": 5.3,
+      "elev": 1537
+    },
+    {
+      "km": 5.8,
+      "elev": 1397
+    },
+    {
+      "km": 6.3,
+      "elev": 1320
+    },
+    {
+      "km": 6.9,
+      "elev": 1300
+    },
+    {
+      "km": 7,
+      "elev": 1292
+    }
+  ]
+}

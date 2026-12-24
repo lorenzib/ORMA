@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Fosseno, Nebbiuno, where waymarked path VF6 starts": "Fosseno, Nebbiuno, dove parte il sentiero VF6",
-  "Route map of Lavarina from Fosseno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fosseno a Lavarina: il tracciato e la salita, disegnati da ORMA",
+  "A stone wash house under a tiled roof beside a cobbled square and a stone bench": "Un lavatoio in pietra sotto un tetto di coppi accanto a una piazzetta acciottolata e una panca di pietra",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Fosseno (Nebbiuno), at about 619 m; there is a car park. The red and white signs for waymarked path VF6 start here.": "Parti da Fosseno (Nebbiuno), a circa 619 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero VF6.",
   "Follow the signs for waymarked path VF6 to Lavarina. Come back the same way.": "Segui i segnavia del sentiero VF6 fino a Lavarina. Torna per la stessa via.",
   "Waymarked path VF6 signs at Fosseno; Lavarina; back the same way.": "Segnavia del sentiero VF6 a Fosseno; Lavarina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old wash house at Fosseno": "Il vecchio lavatoio di Fosseno"
 });

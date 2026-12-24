@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-porlezza-pradei",
+  "distanceKm": 4.7,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 285
+    },
+    {
+      "km": 0.4,
+      "elev": 338
+    },
+    {
+      "km": 0.7,
+      "elev": 442
+    },
+    {
+      "km": 1.1,
+      "elev": 500
+    },
+    {
+      "km": 1.4,
+      "elev": 609
+    },
+    {
+      "km": 1.8,
+      "elev": 740
+    },
+    {
+      "km": 2.1,
+      "elev": 792
+    },
+    {
+      "km": 2.4,
+      "elev": 842
+    },
+    {
+      "km": 2.8,
+      "elev": 728
+    },
+    {
+      "km": 3.1,
+      "elev": 655
+    },
+    {
+      "km": 3.5,
+      "elev": 539
+    },
+    {
+      "km": 3.8,
+      "elev": 463
+    },
+    {
+      "km": 4.2,
+      "elev": 361
+    },
+    {
+      "km": 4.6,
+      "elev": 294
+    },
+    {
+      "km": 4.7,
+      "elev": 285
+    }
+  ]
+}

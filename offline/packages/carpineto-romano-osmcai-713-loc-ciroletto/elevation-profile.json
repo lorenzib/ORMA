@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "carpineto-romano-osmcai-713-loc-ciroletto",
+  "distanceKm": 9.9,
+  "ascentM": 481,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 665
+    },
+    {
+      "km": 0.8,
+      "elev": 684
+    },
+    {
+      "km": 1.5,
+      "elev": 754
+    },
+    {
+      "km": 2.3,
+      "elev": 823
+    },
+    {
+      "km": 3,
+      "elev": 922
+    },
+    {
+      "km": 3.5,
+      "elev": 994
+    },
+    {
+      "km": 3.8,
+      "elev": 971
+    },
+    {
+      "km": 4.5,
+      "elev": 912
+    },
+    {
+      "km": 5.1,
+      "elev": 883
+    },
+    {
+      "km": 5.9,
+      "elev": 963
+    },
+    {
+      "km": 6.6,
+      "elev": 970
+    },
+    {
+      "km": 7.4,
+      "elev": 855
+    },
+    {
+      "km": 8.1,
+      "elev": 775
+    },
+    {
+      "km": 8.9,
+      "elev": 690
+    },
+    {
+      "km": 9.6,
+      "elev": 673
+    },
+    {
+      "km": 9.7,
+      "elev": 661
+    },
+    {
+      "km": 9.9,
+      "elev": 665
+    }
+  ]
+}

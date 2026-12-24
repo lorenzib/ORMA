@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "montenero-sabino-osmcai-351d-forca-troila",
+  "distanceKm": 5.3,
+  "ascentM": 161,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 542
+    },
+    {
+      "km": 0.4,
+      "elev": 538
+    },
+    {
+      "km": 0.8,
+      "elev": 527
+    },
+    {
+      "km": 1.2,
+      "elev": 523
+    },
+    {
+      "km": 1.6,
+      "elev": 534
+    },
+    {
+      "km": 2,
+      "elev": 553
+    },
+    {
+      "km": 2.4,
+      "elev": 564
+    },
+    {
+      "km": 2.7,
+      "elev": 568
+    },
+    {
+      "km": 2.9,
+      "elev": 573
+    },
+    {
+      "km": 3.1,
+      "elev": 560
+    },
+    {
+      "km": 3.6,
+      "elev": 534
+    },
+    {
+      "km": 3.9,
+      "elev": 533
+    },
+    {
+      "km": 4.4,
+      "elev": 536
+    },
+    {
+      "km": 4.6,
+      "elev": 511
+    },
+    {
+      "km": 4.7,
+      "elev": 528
+    },
+    {
+      "km": 5.1,
+      "elev": 545
+    },
+    {
+      "km": 5.3,
+      "elev": 542
+    }
+  ]
+}

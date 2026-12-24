@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-ponte-teia-casa-san-carlo",
+  "distanceKm": 3.5,
+  "ascentM": 218,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 724
+    },
+    {
+      "km": 0.3,
+      "elev": 667
+    },
+    {
+      "km": 0.4,
+      "elev": 656
+    },
+    {
+      "km": 0.5,
+      "elev": 664
+    },
+    {
+      "km": 0.8,
+      "elev": 673
+    },
+    {
+      "km": 1.1,
+      "elev": 707
+    },
+    {
+      "km": 1.4,
+      "elev": 743
+    },
+    {
+      "km": 1.6,
+      "elev": 780
+    },
+    {
+      "km": 1.8,
+      "elev": 797
+    },
+    {
+      "km": 2.1,
+      "elev": 747
+    },
+    {
+      "km": 2.4,
+      "elev": 716
+    },
+    {
+      "km": 2.7,
+      "elev": 695
+    },
+    {
+      "km": 2.9,
+      "elev": 669
+    },
+    {
+      "km": 3.2,
+      "elev": 659
+    },
+    {
+      "km": 3.5,
+      "elev": 700
+    }
+  ]
+}

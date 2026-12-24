@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-valpiana-monte-castello",
+  "distanceKm": 2.9,
+  "ascentM": 389,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1009
+    },
+    {
+      "km": 0.2,
+      "elev": 1029
+    },
+    {
+      "km": 0.5,
+      "elev": 1053
+    },
+    {
+      "km": 0.7,
+      "elev": 1139
+    },
+    {
+      "km": 0.9,
+      "elev": 1204
+    },
+    {
+      "km": 1.1,
+      "elev": 1279
+    },
+    {
+      "km": 1.3,
+      "elev": 1366
+    },
+    {
+      "km": 1.5,
+      "elev": 1401
+    },
+    {
+      "km": 1.7,
+      "elev": 1297
+    },
+    {
+      "km": 2,
+      "elev": 1225
+    },
+    {
+      "km": 2.2,
+      "elev": 1154
+    },
+    {
+      "km": 2.4,
+      "elev": 1067
+    },
+    {
+      "km": 2.6,
+      "elev": 1038
+    },
+    {
+      "km": 2.8,
+      "elev": 1016
+    },
+    {
+      "km": 2.9,
+      "elev": 1009
+    }
+  ]
+}

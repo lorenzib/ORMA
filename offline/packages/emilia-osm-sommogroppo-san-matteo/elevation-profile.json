@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-sommogroppo-san-matteo",
+  "distanceKm": 6.9,
+  "ascentM": 678,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 741
+    },
+    {
+      "km": 0.5,
+      "elev": 792
+    },
+    {
+      "km": 1.1,
+      "elev": 844
+    },
+    {
+      "km": 1.7,
+      "elev": 934
+    },
+    {
+      "km": 2.1,
+      "elev": 1127
+    },
+    {
+      "km": 2.6,
+      "elev": 1295
+    },
+    {
+      "km": 3.2,
+      "elev": 1372
+    },
+    {
+      "km": 3.4,
+      "elev": 1420
+    },
+    {
+      "km": 3.7,
+      "elev": 1386
+    },
+    {
+      "km": 4.2,
+      "elev": 1304
+    },
+    {
+      "km": 4.8,
+      "elev": 1127
+    },
+    {
+      "km": 5.3,
+      "elev": 934
+    },
+    {
+      "km": 5.8,
+      "elev": 855
+    },
+    {
+      "km": 6.3,
+      "elev": 798
+    },
+    {
+      "km": 6.9,
+      "elev": 751
+    }
+  ]
+}
