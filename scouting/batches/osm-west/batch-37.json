@@ -1,0 +1,334 @@
+[
+ {
+  "rel": 14634626,
+  "ref": null,
+  "osmName": "Via dei Monti Lariani (Bocchetta di Nava - Luina)",
+  "from_": null,
+  "to": "Luina",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Codogna",
+   "parking": true
+  },
+  "dest": {
+   "name": "Chiesa di San Rocco",
+   "kind": "amenity=place_of_worship",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Mulino Chioderia",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 42
+   },
+   {
+    "name": "Barna",
+    "it": null,
+    "kind": "place=village",
+    "at": 98
+   },
+   {
+    "name": "Barì",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 224
+   },
+   {
+    "name": "Carcente",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 462
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "Chiarella",
+    "kind": "natural=spring"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 10,
+  "mainm": 0,
+  "trackPct": 23,
+  "t2m": 2160,
+  "t3m": 0,
+  "communes": [
+   "Grandola ed Uniti",
+   "Plesio",
+   "San Siro"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 13.65,
+  "km1": 6.83,
+  "up": 765,
+  "up1": 493,
+  "timeMin": 347,
+  "emin": 436,
+  "emax": 855,
+  "e0": 461,
+  "e1": 682,
+  "roadcut": {
+   "side": "end",
+   "cutKm": 5.7,
+   "fullKm1": 22.6,
+   "walkEnd": "start"
+  },
+  "trim": {
+   "at": "Chiesa di San Rocco",
+   "kind": "amenity=place_of_worship",
+   "fullKm1": 22.6,
+   "keptKm1": 6.75
+  },
+  "from": "Bocchetta di Nava",
+  "src": "survey:CAI;REL",
+  "id": "lombardy-codogna-chiesa-di-san-rocco",
+  "slug": "chiesa-di-san-rocco-from-codogna",
+  "area": "Codogna – Chiesa di San Rocco (Grandola ed Uniti)",
+  "valley": "Lake Como",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 14637219,
+  "ref": null,
+  "osmName": "Via dei Monti Lariani (Monti Vercana-Dosso del Liro)",
+  "from_": null,
+  "to": "Tabbiadello",
+  "op": null,
+  "off": "cai/rei",
+  "rei": null,
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Pighè",
+   "parking": false
+  },
+  "dest": {
+   "name": "Casniolo",
+   "kind": "place=locality",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Trobbio",
+    "it": null,
+    "kind": "place=hamlet",
+    "at": 72
+   },
+   {
+    "name": "Puii",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 112
+   },
+   {
+    "name": "Barro",
+    "it": null,
+    "kind": "place=locality",
+    "at": 328
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 0,
+  "lanePct": 0,
+  "mainm": 0,
+  "trackPct": 21,
+  "t2m": 4785,
+  "t3m": 0,
+  "communes": [
+   "Vercana",
+   "Livo"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 0,
+  "why": [],
+  "km": 12.26,
+  "km1": 6.13,
+  "up": 740,
+  "up1": 184,
+  "timeMin": 329,
+  "emin": 573,
+  "emax": 1056,
+  "e0": 1052,
+  "e1": 680,
+  "roadcut": null,
+  "trim": {
+   "at": "Casniolo",
+   "kind": "place=locality",
+   "fullKm1": 14.5,
+   "keptKm1": 6.2
+  },
+  "from": "Pian delle Castagne",
+  "src": "survey:CAI;REL",
+  "id": "lombardy-pighe-casniolo",
+  "slug": "casniolo-from-pighe",
+  "area": "Pighè – Casniolo (Vercana)",
+  "valley": "Lake Como – Grigne",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ },
+ {
+  "rel": 11375222,
+  "ref": "891",
+  "osmName": null,
+  "from_": null,
+  "to": "Villa d'Adda (traghetto)",
+  "op": "Club Alpino Italiano",
+  "off": "cai/rei",
+  "rei": "DBGA8910",
+  "sc": "E",
+  "network": "lwn",
+  "loop": false,
+  "start": {
+   "name": "Mapello",
+   "parking": false
+  },
+  "dest": {
+   "name": "Monte Canto",
+   "kind": "natural=peak",
+   "it": null
+  },
+  "via": [
+   {
+    "name": "Santuario della Madonna di Prada",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 0
+   },
+   {
+    "name": "Cà Bolis",
+    "it": null,
+    "kind": "place=isolated_dwelling",
+    "at": 168
+   },
+   {
+    "name": "Abbazia Rettoria di Sant'Egidio",
+    "it": null,
+    "kind": "amenity=place_of_worship",
+    "at": 280
+   },
+   {
+    "name": "Canto",
+    "it": null,
+    "kind": "place=locality",
+    "at": 464
+   }
+  ],
+  "water": [
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   },
+   {
+    "name": "",
+    "kind": "amenity=drinking_water"
+   }
+  ],
+  "lakeEnd": false,
+  "shade": 11,
+  "lanePct": 28,
+  "mainm": 0,
+  "trackPct": 22,
+  "t2m": 215,
+  "t3m": 0,
+  "communes": [
+   "Mapello",
+   "Sotto il Monte Giovanni XXIII",
+   "Pontida"
+  ],
+  "region": "Lombardia",
+  "parks": [],
+  "overlap": 10,
+  "why": [],
+  "km": 15.19,
+  "km1": 7.59,
+  "up": 559,
+  "up1": 495,
+  "timeMin": 317,
+  "emin": 251,
+  "emax": 685,
+  "e0": 253,
+  "e1": 685,
+  "roadcut": null,
+  "trim": {
+   "at": "Monte Canto",
+   "kind": "natural=peak",
+   "fullKm1": 12.49,
+   "keptKm1": 7.62
+  },
+  "from": "Mapello",
+  "src": "survey:CAI",
+  "id": "lombardy-mapello-monte-canto",
+  "slug": "monte-canto-from-mapello",
+  "area": "Mapello – Monte Canto (Mapello)",
+  "valley": "Valle Imagna",
+  "parkKeys": [],
+  "n2k": [],
+  "checked": "10 Dec 2026",
+  "loopName": null,
+  "photo": null,
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+ }
+]

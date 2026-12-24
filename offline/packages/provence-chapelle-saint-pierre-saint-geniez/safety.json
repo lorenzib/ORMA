@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-saint-pierre-saint-geniez",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9,
+    "ascentM": 141,
+    "highestPointM": 1122,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Moderate",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 44.244831,
+    "lng": 6.051812,
+    "label": "The car park in the village of Saint-Geniez, on the Rue du Jacquet"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "About 3.5 km of the walk, there and back, is mapped as a mountain path (T2) between Le Défends and the Route de Sorine: watch your footing and keep your dog close there.",
+    "About 1.4 km each way is on quiet lanes and a paved track (the Route de Sorine and the Route des Naux): keep your dog on a lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chapelle Saint-Pierre from Saint-Geniez": "Chapelle Saint-Pierre da Saint-Geniez",
+    "The car park in the village of Saint-Geniez, on the Rue du Jacquet": "Il parcheggio nel paese di Saint-Geniez, sulla Rue du Jacquet",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "About 3.5 km of the walk, there and back, is mapped as a mountain path (T2) between Le Défends and the Route de Sorine: watch your footing and keep your dog close there.": "Circa 3,5 km del percorso, tra andata e ritorno, sono segnati come sentiero di montagna (T2) tra Le Défends e la Route de Sorine: fai attenzione a dove metti i piedi e lì tieni il cane vicino.",
+    "About 1.4 km each way is on quiet lanes and a paved track (the Route de Sorine and the Route des Naux): keep your dog on a lead there and watch for cars.": "Circa 1,4 km all’andata e altrettanti al ritorno sono su stradine tranquille e una pista asfaltata (la Route de Sorine e la Route des Naux): lì tieni il cane al guinzaglio e fai attenzione alle auto."
+  }
+}

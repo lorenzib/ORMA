@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-baisse-de-patronel-piste-de-tardei",
+  "distanceKm": 6,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1600
+    },
+    {
+      "km": 0.5,
+      "elev": 1651
+    },
+    {
+      "km": 0.9,
+      "elev": 1725
+    },
+    {
+      "km": 1.4,
+      "elev": 1742
+    },
+    {
+      "km": 1.5,
+      "elev": 1745
+    },
+    {
+      "km": 1.8,
+      "elev": 1713
+    },
+    {
+      "km": 2.3,
+      "elev": 1686
+    },
+    {
+      "km": 2.7,
+      "elev": 1640
+    },
+    {
+      "km": 3.2,
+      "elev": 1629
+    },
+    {
+      "km": 3.6,
+      "elev": 1682
+    },
+    {
+      "km": 4,
+      "elev": 1709
+    },
+    {
+      "km": 4.5,
+      "elev": 1737
+    },
+    {
+      "km": 4.9,
+      "elev": 1730
+    },
+    {
+      "km": 5.4,
+      "elev": 1675
+    },
+    {
+      "km": 5.8,
+      "elev": 1611
+    },
+    {
+      "km": 6,
+      "elev": 1600
+    }
+  ]
+}
