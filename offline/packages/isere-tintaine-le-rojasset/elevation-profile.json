@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-tintaine-le-rojasset",
+  "distanceKm": 3.1,
+  "ascentM": 94,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1054
+    },
+    {
+      "km": 0.2,
+      "elev": 1056
+    },
+    {
+      "km": 0.5,
+      "elev": 1059
+    },
+    {
+      "km": 0.7,
+      "elev": 1077
+    },
+    {
+      "km": 1,
+      "elev": 1109
+    },
+    {
+      "km": 1.2,
+      "elev": 1132
+    },
+    {
+      "km": 1.4,
+      "elev": 1116
+    },
+    {
+      "km": 1.6,
+      "elev": 1115
+    },
+    {
+      "km": 1.9,
+      "elev": 1135
+    },
+    {
+      "km": 2.1,
+      "elev": 1113
+    },
+    {
+      "km": 2.4,
+      "elev": 1083
+    },
+    {
+      "km": 2.6,
+      "elev": 1064
+    },
+    {
+      "km": 2.8,
+      "elev": 1058
+    },
+    {
+      "km": 3,
+      "elev": 1055
+    },
+    {
+      "km": 3.1,
+      "elev": 1054
+    }
+  ]
+}

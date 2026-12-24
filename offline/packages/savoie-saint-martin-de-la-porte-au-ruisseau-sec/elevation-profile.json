@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-saint-martin-de-la-porte-au-ruisseau-sec",
+  "distanceKm": 2.5,
+  "ascentM": 57,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 0.2,
+      "elev": 738
+    },
+    {
+      "km": 0.4,
+      "elev": 721
+    },
+    {
+      "km": 0.6,
+      "elev": 715
+    },
+    {
+      "km": 0.8,
+      "elev": 719
+    },
+    {
+      "km": 1,
+      "elev": 732
+    },
+    {
+      "km": 1.2,
+      "elev": 747
+    },
+    {
+      "km": 1.3,
+      "elev": 744
+    },
+    {
+      "km": 1.5,
+      "elev": 738
+    },
+    {
+      "km": 1.7,
+      "elev": 729
+    },
+    {
+      "km": 1.9,
+      "elev": 721
+    },
+    {
+      "km": 2,
+      "elev": 714
+    },
+    {
+      "km": 2.1,
+      "elev": 717
+    },
+    {
+      "km": 2.3,
+      "elev": 731
+    },
+    {
+      "km": 2.5,
+      "elev": 751
+    }
+  ]
+}

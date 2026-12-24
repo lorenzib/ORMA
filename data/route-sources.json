@@ -37377,6 +37377,486 @@
       "quote": "Club Alpino Italiano · sentiero 20B · Campana – Terranera",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "savoie-lachat-sous-le-suit": {
+      "url": "https://www.openstreetmap.org/relation/17263158",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Lachat – Sous le Suit",
+      "quote": "OpenStreetMap hiking route 17263158 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-merdaret-embarolin": {
+      "url": "https://www.openstreetmap.org/relation/14521840",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Merdaret – Embarolin",
+      "quote": "OpenStreetMap hiking route 14521840 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-uclaire-pas-du-bru": {
+      "url": "https://www.openstreetmap.org/relation/17612213",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Uclaire – Pas du Bru",
+      "quote": "OpenStreetMap hiking route 17612213 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-mont-plan-de-lay": {
+      "url": "https://www.openstreetmap.org/relation/15067504",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Mont – Plan de Lay",
+      "quote": "OpenStreetMap hiking route 15067504 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-tintaine-le-rojasset": {
+      "url": "https://www.openstreetmap.org/relation/17468914",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Tintaine – Le Rojasset",
+      "quote": "OpenStreetMap hiking route 17468914 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-basse-valette-belvedere": {
+      "url": "https://www.openstreetmap.org/relation/17467589",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Basse Valette – Belvédère",
+      "quote": "OpenStreetMap hiking route 17467589 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-ricou-les-chataigniers": {
+      "url": "https://www.openstreetmap.org/relation/17618219",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Ricou – Les Châtaigniers",
+      "quote": "OpenStreetMap hiking route 17618219 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-saint-martin-de-la-porte-au-ruisseau-sec": {
+      "url": "https://www.openstreetmap.org/relation/13395327",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Saint-Martin-de-la-Porte – Au Ruisseau Sec",
+      "quote": "OpenStreetMap hiking route 13395327 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-cote-maillet-l-echallance": {
+      "url": "https://www.openstreetmap.org/relation/13449060",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Côte Maillet – L'Échallance",
+      "quote": "OpenStreetMap hiking route 13449060 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-orgieres-col-du-sabot": {
+      "url": "https://www.openstreetmap.org/relation/14406538",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Orgières – Col du Sabot",
+      "quote": "OpenStreetMap hiking route 14406538 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-forges-barrage-st-bruno": {
+      "url": "https://www.openstreetmap.org/relation/16085298",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Forges – Barrage St Bruno",
+      "quote": "OpenStreetMap hiking route 16085298 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-pont-botto-les-gonthiers": {
+      "url": "https://www.openstreetmap.org/relation/15004114",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pont Botto – Les Gonthiers",
+      "quote": "OpenStreetMap hiking route 15004114 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-batie-le-roc-du-petit-essart": {
+      "url": "https://www.openstreetmap.org/relation/16936018",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Bâtie – Le Roc du Petit Essart",
+      "quote": "OpenStreetMap hiking route 16936018 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-gibergy-cret-de-la-mousse": {
+      "url": "https://www.openstreetmap.org/relation/17572646",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Gibergy – Crêt de la Mousse",
+      "quote": "OpenStreetMap hiking route 17572646 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-mas-roux-font-du-mas": {
+      "url": "https://www.openstreetmap.org/relation/17565029",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Mas Roux – Font du Mas",
+      "quote": "OpenStreetMap hiking route 17565029 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-peuil-grand-buisson": {
+      "url": "https://www.openstreetmap.org/relation/17494124",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Peuil – Grand Buisson",
+      "quote": "OpenStreetMap hiking route 17494124 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-petit-vaujany-le-collet": {
+      "url": "https://www.openstreetmap.org/relation/14409663",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Petit Vaujany – Le Collet",
+      "quote": "OpenStreetMap hiking route 14409663 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-combes-le-signal-du-sac": {
+      "url": "https://www.openstreetmap.org/relation/15006703",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Combes – Le Signal du Sac",
+      "quote": "OpenStreetMap hiking route 15006703 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "haute-savoie-verbin-les-mans": {
+      "url": "https://www.openstreetmap.org/relation/15512974",
+      "publisher": "Département de la Haute-Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Verbin – Les Mans",
+      "quote": "OpenStreetMap hiking route 15512974 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-lechere-plan-violet": {
+      "url": "https://www.openstreetmap.org/relation/14186675",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Léchère – Plan Violet",
+      "quote": "OpenStreetMap hiking route 14186675 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-villard-le-nant-de-la-gorgeat": {
+      "url": "https://www.openstreetmap.org/relation/18919188",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Villard – Le Nant de la Gorgeat",
+      "quote": "OpenStreetMap hiking route 18919188 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-hautefort-village-col-du-bret": {
+      "url": "https://www.openstreetmap.org/relation/18738771",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Hautefort-Village – Col du Bret",
+      "quote": "OpenStreetMap hiking route 18738771 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-suiffet-sous-casse-massion": {
+      "url": "https://www.openstreetmap.org/relation/14874415",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Suiffet – Sous Casse Massion",
+      "quote": "OpenStreetMap hiking route 14874415 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-jailleux-combe-du-cret": {
+      "url": "https://www.openstreetmap.org/relation/17471223",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Jailleux – Combe du Crêt",
+      "quote": "OpenStreetMap hiking route 17471223 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-depasse-l-eau-col-de-furfande": {
+      "url": "https://www.openstreetmap.org/relation/18895448",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Col de Furfande - Depassé l'Eau",
+      "quote": "OpenStreetMap hiking route 18895448 · name Col de Furfande - Depassé l'Eau · to Depassé l'Eau · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-l-epingle-les-gelinottes": {
+      "url": "https://www.openstreetmap.org/relation/17468852",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "L'Épingle – Les Gelinottes",
+      "quote": "OpenStreetMap hiking route 17468852 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-beauregard-les-grands-bois": {
+      "url": "https://www.openstreetmap.org/relation/14513162",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Beauregard – Les Grands Bois",
+      "quote": "OpenStreetMap hiking route 14513162 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-cotel-les-chaberts": {
+      "url": "https://www.openstreetmap.org/relation/17462858",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Cotel – Les Chaberts",
+      "quote": "OpenStreetMap hiking route 17462858 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-recoin-la-grotte": {
+      "url": "https://www.openstreetmap.org/relation/14517418",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Recoin – La Grotte",
+      "quote": "OpenStreetMap hiking route 14517418 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-aux-fraisses-le-playnet": {
+      "url": "https://www.openstreetmap.org/relation/17564841",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Aux Fraisses – Le Playnet",
+      "quote": "OpenStreetMap hiking route 17564841 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-pont-de-l-eteiller-les-pellas": {
+      "url": "https://www.openstreetmap.org/relation/17613246",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pont de l'Eteiller – Les Pellas",
+      "quote": "OpenStreetMap hiking route 17613246 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-teppe-verte-dessus-le-col-du-coin": {
+      "url": "https://www.openstreetmap.org/relation/17126699",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Teppe Verte – Dessus le Col du Coin",
+      "quote": "OpenStreetMap hiking route 17126699 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-rosets-sous-le-treu": {
+      "url": "https://www.openstreetmap.org/relation/14964976",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Rosets – Sous le Treu",
+      "quote": "OpenStreetMap hiking route 14964976 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-tour-sous-le-suit": {
+      "url": "https://www.openstreetmap.org/relation/14392468",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Tour – Sous le Suit",
+      "quote": "OpenStreetMap hiking route 14392468 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-rosets-peloset": {
+      "url": "https://www.openstreetmap.org/relation/14962267",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Rosets – Peloset",
+      "quote": "OpenStreetMap hiking route 14962267 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-perquelin-ruisseau-de-rajasse": {
+      "url": "https://www.openstreetmap.org/relation/15949153",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Perquelin – Ruisseau de Rajasse",
+      "quote": "OpenStreetMap hiking route 15949153 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-merciers-le-solet": {
+      "url": "https://www.openstreetmap.org/relation/17460193",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Merciers – Le Solet",
+      "quote": "OpenStreetMap hiking route 17460193 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-renforts-la-corne": {
+      "url": "https://www.openstreetmap.org/relation/17241840",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Renforts – La Corne",
+      "quote": "OpenStreetMap hiking route 17241840 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "haute-savoie-plaigne-d-etry-les-chats": {
+      "url": "https://www.openstreetmap.org/relation/17405617",
+      "publisher": "Département de la Haute-Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Plaigne d'Etry – Les Chats",
+      "quote": "OpenStreetMap hiking route 17405617 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-bouchards-le-lauzet": {
+      "url": "https://www.openstreetmap.org/relation/17577125",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Bouchards – Le Lauzet",
+      "quote": "OpenStreetMap hiking route 17577125 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-mont-montmain": {
+      "url": "https://www.openstreetmap.org/relation/13462606",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Mont – Montmain",
+      "quote": "OpenStreetMap hiking route 13462606 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-gorges-du-bruyant-le-haut-bruyant": {
+      "url": "https://www.openstreetmap.org/relation/17462679",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Gorges du Bruyant – Le Haut Bruyant",
+      "quote": "OpenStreetMap hiking route 17462679 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-arnauds-les-trois-chemins": {
+      "url": "https://www.openstreetmap.org/relation/17462854",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Arnauds – Les Trois Chemins",
+      "quote": "OpenStreetMap hiking route 17462854 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-chandelieres-la-starfu": {
+      "url": "https://www.openstreetmap.org/relation/17253902",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chandelières – La Starfu",
+      "quote": "OpenStreetMap hiking route 17253902 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-pont-botto-plan-du-bas": {
+      "url": "https://www.openstreetmap.org/relation/14892170",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pont Botto – Plan du Bas",
+      "quote": "OpenStreetMap hiking route 14892170 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-goutin-l-armera": {
+      "url": "https://www.openstreetmap.org/relation/12153038",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Goutin – L'Arméra",
+      "quote": "OpenStreetMap hiking route 12153038 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-l-archaz-plan-de-la-villette": {
+      "url": "https://www.openstreetmap.org/relation/12222987",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "L'Archaz – Plan de la Villette",
+      "quote": "OpenStreetMap hiking route 12222987 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-le-collet-d-ancelle-clot-loubine": {
+      "url": "https://www.openstreetmap.org/relation/18764707",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Clot Loubine - ?",
+      "quote": "OpenStreetMap hiking route 18764707 · name Clot Loubine - ? · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-haut-meaudret-haute-valette": {
+      "url": "https://www.openstreetmap.org/relation/17468022",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Haut Méaudret – Haute Valette",
+      "quote": "OpenStreetMap hiking route 17468022 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-orserets-bois-des-saisies": {
+      "url": "https://www.openstreetmap.org/relation/17262930",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Orserets – Bois des Saisies",
+      "quote": "OpenStreetMap hiking route 17262930 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-rozet-col-de-la-madeleine": {
+      "url": "https://www.openstreetmap.org/relation/14892166",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Rozet – Col de la Madeleine",
+      "quote": "OpenStreetMap hiking route 14892166 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-la-tour-petit-monchardon": {
+      "url": "https://www.openstreetmap.org/relation/17445862",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Tour – Petit Monchardon",
+      "quote": "OpenStreetMap hiking route 17445862 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-thyl-les-routes-d-en-haut": {
+      "url": "https://www.openstreetmap.org/relation/12361005",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Thyl – Les Routes d'en Haut",
+      "quote": "OpenStreetMap hiking route 12361005 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-arnauds-les-grangeons": {
+      "url": "https://www.openstreetmap.org/relation/12428344",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Arnauds – Les Grangeons",
+      "quote": "OpenStreetMap hiking route 12428344 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "hautes-alpes-latirou-les-audiberts": {
+      "url": "https://www.openstreetmap.org/relation/21178183",
+      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Latirou - ?",
+      "quote": "OpenStreetMap hiking route 21178183 · name Latirou - ? · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-marmotieres-la-barriere": {
+      "url": "https://www.openstreetmap.org/relation/12326432",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Marmotières – La Barrière",
+      "quote": "OpenStreetMap hiking route 12326432 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-fontaines-sous-les-combes": {
+      "url": "https://www.openstreetmap.org/relation/12086979",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Fontaines – Sous les Combes",
+      "quote": "OpenStreetMap hiking route 12086979 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-rencurel-le-hangar": {
+      "url": "https://www.openstreetmap.org/relation/17467587",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Rencurel – Le Hangar",
+      "quote": "OpenStreetMap hiking route 17467587 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-lechere-pierre-brune": {
+      "url": "https://www.openstreetmap.org/relation/12153042",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Léchère – Pierre Brune",
+      "quote": "OpenStreetMap hiking route 12153042 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-grebau-foret-du-haut-du-pre": {
+      "url": "https://www.openstreetmap.org/relation/14772927",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Grébau – Forêt du Haut du Pré",
+      "quote": "OpenStreetMap hiking route 14772927 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
     }
   }
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-cotel-les-chaberts",
+  "distanceKm": 2.6,
+  "ascentM": 86,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 980
+    },
+    {
+      "km": 0.2,
+      "elev": 1009
+    },
+    {
+      "km": 0.4,
+      "elev": 1035
+    },
+    {
+      "km": 0.6,
+      "elev": 1060
+    },
+    {
+      "km": 0.7,
+      "elev": 1061
+    },
+    {
+      "km": 0.8,
+      "elev": 1061
+    },
+    {
+      "km": 1,
+      "elev": 1045
+    },
+    {
+      "km": 1.2,
+      "elev": 1042
+    },
+    {
+      "km": 1.4,
+      "elev": 1041
+    },
+    {
+      "km": 1.5,
+      "elev": 1045
+    },
+    {
+      "km": 1.7,
+      "elev": 1061
+    },
+    {
+      "km": 2,
+      "elev": 1060
+    },
+    {
+      "km": 2.2,
+      "elev": 1038
+    },
+    {
+      "km": 2.3,
+      "elev": 1019
+    },
+    {
+      "km": 2.5,
+      "elev": 981
+    },
+    {
+      "km": 2.6,
+      "elev": 980
+    }
+  ]
+}

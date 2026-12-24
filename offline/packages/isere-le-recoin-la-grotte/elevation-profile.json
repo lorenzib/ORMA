@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-le-recoin-la-grotte",
+  "distanceKm": 3.7,
+  "ascentM": 120,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1690
+    },
+    {
+      "km": 0.3,
+      "elev": 1706
+    },
+    {
+      "km": 0.6,
+      "elev": 1698
+    },
+    {
+      "km": 0.9,
+      "elev": 1717
+    },
+    {
+      "km": 1.1,
+      "elev": 1726
+    },
+    {
+      "km": 1.4,
+      "elev": 1746
+    },
+    {
+      "km": 1.7,
+      "elev": 1736
+    },
+    {
+      "km": 1.9,
+      "elev": 1769
+    },
+    {
+      "km": 2,
+      "elev": 1745
+    },
+    {
+      "km": 2.3,
+      "elev": 1744
+    },
+    {
+      "km": 2.6,
+      "elev": 1726
+    },
+    {
+      "km": 2.9,
+      "elev": 1717
+    },
+    {
+      "km": 3.1,
+      "elev": 1704
+    },
+    {
+      "km": 3.4,
+      "elev": 1706
+    },
+    {
+      "km": 3.7,
+      "elev": 1692
+    }
+  ]
+}
