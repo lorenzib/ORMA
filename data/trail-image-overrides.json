@@ -19835,6 +19835,21 @@
       }
     },
     {
+      "id": "isere-la-bonnetiere-collaron",
+      "approvedReviewId": "orma-route-map-isere-la-bonnetiere-collaron",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-la-bonnetiere-collaron-route-map.jpg",
+        "heroImage": "images/trails/isere-la-bonnetiere-collaron-route-map.jpg",
+        "imageAlt": "Route map of Collaron from La Bonnetière: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "isere-la-chapelle-les-pres-mairie",
       "approvedReviewId": "orma-route-map-isere-la-chapelle-les-pres-mairie",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -19992,6 +20007,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Meadow_in_the_pré_Alps.JPG",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "isere-le-chargeoir-les-gelinottes",
+      "approvedReviewId": "orma-route-map-isere-le-chargeoir-les-gelinottes",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-le-chargeoir-les-gelinottes-route-map.jpg",
+        "heroImage": "images/trails/isere-le-chargeoir-les-gelinottes-route-map.jpg",
+        "imageAlt": "Route map of Les Gelinottes from Le Chargeoir: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -20247,6 +20277,21 @@
       }
     },
     {
+      "id": "isere-les-3-fontaines-les-quatres-pierres",
+      "approvedReviewId": "orma-route-map-isere-les-3-fontaines-les-quatres-pierres",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-les-3-fontaines-les-quatres-pierres-route-map.jpg",
+        "heroImage": "images/trails/isere-les-3-fontaines-les-quatres-pierres-route-map.jpg",
+        "imageAlt": "Route map of Les Quatres Pierres from Les 3 Fontaines: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "isere-les-adrets-le-lanat-villard-chateau",
       "approvedReviewId": "orma-route-map-isere-les-adrets-le-lanat-villard-chateau",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -20337,6 +20382,21 @@
       }
     },
     {
+      "id": "isere-les-monts-le-cuchet",
+      "approvedReviewId": "orma-route-map-isere-les-monts-le-cuchet",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-les-monts-le-cuchet-route-map.jpg",
+        "heroImage": "images/trails/isere-les-monts-le-cuchet-route-map.jpg",
+        "imageAlt": "Route map of Le Cuchet from Les Monts: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "isere-les-peyrouses-col-du-fau",
       "approvedReviewId": "orma-route-map-isere-les-peyrouses-col-du-fau",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -20344,6 +20404,21 @@
         "imageIcon": "images/trails/isere-les-peyrouses-col-du-fau-route-map.jpg",
         "heroImage": "images/trails/isere-les-peyrouses-col-du-fau-route-map.jpg",
         "imageAlt": "Route map of Col du Fau from Les Peyrouses: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "isere-les-riperts-au-fontaniou",
+      "approvedReviewId": "orma-route-map-isere-les-riperts-au-fontaniou",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-les-riperts-au-fontaniou-route-map.jpg",
+        "heroImage": "images/trails/isere-les-riperts-au-fontaniou-route-map.jpg",
+        "imageAlt": "Route map of Au Fontaniou from Les Riperts: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -20653,6 +20728,21 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Clocher_de_l'église_de_Chichilianne.jpg",
         "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "isere-trou-du-veau-pas-de-la-chevre",
+      "approvedReviewId": "orma-route-map-isere-trou-du-veau-pas-de-la-chevre",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/isere-trou-du-veau-pas-de-la-chevre-route-map.jpg",
+        "heroImage": "images/trails/isere-trou-du-veau-pas-de-la-chevre-route-map.jpg",
+        "imageAlt": "Route map of Pas de la Chèvre from Trou du Veau: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -63141,6 +63231,36 @@
       }
     },
     {
+      "id": "savoie-calypso-la-conduite-forcee",
+      "approvedReviewId": "orma-route-map-savoie-calypso-la-conduite-forcee",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-calypso-la-conduite-forcee-route-map.jpg",
+        "heroImage": "images/trails/savoie-calypso-la-conduite-forcee-route-map.jpg",
+        "imageAlt": "Route map of La Conduite Forcée from Calypso: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-celliers-dessus-sous-les-charmettes",
+      "approvedReviewId": "orma-route-map-savoie-celliers-dessus-sous-les-charmettes",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-celliers-dessus-sous-les-charmettes-route-map.jpg",
+        "heroImage": "images/trails/savoie-celliers-dessus-sous-les-charmettes-route-map.jpg",
+        "imageAlt": "Route map of Sous les Charmettes from Celliers Dessus: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "savoie-champ-fleury-le-mont",
       "approvedReviewId": "orma-route-map-savoie-champ-fleury-le-mont",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -63436,6 +63556,21 @@
       }
     },
     {
+      "id": "savoie-la-cochette-le-villard-sambuis",
+      "approvedReviewId": "orma-route-map-savoie-la-cochette-le-villard-sambuis",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-la-cochette-le-villard-sambuis-route-map.jpg",
+        "heroImage": "images/trails/savoie-la-cochette-le-villard-sambuis-route-map.jpg",
+        "imageAlt": "Route map of Le Villard Sambuis from La Cochette: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
       "id": "savoie-la-cochette-les-crozets",
       "approvedReviewId": "orma-route-map-savoie-la-cochette-les-crozets",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -63533,6 +63668,21 @@
         "imageIcon": "images/trails/savoie-la-penne-baru-route-map.jpg",
         "heroImage": "images/trails/savoie-la-penne-baru-route-map.jpg",
         "imageAlt": "Route map of Baru from La Penne: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-la-pissoire-les-rousses",
+      "approvedReviewId": "orma-route-map-savoie-la-pissoire-les-rousses",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-la-pissoire-les-rousses-route-map.jpg",
+        "heroImage": "images/trails/savoie-la-pissoire-les-rousses-route-map.jpg",
+        "imageAlt": "Route map of Les Rousses from La Pissoire: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",
@@ -63944,6 +64094,21 @@
         "imageIcon": "images/trails/savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz-route-map.jpg",
         "heroImage": "images/trails/savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz-route-map.jpg",
         "imageAlt": "Route map of Église Saint-Pierre de Cohennoz from Les Chamocières: its line and its climb, drawn by ORMA",
+        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
+        "imageCreator": "ORMA",
+        "imageLicence": "ORMA-owned",
+        "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "savoie-les-chapelles-les-batteries",
+      "approvedReviewId": "orma-route-map-savoie-les-chapelles-les-batteries",
+      "approvedAt": "2026-12-15T22:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/savoie-les-chapelles-les-batteries-route-map.jpg",
+        "heroImage": "images/trails/savoie-les-chapelles-les-batteries-route-map.jpg",
+        "imageAlt": "Route map of Les Batteries from Les Chapelles: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

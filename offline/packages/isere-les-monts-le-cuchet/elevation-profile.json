@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-monts-le-cuchet",
+  "distanceKm": 6.9,
+  "ascentM": 498,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 506
+    },
+    {
+      "km": 0.5,
+      "elev": 521
+    },
+    {
+      "km": 0.9,
+      "elev": 485
+    },
+    {
+      "km": 1.1,
+      "elev": 523
+    },
+    {
+      "km": 1.6,
+      "elev": 563
+    },
+    {
+      "km": 2.1,
+      "elev": 543
+    },
+    {
+      "km": 2.6,
+      "elev": 669
+    },
+    {
+      "km": 3.2,
+      "elev": 810
+    },
+    {
+      "km": 3.4,
+      "elev": 859
+    },
+    {
+      "km": 3.6,
+      "elev": 828
+    },
+    {
+      "km": 4.1,
+      "elev": 711
+    },
+    {
+      "km": 4.7,
+      "elev": 564
+    },
+    {
+      "km": 5.2,
+      "elev": 551
+    },
+    {
+      "km": 5.7,
+      "elev": 522
+    },
+    {
+      "km": 6.2,
+      "elev": 518
+    },
+    {
+      "km": 6.7,
+      "elev": 512
+    },
+    {
+      "km": 6.9,
+      "elev": 506
+    }
+  ]
+}

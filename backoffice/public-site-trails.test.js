@@ -1117,8 +1117,11 @@ describe('the existing-site verification boundary',()=>{
     // Haute-Provence, the Var and the Calanques.
     // Then 4696 and 4694 with 6 walks on CAI waymarked paths in Lazio,
     // measured by ORMA on the OpenStreetMap line
-    expect(catalogue).toHaveLength(4696);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4694);
+    // Then 4707 and 4705 with 11 walks on waymarked FFRandonnée and
+    // département paths in Savoie and Isère (OSM French Alps lane, batch
+    // 13).
+    expect(catalogue).toHaveLength(4707);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4705);
   });
 
   test('requires the artwork the public trail page needs',()=>{

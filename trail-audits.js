@@ -364538,6 +364538,765 @@
       ],
       startPoint: { lat: 42.244527, lng: 13.566169, label: "Campana, where CAI path 20B begins" },
       desc: "CAI path 20B from Campana through the woods to Terranera at about 1,250 m: 9.1 km there and back with 629 m of climb, about 4 h 30."
+    },
+    'savoie-la-pissoire-les-rousses': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Pissoire – Les Rousses”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Attignat-Oncin (no commune dog order on the paths). Parks: Parc naturel régional de Chartreuse (no dog rule). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14510860), 1.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 872–957 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Pissoire – Les Rousses (Attignat-Oncin)",
+      distance: 3.6,
+      elevation: 116,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Pissoire to Les Rousses (1.8 km). ORMA walks it there and back on the same path: 3.6 km with 116 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Pissoire (Attignat-Oncin), at about 883 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Rousses. The path climbs about 70 m to Les Rousses, at about 953 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Pissoire; Les Rousses; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14510860 (relation 14510860), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14510860",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.8 km from La Pissoire, Attignat-Oncin, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 3.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Pissoire to Les Rousses, about 1.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.8 km from La Pissoire (about 883 m) to Les Rousses (about 953 m). There and back on the same path: 3.6 km with 116 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14510860 (relation 14510860): OpenStreetMap hiking route 14510860 · network lwn",
+          "No municipal dog order found online for the Commune de Attignat-Oncin (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional de Chartreuse; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Chambéry – Bauges): from La Pissoire (about 883 m) the waymarked path runs through the woods to Les Rousses (about 953 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Pissoire: 1.8 km and about 93 m up to Les Rousses, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14510860: La Pissoire – Les Rousses (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14510860" },
+        { label: "OpenStreetMap hiking route (relation 14510860), the waymarked line", url: "https://www.openstreetmap.org/relation/14510860" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.493996, lng: 5.790748, label: "La Pissoire, Attignat-Oncin, where the waymarked path starts" },
+      desc: "The waymarked path from La Pissoire along through the woods to Les Rousses, and back the same way: 3.6 km there and back with 116 m of climb, about 1 h 10."
+    },
+    'isere-les-riperts-au-fontaniou': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Riperts – Au Fontaniou”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Saint-Martin-de-Clelles (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 0%; 3.3 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17503936), 1.7 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 852–912 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 96% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Riperts – Au Fontaniou (Saint-Martin-de-Clelles)",
+      distance: 3.3,
+      elevation: 123,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Riperts to Au Fontaniou (1.7 km). ORMA walks it there and back on the same path: 3.3 km with 123 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Riperts (Saint-Martin-de-Clelles), at about 862 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Au Fontaniou. The path keeps roughly level to Au Fontaniou, at about 852 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Riperts; Au Fontaniou; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17503936 (relation 17503936), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17503936",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.7 km from Les Riperts, Saint-Martin-de-Clelles, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Riperts to Au Fontaniou, about 1.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.7 km from Les Riperts (about 862 m) to Au Fontaniou (about 852 m). There and back on the same path: 3.3 km with 123 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17503936 (relation 17503936): OpenStreetMap hiking route 17503936 · network lwn",
+          "No municipal dog order found online for the Commune de Saint-Martin-de-Clelles (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 96,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from Les Riperts (about 862 m) the waymarked path runs through the woods to Au Fontaniou (about 852 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Riperts: 1.7 km and about 62 m up to Au Fontaniou, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17503936: Les Riperts – Au Fontaniou (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17503936" },
+        { label: "OpenStreetMap hiking route (relation 17503936), the waymarked line", url: "https://www.openstreetmap.org/relation/17503936" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.838068, lng: 5.602481, label: "Les Riperts, Saint-Martin-de-Clelles, where the waymarked path starts" },
+      desc: "The waymarked path from Les Riperts along through the woods to Au Fontaniou, and back the same way: 3.3 km there and back with 123 m of climb, about 1 h 10."
+    },
+    'isere-les-3-fontaines-les-quatres-pierres': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les 3 Fontaines – Les Quatres Pierres”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Corrençon-en-Vercors (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 0%; 2.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17464952), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,181–1,242 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les 3 Fontaines – Les Quatres Pierres (Corrençon-en-Vercors)",
+      distance: 2.8,
+      elevation: 87,
+      hours: '0.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les 3 Fontaines to Les Quatres Pierres (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 87 m of climb, about 0 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les 3 Fontaines (Corrençon-en-Vercors), at about 1,183 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Quatres Pierres. The path climbs about 30 m to Les Quatres Pierres, at about 1,213 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les 3 Fontaines; Les Quatres Pierres; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17464952 (relation 17464952), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17464952",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Les 3 Fontaines, Corrençon-en-Vercors, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les 3 Fontaines to Les Quatres Pierres, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.4 km from Les 3 Fontaines (about 1,183 m) to Les Quatres Pierres (about 1,213 m). There and back on the same path: 2.8 km with 87 m of climb in all, about 0 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17464952 (relation 17464952): OpenStreetMap hiking route 17464952 · network lwn",
+          "No municipal dog order found online for the Commune de Corrençon-en-Vercors (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from Les 3 Fontaines (about 1,183 m) the waymarked path runs through the woods to Les Quatres Pierres (about 1,213 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les 3 Fontaines: 1.4 km and about 59 m up to Les Quatres Pierres, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17464952: Les 3 Fontaines – Les Quatres Pierres (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17464952" },
+        { label: "Commune de Corrençon-en-Vercors: published orders read for dogs", url: "https://www.correncon-en-vercors.fr/fr/mon-village/publications/" },
+        { label: "OpenStreetMap hiking route (relation 17464952), the waymarked line", url: "https://www.openstreetmap.org/relation/17464952" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.025882, lng: 5.515239, label: "Les 3 Fontaines, Corrençon-en-Vercors, where the waymarked path starts" },
+      desc: "The waymarked path from Les 3 Fontaines along through the woods to Les Quatres Pierres, and back the same way: 2.8 km there and back with 87 m of climb, about 0 h 55."
+    },
+    'isere-les-monts-le-cuchet': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Monts – Le Cuchet”, drawn there and back on 11 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: La Rivière (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 1%; 2.9 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17456065), 3.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 485–858 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 91% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Monts – Le Cuchet (La Rivière)",
+      distance: 6.9,
+      elevation: 498,
+      hours: '3.50',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Monts to Le Cuchet (3.5 km). ORMA walks it there and back on the same path: 6.9 km with 498 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Monts (La Rivière), at about 506 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Cabane des bûcherons de Brondelière to Le Cuchet. Come back the same way.",
+        "switches": "The waymarked path signs at Les Monts; Cabane des bûcherons de Brondelière; Le Cuchet; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17456065 (relation 17456065), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17456065",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3.5 km from Les Monts, La Rivière, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 11 OSM ways along the published line out and back, 6.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Monts to Le Cuchet, about 3.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.5 km from Les Monts (about 506 m) to Le Cuchet (about 858 m). There and back on the same path: 6.9 km with 498 m of climb in all, about 3 h 30, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17456065 (relation 17456065): OpenStreetMap hiking route 17456065 · network lwn",
+          "No municipal dog order found online for the Commune de La Rivière (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (11 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 91,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from Les Monts (about 506 m) the waymarked path climbs through the woods past Cabane des bûcherons de Brondelière to Le Cuchet (about 858 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Monts: 3.5 km and about 423 m up to Le Cuchet, then the same way back, about 3 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17456065: Les Monts – Le Cuchet (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17456065" },
+        { label: "OpenStreetMap hiking route (relation 17456065), the waymarked line", url: "https://www.openstreetmap.org/relation/17456065" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.210455, lng: 5.499631, label: "Les Monts, La Rivière, where the waymarked path starts" },
+      desc: "The waymarked path from Les Monts up through the woods past Cabane des bûcherons de Brondelière to Le Cuchet, and back the same way: 6.9 km there and back with 498 m of climb, about 3 h 30."
+    },
+    'savoie-les-chapelles-les-batteries': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Les Chapelles – Les Batteries”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Pallud (no commune dog order on the paths). Parks: Parc naturel régional du Massif des Bauges (no dog rule). Roads: none tertiary or bigger; lanes 27%; no T2. The line is OSM hiking route (relation 13831526), 1.5 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 504–715 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 5% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Chapelles – Les Batteries (Pallud)",
+      distance: 2.9,
+      elevation: 206,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Chapelles to Les Batteries (1.5 km). ORMA walks it there and back on the same path: 2.9 km with 206 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Chapelles (Pallud), at about 504 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Batteries. The path climbs about 210 m to Les Batteries, at about 715 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Chapelles; Les Batteries; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13831526 (relation 13831526), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13831526",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.5 km from Les Chapelles, Pallud, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.9 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Les Chapelles to Les Batteries, about 1.5 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.5 km from Les Chapelles (about 504 m) to Les Batteries (about 715 m). There and back on the same path: 2.9 km with 206 m of climb in all, about 1 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13831526 (relation 13831526): OpenStreetMap hiking route 13831526 · network lwn",
+          "No municipal dog order found online for the Commune de Pallud (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Massif des Bauges; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 5,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 27% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Beaufortain): from Les Chapelles (about 504 m) the waymarked path climbs across open slopes and pastures to Les Batteries (about 715 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Les Chapelles: 1.5 km and about 206 m up to Les Batteries, then the same way back, about 1 h 25 in all, measured by ORMA. The slopes are open: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 13831526: Les Chapelles – Les Batteries (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13831526" },
+        { label: "Commune de Pallud: published orders read for dogs", url: "https://www.pallud.fr/" },
+        { label: "OpenStreetMap hiking route (relation 13831526), the waymarked line", url: "https://www.openstreetmap.org/relation/13831526" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.684432, lng: 6.388293, label: "Les Chapelles, Pallud, where the waymarked path starts" },
+      desc: "The waymarked path from Les Chapelles up across open slopes and pastures to Les Batteries, and back the same way: 2.9 km there and back with 206 m of climb, about 1 h 25."
+    },
+    'isere-le-chargeoir-les-gelinottes': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Le Chargeoir – Les Gelinottes”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Rencurel (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 17468121), 1.6 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,071–1,350 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Le Chargeoir – Les Gelinottes (Rencurel)",
+      distance: 3.3,
+      elevation: 270,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Chargeoir to Les Gelinottes (1.6 km). ORMA walks it there and back on the same path: 3.3 km with 270 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Chargeoir (Rencurel), at about 1,071 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Gelinottes. The path climbs about 280 m to Les Gelinottes, at about 1,350 m. Come back the same way.",
+        "switches": "The waymarked path signs at Le Chargeoir; Les Gelinottes; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17468121 (relation 17468121), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17468121",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.6 km from Le Chargeoir, Rencurel, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Le Chargeoir to Les Gelinottes, about 1.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.6 km from Le Chargeoir (about 1,071 m) to Les Gelinottes (about 1,350 m). There and back on the same path: 3.3 km with 270 m of climb in all, about 1 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17468121 (relation 17468121): OpenStreetMap hiking route 17468121 · network lwn",
+          "Commune de Rencurel: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from Le Chargeoir (about 1,071 m) the waymarked path climbs through the woods to Les Gelinottes (about 1,350 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Le Chargeoir: 1.6 km and about 270 m up to Les Gelinottes, then the same way back, about 1 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17468121: Le Chargeoir – Les Gelinottes (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17468121" },
+        { label: "Commune de Rencurel: published orders read for dogs", url: "https://rencurel-vercors.fr/vivreensemble.html" },
+        { label: "OpenStreetMap hiking route (relation 17468121), the waymarked line", url: "https://www.openstreetmap.org/relation/17468121" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.091939, lng: 5.447698, label: "Le Chargeoir, Rencurel, where the waymarked path starts" },
+      desc: "The waymarked path from Le Chargeoir up through the woods to Les Gelinottes, and back the same way: 3.3 km there and back with 270 m of climb, about 1 h 50."
+    },
+    'isere-trou-du-veau-pas-de-la-chevre': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Trou du Veau – Pas de la Chèvre”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Autrans-Méaudre en Vercors (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 0%; 1.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17464293), 1.4 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,404–1,535 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Trou du Veau – Pas de la Chèvre (Autrans-Méaudre en Vercors)",
+      distance: 2.8,
+      elevation: 148,
+      hours: '1.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Trou du Veau to Pas de la Chèvre (1.4 km). ORMA walks it there and back on the same path: 2.8 km with 148 m of climb, about 1 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Trou du Veau (Autrans-Méaudre en Vercors), at about 1,404 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Pas de la Chèvre. The path climbs about 110 m to Pas de la Chèvre, at about 1,517 m. Come back the same way.",
+        "switches": "The waymarked path signs at Trou du Veau; Pas de la Chèvre; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17464293 (relation 17464293), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17464293",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.4 km from Trou du Veau, Autrans-Méaudre en Vercors, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Trou du Veau to Pas de la Chèvre, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.4 km from Trou du Veau (about 1,404 m) to Pas de la Chèvre (about 1,517 m). There and back on the same path: 2.8 km with 148 m of climb in all, about 1 h 10, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17464293 (relation 17464293): OpenStreetMap hiking route 17464293 · network lwn",
+          "Commune de Autrans-Méaudre en Vercors: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from Trou du Veau (about 1,404 m) the waymarked path runs through the woods to Pas de la Chèvre (about 1,517 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Trou du Veau: 1.4 km and about 131 m up to Pas de la Chèvre, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17464293: Trou du Veau – Pas de la Chèvre (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17464293" },
+        { label: "Commune de Autrans-Méaudre en Vercors: published orders read for dogs", url: "https://www.autrans-meaudre.fr/fr/mon-village/publications/arretes-municipaux/" },
+        { label: "OpenStreetMap hiking route (relation 17464293), the waymarked line", url: "https://www.openstreetmap.org/relation/17464293" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.103602, lng: 5.496388, label: "Trou du Veau, Autrans-Méaudre en Vercors, where the waymarked path starts" },
+      desc: "The waymarked path from Trou du Veau along through the woods to Pas de la Chèvre, and back the same way: 2.8 km there and back with 148 m of climb, about 1 h 10."
+    },
+    'isere-la-bonnetiere-collaron': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Bonnetière – Collaron”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Villard-de-Lans and Autrans-Méaudre en Vercors (no commune dog order on the paths). Parks: Parc naturel régional du Vercors (no dog rule). Roads: none tertiary or bigger; lanes 5%; 2.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 17459083), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,042–1,222 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 89% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Bonnetière – Collaron (Villard-de-Lans)",
+      distance: 5.5,
+      elevation: 354,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Bonnetière to Collaron (2.8 km). ORMA walks it there and back on the same path: 5.5 km with 354 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Bonnetière (Villard-de-Lans), at about 1,042 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Collaron. The path climbs about 70 m to Collaron, at about 1,109 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Bonnetière; Collaron; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17459083 (relation 17459083), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17459083",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.8 km from La Bonnetière, Villard-de-Lans, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Bonnetière to Collaron, about 2.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.8 km from La Bonnetière (about 1,042 m) to Collaron (about 1,109 m). There and back on the same path: 5.5 km with 354 m of climb in all, about 2 h 35, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17459083 (relation 17459083): OpenStreetMap hiking route 17459083 · network lwn",
+          "No municipal dog order found online for the Commune de Villard-de-Lans (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "Commune de Autrans-Méaudre en Vercors: dog orders cover only streets, public places and fouling in the village, not the paths",
+          "Protected areas on the line (IGN Géoplateforme layers): Parc naturel régional du Vercors; none has a walker-dog rule (regional nature parks and national-park outer zones set none)",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 89,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vercors): from La Bonnetière (about 1,042 m) the waymarked path runs through the woods to Collaron (about 1,109 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Bonnetière: 2.8 km and about 209 m up to Collaron, then the same way back, about 2 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 17459083: La Bonnetière – Collaron (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17459083" },
+        { label: "Commune de Villard-de-Lans: published orders read for dogs", url: "https://www.villard-de-lans.fr/fr/mon-quotidien/securite/" },
+        { label: "Commune de Autrans-Méaudre en Vercors: published orders read for dogs", url: "https://www.autrans-meaudre.fr/fr/mon-village/publications/arretes-municipaux/" },
+        { label: "OpenStreetMap hiking route (relation 17459083), the waymarked line", url: "https://www.openstreetmap.org/relation/17459083" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.083334, lng: 5.534401, label: "La Bonnetière, Villard-de-Lans, where the waymarked path starts" },
+      desc: "The waymarked path from La Bonnetière along through the woods to Collaron, and back the same way: 5.5 km there and back with 354 m of climb, about 2 h 35."
+    },
+    'savoie-la-cochette-le-villard-sambuis': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “La Cochette – Le Villard Sambuis”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Albiez-Montrond (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 13611018), 1.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,330–1,394 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 64% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "La Cochette – Le Villard Sambuis (Albiez-Montrond)",
+      distance: 2.4,
+      elevation: 92,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Cochette to Le Villard Sambuis (1.2 km). ORMA walks it there and back on the same path: 2.4 km with 92 m of climb, about 0 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Cochette (Albiez-Montrond), at about 1,378 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Le Villard Sambuis. The path drops about 40 m to Le Villard Sambuis, at about 1,341 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Cochette; Le Villard Sambuis; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13611018 (relation 13611018), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13611018",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.2 km from La Cochette, Albiez-Montrond, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 2.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Cochette to Le Villard Sambuis, about 1.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.2 km from La Cochette (about 1,378 m) to Le Villard Sambuis (about 1,341 m). There and back on the same path: 2.4 km with 92 m of climb in all, about 0 h 50, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13611018 (relation 13611018): OpenStreetMap hiking route 13611018 · network lwn",
+          "No municipal dog order found online for the Commune de Albiez-Montrond (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 64,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Maurienne): from La Cochette (about 1,378 m) the waymarked path runs through the woods to Le Villard Sambuis (about 1,341 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at La Cochette: 1.2 km and about 28 m up to Le Villard Sambuis, then the same way back, about 0 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 13611018: La Cochette – Le Villard Sambuis (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13611018" },
+        { label: "Commune de Albiez-Montrond: published orders read for dogs", url: "https://www.albiez-montrond.fr/index.php/notre-commune-mairie-albiez-montrond-savoie/publications-de-la-commune-d-albier-montrond/28-arrete-conseils-municipaux/arretes-municipaux/145-arretes-municipaux.html" },
+        { label: "OpenStreetMap hiking route (relation 13611018), the waymarked line", url: "https://www.openstreetmap.org/relation/13611018" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.231923, lng: 6.332036, label: "La Cochette, Albiez-Montrond, where the waymarked path starts" },
+      desc: "The waymarked path from La Cochette along through the woods to Le Villard Sambuis, and back the same way: 2.4 km there and back with 92 m of climb, about 0 h 50."
+    },
+    'savoie-celliers-dessus-sous-les-charmettes': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Celliers Dessus – Sous les Charmettes”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: La Léchère and Les Avanchers-Valmorel (commune lead orders: Les Avanchers-Valmorel; no path rule for La Léchère). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 14981403), 3.0 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 1,276–1,482 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Celliers Dessus – Sous les Charmettes (La Léchère)",
+      distance: 6,
+      elevation: 319,
+      hours: '2.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Celliers Dessus to Sous les Charmettes (3.0 km). ORMA walks it there and back on the same path: 6.0 km with 319 m of climb, about 2 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Celliers Dessus (La Léchère), at about 1,333 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Sous les Charmettes. The path climbs about 150 m to Sous les Charmettes, at about 1,482 m. Come back the same way.",
+        "switches": "The waymarked path signs at Celliers Dessus; Sous les Charmettes; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14981403 (relation 14981403), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14981403",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 3 km from Celliers Dessus, La Léchère, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Celliers Dessus to Sous les Charmettes, about 3.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.0 km from Celliers Dessus (about 1,333 m) to Sous les Charmettes (about 1,482 m). There and back on the same path: 6.0 km with 319 m of climb in all, about 2 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14981403 (relation 14981403): OpenStreetMap hiking route 14981403 · network lwn",
+          "Commune des Avanchers-Valmorel, arrêté municipal n° SG-2025-004 of 21 January 2025, art. 2: dogs on a lead on all public land and private land open to the public (“Les chiens circulant sur le domaine public et sur le domaine privé ouvert au public devront être obligatoirement tenu en laisse”).",
+          "No municipal dog order found online for the Commune de La Léchère (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Tarentaise – Vanoise): from Celliers Dessus (about 1,333 m) the waymarked path climbs through the woods to Sous les Charmettes (about 1,482 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Commune des Avanchers-Valmorel, arrêté municipal n° SG-2025-004 of 21 January 2025, art. 2: dogs on a lead on all public land and private land open to the public (“Les chiens circulant sur le domaine public et sur le domaine privé ouvert au public devront être obligatoirement tenu en laisse”).",
+      tips: "Start at Celliers Dessus: 3.0 km and about 234 m up to Sous les Charmettes, then the same way back, about 2 h 25 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14981403: Celliers Dessus – Sous les Charmettes (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14981403" },
+        { label: "Commune de Les Avanchers-Valmorel: municipal order on dogs", url: "https://www.lesavanchers.fr/wp-content/uploads/2025/01/004.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14981403), the waymarked line", url: "https://www.openstreetmap.org/relation/14981403" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.469113, lng: 6.415077, label: "Celliers Dessus, La Léchère, where the waymarked path starts" },
+      desc: "The waymarked path from Celliers Dessus up through the woods to Sous les Charmettes, and back the same way: 6.0 km there and back with 319 m of climb, about 2 h 25."
+    },
+    'savoie-calypso-la-conduite-forcee': {
+      // Hand audit: 15 December 2026, verified on arrival (new-trail French Alps (Savoie and Isère), waymarked OSM routes batch 13).
+      // the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks): “Calypso – La Conduite Forcée”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no register gives a length, climb or time for the path, so they are measured by ORMA (EU-DEM 25 m, DIN 33466) on the line.
+      // Communes: Valloire (no commune dog order on the paths). No park or reserve on the line. Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 12153052), 1.9 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 698–974 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 100% on OSM woods.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Calypso – La Conduite Forcée (Valloire)",
+      distance: 3.8,
+      elevation: 460,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Calypso to La Conduite Forcée (1.9 km). ORMA walks it there and back on the same path: 3.8 km with 460 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Calypso (Valloire), at about 698 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to La Conduite Forcée. The path climbs about 280 m to La Conduite Forcée, at about 974 m. Come back the same way.",
+        "switches": "The waymarked path signs at Calypso; La Conduite Forcée; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 12153052 (relation 12153052), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/12153052",
+            "authority": "the body that keeps and waymarks the path (FFRandonnée committee, département or commune), as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-15"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-15',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no openly licensed photo checked for this walk yet (24 Dec 2026)): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 1.9 km from Calypso, Valloire, where the waymarked path starts, as the waymarked path network on OpenStreetMap (GR routes and the départements’ signposted networks) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 1 OSM ways along the published line out and back, 3.8 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Calypso to La Conduite Forcée, about 1.9 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.9 km from Calypso (about 698 m) to La Conduite Forcée (about 974 m). There and back on the same path: 3.8 km with 460 m of climb in all, about 2 h 55, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 12153052 (relation 12153052): OpenStreetMap hiking route 12153052 · network lwn",
+          "No municipal dog order found online for the Commune de Valloire (commune site and published orders read, 14–15 Dec 2026). The national rule (arrêté of 16 March 1955) only concerns dogs off the forest paths, so it gives no line",
+          "IGN Géoplateforme protected-area layers (national parks, nature reserves, biotope orders, game reserves): none on the line",
+          "Espaces naturels sensibles (département layers of Isère, Haute-Savoie, Hautes-Alpes and Alpes-de-Haute-Provence): none on the line",
+          "OpenStreetMap ways along the board’s line (1 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-15'
+      },
+      shadeCoverage: 100,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Maurienne): from Calypso (about 698 m) the waymarked path climbs through the woods to La Conduite Forcée (about 974 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "",
+      tips: "Start at Calypso: 1.9 km and about 368 m up to La Conduite Forcée, then the same way back, about 2 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 12153052: Calypso – La Conduite Forcée (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/12153052" },
+        { label: "Commune de Valloire: published orders read for dogs", url: "https://www.mairie-valloire.fr/fr/index.aspx" },
+        { label: "OpenStreetMap hiking route (relation 12153052), the waymarked line", url: "https://www.openstreetmap.org/relation/12153052" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 45.223851, lng: 6.448434, label: "Calypso, Valloire, where the waymarked path starts" },
+      desc: "The waymarked path from Calypso up through the woods to La Conduite Forcée, and back the same way: 3.8 km there and back with 460 m of climb, about 2 h 55."
     }
   };
 

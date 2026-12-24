@@ -23738,6 +23738,61 @@
       "name": "Terranera from Campana",
       "slug": "terranera-campana",
       "gloss": "CAI path 20B from Campana in the Valle dell’Aterno, up through the woods to Terranera, and back the same way"
+    },
+    "savoie-la-pissoire-les-rousses": {
+      "name": "Les Rousses from La Pissoire",
+      "slug": "les-rousses-from-la-pissoire",
+      "gloss": "the waymarked path from La Pissoire along through the woods to Les Rousses, and back the same way"
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "name": "Au Fontaniou from Les Riperts",
+      "slug": "au-fontaniou-from-les-riperts",
+      "gloss": "the waymarked path from Les Riperts along through the woods to Au Fontaniou, and back the same way"
+    },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "name": "Les Quatres Pierres from Les 3 Fontaines",
+      "slug": "les-quatres-pierres-from-les-3-fontaines",
+      "gloss": "the waymarked path from Les 3 Fontaines along through the woods to Les Quatres Pierres, and back the same way"
+    },
+    "isere-les-monts-le-cuchet": {
+      "name": "Le Cuchet from Les Monts",
+      "slug": "le-cuchet-from-les-monts",
+      "gloss": "the waymarked path from Les Monts up through the woods past Cabane des bûcherons de Brondelière to Le Cuchet, and back the same way"
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "name": "Les Batteries from Les Chapelles",
+      "slug": "les-batteries-from-les-chapelles",
+      "gloss": "the waymarked path from Les Chapelles up across open slopes and pastures to Les Batteries, and back the same way"
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "name": "Les Gelinottes from Le Chargeoir",
+      "slug": "les-gelinottes-from-le-chargeoir",
+      "gloss": "the waymarked path from Le Chargeoir up through the woods to Les Gelinottes, and back the same way"
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "name": "Pas de la Chèvre from Trou du Veau",
+      "slug": "pas-de-la-chevre-from-trou-du-veau",
+      "gloss": "the waymarked path from Trou du Veau along through the woods to Pas de la Chèvre, and back the same way"
+    },
+    "isere-la-bonnetiere-collaron": {
+      "name": "Collaron from La Bonnetière",
+      "slug": "collaron-from-la-bonnetiere",
+      "gloss": "the waymarked path from La Bonnetière along through the woods to Collaron, and back the same way"
+    },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "name": "Le Villard Sambuis from La Cochette",
+      "slug": "le-villard-sambuis-from-la-cochette",
+      "gloss": "the waymarked path from La Cochette along through the woods to Le Villard Sambuis, and back the same way"
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "name": "Sous les Charmettes from Celliers Dessus",
+      "slug": "sous-les-charmettes-from-celliers-dessus",
+      "gloss": "the waymarked path from Celliers Dessus up through the woods to Sous les Charmettes, and back the same way"
+    },
+    "savoie-calypso-la-conduite-forcee": {
+      "name": "La Conduite Forcée from Calypso",
+      "slug": "la-conduite-forcee-from-calypso",
+      "gloss": "the waymarked path from Calypso up through the woods to La Conduite Forcée, and back the same way"
     }
   }
 }

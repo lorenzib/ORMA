@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T18:47:45.987Z",
+  "generatedAt": "2026-12-24T20:59:24.683Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -770,8 +770,8 @@
       "optional": []
     },
     "savoy": {
-      "trailCount": 188,
-      "trails": "data/regions/savoy-trails.js?v=ce6e34ce570e",
+      "trailCount": 193,
+      "trails": "data/regions/savoy-trails.js?v=1116663ccfac",
       "details": {
         "osm-3982382": "data/trail-details/osm-3982382.js?v=f055019adcec",
         "osm-6250300": "data/trail-details/osm-6250300.js?v=54bc2bc4ba7a",
@@ -960,7 +960,12 @@
         "haute-savoie-la-grangiat-chapelle-de-chantemerle": "data/trail-details/haute-savoie-la-grangiat-chapelle-de-chantemerle.js?v=ed7ff902ec1c",
         "haute-savoie-les-marllys-les-rutines": "data/trail-details/haute-savoie-les-marllys-les-rutines.js?v=5bf52a84f0d9",
         "isere-au-nan-les-reys": "data/trail-details/isere-au-nan-les-reys.js?v=d0e572fcf43d",
-        "haute-savoie-lignieres-morat": "data/trail-details/haute-savoie-lignieres-morat.js?v=6227c9a0d748"
+        "haute-savoie-lignieres-morat": "data/trail-details/haute-savoie-lignieres-morat.js?v=6227c9a0d748",
+        "savoie-la-pissoire-les-rousses": "data/trail-details/savoie-la-pissoire-les-rousses.js?v=577cc721b4d5",
+        "savoie-les-chapelles-les-batteries": "data/trail-details/savoie-les-chapelles-les-batteries.js?v=56563b50cfb1",
+        "savoie-la-cochette-le-villard-sambuis": "data/trail-details/savoie-la-cochette-le-villard-sambuis.js?v=e8ffe1074e59",
+        "savoie-celliers-dessus-sous-les-charmettes": "data/trail-details/savoie-celliers-dessus-sous-les-charmettes.js?v=73862718aee2",
+        "savoie-calypso-la-conduite-forcee": "data/trail-details/savoie-calypso-la-conduite-forcee.js?v=91ccabca64cb"
       },
       "water": "data/regions/savoy-water.geojson",
       "hutsBars": "data/regions/savoy-huts-bars.geojson",
@@ -968,8 +973,8 @@
       "optional": []
     },
     "frenchalps": {
-      "trailCount": 289,
-      "trails": "data/regions/frenchalps-trails.js?v=ec77e6ed0e4d",
+      "trailCount": 295,
+      "trails": "data/regions/frenchalps-trails.js?v=b5c385c8f742",
       "details": {
         "isere-circuit-pedestre-alpage-des-cloutons": "data/trail-details/isere-circuit-pedestre-alpage-des-cloutons.js?v=a551eacd8a81",
         "isere-la-vallee-de-la-gresse": "data/trail-details/isere-la-vallee-de-la-gresse.js?v=00496dbc9671",
@@ -1259,7 +1264,13 @@
         "provence-col-de-paula-col-de-brouis": "data/trail-details/provence-col-de-paula-col-de-brouis.js?v=a30df3528fad",
         "provence-baisse-de-patronel-piste-de-tardei": "data/trail-details/provence-baisse-de-patronel-piste-de-tardei.js?v=350966d5af93",
         "provence-tete-de-bassera-saint-antoine": "data/trail-details/provence-tete-de-bassera-saint-antoine.js?v=d90da567fa46",
-        "provence-pas-de-la-capelette-moulinet": "data/trail-details/provence-pas-de-la-capelette-moulinet.js?v=f4944c1470ca"
+        "provence-pas-de-la-capelette-moulinet": "data/trail-details/provence-pas-de-la-capelette-moulinet.js?v=f4944c1470ca",
+        "isere-les-riperts-au-fontaniou": "data/trail-details/isere-les-riperts-au-fontaniou.js?v=759949b98e77",
+        "isere-les-3-fontaines-les-quatres-pierres": "data/trail-details/isere-les-3-fontaines-les-quatres-pierres.js?v=04cc468f806b",
+        "isere-les-monts-le-cuchet": "data/trail-details/isere-les-monts-le-cuchet.js?v=252c58c5a7fd",
+        "isere-le-chargeoir-les-gelinottes": "data/trail-details/isere-le-chargeoir-les-gelinottes.js?v=f11d386269af",
+        "isere-trou-du-veau-pas-de-la-chevre": "data/trail-details/isere-trou-du-veau-pas-de-la-chevre.js?v=f845d4e4b38d",
+        "isere-la-bonnetiere-collaron": "data/trail-details/isere-la-bonnetiere-collaron.js?v=1b7b836dd811"
       },
       "water": "data/regions/frenchalps-water.geojson",
       "hutsBars": "data/regions/frenchalps-huts-bars.geojson",
@@ -5785,6 +5796,11 @@
     "haute-savoie-les-marllys-les-rutines": "savoy",
     "isere-au-nan-les-reys": "savoy",
     "haute-savoie-lignieres-morat": "savoy",
+    "savoie-la-pissoire-les-rousses": "savoy",
+    "savoie-les-chapelles-les-batteries": "savoy",
+    "savoie-la-cochette-le-villard-sambuis": "savoy",
+    "savoie-celliers-dessus-sous-les-charmettes": "savoy",
+    "savoie-calypso-la-conduite-forcee": "savoy",
     "isere-circuit-pedestre-alpage-des-cloutons": "frenchalps",
     "isere-la-vallee-de-la-gresse": "frenchalps",
     "isere-le-canal-de-clelles": "frenchalps",
@@ -6074,6 +6090,12 @@
     "provence-baisse-de-patronel-piste-de-tardei": "frenchalps",
     "provence-tete-de-bassera-saint-antoine": "frenchalps",
     "provence-pas-de-la-capelette-moulinet": "frenchalps",
+    "isere-les-riperts-au-fontaniou": "frenchalps",
+    "isere-les-3-fontaines-les-quatres-pierres": "frenchalps",
+    "isere-les-monts-le-cuchet": "frenchalps",
+    "isere-le-chargeoir-les-gelinottes": "frenchalps",
+    "isere-trou-du-veau-pas-de-la-chevre": "frenchalps",
+    "isere-la-bonnetiere-collaron": "frenchalps",
     "lario-brunate-e-le-sue-chiese": "lombardy",
     "lario-alla-ricerca-di-un-panorama-unico": "lombardy",
     "lario-anello-ai-piedi-del-monte-oriolo": "lombardy",
@@ -14233,6 +14255,17 @@
     "sulmona-osmcai-357b-colle-savente": "colle-savente-impianti-sportivi-di-sulmona",
     "castelnuovo-di-farfa-osmcai-352d-castelluzzo": "castelluzzo-piscine-di-farfa",
     "fagnano-alto-osmcai-20b-cimitero-di-terranera": "terranera-campana",
+    "savoie-la-pissoire-les-rousses": "les-rousses-from-la-pissoire",
+    "isere-les-riperts-au-fontaniou": "au-fontaniou-from-les-riperts",
+    "isere-les-3-fontaines-les-quatres-pierres": "les-quatres-pierres-from-les-3-fontaines",
+    "isere-les-monts-le-cuchet": "le-cuchet-from-les-monts",
+    "savoie-les-chapelles-les-batteries": "les-batteries-from-les-chapelles",
+    "isere-le-chargeoir-les-gelinottes": "les-gelinottes-from-le-chargeoir",
+    "isere-trou-du-veau-pas-de-la-chevre": "pas-de-la-chevre-from-trou-du-veau",
+    "isere-la-bonnetiere-collaron": "collaron-from-la-bonnetiere",
+    "savoie-la-cochette-le-villard-sambuis": "le-villard-sambuis-from-la-cochette",
+    "savoie-celliers-dessus-sous-les-charmettes": "sous-les-charmettes-from-celliers-dessus",
+    "savoie-calypso-la-conduite-forcee": "la-conduite-forcee-from-calypso",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -18931,6 +18964,17 @@
     "colle-savente-impianti-sportivi-di-sulmona": "sulmona-osmcai-357b-colle-savente",
     "castelluzzo-piscine-di-farfa": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
     "terranera-campana": "fagnano-alto-osmcai-20b-cimitero-di-terranera",
+    "les-rousses-from-la-pissoire": "savoie-la-pissoire-les-rousses",
+    "au-fontaniou-from-les-riperts": "isere-les-riperts-au-fontaniou",
+    "les-quatres-pierres-from-les-3-fontaines": "isere-les-3-fontaines-les-quatres-pierres",
+    "le-cuchet-from-les-monts": "isere-les-monts-le-cuchet",
+    "les-batteries-from-les-chapelles": "savoie-les-chapelles-les-batteries",
+    "les-gelinottes-from-le-chargeoir": "isere-le-chargeoir-les-gelinottes",
+    "pas-de-la-chevre-from-trou-du-veau": "isere-trou-du-veau-pas-de-la-chevre",
+    "collaron-from-la-bonnetiere": "isere-la-bonnetiere-collaron",
+    "le-villard-sambuis-from-la-cochette": "savoie-la-cochette-le-villard-sambuis",
+    "sous-les-charmettes-from-celliers-dessus": "savoie-celliers-dessus-sous-les-charmettes",
+    "la-conduite-forcee-from-calypso": "savoie-calypso-la-conduite-forcee",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

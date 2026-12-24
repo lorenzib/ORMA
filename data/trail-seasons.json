@@ -17888,6 +17888,18 @@
         "highPoint": 1926
       }
     },
+    "isere-la-bonnetiere-collaron": {
+      "highPoint": 1223,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1223
+      }
+    },
     "isere-la-chapelle-les-pres-mairie": {
       "highPoint": 939,
       "snow": {
@@ -18006,6 +18018,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 892
+      }
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "highPoint": 1350,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1350
       }
     },
     "isere-le-chateau-les-blancs": {
@@ -18204,6 +18228,18 @@
         "highPoint": 937
       }
     },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "highPoint": 1241,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1241
+      }
+    },
     "isere-les-adrets-le-lanat-villard-chateau": {
       "highPoint": 891,
       "snow": {
@@ -18276,6 +18312,18 @@
         "highPoint": 922
       }
     },
+    "isere-les-monts-le-cuchet": {
+      "highPoint": 859,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 859
+      }
+    },
     "isere-les-peyrouses-col-du-fau": {
       "highPoint": 901,
       "snow": {
@@ -18286,6 +18334,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 901
+      }
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
       }
     },
     "isere-les-seiglieres-chamrousse-1400": {
@@ -18531,6 +18591,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1042
+      }
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "highPoint": 1536,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1536
       }
     },
     "isere-vanaire-la-croix-de-fraisse": {
@@ -54270,6 +54342,30 @@
         }
       }
     },
+    "savoie-calypso-la-conduite-forcee": {
+      "highPoint": 983,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 983
+      }
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "highPoint": 1470,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1470
+      }
+    },
     "savoie-champ-fleury-le-mont": {
       "highPoint": 690,
       "snow": {
@@ -54514,6 +54610,18 @@
         "highPoint": 1820
       }
     },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "highPoint": 1394,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1394
+      }
+    },
     "savoie-la-cochette-les-crozets": {
       "highPoint": 1490,
       "snow": {
@@ -54601,6 +54709,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1494
+      }
+    },
+    "savoie-la-pissoire-les-rousses": {
+      "highPoint": 957,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 957
       }
     },
     "savoie-la-ramaz-la-belle-etoile": {
@@ -54942,6 +55062,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 940
+      }
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "highPoint": 715,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 715
       }
     },
     "savoie-les-cotes-col-d-ornon": {
