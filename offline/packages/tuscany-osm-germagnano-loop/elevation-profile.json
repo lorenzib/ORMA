@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-germagnano-loop",
-  "distanceKm": 3,
-  "ascentM": 296,
+  "distanceKm": 6,
+  "ascentM": 392,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,60 +10,64 @@
       "elev": 765
     },
     {
-      "km": 0.2,
-      "elev": 810
-    },
-    {
       "km": 0.5,
       "elev": 849
-    },
-    {
-      "km": 0.7,
-      "elev": 876
     },
     {
       "km": 0.9,
       "elev": 894
     },
     {
-      "km": 1.2,
-      "elev": 927
-    },
-    {
       "km": 1.4,
       "elev": 932
     },
     {
-      "km": 1.6,
-      "elev": 925
-    },
-    {
-      "km": 1.9,
+      "km": 1.8,
       "elev": 956
-    },
-    {
-      "km": 2.1,
-      "elev": 964
     },
     {
       "km": 2.3,
       "elev": 987
     },
     {
-      "km": 2.5,
-      "elev": 1013
-    },
-    {
       "km": 2.7,
       "elev": 1020
     },
     {
-      "km": 2.9,
-      "elev": 972
+      "km": 3.2,
+      "elev": 1010
     },
     {
-      "km": 3,
-      "elev": 963
+      "km": 3.3,
+      "elev": 1023
+    },
+    {
+      "km": 3.7,
+      "elev": 988
+    },
+    {
+      "km": 4.1,
+      "elev": 956
+    },
+    {
+      "km": 4.6,
+      "elev": 937
+    },
+    {
+      "km": 5,
+      "elev": 903
+    },
+    {
+      "km": 5.4,
+      "elev": 858
+    },
+    {
+      "km": 5.9,
+      "elev": 776
+    },
+    {
+      "km": 6,
+      "elev": 765
     }
   ]
 }

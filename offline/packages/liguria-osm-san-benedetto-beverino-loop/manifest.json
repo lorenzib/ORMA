@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-benedetto-beverino-loop",
-  "name": "San Benedetto and Beverino loop",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:07:35.927Z",
+  "name": "San Benedetto to Arzagiola",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:30:26.285Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1657193,
+  "packageBytes": 1707278,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.13281,
-    "west": 9.74049,
+    "west": 9.74036,
     "north": 44.19847,
-    "east": 9.80914
+    "east": 9.80901
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 12776,
-    "edgeCount": 12732,
-    "trailNodeCount": 539,
+    "nodeCount": 12789,
+    "edgeCount": 12743,
+    "trailNodeCount": 531,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 17,
-    "distanceKm": 7.8,
-    "ascentM": 241,
+    "distanceKm": 15.5,
+    "ascentM": 489,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Benedetto and Beverino loop OSM offline map",
+      "label": "San Benedetto to Arzagiola OSM offline map",
       "url": "map.svg",
-      "bytes": 876429,
-      "sha256": "c7db99063da7bea01f4c5475d32e2bfa09962026cc50f16bad464f1078fb944e"
+      "bytes": 891903,
+      "sha256": "2e1cbf8d1202a02df0c8297762569b338ef80969db6d3f5f1ea62b521f4200cf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Benedetto and Beverino loop route",
+      "label": "San Benedetto to Arzagiola route",
       "url": "route.geojson",
-      "bytes": 35695,
-      "sha256": "5c4d062793d26b5e9bd2523d99b72c60ed2a9691f3d5f42f2a40801bebbfa42a"
+      "bytes": 69745,
+      "sha256": "531facaec7f410f9bd9b65feb16c87c30d309bface2e293d49d746db480b6c9d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Benedetto and Beverino loop routable footpath corridor",
+      "label": "San Benedetto to Arzagiola routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 621252,
-      "sha256": "88b45c97573343b89a182f3307c107f44f58e4a53a237eb1206fb07ffb2b34ed"
+      "bytes": 621826,
+      "sha256": "128a2c6074cf6a878aa4e083d36a7975ac13fdd57a65513d480785ef354cb340"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Benedetto and Beverino loop stored route elevation profile",
+      "label": "San Benedetto to Arzagiola stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 982,
-      "sha256": "94753fa47bce7540867240f429713ba1c0af3078254f88794f51754e3d3a0705"
+      "bytes": 990,
+      "sha256": "9de1ee23b9d6f01748ee4f2fe3d11912f923d0ea8dd381324ee47c263a1447d4"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "San Benedetto and Beverino loop safety information",
+      "label": "San Benedetto to Arzagiola safety information",
       "url": "safety.json",
-      "bytes": 1602,
-      "sha256": "0cfb3d90cfdf78d47ca3958e918041f6ca976bca33bcb9dd782283896eff9f8c"
+      "bytes": 1581,
+      "sha256": "cbe76dd1162bdd9ef6bb3d32eb72531bc44588a55a996d0c960b00647d7df207"
     }
   ]
 }

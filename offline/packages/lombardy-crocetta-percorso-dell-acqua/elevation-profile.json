@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-crocetta-percorso-dell-acqua",
-  "distanceKm": 10.4,
-  "ascentM": 555,
+  "distanceKm": 10.3,
+  "ascentM": 535,
   "source": "ORMA route profile",
   "points": [
     {
@@ -15,63 +15,63 @@
     },
     {
       "km": 1.2,
-      "elev": 814
+      "elev": 817
     },
     {
       "km": 1.6,
-      "elev": 862
+      "elev": 855
     },
     {
-      "km": 2.4,
-      "elev": 957
+      "km": 2.3,
+      "elev": 954
     },
     {
-      "km": 3.2,
-      "elev": 1058
+      "km": 3.1,
+      "elev": 1047
     },
     {
-      "km": 4,
-      "elev": 1162
-    },
-    {
-      "km": 4.2,
+      "km": 3.9,
       "elev": 1164
     },
     {
-      "km": 4.8,
-      "elev": 1098
+      "km": 4.2,
+      "elev": 1174
     },
     {
-      "km": 5.6,
-      "elev": 1028
+      "km": 4.7,
+      "elev": 1121
     },
     {
-      "km": 6.4,
-      "elev": 1083
+      "km": 5.5,
+      "elev": 1030
     },
     {
-      "km": 7.1,
-      "elev": 1132
+      "km": 6.3,
+      "elev": 1057
     },
     {
-      "km": 7.8,
-      "elev": 1006
+      "km": 7,
+      "elev": 1153
     },
     {
-      "km": 8.6,
-      "elev": 947
+      "km": 7.7,
+      "elev": 1037
     },
     {
-      "km": 9.4,
-      "elev": 893
+      "km": 8.4,
+      "elev": 948
     },
     {
-      "km": 10.2,
-      "elev": 877
+      "km": 9.2,
+      "elev": 906
     },
     {
-      "km": 10.4,
-      "elev": 885
+      "km": 10,
+      "elev": 867
+    },
+    {
+      "km": 10.3,
+      "elev": 880
     }
   ]
 }

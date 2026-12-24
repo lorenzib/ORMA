@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-villard-bas-rochecline-2-415-m",
-  "distanceKm": 4.6,
-  "ascentM": 701,
+  "distanceKm": 9.2,
+  "ascentM": 758,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,52 +10,24 @@
       "elev": 1677
     },
     {
-      "km": 0.3,
-      "elev": 1666
-    },
-    {
-      "km": 0.4,
-      "elev": 1668
-    },
-    {
       "km": 0.7,
       "elev": 1711
-    },
-    {
-      "km": 1.1,
-      "elev": 1725
     },
     {
       "km": 1.4,
       "elev": 1719
     },
     {
-      "km": 1.8,
-      "elev": 1751
-    },
-    {
       "km": 2.1,
       "elev": 1844
-    },
-    {
-      "km": 2.5,
-      "elev": 1892
     },
     {
       "km": 2.8,
       "elev": 1975
     },
     {
-      "km": 3.2,
-      "elev": 2044
-    },
-    {
       "km": 3.5,
-      "elev": 2128
-    },
-    {
-      "km": 3.9,
-      "elev": 2176
+      "elev": 2127
     },
     {
       "km": 4.2,
@@ -66,8 +38,40 @@
       "elev": 2353
     },
     {
-      "km": 4.6,
-      "elev": 2325
+      "km": 4.8,
+      "elev": 2346
+    },
+    {
+      "km": 5.5,
+      "elev": 2155
+    },
+    {
+      "km": 6.2,
+      "elev": 2026
+    },
+    {
+      "km": 6.9,
+      "elev": 1870
+    },
+    {
+      "km": 7.6,
+      "elev": 1733
+    },
+    {
+      "km": 8.3,
+      "elev": 1740
+    },
+    {
+      "km": 8.9,
+      "elev": 1667
+    },
+    {
+      "km": 9,
+      "elev": 1671
+    },
+    {
+      "km": 9.2,
+      "elev": 1677
     }
   ]
 }

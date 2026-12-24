@@ -848,20 +848,17 @@
   "rei": null,
   "sc": "",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "La Foux d'Allos",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Lac des Grenouilles",
-    "it": null,
-    "kind": "place=locality",
-    "at": 140
-   }
-  ],
+  "dest": {
+   "name": "Lac des Grenouilles",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [],
   "lakeEnd": false,
   "shade": 31,
@@ -879,20 +876,19 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 3.85,
-  "km1": 3.85,
-  "up": 273,
-  "up1": 273,
-  "timeMin": 92,
+  "km": 7.72,
+  "km1": 3.86,
+  "up": 333,
+  "up1": 270,
+  "timeMin": 169,
   "emin": 1758,
   "emax": 2022,
   "e0": 1801,
   "e1": 2006,
   "id": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
-  "slug": "lac-des-grenouilles",
+  "slug": "lac-des-grenouilles-from-la-foux-d-allos",
   "valley": "Ubaye – Haut-Verdon",
-  "area": "La Foux d'Allos (Allos)",
-  "loopName": "Lac des Grenouilles",
+  "area": "La Foux d'Allos – Lac des Grenouilles (Allos)",
   "checked": "15 Dec 2026",
   "official": "board page",
   "net": "lwn",
@@ -914,8 +910,7 @@
   "ensNames": [],
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
-  "nameEn": "Lac des Grenouilles",
-  "nameIt": "Lac des Grenouilles"
+  "osmLoopName": "Lac des Grenouilles"
  },
  {
   "rel": 18910158,
@@ -4232,20 +4227,17 @@
   "rei": null,
   "sc": "",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Villard Bas",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "en ruine",
-    "it": null,
-    "kind": "building",
-    "at": 40
-   }
-  ],
+  "dest": {
+   "name": "Rochecline",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [],
   "lakeEnd": false,
   "shade": 44,
@@ -4263,20 +4255,19 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 4.62,
-  "km1": 4.62,
-  "up": 701,
-  "up1": 701,
-  "timeMin": 182,
+  "km": 9.34,
+  "km1": 4.67,
+  "up": 758,
+  "up1": 697,
+  "timeMin": 312,
   "emin": 1667,
   "emax": 2353,
   "e0": 1677,
   "e1": 2314,
   "id": "alpes-de-haute-provence-villard-bas-rochecline-2-415-m",
-  "slug": "rochecline-2-415-m",
+  "slug": "rochecline-from-villard-bas",
   "valley": "Ubaye – Haut-Verdon",
-  "area": "Villard Bas (Allos)",
-  "loopName": "Rochecline (2 415 m)",
+  "area": "Villard Bas – Rochecline (Allos)",
   "checked": "15 Dec 2026",
   "official": "board page",
   "net": "lwn",
@@ -4298,8 +4289,7 @@
   "ensNames": [],
   "photo": null,
   "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 15 Dec 2026)",
-  "nameEn": "Rochecline (2 415 m)",
-  "nameIt": "Rochecline (2 415 m)"
+  "osmLoopName": "Rochecline (2 415 m)"
  },
  {
   "rel": 15284705,

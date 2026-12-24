@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gattaia-colla-di-casaglia",
-  "name": "Gattaia loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:48:37.222Z",
+  "name": "Gattaia to Poggio Pettinelle",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:34:22.332Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 832861,
+  "packageBytes": 863645,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.98767,
-    "west": 11.45377,
-    "north": 44.03084,
-    "east": 11.49879
+    "west": 11.45467,
+    "north": 44.02911,
+    "east": 11.49789
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4214,
-    "edgeCount": 4216,
-    "trailNodeCount": 736,
+    "nodeCount": 3876,
+    "edgeCount": 3880,
+    "trailNodeCount": 680,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 6.6,
-    "ascentM": 660,
+    "distanceKm": 12.3,
+    "ascentM": 712,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Gattaia loop OSM offline map",
+      "label": "Gattaia to Poggio Pettinelle OSM offline map",
       "url": "map.svg",
-      "bytes": 455408,
-      "sha256": "faa4125d79cac428a3bf36632f8e018f4717630105cf158a658ebcbcd52fb7c4"
+      "bytes": 461242,
+      "sha256": "84bbb9ef532ec08e6ad4dcd9fb77d1ca54948c635824dc408e044f5107d4ef0f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Gattaia loop route",
+      "label": "Gattaia to Poggio Pettinelle route",
       "url": "route.geojson",
-      "bytes": 49054,
-      "sha256": "a4c8b9d2ef36e7143f419e29968fde8f81e75756ac6164dce0981d01c19bda23"
+      "bytes": 90402,
+      "sha256": "a024c8b4d341cbf031aba68fbd1f81230f8aff2f13d5252f51fb6a1232098dad"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Gattaia loop routable footpath corridor",
+      "label": "Gattaia to Poggio Pettinelle routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 204238,
-      "sha256": "8a22a01497bae80ed1be7f9c37edc6f8d6ca4970a5d191cdfbe9a0958ee16230"
+      "bytes": 187803,
+      "sha256": "28ff6208495987303e5823556f6ba5e3b7b07db38ce593751c6df72a5d677496"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Gattaia loop stored route elevation profile",
+      "label": "Gattaia to Poggio Pettinelle stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 924,
-      "sha256": "074e81603575dda2591964d03fe9039ce09ef68eb0d1882d2cb5bdb42b4545ba"
+      "bytes": 939,
+      "sha256": "27606bd0abcca89871a5e04033cca0d4852ec8808469bc9c56a1c073e0978633"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Gattaia loop safety information",
+      "label": "Gattaia to Poggio Pettinelle safety information",
       "url": "safety.json",
-      "bytes": 2004,
-      "sha256": "ab57fd62958fd3324afc74d30fd12c7c01a6c3b49e340748eaf64fa3c5c7c965"
+      "bytes": 2026,
+      "sha256": "d20fb61110425d24175d6b5d7034851d38d952f8bb846b9cc82548a0459a9652"
     }
   ]
 }

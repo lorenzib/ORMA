@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-poggiolino-corniolo-257",
-  "name": "Corniolo from Poggiolino",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:08:33.727Z",
+  "name": "San Paolo in Alpe from Poggiolino",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:18:06.412Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 736385,
+  "packageBytes": 736430,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.87492,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Corniolo from Poggiolino OSM offline map",
+      "label": "San Paolo in Alpe from Poggiolino OSM offline map",
       "url": "map.svg",
-      "bytes": 469551,
-      "sha256": "931ad1e9f1b3039d3c95cd8dbc201a68dc1aca0d2434783e9ff7d3e963678e27"
+      "bytes": 469569,
+      "sha256": "376feddb379e301666f17f4e938ffae179a34c6250c0ac895befdd917d84663c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Corniolo from Poggiolino route",
+      "label": "San Paolo in Alpe from Poggiolino route",
       "url": "route.geojson",
-      "bytes": 42957,
-      "sha256": "7d06cf2ec05ed2480940f1b91698647ff674bf26d5ad200dfafc28f5666bc188"
+      "bytes": 42966,
+      "sha256": "7537ab3f8755943d9e91f19a1d2188751f41943aea05b1a894362c6c29294d75"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Corniolo from Poggiolino routable footpath corridor",
+      "label": "San Paolo in Alpe from Poggiolino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100042,
-      "sha256": "db17485961a5c414c3f24cfccd40961fe1162c35a1dea06c95c294031625194b"
+      "sha256": "fc053455a7159625906d41fd58756341cf52fea9157137bfac552de47e3cd075"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Corniolo from Poggiolino stored route elevation profile",
+      "label": "San Paolo in Alpe from Poggiolino stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 937,
       "sha256": "3e088ec52cc7b8b881f51e823382b2f087a3a95d2ce3fcb2a4e1c30d55b8cb29"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Corniolo from Poggiolino safety information",
+      "label": "San Paolo in Alpe from Poggiolino safety information",
       "url": "safety.json",
-      "bytes": 1665,
-      "sha256": "ce7df27aef15a32343147877cb8e0b0b8275fb5ec36d370d88da69b51ce565a7"
+      "bytes": 1683,
+      "sha256": "7b10a23c4e293c7c44b67f5128ca284246f9039c8f9845ce7eb92d6f2cc9ed6f"
     }
   ]
 }

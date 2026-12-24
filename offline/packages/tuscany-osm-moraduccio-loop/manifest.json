@@ -2,17 +2,17 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-moraduccio-loop",
   "name": "Moraduccio loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:49.547Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:10:48.315Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 826425,
+  "packageBytes": 801079,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.14609,
-    "west": 11.47919,
-    "north": 44.17854,
-    "east": 11.51312
+    "west": 11.48021,
+    "north": 44.17664,
+    "east": 11.51216
   },
   "image": {
     "width": 1200,
@@ -28,15 +28,15 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2333,
-    "edgeCount": 2330,
-    "trailNodeCount": 552,
+    "nodeCount": 2092,
+    "edgeCount": 2087,
+    "trailNodeCount": 522,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 8,
+    "pointCount": 17,
+    "distanceKm": 7.7,
     "ascentM": 420,
     "source": "ORMA route profile",
     "demPackaged": false
@@ -200,40 +200,40 @@
       "required": true,
       "label": "Moraduccio loop OSM offline map",
       "url": "map.svg",
-      "bytes": 551314,
-      "sha256": "e48bbfb2f948507116d1ea5a73ae257c37d07cee6d3313ffdc456fb7760bc5c8"
+      "bytes": 539742,
+      "sha256": "05f3b81250a8afbe3ecafc63309ddf3e0f1daa70ceab286f11949e98eb5f2c3e"
     },
     {
       "role": "route",
       "required": true,
       "label": "Moraduccio loop route",
       "url": "route.geojson",
-      "bytes": 35992,
-      "sha256": "1fa99ba6a88046b4085628e1e14ef1a2126779c5cf5d9ce4a08327b24cef1f7f"
+      "bytes": 34158,
+      "sha256": "1ae74258d83f1c0ff04e9ef25fb77fafd1659691b321a6b33612a44a52a762d8"
     },
     {
       "role": "footpath-network",
       "required": true,
       "label": "Moraduccio loop routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 115004,
-      "sha256": "a1e5fe26581ae697c24a9f9d0a3f43e353aa54c33fa8142f5558563f48e4bf8c"
+      "bytes": 102968,
+      "sha256": "6fd3166ec4d68cce158bec85273945e4f17d3e96fe22cb3321be2153b918e3ec"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Moraduccio loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 872,
-      "sha256": "80e676c8a1874e00c3383ca9e08fee744cd31f2d1d9899045a6feb04b65cf19e"
+      "bytes": 972,
+      "sha256": "25edd246a8ed979dc33a45a6dd29e1e91f4f958c46c142ef273ba523652461b3"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Moraduccio loop safety information",
       "url": "safety.json",
-      "bytes": 2010,
-      "sha256": "3e7c9f08cb0bd495ac640964fccd3a6cde3c2aac60629b8d2dda5e46fc575c5b"
+      "bytes": 2006,
+      "sha256": "3757e3d340cda0821536eb826eff15713f641824044f7bbbd5228da6a0705874"
     }
   ]
 }

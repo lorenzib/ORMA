@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-san-vitale-casa-nuova-pianello-331",
-  "name": "Casa Nuova Pianello from San Vitale",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:04:12.803Z",
+  "name": "Casa Crescentini from San Vitale",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:29:17.473Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 648829,
+  "packageBytes": 648814,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.70444,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casa Nuova Pianello from San Vitale OSM offline map",
+      "label": "Casa Crescentini from San Vitale OSM offline map",
       "url": "map.svg",
-      "bytes": 207800,
-      "sha256": "81289627afe471ff4c44ac7791e2ba053d9d6ac20a59d42e7449011fbcc19be5"
+      "bytes": 207794,
+      "sha256": "4e6458230dd84f5a82fa3256bceba43cdebbc37218983872515bf27ca0594278"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casa Nuova Pianello from San Vitale route",
+      "label": "Casa Crescentini from San Vitale route",
       "url": "route.geojson",
-      "bytes": 67692,
-      "sha256": "a2ee8b56f815a5ac6e1a77b0e54a299bf6e98460ec039817d11ad9922a2fa873"
+      "bytes": 67689,
+      "sha256": "22b5d712db02f0d66c66dcef1c418d0ef1a1ec31dfe2ac109cc1166b5d9bcad3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casa Nuova Pianello from San Vitale routable footpath corridor",
+      "label": "Casa Crescentini from San Vitale routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 249354,
-      "sha256": "6824190448d6f47dc357c543ca6d126fdf04bc52cfac65c3b7508fc19a6a1a16"
+      "sha256": "9c37f599d8360b40445555754d36fcd798c25b2837e853888819e764abe0e32b"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casa Nuova Pianello from San Vitale stored route elevation profile",
+      "label": "Casa Crescentini from San Vitale stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 989,
       "sha256": "585dc90b3d4418819cb55b1a85524091b13b0b23d4a8a3ed16969ba78fcf52e8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casa Nuova Pianello from San Vitale safety information",
+      "label": "Casa Crescentini from San Vitale safety information",
       "url": "safety.json",
-      "bytes": 1761,
-      "sha256": "20fa19dc244ec5cba6cd7fa30c138f8429580425832da997661c4233ea6d31e6"
+      "bytes": 1755,
+      "sha256": "8cb667857e81c55ce999c85b98ee9c7e0fc20e5533b3560f5cb747e2db6d89f3"
     }
   ]
 }

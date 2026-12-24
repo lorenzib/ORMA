@@ -1,0 +1,72 @@
+{
+ "apennines-casetta-san-benedetto-in-alpe-417": {
+  "platform": "mapillary",
+  "local": "apennines-casetta-san-benedetto-in-alpe-417-san-benedetto-track.jpg",
+  "creator": "mircozorzo",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourcePage": "https://www.mapillary.com/app/?pKey=1530787885464051",
+  "date": "2026-07-27",
+  "distance": 2,
+  "alt": "A stony track running between leafy green bushes and trees in summer",
+  "credit": "The track through the woods near San Benedetto in Alpe",
+  "altIt": "Una pista sassosa tra cespugli e alberi verdi e frondosi d’estate",
+  "creditIt": "La pista nel bosco vicino a San Benedetto in Alpe"
+ },
+ "apennines-poggiolino-corniolo-257": {
+  "platform": "commons",
+  "local": "apennines-poggiolino-corniolo-257-poggiolino-ridges.jpg",
+  "creator": "Nicola Andrucci",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:San_paolo_in_Alpe_(Santa_Sofia).jpg",
+  "date": "2017-04-24",
+  "distance": 1,
+  "alt": "Wooded hills and a clearing with pines, below a long mountain ridge",
+  "credit": "The wooded ridges above Corniolo from the Poggiolino",
+  "altIt": "Colline boscose e una radura con pini, sotto un lungo crinale montuoso",
+  "creditIt": "I crinali boscosi sopra Corniolo dal Poggiolino"
+ },
+ "tuscany-osm-biagioni-casoni": {
+  "platform": "commons",
+  "local": "tuscany-osm-biagioni-casoni-biagioni-village.jpg",
+  "creator": "Enrico Ferrari",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Biagioni_panorama.jpg",
+  "date": "2020-09-20",
+  "distance": 7,
+  "alt": "Stone houses and a bell tower stacked on a wooded hillside above an old stone bridge",
+  "credit": "Biagioni and its old bridge",
+  "altIt": "Case di pietra e un campanile addossati su un versante boscoso sopra un vecchio ponte di pietra",
+  "creditIt": "Biagioni e il suo vecchio ponte"
+ },
+ "tuscany-osm-ospedaletto-foce-a-giovo": {
+  "platform": "commons",
+  "local": "tuscany-osm-ospedaletto-foce-a-giovo-casello-del-guardafili.jpg",
+  "creator": "Paostef",
+  "licence": "CC BY-SA 4.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Casello_del_Guardafili.jpg",
+  "date": "2019-06-30",
+  "distance": 7,
+  "alt": "A tall narrow stone hut with outside steps on a green grassy slope",
+  "credit": "The Casello del Guardafili on the path from Ospedaletto to Foce a Giovo",
+  "altIt": "Una casetta in pietra alta e stretta con una scala esterna su un pendio erboso verde",
+  "creditIt": "Il Casello del Guardafili sul sentiero da Ospedaletto a Foce a Giovo"
+ },
+ "liguria-osm-san-nicolo-castellaro-loop": {
+  "platform": "commons",
+  "local": "liguria-osm-san-nicolo-castellaro-loop-castellaro-albisola.jpg",
+  "creator": "Original uploader was Antonello Piccone at it.wikipedia",
+  "licence": "CC BY-SA 3.0",
+  "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "sourcePage": "https://commons.wikimedia.org/wiki/File:Albisola_Superiore-castellaro-lato_nordovest.jpg",
+  "date": "2009-03-07",
+  "distance": 39,
+  "alt": "Crumbling grey stone walls on a rise, framed by shrubs under a blue sky",
+  "credit": "The Castellaro of Albisola Superiore, a rocky ruin the path passes",
+  "altIt": "Muri di pietra grigia in rovina su un’altura, tra arbusti sotto un cielo azzurro",
+  "creditIt": "Il Castellaro di Albisola Superiore, un rudere roccioso lungo il sentiero"
+ }
+}

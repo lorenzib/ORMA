@@ -1,25 +1,25 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-canove-loop",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 1.69,
-    "ascentM": 0,
-    "highestPointM": 994,
-    "expectedDuration": "30 min",
+    "routeType": "Loop",
+    "distanceKm": 2.1,
+    "ascentM": 80,
+    "highestPointM": 985,
+    "expectedDuration": "45 min",
     "difficulty": "Easy",
     "shadePercent": 50
   },
   "trailhead": {
-    "lat": 44.017575,
-    "lng": 11.638673,
+    "lat": 44.026642,
+    "lng": 11.644951,
     "label": "Canove, where path 555A starts"
   },
   "waypoints": [],
   "cautions": [
-    "The path crosses or briefly follows a road (about 180 m): keep your dog on a short lead there.",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -30,18 +30,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Canove loop": "Anello di Canove",
+    "Canove to Solami": "Da Canove a Solami",
     "Canove, where path 555A starts": "Canove, dove parte il sentiero 555A",
-    "The path crosses or briefly follows a road (about 180 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 180 m): lì tieni il cane al guinzaglio corto."
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

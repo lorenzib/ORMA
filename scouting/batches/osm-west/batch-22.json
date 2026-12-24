@@ -1734,32 +1734,17 @@
   "rei": null,
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Plassacù",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Le Roche",
-    "it": null,
-    "kind": "place=isolated_dwelling",
-    "at": 74
-   },
-   {
-    "name": "Vortighera",
-    "it": null,
-    "kind": "place=locality",
-    "at": 124
-   },
-   {
-    "name": "Glant",
-    "it": null,
-    "kind": "place=locality",
-    "at": 136
-   }
-  ],
+  "dest": {
+   "name": "Le Roche",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [
    {
     "name": "",
@@ -1788,19 +1773,19 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 5.19,
-  "km1": 5.19,
+  "km": 5.18,
+  "km1": 2.59,
   "up": 318,
   "up1": 318,
-  "timeMin": 124,
+  "timeMin": 141,
   "emin": 1161,
   "emax": 1480,
   "e0": 1161,
-  "e1": 1305,
+  "e1": 1480,
   "src": null,
   "id": "lombardy-plassacu-le-roche-loop",
-  "slug": "le-roche-loop-from-plassacu",
-  "area": "Plassacù (Vezza d'Oglio)",
+  "slug": "le-roche-from-plassacu",
+  "area": "Plassacù – Le Roche (Vezza d'Oglio)",
   "valley": "Val Camonica",
   "parkKeys": [],
   "n2k": [
@@ -1810,15 +1795,13 @@
    }
   ],
   "checked": "10 Dec 2026",
-  "loopName": "Le Roche loop from Plassacù",
-  "nameEn": "Le Roche loop from Plassacù",
-  "nameIt": "Anello da Plassacù per Le Roche",
   "stelvio": "cd",
   "stelvioZones": {
    "outside": 4165,
    "C": 1050
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "osmLoopName": "Le Roche loop from Plassacù"
  }
 ]

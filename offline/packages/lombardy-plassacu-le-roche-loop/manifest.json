@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-plassacu-le-roche-loop",
-  "name": "Le Roche loop from Plassacù",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T21:23:02.365Z",
+  "name": "Le Roche from Plassacù",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:04:45.470Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 503847,
+  "packageBytes": 451180,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 46.24039,
-    "west": 10.37475,
-    "north": 46.26895,
-    "east": 10.40574
+    "south": 46.24148,
+    "west": 10.37635,
+    "north": 46.26877,
+    "east": 10.40596
   },
   "image": {
     "width": 1200,
@@ -28,15 +28,15 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2240,
-    "edgeCount": 2282,
-    "trailNodeCount": 163,
+    "nodeCount": 1953,
+    "edgeCount": 1978,
+    "trailNodeCount": 74,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 17,
-    "distanceKm": 5.2,
+    "distanceKm": 5.1,
     "ascentM": 318,
     "source": "ORMA route profile",
     "demPackaged": false
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Le Roche loop from Plassacù OSM offline map",
+      "label": "Le Roche from Plassacù OSM offline map",
       "url": "map.svg",
-      "bytes": 258233,
-      "sha256": "f6c8db3917cf866476d9b7056ecdfcdebc81a3e8557e664cbde9e817ffe45fd2"
+      "bytes": 222298,
+      "sha256": "a925e164c713c72ad8eec0a0997677eeaa19b99a2bea7b16c4e0b117eef296a3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Le Roche loop from Plassacù route",
+      "label": "Le Roche from Plassacù route",
       "url": "route.geojson",
-      "bytes": 11190,
-      "sha256": "d03ff4dd2849808e749600af7e7b9de670268e04340a9a7cbbf90692aedfc0a0"
+      "bytes": 10311,
+      "sha256": "dab1adf5821a17f15e00bea97a5ec64c4d25c8f2d6518227232d11d0e398621c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Le Roche loop from Plassacù routable footpath corridor",
+      "label": "Le Roche from Plassacù routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 110478,
-      "sha256": "3ffd42e531a0462e02e2ef37bcdc4e74855e529263a3f7dc7522c8d3e6647d57"
+      "bytes": 94643,
+      "sha256": "1beab1804d44ceca48f831c181a5a4ec68bda3d4b1692c0d6df3377a998ba957"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Le Roche loop from Plassacù stored route elevation profile",
+      "label": "Le Roche from Plassacù stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 993,
-      "sha256": "0a177867caa620efafbe02f07c0c3ccf83d586fe580a8f53db9c238dbffa987b"
+      "bytes": 991,
+      "sha256": "672408317f0171edc54bb4f26ff6a55919d808524f58bc639443cfe9cfb03b6e"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Le Roche loop from Plassacù safety information",
+      "label": "Le Roche from Plassacù safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "d5c13f4317a89ec0506b97ea422158846fabb30861dff5fad1efac013955b575"
+      "bytes": 1704,
+      "sha256": "66f1e7e9feb8198cf96ef966bddae179a707f50fbdd01b32014fc55df717c23d"
     }
   ]
 }

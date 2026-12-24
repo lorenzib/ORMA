@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-giucano-localita-la-vagina",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.64,
-    "ascentM": 297,
-    "highestPointM": 546,
-    "expectedDuration": "1 h 25 min",
+    "routeType": "Loop",
+    "distanceKm": 5.28,
+    "ascentM": 346,
+    "highestPointM": 542,
+    "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 95
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Giucano loop": "Anello di Giucano",
+    "Giucano to La Vagina": "Da Giucano a La Vagina",
     "Giucano, where path 283 starts": "Giucano, dove parte il sentiero 283",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

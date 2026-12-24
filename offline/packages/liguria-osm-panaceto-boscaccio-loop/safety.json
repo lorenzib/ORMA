@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-panaceto-boscaccio-loop",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 1.59,
-    "ascentM": 0,
+    "routeType": "Loop",
+    "distanceKm": 3.18,
+    "ascentM": 122,
     "highestPointM": 561,
-    "expectedDuration": "30 min",
+    "expectedDuration": "1 h 5 min",
     "difficulty": "Easy",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Boscaccio loop from Panaceto": "Anello del Boscaccio da Panaceto",
+    "Panaceto to Boscaccio": "Da Panaceto a Boscaccio",
     "Panaceto, where path 658 starts": "Panaceto, dove parte il sentiero 658",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

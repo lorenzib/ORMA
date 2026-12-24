@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-santa-maria-in-fantella-fantella-335",
-  "name": "Fantella from Santa Maria in Fantella",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T15:47:04.840Z",
+  "name": "Campostroni from Santa Maria in Fantella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:18:25.142Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 706661,
+  "packageBytes": 706676,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97937,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Fantella from Santa Maria in Fantella OSM offline map",
+      "label": "Campostroni from Santa Maria in Fantella OSM offline map",
       "url": "map.svg",
-      "bytes": 428092,
-      "sha256": "7a996947ce731d8e31ee4b59ca73ff6de75d50e9eeaf17a70747b447c587521c"
+      "bytes": 428098,
+      "sha256": "064f106f513a1b0c40e7c38ba61cf08e96cd5c3f4ba2721b72175ce3f1723511"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Fantella from Santa Maria in Fantella route",
+      "label": "Campostroni from Santa Maria in Fantella route",
       "url": "route.geojson",
-      "bytes": 31363,
-      "sha256": "3af0a3031d4405cd103afa3cba0f26d5bf08ad7b90f489381c1affdfb060dbdf"
+      "bytes": 31366,
+      "sha256": "7d0122e7858ccebc897dd249809e9e792c794ce87b6ab634876038e0cca96f28"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Fantella from Santa Maria in Fantella routable footpath corridor",
+      "label": "Campostroni from Santa Maria in Fantella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 123227,
-      "sha256": "ca46852dc9c71efab58feecb48f9934cb63e49c4c6432a45fc7b643e4f0a5989"
+      "sha256": "fac7d012f99923ee04855bac3529b6d60da99724a09107b55bc36cabb399454f"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Fantella from Santa Maria in Fantella stored route elevation profile",
+      "label": "Campostroni from Santa Maria in Fantella stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 996,
       "sha256": "764b18e9c95041c07a654eecd99111e7909b2a67d36c7cfa2239cb5541ea98d5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Fantella from Santa Maria in Fantella safety information",
+      "label": "Campostroni from Santa Maria in Fantella safety information",
       "url": "safety.json",
-      "bytes": 1750,
-      "sha256": "446ebc175e947ceb9a4a97f3bf3b71df492f0bef3194a5d093063bc79ed464b2"
+      "bytes": 1756,
+      "sha256": "1871592509c7d15edc141c360e1de0e4224df972e5c41d2e51a9a8003faa1995"
     }
   ]
 }

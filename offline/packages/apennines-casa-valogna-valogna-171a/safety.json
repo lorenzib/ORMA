@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-casa-valogna-valogna-171a",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Valogna from Casa Valogna": "Dalla Casa Valogna a Valogna",
+    "Poggio Biancarda from Casa Valogna": "Dalla Casa Valogna al Poggio Biancarda",
     "Casa Valogna, Verghereto, where waymarked path 171A starts": "Casa Valogna, Verghereto, dove parte il sentiero 171A",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-metteglia-marsaglia-137",
-  "generatedAt": "2026-12-17T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-17",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Marsaglia from Metteglia": "Da Metteglia a Marsaglia",
+    "U Curs from Metteglia": "Da Metteglia a U Curs",
     "Metteglia, Corte Brugnatella, where waymarked path 137 starts": "Metteglia, Corte Brugnatella, dove parte il sentiero 137",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

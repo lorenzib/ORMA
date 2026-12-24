@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastia-bric-ciappe-loop",
-  "name": "Bastia and Bric Ciappe loop",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:04:50.387Z",
+  "name": "Bastia to Bric delle Ciappe",
+  "version": "2026.12.24-beta.3",
+  "generatedAt": "2026-12-24T14:56:03.630Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 331497,
+  "packageBytes": 346024,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.59226,
+    "south": 44.59225,
     "west": 8.97278,
-    "north": 44.60999,
-    "east": 9.00674
+    "north": 44.60978,
+    "east": 9.00658
   },
   "image": {
     "width": 1200,
-    "height": 880
+    "height": 874
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 880
+    "height": 874
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 869,
-    "edgeCount": 861,
-    "trailNodeCount": 195,
+    "nodeCount": 852,
+    "edgeCount": 843,
+    "trailNodeCount": 190,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 17,
-    "distanceKm": 2.7,
-    "ascentM": 177,
+    "pointCount": 16,
+    "distanceKm": 5.3,
+    "ascentM": 231,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bastia and Bric Ciappe loop OSM offline map",
+      "label": "Bastia to Bric delle Ciappe OSM offline map",
       "url": "map.svg",
-      "bytes": 154315,
-      "sha256": "b27315f4d68c882e14f28d90ae417d975bbf0c1c87aef09455fb9d2b3a5cd2f7"
+      "bytes": 157659,
+      "sha256": "8b2cf4fa46dd1f35ea3f140526c915726f7cdb529cf230b247ffebd893357ae2"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bastia and Bric Ciappe loop route",
+      "label": "Bastia to Bric delle Ciappe route",
       "url": "route.geojson",
-      "bytes": 13109,
-      "sha256": "2cd2ea1cd758bd219da763d45a71cd45b6f5a570a6db8a11c806957e6738373e"
+      "bytes": 25131,
+      "sha256": "7812ec1a571ae372ddb217e412cacaf5b25411ff21502c71ea9eae694180c8ac"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bastia and Bric Ciappe loop routable footpath corridor",
+      "label": "Bastia to Bric delle Ciappe routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 40288,
-      "sha256": "3ae02d6a408e0fede4cf88b250a80e3ccb0048c025699d7779f9f0d9f868fdb8"
+      "bytes": 39493,
+      "sha256": "e5b998d4a3b604bb68e628ecfc79bddad58330e9d0db30230e25c47e98ab39bd"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bastia and Bric Ciappe loop stored route elevation profile",
+      "label": "Bastia to Bric delle Ciappe stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 978,
-      "sha256": "28a2ec20918c241dcc449fb4b01c8598496ff8b08395847605d3c2cf0565ab95"
+      "bytes": 930,
+      "sha256": "5b51eaf150ad420c8c8bb69b71f2e3f2e57868ad9eae211760c8392073e17569"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Bastia and Bric Ciappe loop safety information",
+      "label": "Bastia to Bric delle Ciappe safety information",
       "url": "safety.json",
-      "bytes": 1574,
-      "sha256": "2c308092b2909a9c321392c55d86bd9159d3b49137d0b91b16e982fca90d7f40"
+      "bytes": 1578,
+      "sha256": "e60112a6e7aa3ee146b47164d6db2f560c4e8fd75107571e788b3caac706896e"
     }
   ]
 }

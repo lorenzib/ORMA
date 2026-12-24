@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-san-gregorio-colle-del-giogo",
-  "generatedAt": "2026-12-11T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.05,
-    "ascentM": 358,
-    "highestPointM": 801,
-    "expectedDuration": "1 h 30 min",
+    "routeType": "Loop",
+    "distanceKm": 4.1,
+    "ascentM": 397,
+    "highestPointM": 802,
+    "expectedDuration": "2 h 40 min",
     "difficulty": "Hard",
     "shadePercent": 83
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-11",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "San Gregorio loop": "Anello di San Gregorio",
+    "San Gregorio to Colle del Giogo": "Da San Gregorio al Colle del Giogo",
     "San Gregorio, where path 735 starts": "San Gregorio, dove parte il sentiero 735",
     "About 1.0 km of path 735 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,0 km del sentiero 735 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }

@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "fiamignano-osmcai-491-c-le-pacilli",
-  "generatedAt": "2026-12-19T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 7.7,
-    "ascentM": 336,
+    "routeType": "Loop",
+    "distanceKm": 15.5,
+    "ascentM": 627,
     "highestPointM": 1472,
-    "expectedDuration": "2 h 45 min",
-    "difficulty": "Moderate",
+    "expectedDuration": "5 h 30 min",
+    "difficulty": "Hard",
     "shadePercent": 59
   },
   "trailhead": {
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-19",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Colle Pacilli loop from Settefonti": "Anello Colle Pacilli da Settefonti",
+    "Colle Pacilli from Settefonti": "Da Settefonti al Colle Pacilli",
     "Settefonti, where CAI path 491 begins": "Settefonti, dove inizia il sentiero CAI 491",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

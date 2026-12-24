@@ -1268,19 +1268,17 @@
   "rei": null,
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Cascina Barina",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Passo di San Bartolomeo",
+   "kind": "place",
+   "it": null
+  },
   "via": [
-   {
-    "name": "Chiesa di San Giovanni",
-    "it": null,
-    "kind": "amenity=place_of_worship",
-    "at": 0
-   },
    {
     "name": "Col de Serf",
     "it": null,
@@ -1325,28 +1323,26 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 4.84,
-  "km1": 4.84,
-  "up": 356,
-  "up1": 356,
-  "timeMin": 150,
+  "km": 9.78,
+  "km1": 4.89,
+  "up": 706,
+  "up1": 349,
+  "timeMin": 299,
   "emin": 1140,
   "emax": 1486,
   "e0": 1148,
   "e1": 1140,
   "src": null,
   "id": "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini",
-  "slug": "sentiero-gruppo-sella-lorenzini",
-  "area": "Cascina Barina (Angolo Terme)",
+  "slug": "passo-di-san-bartolomeo-from-cascina-barina",
+  "area": "Cascina Barina – Passo di San Bartolomeo (Angolo Terme)",
   "valley": "Val Camonica",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
-  "loopName": "Sentiero Gruppo Sella Lorenzini",
-  "nameEn": "Sentiero Gruppo Sella Lorenzini",
-  "nameIt": "Sentiero Gruppo Sella Lorenzini",
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "osmLoopName": "Sentiero Gruppo Sella Lorenzini"
  },
  {
   "rel": 7534261,

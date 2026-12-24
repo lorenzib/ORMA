@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-crocetta-percorso-dell-acqua",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 10.4,
-    "ascentM": 555,
-    "highestPointM": 1164,
-    "expectedDuration": "4 h 15 min",
+    "routeType": "Loop",
+    "distanceKm": 10.3,
+    "ascentM": 535,
+    "highestPointM": 1174,
+    "expectedDuration": "4 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 0
   },
@@ -31,12 +31,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-10"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
