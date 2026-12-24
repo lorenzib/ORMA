@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-nannette-sur-le-nant-rouge",
+  "distanceKm": 2.7,
+  "ascentM": 48,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1208
+    },
+    {
+      "km": 0.2,
+      "elev": 1212
+    },
+    {
+      "km": 0.4,
+      "elev": 1195
+    },
+    {
+      "km": 0.6,
+      "elev": 1191
+    },
+    {
+      "km": 0.8,
+      "elev": 1156
+    },
+    {
+      "km": 0.9,
+      "elev": 1151
+    },
+    {
+      "km": 1,
+      "elev": 1167
+    },
+    {
+      "km": 1.2,
+      "elev": 1162
+    },
+    {
+      "km": 1.4,
+      "elev": 1162
+    },
+    {
+      "km": 1.6,
+      "elev": 1167
+    },
+    {
+      "km": 1.8,
+      "elev": 1156
+    },
+    {
+      "km": 2,
+      "elev": 1191
+    },
+    {
+      "km": 2.2,
+      "elev": 1192
+    },
+    {
+      "km": 2.4,
+      "elev": 1209
+    },
+    {
+      "km": 2.6,
+      "elev": 1209
+    },
+    {
+      "km": 2.7,
+      "elev": 1208
+    }
+  ]
+}

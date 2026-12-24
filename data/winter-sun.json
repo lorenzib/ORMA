@@ -5331,6 +5331,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "haute-savoie-les-granges-la-combe-noire": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 14
+    },
     "haute-savoie-les-marllys-les-rutines": {
       "hours": 7.4,
       "noSunShare": 0,
@@ -5746,6 +5751,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "hautes-alpes-le-roux-la-gasque": {
+      "hours": 3.9,
+      "noSunShare": 0.18,
+      "points": 11
+    },
     "hautes-alpes-le-roux-torrent-du-bouchet": {
       "hours": 0,
       "noSunShare": 1,
@@ -5945,6 +5955,11 @@
       "hours": 4.2,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "hautes-alpes-pre-long-mareisson": {
+      "hours": 7,
+      "noSunShare": 0,
+      "points": 13
     },
     "hautes-alpes-pres-ronds-fond-de-chaurionde": {
       "hours": 1.4,
@@ -6206,10 +6221,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isere-bec-du-cornillon-les-jeux": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 17
+    },
     "isere-boucle-du-couzon": {
       "hours": 5.9,
       "noSunShare": 0,
       "points": 20
+    },
+    "isere-brion-le-tiroulet": {
+      "hours": 7.2,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "isere-cascade-de-glesy-bois-de-beaumont": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 15
     },
     "isere-chalais-cabane-de-la-roize": {
       "hours": 5.4,
@@ -6281,6 +6311,11 @@
       "noSunShare": 0,
       "points": 17
     },
+    "isere-foret-de-rivel-la-bergerie": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
     "isere-freydieres-la-pliou-pre-raymond": {
       "hours": 5.9,
       "noSunShare": 0,
@@ -6306,18 +6341,43 @@
       "noSunShare": 0,
       "points": 15
     },
+    "isere-haut-meaudret-bouveyron": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 17
+    },
     "isere-l-arselle-lac-achard": {
       "hours": 7.5,
       "noSunShare": 0,
       "points": 19
+    },
+    "isere-l-epingle-roche-plate": {
+      "hours": 7.6,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "isere-la-balme-de-rencurel-la-mure": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 15
     },
     "isere-la-chapelle-les-pres-mairie": {
       "hours": 6.1,
       "noSunShare": 0,
       "points": 11
     },
+    "isere-la-combe-beugnet": {
+      "hours": 7.4,
+      "noSunShare": 0,
+      "points": 13
+    },
     "isere-la-cote-croix-chabaud": {
       "hours": 6.5,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "isere-la-croix-blanche-les-panissieres": {
+      "hours": 3.8,
       "noSunShare": 0,
       "points": 13
     },
@@ -6335,6 +6395,21 @@
       "hours": 4.8,
       "noSunShare": 0,
       "points": 16
+    },
+    "isere-la-sierre-combe-oursiere": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 16
+    },
+    "isere-la-sierre-les-virets": {
+      "hours": 6.5,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "isere-la-sure-les-fees": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 18
     },
     "isere-la-tour-du-treuil-les-masures": {
       "hours": 5.8,
@@ -6355,6 +6430,11 @@
       "hours": 3.3,
       "noSunShare": 0.1,
       "points": 20
+    },
+    "isere-le-calvaire-le-souillet": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 12
     },
     "isere-le-canal-de-clelles": {
       "hours": 3,
@@ -6386,6 +6466,16 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isere-le-cros-les-fraches": {
+      "hours": 2.8,
+      "noSunShare": 0.4,
+      "points": 20
+    },
+    "isere-le-fayard-beugnet": {
+      "hours": 7.7,
+      "noSunShare": 0,
+      "points": 12
+    },
     "isere-le-fort-du-murier": {
       "hours": 5.4,
       "noSunShare": 0,
@@ -6395,6 +6485,11 @@
       "hours": 7.2,
       "noSunShare": 0,
       "points": 15
+    },
+    "isere-le-guinchet-les-combettes": {
+      "hours": 5.3,
+      "noSunShare": 0,
+      "points": 14
     },
     "isere-le-mollard-rochetiere": {
       "hours": 7,
@@ -6416,6 +6511,11 @@
       "noSunShare": 0,
       "points": 15
     },
+    "isere-le-petit-thiervoz-communal-des-violettes": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 20
+    },
     "isere-le-plateau-de-la-moliere": {
       "hours": 7.8,
       "noSunShare": 0,
@@ -6431,10 +6531,25 @@
       "noSunShare": 0,
       "points": 13
     },
+    "isere-le-rivier-d-allemond-la-berche": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-le-rivier-d-allemond-ruisseau-du-frenet": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 14
+    },
     "isere-le-sautaret-abbatiale-notre-dame-de-chalais": {
       "hours": 5.3,
       "noSunShare": 0,
       "points": 20
+    },
+    "isere-le-serf-l-enversin-d-oz": {
+      "hours": 3.8,
+      "noSunShare": 0,
+      "points": 12
     },
     "isere-le-tuf-bajin": {
       "hours": 6.6,
@@ -6451,8 +6566,23 @@
       "noSunShare": 0,
       "points": 17
     },
+    "isere-les-ayettes-laval-chateau": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 15
+    },
+    "isere-les-blancs-les-pins": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "isere-les-chapelles-le-bouchet": {
       "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-les-colombets-les-trois-chemins": {
+      "hours": 7.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -6460,6 +6590,21 @@
       "hours": 6.1,
       "noSunShare": 0,
       "points": 14
+    },
+    "isere-les-egauds-la-graille": {
+      "hours": 6.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "isere-les-fontanettes-le-verrier": {
+      "hours": 4.7,
+      "noSunShare": 0,
+      "points": 18
+    },
+    "isere-les-geymonds-val-moliere": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 13
     },
     "isere-les-glenats-les-ailes": {
       "hours": 7.1,
@@ -6471,6 +6616,16 @@
       "noSunShare": 0,
       "points": 15
     },
+    "isere-les-pellas-les-grands-clos": {
+      "hours": 5,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "isere-les-petits-deux-le-playnet": {
+      "hours": 5.4,
+      "noSunShare": 0,
+      "points": 13
+    },
     "isere-les-peyrouses-col-du-fau": {
       "hours": 7.1,
       "noSunShare": 0,
@@ -6481,10 +6636,20 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isere-les-thiebauds-la-madeleine": {
+      "hours": 7.1,
+      "noSunShare": 0,
+      "points": 13
+    },
     "isere-les-traverses-chapelle-saint-michel": {
       "hours": 6.8,
       "noSunShare": 0,
       "points": 20
+    },
+    "isere-les-volants-la-tour": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 13
     },
     "isere-mas-lary-col-de-la-cochette": {
       "hours": 5,
@@ -6500,6 +6665,11 @@
       "hours": 6.2,
       "noSunShare": 0,
       "points": 13
+    },
+    "isere-montarmand-la-grande-teppe": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 18
     },
     "isere-montaud-le-coing": {
       "hours": 3.7,
@@ -6526,6 +6696,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "isere-prapoutel-plan-cortillets": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 12
+    },
     "isere-pre-des-fauges-les-bonnets": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -6536,8 +6711,18 @@
       "noSunShare": 0,
       "points": 16
     },
+    "isere-pre-marcel-la-balme": {
+      "hours": 5.5,
+      "noSunShare": 0,
+      "points": 16
+    },
     "isere-premol-lac-luitel": {
       "hours": 4.5,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "isere-rencurel-le-collet": {
+      "hours": 6.4,
       "noSunShare": 0,
       "points": 13
     },
@@ -6545,6 +6730,11 @@
       "hours": 6.9,
       "noSunShare": 0,
       "points": 19
+    },
+    "isere-saint-andeol-ruisseau-rafin": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 12
     },
     "isere-saint-martin-de-clelles-les-beylloux": {
       "hours": 6.6,
@@ -6570,6 +6760,11 @@
       "hours": 2.6,
       "noSunShare": 0.42,
       "points": 19
+    },
+    "isere-thorenas-les-vernes": {
+      "hours": 6,
+      "noSunShare": 0,
+      "points": 11
     },
     "isere-tour-de-chichilianne": {
       "hours": 5.7,
@@ -20201,6 +20396,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "savoie-bellecombe-verney-derriere": {
+      "hours": 6.2,
+      "noSunShare": 0,
+      "points": 15
+    },
     "savoie-benetant-col-de-la-torche": {
       "hours": 0.1,
       "noSunShare": 0.9,
@@ -20241,10 +20441,25 @@
       "noSunShare": 0,
       "points": 20
     },
+    "savoie-chaucisse-nanchard": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-claret-tourmentier": {
       "hours": 6,
       "noSunShare": 0,
       "points": 20
+    },
+    "savoie-col-de-l-arpettaz-les-merdassiers-du-milieu": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "savoie-col-du-telegraphe-chapelle-notre-dame-de-la-vie": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 12
     },
     "savoie-corbel-les-bozons": {
       "hours": 7.1,
@@ -20281,6 +20496,11 @@
       "noSunShare": 0,
       "points": 14
     },
+    "savoie-gevoudaz-notre-dame-du-desert": {
+      "hours": 2.4,
+      "noSunShare": 0,
+      "points": 13
+    },
     "savoie-grande-boucle-villarembert": {
       "hours": 4.4,
       "noSunShare": 0,
@@ -20313,6 +20533,11 @@
     },
     "savoie-l-ebaudiaz-col-de-la-lanche": {
       "hours": 5.1,
+      "noSunShare": 0,
+      "points": 12
+    },
+    "savoie-la-boisserette-rocher-rousset": {
+      "hours": 6.7,
       "noSunShare": 0,
       "points": 12
     },
@@ -20356,6 +20581,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "savoie-la-petite-charmette-combe-du-claret": {
+      "hours": 2.8,
+      "noSunShare": 0.1,
+      "points": 20
+    },
     "savoie-la-ramaz-la-belle-etoile": {
       "hours": 6.9,
       "noSunShare": 0,
@@ -20370,6 +20600,11 @@
       "hours": 6.8,
       "noSunShare": 0,
       "points": 13
+    },
+    "savoie-la-ruelle-colombe": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "savoie-la-taillee-la-combette": {
       "hours": 0.5,
@@ -20390,6 +20625,11 @@
       "hours": 6.7,
       "noSunShare": 0,
       "points": 15
+    },
+    "savoie-le-champ-du-puit-eglise-saint-andre": {
+      "hours": 5.8,
+      "noSunShare": 0,
+      "points": 16
     },
     "savoie-le-chatelard-le-palatieux": {
       "hours": 6.6,
@@ -20456,10 +20696,20 @@
       "noSunShare": 0,
       "points": 13
     },
+    "savoie-le-villard-champ-des-mollards": {
+      "hours": 4.6,
+      "noSunShare": 0,
+      "points": 16
+    },
     "savoie-le-villard-chapelle-saint-sebastien": {
       "hours": 0,
       "noSunShare": 1,
       "points": 12
+    },
+    "savoie-le-villaret-lachat": {
+      "hours": 5.6,
+      "noSunShare": 0,
+      "points": 11
     },
     "savoie-le-villaron-le-loup-dessous": {
       "hours": 5.7,
@@ -20488,6 +20738,11 @@
     },
     "savoie-les-chamocieres-eglise-saint-pierre-de-cohennoz": {
       "hours": 1.6,
+      "noSunShare": 0,
+      "points": 20
+    },
+    "savoie-les-cheseaux-les-batteries": {
+      "hours": 5.9,
       "noSunShare": 0,
       "points": 20
     },
@@ -20586,10 +20841,20 @@
       "noSunShare": 0,
       "points": 19
     },
+    "savoie-montgelas-bois-de-la-megne": {
+      "hours": 5.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-nanchard-les-glieres": {
       "hours": 3.7,
       "noSunShare": 0,
       "points": 14
+    },
+    "savoie-nannette-sur-le-nant-rouge": {
+      "hours": 1.5,
+      "noSunShare": 0.67,
+      "points": 12
     },
     "savoie-orellette-dessus-le-bannier": {
       "hours": 2.5,
@@ -20606,15 +20871,40 @@
       "noSunShare": 0,
       "points": 20
     },
+    "savoie-pierre-martine-sous-le-suit": {
+      "hours": 5.2,
+      "noSunShare": 0,
+      "points": 20
+    },
     "savoie-pierre-rouge-les-rieux": {
       "hours": 4.9,
       "noSunShare": 0,
       "points": 17
     },
+    "savoie-pierrepin-maison-blanche": {
+      "hours": 6.1,
+      "noSunShare": 0,
+      "points": 12
+    },
     "savoie-plagne-1800-plagne-bellecote": {
       "hours": 2.1,
       "noSunShare": 0.4,
       "points": 20
+    },
+    "savoie-plan-de-la-croix-les-echaux": {
+      "hours": 5.7,
+      "noSunShare": 0,
+      "points": 13
+    },
+    "savoie-plan-dernier-le-grand-sesteneret": {
+      "hours": 0.5,
+      "noSunShare": 0.88,
+      "points": 17
+    },
+    "savoie-pragondran-l-allier": {
+      "hours": 6.3,
+      "noSunShare": 0,
+      "points": 12
     },
     "savoie-prasier-combazerou": {
       "hours": 6.3,
@@ -20623,6 +20913,11 @@
     },
     "savoie-premicon-mont-magnolet": {
       "hours": 7.7,
+      "noSunShare": 0,
+      "points": 17
+    },
+    "savoie-preslette-les-plagnes": {
+      "hours": 5,
       "noSunShare": 0,
       "points": 17
     },
@@ -20650,6 +20945,11 @@
       "hours": 5.5,
       "noSunShare": 0,
       "points": 15
+    },
+    "savoie-teppes-rouges-le-fay": {
+      "hours": 1.4,
+      "noSunShare": 0.67,
+      "points": 18
     },
     "savoie-teurret-le-mollard": {
       "hours": 0,

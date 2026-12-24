@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-preslette-les-plagnes",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4,
+    "ascentM": 105,
+    "highestPointM": 771,
+    "expectedDuration": "1 h 15 min",
+    "difficulty": "Easy",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 45.45442,
+    "lng": 6.145779,
+    "label": "Preslette, Presle, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.4541209,
+      "lng": 6.1459984,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Les Plagnes from Preslette": "Da Preslette a Les Plagnes",
+    "Preslette, Presle, where the waymarked path starts": "Preslette, Presle, dove parte il sentiero segnato",
+    "About 48% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 48% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

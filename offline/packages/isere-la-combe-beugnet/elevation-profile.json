@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-la-combe-beugnet",
+  "distanceKm": 2.8,
+  "ascentM": 174,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 695
+    },
+    {
+      "km": 0.2,
+      "elev": 723
+    },
+    {
+      "km": 0.4,
+      "elev": 744
+    },
+    {
+      "km": 0.7,
+      "elev": 775
+    },
+    {
+      "km": 0.9,
+      "elev": 804
+    },
+    {
+      "km": 1.1,
+      "elev": 831
+    },
+    {
+      "km": 1.3,
+      "elev": 841
+    },
+    {
+      "km": 1.4,
+      "elev": 869
+    },
+    {
+      "km": 1.5,
+      "elev": 854
+    },
+    {
+      "km": 1.7,
+      "elev": 833
+    },
+    {
+      "km": 1.9,
+      "elev": 807
+    },
+    {
+      "km": 2.1,
+      "elev": 775
+    },
+    {
+      "km": 2.3,
+      "elev": 747
+    },
+    {
+      "km": 2.6,
+      "elev": 720
+    },
+    {
+      "km": 2.8,
+      "elev": 699
+    }
+  ]
+}
