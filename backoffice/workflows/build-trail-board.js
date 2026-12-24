@@ -57,6 +57,7 @@ const WITHDRAWN_REASON = Object.freeze({
   route: 'the drawn line cannot be followed',
   routeNumbers: 'no written directions',
 });
+const ROUTE_MAP_TYPE = 'orma-route-map';
 const TERMINAL = new Set(['imported', 'rejected', 'blocked']);
 const ACTIVE_JOB = new Set(['queued', 'running', 'in-progress', 'processing']);
 
@@ -270,6 +271,13 @@ function entryFor(trail, flow, publication, jobOwed, slug, paidResearch, decisio
     entry.detail = decision.note || '';
     entry.decision = { settles: decision.settles, at: decision.at || null, decision: decision.decision || '' };
   }
+  // The public page shows the drawn route map because no photograph is on file.
+  // The Photo requests page lists these; the start helps somebody find one.
+  if(trail.imageSourceType === ROUTE_MAP_TYPE && !trail.withdrawal){
+    entry.noPhoto = true;
+    const first = Array.isArray(trail.path) ? trail.path[0] : null;
+    if(Array.isArray(first) && first.slice(0, 2).every(Number.isFinite)) entry.start = first.slice(0, 2).map(value => Number(value.toFixed(4)));
+  }
   entry.stageLabel = STAGE_LABELS[entry.stage];
   entry.actions = actionsFor(entry);
   return entry;
@@ -326,6 +334,7 @@ function buildTrailBoard({ trails = [], orchestration = null, publicationRequest
       disagree: count(entry => entry.flag === 'disagree'),
       audit: count(entry => entry.flag === 'audit'),
       withdrawn: count(entry => entry.flag === 'withdrawn'),
+      noPhoto: count(entry => entry.noPhoto === true),
       stopped: {
         resting: count(entry => entry.stopKind === 'resting'),
         rejected: count(entry => entry.stopKind === 'rejected'),
