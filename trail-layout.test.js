@@ -155,11 +155,15 @@ describe('trail page layout D', () => {
     expect(document.querySelector('.td2-plan-stack').closest('.td2-sidebar-column')).not.toBeNull();
   });
 
-  test('the app keeps its own trail layout', () => {
+  // Audit of 20 Dec 2026: the app takes the four cards and nothing else.
+  test('the app keeps its own top of the page and takes the four cards', () => {
     load({ app: true });
     expect(document.querySelector('.tl-mapband')).toBeNull();
-    expect(document.querySelector('.tl-tabs')).toBeNull();
+    expect(document.querySelector('.tl-phototile')).toBeNull();
     expect(document.documentElement.classList.contains('tl-d')).toBe(false);
+    expect(document.documentElement.classList.contains('tl-app')).toBe(true);
+    expect(document.querySelectorAll('.tl-tabs [role=tab]')).toHaveLength(4);
+    expect(document.querySelectorAll('.tl-panel:not([hidden])')).toHaveLength(1);
   });
 
   test('the old jump menu, photo hero and duplicate reason list are hidden', () => {

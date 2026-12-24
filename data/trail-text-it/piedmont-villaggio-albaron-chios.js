@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Villaggio Albaron, Balme, where CAI path 214C starts": "Villaggio Albaron, Balme, dove parte il sentiero CAI 214C",
-  "Route map of Chios from Villaggio Albaron: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Villaggio Albaron a Chios: il tracciato e la salita, disegnati da ORMA",
+  "Rocky mountain walls above a larch wood and a smooth slab of rock in the grass": "Pareti rocciose sopra un bosco di larici e una liscia placca di roccia nell’erba",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Villaggio Albaron (Balme), at about 1,413 m. The red and white signs for CAI path 214C start here.": "Parti dal Villaggio Albaron (Balme), a circa 1.413 m. Qui partono i segnavia bianco-rossi del sentiero CAI 214C.",
   "Follow the signs for CAI path 214C to Chios. Come back the same way.": "Segui i segnavia del sentiero CAI 214C fino a Chios. Torna per la stessa via.",
   "CAI path 214C signs at Villaggio Albaron; Chios; back the same way.": "Segnavia del sentiero CAI 214C al Villaggio Albaron; Chios; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains above Balme, near the walk": "Le montagne sopra Balme, vicino alla passeggiata"
 });

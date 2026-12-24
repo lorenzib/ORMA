@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Verzasco, Toceno, where waymarked path M23 starts": "Alpe Verzasco, Toceno, dove parte il sentiero M23",
-  "Route map of Bocchetta di Muino from Alpe Verzasco: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Verzasco alla Bocchetta di Muino: il tracciato e la salita, disegnati da ORMA",
+  "A snowy mountain massif rising above a band of white clouds": "Un massiccio innevato che si alza sopra una fascia di nuvole bianche",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Verzasco (Toceno), at about 1,246 m. The red and white signs for waymarked path M23 start here.": "Parti dall’Alpe Verzasco (Toceno), a circa 1.246 m. Qui partono i segnavia bianco-rossi del sentiero M23.",
   "Follow the signs for waymarked path M23 past Alpe Sdun to Bocchetta di Muino. Come back the same way.": "Segui i segnavia del sentiero M23 passando per Alpe Sdun fino alla Bocchetta di Muino. Torna per la stessa via.",
   "Waymarked path M23 signs at Alpe Verzasco; Alpe Sdun; Bocchetta di Muino; back the same way.": "Segnavia del sentiero M23 all’Alpe Verzasco; Alpe Sdun; Bocchetta di Muino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Rosa seen in the distance from the Val Vigezzo": "Il Monte Rosa visto in lontananza dalla Val Vigezzo"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Val Palot, Pisogne, where waymarked path MiR5 starts": "Val Palot, Pisogne, dove parte il sentiero MiR5",
-  "Route map of Malghe in Rete - Anello 5 - Val Palot: its line and its climb, drawn by ORMA": "Mappa del percorso Malghe in Rete - Anello 5 - Val Palot: il tracciato e la salita, disegnati da ORMA",
+  "A stone mountain hut with a wooden fence on a grassy slope in the mist": "Un rifugio in pietra con una staccionata in legno su un pendio erboso nella nebbia",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Val Palot (Pisogne), at about 1,050 m. The red and white signs for waymarked path MiR5 start here.": "Parti dalla Val Palot (Pisogne), a circa 1.050 m. Qui partono i segnavia bianco-rossi del sentiero MiR5.",
   "Follow the signs for waymarked path MiR5 across open slopes and pastures, past Rifugio Medelet and Colle di San Zeno, and round back to Val Palot.": "Segui i segnavia del sentiero MiR5 su pendii aperti e pascoli, passando per Rifugio Medelet e Colle di San Zeno, e torna alla Val Palot.",
   "Waymarked path MiR5 signs at Val Palot; Rifugio Medelet; Colle di San Zeno; back to Val Palot.": "Segnavia del sentiero MiR5 alla Val Palot; Rifugio Medelet; Colle di San Zeno; ritorno alla Val Palot.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rifugio Medelet, on the walk": "Il Rifugio Medelet, sulla passeggiata"
 });

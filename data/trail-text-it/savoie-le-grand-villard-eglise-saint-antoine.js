@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Le Grand Villard, La Chapelle-du-Mont-du-Chat, where the waymarked path starts": "Le Grand Villard, La Chapelle-du-Mont-du-Chat, dove parte il sentiero segnato",
-  "Route map of Église Saint-Antoine from Le Grand Villard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Grand Villard alla Église Saint-Antoine: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel among trees, with a wooded hillside across the valley": "Una piccola cappella in pietra tra gli alberi, con un versante boscoso dall’altra parte della valle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Grand Villard (La Chapelle-du-Mont-du-Chat), at about 611 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Grand Villard (La Chapelle-du-Mont-du-Chat), a circa 611 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Église Saint-Antoine. The path climbs about 60 m to Église Saint-Antoine, at about 666 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Église Saint-Antoine. Si sale di circa 60 m fino alla Église Saint-Antoine, a circa 666 m. Torna per la stessa via.",
   "The waymarked path signs at Le Grand Villard; Église Saint-Antoine; back the same way.": "Segnavia del sentiero segnato a Le Grand Villard; Église Saint-Antoine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Notre-Dame-de-l’Étoile, near the walk": "La cappella di Notre-Dame-de-l’Étoile, vicino al percorso"
 });

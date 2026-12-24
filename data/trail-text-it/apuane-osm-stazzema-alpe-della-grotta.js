@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.7 km of path 5a is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,7 km del sentiero 5a sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Stazzema, where path 5a starts": "Stazzema, dove parte il sentiero 5a",
-  "Route map of Stazzema to Alpe della Grotta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stazzema all’Alpe della Grotta: il tracciato e la salita, disegnati da ORMA",
+  "Red-roofed houses spread over a green, wooded mountainside": "Case dai tetti rossi sparse su un versante verde e boscoso",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Stazzema. Path 5a starts here: follow its red and white waymarks.": "Parti da Stazzema. Il sentiero 5a parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 5a to Alpe della Grotta. Come back the same way.": "Segui i segnavia del sentiero 5a fino all’Alpe della Grotta. Torna per la stessa via.",
   "Path 5a waymarks from Stazzema; Alpe della Grotta; back the same way.": "Segnavia del sentiero 5a da Stazzema; Alpe della Grotta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Stazzema among its wooded slopes, near the walk": "Il paese di Stazzema tra i suoi versanti boscosi, vicino alla passeggiata"
 });

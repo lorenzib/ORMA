@@ -70,7 +70,7 @@
 .app-saved-btn{display:inline-block;padding:11px 22px;border:0;border-radius:12px;background:#3D5445;color:#F5F2E8;
   font:700 14.5px 'Inter',sans-serif;text-decoration:none;}
 </style>
-<script>(function(d){if(!location.search&&!location.hash&&window.matchMedia&&matchMedia('(max-width:700px)').matches)d.classList.add('saved-plain');})(document.documentElement);</script>
+<script>(function(d){if(!location.search&&(!location.hash||location.hash==='#drafts'||location.hash==='#my-routes')&&window.matchMedia&&matchMedia('(max-width:700px)').matches)d.classList.add('saved-plain');})(document.documentElement);</script>
 </head>
 <body>
 
