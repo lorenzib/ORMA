@@ -24473,7 +24473,19 @@ function safeTrailReturn(value){
   if(!value || /^(?:[a-z]+:|\/\/)/i.test(value)) return '';
   if(/^\/(?:\?[^#]*)?(?:#.*)?$/.test(value)) return value;
   if(/^\//.test(value)) return '';
-  return /^(?:browse-trails|compare|saved|journal)\.html(?:\?[^#]*)?(?:#.*)?$/i.test(value) ? value : '';
+  return /^(?:browse-trails|compare|saved|journal|collections)\.html(?:\?[^#]*)?(?:#.*)?$/i.test(value) ? value : '';
+}
+
+// The collection a walk was opened from, by name: the collection page leaves
+// its title for this tab, so "back" says where it goes (audit, 20 Dec 2026).
+function collectionReturnLabel(target){
+  let title = '';
+  try {
+    const id = new URLSearchParams(String(target).split('?')[1] || '').get('collection');
+    const kept = JSON.parse(sessionStorage.getItem('orma-collection-title') || 'null');
+    if(id && kept && kept.id === id && typeof kept.title === 'string') title = kept.title.slice(0, 80);
+  } catch(error){}
+  return title || tx('Back to the collection');
 }
 
 let trailInitStarted = false;
@@ -24525,6 +24537,7 @@ function renderTrail(t){
     breadcrumb.textContent = '← ' + (returnTarget.startsWith('saved.html') ? tx('Back to saved trails')
       : returnTarget.startsWith('journal.html') ? tx('Back to journal')
       : returnTarget.startsWith('compare.html') ? tx('Back to comparison')
+      : returnTarget.startsWith('collections.html') ? collectionReturnLabel(returnTarget)
       : returnTarget.startsWith('/') ? tx('Back to your matches')
       : tx('Back to trail results'));
   }

@@ -493,6 +493,8 @@
     const later = laterNote(collection);
     document.documentElement.classList.add('collection-open');
     document.title = `${collection.title} | ORMA`;
+    // A walk opened from here names this collection in its back link.
+    try { sessionStorage.setItem('orma-collection-title', JSON.stringify({ id:collection.id, title:collection.title })); } catch(error){}
     const facts = [
       count === 1 ? tx('{n} trail', { n:count }) : tx('{n} trails', { n:count }),
       ...collection.chips,
