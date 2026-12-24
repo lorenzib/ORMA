@@ -13803,21 +13803,6 @@
       }
     },
     {
-      "id": "fiamignano-osmcai-493-colle-peschioso",
-      "approvedReviewId": "orma-route-map-fiamignano-osmcai-493-colle-peschioso",
-      "approvedAt": "2026-12-21T16:12:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/fiamignano-osmcai-493-colle-peschioso-route-map.jpg",
-        "heroImage": "images/trails/fiamignano-osmcai-493-colle-peschioso-route-map.jpg",
-        "imageAlt": "Route map of Colle Peschioso loop from Brusciano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "fiamignano-osmcai-493a-colle-ciccone",
       "approvedReviewId": "orma-route-map-fiamignano-osmcai-493a-colle-ciccone",
       "approvedAt": "2026-12-21T16:12:00.000Z",
@@ -59705,21 +59690,6 @@
       }
     },
     {
-      "id": "saracinesco-osmcai-563-cerreto-laziale",
-      "approvedReviewId": "orma-route-map-saracinesco-osmcai-563-cerreto-laziale",
-      "approvedAt": "2026-12-21T16:12:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/saracinesco-osmcai-563-cerreto-laziale-route-map.jpg",
-        "heroImage": "images/trails/saracinesco-osmcai-563-cerreto-laziale-route-map.jpg",
-        "imageAlt": "Route map of Cerreto Laziale from Saracinesco: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "sarmede-osmcai-982b-pian-della-loc",
       "approvedReviewId": "orma-route-map-sarmede-osmcai-982b-pian-della-loc",
       "approvedAt": "2026-12-11T14:49:00.000Z",
@@ -69185,21 +69155,6 @@
         "imageIcon": "images/trails/vermiglio-sat-o111a-passo-del-tonale-route-map.jpg",
         "heroImage": "images/trails/vermiglio-sat-o111a-passo-del-tonale-route-map.jpg",
         "imageAlt": "Route map of Passo del Tonale from Ospizio San Bartolomeo: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "veroli-osmcai-616a-prato-di-campoli",
-      "approvedReviewId": "orma-route-map-veroli-osmcai-616a-prato-di-campoli",
-      "approvedAt": "2026-12-21T16:12:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/veroli-osmcai-616a-prato-di-campoli-route-map.jpg",
-        "heroImage": "images/trails/veroli-osmcai-616a-prato-di-campoli-route-map.jpg",
-        "imageAlt": "Route map of Prato di Campoli from Forca Palomba: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

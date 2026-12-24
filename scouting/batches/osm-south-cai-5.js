@@ -96,82 +96,6 @@ const walks = [
   }
  },
  {
-  "id": "saracinesco-osmcai-563-cerreto-laziale",
-  "code": "563",
-  "rel": 13315077,
-  "page": "https://www.openstreetmap.org/relation/13315077",
-  "name": "Cerreto Laziale from Saracinesco",
-  "slug": "cerreto-laziale-saracinesco",
-  "gloss": "CAI path 563 from Saracinesco in the Valle dell’Aniene, up through woods and clearings, past Ara delle Valli Alto and La Baita, to Cerreto Laziale, and back the same way",
-  "pageName": "Saracinesco – Cerreto Laziale",
-  "loop": false,
-  "quote": "Sezione CAI Tivoli · sentiero 563 · Cerreto Laziale-Saracinesco",
-  "area": "Saracinesco – Cerreto Laziale (Saracinesco, Cerreto Laziale, Valle dell’Aniene)",
-  "km1": 7.7,
-  "distance": 15.3,
-  "elevation": 652,
-  "hours": "5.57",
-  "comment": "Communes: Saracinesco, Cerreto Laziale. Dog rules: Saracinesco: no commune rule found, national rule; Cerreto Laziale: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,148 m of quiet lanes in all; no T2 or harder grade. CAI path 563 (Sezione CAI Tivoli), in no published register: OSM hiking relation 13315077 (ref 563, operator Sezione CAI Tivoli, sac_scale -), chained 7657 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 489 m up and 163 m down one way, high point 990 m. Start access: car park within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "The car park at Saracinesco",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at the car park at Saracinesco (about 534 m), where CAI path 563 begins.",
-   "sequence": "Follow the red and white signs for CAI path 563 towards Cerreto Laziale. On the way the path passes Ara delle Valli Alto after about 2.8 km and La Baita after about 6.5 km. It reaches Cerreto Laziale (about 864 m) after 7.7 km. Come back the same way.",
-   "switches": "CAI 563 signs from Saracinesco; past Ara delle Valli Alto; past La Baita; on to Cerreto Laziale; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 563 and Cerreto Laziale from Saracinesco, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 563 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Saracinesco and Cerreto Laziale; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 652 m of climb, about 5 h 35, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 563 (relation 13315077), between Saracinesco and Cerreto Laziale, there and back on the same path: 15.3 km with 652 m of climb in all, about 5 h 35 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 53,
-  "heat": "moderate",
-  "hazards": [
-   "About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet CAI path in the Valle dell’Aniene: from Saracinesco (about 534 m) through woods and clearings, past Ara delle Valli Alto and La Baita, to Cerreto Laziale (about 864 m).",
-  "waterDesc": "OpenStreetMap shows fountains at about -0.0 and -0.0 km and springs at about 1.7 and 1.7 km from the start; check they are flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "In Saracinesco and Cerreto Laziale the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Saracinesco: 7.7 km and about 489 m of climbing to Cerreto Laziale, then the same way back, about 5 h 35 in all, measured by ORMA.",
-  "desc": "CAI path 563 from Saracinesco through woods and clearings, past Ara delle Valli Alto and La Baita, to Cerreto Laziale at about 864 m: 15.3 km there and back with 652 m of climb, about 5 h 35.",
-  "sources": [
-   "Comune di Saracinesco: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Read the Regolamento di polizia rurale (D.C.C. n. 12 del 29/04/2015, 43 pp., from Amministrazione trasparente > Atti amministrativi generali). The only dog article is Art. 15 'Cani a guardia di proprietà rurali': 'I cani a guardia delle proprietà rurali possono essere lasciati liberi di circolare ne), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Comune di Cerreto Laziale: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked the Halley site cerretolaziale.halleyweb.it/c058027. Atti generali > Atti amministrativi generali lists 18 regulations (voci 28-45): Consiglio, accesso atti, affissioni, centro anziani, IMU/TARI/TASI, Polizia Locale service, acqua potabile, museo, etc. None is a polizia urbana/rurale or anim), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-5/osm-563-13315077.gpx",
-   "km": 15.3,
-   "ascent": 652,
-   "time": "5:34"
-  },
-  "itName": "Cerreto Laziale da Saracinesco",
-  "it": {
-   "gloss": "il sentiero CAI 563 da Saracinesco in Valle dell’Aniene, su tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Cerreto Laziale, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 563 da Saracinesco tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Cerreto Laziale a circa 864 m: 15,3 km andata e ritorno con 652 m di dislivello, circa 5 h 35.",
-   "tips": "Parti da Saracinesco: 7,7 km e circa 489 m di salita fino a Cerreto Laziale, poi ritorno per la stessa via, circa 5 h 35 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero CAI in Valle dell’Aniene: da Saracinesco (circa 534 m) tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Cerreto Laziale (circa 864 m).",
-   "waterDesc": "OpenStreetMap indica fontane a circa -0,0 e -0,0 km e sorgenti a circa 1,7 e 1,7 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Saracinesco e Cerreto Laziale vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Il parcheggio di Saracinesco",
-   "start": "Parti dal parcheggio di Saracinesco (circa 534 m), dove inizia il sentiero CAI 563.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 563 in direzione Cerreto Laziale. Lungo il percorso il sentiero passa per Ara delle Valli Alto dopo circa 2,8 km e per La Baita dopo circa 6,5 km. Arriva a Cerreto Laziale (circa 864 m) dopo 7,7 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 563 da Saracinesco; oltre Ara delle Valli Alto; oltre La Baita; fino a Cerreto Laziale; ritorno per la stessa via.",
-   "hazards": [
-    "Circa 2,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
-  }
- },
- {
   "id": "sambuci-osmcai-562-saracinesco",
   "code": "562",
   "rel": 14235218,
@@ -1062,90 +986,6 @@ const walks = [
   }
  },
  {
-  "id": "veroli-osmcai-616a-prato-di-campoli",
-  "code": "616A",
-  "rel": 12499280,
-  "page": "https://www.openstreetmap.org/relation/12499280",
-  "name": "Prato di Campoli from Forca Palomba",
-  "slug": "prato-di-campoli-forca-palomba",
-  "gloss": "CAI path 616A from Forca Palomba in the Monti Ernici, up through woods and clearings to Prato di Campoli, and back the same way",
-  "pageName": "Forca Palomba – Prato di Campoli",
-  "loop": false,
-  "quote": "Sezione CAI di Frosinone · sentiero 616A · Prato Di Campoli - Forca Palomba - Salita per la Valle delle Vacche",
-  "area": "Forca Palomba – Prato di Campoli (Veroli, Monti Ernici)",
-  "km1": 1.6,
-  "distance": 3.3,
-  "elevation": 391,
-  "hours": "2.49",
-  "comment": "Communes: Veroli. Dog rules: Veroli: health regulation 1997 Art. 107, lead in places open to the public; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 616A (Sezione CAI di Frosinone), in no published register: OSM hiking relation 12499280 (ref 616A, operator Sezione CAI di Frosinone, sac_scale -), chained 1634 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 391 m up and 0 m down one way, high point 1531 m. Start access: car park within 200 m (OSM). Shade 72% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "The car park at Forca Palomba",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at the car park at Forca Palomba (about 1,136 m), where CAI path 616A begins.",
-   "sequence": "Follow the red and white signs for CAI path 616A towards Prato di Campoli. It reaches Prato di Campoli (about 1,531 m) after 1.6 km. Come back the same way.",
-   "switches": "CAI 616A signs from Forca Palomba; on to Prato di Campoli; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 616A and Prato di Campoli from Forca Palomba, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 616A is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Forca Palomba and Prato di Campoli; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.3 km with 391 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 616A (relation 12499280), between Forca Palomba and Prato di Campoli, there and back on the same path: 3.3 km with 391 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 72,
-  "heat": "low",
-  "hazards": [
-   "Veroli asks for dogs on a lead in every public place or place open to the public",
-   "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet CAI path in the Monti Ernici: from Forca Palomba (about 1,136 m) through woods and clearings to Prato di Campoli (about 1,531 m).",
-  "waterDesc": "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "Keep your dog on a lead: Veroli’s health regulation asks for one in every place open to the public.",
-  "tips": "Start at Forca Palomba: 1.6 km and about 391 m of climbing to Prato di Campoli, then the same way back, about 2 h 30 in all, measured by ORMA.",
-  "desc": "CAI path 616A from Forca Palomba through woods and clearings to Prato di Campoli at about 1,531 m: 3.3 km there and back with 391 m of climb, about 2 h 30.",
-  "sources": [
-   "No polizia urbana/rurale or animal-welfare regulation published (Amministrazione Trasparente > Atti amministrativi generali checked, incl. 'Regolamenti Vari' and 'Regolamento gestione Prato di Campoli' 2025, which has no dog rule; also a 2025 regulation on adopting stray dogs, not a path rule). Regolamento di Igiene e Sanità, approved by C.C. n. 26 del 15-04-1997 (scan, read via OCR), Art. 107 'Cani': 'Il cane che circola in luogo pubblico o aperto al pubblico (strada, parco, etc.) deve essere tenuto al guinzaglio e deve essere munito di museruola se di indole o di razza aggressiva.' No urban limitation stated; muzzle only for aggressive dogs; no lead length.",
-   "Natura 2000: the line crosses IT6050008 Monti Simbruini ed Ernici; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)"
-  ],
-  "links": [
-   {
-    "label": "Veroli – Amministrazione Trasparente, Regolamenti Vari (Regolamento Igiene e Sanità)",
-    "url": "https://servizi.comune.veroli.fr.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=9288&anno=2023&idsezione=9&permalink"
-   },
-   {
-    "label": "Regione Lazio, DGR 612/2011 (PDF)",
-    "url": "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-5/osm-616A-12499280.gpx",
-   "km": 3.3,
-   "ascent": 391,
-   "time": "2:29"
-  },
-  "itName": "Prato di Campoli da Forca Palomba",
-  "it": {
-   "gloss": "il sentiero CAI 616A da Forca Palomba nella zona Monti Ernici, su tra boschi e radure fino al Prato di Campoli, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 616A da Forca Palomba tra boschi e radure fino al Prato di Campoli a circa 1.531 m: 3,3 km andata e ritorno con 391 m di dislivello, circa 2 h 30.",
-   "tips": "Parti da Forca Palomba: 1,6 km e circa 391 m di salita fino al Prato di Campoli, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo sentiero CAI nella zona Monti Ernici: da Forca Palomba (circa 1.136 m) tra boschi e radure fino al Prato di Campoli (circa 1.531 m).",
-   "waterDesc": "OpenStreetMap indica una fontana a circa 0,1 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane al guinzaglio: il regolamento di igiene di Veroli lo chiede in ogni luogo aperto al pubblico.",
-   "startLabel": "Il parcheggio di Forca Palomba",
-   "start": "Parti dal parcheggio di Forca Palomba (circa 1.136 m), dove inizia il sentiero CAI 616A.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 616A in direzione del Prato di Campoli. Arriva al Prato di Campoli (circa 1.531 m) dopo 1,6 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 616A da Forca Palomba; fino al Prato di Campoli; ritorno per la stessa via.",
-   "hazards": [
-    "Veroli chiede i cani al guinzaglio in ogni luogo pubblico o aperto al pubblico",
-    "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "guarcino-osmcai-692c-bocca-della-selva",
   "code": "692C",
   "rel": 12594635,
@@ -1541,85 +1381,6 @@ const walks = [
   }
  },
  {
-  "id": "fiamignano-osmcai-493-colle-peschioso",
-  "code": "493",
-  "rel": 12674489,
-  "page": "https://www.openstreetmap.org/relation/12674489",
-  "name": "Colle Peschioso loop from Brusciano",
-  "slug": "colle-peschioso-brusciano",
-  "gloss": "CAI path 493, a loop from Brusciano over open ground and back to the start",
-  "pageName": "Brusciano",
-  "loop": true,
-  "quote": "Club Alpino Italiano · sentiero 493 · Colle Peschioso",
-  "area": "Brusciano (Fiamignano, Cicolano)",
-  "km1": 5.4,
-  "distance": 5.4,
-  "elevation": 421,
-  "hours": "2.88",
-  "comment": "Communes: Fiamignano. Dog rules: Fiamignano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 718 m of quiet lanes in all; no T2 or harder grade. CAI path 493 (Club Alpino Italiano), in no published register: OSM hiking relation 12674489 (ref 493, operator Club Alpino Italiano, sac_scale -), chained 5358 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 421 m up and 402 m down one way, high point 1322 m. Start access: public road within 200 m (OSM). Shade 24% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Brusciano, where CAI path 493 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Brusciano (about 971 m), where CAI path 493 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 493 towards Colle Peschioso. The path comes back round to Brusciano after 5.4 km.",
-   "switches": "CAI 493 signs from Brusciano; round to Brusciano."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 493 from Brusciano, round the loop and back to Brusciano, as the CAI path network numbers it.",
-  "shapeNote": "Path 493 is a waymarked loop from Brusciano kept by the Club Alpino Italiano (CAI); no length, climb or time is published for it. ORMA measured them on its OSM line: 5.4 km with 421 m of climb, about 2 h 55.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 493 (relation 12674489): 5.4 km with 421 m of climb, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 24,
-  "heat": "high",
-  "hazards": [
-   "About 718 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there",
-   "Most of the walk is in the open: on warm days start early and carry water for your dog",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Mountain path through woods and meadows, with stretches of quiet lane",
-  "shadeDesc": "Little shade: most of the walk is in the open.",
-  "terrainDesc": "A quiet CAI loop in the Cicolano: from Brusciano (about 971 m) over open ground, up to about 1,322 m, and back to the start.",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "In Fiamignano the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Brusciano: the loop is 5.4 km with about 421 m of climbing, about 2 h 55 in all, measured by ORMA.",
-  "desc": "CAI path 493, a loop from Brusciano over open ground: 5.4 km with 421 m of climb, about 2 h 55.",
-  "sources": [
-   "Comune di Fiamignano: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-5/osm-493-12674489.gpx",
-   "km": 5.4,
-   "ascent": 421,
-   "time": "2:53"
-  },
-  "itName": "Anello Colle Peschioso da Brusciano",
-  "it": {
-   "gloss": "il sentiero CAI 493, un anello da Brusciano su terreno aperto e ritorno alla partenza",
-   "desc": "Il sentiero CAI 493, un anello da Brusciano su terreno aperto: 5,4 km con 421 m di dislivello, circa 2 h 55.",
-   "tips": "Parti da Brusciano: l’anello misura 5,4 km con circa 421 m di salita, circa 2 h 55 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
-   "shadeDesc": "Poca ombra: gran parte del percorso è allo scoperto.",
-   "terrainDesc": "Un tranquillo anello CAI nel Cicolano: da Brusciano (circa 971 m) su terreno aperto, fino a circa 1.322 m, e ritorno alla partenza.",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Fiamignano vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Brusciano, dove inizia il sentiero CAI 493",
-   "start": "Parti da Brusciano (circa 971 m), dove il sentiero CAI 493 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 493 in direzione del Colle Peschioso. Il sentiero torna a Brusciano dopo 5,4 km.",
-   "switches": "Segnavia CAI 493 da Brusciano; giro fino a Brusciano.",
-   "hazards": [
-    "Circa 718 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
-    "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "pescorocchiano-osmcai-482b-prati-san-lorenzo",
   "code": "482B",
   "rel": 12711167,
@@ -1920,6 +1681,166 @@ const walks = [
     "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
    ]
   }
+ },
+ {
+  "id": "saracinesco-osmcai-563-saracinesco",
+  "code": "563",
+  "rel": 13315077,
+  "page": "https://www.openstreetmap.org/relation/13315077",
+  "name": "Saracinesco from Cerreto Laziale",
+  "slug": "saracinesco-cerreto-laziale",
+  "gloss": "CAI path 563 from Cerreto Laziale in the Valle dell’Aniene, up through woods and clearings, past Ara delle Valli Alto and La Baita, to Saracinesco, and back the same way",
+  "pageName": "Cerreto Laziale – Saracinesco",
+  "loop": false,
+  "quote": "Sezione CAI Tivoli · sentiero 563 · Cerreto Laziale-Saracinesco",
+  "area": "Cerreto Laziale – Saracinesco (Saracinesco, Cerreto Laziale, Valle dell’Aniene)",
+  "km1": 7.7,
+  "distance": 15.3,
+  "elevation": 652,
+  "hours": "5.57",
+  "comment": "Communes: Saracinesco, Cerreto Laziale. Dog rules: Saracinesco: no commune rule found, national rule; Cerreto Laziale: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 2,148 m of quiet lanes in all; no T2 or harder grade. CAI path 563 (Sezione CAI Tivoli), in no published register: OSM hiking relation 13315077 (ref 563, operator Sezione CAI Tivoli, sac_scale -), chained 7657 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 489 m up and 163 m down one way, high point 990 m. Start access: car park within 200 m (OSM). Shade 53% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "The car park at Cerreto Laziale",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at the car park at Cerreto Laziale (about 534 m), where CAI path 563 begins.",
+   "sequence": "Follow the red and white signs for CAI path 563 towards Saracinesco. On the way the path passes Ara delle Valli Alto after about 2.8 km and La Baita after about 6.5 km. It reaches Saracinesco (about 864 m) after 7.7 km. Come back the same way.",
+   "switches": "CAI 563 signs from Cerreto Laziale; past Ara delle Valli Alto; past La Baita; on to Saracinesco; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 563 and Saracinesco from Cerreto Laziale, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 563 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Cerreto Laziale and Saracinesco; no length, climb or time is published for it. ORMA walks it there and back on the same path: 15.3 km with 652 m of climb, about 5 h 35, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 563 (relation 13315077), between Cerreto Laziale and Saracinesco, there and back on the same path: 15.3 km with 652 m of climb in all, about 5 h 35 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 53,
+  "heat": "moderate",
+  "hazards": [
+   "About 2.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
+  ],
+  "terrainType": "Forest track and mountain path, with stretches of quiet lane",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet CAI path in the Valle dell’Aniene: from Cerreto Laziale (about 534 m) through woods and clearings, past Ara delle Valli Alto and La Baita, to Saracinesco (about 864 m).",
+  "waterDesc": "OpenStreetMap shows fountains at about -0.0 and -0.0 km and springs at about 1.7 and 1.7 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "In Saracinesco and Cerreto Laziale the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+  "tips": "Start at Cerreto Laziale: 7.7 km and about 489 m of climbing to Saracinesco, then the same way back, about 5 h 35 in all, measured by ORMA.",
+  "desc": "CAI path 563 from Cerreto Laziale through woods and clearings, past Ara delle Valli Alto and La Baita, to Saracinesco at about 864 m: 15.3 km there and back with 652 m of climb, about 5 h 35.",
+  "sources": [
+   "Comune di Saracinesco: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Read the Regolamento di polizia rurale (D.C.C. n. 12 del 29/04/2015, 43 pp., from Amministrazione trasparente > Atti amministrativi generali). The only dog article is Art. 15 'Cani a guardia di proprietà rurali': 'I cani a guardia delle proprietà rurali possono essere lasciati liberi di circolare ne), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Comune di Cerreto Laziale: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked the Halley site cerretolaziale.halleyweb.it/c058027. Atti generali > Atti amministrativi generali lists 18 regulations (voci 28-45): Consiglio, accesso atti, affissioni, centro anziani, IMU/TARI/TASI, Polizia Locale service, acqua potabile, museo, etc. None is a polizia urbana/rurale or anim), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
+  ],
+  "links": [
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   }
+  ],
+  "line": {
+   "guidefile": "osm-south-cai-5/osm-563-13315077.gpx",
+   "km": 15.3,
+   "ascent": 652,
+   "time": "5:34"
+  },
+  "itName": "Saracinesco da Cerreto Laziale",
+  "it": {
+   "gloss": "il sentiero CAI 563 da Cerreto Laziale in Valle dell’Aniene, su tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Saracinesco, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 563 da Cerreto Laziale tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Saracinesco a circa 864 m: 15,3 km andata e ritorno con 652 m di dislivello, circa 5 h 35.",
+   "tips": "Parti da Cerreto Laziale: 7,7 km e circa 489 m di salita fino a Saracinesco, poi ritorno per la stessa via, circa 5 h 35 in tutto, misurate da ORMA.",
+   "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero CAI in Valle dell’Aniene: da Cerreto Laziale (circa 534 m) tra boschi e radure, oltre Ara delle Valli Alto e oltre La Baita, fino a Saracinesco (circa 864 m).",
+   "waterDesc": "OpenStreetMap indica fontane a circa -0,0 e -0,0 km e sorgenti a circa 1,7 e 1,7 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "A Saracinesco e Cerreto Laziale vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
+   "startLabel": "Il parcheggio di Cerreto Laziale",
+   "start": "Parti dal parcheggio di Cerreto Laziale (circa 534 m), dove inizia il sentiero CAI 563.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 563 in direzione Saracinesco. Lungo il percorso il sentiero passa per Ara delle Valli Alto dopo circa 2,8 km e per La Baita dopo circa 6,5 km. Arriva a Saracinesco (circa 864 m) dopo 7,7 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 563 da Cerreto Laziale; oltre Ara delle Valli Alto; oltre La Baita; fino a Saracinesco; ritorno per la stessa via.",
+   "hazards": [
+    "Circa 2,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
+   ]
+  }
+ },
+ {
+  "id": "veroli-osmcai-616a-forca-palomba",
+  "code": "616A",
+  "rel": 12499280,
+  "page": "https://www.openstreetmap.org/relation/12499280",
+  "name": "Forca Palomba from Prato di Campoli",
+  "slug": "forca-palomba-prato-di-campoli",
+  "gloss": "CAI path 616A from Prato di Campoli in the Monti Ernici, up through woods and clearings to Forca Palomba, and back the same way",
+  "pageName": "Prato di Campoli – Forca Palomba",
+  "loop": false,
+  "quote": "Sezione CAI di Frosinone · sentiero 616A · Prato Di Campoli - Forca Palomba - Salita per la Valle delle Vacche",
+  "area": "Prato di Campoli – Forca Palomba (Veroli, Monti Ernici)",
+  "km1": 1.6,
+  "distance": 3.3,
+  "elevation": 391,
+  "hours": "2.49",
+  "comment": "Communes: Veroli. Dog rules: Veroli: health regulation 1997 Art. 107, lead in places open to the public; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 3.3 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 616A (Sezione CAI di Frosinone), in no published register: OSM hiking relation 12499280 (ref 616A, operator Sezione CAI di Frosinone, sac_scale -), chained 1634 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 391 m up and 0 m down one way, high point 1531 m. Start access: car park within 200 m (OSM). Shade 72% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "The car park at Prato di Campoli",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at the car park at Prato di Campoli (about 1,136 m), where CAI path 616A begins.",
+   "sequence": "Follow the red and white signs for CAI path 616A towards Forca Palomba. It reaches Forca Palomba (about 1,531 m) after 1.6 km. Come back the same way.",
+   "switches": "CAI 616A signs from Prato di Campoli; on to Forca Palomba; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 616A and Forca Palomba from Prato di Campoli, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 616A is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Frosinone), between Prato di Campoli and Forca Palomba; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.3 km with 391 m of climb, about 2 h 30, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 616A (relation 12499280), between Prato di Campoli and Forca Palomba, there and back on the same path: 3.3 km with 391 m of climb in all, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 72,
+  "heat": "low",
+  "hazards": [
+   "Veroli asks for dogs on a lead in every public place or place open to the public",
+   "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
+   "From late autumn to spring the path can hold snow and ice"
+  ],
+  "terrainType": "Woodland path",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet CAI path in the Monti Ernici: from Prato di Campoli (about 1,136 m) through woods and clearings to Forca Palomba (about 1,531 m).",
+  "waterDesc": "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "Keep your dog on a lead: Veroli’s health regulation asks for one in every place open to the public.",
+  "tips": "Start at Prato di Campoli: 1.6 km and about 391 m of climbing to Forca Palomba, then the same way back, about 2 h 30 in all, measured by ORMA.",
+  "desc": "CAI path 616A from Prato di Campoli through woods and clearings to Forca Palomba at about 1,531 m: 3.3 km there and back with 391 m of climb, about 2 h 30.",
+  "sources": [
+   "No polizia urbana/rurale or animal-welfare regulation published (Amministrazione Trasparente > Atti amministrativi generali checked, incl. 'Regolamenti Vari' and 'Regolamento gestione Prato di Campoli' 2025, which has no dog rule; also a 2025 regulation on adopting stray dogs, not a path rule). Regolamento di Igiene e Sanità, approved by C.C. n. 26 del 15-04-1997 (scan, read via OCR), Art. 107 'Cani': 'Il cane che circola in luogo pubblico o aperto al pubblico (strada, parco, etc.) deve essere tenuto al guinzaglio e deve essere munito di museruola se di indole o di razza aggressiva.' No urban limitation stated; muzzle only for aggressive dogs; no lead length.",
+   "Natura 2000: the line crosses IT6050008 Monti Simbruini ed Ernici; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)"
+  ],
+  "links": [
+   {
+    "label": "Veroli – Amministrazione Trasparente, Regolamenti Vari (Regolamento Igiene e Sanità)",
+    "url": "https://servizi.comune.veroli.fr.it/ServiziOnLine/AmministrazioneTrasparente/AmministrazioneTrasparente?idschedaam=9288&anno=2023&idsezione=9&permalink"
+   },
+   {
+    "label": "Regione Lazio, DGR 612/2011 (PDF)",
+    "url": "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf"
+   }
+  ],
+  "line": {
+   "guidefile": "osm-south-cai-5/osm-616A-12499280.gpx",
+   "km": 3.3,
+   "ascent": 391,
+   "time": "2:29"
+  },
+  "itName": "Forca Palomba da Prato di Campoli",
+  "it": {
+   "gloss": "il sentiero CAI 616A dal Prato di Campoli nella zona Monti Ernici, su tra boschi e radure fino a Forca Palomba, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 616A dal Prato di Campoli tra boschi e radure fino a Forca Palomba a circa 1.531 m: 3,3 km andata e ritorno con 391 m di dislivello, circa 2 h 30.",
+   "tips": "Parti dal Prato di Campoli: 1,6 km e circa 391 m di salita fino a Forca Palomba, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero nel bosco",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero CAI nella zona Monti Ernici: dal Prato di Campoli (circa 1.136 m) tra boschi e radure fino a Forca Palomba (circa 1.531 m).",
+   "waterDesc": "OpenStreetMap indica una fontana a circa 0,1 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "Tieni il cane al guinzaglio: il regolamento di igiene di Veroli lo chiede in ogni luogo aperto al pubblico.",
+   "startLabel": "Il parcheggio del Prato di Campoli",
+   "start": "Parti dal parcheggio del Prato di Campoli (circa 1.136 m), dove inizia il sentiero CAI 616A.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 616A in direzione Forca Palomba. Arriva a Forca Palomba (circa 1.531 m) dopo 1,6 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 616A dal Prato di Campoli; fino a Forca Palomba; ritorno per la stessa via.",
+   "hazards": [
+    "Veroli chiede i cani al guinzaglio in ogni luogo pubblico o aperto al pubblico",
+    "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
+   ]
+  }
  }
 ];
 
@@ -1939,6 +1860,6 @@ module.exports = {
     linkLabel: w => `CAI path ${w.code}: ${w.pageName}`,
     header: () => "OSM south lane, CAI batch 5: graded CAI paths (cai_scale E/T) in the Monti Simbruini and Ernici, the Aniene villages, the Cicolano and Antrodoco",
   },
-  countNote: "with 23 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
+  countNote: "with 22 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
   walks,
 };

@@ -22003,11 +22003,6 @@
       "slug": "morra-ferogna-iegli",
       "gloss": "CAI path 671B from Iegli in the Monti Simbruini, up through the woods to Morra Ferogna, and back the same way"
     },
-    "saracinesco-osmcai-563-cerreto-laziale": {
-      "name": "Cerreto Laziale from Saracinesco",
-      "slug": "cerreto-laziale-saracinesco",
-      "gloss": "CAI path 563 from Saracinesco in the Valle dell’Aniene, up through woods and clearings, past Ara delle Valli Alto and La Baita, to Cerreto Laziale, and back the same way"
-    },
     "sambuci-osmcai-562-saracinesco": {
       "name": "Saracinesco from Sanbuci",
       "slug": "saracinesco-sanbuci",
@@ -22058,11 +22053,6 @@
       "slug": "campaegli-campaegli",
       "gloss": "CAI path 663, a loop from Campaegli through woods and open meadows and back to the start"
     },
-    "veroli-osmcai-616a-prato-di-campoli": {
-      "name": "Prato di Campoli from Forca Palomba",
-      "slug": "prato-di-campoli-forca-palomba",
-      "gloss": "CAI path 616A from Forca Palomba in the Monti Ernici, up through woods and clearings to Prato di Campoli, and back the same way"
-    },
     "guarcino-osmcai-692c-bocca-della-selva": {
       "name": "Bocca della Selva from Ponte San Teodoro",
       "slug": "bocca-della-selva-ponte-san-teodoro",
@@ -22087,11 +22077,6 @@
       "name": "La Cimata from Rigatti",
       "slug": "la-cimata-rigatti",
       "gloss": "CAI path 337 from Rigatti in the Cicolano, up through woods and clearings to La Cimata, and back the same way"
-    },
-    "fiamignano-osmcai-493-colle-peschioso": {
-      "name": "Colle Peschioso loop from Brusciano",
-      "slug": "colle-peschioso-brusciano",
-      "gloss": "CAI path 493, a loop from Brusciano over open ground and back to the start"
     },
     "pescorocchiano-osmcai-482b-prati-san-lorenzo": {
       "name": "Prati San Lorenzo from Sant'Elpidio",

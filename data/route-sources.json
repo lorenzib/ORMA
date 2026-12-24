@@ -35850,14 +35850,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T16:12:00.000Z"
     },
-    "saracinesco-osmcai-563-cerreto-laziale": {
-      "url": "https://www.openstreetmap.org/relation/13315077",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Saracinesco – Cerreto Laziale",
-      "quote": "Sezione CAI Tivoli · sentiero 563 · Cerreto Laziale-Saracinesco",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T16:12:00.000Z"
-    },
     "sambuci-osmcai-562-saracinesco": {
       "url": "https://www.openstreetmap.org/relation/14235218",
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
@@ -35938,14 +35930,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T16:12:00.000Z"
     },
-    "veroli-osmcai-616a-prato-di-campoli": {
-      "url": "https://www.openstreetmap.org/relation/12499280",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Forca Palomba – Prato di Campoli",
-      "quote": "Sezione CAI di Frosinone · sentiero 616A · Prato Di Campoli - Forca Palomba - Salita per la Valle delle Vacche",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T16:12:00.000Z"
-    },
     "guarcino-osmcai-692c-bocca-della-selva": {
       "url": "https://www.openstreetmap.org/relation/12594635",
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
@@ -35983,14 +35967,6 @@
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
       "name": "Rigatti – La Cimata",
       "quote": "Riserva Naturale Monte Navegna e Monte Cervia · sentiero 337 · Rigatti-La Cimata",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T16:12:00.000Z"
-    },
-    "fiamignano-osmcai-493-colle-peschioso": {
-      "url": "https://www.openstreetmap.org/relation/12674489",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Brusciano",
-      "quote": "Club Alpino Italiano · sentiero 493 · Colle Peschioso",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T16:12:00.000Z"
     },

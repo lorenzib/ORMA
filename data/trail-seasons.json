@@ -12482,18 +12482,6 @@
         "highPoint": 1472
       }
     },
-    "fiamignano-osmcai-493-colle-peschioso": {
-      "highPoint": 1323,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1323
-      }
-    },
     "fiamignano-osmcai-493a-colle-ciccone": {
       "highPoint": 1432,
       "snow": {
@@ -51803,18 +51791,6 @@
         "highPoint": 832
       }
     },
-    "saracinesco-osmcai-563-cerreto-laziale": {
-      "highPoint": 988,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 988
-      }
-    },
     "sarmede-osmcai-982b-pian-della-loc": {
       "highPoint": 1137,
       "snow": {
@@ -60336,18 +60312,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 1974
-      }
-    },
-    "veroli-osmcai-616a-prato-di-campoli": {
-      "highPoint": 1531,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1531
       }
     },
     "verona-osmcai-268-contrada-maso": {
