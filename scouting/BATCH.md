@@ -23,6 +23,11 @@ Before the tool, each batch needed its own hand-written generator, an Italian sc
 
 Pick steps with `--steps=records,generate`; skip the checks with `--no-checks`.
 
+A walk's id belongs to one batch. Before it draws a line, the tool stops when one of the
+batch's ids is already in another spec, on main or in an open pull request, because it would
+overwrite that walk's text. Give the new walk its own id. A batch that rewrites live walks on
+purpose says so in the spec: `corrects: true`, or `corrects: ['id', …]` for some of them.
+
 ## When main moves
 
 ```bash

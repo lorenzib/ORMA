@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.384194,
     "lng": 10.496634,
-    "label": "Malga dell'Alpe, Valfurva, where waymarked path 519B starts"
+    "label": "Ponte dell'Alpe, Valfurva, where waymarked path 519B starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Ponte dell'Alpe from Malga dell'Alpe": "Dalla Malga dell'Alpe al Ponte dell'Alpe",
-    "Malga dell'Alpe, Valfurva, where waymarked path 519B starts": "Malga dell'Alpe, Valfurva, dove parte il sentiero 519B",
+    "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe": "Dal Ponte dell'Alpe al bivio col sentiero 519 presso il Passo dell'Alpe",
+    "Ponte dell'Alpe, Valfurva, where waymarked path 519B starts": "Ponte dell'Alpe, Valfurva, dove parte il sentiero 519B",
     "About 3.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 3,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

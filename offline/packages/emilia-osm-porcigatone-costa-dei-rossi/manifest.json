@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-porcigatone-costa-dei-rossi",
-  "name": "Porcigatone to Costa dei Rossi",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:48:42.497Z",
+  "name": "Costa dei Rossi to Porcigatone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.546Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 449763,
+  "packageBytes": 449772,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.49236,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Porcigatone to Costa dei Rossi OSM offline map",
+      "label": "Costa dei Rossi to Porcigatone OSM offline map",
       "url": "map.svg",
       "bytes": 157297,
-      "sha256": "aa3f7222a7f18dad16a722468d9ddf9f78be217464f57295b63a8efa459cc2fe"
+      "sha256": "400cfca41569e3ea76f61d7dd6ab58c68083b2a7e680998567d23d6c789c3541"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Porcigatone to Costa dei Rossi route",
+      "label": "Costa dei Rossi to Porcigatone route",
       "url": "route.geojson",
       "bytes": 38374,
-      "sha256": "d7e764fd112e2b3991c7e86204db0d48997d51cb25a0f4b8fdd7666fa6aadf11"
+      "sha256": "23d3e71c5b1b20b1db83f4d6d6f16d7d7f514840416d8de007c570f3270c9231"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Porcigatone to Costa dei Rossi routable footpath corridor",
+      "label": "Costa dei Rossi to Porcigatone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 130329,
       "sha256": "6539f35445c2c1be99e6a783c0cc6501b5ff7da222182894648163b1de478823"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Porcigatone to Costa dei Rossi stored route elevation profile",
+      "label": "Costa dei Rossi to Porcigatone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "58c78bf382886b9f3f3b91e3df9e19da40a8446ff1762495aced9856527de822"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Porcigatone to Costa dei Rossi safety information",
+      "label": "Costa dei Rossi to Porcigatone safety information",
       "url": "safety.json",
-      "bytes": 1590,
-      "sha256": "ec09f7ffbfc0f9a33598a363b25a4962e4c1d5de1b83ec30ae0b020edfe59e06"
+      "bytes": 1599,
+      "sha256": "f153a675e52f0954590b99284491a519c8fbb7c075ba11941fc069bf7b180698"
     }
   ]
 }

@@ -82,21 +82,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Balè di sopra",
+   "name": "Passo della Colma",
    "parking": true
   },
   "dest": {
-   "name": "La Colma",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path T34 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero T34"
   },
   "via": [
-   {
-    "name": "Passo della Colma / Colma di Civiasco",
-    "it": null,
-    "kind": "natural=saddle",
-    "at": 0
-   },
    {
     "name": "Mangiarone",
     "it": null,
@@ -148,15 +142,16 @@
   "e1": 658,
   "src": "survey:CAI",
   "id": "piedmont-bale-di-sopra-la-colma",
-  "slug": "la-colma-from-bale-di-sopra",
-  "area": "Balè di sopra – La Colma (Arola)",
+  "slug": "passo-della-colma-to-path-t34-junction",
+  "area": "Passo della Colma – path T34 junction (Arola)",
   "valley": "Valsesia",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Passo della Colma to the path T34 junction"
  },
  {
   "rel": 3352512,
@@ -1965,7 +1960,7 @@
   "overlap": 0,
   "why": [],
   "km": 7.99,
-  "km1": 4.0,
+  "km1": 4,
   "up": 736,
   "up1": 704,
   "timeMin": 295,
@@ -3248,27 +3243,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Tetto Culet",
+   "name": "Colletto del Moro",
    "parking": false
   },
   "dest": {
-   "name": "Boves",
-   "kind": "to-tag"
+   "name": "Pian del Soglio",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
-  "via": [
-   {
-    "name": "Colletto del Moro",
-    "it": null,
-    "kind": "natural=saddle",
-    "at": 0
-   },
-   {
-    "name": "Pian del Soglio",
-    "it": null,
-    "kind": "tourism=viewpoint",
-    "at": 103
-   }
-  ],
+  "via": [],
   "water": [],
   "lakeEnd": false,
   "shade": 68,
@@ -3295,8 +3278,8 @@
   "e1": 1135,
   "src": "survey:CAI",
   "id": "piedmont-tetto-culet-boves",
-  "slug": "boves-from-tetto-culet",
-  "area": "Tetto Culet – Boves (Robilante)",
+  "slug": "pian-del-soglio-from-colletto-del-moro",
+  "area": "Colletto del Moro – Pian del Soglio (Robilante)",
   "valley": "Valle Vermenagna",
   "parkKeys": [],
   "n2k": null,

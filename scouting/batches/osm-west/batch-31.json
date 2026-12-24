@@ -16,8 +16,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Borgata Torrette",
-   "kind": "to-tag"
+   "name": "the path U07 junction near Sant'Eusebio",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero U07 presso Sant'Eusebio"
   },
   "via": [],
   "water": [],
@@ -53,15 +54,16 @@
   "from": "Casteldelfino, borgata Torrette, bivio CNAU06, CNAU07A",
   "src": "survey:CAI",
   "id": "piedmont-caldane-borgata-torrette",
-  "slug": "borgata-torrette-from-caldane",
-  "area": "Caldane – Borgata Torrette (Casteldelfino)",
+  "slug": "caldane-to-path-u07-junction-near-sant-eusebio",
+  "area": "Caldane – path U07 junction near Sant'Eusebio (Casteldelfino)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Caldane to the path U07 junction near Sant'Eusebio"
  },
  {
   "rel": 16635338,
@@ -107,7 +109,7 @@
   "overlap": 0,
   "why": [],
   "km": 13.99,
-  "km1": 7.0,
+  "km1": 7,
   "up": 657,
   "up1": 345,
   "timeMin": 315,
@@ -659,9 +661,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Garbagna",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path 200 junction near Monte Trassa",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 200 presso il Monte Trassa"
   },
   "via": [
    {
@@ -704,8 +706,8 @@
   "from": "Garbagna",
   "src": "Provincia di Alessandria;survey:CAI",
   "id": "piedmont-valle-del-forno-garbagna",
-  "slug": "garbagna-from-valle-del-forno",
-  "area": "Valle del Forno – Garbagna (Dernice)",
+  "slug": "valle-del-forno-to-path-200-junction-near-monte-trassa",
+  "area": "Valle del Forno – path 200 junction near Monte Trassa (Dernice)",
   "valley": "Val Borbera – Monte Giarolo",
   "parkKeys": [],
   "n2k": null,
@@ -715,7 +717,8 @@
    "Dernice"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Valle del Forno to the path 200 junction near Monte Trassa"
  },
  {
   "rel": 7571737,
@@ -1346,8 +1349,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Malciaussia",
-   "kind": "to-tag"
+   "name": "the path 118 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 118"
   },
   "via": [],
   "water": [],
@@ -1383,15 +1387,16 @@
   "from": "Bivio 111-111B, Malciaussia",
   "src": "survey:CAI",
   "id": "piedmont-castelletto-malciaussia",
-  "slug": "malciaussia-from-castelletto",
-  "area": "Castelletto – Malciaussia (Usseglio)",
+  "slug": "castelletto-to-path-118-junction",
+  "area": "Castelletto – path 118 junction (Usseglio)",
   "valley": "Valli di Lanzo",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Castelletto to the path 118 junction"
  },
  {
   "rel": 11175073,
@@ -2031,7 +2036,7 @@
   "parks": [],
   "overlap": 7,
   "why": [],
-  "km": 7.0,
+  "km": 7,
   "km1": 3.5,
   "up": 529,
   "up1": 480,
@@ -3642,8 +3647,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cuveglio",
-   "kind": "to-tag",
+   "name": "Vallalta",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3712,8 +3717,8 @@
   "from": "Cuveglio",
   "src": "survey:CAI",
   "id": "lombardy-duno-cuveglio",
-  "slug": "cuveglio-from-duno",
-  "area": "Duno – Cuveglio (Duno)",
+  "slug": "vallalta-from-duno",
+  "area": "Duno – Vallalta (Duno)",
   "valley": "Varese pre-Alps",
   "parkKeys": [],
   "n2k": [],
@@ -4272,8 +4277,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Avise",
-   "kind": "to-tag",
+   "name": "Saint-Nicolas",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -4324,8 +4329,8 @@
   "from": "Avise",
   "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
   "id": "aosta-le-pre-avise",
-  "slug": "avise-from-le-pre",
-  "area": "Le Pré – Avise (Avise)",
+  "slug": "saint-nicolas-from-le-pre",
+  "area": "Le Pré – Saint-Nicolas (Avise)",
   "valley": "Courmayeur – Mont Blanc",
   "parkKeys": [],
   "n2k": null,
@@ -4804,9 +4809,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Sisola",
-   "kind": "to-tag",
-   "it": null
+   "name": "the Piedmont–Liguria border",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "confine tra Piemonte e Liguria"
   },
   "via": [
    {
@@ -4849,15 +4854,16 @@
   "from": "Sisola",
   "src": "survey:CAI",
   "id": "piedmont-campo-dei-re-sisola",
-  "slug": "sisola-from-campo-dei-re",
-  "area": "Campo dei Re – Sisola (Mongiardino Ligure)",
+  "slug": "campo-dei-re-to-piedmont-liguria-border",
+  "area": "Campo dei Re – Piedmont–Liguria border (Mongiardino Ligure)",
   "valley": "Val Borbera – Monte Giarolo",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Campo dei Re to the Piedmont–Liguria border"
  },
  {
   "rel": 16659505,

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.320314,
     "lng": 12.695606,
-    "label": "The car park at Colle Orselli"
+    "label": "The car park at Roccantica"
   },
   "waypoints": [],
   "cautions": [
@@ -39,7 +39,7 @@
     }
   ],
   "textIt": {
-    "Roccantica from Colle Orselli": "Roccantica da Colle Orselli",
-    "The car park at Colle Orselli": "Il parcheggio del Colle Orselli"
+    "Colle Orselli from Roccantica": "Colle Orselli da Roccantica",
+    "The car park at Roccantica": "Il parcheggio di Roccantica"
   }
 }

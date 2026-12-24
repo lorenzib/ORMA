@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.187698,
     "lng": 8.35134,
-    "label": "Ciappo dei Ceci, where path 419 starts"
+    "label": "Calvisio, where path 419 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Ciappo dei Ceci to Calvisio": "Da Ciappo dei Ceci a Calvisio",
-    "Ciappo dei Ceci, where path 419 starts": "Ciappo dei Ceci, dove parte il sentiero 419",
+    "Calvisio to Ciappo dei Ceci": "Da Calvisio a Ciappo dei Ceci",
+    "Calvisio, where path 419 starts": "Calvisio, dove parte il sentiero 419",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

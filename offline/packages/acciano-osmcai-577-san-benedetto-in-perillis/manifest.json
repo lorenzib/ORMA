@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-577-san-benedetto-in-perillis",
-  "name": "San Benedetto in Perillis from Forcella di Acciano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:51:27.033Z",
+  "name": "Forcella di Acciano from San Benedetto in Perillis on path 577",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.606Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 501995,
+  "packageBytes": 502078,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.17532,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Benedetto in Perillis from Forcella di Acciano OSM offline map",
+      "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 OSM offline map",
       "url": "map.svg",
-      "bytes": 257659,
-      "sha256": "4956505c1792bee8fdf9d0de817ae1beaf4418096d5e239a86dad1a0dfea0f44"
+      "bytes": 257683,
+      "sha256": "9740242a410875e22362b41593049ef38da58bc2604cce4be7c1088be8101d8b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Benedetto in Perillis from Forcella di Acciano route",
+      "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 route",
       "url": "route.geojson",
-      "bytes": 32013,
-      "sha256": "9e8a0f7fcf9a14e966a9883de88ae5cde781c1a0f2e5ded163c66230ec7f3825"
+      "bytes": 32025,
+      "sha256": "da8e9f9a822fc3b1273baff8fefa162ff60f045151ce9abb4fc9f55e54dc5964"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Benedetto in Perillis from Forcella di Acciano routable footpath corridor",
+      "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 87854,
       "sha256": "26a235eeb6e1e44a776ed2e012cce4629cee109adda838e1e1f14c366953e657"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Benedetto in Perillis from Forcella di Acciano stored route elevation profile",
+      "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 947,
       "sha256": "a7cc924ef120da3425719e076d3cd3865ecda75609d0b8a5b970554dd12f3c76"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "San Benedetto in Perillis from Forcella di Acciano safety information",
+      "label": "Forcella di Acciano from San Benedetto in Perillis on path 577 safety information",
       "url": "safety.json",
-      "bytes": 2289,
-      "sha256": "3ddc26989813d82c6eae145e740ded1912cffb77f0647ecf85e2264ff64f245a"
+      "bytes": 2336,
+      "sha256": "f8a938dd03f70421289614218f3a6c2f2a30d592a4a560d46046b68c35146370"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "pescasseroli-osmcai-c2-colle-carpio",
-  "name": "Colle Carpio from Vallone Pesco di Lordo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:19:33.613Z",
+  "name": "Vallone Pesco di Lordo from Colle Carpio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.773Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374422,
+  "packageBytes": 374393,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.78383,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Colle Carpio from Vallone Pesco di Lordo OSM offline map",
+      "label": "Vallone Pesco di Lordo from Colle Carpio OSM offline map",
       "url": "map.svg",
       "bytes": 191670,
-      "sha256": "3e3d751fe35d8f28f07456af7ab08628716080943ceab6752be36eadfab2c2c1"
+      "sha256": "2002e09342934a2d3813d38ab308e531ca7f176566351697b85847366f8cfb77"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Colle Carpio from Vallone Pesco di Lordo route",
+      "label": "Vallone Pesco di Lordo from Colle Carpio route",
       "url": "route.geojson",
       "bytes": 22392,
-      "sha256": "b744b0bde18873fe5f65dca1793e5526bc4a73977094f0f8dfdfb245730368a4"
+      "sha256": "4b8dc2bd79b40e5d08ddc9e51a155fc49dd8c201057eea14dd7e59f7865556f7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Colle Carpio from Vallone Pesco di Lordo routable footpath corridor",
+      "label": "Vallone Pesco di Lordo from Colle Carpio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 35866,
       "sha256": "d8a0dd0fd36c473cbe3dca8ef7a97cbd2fb7ed071fc40505411ed3c02eea019e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Colle Carpio from Vallone Pesco di Lordo stored route elevation profile",
+      "label": "Vallone Pesco di Lordo from Colle Carpio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 948,
       "sha256": "a034ea36bcb3745bfbb57d35897dc0414914092eb4170c13c1836a65b7a3c33e"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Colle Carpio from Vallone Pesco di Lordo safety information",
+      "label": "Vallone Pesco di Lordo from Colle Carpio safety information",
       "url": "safety.json",
-      "bytes": 2313,
-      "sha256": "466a48c705db8bd21f824056484742cc4b2ccda10e5a64eeb835edc50966038c"
+      "bytes": 2284,
+      "sha256": "6864e7899e2f90bb3bda6616ac98920411e892021ee3705cf85e7534e439c280"
     }
   ]
 }

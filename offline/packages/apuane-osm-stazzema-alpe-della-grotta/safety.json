@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.001126,
     "lng": 10.322601,
-    "label": "Stazzema, where path 5a starts"
+    "label": "Le Scalette, where path 5a starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Stazzema to Alpe della Grotta": "Da Stazzema all’Alpe della Grotta",
-    "Stazzema, where path 5a starts": "Stazzema, dove parte il sentiero 5a",
+    "Le Scalette to Alpe della Grotta": "Dalle Scalette all’Alpe della Grotta",
+    "Le Scalette, where path 5a starts": "Le Scalette, dove parte il sentiero 5a",
     "About 1.7 km of path 5a is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,7 km del sentiero 5a sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

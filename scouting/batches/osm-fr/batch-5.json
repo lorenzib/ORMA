@@ -672,8 +672,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Prats Hauts Jourdanne",
-   "kind": "to-tag",
+   "name": "Bois Foran",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -712,9 +712,9 @@
   "e0": 1786,
   "e1": 1814,
   "id": "hautes-alpes-prats-hauts-prats-hauts-jourdanne",
-  "slug": "prats-hauts-jourdanne-from-prats-hauts",
+  "slug": "bois-foran-from-prats-hauts",
   "valley": "Queyras – Guillestrois",
-  "area": "Prats Hauts – Prats Hauts Jourdanne (Château-Ville-Vieille)",
+  "area": "Prats Hauts – Bois Foran (Château-Ville-Vieille)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1777,12 +1777,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Jigoure",
+   "name": "Les Faysses",
    "parking": false
   },
   "dest": {
-   "name": "Les Faysses",
-   "kind": "to-tag",
+   "name": "Jigoure",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1811,9 +1811,9 @@
   "e0": 1416,
   "e1": 1612,
   "id": "hautes-alpes-jigoure-les-faysses",
-  "slug": "les-faysses-from-jigoure",
+  "slug": "jigoure-from-les-faysses",
   "valley": "Embrunais – Serre-Ponçon",
-  "area": "Jigoure – Les Faysses (Saint-Apollinaire)",
+  "area": "Les Faysses – Jigoure (Saint-Apollinaire)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1950,8 +1950,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Mestrinquier",
-   "kind": "to-tag",
+   "name": "Le Gourgeon",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1980,9 +1980,9 @@
   "e0": 1350,
   "e1": 1438,
   "id": "hautes-alpes-ancelle-mestrinquier",
-  "slug": "mestrinquier-from-ancelle",
+  "slug": "le-gourgeon-from-ancelle",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Ancelle – Mestrinquier (Ancelle)",
+  "area": "Ancelle – Le Gourgeon (Ancelle)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2019,12 +2019,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Les Chaumasses",
+   "name": "Serre Gontier",
    "parking": false
   },
   "dest": {
-   "name": "Serre Gontier",
-   "kind": "to-tag",
+   "name": "Clot Chaud",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2053,9 +2053,9 @@
   "e0": 1222,
   "e1": 1504,
   "id": "hautes-alpes-les-chaumasses-serre-gontier",
-  "slug": "serre-gontier-from-les-chaumasses",
+  "slug": "clot-chaud-from-serre-gontier",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Les Chaumasses – Serre Gontier (Chorges)",
+  "area": "Serre Gontier – Clot Chaud (Chorges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

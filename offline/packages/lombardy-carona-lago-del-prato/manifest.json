@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-carona-lago-del-prato",
-  "name": "Lago del Prato from Carona",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:17:46.792Z",
+  "name": "Lago del Prato from Via Antonio Locatelli",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.838Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 388228,
+  "packageBytes": 388372,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01544,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lago del Prato from Carona OSM offline map",
+      "label": "Lago del Prato from Via Antonio Locatelli OSM offline map",
       "url": "map.svg",
-      "bytes": 124373,
-      "sha256": "ad9b2cb9badcbe1cf2571fb48a882ab1ce85c716a959051139efd405a543c3de"
+      "bytes": 124403,
+      "sha256": "62b329c0602b25f3dc976903145fd26e7fb7d94c8297e92868bd7e26651e5d35"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lago del Prato from Carona route",
+      "label": "Lago del Prato from Via Antonio Locatelli route",
       "url": "route.geojson",
-      "bytes": 25594,
-      "sha256": "d5c3389d35583cef4d8c83b48948d42aa18cee043607457d47ad8445c8d2a8b3"
+      "bytes": 25609,
+      "sha256": "8f40ffcb53ca921a9e87263e66798aedf96e03a77886b3749f264c72c49f50fe"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lago del Prato from Carona routable footpath corridor",
+      "label": "Lago del Prato from Via Antonio Locatelli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 114439,
       "sha256": "0115aeebbb112772792681e37d64b9fbef39e6c7fabde96b02c7e6024951d61e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lago del Prato from Carona stored route elevation profile",
+      "label": "Lago del Prato from Via Antonio Locatelli stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "f22c7ae14ce82ec70d68cde184bebb0f3d52a118465d09590f7ebad56d5c9458"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lago del Prato from Carona safety information",
+      "label": "Lago del Prato from Via Antonio Locatelli safety information",
       "url": "safety.json",
-      "bytes": 1648,
-      "sha256": "f1bec70a5b9dfca079d82b258c90881253c53cde5a17ac920c318bd8e2b0d98d"
+      "bytes": 1747,
+      "sha256": "6959a90170f36591bce325d970ae943c3e58cdaad43df28cb7957ae548945c68"
     }
   ]
 }

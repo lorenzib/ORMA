@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 43.950081,
     "lng": 11.741644,
-    "label": "Le Valli, Premilcuore, where waymarked path 339 starts"
+    "label": "Ponte del Gorgolaio, Premilcuore, where waymarked path 339 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "I Poggioli from Le Valli": "Da Le Valli ai Poggioli",
-    "Le Valli, Premilcuore, where waymarked path 339 starts": "Le Valli, Premilcuore, dove parte il sentiero 339",
+    "Le Valli from Ponte del Gorgolaio": "Dal Ponte del Gorgolaio a Le Valli",
+    "Ponte del Gorgolaio, Premilcuore, where waymarked path 339 starts": "Ponte del Gorgolaio, Premilcuore, dove parte il sentiero 339",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

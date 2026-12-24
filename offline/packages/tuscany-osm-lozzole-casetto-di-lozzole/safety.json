@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.059803,
     "lng": 11.557209,
-    "label": "Lozzole, where path 529 starts"
+    "label": "Casetto di Lozzole, where path 529 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Lozzole to Casetto di Lozzole": "Da Lozzole a Casetto di Lozzole",
-    "Lozzole, where path 529 starts": "Lozzole, dove parte il sentiero 529",
+    "Casetto di Lozzole to Lozzole": "Da Casetto di Lozzole a Lozzole",
+    "Casetto di Lozzole, where path 529 starts": "Casetto di Lozzole, dove parte il sentiero 529",
     "About 3.0 km of path 529 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,0 km del sentiero 529 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

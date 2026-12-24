@@ -180,12 +180,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Salmezza",
+   "name": "Nese",
    "parking": false
   },
   "dest": {
    "name": "Forcella Monte di Nese",
-   "kind": "natural=saddle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -193,12 +193,6 @@
     "name": "Chiesa della Natività di Maria Vergine",
     "it": null,
     "kind": "amenity=place_of_worship",
-    "at": 360
-   },
-   {
-    "name": "Chiesa",
-    "it": null,
-    "kind": "building=church",
     "at": 360
    },
    {
@@ -250,8 +244,8 @@
   "from": "Nese (Alzano Lombardo)",
   "src": "survey:CAI",
   "id": "lombardy-salmezza-forcella-monte-di-nese",
-  "slug": "forcella-monte-di-nese-from-salmezza",
-  "area": "Salmezza – Forcella Monte di Nese (Alzano Lombardo)",
+  "slug": "forcella-monte-di-nese-from-nese",
+  "area": "Nese – Forcella Monte di Nese (Alzano Lombardo)",
   "valley": "Val Seriana",
   "parkKeys": [],
   "n2k": [],
@@ -2600,7 +2594,7 @@
   "trim": {
    "at": "Traverse",
    "kind": "place=locality",
-   "fullKm1": 4.0,
+   "fullKm1": 4,
    "keptKm1": 3.39
   },
   "from": "Novalesa, bivio TOS581-TOS585",
@@ -3781,7 +3775,7 @@
   "overlap": 0,
   "why": [],
   "km": 6.01,
-  "km1": 3.0,
+  "km1": 3,
   "up": 646,
   "up1": 646,
   "timeMin": 252,
@@ -3846,7 +3840,7 @@
   "overlap": 0,
   "why": [],
   "km": 7.99,
-  "km1": 4.0,
+  "km1": 4,
   "up": 679,
   "up1": 679,
   "timeMin": 277,

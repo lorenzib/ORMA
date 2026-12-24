@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.03009,
     "lng": 13.941291,
-    "label": "Sulmona, where CAI path 357B begins"
+    "label": "Impianti sportivi di Sulmona, where CAI path 357B begins"
   },
   "waypoints": [],
   "cautions": [
@@ -39,7 +39,7 @@
     }
   ],
   "textIt": {
-    "Colle Savente from Sulmona": "Colle Savente da Sulmona",
-    "Sulmona, where CAI path 357B begins": "Sulmona, dove inizia il sentiero CAI 357B"
+    "Colle Savente from Impianti sportivi di Sulmona": "Colle Savente dagli Impianti sportivi di Sulmona",
+    "Impianti sportivi di Sulmona, where CAI path 357B begins": "Impianti sportivi di Sulmona, dove inizia il sentiero CAI 357B"
   }
 }

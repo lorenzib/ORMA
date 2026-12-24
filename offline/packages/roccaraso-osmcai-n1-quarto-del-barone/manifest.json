@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "roccaraso-osmcai-n1-quarto-del-barone",
-  "name": "Quarto del Barone from Pietransieri",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:14:33.682Z",
+  "name": "Pietransieri from Quarto del Barone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.568Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1182681,
+  "packageBytes": 1182696,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.84434,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Quarto del Barone from Pietransieri OSM offline map",
+      "label": "Pietransieri from Quarto del Barone OSM offline map",
       "url": "map.svg",
       "bytes": 865612,
-      "sha256": "080d517e8bba9ae0d64322269699a7ec0272d6dfce802a7083189002aa13314d"
+      "sha256": "e273c4d14952d06b6870fbdccb9500a31f72078f379b4761492c2f5278087b70"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Quarto del Barone from Pietransieri route",
+      "label": "Pietransieri from Quarto del Barone route",
       "url": "route.geojson",
       "bytes": 31878,
-      "sha256": "721c45dd69a137b2705fed1ed8168da5cc612b14a782356f18232e5f2ae47fa5"
+      "sha256": "2b68d55976a1a2456a0f236d55cf7f6f5fc13378cf1f0911db204500a93ae7f7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Quarto del Barone from Pietransieri routable footpath corridor",
+      "label": "Pietransieri from Quarto del Barone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 160766,
       "sha256": "413eba65f0d20f0bf07ab907005cc0cf7c33c274c94f7ec04d44b54fff092555"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Quarto del Barone from Pietransieri stored route elevation profile",
+      "label": "Pietransieri from Quarto del Barone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1003,
       "sha256": "a9b8fcc7006ad65ea4e84a51b7101b7ede9302295ba7f7dd642a7745b7e41873"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Quarto del Barone from Pietransieri safety information",
+      "label": "Pietransieri from Quarto del Barone safety information",
       "url": "safety.json",
-      "bytes": 2189,
-      "sha256": "4aed316ec1baab43581af089505107436a419ccf1265b2a325cafc4158444891"
+      "bytes": 2204,
+      "sha256": "b5d5dc31c1aef639e4950ffbc9b029fdb82e16915481200f19853c47325d655e"
     }
   ]
 }

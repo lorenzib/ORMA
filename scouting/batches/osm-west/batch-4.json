@@ -2209,9 +2209,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Forcella di Bura",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path 592C junction near the Chignolo dam",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 592C presso la diga del Chignolo"
   },
   "via": [],
   "water": [],
@@ -2240,15 +2240,16 @@
   "e1": 633,
   "src": "survey:CAI",
   "id": "lombardy-portec-forcella-di-bura",
-  "slug": "forcella-di-bura-from-portec",
-  "area": "Portec – Forcella di Bura (Val Brembilla)",
+  "slug": "portec-to-path-592c-junction-near-the-chignolo-dam",
+  "area": "Portec – path 592C junction near the Chignolo dam (Val Brembilla)",
   "valley": "Val Taleggio",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Portec to the path 592C junction near the Chignolo dam"
  },
  {
   "rel": 12304120,
@@ -2300,8 +2301,8 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 8.0,
-  "km1": 4.0,
+  "km": 8,
+  "km1": 4,
   "up": 726,
   "up1": 726,
   "timeMin": 292,
