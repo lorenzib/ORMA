@@ -1172,6 +1172,8 @@ body[data-homepage-view="new"]:has(#newCustomerHomepage:not(.hp--dogfirst) #hpSe
   .topnav .nav-user-name,.topnav .nav-user-caret{display:none;}
   .nav-user > .nav-user-avatar{width:40px;height:40px;line-height:40px;}
   .topnav .links .nav-phone-only{display:flex;}
+  /* The dog button's menu is the dogs only on a phone (audit, 20 Dec 2026). */
+  .nav-dogmenu .nav-desk-only{display:none !important;}
   .nav-dogmenu{
     position:fixed;top:calc(var(--topnav-sticky-offset,62px) + 4px);right:8px;left:auto;
     width:min(300px,calc(100vw - 16px));
@@ -3401,6 +3403,8 @@ body[data-explore-guest] #returningCustomerHomepage .li-top{display:none;}
 .li-bell:hover{background:rgba(255,255,255,.12);}
 .li-bell-dot{position:absolute;top:6px;right:7px;width:8px;height:8px;border-radius:50%;background:#E24B4A;border:1.5px solid var(--ink);}
 .li-bell-dot[hidden]{display:none;}
+/* With a number it is the badge the other pages' bell carries (.nav-bell-badge). */
+.li-bell-dot:not(:empty){top:-4px;right:-4px;width:auto;min-width:16px;height:16px;padding:0 4px;box-sizing:border-box;border:0;border-radius:999px;background:#9C3A25;color:#fff;font:800 10px/16px 'Inter',sans-serif;text-align:center;}
 /* Greeting avatar = dog switcher */
 .li-greetswitch{flex:none;}
 .li-greetswitch-btn{display:flex;align-items:center;gap:6px;border:none;background:none;cursor:pointer;padding:0;color:var(--ink-soft);}

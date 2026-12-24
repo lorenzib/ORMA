@@ -3171,11 +3171,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "cassino-osmcai-802-montecassino": {
-      "hours": 8.2,
-      "noSunShare": 0,
-      "points": 14
-    },
     "castel-condino-boniprati": {
       "hours": 5.8,
       "noSunShare": 0,
@@ -3220,11 +3215,6 @@
       "hours": 7.1,
       "noSunShare": 0,
       "points": 20
-    },
-    "castelnuovo-di-farfa-osmcai-352d-castelluzzo": {
-      "hours": 6.1,
-      "noSunShare": 0,
-      "points": 8
     },
     "cavallina-santa-maria-del-misma-cenate-sopra": {
       "hours": 7.6,
@@ -3345,11 +3335,6 @@
       "hours": 5.3,
       "noSunShare": 0,
       "points": 20
-    },
-    "cervaro-osmcai-806-rudere-castello-monte-trocchio": {
-      "hours": 7.9,
-      "noSunShare": 0,
-      "points": 19
     },
     "ch-oa-11807480": {
       "hours": 6.7,
@@ -4333,11 +4318,6 @@
     },
     "faak-burgarena-finkenstein": {
       "hours": 3.8,
-      "noSunShare": 0.1,
-      "points": 20
-    },
-    "fagnano-alto-osmcai-20b-cimitero-di-terranera": {
-      "hours": 4.9,
       "noSunShare": 0.1,
       "points": 20
     },
@@ -20721,11 +20701,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "sulmona-osmcai-357b-colle-savente": {
-      "hours": 7.1,
-      "noSunShare": 0,
-      "points": 8
-    },
     "supino-osmcai-718-monte-malaina": {
       "hours": 8.4,
       "noSunShare": 0,
@@ -22850,11 +22825,6 @@
       "hours": 2.4,
       "noSunShare": 0,
       "points": 18
-    },
-    "villa-santa-lucia-osmcai-803-cimitero-militare-polacco": {
-      "hours": 8.5,
-      "noSunShare": 0,
-      "points": 20
     },
     "villach-hundsmarhof": {
       "hours": 4.8,

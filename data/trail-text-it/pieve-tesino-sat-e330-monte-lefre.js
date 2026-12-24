@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Passo Forcella, where SAT path 330 begins": "Il Passo Forcella, dove inizia il sentiero SAT 330",
-  "Route map of Monte Lefre from Passo Forcella: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Lefre da Passo Forcella: il tracciato e la salita, disegnati da ORMA",
+  "A wooded mountain with pale limestone cliffs, seen past vine leaves under a cloudy sky": "Una montagna boscosa con pareti calcaree chiare, vista oltre foglie di vite sotto un cielo nuvoloso",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Passo Forcella (about 920 m), where SAT path 330 begins by the road; park with care where parking is allowed.": "Parti dal Passo Forcella (circa 920 m), dove il sentiero SAT 330 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for SAT path 330 towards Monte Lefre. On the way the path passes Chiesetta Alpina Monte Lefre after about 4.7 km and Rifugio Monte Lefre after about 5.2 km. It reaches Monte Lefre (about 1,289 m) after 5.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 330 in direzione del Monte Lefre. Lungo il percorso il sentiero passa per la Chiesetta Alpina Monte Lefre dopo circa 4,7 km e per il Rifugio Monte Lefre dopo circa 5,2 km. Arriva al Monte Lefre (circa 1.289 m) dopo 5,6 km. Torna per la stessa via.",
   "SAT 330 signs from Passo Forcella; past Chiesetta Alpina Monte Lefre; past Rifugio Monte Lefre; on to Monte Lefre; back the same way.": "Segnavia SAT 330 dal Passo Forcella; oltre la Chiesetta Alpina Monte Lefre; oltre il Rifugio Monte Lefre; fino al Monte Lefre; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The east face of Monte Lefre, the mountain the walk climbs, seen from Ospedaletto": "Il versante est del Monte Lefre, la montagna su cui sale la passeggiata, visto da Ospedaletto"
 });

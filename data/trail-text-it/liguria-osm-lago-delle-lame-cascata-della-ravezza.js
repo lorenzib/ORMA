@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.1 km of path 314 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,1 km del sentiero 314 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Lago delle Lame, where path 314 starts": "Lago delle Lame, dove parte il sentiero 314",
-  "Route map of Lago delle Lame to Cascata della Ravezza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lago delle Lame alla Cascata della Ravezza: il tracciato e la salita, disegnati da ORMA",
+  "A calm green lake with a pebbly shore, backed by leafy trees": "Un lago verde e calmo con una riva di ciottoli, davanti ad alberi frondosi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Lago delle Lame. Path 314 starts here: follow its red and white waymarks.": "Parti dal Lago delle Lame. Il sentiero 314 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 314 to Cascata della Ravezza. Come back the same way.": "Segui i segnavia del sentiero 314 fino alla Cascata della Ravezza. Torna per la stessa via.",
   "Path 314 waymarks from Lago delle Lame; Cascata della Ravezza; back the same way.": "Segnavia del sentiero 314 dal Lago delle Lame; Cascata della Ravezza; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago delle Lame, the lake the walk starts from": "Il Lago delle Lame, da cui parte la passeggiata"
 });

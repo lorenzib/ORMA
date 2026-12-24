@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 240 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 240 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Michele / Tuffald, Formazza, where waymarked path G29 starts": "San Michele / Tuffald, Formazza, dove parte il sentiero G29",
-  "Route map of Alpe Matli from San Michele / Tuffald: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Michele / Tuffald all’Alpe Matli: il tracciato e la salita, disegnati da ORMA",
+  "A white stone-roofed chapel with a painted front, on a grassy slope with forest and mountains behind": "Una cappella bianca con tetto in pietra e facciata dipinta, su un pendio erboso con boschi e montagne dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Michele / Tuffald (Formazza), at about 1,270 m. The red and white signs for waymarked path G29 start here.": "Parti da San Michele / Tuffald (Formazza), a circa 1.270 m. Qui partono i segnavia bianco-rossi del sentiero G29.",
   "Follow the signs for waymarked path G29 past Chiesa di San Michele to Alpe Matli. Come back the same way.": "Segui i segnavia del sentiero G29 passando per Chiesa di San Michele fino all’Alpe Matli. Torna per la stessa via.",
   "Waymarked path G29 signs at San Michele / Tuffald; Chiesa di San Michele; Alpe Matli; back the same way.": "Segnavia del sentiero G29 a San Michele / Tuffald; Chiesa di San Michele; Alpe Matli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel at San Michele (Tuffald) in Formazza, where the walk sets out": "La cappella di San Michele (Tuffald) in Formazza, da dove parte la passeggiata"
 });

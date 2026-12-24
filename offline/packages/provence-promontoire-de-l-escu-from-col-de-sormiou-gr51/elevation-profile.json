@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-promontoire-de-l-escu-from-col-de-sormiou-gr51",
+  "distanceKm": 4.8,
+  "ascentM": 320,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 186
+    },
+    {
+      "km": 0.4,
+      "elev": 227
+    },
+    {
+      "km": 0.5,
+      "elev": 243
+    },
+    {
+      "km": 0.7,
+      "elev": 222
+    },
+    {
+      "km": 1.1,
+      "elev": 228
+    },
+    {
+      "km": 1.5,
+      "elev": 187
+    },
+    {
+      "km": 1.8,
+      "elev": 171
+    },
+    {
+      "km": 2.2,
+      "elev": 190
+    },
+    {
+      "km": 2.4,
+      "elev": 94
+    },
+    {
+      "km": 2.5,
+      "elev": 166
+    },
+    {
+      "km": 2.8,
+      "elev": 178
+    },
+    {
+      "km": 3.2,
+      "elev": 176
+    },
+    {
+      "km": 3.6,
+      "elev": 240
+    },
+    {
+      "km": 3.9,
+      "elev": 227
+    },
+    {
+      "km": 4.3,
+      "elev": 243
+    },
+    {
+      "km": 4.7,
+      "elev": 189
+    },
+    {
+      "km": 4.8,
+      "elev": 186
+    }
+  ]
+}

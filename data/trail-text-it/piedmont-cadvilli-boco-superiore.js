@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 240 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 240 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Cadvilli, Cervatto, where waymarked path 505 starts": "Cadvilli, Cervatto, dove parte il sentiero 505",
-  "Route map of Boco Superiore from Cadvilli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cadvilli a Boco Superiore: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone houses in a sloping green meadow surrounded by dense conifer forest": "Un gruppo di case in pietra in un prato verde in pendenza circondato da un fitto bosco di conifere",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cadvilli (Cervatto), at about 1,034 m; there is a car park. The red and white signs for waymarked path 505 start here.": "Parti da Cadvilli (Cervatto), a circa 1.034 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 505.",
   "Follow the signs for waymarked path 505 past San Pantaleone, Torno, Oratorio della Madonna della Neve and Riva to Boco Superiore. Come back the same way.": "Segui i segnavia del sentiero 505 passando per San Pantaleone, Torno, Oratorio della Madonna della Neve e Riva fino a Boco Superiore. Torna per la stessa via.",
   "Waymarked path 505 signs at Cadvilli; San Pantaleone; Torno; Oratorio della Madonna della Neve; Riva; Boco Superiore; back the same way.": "Segnavia del sentiero 505 a Cadvilli; San Pantaleone; Torno; Oratorio della Madonna della Neve; Riva; Boco Superiore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Torno in its meadow, beside the walk": "La frazione Torno nel suo prato, accanto al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 37% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Pozzallo, Varallo, where waymarked path 617 starts": "Pozzallo, Varallo, dove parte il sentiero 617",
-  "Route map of Case Sparse sopra il Sacro Monte from Pozzallo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pozzallo alle Case Sparse sopra il Sacro Monte: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of red-roofed houses and a small church surrounded by dense green forest": "Un gruppo di case dai tetti rossi e una chiesetta, circondati da un fitto bosco verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pozzallo (Varallo), at about 637 m. The red and white signs for waymarked path 617 start here.": "Parti da Pozzallo (Varallo), a circa 637 m. Qui partono i segnavia bianco-rossi del sentiero 617.",
   "Follow the signs for waymarked path 617 past Verzimo, Madonna, Oratorio di San Rocco and Cappella \"Dal Bun Port\" to Case Sparse sopra il Sacro Monte. Come back the same way.": "Segui i segnavia del sentiero 617 passando per Verzimo, Madonna, Oratorio di San Rocco e Cappella \"Dal Bun Port\" fino alle Case Sparse sopra il Sacro Monte. Torna per la stessa via.",
   "Waymarked path 617 signs at Pozzallo; Verzimo; Madonna; Oratorio di San Rocco; Cappella \"Dal Bun Port\"; Case Sparse sopra il Sacro Monte; back the same way.": "Segnavia del sentiero 617 a Pozzallo; Verzimo; Madonna; Oratorio di San Rocco; Cappella \"Dal Bun Port\"; Case Sparse sopra il Sacro Monte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Verzimo among the woods, near the walk": "La frazione di Verzimo tra i boschi, vicino alla passeggiata"
 });

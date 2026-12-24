@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Chignolo d'Oneta, Oneta, where CAI path 526 starts": "Chignolo d'Oneta, Oneta, dove parte il sentiero CAI 526",
-  "Route map of Passo di Pradaccio from Chignolo d'Oneta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chignolo d'Oneta al Passo di Pradaccio: il tracciato e la salita, disegnati da ORMA",
+  "A grey rock peak rising from steep green grassy slopes, with hazy ranges behind": "Una cima di roccia grigia che si alza da ripidi pendii erbosi, con catene velate sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chignolo d'Oneta (Oneta), at about 830 m. The red and white signs for CAI path 526 start here.": "Parti da Chignolo d'Oneta (Oneta), a circa 830 m. Qui partono i segnavia bianco-rossi del sentiero CAI 526.",
   "Follow the signs for CAI path 526 past Chiesa di San Bartolomeo, Botta and Bivacco Plana to Passo di Pradaccio. Come back the same way.": "Segui i segnavia del sentiero CAI 526 passando per Chiesa di San Bartolomeo, Botta e Bivacco Plana fino al Passo di Pradaccio. Torna per la stessa via.",
   "CAI path 526 signs at Chignolo d'Oneta; Chiesa di San Bartolomeo; Botta; Bivacco Plana; Passo di Pradaccio; back the same way.": "Segnavia del sentiero CAI 526 a Chignolo d'Oneta; Chiesa di San Bartolomeo; Botta; Bivacco Plana; Passo di Pradaccio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit of Monte Segredònt, near the walk": "La cima del Monte Segredònt, vicino al percorso"
 });

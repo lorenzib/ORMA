@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-mounis-le-vancon",
+  "distanceKm": 9.6,
+  "ascentM": 511,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 722
+    },
+    {
+      "km": 0.8,
+      "elev": 753
+    },
+    {
+      "km": 1.5,
+      "elev": 815
+    },
+    {
+      "km": 2.3,
+      "elev": 894
+    },
+    {
+      "km": 2.9,
+      "elev": 1018
+    },
+    {
+      "km": 3.7,
+      "elev": 1185
+    },
+    {
+      "km": 4.4,
+      "elev": 1228
+    },
+    {
+      "km": 4.8,
+      "elev": 1244
+    },
+    {
+      "km": 5,
+      "elev": 1226
+    },
+    {
+      "km": 5.8,
+      "elev": 1199
+    },
+    {
+      "km": 6.5,
+      "elev": 1063
+    },
+    {
+      "km": 7.3,
+      "elev": 906
+    },
+    {
+      "km": 8,
+      "elev": 824
+    },
+    {
+      "km": 8.7,
+      "elev": 768
+    },
+    {
+      "km": 9.4,
+      "elev": 728
+    },
+    {
+      "km": 9.5,
+      "elev": 719
+    },
+    {
+      "km": 9.6,
+      "elev": 722
+    }
+  ]
+}
