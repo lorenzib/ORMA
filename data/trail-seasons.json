@@ -14954,6 +14954,20 @@
         "highPoint": 1740
       }
     },
+    "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois": {
+      "highPoint": 1624,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1624
+      }
+    },
     "haute-savoie-flaine-forum-boucle-l-alpage-et-son-histoire": {
       "highPoint": 1895,
       "snow": {
@@ -17529,6 +17543,18 @@
         "highPoint": 1137
       }
     },
+    "isere-bourg-menu-serre-de-la-terre": {
+      "highPoint": 1165,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1165
+      }
+    },
     "isere-chalais-cabane-de-la-roize": {
       "highPoint": 1147,
       "snow": {
@@ -17589,6 +17615,18 @@
         "highPoint": 1117
       }
     },
+    "isere-chinfert-pinsot": {
+      "highPoint": 756,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 756
+      }
+    },
     "isere-circuit-pedestre-alpage-des-cloutons": {
       "highPoint": 2013,
       "snow": {
@@ -17627,6 +17665,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1372
+      }
+    },
+    "isere-cotes-de-gerboux-saint-michel-les-portes": {
+      "highPoint": 937,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 937
       }
     },
     "isere-coudrai-les-fontanettes": {
@@ -17711,6 +17761,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1369
+      }
+    },
+    "isere-gabelle-teyssonieres": {
+      "highPoint": 815,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 815
       }
     },
     "isere-galizere-la-grande-combe": {
@@ -17872,6 +17934,18 @@
         "highPoint": 752
       }
     },
+    "isere-laval-en-belledonne-eglise-sainte-agnes": {
+      "highPoint": 796,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 796
+      }
+    },
     "isere-laval-en-belledonne-le-ruisseau": {
       "highPoint": 796,
       "snow": {
@@ -18028,6 +18102,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 652
+      }
+    },
+    "isere-le-peuil-les-blancs": {
+      "highPoint": 1095,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1095
       }
     },
     "isere-le-plateau-de-la-moliere": {
@@ -18200,6 +18286,18 @@
         "highPoint": 782
       }
     },
+    "isere-marais-des-jaumes-foret-de-jay": {
+      "highPoint": 1282,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1282
+      }
+    },
     "isere-mas-lary-col-de-la-cochette": {
       "highPoint": 1058,
       "snow": {
@@ -18284,6 +18382,30 @@
         "highPoint": 1271
       }
     },
+    "isere-pey-bousou-chenevarie": {
+      "highPoint": 1018,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1018
+      }
+    },
+    "isere-pinsot-chalet-du-bout": {
+      "highPoint": 1403,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1403
+      }
+    },
     "isere-place-de-depot-de-bois-du-pas-de-l-ane-alpage-du-charmont-som": {
       "highPoint": 1661,
       "snow": {
@@ -18349,6 +18471,18 @@
         "highPoint": 1846
       }
     },
+    "isere-sailles-le-haut-le-levet": {
+      "highPoint": 761,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 761
+      }
+    },
     "isere-saint-martin-de-clelles-les-beylloux": {
       "highPoint": 760,
       "snow": {
@@ -18385,6 +18519,18 @@
         "highPoint": 967
       }
     },
+    "isere-saint-pierre-de-cherennes-l-alevoux": {
+      "highPoint": 849,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 849
+      }
+    },
     "isere-salicon-col-du-soliet": {
       "highPoint": 1270,
       "snow": {
@@ -18395,6 +18541,30 @@
         ],
         "likelihood": "possible",
         "highPoint": 1270
+      }
+    },
+    "isere-teppe-mouton-montgoutoux": {
+      "highPoint": 861,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 861
+      }
+    },
+    "isere-theys-la-villette": {
+      "highPoint": 839,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 839
       }
     },
     "isere-thoranne-les-granges-col-de-papavet": {
@@ -53534,6 +53704,18 @@
         "highPoint": 828
       }
     },
+    "savoie-chevronnet-champlong": {
+      "highPoint": 745,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 745
+      }
+    },
     "savoie-claret-tourmentier": {
       "highPoint": 1278,
       "snow": {
@@ -53881,6 +54063,18 @@
         "highPoint": 1092
       }
     },
+    "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude": {
+      "highPoint": 1106,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1106
+      }
+    },
     "savoie-la-villette-la-plaigne": {
       "highPoint": 1679,
       "snow": {
@@ -53923,6 +54117,18 @@
         "highPoint": 675
       }
     },
+    "savoie-le-cernay-le-mollard": {
+      "highPoint": 1041,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1041
+      }
+    },
     "savoie-le-chatelard-le-palatieux": {
       "highPoint": 710,
       "snow": {
@@ -53935,6 +54141,18 @@
         "highPoint": 710
       }
     },
+    "savoie-le-chatelet-la-fouettaz": {
+      "highPoint": 1148,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1148
+      }
+    },
     "savoie-le-chesnay-eglise-saint-sauveur": {
       "highPoint": 965,
       "snow": {
@@ -53945,6 +54163,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 965
+      }
+    },
+    "savoie-le-chosalet-saint-pancrace": {
+      "highPoint": 935,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 935
       }
     },
     "savoie-le-collet-sur-les-brouves": {
@@ -53983,6 +54213,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1137
+      }
+    },
+    "savoie-le-grand-village-arechettaz": {
+      "highPoint": 599,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 599
       }
     },
     "savoie-le-grand-village-biorges": {
@@ -54186,6 +54428,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 2014
+      }
+    },
+    "savoie-les-cruz-col-de-la-cluse": {
+      "highPoint": 1169,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1169
       }
     },
     "savoie-les-drains": {
@@ -54620,6 +54874,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1046
+      }
+    },
+    "savoie-ugine-la-combaz": {
+      "highPoint": 772,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 772
       }
     },
     "savoie-val-thorens-lac-de-la-portette": {

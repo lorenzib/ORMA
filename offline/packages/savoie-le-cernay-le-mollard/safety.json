@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-le-cernay-le-mollard",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.6,
+    "ascentM": 495,
+    "highestPointM": 1041,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 89
+  },
+  "trailhead": {
+    "lat": 45.522557,
+    "lng": 6.333239,
+    "label": "Le Cernay, Montsapey, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.5267668,
+      "lng": 6.3465939,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 46% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Le Mollard from Le Cernay": "Da Le Cernay a Le Mollard",
+    "Le Cernay, Montsapey, where the waymarked path starts": "Le Cernay, Montsapey, dove parte il sentiero segnato",
+    "About 46% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 46% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

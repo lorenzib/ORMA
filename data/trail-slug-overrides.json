@@ -22637,6 +22637,116 @@
       "name": "Chiesa Sant'Onofrio Eremita from Ponte Nativo",
       "slug": "chiesa-sant-onofrio-eremita-from-ponte-nativo",
       "gloss": "waymarked path 477 from Ponte Nativo up across open slopes and pastures past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita, and back the same way"
+    },
+    "isere-theys-la-villette": {
+      "name": "La Villette from Theys",
+      "slug": "la-villette-from-theys",
+      "gloss": "the waymarked path from Theys up across open slopes and pastures past Montgoye and L'Adret to La Villette, and back the same way"
+    },
+    "isere-gabelle-teyssonieres": {
+      "name": "Teyssonières from Gabelle",
+      "slug": "teyssonieres-from-gabelle",
+      "gloss": "the waymarked path from Gabelle along across open slopes and pastures to Teyssonières, and back the same way"
+    },
+    "isere-bourg-menu-serre-de-la-terre": {
+      "name": "Serre de la Terre from Bourg Menu",
+      "slug": "serre-de-la-terre-from-bourg-menu",
+      "gloss": "the waymarked path from Bourg Menu up across open slopes and pastures to Serre de la Terre, and back the same way"
+    },
+    "isere-cotes-de-gerboux-saint-michel-les-portes": {
+      "name": "Saint-Michel-les-Portes from Côtes de Gerboux",
+      "slug": "saint-michel-les-portes-from-cotes-de-gerboux",
+      "gloss": "the waymarked path from Côtes de Gerboux along across open slopes and pastures past Savouraire to Saint-Michel-les-Portes, and back the same way"
+    },
+    "savoie-les-cruz-col-de-la-cluse": {
+      "name": "Col de la Cluse from Les Cruz",
+      "slug": "col-de-la-cluse-from-les-cruz",
+      "gloss": "the waymarked path from Les Cruz up across open slopes and pastures to Col de la Cluse, and back the same way"
+    },
+    "isere-pey-bousou-chenevarie": {
+      "name": "Chenevarie from Pey Bousou",
+      "slug": "chenevarie-from-pey-bousou",
+      "gloss": "the waymarked path from Pey Bousou along across open slopes and pastures to Chenevarie, and back the same way"
+    },
+    "savoie-chevronnet-champlong": {
+      "name": "Champlong from Chevronnet",
+      "slug": "champlong-from-chevronnet",
+      "gloss": "the waymarked path from Chevronnet up through the woods past Chapelle de Chevronnet to Champlong, and back the same way"
+    },
+    "isere-saint-pierre-de-cherennes-l-alevoux": {
+      "name": "L'Alevoux from Saint-Pierre-de-Chérennes",
+      "slug": "l-alevoux-from-saint-pierre-de-cherennes",
+      "gloss": "the waymarked path from Saint-Pierre-de-Chérennes up through the woods to L'Alevoux, and back the same way"
+    },
+    "isere-chinfert-pinsot": {
+      "name": "Pinsot from Chinfert",
+      "slug": "pinsot-from-chinfert",
+      "gloss": "the waymarked path from Chinfert along through the woods to Pinsot, and back the same way"
+    },
+    "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois": {
+      "name": "La Mouille aux Bois from Communal du Croz d'En-Haut",
+      "slug": "la-mouille-aux-bois-from-communal-du-croz-d-en-haut",
+      "gloss": "the waymarked path from Communal du Croz d'En-Haut along across open slopes and pastures to La Mouille aux Bois, and back the same way"
+    },
+    "isere-laval-en-belledonne-eglise-sainte-agnes": {
+      "name": "Église Sainte-Agnès from Laval-en-Belledonne",
+      "slug": "eglise-sainte-agnes-from-laval-en-belledonne",
+      "gloss": "the waymarked path from Laval-en-Belledonne along through the woods to Église Sainte-Agnès, and back the same way"
+    },
+    "savoie-le-grand-village-arechettaz": {
+      "name": "Arechettaz from Le Grand Village",
+      "slug": "arechettaz-from-le-grand-village",
+      "gloss": "the waymarked path from Le Grand Village up through the woods past La Planta and La Vignette to Arechettaz, and back the same way"
+    },
+    "isere-sailles-le-haut-le-levet": {
+      "name": "Le Levet from Sailles Le Haut",
+      "slug": "le-levet-from-sailles-le-haut",
+      "gloss": "the waymarked path from Sailles Le Haut up across open slopes and pastures past Montrenard, Le Rigard, Le Guillon and Le Béroud to Le Levet, and back the same way"
+    },
+    "savoie-le-chatelet-la-fouettaz": {
+      "name": "La Fouettaz from Le Chatelet",
+      "slug": "la-fouettaz-from-le-chatelet",
+      "gloss": "the waymarked path from Le Chatelet up through woods and clearings past Les Fosseriers and La Fouettaz to La Fouettaz, and back the same way"
+    },
+    "isere-le-peuil-les-blancs": {
+      "name": "Les Blancs from Le Peuil",
+      "slug": "les-blancs-from-le-peuil",
+      "gloss": "the waymarked path from Le Peuil along across open slopes and pastures past Les Cléments to Les Blancs, and back the same way"
+    },
+    "isere-pinsot-chalet-du-bout": {
+      "name": "Chalet du Bout from Pinsot",
+      "slug": "chalet-du-bout-from-pinsot",
+      "gloss": "the waymarked path from Pinsot up through the woods to Chalet du Bout, and back the same way"
+    },
+    "savoie-le-chosalet-saint-pancrace": {
+      "name": "Saint-Pancrace from Le Chosalet",
+      "slug": "saint-pancrace-from-le-chosalet",
+      "gloss": "the waymarked path from Le Chosalet up across open slopes and pastures past Église Saint-Pancrace to Saint-Pancrace, and back the same way"
+    },
+    "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude": {
+      "name": "Crêt de la Servitude from La Vignette sous Mollard Gevoudaz",
+      "slug": "cret-de-la-servitude-from-la-vignette-sous-mollard-gevoudaz",
+      "gloss": "the waymarked path from La Vignette sous Mollard Gevoudaz up through the woods to Crêt de la Servitude, and back the same way"
+    },
+    "isere-marais-des-jaumes-foret-de-jay": {
+      "name": "Forêt de Jay from Marais des Jaumes",
+      "slug": "foret-de-jay-from-marais-des-jaumes",
+      "gloss": "the waymarked path from Marais des Jaumes up through the woods to Forêt de Jay, and back the same way"
+    },
+    "savoie-le-cernay-le-mollard": {
+      "name": "Le Mollard from Le Cernay",
+      "slug": "le-mollard-from-le-cernay",
+      "gloss": "the waymarked path from Le Cernay along through the woods to Le Mollard, and back the same way"
+    },
+    "isere-teppe-mouton-montgoutoux": {
+      "name": "Montgoutoux from Teppe Mouton",
+      "slug": "montgoutoux-from-teppe-mouton",
+      "gloss": "the waymarked path from Teppe Mouton up through the woods to Montgoutoux, and back the same way"
+    },
+    "savoie-ugine-la-combaz": {
+      "name": "La Combaz from Ugine",
+      "slug": "la-combaz-from-ugine",
+      "gloss": "the waymarked path from Ugine up across open slopes and pastures to La Combaz, and back the same way"
     }
   }
 }

@@ -36865,6 +36865,182 @@
       "quote": "OpenStreetMap hiking route 14468092 · ref 477 · from Cunardo · to Mondonico · source survey:CAI · RPE/REI code DVAA4770 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
+    },
+    "isere-theys-la-villette": {
+      "url": "https://www.openstreetmap.org/relation/18915567",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Theys – La Villette",
+      "quote": "OpenStreetMap hiking route 18915567 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-gabelle-teyssonieres": {
+      "url": "https://www.openstreetmap.org/relation/17633565",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Gabelle – Teyssonières",
+      "quote": "OpenStreetMap hiking route 17633565 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-bourg-menu-serre-de-la-terre": {
+      "url": "https://www.openstreetmap.org/relation/17581185",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Bourg Menu – Serre de la Terre",
+      "quote": "OpenStreetMap hiking route 17581185 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-cotes-de-gerboux-saint-michel-les-portes": {
+      "url": "https://www.openstreetmap.org/relation/17613243",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Côtes de Gerboux – Saint-Michel-les-Portes",
+      "quote": "OpenStreetMap hiking route 17613243 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-cruz-col-de-la-cluse": {
+      "url": "https://www.openstreetmap.org/relation/14755484",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Cruz – Col de la Cluse",
+      "quote": "OpenStreetMap hiking route 14755484 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-pey-bousou-chenevarie": {
+      "url": "https://www.openstreetmap.org/relation/17565004",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pey Bousou – Chenevarie",
+      "quote": "OpenStreetMap hiking route 17565004 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-chevronnet-champlong": {
+      "url": "https://www.openstreetmap.org/relation/14635753",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Chevronnet – Champlong",
+      "quote": "OpenStreetMap hiking route 14635753 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-saint-pierre-de-cherennes-l-alevoux": {
+      "url": "https://www.openstreetmap.org/relation/17468892",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Saint-Pierre-de-Chérennes – L'Alevoux",
+      "quote": "OpenStreetMap hiking route 17468892 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-chinfert-pinsot": {
+      "url": "https://www.openstreetmap.org/relation/16800549",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Chinfert – Pinsot",
+      "quote": "OpenStreetMap hiking route 16800549 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "haute-savoie-communal-du-croz-d-en-haut-la-mouille-aux-bois": {
+      "url": "https://www.openstreetmap.org/relation/17406847",
+      "publisher": "Département de la Haute-Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Communal du Croz d'En-Haut – La Mouille aux Bois",
+      "quote": "OpenStreetMap hiking route 17406847 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-laval-en-belledonne-eglise-sainte-agnes": {
+      "url": "https://www.openstreetmap.org/relation/18915934",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Laval-en-Belledonne – Église Sainte-Agnès",
+      "quote": "OpenStreetMap hiking route 18915934 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-grand-village-arechettaz": {
+      "url": "https://www.openstreetmap.org/relation/13830608",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Grand Village – Arechettaz",
+      "quote": "OpenStreetMap hiking route 13830608 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-sailles-le-haut-le-levet": {
+      "url": "https://www.openstreetmap.org/relation/18015588",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Sailles Le Haut – Le Levet",
+      "quote": "OpenStreetMap hiking route 18015588 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-chatelet-la-fouettaz": {
+      "url": "https://www.openstreetmap.org/relation/14315413",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Chatelet – La Fouettaz",
+      "quote": "OpenStreetMap hiking route 14315413 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-peuil-les-blancs": {
+      "url": "https://www.openstreetmap.org/relation/12414837",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Peuil – Les Blancs",
+      "quote": "OpenStreetMap hiking route 12414837 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-pinsot-chalet-du-bout": {
+      "url": "https://www.openstreetmap.org/relation/18921939",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Pinsot – Chalet du Bout",
+      "quote": "OpenStreetMap hiking route 18921939 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-chosalet-saint-pancrace": {
+      "url": "https://www.openstreetmap.org/relation/14919810",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Chosalet – Saint-Pancrace",
+      "quote": "OpenStreetMap hiking route 14919810 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-vignette-sous-mollard-gevoudaz-cret-de-la-servitude": {
+      "url": "https://www.openstreetmap.org/relation/13595138",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Vignette sous Mollard Gevoudaz – Crêt de la Servitude",
+      "quote": "OpenStreetMap hiking route 13595138 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-marais-des-jaumes-foret-de-jay": {
+      "url": "https://www.openstreetmap.org/relation/12430397",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Marais des Jaumes – Forêt de Jay",
+      "quote": "OpenStreetMap hiking route 12430397 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-le-cernay-le-mollard": {
+      "url": "https://www.openstreetmap.org/relation/17789086",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Cernay – Le Mollard",
+      "quote": "OpenStreetMap hiking route 17789086 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-teppe-mouton-montgoutoux": {
+      "url": "https://www.openstreetmap.org/relation/16087521",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Teppe Mouton – Montgoutoux",
+      "quote": "OpenStreetMap hiking route 16087521 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-ugine-la-combaz": {
+      "url": "https://www.openstreetmap.org/relation/14318883",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Ugine – La Combaz",
+      "quote": "OpenStreetMap hiking route 14318883 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
     }
   }
 }
