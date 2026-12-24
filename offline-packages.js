@@ -2254,7 +2254,7 @@
     'lombardy-zorzone-cascina-mattuida': "Cascina Mattuida from Zorzone",
     'lona-lases-sat-e470-ponte-dei-vasoni': "Ponte dei Vasoni from Malga delle Buse del Sasso",
     'lona-lases-sat-e474a-pian-del-gacc': "Pian del Gacc from Bosch dei Siori",
-    'longone-sabino-osmcai-01-roccaranieri': "Roccaranieri from Casarini",
+    'longone-sabino-osmcai-01-roccaranieri': "Roccaranieri from Bivio Roccaranieri",
     'lorenzago-di-cadore-osmcai-325-passo-mauria': "Passo Mauria from Ricovero Miaron",
     'lotschental-alte-suon-buerchen-brandalp': "Along the Alte Suon from Bürchen to the Brandalp",
     'lotschental-haengebruecke-haltsuon-unterbaech': "Over the Milibach suspension bridge and back along the Haltsuon at Unterbäch",

@@ -359909,7 +359909,7 @@
     'rocca-massima-osmcai-705-monte-lupone': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Località Lubro – Monte Lupone”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Rocca Massima, Segni. Dog rules: Rocca Massima: no commune rule found, national rule; Segni: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 705 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11495426 (ref 705, operator Sezione CAI di Colleferro, sac_scale -), chained 6270 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 626 m up and 40 m down one way, high point 1367 m. Start access: public road within 200 m (OSM). Shade 23% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Località Lubro – Monte Lupone (Rocca Massima, Segni, Monti Lepini)",
@@ -359917,7 +359917,7 @@
       elevation: 666,
       hours: '5.12',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 705 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Località Lubro and Monte Lupone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 12.5 km with 666 m of climb, about 5 h 05, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 705 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Località Lubro and Monte Lupone. ORMA walks it there and back on the same path: 12.5 km with 666 m of climb, about 5 h 05, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Località Lubro (about 771 m), where CAI path 705 begins by the road; park with care where parking is allowed.",
@@ -359978,7 +359978,7 @@
     'segni-osmcai-732-chiesa-di-san-pietro-segni': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Via Carpinetana, Segni – Chiesa di San Pietro”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Segni. Dog rules: Segni: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 1,236 m of quiet lanes in all; no T2 or harder grade. CAI path 732 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11637035 (ref 732, operator Sezione CAI di Colleferro, sac_scale -), chained 4044 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 400 m up and 0 m down one way, high point 649 m. Start access: public road within 200 m (OSM). Shade 29% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Via Carpinetana, Segni – Chiesa di San Pietro (Segni, Monti Lepini)",
@@ -359986,7 +359986,7 @@
       elevation: 400,
       hours: '3.14',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 732 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Via Carpinetana, Segni and Chiesa di San Pietro; no length, climb or time is published for it. ORMA walks it there and back on the same path: 8.1 km with 400 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 732 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Via Carpinetana, Segni and Chiesa di San Pietro. ORMA walks it there and back on the same path: 8.1 km with 400 m of climb, about 3 h 10, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Via Carpinetana, Segni (about 244 m), where CAI path 732 begins by the road; park with care where parking is allowed.",
@@ -360044,7 +360044,7 @@
     'velletri-osmcai-523-passo-del-lupo': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Fontana Marcaccio – Passo del Lupo”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Velletri, Rocca di Papa. Dog rules: Velletri: commune lead rule only on streets and in public places, national rule; Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 523 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 12930435 (ref 523, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 3310 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 228 m up and 25 m down one way, high point 814 m. Start access: public road within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Fontana Marcaccio – Passo del Lupo (Velletri, Rocca di Papa, Castelli Romani)",
@@ -360052,7 +360052,7 @@
       elevation: 253,
       hours: '2.33',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 523 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Fontana Marcaccio and Passo del Lupo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 6.6 km with 253 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 523 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Fontana Marcaccio and Passo del Lupo. ORMA walks it there and back on the same path: 6.6 km with 253 m of climb, about 2 h 20, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Fontana Marcaccio (about 617 m), where CAI path 523 begins by the road; park with care where parking is allowed.",
@@ -360114,7 +360114,7 @@
     'castel-madama-osmcai-500b-spina-santa': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Valle Caprara – Spina Santa”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Castel Madama, San Gregorio da Sassola. Dog rules: Castel Madama: commune lead rule only on streets and in public places, national rule; San Gregorio da Sassola: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 6.1 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 500B (CAI Palestrina), in no published register: OSM hiking relation 14072350 (ref 500B, operator CAI Palestrina, sac_scale -), chained 5338 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 661 m up and 0 m down one way, high point 1042 m. Start access: public road within 200 m (OSM). Shade 88% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Valle Caprara – Spina Santa (Castel Madama, San Gregorio da Sassola, Monti Prenestini)",
@@ -360122,7 +360122,7 @@
       elevation: 661,
       hours: '4.86',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 500B is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Valle Caprara and Spina Santa; no length, climb or time is published for it. ORMA walks it there and back on the same path: 10.7 km with 661 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 500B is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Valle Caprara and Spina Santa. ORMA walks it there and back on the same path: 10.7 km with 661 m of climb, about 4 h 50, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Valle Caprara (about 371 m), where CAI path 500B begins by the road; park with care where parking is allowed.",
@@ -360182,7 +360182,7 @@
     'vicovaro-osmcai-519-colle-cerrito-piano': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Vicovaro, Largo Aldo Moro – Colle Cerrito Piano”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Vicovaro. Dog rules: Vicovaro: commune lead rule only on streets and in public places, national rule. No park or reserve on the line in OSM. Roads: 70 m of tertiary or bigger road in all, 3,094 m of quiet lanes in all; no T2 or harder grade. CAI path 519 (Sezione CAI Tivoli), in no published register: OSM hiking relation 14228466 (ref 519, operator Sezione CAI Tivoli, sac_scale -), chained 5564 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 517 m up and 54 m down one way, high point 787 m. Start access: car park within 200 m (OSM). Shade 82% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Vicovaro, Largo Aldo Moro – Colle Cerrito Piano (Vicovaro, Valle dell’Aniene)",
@@ -360190,7 +360190,7 @@
       elevation: 571,
       hours: '4.44',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 519 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Vicovaro, Largo Aldo Moro and Colle Cerrito Piano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 11.1 km with 571 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 519 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Vicovaro, Largo Aldo Moro and Colle Cerrito Piano. ORMA walks it there and back on the same path: 11.1 km with 571 m of climb, about 4 h 25, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Vicovaro, Largo Aldo Moro (about 324 m), where CAI path 519 begins.",
@@ -360248,7 +360248,7 @@
     'capranica-prenestina-osmcai-lh20-monte-calo': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Monte Manno – Monte Calo”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Capranica Prenestina. Dog rules: Capranica Prenestina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path LH20 (CAI Palestrina), in no published register: OSM hiking relation 14290567 (ref LH20, operator CAI Palestrina, sac_scale -), chained 2438 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 109 m up and 14 m down one way, high point 1125 m. Start access: car park within 200 m (OSM). Shade 0% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Monte Manno – Monte Calo (Capranica Prenestina, Monti Prenestini)",
@@ -360256,7 +360256,7 @@
       elevation: 123,
       hours: '1.55',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path LH20 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Monte Manno and Monte Calo; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.9 km with 123 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path LH20 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Monte Manno and Monte Calo. ORMA walks it there and back on the same path: 4.9 km with 123 m of climb, about 1 h 35, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Monte Manno (about 1,026 m), where CAI path LH20 begins.",
@@ -360314,7 +360314,7 @@
     'castel-madama-osmcai-521-fonte-del-casone': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Via Empolitana – Fonte del Casone”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Castel Madama. Dog rules: Castel Madama: commune lead rule only on streets and in public places, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 521 (Sezione CAI Tivoli), in no published register: OSM hiking relation 14903897 (ref 521, operator Sezione CAI Tivoli, sac_scale -), chained 887 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 83 m up and 15 m down one way, high point 403 m. Start access: bus stop within 200 m (OSM). Shade 50% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Via Empolitana – Fonte del Casone (Castel Madama, Monti Prenestini)",
@@ -360322,7 +360322,7 @@
       elevation: 98,
       hours: '0.75',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 521 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Via Empolitana and Fonte del Casone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 1.8 km with 98 m of climb, about 0 h 45, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 521 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI Tivoli), between Via Empolitana and Fonte del Casone. ORMA walks it there and back on the same path: 1.8 km with 98 m of climb, about 0 h 45, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Via Empolitana (about 320 m), where CAI path 521 begins by the road; park with care where parking is allowed.",
@@ -360380,7 +360380,7 @@
     'castel-san-pietro-romano-osmcai-509b-castel-san-pietro-romano-loc-fontana-nuova': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Palestrina – Fontana Nuova”, drawn there and back on 9 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Castel San Pietro Romano. Dog rules: Castel San Pietro Romano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 248 m of tertiary or bigger road in all, 790 m of quiet lanes in all; no T2 or harder grade. CAI path 509B (CAI Palestrina), in no published register: OSM hiking relation 17341678 (ref 509B, operator CAI Palestrina, sac_scale -), chained 1763 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 134 m up and 25 m down one way, high point 696 m. Start access: car park within 200 m (OSM). Shade 73% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Palestrina – Fontana Nuova (Castel San Pietro Romano, Monti Prenestini)",
@@ -360388,7 +360388,7 @@
       elevation: 159,
       hours: '1.30',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 509B is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Palestrina and Fontana Nuova; no length, climb or time is published for it. ORMA walks it there and back on the same path: 3.5 km with 159 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 509B is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Palestrina and Fontana Nuova. ORMA walks it there and back on the same path: 3.5 km with 159 m of climb, about 1 h 20, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Palestrina (about 587 m), where CAI path 509B begins.",
@@ -360446,7 +360446,7 @@
     'rocca-di-papa-osmcai-517-la-forcella': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Pratoni del Vivaro – La Forcella”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Rocca di Papa. Dog rules: Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 517 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 18502310 (ref 517, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 3962 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 240 m up and 0 m down one way, high point 811 m. Start access: car park within 200 m (OSM). Shade 76% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Pratoni del Vivaro – La Forcella (Rocca di Papa, Castelli Romani)",
@@ -360454,7 +360454,7 @@
       elevation: 240,
       hours: '2.62',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 517 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Pratoni del Vivaro and La Forcella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.9 km with 240 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 517 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Pratoni del Vivaro and La Forcella. ORMA walks it there and back on the same path: 7.9 km with 240 m of climb, about 2 h 35, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Pratoni del Vivaro (about 578 m), where CAI path 517 begins.",
@@ -360521,7 +360521,7 @@
       elevation: 164,
       hours: '1.48',
       routeShape: 'loop',
-      routeShapeNote: "Path 315 is a waymarked loop from Orvinio kept by the Club Alpino Italiano (PNR dei Monti Lucretili); no length, climb or time is published for it. ORMA measured them on its OSM line: 4.1 km with 164 m of climb, about 1 h 30.",
+      routeShapeNote: "Path 315 is a waymarked loop from Orvinio kept by the Club Alpino Italiano (PNR dei Monti Lucretili). ORMA measured them on its OSM line: 4.1 km with 164 m of climb, about 1 h 30.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Orvinio (about 817 m), where CAI path 315 begins.",
@@ -360579,7 +360579,7 @@
     'rocca-sinibalda-osmcai-373a-forcella-di-posta': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Posticciola – Forcella di Posta”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Rocca Sinibalda. Dog rules: Rocca Sinibalda: rural police regulation DCC 5/2014 Art. 68 c.7, lead or muzzle everywhere public. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 612 m of quiet lanes in all; no T2 or harder grade. CAI path 373A (Club Alpino Italiano), in no published register: OSM hiking relation 14287191 (ref 373A, operator Club Alpino Italiano, sac_scale -), chained 1124 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 152 m up and 0 m down one way, high point 718 m. Start access: car park within 200 m (OSM). Shade 92% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Posticciola – Forcella di Posta (Rocca Sinibalda, Valle del Turano)",
@@ -360587,7 +360587,7 @@
       elevation: 152,
       hours: '1.09',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 373A is a waymarked path kept by the Club Alpino Italiano (CAI), between Posticciola and Forcella di Posta; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.2 km with 152 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 373A is a waymarked path kept by the Club Alpino Italiano (CAI), between Posticciola and Forcella di Posta. ORMA walks it there and back on the same path: 2.2 km with 152 m of climb, about 1 h 05, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Posticciola (about 559 m), where CAI path 373A begins.",
@@ -360645,7 +360645,7 @@
     'pescorocchiano-osmcai-479c-loc-colle-d-alessio': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Canale – Colle d'Alessio”, drawn there and back on 5 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Pescorocchiano. Dog rules: Pescorocchiano: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 479C (Club Alpino Italiano), in no published register: OSM hiking relation 13895667 (ref 479C, operator Club Alpino Italiano, sac_scale -), chained 1398 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 169 m up and 0 m down one way, high point 768 m. Start access: public road within 200 m (OSM). Shade 86% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Canale – Colle d'Alessio (Pescorocchiano, Cicolano)",
@@ -360653,7 +360653,7 @@
       elevation: 169,
       hours: '1.25',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 479C is a waymarked path kept by the Club Alpino Italiano (CAI), between Canale and Colle d'Alessio; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.8 km with 169 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 479C is a waymarked path kept by the Club Alpino Italiano (CAI), between Canale and Colle d'Alessio. ORMA walks it there and back on the same path: 2.8 km with 169 m of climb, about 1 h 15, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Canale (about 589 m), where CAI path 479C begins by the road; park with care where parking is allowed.",
@@ -360711,7 +360711,7 @@
     'segni-osmcai-702-monte-lupone': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Campo di Segni – Monte Lupone”, drawn there and back on 1 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Segni. Dog rules: Segni: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 702 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11624159 (ref 702, operator Sezione CAI di Colleferro, sac_scale -), chained 3854 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 504 m up and 12 m down one way, high point 1342 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Campo di Segni – Monte Lupone (Segni, Monti Lepini)",
@@ -360719,7 +360719,7 @@
       elevation: 516,
       hours: '3.71',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 702 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Campo di Segni and Monte Lupone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 516 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 702 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Campo di Segni and Monte Lupone. ORMA walks it there and back on the same path: 7.7 km with 516 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Campo di Segni (about 849 m), where CAI path 702 begins.",
@@ -360779,7 +360779,7 @@
     'ciciliano-osmcai-504-tre-confini': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Santuario della Mentorella – Tre Confini”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Ciciliano, Capranica Prenestina. Dog rules: Ciciliano: no commune rule found, national rule; Capranica Prenestina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 504 (CAI Palestrina), in no published register: OSM hiking relation 3159689 (ref 504, operator CAI Palestrina, sac_scale -), chained 1451 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 70 m up and 12 m down one way, high point 1090 m. Start access: car park within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Santuario della Mentorella – Tre Confini (Ciciliano, Capranica Prenestina, Monti Prenestini)",
@@ -360787,7 +360787,7 @@
       elevation: 82,
       hours: '0.94',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 504 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Santuario della Mentorella and Tre Confini; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.9 km with 82 m of climb, about 0 h 55, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 504 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Santuario della Mentorella and Tre Confini. ORMA walks it there and back on the same path: 2.9 km with 82 m of climb, about 0 h 55, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at the car park at Santuario della Mentorella (about 1,027 m), where CAI path 504 begins.",
@@ -360846,7 +360846,7 @@
     'nemi-osmcai-511-cappuccini-di-albano': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Nemi – Cappuccini di Albano”, drawn there and back on 13 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Nemi, Rocca di Papa, Albano Laziale. Dog rules: Nemi: no commune rule found, national rule; Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Albano Laziale: commune lead rule only on streets and in public places, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 511 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 3328052 (ref 511, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 6712 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 201 m up and 242 m down one way, high point 650 m. Start access: public road within 200 m (OSM). Shade 99% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Nemi – Cappuccini di Albano (Nemi, Rocca di Papa, Albano Laziale, Castelli Romani)",
@@ -360854,7 +360854,7 @@
       elevation: 443,
       hours: '4.54',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 511 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Nemi and Cappuccini di Albano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.4 km with 443 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 511 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Nemi and Cappuccini di Albano. ORMA walks it there and back on the same path: 13.4 km with 443 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Nemi (about 514 m), where CAI path 511 begins by the road; park with care where parking is allowed.",
@@ -360918,7 +360918,7 @@
     'nemi-osmcai-515a-nemi': {
       // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
       // CAI waymarked paths as mapped in OpenStreetMap: “Lago di Nemi – Nemi”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
       // Communes: Nemi. Dog rules: Nemi: no commune rule found, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 794 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 515A (Club Alpino Italiano), in no published register: OSM hiking relation 6286433 (ref 515A, operator Club Alpino Italiano, sac_scale -), chained 1099 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 167 m up and 0 m down one way, high point 517 m. Start access: public road within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
       // The stored line follows the board’s own line, 100% each way.
       area: "Lago di Nemi – Nemi (Nemi, Castelli Romani)",
@@ -360926,7 +360926,7 @@
       elevation: 167,
       hours: '1.17',
       routeShape: 'out-and-back',
-      routeShapeNote: "Path 515A is a waymarked path kept by the Club Alpino Italiano (CAI), between Lago di Nemi and Nemi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.2 km with 167 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
+      routeShapeNote: "Path 515A is a waymarked path kept by the Club Alpino Italiano (CAI), between Lago di Nemi and Nemi. ORMA walks it there and back on the same path: 2.2 km with 167 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
       routeNumberGuidance: {
         "mode": "landmarks",
         "start": "Start at Lago di Nemi (about 342 m), where CAI path 515A begins by the road; park with care where parking is allowed.",
@@ -360982,8 +360982,75 @@
       ],
       startPoint: { lat: 41.717847, lng: 12.710309, label: "Lago di Nemi, where CAI path 515A begins" },
       desc: "CAI path 515A from Lago di Nemi through woods and open meadows to Nemi at about 517 m: 2.2 km there and back with 167 m of climb, about 1 h 10."
+    },
+    'longone-sabino-osmcai-01-roccaranieri': {
+      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
+      // CAI waymarked paths as mapped in OpenStreetMap: “Bivio Roccaranieri – Roccaranieri”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the length, climb and time are all measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
+      // Communes: Longone Sabino, Rieti. Dog rules: Longone Sabino: commune lead rule only on streets and in public places, national rule; Rieti: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 244 m of quiet lanes in all; no T2 or harder grade. CAI path 01 (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), in no published register: OSM hiking relation 18069721 (ref 01, operator Rete Sentieristica dell'Abbazia di San Salvatore Maggiore, sac_scale -), chained 2205 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 270 m up and 0 m down one way, high point 691 m. Start access: public road within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bivio Roccaranieri – Roccaranieri (Longone Sabino, Rieti, Valle del Turano)",
+      distance: 4.4,
+      elevation: 270,
+      hours: '1.99',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 01 is a waymarked path kept by the Club Alpino Italiano (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), between Bivio Roccaranieri and Roccaranieri. ORMA walks it there and back on the same path: 4.4 km with 270 m of climb, about 2 h, all measured by ORMA on its OSM line.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bivio Roccaranieri (about 421 m), where CAI path 01 begins by the road; park with care where parking is allowed.",
+        "sequence": "Follow the red and white signs for CAI path 01 towards Roccaranieri. On the way the path passes Ripone del riparo after about 1.0 km and La Grotta di Feliciano after about 1.6 km. It reaches Roccaranieri (about 689 m) after 2.2 km. Come back the same way.",
+        "switches": "CAI 01 signs from Bivio Roccaranieri; past Ripone del riparo; past La Grotta di Feliciano; on to Roccaranieri; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 01 (relation 18069721), the CAI path’s waymarked line",
+            "url": "https://www.openstreetmap.org/relation/18069721",
+            "authority": "Club Alpino Italiano (CAI)",
+            "tag": "CAI waymarked paths (OSM)",
+            "reviewedAt": "2026-12-21"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-21',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
+        route: "Official one-way walk of 2.2 km from Bivio Roccaranieri, where CAI path 01 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the red and white signs for CAI path 01 and Roccaranieri from Bivio Roccaranieri, as the CAI path network numbers it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Measured by ORMA on the OSM line of CAI path 01 (relation 18069721), between Bivio Roccaranieri and Roccaranieri, there and back on the same path: 4.4 km with 270 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap relation 18069721: CAI path 01 “Bivio Roccaranieri – Roccaranieri”",
+          "Commune notice 'Obbligo corretta conduzione di animali' (19 Jul 2024) summarising Ordinanza n. 12/2024 of 17/07/2024: \"si ordina a tutti i proprietari e conduttori di cani, nell'accompagnare gli stessi su strade e luoghi pubblici o aperti al pubblico e nelle aree attrezzate adibite al gioco dei bimbi, che devono sempre essere condotti al guinzaglio e, se di taglia grossa o media o di indole mordace, muniti di museruola.\" Wording is 'strade e luoghi pubblici o aperti al pubblico' (ambiguous, no 'tutto il territorio'), so town_only. Muzzle must be worn by medium/large or biting dogs. The attached ordinance PDF (Ord.-12.24.pdf) is a scan with no text layer; quote is from the commune's own notice page. No polizia urbana/rurale or animal regulation found online.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "Comune di Rieti: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-21'
+      },
+      shadeCoverage: 84,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 244 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
+      terrainType: "Woodland path",
+      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
+      terrainDescription: "A quiet CAI path in the Valle del Turano: from Bivio Roccaranieri (about 421 m) through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri (about 689 m).",
+      waterDescription: "OpenStreetMap shows fountains at about 1.9 and 2.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+      dogNotes: "In Longone Sabino and Rieti the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Bivio Roccaranieri: 2.2 km and about 270 m of climbing to Roccaranieri, then the same way back, about 2 h in all, measured by ORMA.",
+      sourceLinks: [
+        { label: "CAI path 01: Bivio Roccaranieri – Roccaranieri", url: "https://www.openstreetmap.org/relation/18069721" },
+        { label: "Comune di Longone Sabino – Ordinanza n. 12/2024 (conduzione cani)", url: "https://www.comune.longonesabino.ri.it/novita/obbligo-corretta-conduzione-di-animali/" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 42.348909, lng: 12.962067, label: "Bivio Roccaranieri, where CAI path 01 begins" },
+      desc: "CAI path 01 from Bivio Roccaranieri through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri at about 689 m: 4.4 km there and back with 270 m of climb, about 2 h."
     }
-
   };
 
   // Idempotent, and exported, because the overlay has to be applied again

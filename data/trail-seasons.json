@@ -30763,6 +30763,18 @@
         "highPoint": 1012
       }
     },
+    "longone-sabino-osmcai-01-roccaranieri": {
+      "highPoint": 693,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 693
+      }
+    },
     "lorenzago-di-cadore-osmcai-325-passo-mauria": {
       "highPoint": 1680,
       "snow": {

@@ -2279,6 +2279,7 @@ window.ORMA_TRAIL_NAMES_IT = {
   "lombardy-val-palot-malghe-in-rete-anello-5-val-palot": "Malghe in Rete - Anello 5 - Val Palot",
   "lombardy-zola-ghesa": "Da Zola a Ghesa",
   "lombardy-zorzone-cascina-mattuida": "Da Zorzone alla Cascina Mattuida",
+  "longone-sabino-osmcai-01-roccaranieri": "Roccaranieri da Bivio Roccaranieri",
   "lorenzago-di-cadore-osmcai-325-passo-mauria": "Passo Mauria da Ricovero Miaron",
   "lombardy-vallascia-prato-degli-uccelli": "Da Vallascia al Prato degli Uccelli",
   "lombardy-zelbio-il-dosso": "Da Zelbio al Dosso",
