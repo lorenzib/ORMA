@@ -36993,14 +36993,6 @@
       "quote": "Club Alpino Italiano · sentiero 515A · Lago di Nemi – Nemi",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "longone-sabino-osmcai-01-roccaranieri": {
-      "url": "https://www.openstreetmap.org/relation/18069721",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Casarini – Roccaranieri",
-      "quote": "Rete Sentieristica dell'Abbazia di San Salvatore Maggiore · sentiero 01 · Rete Sentieristica Abbazia San Salvatore Maggiore",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
     }
   }
 }

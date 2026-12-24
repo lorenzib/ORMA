@@ -360982,75 +360982,8 @@
       ],
       startPoint: { lat: 41.717847, lng: 12.710309, label: "Lago di Nemi, where CAI path 515A begins" },
       desc: "CAI path 515A from Lago di Nemi through woods and open meadows to Nemi at about 517 m: 2.2 km there and back with 167 m of climb, about 1 h 10."
-    },
-    'longone-sabino-osmcai-01-roccaranieri': {
-      // Hand audit: 21 December 2026, verified on arrival (OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops).
-      // CAI waymarked paths as mapped in OpenStreetMap: “Casarini – Roccaranieri”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
-      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and no length, climb or time is published, so all three are measured by ORMA on the OSM waymarked line (EU-DEM 25 m, DIN 33466).
-      // Communes: Longone Sabino, Rieti. Dog rules: Longone Sabino: commune lead rule only on streets and in public places, national rule; Rieti: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 244 m of quiet lanes in all; no T2 or harder grade. CAI path 01 (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), in no published register: OSM hiking relation 18069721 (ref 01, operator Rete Sentieristica dell'Abbazia di San Salvatore Maggiore, sac_scale -), chained 2205 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 270 m up and 0 m down one way, high point 691 m. Start access: public road within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).
-      // The stored line follows the board’s own line, 100% each way.
-      area: "Casarini – Roccaranieri (Longone Sabino, Rieti, Valle del Turano)",
-      distance: 4.4,
-      elevation: 270,
-      hours: '1.99',
-      routeShape: 'out-and-back',
-      routeShapeNote: "Path 01 is a waymarked path kept by the Club Alpino Italiano (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), between Casarini and Roccaranieri; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 270 m of climb, about 2 h, all measured by ORMA on its OSM line.",
-      routeNumberGuidance: {
-        "mode": "landmarks",
-        "start": "Start at Casarini (about 421 m), where CAI path 01 begins by the road; park with care where parking is allowed.",
-        "sequence": "Follow the red and white signs for CAI path 01 towards Roccaranieri. On the way the path passes Ripone del riparo after about 1.0 km and La Grotta di Feliciano after about 1.6 km. It reaches Roccaranieri (about 689 m) after 2.2 km. Come back the same way.",
-        "switches": "CAI 01 signs from Casarini; past Ripone del riparo; past La Grotta di Feliciano; on to Roccaranieri; back the same way.",
-        "sources": [
-          {
-            "label": "OpenStreetMap hiking route 01 (relation 18069721), the CAI path’s waymarked line",
-            "url": "https://www.openstreetmap.org/relation/18069721",
-            "authority": "Club Alpino Italiano (CAI)",
-            "tag": "CAI waymarked paths (OSM)",
-            "reviewedAt": "2026-12-21"
-          }
-        ]
-      },
-      curated: true,
-      tier: 'route-audited',
-      reviewedAt: '2026-12-21',
-      reviewedBy: 'ORMA route audit',
-      routeAudit: {
-        photo: "No photo yet (no Commons or Mapillary photo within 30 m of the line was found): the walk is shown with its ORMA route map until one is added; the photo check is not part of its seal until then (owner, 10 December 2026).",
-        route: "Official one-way walk of 2.2 km from Casarini, where CAI path 01 begins, as CAI waymarked paths as mapped in OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 4.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
-        routeNumbers: "Follow the red and white signs for CAI path 01 and Roccaranieri from Casarini, as the CAI path network numbers it, and come back the same way.",
-        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
-        elevation: "Measured by ORMA on the OSM line of CAI path 01 (relation 18069721), between Casarini and Roccaranieri, there and back on the same path: 4.4 km with 270 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466)."
-      },
-      graduation: { status: 'verified', required: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
-      verified: {
-        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
-        sources: [
-          "OpenStreetMap relation 18069721: CAI path 01 “Casarini – Roccaranieri”",
-          "Commune notice 'Obbligo corretta conduzione di animali' (19 Jul 2024) summarising Ordinanza n. 12/2024 of 17/07/2024: \"si ordina a tutti i proprietari e conduttori di cani, nell'accompagnare gli stessi su strade e luoghi pubblici o aperti al pubblico e nelle aree attrezzate adibite al gioco dei bimbi, che devono sempre essere condotti al guinzaglio e, se di taglia grossa o media o di indole mordace, muniti di museruola.\" Wording is 'strade e luoghi pubblici o aperti al pubblico' (ambiguous, no 'tutto il territorio'), so town_only. Muzzle must be worn by medium/large or biting dogs. The attached ordinance PDF (Ord.-12.24.pdf) is a scan with no text layer; quote is from the commune's own notice page. No polizia urbana/rurale or animal regulation found online.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-          "Comune di Rieti: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
-        ],
-        date: '2026-12-21'
-      },
-      shadeCoverage: 84,
-      heatRisk: 'low',
-      exposure: false,
-      surfaceHazards: ["About 244 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"],
-      terrainType: "Woodland path",
-      shadeDescription: "Mostly shaded: the path stays in the woods for most of the way.",
-      terrainDescription: "A quiet CAI path in the Valle del Turano: from Casarini (about 421 m) through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri (about 689 m).",
-      waterDescription: "OpenStreetMap shows fountains at about 1.9 and 2.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
-      dogNotes: "In Longone Sabino and Rieti the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-      tips: "Start at Casarini: 2.2 km and about 270 m of climbing to Roccaranieri, then the same way back, about 2 h in all, measured by ORMA.",
-      sourceLinks: [
-        { label: "CAI path 01: Casarini – Roccaranieri", url: "https://www.openstreetmap.org/relation/18069721" },
-        { label: "Comune di Longone Sabino – Ordinanza n. 12/2024 (conduzione cani)", url: "https://www.comune.longonesabino.ri.it/novita/obbligo-corretta-conduzione-di-animali/" },
-        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
-        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
-      ],
-      startPoint: { lat: 42.348909, lng: 12.962067, label: "Casarini, where CAI path 01 begins" },
-      desc: "CAI path 01 from Casarini through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri at about 689 m: 4.4 km there and back with 270 m of climb, about 2 h."
     }
+
   };
 
   // Idempotent, and exported, because the overlay has to be applied again
