@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Borgata Brughiera, Valdilana, where waymarked path L01 starts": "Borgata Brughiera, Valdilana, dove parte il sentiero L01",
-  "Route map of Zerbola from Borgata Brughiera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Brughiera a Zerbola: il tracciato e la salita, disegnati da ORMA",
+  "A pale church with a small bell tower on a grassy slope under a deep blue sky": "Una chiesa chiara con un piccolo campanile su un pendio erboso sotto un cielo blu intenso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Borgata Brughiera (Valdilana), at about 812 m. The red and white signs for waymarked path L01 start here.": "Parti da Borgata Brughiera (Valdilana), a circa 812 m. Qui partono i segnavia bianco-rossi del sentiero L01.",
   "Follow the signs for waymarked path L01 past Chiesa antica, Oratorio di San Rocco, Ferchiani and Boschi to Zerbola. Come back the same way.": "Segui i segnavia del sentiero L01 passando per Chiesa antica, Oratorio di San Rocco, Ferchiani e Boschi fino a Zerbola. Torna per la stessa via.",
   "Waymarked path L01 signs at Borgata Brughiera; Chiesa antica; Oratorio di San Rocco; Ferchiani; Boschi; Zerbola; back the same way.": "Segnavia del sentiero L01 a Borgata Brughiera; Chiesa antica; Oratorio di San Rocco; Ferchiani; Boschi; Zerbola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Nostra Signora della Brughiera, beside the walk": "Il santuario di Nostra Signora della Brughiera, accanto al percorso"
 });

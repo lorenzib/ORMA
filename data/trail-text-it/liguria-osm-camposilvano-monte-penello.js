@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Little shade and hot in summer: walk early or late, and carry water for your dog": "Poca ombra e caldo d’estate: cammina al mattino presto o verso sera, e porta acqua per il cane",
   "Path": "Sentiero",
   "Camposilvano, where path 252C starts": "Camposilvano, dove parte il sentiero 252C",
-  "Route map of Camposilvano to Monte Penello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Camposilvano al Monte Penello: il tracciato e la salita, disegnati da ORMA",
+  "A grassy, stony ridge with a dirt path winding up it, under a hazy sky": "Un crinale erboso e sassoso con un sentiero che lo risale, sotto un cielo velato",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Camposilvano. Path 252C starts here: follow its red and white waymarks.": "Parti da Camposilvano. Il sentiero 252C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 252C to Monte Penello. Come back the same way.": "Segui i segnavia del sentiero 252C fino al Monte Penello. Torna per la stessa via.",
   "Path 252C waymarks from Camposilvano; Monte Penello; back the same way.": "Segnavia del sentiero 252C da Camposilvano; Monte Penello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy ridge of Monte Penello and Punta Martin, which the walk climbs": "Il crinale erboso del Monte Penello e della Punta Martin, su cui sale la passeggiata"
 });

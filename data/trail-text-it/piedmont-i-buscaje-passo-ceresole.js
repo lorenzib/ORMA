@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "I Buscaje, Boves, where waymarked path L20 starts": "I Buscaje, Boves, dove parte il sentiero L20",
-  "Route map of Passo Ceresole from I Buscaje: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Buscaje al Passo Ceresole: il tracciato e la salita, disegnati da ORMA",
+  "A rocky hill covered in red, orange and green autumn scrub under a cloudy sky": "Una collina rocciosa coperta di arbusti autunnali rossi, arancioni e verdi sotto un cielo nuvoloso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at I Buscaje (Boves), at about 1,029 m; there is a car park. The red and white signs for waymarked path L20 start here.": "Parti dai Buscaje (Boves), a circa 1.029 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero L20.",
   "Follow the signs for waymarked path L20 past Rifugio Ceresole to Passo Ceresole. Come back the same way.": "Segui i segnavia del sentiero L20 passando per Rifugio Ceresole fino al Passo Ceresole. Torna per la stessa via.",
   "Waymarked path L20 signs at I Buscaje; Rifugio Ceresole; Passo Ceresole; back the same way.": "Segnavia del sentiero L20 ai Buscaje; Rifugio Ceresole; Passo Ceresole; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Punta Gutzart in autumn colours, near the walk": "La Punta Gutzart con i colori d’autunno, vicino alla passeggiata"
 });
