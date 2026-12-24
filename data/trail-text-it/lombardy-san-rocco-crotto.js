@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "San Rocco, Tirano, where waymarked path 212 starts": "San Rocco, Tirano, dove parte il sentiero 212",
-  "Route map of Crotto from San Rocco: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Rocco a Crotto: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church with a pointed bell tower on a slope above a wide valley": "Una piccola chiesa in pietra con un campanile a punta su un pendio sopra un’ampia valle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Rocco (Tirano), at about 457 m. The red and white signs for waymarked path 212 start here.": "Parti da San Rocco (Tirano), a circa 457 m. Qui partono i segnavia bianco-rossi del sentiero 212.",
   "Follow the signs for waymarked path 212 past Le Ciocche and Refreggio to Crotto. Come back the same way.": "Segui i segnavia del sentiero 212 passando per Le Ciocche e Refreggio fino a Crotto. Torna per la stessa via.",
   "Waymarked path 212 signs at San Rocco; Le Ciocche; Refreggio; Crotto; back the same way.": "Segnavia del sentiero 212 a San Rocco; Le Ciocche; Refreggio; Crotto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old church of Santa Perpetua above Tirano, near the walk": "L’antica chiesa di Santa Perpetua sopra Tirano, vicino al percorso"
 });

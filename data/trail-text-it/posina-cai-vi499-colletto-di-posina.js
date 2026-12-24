@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Posina": "Il parcheggio di Posina",
-  "Route map of Colletto di Posina from Posina: its line and its climb, drawn by ORMA": "Mappa del percorso Colletto di Posina da Posina: il tracciato e la salita, disegnati da ORMA",
+  "A small clear lake with reeds on the shore, surrounded by wooded hills": "Un laghetto limpido con canne sulla riva, circondato da colline boscose",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Posina (about 537 m), where CAI path 499 begins.": "Parti dal parcheggio di Posina (circa 537 m), dove inizia il sentiero CAI 499.",
   "Follow the red and white signs for CAI path 499 towards Colletto di Posina. It reaches Colletto di Posina (about 1,056 m) after 2.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 499 in direzione Colletto di Posina. Arriva a Colletto di Posina (circa 1.056 m) dopo 2,7 km. Torna per la stessa via.",
   "CAI 499 signs from Posina; on to Colletto di Posina; back the same way.": "Segnavia CAI 499 da Posina; fino a Colletto di Posina; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Laghetto Main at Posina, near the walk": "Il Laghetto Main a Posina, vicino al percorso"
 });

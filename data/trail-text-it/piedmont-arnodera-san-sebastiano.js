@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 26% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 26% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Arnodera, Gravere, where waymarked path 831B starts": "Arnodera, Gravere, dove parte il sentiero 831B",
-  "Route map of San Sebastiano from Arnodera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Arnodera a San Sebastiano: il tracciato e la salita, disegnati da ORMA",
+  "A small hamlet among woods below rocky slopes and high mountains under clouds": "Una piccola frazione tra i boschi, sotto pendii rocciosi e alte montagne tra le nuvole",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Arnodera (Gravere), at about 704 m; there is a car park. The red and white signs for waymarked path 831B start here.": "Parti da Arnodera (Gravere), a circa 704 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 831B.",
   "Follow the signs for waymarked path 831B past San Sebastiano to San Sebastiano. Come back the same way.": "Segui i segnavia del sentiero 831B passando per San Sebastiano fino a San Sebastiano. Torna per la stessa via.",
   "Waymarked path 831B signs at Arnodera; San Sebastiano; San Sebastiano; back the same way.": "Segnavia del sentiero 831B ad Arnodera; San Sebastiano; San Sebastiano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Armona and the mountains of the Susa valley, near the walk": "Armona e le montagne della Val di Susa, vicino alla passeggiata"
 });

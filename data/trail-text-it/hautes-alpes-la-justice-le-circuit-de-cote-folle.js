@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 210 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 210 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "La Justice, Gap, where the waymarked path starts": "La Justice, Gap, dove parte il sentiero segnato",
-  "Route map of Le Circuit de Côte-Folle: its line and its climb, drawn by ORMA": "Mappa del percorso Le Circuit de Côte-Folle: il tracciato e la salita, disegnati da ORMA",
+  "A green field with a village between two small wooded hills and mountains in the distance": "Un campo verde con un villaggio tra due piccoli colli boscosi e montagne in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Justice (Gap), at about 755 m. The yellow waymarks for the waymarked path start here.": "Parti da La Justice (Gap), a circa 755 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures, past Table d'orientation, and round back to La Justice.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli, passando per Table d'orientation, e torna a La Justice.",
   "The waymarked path signs at La Justice; Table d'orientation; back to La Justice.": "Segnavia del sentiero segnato a La Justice; Table d'orientation; ritorno a La Justice.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rambaud and the Serre de Clocher, with the Montagne de Charance behind, near the walk": "Rambaud e la Serre de Clocher, con la Montagne de Charance sullo sfondo, vicino al percorso"
 });

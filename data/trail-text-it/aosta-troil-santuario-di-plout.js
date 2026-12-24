@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Troil, Saint-Marcel, where waymarked path 11C starts": "Troil, Saint-Marcel, dove parte il sentiero 11C",
-  "Route map of Santuario di Plout from Troil: its line and its climb, drawn by ORMA": "Mappa del percorso Da Troil al Santuario di Plout: il tracciato e la salita, disegnati da ORMA",
+  "A pale domed sanctuary with a columned front among green trees under a blue sky": "Un santuario chiaro con cupola e facciata a colonne tra alberi verdi sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Troil (Saint-Marcel), at about 665 m; there is a car park. The red and white signs for waymarked path 11C start here.": "Parti da Troil (Saint-Marcel), a circa 665 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 11C.",
   "Follow the signs for waymarked path 11C past Fontaney and Plout to Santuario di Plout. Come back the same way.": "Segui i segnavia del sentiero 11C passando per Fontaney e Plout fino al Santuario di Plout. Torna per la stessa via.",
   "Waymarked path 11C signs at Troil; Fontaney; Plout; Santuario di Plout; back the same way.": "Segnavia del sentiero 11C a Troil; Fontaney; Plout; Santuario di Plout; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Plout, where the walk arrives": "Il santuario di Plout, dove arriva la passeggiata"
 });

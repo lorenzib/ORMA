@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km of the waymarked path is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,2 km del sentiero segnato sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Chiesa di San Nicolò, where the waymarked path starts": "Chiesa di San Nicolò, dove parte il sentiero segnato",
-  "Route map of Castellaro loop from San Nicolò: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di Castellaro da San Nicolò: il tracciato e la salita, disegnati da ORMA",
+  "Crumbling grey stone walls on a rise, framed by shrubs under a blue sky": "Muri di pietra grigia in rovina su un’altura, tra arbusti sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Chiesa di San Nicolò. The waymarked path starts here: follow its red and white waymarks.": "Parti dalla Chiesa di San Nicolò. Il sentiero segnato parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of the waymarked path round the loop and back to Chiesa di San Nicolò.": "Segui i segnavia del sentiero segnato lungo tutto l’anello fino a tornare alla Chiesa di San Nicolò.",
   "The waymarked path waymarks from Chiesa di San Nicolò; back to Chiesa di San Nicolò.": "Segnavia del sentiero segnato dalla Chiesa di San Nicolò; ritorno alla Chiesa di San Nicolò.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Castellaro of Albisola Superiore, a rocky ruin the loop passes": "Il Castellaro di Albisola Superiore, un rudere roccioso lungo l’anello"
 });

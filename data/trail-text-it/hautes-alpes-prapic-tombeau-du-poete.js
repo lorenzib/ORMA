@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Prapic, Orcières, where the waymarked path starts": "Prapic, Orcières, dove parte il sentiero segnato",
-  "Route map of Tombeau du Poète from Prapic: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prapic a Tombeau du Poète: il tracciato e la salita, disegnati da ORMA",
+  "A small village on the floor of a green mountain valley, between wooded and grassy slopes": "Un piccolo villaggio sul fondo di una verde valle di montagna, tra versanti boscosi e prati",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prapic (Orcières), at about 1,558 m. The yellow waymarks for the waymarked path start here.": "Parti da Prapic (Orcières), a circa 1.558 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Tombeau du Poète. The path climbs about 60 m to Tombeau du Poète, at about 1,622 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Tombeau du Poète. Si sale di circa 60 m fino a Tombeau du Poète, a circa 1.622 m. Torna per la stessa via.",
   "The waymarked path signs at Prapic; Tombeau du Poète; back the same way.": "Segnavia del sentiero segnato a Prapic; Tombeau du Poète; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Prapic in its valley, where the walk starts": "Il villaggio di Prapic nella sua valle, da cui parte la passeggiata"
 });
