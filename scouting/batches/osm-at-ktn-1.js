@@ -7,87 +7,6 @@
 
 const walks = [
  {
-  "id": "maria-worth-path-w18-pyramidenkogelweg",
-  "code": "W18",
-  "rel": 10955121,
-  "pathName": "Path W18",
-  "page": "https://www.openstreetmap.org/relation/10955121",
-  "name": "Pyramidenkogelweg loop from Maria Wörth",
-  "slug": "pyramidenkogelweg-maria-worth",
-  "gloss": "path W18, a loop from Maria Wörth through woods and clearings, past Pyramidenkogel (850 m) and Sterk, and back to the start",
-  "pageName": "Maria Wörth",
-  "loop": true,
-  "quote": "Wörthersee Tourismus · Weg W18 · Pyramidenkogelweg",
-  "area": "Maria Wörth (Maria Wörth, Keutschach am See, Wörthersee)",
-  "km1": 9.2,
-  "distance": 9.2,
-  "elevation": 405,
-  "hours": "3.39",
-  "comment": "Communes: Maria Wörth, Keutschach am See. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Maria Wörth: no dog order beyond the dog tax in RIS; Keutschach am See: no dog order beyond the dog tax in RIS; LSG Pyramidenkogel: no dog clause in RIS. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Pyramidenkogel [Verordnung: LGBL. 73/1970]. Roads: 53 m of tertiary or bigger road in all, 1,719 m of quiet lanes in all; no T2 or harder grade. path W18 (Wörthersee Tourismus), in no published register: OSM hiking relation 10955121 (ref W18, operator Wörthersee Tourismus, sac_scale -), chained 9244 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 405 m up and 400 m down one way, high point 850 m. Start access: public road within 200 m (OSM). Shade 64% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Maria Wörth, where path W18 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Maria Wörth (about 445 m), where path W18 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the waymark signs for path W18 round the loop. On the way the path passes Pyramidenkogel (850 m) after about 5.6 km and Sterk after about 8.5 km. The path comes back round to Maria Wörth after 9.2 km.",
-   "switches": "W18 signs from Maria Wörth; past Pyramidenkogel; past Sterk; round to Maria Wörth."
-  },
-  "routeNumbers": "Follow the waymark signs for path W18 from Maria Wörth, round the loop past Pyramidenkogel and back to Maria Wörth.",
-  "shapeNote": "Path W18 is a waymarked loop on a stem walked both ways, from Maria Wörth kept by Wörthersee Tourismus; its mapped route carries no official length, climb or time. ORMA measured them on its OSM line: 9.2 km with 405 m of climb, about 3 h 25.",
-  "elevationText": "Measured by ORMA on the OSM line of path W18 (relation 10955121): 9.2 km with 405 m of climb, about 3 h 25 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 64,
-  "heat": "low",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "The walk crosses or briefly follows a main road (about 53 m in all): keep your dog on a short lead there",
-   "About 1.7 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Forest track, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet waymarked loop by the Wörthersee: from Maria Wörth (about 445 m) through woods and clearings, past Pyramidenkogel (850 m) and Sterk,, up to about 850 m, and back to the start.",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Maria Wörth and Keutschach am See have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
-  "tips": "Start at Maria Wörth: the loop is 9.2 km with about 405 m of climbing, about 3 h 25 in all, measured by ORMA.",
-  "desc": "Path W18, a loop from Maria Wörth through woods and clearings: 9.2 km with 405 m of climb, about 3 h 25.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Maria Wörth: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Keutschach am See: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
-   "Landschaftsschutzgebiet Pyramidenkogel (LGBl. 73/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-W18-10955121.gpx",
-   "km": 9.2,
-   "ascent": 405,
-   "time": "3:23"
-  },
-  "itName": "Anello Pyramidenkogelweg da Maria Wörth",
-  "it": {
-   "gloss": "il sentiero W18, un anello da Maria Wörth tra boschi e radure, oltre Pyramidenkogel (850 m) e oltre Sterk, e ritorno alla partenza",
-   "desc": "Il sentiero W18, un anello da Maria Wörth tra boschi e radure: 9,2 km con 405 m di dislivello, circa 3 h 25.",
-   "tips": "Parti da Maria Wörth: l’anello misura 9,2 km con circa 405 m di salita, circa 3 h 25 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo anello segnalato sul Wörthersee: da Maria Wörth (circa 445 m) tra boschi e radure, oltre Pyramidenkogel (850 m) e oltre Sterk,, fino a circa 850 m, e ritorno alla partenza.",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Maria Wörth e Keutschach am See non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
-   "startLabel": "Maria Wörth, dove inizia il sentiero W18",
-   "start": "Parti da Maria Wörth (circa 445 m), dove il sentiero W18 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia del sentiero W18 lungo l’anello. Lungo il percorso il sentiero passa per Pyramidenkogel (850 m) dopo circa 5,6 km e per Sterk dopo circa 8,5 km. Il sentiero torna a Maria Wörth dopo 9,2 km.",
-   "switches": "Segnavia W18 da Maria Wörth; oltre Pyramidenkogel; oltre Sterk; giro fino a Maria Wörth.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Il percorso attraversa o segue per breve tratto una strada principale (circa 53 m in tutto): lì tieni il cane al guinzaglio corto",
-    "Circa 1,7 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
-  },
-  "shape": "lollipop"
- },
- {
   "id": "fresach-path-1781-palnock",
   "code": "1781",
   "rel": 11960977,
@@ -2395,88 +2314,6 @@ const walks = [
   }
  },
  {
-  "id": "albeck-path-18-kruckenspitz",
-  "code": "18",
-  "rel": 4052400,
-  "pathName": "Path 18",
-  "page": "https://www.openstreetmap.org/relation/4052400",
-  "name": "Kruckenspitz loop from Hochrindl",
-  "slug": "kruckenspitz-hochrindl",
-  "gloss": "path 18, a loop from Hochrindl through woods and clearings, past Marktlhütte and Kruckenspitz (1,886 m), and back to the start",
-  "pageName": "Hochrindl",
-  "loop": true,
-  "quote": "Gemeinde Albeck · Weg 18 · Kruckenspitz",
-  "area": "Hochrindl (Albeck, Gurktal – Sirnitz)",
-  "km1": 6.8,
-  "distance": 6.8,
-  "elevation": 386,
-  "hours": "2.90",
-  "comment": "Communes: Albeck. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Albeck: no dog order beyond the dog tax in RIS. No protected area on the line (Land Kärnten INSPIRE protected sites, 24 Dec 2026). Roads: 0 m of tertiary or bigger road in all, 1,101 m of quiet lanes in all; 2.4 km OSM sac_scale mountain_hiking (T2): caution line. path 18 (Gemeinde Albeck), in no published register: OSM hiking relation 4052400 (ref 18, operator Gemeinde Albeck, sac_scale -), chained 6776 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 386 m up and 382 m down one way, high point 1872 m. Start access: public road within 200 m (OSM). Shade 51% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Hochrindl, where path 18 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Hochrindl (about 1,528 m), where path 18 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the waymark signs for path 18 round the loop. On the way the path passes Marktlhütte after about 0.5 km, Kruckenspitz (1,886 m) after about 3.0 km and Kruckenalm after about 4.1 km. The path comes back round to Hochrindl after 6.8 km.",
-   "switches": "18 signs from Hochrindl; past Marktlhütte; past Kruckenspitz; past Kruckenalm; round to Hochrindl."
-  },
-  "routeNumbers": "Follow the waymark signs for path 18 from Hochrindl, round the loop past Marktlhütte and back to Hochrindl.",
-  "shapeNote": "Path 18 is a waymarked loop from Hochrindl kept by the commune of Albeck; its mapped route carries no official length, climb or time. ORMA measured them on its OSM line: 6.8 km with 386 m of climb, about 2 h 55.",
-  "elevationText": "Measured by ORMA on the OSM line of path 18 (relation 4052400): 6.8 km with 386 m of climb, about 2 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no photo search has been done for this walk yet",
-  "shade": 51,
-  "heat": "moderate",
-  "hazards": [
-   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
-   "About 2.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "About 1.1 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there",
-   "Cows may graze around Kruckenalm in summer: keep your dog on a short lead near the herd and walk calmly past",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
-  "terrainDesc": "A quiet waymarked loop around Sirnitz, in the Gurk valley: from Hochrindl (about 1,528 m) through woods and clearings, past Marktlhütte and Kruckenspitz (1,886 m),, up to about 1,872 m, and back to the start.",
-  "waterDesc": "OpenStreetMap shows a spring at about 1.3 km from the start; check it is flowing, and bring water and a bowl for your dog. Marktlhütte serves drinks in its open season.",
-  "dogNotes": "Albeck has no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49). Keep it on a short lead near grazing cows.",
-  "tips": "Start at Hochrindl: the loop is 6.8 km with about 386 m of climbing, about 2 h 55 in all, measured by ORMA.",
-  "desc": "Path 18, a loop from Hochrindl through woods and clearings: 6.8 km with 386 m of climb, about 2 h 55.",
-  "sources": [
-   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
-   "Albeck: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)"
-  ],
-  "links": [
-   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
-  ],
-  "line": {
-   "guidefile": "osm-at-ktn-1/osm-18-4052400.gpx",
-   "km": 6.8,
-   "ascent": 386,
-   "time": "2:54"
-  },
-  "itName": "Anello Kruckenspitz da Hochrindl",
-  "it": {
-   "gloss": "il sentiero 18, un anello da Hochrindl tra boschi e radure, oltre Marktlhütte e oltre Kruckenspitz (1.886 m), e ritorno alla partenza",
-   "desc": "Il sentiero 18, un anello da Hochrindl tra boschi e radure: 6,8 km con 386 m di dislivello, circa 2 h 55.",
-   "tips": "Parti da Hochrindl: l’anello misura 6,8 km con circa 386 m di salita, circa 2 h 55 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
-   "terrainDesc": "Un tranquillo anello segnalato a Sirnitz, nella valle della Gurk: da Hochrindl (circa 1.528 m) tra boschi e radure, oltre Marktlhütte e oltre Kruckenspitz (1.886 m),, fino a circa 1.872 m, e ritorno alla partenza.",
-   "waterDesc": "OpenStreetMap indica una sorgente a circa 1,3 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane. Marktlhütte offre da bere nella stagione di apertura.",
-   "dogNotes": "Albeck non ha un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49). Tienilo al guinzaglio corto vicino alle mucche al pascolo.",
-   "startLabel": "Hochrindl, dove inizia il sentiero 18",
-   "start": "Parti da Hochrindl (circa 1.528 m), dove il sentiero 18 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia del sentiero 18 lungo l’anello. Lungo il percorso il sentiero passa per Marktlhütte dopo circa 0,5 km, per Kruckenspitz (1.886 m) dopo circa 3,0 km e per Kruckenalm dopo circa 4,1 km. Il sentiero torna a Hochrindl dopo 6,8 km.",
-   "switches": "Segnavia 18 da Hochrindl; oltre Marktlhütte; oltre Kruckenspitz; oltre Kruckenalm; giro fino a Hochrindl.",
-   "hazards": [
-    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
-    "Circa 2,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Circa 1,1 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
-    "D’estate possono pascolare mucche intorno a Kruckenalm: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "klagenfurt-am-worthersee-path-44-predigtstuhl",
   "code": "44",
   "rel": 4834647,
@@ -3095,12 +2932,91 @@ const walks = [
     "Circa 714 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
    ]
   }
+ },
+ {
+  "id": "keutschach-am-see-path-w17-pyramidenkogel",
+  "code": "W17",
+  "rel": 10955042,
+  "pathName": "Path W17",
+  "page": "https://www.openstreetmap.org/relation/10955042",
+  "name": "Pyramidenkogel from Reifnitz",
+  "slug": "pyramidenkogel-reifnitz",
+  "gloss": "path W17 from Reifnitz by the Wörthersee, up through woods and clearings, past Reitsportzentrum Reifnitz, to Pyramidenkogel, and back the same way",
+  "pageName": "Reifnitz – Pyramidenkogel",
+  "loop": false,
+  "quote": "Wörthersee Tourismus · Weg W17 · Pyramidenkogelweg Reifnitz",
+  "area": "Reifnitz – Pyramidenkogel (Keutschach am See, Maria Wörth, Wörthersee)",
+  "km1": 5.4,
+  "distance": 10.7,
+  "elevation": 424,
+  "hours": "3.81",
+  "comment": "Communes: Keutschach am See, Maria Wörth. Dog rules: Carinthia standard: lead outside villages (K-HHWS-VO § 1), lead or muzzle in busy places (K-LSiG § 8); Keutschach am See: no dog order beyond the dog tax in RIS; Maria Wörth: no dog order beyond the dog tax in RIS; LSG Pyramidenkogel: no dog clause in RIS; Natura 2000 Reifnitzbach: no dog clause. Protected areas on the line (Land Kärnten INSPIRE, 24 Dec 2026): Landschaftsschutzgebiet (LSG) - LSG Pyramidenkogel [Verordnung: LGBL. 73/1970], Natura2000-/Europaschutzgebiet - SCI - SCI Reifnitzbach [LGBL 80/2023]. Roads: 0 m of tertiary or bigger road in all, 1,926 m of quiet lanes in all; no T2 or harder grade. path W17 (Wörthersee Tourismus), in no published register: OSM hiking relation 10955042 (ref W17, operator Wörthersee Tourismus, sac_scale -), chained 5372 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 413 m up and 11 m down one way, high point 851 m. Start access: car park within 200 m (OSM). Shade 61% from OSM forest polygons. Largest overlap with a live walk 0%. No photo search done yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "The car park at Reifnitz",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at the car park at Reifnitz (about 444 m), where path W17 begins.",
+   "sequence": "Follow the waymark signs for path W17 towards Pyramidenkogel. On the way the path passes Reitsportzentrum Reifnitz after about 0.9 km. It reaches Pyramidenkogel (about 851 m) after 5.4 km. Come back the same way.",
+   "switches": "W17 signs from Reifnitz; past Reitsportzentrum Reifnitz; on to Pyramidenkogel; back the same way."
+  },
+  "routeNumbers": "Follow the waymark signs for path W17 and Pyramidenkogel from Reifnitz, and come back the same way.",
+  "shapeNote": "Path W17 is a waymarked route kept by Wörthersee Tourismus, between Reifnitz and Pyramidenkogel; its mapped route carries no official length, climb or time. ORMA walks it there and back on the same path: 10.7 km with 424 m of climb, about 3 h 50, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of path W17 (relation 10955042), between Reifnitz and Pyramidenkogel, there and back on the same path: 10.7 km with 424 m of climb in all, about 3 h 50 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no photo search has been done for this walk yet",
+  "shade": 61,
+  "heat": "low",
+  "hazards": [
+   "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle",
+   "About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
+  ],
+  "terrainType": "Forest track, with stretches of quiet lane",
+  "shadeDesc": "Shaded for more than half the walk, in the woods, with open stretches in between.",
+  "terrainDesc": "A quiet waymarked path by the Wörthersee: from Reifnitz (about 444 m) through woods and clearings, past Reitsportzentrum Reifnitz, to Pyramidenkogel (about 851 m).",
+  "waterDesc": "OpenStreetMap shows a fountain at about 0.4 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "Keutschach am See and Maria Wörth have no lead order for paths in RIS, Austria’s legal database, so ORMA’s Carinthia standard applies. Keep your dog on a lead for the whole walk and carry a muzzle: Carinthian law requires a lead at all times in hunting grounds outside villages (K-HHWS-VO § 1), and a lead or a muzzle in busy public places in the village (K-LSiG § 8). Under the Carinthian hunting law a hunting warden may kill a dog that chases game (K-JG § 49).",
+  "tips": "Start at Reifnitz: 5.4 km and about 413 m of climbing to Pyramidenkogel, then the same way back, about 3 h 50 in all, measured by ORMA.",
+  "desc": "Path W17 from Reifnitz through woods and clearings, past Reitsportzentrum Reifnitz, to Pyramidenkogel at about 851 m: 10.7 km there and back with 424 m of climb, about 3 h 50.",
+  "sources": [
+   "Kärntner Hundehaltungs- und Wildschutzverordnung (K-HHWS-VO) § 1, LGBl. 62/2025: dogs on a lead at all times, day and night, in hunting grounds outside built-up areas; Kärntner Landessicherheitsgesetz (K-LSiG) § 8: lead or muzzle in public places where many people are expected, one of the two carried elsewhere; Kärntner Jagdgesetz (K-JG) § 49 (RIS, read 24 December 2026)",
+   "Keutschach am See: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
+   "Maria Wörth: no dog order beyond the dog tax found (RIS Gemeinderecht Kärnten, full-text search for „Hund“, „Leine“ and „Maulkorb“, read 24 December 2026)",
+   "Landschaftsschutzgebiet Pyramidenkogel (LGBl. 73/1970): no dog clause in RIS, which carries the title entry only (read 24 December 2026)",
+   "Europaschutzgebiet „Reifnitzbach“ (LGBl. 80/2023): no dog clause (RIS, searched for „Hund“ and „Leine“, 24 December 2026)"
+  ],
+  "links": [
+   "https://www.ris.bka.gv.at/GeltendeFassung.wxe?Abfrage=LrK&Gesetzesnummer=20000998"
+  ],
+  "line": {
+   "guidefile": "osm-at-ktn-1/osm-W17-10955042.gpx",
+   "km": 10.7,
+   "ascent": 424,
+   "time": "3:49"
+  },
+  "itName": "Pyramidenkogel da Reifnitz",
+  "it": {
+   "gloss": "il sentiero W17 da Reifnitz sul Wörthersee, su tra boschi e radure, oltre Reitsportzentrum Reifnitz, fino a Pyramidenkogel, e ritorno per la stessa via",
+   "desc": "Il sentiero W17 da Reifnitz tra boschi e radure, oltre Reitsportzentrum Reifnitz, fino a Pyramidenkogel a circa 851 m: 10,7 km andata e ritorno con 424 m di dislivello, circa 3 h 50.",
+   "tips": "Parti da Reifnitz: 5,4 km e circa 413 m di salita fino a Pyramidenkogel, poi ritorno per la stessa via, circa 3 h 50 in tutto, misurate da ORMA.",
+   "terrainType": "Strada forestale, con tratti di stradina tranquilla",
+   "shadeDesc": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+   "terrainDesc": "Un tranquillo sentiero segnalato sul Wörthersee: da Reifnitz (circa 444 m) tra boschi e radure, oltre Reitsportzentrum Reifnitz, fino a Pyramidenkogel (circa 851 m).",
+   "waterDesc": "OpenStreetMap indica una fontana a circa 0,4 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "Keutschach am See e Maria Wörth non hanno un’ordinanza sul guinzaglio per i sentieri nel RIS, la banca dati giuridica austriaca, quindi vale lo standard ORMA per la Carinzia. Tieni il cane al guinzaglio per tutto il percorso e porta la museruola: la legge della Carinzia chiede il guinzaglio in ogni momento nelle riserve di caccia fuori dai paesi (K-HHWS-VO § 1), e guinzaglio o museruola nei luoghi pubblici affollati in paese (K-LSiG § 8). Secondo la legge della Carinzia sulla caccia, un guardiacaccia può abbattere un cane che insegue la selvaggina (K-JG § 49).",
+   "startLabel": "Il parcheggio di Reifnitz",
+   "start": "Parti dal parcheggio di Reifnitz (circa 444 m), dove inizia il sentiero W17.",
+   "sequence": "Segui i segnavia del sentiero W17 in direzione Pyramidenkogel. Lungo il percorso il sentiero passa per Reitsportzentrum Reifnitz dopo circa 0,9 km. Arriva a Pyramidenkogel (circa 851 m) dopo 5,4 km. Torna per la stessa via.",
+   "switches": "Segnavia W17 da Reifnitz; oltre Reitsportzentrum Reifnitz; fino a Pyramidenkogel; ritorno per la stessa via.",
+   "hazards": [
+    "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
+    "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
+   ]
+  }
  }
 ];
 
 module.exports = {
   batch: "OSM Austria lane, Carinthia batch 1",
-  at: "2026-12-24T13:36:00.000Z",
+  at: "2026-12-24T13:30:00.000Z",
   source: {
     portal: 'waymarked paths in Carinthia as mapped in OpenStreetMap',
     publisher: 'Austrian Alpine Club (ÖAV) sections, the Hohe Tauern National Park, tourist boards and communes of Carinthia, waymarked path network, as mapped in OpenStreetMap',
@@ -3114,6 +3030,6 @@ module.exports = {
     linkLabel: w => `${w.pathName}: ${w.pageName}`,
     header: () => "OSM Austria lane, Carinthia batch 1: waymarked paths of the Alpine Club, tourist boards and communes in the Lavanttal, on the Saualpe, in the Karawanken, the Nockberge, the Gailtal, at the Weissensee, on the Mirnock and in the upper M\u00f6lltal",
   },
-  countNote: "with 39 walks on waymarked paths in Carinthia, measured by ORMA on the OpenStreetMap line",
+  countNote: "with 38 walks on waymarked paths in Carinthia, measured by ORMA on the OpenStreetMap line",
   walks,
 };
