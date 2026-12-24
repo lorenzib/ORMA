@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-cochette-la-grande-foret",
+  "distanceKm": 5.3,
+  "ascentM": 220,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1114
+    },
+    {
+      "km": 0.4,
+      "elev": 1086
+    },
+    {
+      "km": 0.8,
+      "elev": 1061
+    },
+    {
+      "km": 1.2,
+      "elev": 1047
+    },
+    {
+      "km": 1.6,
+      "elev": 1006
+    },
+    {
+      "km": 2,
+      "elev": 1000
+    },
+    {
+      "km": 2.4,
+      "elev": 1014
+    },
+    {
+      "km": 2.6,
+      "elev": 970
+    },
+    {
+      "km": 2.8,
+      "elev": 976
+    },
+    {
+      "km": 3.2,
+      "elev": 988
+    },
+    {
+      "km": 3.6,
+      "elev": 997
+    },
+    {
+      "km": 4,
+      "elev": 1033
+    },
+    {
+      "km": 4.4,
+      "elev": 1058
+    },
+    {
+      "km": 4.8,
+      "elev": 1080
+    },
+    {
+      "km": 5.2,
+      "elev": 1106
+    },
+    {
+      "km": 5.3,
+      "elev": 1114
+    }
+  ]
+}

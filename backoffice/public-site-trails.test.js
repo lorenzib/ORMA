@@ -1108,8 +1108,14 @@ describe('the existing-site verification boundary',()=>{
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 35).
     // Then 4632 and 4630 with 16 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 36).
-    expect(catalogue).toHaveLength(4632);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4630);
+    // Then 4692 and 4690 with 60 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 9).
+    // Then 4691 and 4689 with 59 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
+    // (OSM French Alps lane, batch 9).
+    expect(catalogue).toHaveLength(4691);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4689);
   });
 
   test('requires the artwork the public trail page needs',()=>{

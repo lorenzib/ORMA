@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-montouvrard-ecurie-a-mules",
+  "distanceKm": 2.6,
+  "ascentM": 111,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 880
+    },
+    {
+      "km": 0.2,
+      "elev": 875
+    },
+    {
+      "km": 0.4,
+      "elev": 911
+    },
+    {
+      "km": 0.6,
+      "elev": 936
+    },
+    {
+      "km": 0.8,
+      "elev": 948
+    },
+    {
+      "km": 1,
+      "elev": 939
+    },
+    {
+      "km": 1.2,
+      "elev": 899
+    },
+    {
+      "km": 1.4,
+      "elev": 899
+    },
+    {
+      "km": 1.6,
+      "elev": 939
+    },
+    {
+      "km": 1.8,
+      "elev": 948
+    },
+    {
+      "km": 2,
+      "elev": 936
+    },
+    {
+      "km": 2.2,
+      "elev": 912
+    },
+    {
+      "km": 2.4,
+      "elev": 887
+    },
+    {
+      "km": 2.6,
+      "elev": 880
+    }
+  ]
+}

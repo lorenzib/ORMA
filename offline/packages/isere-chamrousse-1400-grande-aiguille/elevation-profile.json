@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-chamrousse-1400-grande-aiguille",
+  "distanceKm": 3.6,
+  "ascentM": 348,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1406
+    },
+    {
+      "km": 0.3,
+      "elev": 1480
+    },
+    {
+      "km": 0.5,
+      "elev": 1542
+    },
+    {
+      "km": 0.8,
+      "elev": 1599
+    },
+    {
+      "km": 1.1,
+      "elev": 1666
+    },
+    {
+      "km": 1.4,
+      "elev": 1716
+    },
+    {
+      "km": 1.7,
+      "elev": 1752
+    },
+    {
+      "km": 1.9,
+      "elev": 1755
+    },
+    {
+      "km": 2.2,
+      "elev": 1731
+    },
+    {
+      "km": 2.4,
+      "elev": 1680
+    },
+    {
+      "km": 2.7,
+      "elev": 1618
+    },
+    {
+      "km": 3,
+      "elev": 1564
+    },
+    {
+      "km": 3.2,
+      "elev": 1503
+    },
+    {
+      "km": 3.5,
+      "elev": 1420
+    },
+    {
+      "km": 3.6,
+      "elev": 1406
+    }
+  ]
+}
