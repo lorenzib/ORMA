@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-malga-dosso-alto-passo-di-paio",
+  "distanceKm": 4.6,
+  "ascentM": 271,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1730
+    },
+    {
+      "km": 0.4,
+      "elev": 1701
+    },
+    {
+      "km": 0.7,
+      "elev": 1721
+    },
+    {
+      "km": 1.1,
+      "elev": 1708
+    },
+    {
+      "km": 1.4,
+      "elev": 1668
+    },
+    {
+      "km": 1.8,
+      "elev": 1688
+    },
+    {
+      "km": 2,
+      "elev": 1665
+    },
+    {
+      "km": 2.1,
+      "elev": 1689
+    },
+    {
+      "km": 2.4,
+      "elev": 1680
+    },
+    {
+      "km": 2.8,
+      "elev": 1683
+    },
+    {
+      "km": 3.1,
+      "elev": 1715
+    },
+    {
+      "km": 3.5,
+      "elev": 1699
+    },
+    {
+      "km": 3.8,
+      "elev": 1709
+    },
+    {
+      "km": 4.2,
+      "elev": 1704
+    },
+    {
+      "km": 4.5,
+      "elev": 1705
+    },
+    {
+      "km": 4.6,
+      "elev": 1730
+    }
+  ]
+}

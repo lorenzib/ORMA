@@ -496,6 +496,11 @@
       "dogRules": [
         "stelvio-zones-a-b"
       ]
+    },
+    "lombardy-san-martino-serravalle-rocca-di-serravalle": {
+      "dogRules": [
+        "stelvio-zones-a-b"
+      ]
     }
   },
   "checked": [

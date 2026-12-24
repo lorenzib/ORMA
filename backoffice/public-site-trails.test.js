@@ -1108,8 +1108,17 @@ describe('the existing-site verification boundary',()=>{
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 35).
     // Then 4632 and 4630 with 16 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 36).
-    expect(catalogue).toHaveLength(4632);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4630);
+    // Then 4657 and 4655 with 25 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 29).
+    // Then 4660 and 4658 with 3 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 37).
+    // Then 4690 and 4688 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Roya, the Préalpes d’Azur,
+    // Haute-Provence, the Var and the Calanques.
+    // Then 4696 and 4694 with 6 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    expect(catalogue).toHaveLength(4696);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4694);
   });
 
   test('requires the artwork the public trail page needs',()=>{

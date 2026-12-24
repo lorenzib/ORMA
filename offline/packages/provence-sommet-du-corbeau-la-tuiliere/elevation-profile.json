@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-sommet-du-corbeau-la-tuiliere",
+  "distanceKm": 10.2,
+  "ascentM": 672,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 852
+    },
+    {
+      "km": 0.8,
+      "elev": 990
+    },
+    {
+      "km": 1.6,
+      "elev": 1150
+    },
+    {
+      "km": 2.4,
+      "elev": 1252
+    },
+    {
+      "km": 2.9,
+      "elev": 1382
+    },
+    {
+      "km": 3.2,
+      "elev": 1351
+    },
+    {
+      "km": 3.9,
+      "elev": 1287
+    },
+    {
+      "km": 4.7,
+      "elev": 1328
+    },
+    {
+      "km": 5.5,
+      "elev": 1328
+    },
+    {
+      "km": 6.3,
+      "elev": 1287
+    },
+    {
+      "km": 7,
+      "elev": 1350
+    },
+    {
+      "km": 7.8,
+      "elev": 1252
+    },
+    {
+      "km": 8.7,
+      "elev": 1150
+    },
+    {
+      "km": 9.4,
+      "elev": 1011
+    },
+    {
+      "km": 10.1,
+      "elev": 861
+    },
+    {
+      "km": 10.2,
+      "elev": 852
+    }
+  ]
+}

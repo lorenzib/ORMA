@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baresi-passo-del-vendulo",
+  "distanceKm": 4,
+  "ascentM": 308,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 914
+    },
+    {
+      "km": 0.3,
+      "elev": 1029
+    },
+    {
+      "km": 0.6,
+      "elev": 1079
+    },
+    {
+      "km": 0.9,
+      "elev": 1163
+    },
+    {
+      "km": 1.2,
+      "elev": 1175
+    },
+    {
+      "km": 1.6,
+      "elev": 1120
+    },
+    {
+      "km": 1.9,
+      "elev": 1119
+    },
+    {
+      "km": 2.1,
+      "elev": 1118
+    },
+    {
+      "km": 2.4,
+      "elev": 1126
+    },
+    {
+      "km": 2.7,
+      "elev": 1162
+    },
+    {
+      "km": 3,
+      "elev": 1180
+    },
+    {
+      "km": 3.3,
+      "elev": 1105
+    },
+    {
+      "km": 3.6,
+      "elev": 1060
+    },
+    {
+      "km": 3.9,
+      "elev": 949
+    },
+    {
+      "km": 4,
+      "elev": 914
+    }
+  ]
+}
