@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.10338,
     "lng": 11.116178,
-    "label": "Sasso di Bibbio, where path 427A starts"
+    "label": "Faggio di San Giuseppe, where path 427A starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Sasso di Bibbio to Faggio di San Giuseppe": "Da Sasso di Bibbio a Faggio di San Giuseppe",
-    "Sasso di Bibbio, where path 427A starts": "Sasso di Bibbio, dove parte il sentiero 427A",
+    "Faggio di San Giuseppe to Sasso di Bibbio": "Da Faggio di San Giuseppe al Sasso di Bibbio",
+    "Faggio di San Giuseppe, where path 427A starts": "Faggio di San Giuseppe, dove parte il sentiero 427A",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }
