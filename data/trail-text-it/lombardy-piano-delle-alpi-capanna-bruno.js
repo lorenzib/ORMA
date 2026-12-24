@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Piano delle Alpi, Cerano d'Intelvi, where waymarked path 946 starts": "Piano delle Alpi, Cerano d'Intelvi, dove parte il sentiero 946",
-  "Route map of Capanna Bruno from Piano delle Alpi: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Piano delle Alpi alla Capanna Bruno: il tracciato e la salita, disegnati da ORMA",
+  "A grassy slope looking over wooded hills to a lake and distant mountain ranges": "Un pendio erboso che guarda su colline boscose, un lago e lontane catene montuose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piano delle Alpi (Cerano d'Intelvi), at about 972 m. The red and white signs for waymarked path 946 start here.": "Parti dal Piano delle Alpi (Cerano d'Intelvi), a circa 972 m. Qui partono i segnavia bianco-rossi del sentiero 946.",
   "Follow the signs for waymarked path 946 past Bolla di Ermogna, Ermogna and 3 Crus to Capanna Bruno. Come back the same way.": "Segui i segnavia del sentiero 946 passando per Bolla di Ermogna, Ermogna e 3 Crus fino alla Capanna Bruno. Torna per la stessa via.",
   "Waymarked path 946 signs at Piano delle Alpi; Bolla di Ermogna; Ermogna; 3 Crus; Capanna Bruno; back the same way.": "Segnavia del sentiero 946 al Piano delle Alpi; Bolla di Ermogna; Ermogna; 3 Crus; Capanna Bruno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the 3 Crus near Capanna Bruno, on the walk": "Il panorama dai 3 Crus vicino a Capanna Bruno, lungo la camminata"
 });

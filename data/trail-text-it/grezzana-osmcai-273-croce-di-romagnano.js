@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "Tenda di Azzago, where CAI path 273 begins": "Tenda di Azzago, dove inizia il sentiero CAI 273",
-  "Route map of Croce di Romagnano from Tenda di Azzago: its line and its climb, drawn by ORMA": "Mappa del percorso Croce di Romagnano da Tenda di Azzago: il tracciato e la salita, disegnati da ORMA",
+  "A small pale chapel on a lawn with autumn woods behind": "Una piccola cappella chiara su un prato, con boschi autunnali alle spalle",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Tenda di Azzago (about 485 m), where CAI path 273 begins by the road; park with care where parking is allowed.": "Parti da Tenda di Azzago (circa 485 m), dove il sentiero CAI 273 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 273 towards Croce di Romagnano. It reaches Croce di Romagnano (about 746 m) after 5.9 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 273 in direzione della Croce di Romagnano. Arriva alla Croce di Romagnano (circa 746 m) dopo 5,9 km. Torna per la stessa via.",
   "CAI 273 signs from Tenda di Azzago; on to Croce di Romagnano; back the same way.": "Segnavia CAI 273 da Tenda di Azzago; fino alla Croce di Romagnano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Santa Viola above Grezzana, near the walk": "La chiesetta di Santa Viola sopra Grezzana, vicino alla passeggiata"
 });

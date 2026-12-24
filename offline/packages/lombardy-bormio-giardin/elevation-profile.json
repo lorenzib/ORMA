@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bormio-giardin",
+  "distanceKm": 7.6,
+  "ascentM": 464,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1222
+    },
+    {
+      "km": 0.6,
+      "elev": 1282
+    },
+    {
+      "km": 1.2,
+      "elev": 1392
+    },
+    {
+      "km": 1.8,
+      "elev": 1450
+    },
+    {
+      "km": 2.3,
+      "elev": 1543
+    },
+    {
+      "km": 2.9,
+      "elev": 1573
+    },
+    {
+      "km": 3.4,
+      "elev": 1572
+    },
+    {
+      "km": 4,
+      "elev": 1533
+    },
+    {
+      "km": 4.5,
+      "elev": 1582
+    },
+    {
+      "km": 5.1,
+      "elev": 1545
+    },
+    {
+      "km": 5.7,
+      "elev": 1460
+    },
+    {
+      "km": 6.3,
+      "elev": 1419
+    },
+    {
+      "km": 6.8,
+      "elev": 1331
+    },
+    {
+      "km": 7.4,
+      "elev": 1229
+    },
+    {
+      "km": 7.6,
+      "elev": 1222
+    }
+  ]
+}

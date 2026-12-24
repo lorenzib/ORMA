@@ -1,0 +1,16 @@
+// piedmont-parrocchia-santa-margherita-raina in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path V31 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina, and back the same way": "il sentiero V31 da Parrocchia Santa Margherita nel bosco passando per Parrocchia Santa Margherita, Caculat, Frazione Croce e San Grato fino a Raina, e ritorno per la stessa via",
+  "Waymarked path V31 from Parrocchia Santa Margherita up through the woods past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina, and back the same way: 14.2 km there and back with 474 m of climb, about 4 h 50.": "Il sentiero V31 da Parrocchia Santa Margherita nel bosco passando per Parrocchia Santa Margherita, Caculat, Frazione Croce e San Grato fino a Raina, e ritorno per la stessa via: 14,2 km andata e ritorno con 474 m di dislivello, circa 4 h 50.",
+  "Start at Parrocchia Santa Margherita: 7.1 km and about 434 m up to Raina, then the same way back, about 4 h 50 in all, measured by ORMA. Part shaded, part open.": "Parti da Parrocchia Santa Margherita: 7,1 km e circa 434 m di salita fino a Raina, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 43% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 43% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Parrocchia Santa Margherita, Paesana, where waymarked path V31 starts": "Parrocchia Santa Margherita, Paesana, dove parte il sentiero V31",
+  "Route map of Raina from Parrocchia Santa Margherita: its line and its climb, drawn by ORMA": "Mappa del percorso Da Parrocchia Santa Margherita a Raina: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Parrocchia Santa Margherita (Paesana), at about 606 m. The red and white signs for waymarked path V31 start here.": "Parti da Parrocchia Santa Margherita (Paesana), a circa 606 m. Qui partono i segnavia bianco-rossi del sentiero V31.",
+  "Follow the signs for waymarked path V31 past Parrocchia Santa Margherita, Caculat, Frazione Croce and San Grato to Raina. Come back the same way.": "Segui i segnavia del sentiero V31 passando per Parrocchia Santa Margherita, Caculat, Frazione Croce e San Grato fino a Raina. Torna per la stessa via.",
+  "Waymarked path V31 signs at Parrocchia Santa Margherita; Parrocchia Santa Margherita; Caculat; Frazione Croce; San Grato; Raina; back the same way.": "Segnavia del sentiero V31 a Parrocchia Santa Margherita; Parrocchia Santa Margherita; Caculat; Frazione Croce; San Grato; Raina; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

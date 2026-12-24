@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-baita-san-gemolo-cappella-s-maria-della-croce",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.4,
+    "ascentM": 285,
+    "highestPointM": 641,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.879731,
+    "lng": 8.836833,
+    "label": "Baita San Gemolo, Valganna, where waymarked path 476 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "The path crosses or follows a road for about 100 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Cappella S. Maria della Croce from Baita San Gemolo": "Dalla Baita San Gemolo alla Cappella S. Maria della Croce",
+    "Baita San Gemolo, Valganna, where waymarked path 476 starts": "Baita San Gemolo, Valganna, dove parte il sentiero 476",
+    "The path crosses or follows a road for about 100 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

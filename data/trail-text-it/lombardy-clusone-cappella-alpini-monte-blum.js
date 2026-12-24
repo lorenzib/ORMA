@@ -1,0 +1,16 @@
+// lombardy-clusone-cappella-alpini-monte-blum in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path TdP from Clusone up across open slopes and pastures past Oratorio di San Luigi Gonzaga and Oratorio dei Disciplini to Cappella Alpini Monte Blum, and back the same way": "il sentiero CAI TdP da Clusone su pendii aperti e pascoli passando per Oratorio di San Luigi Gonzaga e Oratorio dei Disciplini fino alla Cappella Alpini Monte Blum, e ritorno per la stessa via",
+  "CAI path TdP from Clusone up across open slopes and pastures past Oratorio di San Luigi Gonzaga and Oratorio dei Disciplini to Cappella Alpini Monte Blum, and back the same way: 10.4 km there and back with 629 m of climb, about 4 h 40.": "Il sentiero CAI TdP da Clusone su pendii aperti e pascoli passando per Oratorio di San Luigi Gonzaga e Oratorio dei Disciplini fino alla Cappella Alpini Monte Blum, e ritorno per la stessa via: 10,4 km andata e ritorno con 629 m di dislivello, circa 4 h 40.",
+  "Start at Clusone: 5.2 km and about 629 m up to Cappella Alpini Monte Blum, then the same way back, about 4 h 40 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Clusone: 5,2 km e circa 629 m di salita fino alla Cappella Alpini Monte Blum, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 2.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Mountain path": "Sentiero di montagna",
+  "Clusone, where CAI path TdP starts": "Clusone, dove parte il sentiero CAI TdP",
+  "Route map of Cappella Alpini Monte Blum from Clusone: its line and its climb, drawn by ORMA": "Mappa del percorso Da Clusone alla Cappella Alpini Monte Blum: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Clusone, at about 630 m. The red and white signs for CAI path TdP start here.": "Parti da Clusone, a circa 630 m. Qui partono i segnavia bianco-rossi del sentiero CAI TdP.",
+  "Follow the signs for CAI path TdP past Oratorio di San Luigi Gonzaga and Oratorio dei Disciplini to Cappella Alpini Monte Blum. Come back the same way.": "Segui i segnavia del sentiero CAI TdP passando per Oratorio di San Luigi Gonzaga e Oratorio dei Disciplini fino alla Cappella Alpini Monte Blum. Torna per la stessa via.",
+  "CAI path TdP signs at Clusone; Oratorio di San Luigi Gonzaga; Oratorio dei Disciplini; Cappella Alpini Monte Blum; back the same way.": "Segnavia del sentiero CAI TdP a Clusone; Oratorio di San Luigi Gonzaga; Oratorio dei Disciplini; Cappella Alpini Monte Blum; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

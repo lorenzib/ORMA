@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-la-pratolina-chiesa-di-san-rocco",
+  "distanceKm": 10.1,
+  "ascentM": 540,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 766
+    },
+    {
+      "km": 0.4,
+      "elev": 812
+    },
+    {
+      "km": 0.8,
+      "elev": 792
+    },
+    {
+      "km": 1.5,
+      "elev": 724
+    },
+    {
+      "km": 2.3,
+      "elev": 717
+    },
+    {
+      "km": 3.1,
+      "elev": 707
+    },
+    {
+      "km": 3.8,
+      "elev": 637
+    },
+    {
+      "km": 4.6,
+      "elev": 655
+    },
+    {
+      "km": 5,
+      "elev": 574
+    },
+    {
+      "km": 5.2,
+      "elev": 590
+    },
+    {
+      "km": 6,
+      "elev": 625
+    },
+    {
+      "km": 6.8,
+      "elev": 679
+    },
+    {
+      "km": 7.5,
+      "elev": 725
+    },
+    {
+      "km": 8.3,
+      "elev": 720
+    },
+    {
+      "km": 9.1,
+      "elev": 792
+    },
+    {
+      "km": 9.8,
+      "elev": 793
+    },
+    {
+      "km": 10.1,
+      "elev": 766
+    }
+  ]
+}

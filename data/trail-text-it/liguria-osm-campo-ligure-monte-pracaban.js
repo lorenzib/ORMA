@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Campo Ligure, where path 215 starts": "Campo Ligure, dove parte il sentiero 215",
-  "Route map of Campo Ligure to Monte Pracaban: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campo Ligure al Monte Pracaban: il tracciato e la salita, disegnati da ORMA",
+  "A stone cairn topped by a small cross on a rocky summit, with hills on the horizon": "Un ometto di pietre sormontato da una piccola croce su una cima rocciosa, con colline all’orizzonte",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Campo Ligure. Path 215 starts here: follow its red and white waymarks.": "Parti dal Campo Ligure. Il sentiero 215 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 215 to Monte Pracaban. Come back the same way.": "Segui i segnavia del sentiero 215 fino al Monte Pracaban. Torna per la stessa via.",
   "Path 215 waymarks from Campo Ligure; Monte Pracaban; back the same way.": "Segnavia del sentiero 215 dal Campo Ligure; Monte Pracaban; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The summit cairn on Monte Pracaban, where the walk leads": "L’ometto di pietre in vetta al Monte Pracaban, dove porta la camminata"
 });

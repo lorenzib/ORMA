@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 840 m is a narrower mountain path (graded T2): wear proper shoes and keep your dog close": "Circa 840 m sono un sentiero di montagna più stretto (T2): porta scarpe adatte e tieni il cane vicino",
   "Paths and hamlet lanes": "Sentieri e stradine di frazione",
   "The village centre of Mund": "Il centro di Mund",
-  "Route map of From Mund down to the rock chapel of Gstein: its line and its climb, drawn by ORMA": "Mappa del percorso Da Mund giù alla cappella nella roccia di Gstein: il tracciato e la salita, disegnati da ORMA",
+  "A steep mountainside with bare, burnt forest above a green valley floor with villages": "Un ripido versante con bosco spoglio e bruciato sopra un fondovalle verde con paesi",
   "Mostly open on the sunny slopes, with some forest near Gstein.": "Per lo più aperto sui pendii soleggiati, con un po’ di bosco vicino a Gstein.",
   "Start in the village centre of Mund, the saffron village above Brig (PostBus from Brig or Visp to Mund).": "Parti dal centro di Mund, il paese dello zafferano sopra Briga (AutoPostale da Briga o Visp fino a Mund).",
   "From Mund walk down by the hamlet of Warbflie to the Gstein, where the pilgrimage chapel hides beneath a huge overhanging boulder topped by an eight-metre wooden cross. Then climb back up through the hamlets to Mund.": "Da Mund scendi per la frazione di Warbflie fino al Gstein, dove la cappella di pellegrinaggio si nasconde sotto un enorme masso sporgente sormontato da una croce di legno alta otto metri. Poi risali tra le frazioni fino a Mund.",
   "From Mund down by Warbflie to the Gstein chapel; back up through Unner Warbflie to Mund.": "Da Mund giù per Warbflie fino alla cappella di Gstein; risalita per Unner Warbflie fino a Mund.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Eyholz forest slopes above the Rhône valley, near the walk": "I versanti del bosco di Eyholz sopra la valle del Rodano, vicino alla passeggiata"
 });

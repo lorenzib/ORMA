@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-colle-scravaion-giogo-di-toirano",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.14,
+    "ascentM": 456,
+    "highestPointM": 966,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.159513,
+    "lng": 8.120522,
+    "label": "Colle Scravaion, where path AV12 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.4 km of path AV12 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The path crosses or briefly follows a road (about 140 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Colle Scravaion to Giogo di Toirano": "Da Colle Scravaion al Giogo di Toirano",
+    "Colle Scravaion, where path AV12 starts": "Colle Scravaion, dove parte il sentiero AV12",
+    "About 0.4 km of path AV12 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,4 km del sentiero AV12 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The path crosses or briefly follows a road (about 140 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 140 m): lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Cagiogno, Premia, where waymarked path G32 starts": "Cagiogno, Premia, dove parte il sentiero G32",
-  "Route map of Rifugio Monte Zeus from Cagiogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cagiogno al Rifugio Monte Zeus: il tracciato e la salita, disegnati da ORMA",
+  "A round arcaded chapel with a stone roof on a green bank below mountains": "Una cappella rotonda con arcate e tetto in pietra su un prato verde sotto le montagne",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cagiogno (Premia), at about 739 m. The red and white signs for waymarked path G32 start here.": "Parti da Cagiogno (Premia), a circa 739 m. Qui partono i segnavia bianco-rossi del sentiero G32.",
   "Follow the signs for waymarked path G32 past Cascata Rio Alba and Oratorio Beata Vergine Immacolata to Rifugio Monte Zeus. Come back the same way.": "Segui i segnavia del sentiero G32 passando per Cascata Rio Alba e Oratorio Beata Vergine Immacolata fino al Rifugio Monte Zeus. Torna per la stessa via.",
   "Waymarked path G32 signs at Cagiogno; Cascata Rio Alba; Oratorio Beata Vergine Immacolata; Rifugio Monte Zeus; back the same way.": "Segnavia del sentiero G32 a Cagiogno; Cascata Rio Alba; Oratorio Beata Vergine Immacolata; Rifugio Monte Zeus; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of the Beata Vergine Immacolata at Crego, beside the walk": "L’oratorio della Beata Vergine Immacolata a Crego, accanto al percorso"
 });

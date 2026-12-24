@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "San Bernardo, Valduggia, where waymarked path 760 starts": "San Bernardo, Valduggia, dove parte il sentiero 760",
-  "Route map of Piana della Sella from San Bernardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Bernardo alla Piana della Sella: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a stone-tiled roof half hidden by green trees": "Una piccola cappella bianca con il tetto in pietra, seminascosta da alberi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at San Bernardo (Valduggia), at about 594 m. The red and white signs for waymarked path 760 start here.": "Parti da San Bernardo (Valduggia), a circa 594 m. Qui partono i segnavia bianco-rossi del sentiero 760.",
   "Follow the signs for waymarked path 760 past Oratorio di San Bernardo, Oratorio di San Rocco, Torchio and Rastiglione to Piana della Sella. Come back the same way.": "Segui i segnavia del sentiero 760 passando per Oratorio di San Bernardo, Oratorio di San Rocco, Torchio e Rastiglione fino alla Piana della Sella. Torna per la stessa via.",
   "Waymarked path 760 signs at San Bernardo; Oratorio di San Bernardo; Oratorio di San Rocco; Torchio; Rastiglione; Piana della Sella; back the same way.": "Segnavia del sentiero 760 a San Bernardo; Oratorio di San Bernardo; Oratorio di San Rocco; Torchio; Rastiglione; Piana della Sella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Bernardo, where the walk starts": "L’oratorio di San Bernardo, da dove parte la passeggiata"
 });

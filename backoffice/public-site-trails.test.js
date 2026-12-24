@@ -1098,11 +1098,25 @@ describe('the existing-site verification boundary',()=>{
     // Then 4504 and 4502 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in Haute-Provence, the Haut-Var, the
     // Verdon and the Sainte-Victoire.
-    // Then 4534 and 4532 with more walks in Provence & Côte d’Azur: day
+    // Then 4537 and 4535 with 33 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 33).
+    // Then 4552 and 4550 with Ligurian walks on the waymarked paths of the
+    // regional path register.
+    // Then 4606 and 4604 with 54 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 34).
+    // Then 4616 and 4614 with 10 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 35).
+    // Then 4632 and 4630 with 16 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 36).
+    // Then 4657 and 4655 with 25 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 29).
+    // Then 4660 and 4658 with 3 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 37).
+    // Then 4690 and 4688 with more walks in Provence & Côte d’Azur: day
     // stretches of the GR routes in the Roya, the Préalpes d’Azur,
     // Haute-Provence, the Var and the Calanques.
-    expect(catalogue).toHaveLength(4534);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4532);
+    expect(catalogue).toHaveLength(4690);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4688);
   });
 
   test('requires the artwork the public trail page needs',()=>{

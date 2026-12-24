@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Santa Maria, Curino, where waymarked path M51 starts": "Santa Maria, Curino, dove parte il sentiero M51",
-  "Route map of Respauro from Santa Maria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santa Maria a Respauro: il tracciato e la salita, disegnati da ORMA",
+  "A stone church with a tall bell tower and a portico below wooded hills and a cloudy sky": "Una chiesa in pietra con un alto campanile e un portico sotto colline boscose e un cielo nuvoloso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Santa Maria (Curino), at about 494 m. The red and white signs for waymarked path M51 start here.": "Parti da Santa Maria (Curino), a circa 494 m. Qui partono i segnavia bianco-rossi del sentiero M51.",
   "Follow the signs for waymarked path M51 past Ortovivaro to Respauro. Come back the same way.": "Segui i segnavia del sentiero M51 passando per Ortovivaro fino a Respauro. Torna per la stessa via.",
   "Waymarked path M51 signs at Santa Maria; Ortovivaro; Respauro; back the same way.": "Segnavia del sentiero M51 a Santa Maria; Ortovivaro; Respauro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Maria at Curino, where the walk starts": "La chiesa di Santa Maria a Curino, da dove parte la passeggiata"
 });

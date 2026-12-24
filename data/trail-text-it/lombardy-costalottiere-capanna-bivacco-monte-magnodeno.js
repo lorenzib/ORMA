@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Costalottiere, Erve, where waymarked path 835 starts": "Costalottiere, Erve, dove parte il sentiero 835",
-  "Route map of Capanna Bivacco Monte Magnodeno from Costalottiere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Costalottiere alla Capanna Bivacco Monte Magnodeno: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel on a rocky spur with a wooded mountainside behind it": "Una piccola cappella bianca su uno sperone roccioso, con un versante boscoso alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Costalottiere (Erve), at about 613 m. The red and white signs for waymarked path 835 start here.": "Parti da Costalottiere (Erve), a circa 613 m. Qui partono i segnavia bianco-rossi del sentiero 835.",
   "Follow the signs for waymarked path 835 past Bivacco Magnodeno to Capanna Bivacco Monte Magnodeno. Come back the same way.": "Segui i segnavia del sentiero 835 passando per Bivacco Magnodeno fino alla Capanna Bivacco Monte Magnodeno. Torna per la stessa via.",
   "Waymarked path 835 signs at Costalottiere; Bivacco Magnodeno; Capanna Bivacco Monte Magnodeno; back the same way.": "Segnavia del sentiero 835 a Costalottiere; Bivacco Magnodeno; Capanna Bivacco Monte Magnodeno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The small chapel of the Madonna del Corno above Erve, near the walk": "La cappelletta della Madonna del Corno, sopra Erve, vicino al percorso"
 });

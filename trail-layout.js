@@ -6,12 +6,14 @@
    This file only moves the page's existing parts; every script that fills
    them still finds them by id. It runs straight after the page markup, before
    the page's other scripts, so the first paint is already in this order.
-   The app (html.orma-app) keeps its own trail layout and is left alone. */
+   The app (html.orma-app) keeps its own top of the page and takes the four
+   cards only. */
 (function () {
   'use strict';
   var root = document.documentElement;
   var page = document.querySelector('.td2');
-  if (!page || root.classList.contains('orma-app')) return;
+  if (!page) return;
+  var APP = root.classList.contains('orma-app');
 
   var $ = function (id) { return document.getElementById(id); };
   var tr = function (key, fallback) {
@@ -21,7 +23,12 @@
   };
   var PHONE = window.matchMedia ? window.matchMedia('(max-width:980px)') : { matches: false };
 
-  root.classList.add('tl-d');
+  // The app keeps its own top of the page (app-trail.js: big map, Photo/Map
+  // switch) and takes only the four cards below (audit, 20 Dec 2026: the
+  // app's trail page was one 4,400 px scroll while the website had tabs).
+  root.classList.add(APP ? 'tl-app' : 'tl-d');
+  var rating = $('heroRating');
+  if (!APP) {
 
   // ---- 1. Map on top, photo as a tile on it ----
   var mapCard = page.querySelector('.td2-mapcard');
@@ -60,10 +67,22 @@
   back.setAttribute('aria-label', tr('page.trail.backToExplore', 'Back to Explore'));
   back.innerHTML = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="m11 6-6 6 6 6"/></svg>';
   ($('trailMapBox') || mapCard || band).appendChild(back);
-  back.addEventListener('click', function () {
+  back.addEventListener('click', function (event) {
     var crumb = $('tdBreadcrumb');
     var href = crumb && crumb.getAttribute('href');
     if (href && !/^browse-trails\.html(?:[?#]|$)/.test(href)) back.setAttribute('href', href);
+    // Arrived from the very page the arrow goes to: step back in history, so
+    // the list opens where it was left, not at the top (audit, 20 Dec 2026).
+    try {
+      if (!document.referrer || history.length < 2) return;
+      var from = new URL(document.referrer);
+      var to = new URL(back.getAttribute('href'), location.href);
+      var same = function (p) { return p.replace(/index\.html$/, ''); };
+      if (from.origin === location.origin && same(from.pathname) === same(to.pathname) && from.search === to.search) {
+        event.preventDefault();
+        history.back();
+      }
+    } catch (error) {}
   });
 
   tile.addEventListener('click', function () {
@@ -108,7 +127,6 @@
   // ---- 2. One quiet line under the title (option A, 5 Dec 2026) ----
   // The rating, "Verified", the risk and the season used to be pills above
   // the title. They now share one line of plain text under it.
-  var rating = $('heroRating');
   var titleRow = page.querySelector('.td2-title-row');
   var tags = page.querySelector('.td2-hero .td2-tags');
   if (tags && titleRow) titleRow.parentNode.insertBefore(tags, titleRow.nextSibling);
@@ -148,6 +166,8 @@
     new MutationObserver(checkGloss).observe(gloss, { attributes: true, attributeFilter: ['hidden'], childList: true, characterData: true, subtree: true });
     if (window.ResizeObserver) new ResizeObserver(checkGloss).observe(gloss);
     checkGloss();
+  }
+
   }
 
   // ---- 3. Four cards switched by a menu ----

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 30% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 30% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Poggio dei Tigli, Colazza, where waymarked path VE5 starts": "Poggio dei Tigli, Colazza, dove parte il sentiero VE5",
-  "Route map of Alpe del Bosco from Poggio dei Tigli: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Poggio dei Tigli all’Alpe del Bosco: il tracciato e la salita, disegnati da ORMA",
+  "A stone church with a columned porch and bell tower on a green lawn under a blue sky": "Una chiesa in pietra con portico a colonne e campanile su un prato verde sotto un cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Poggio dei Tigli (Colazza), at about 466 m. The red and white signs for waymarked path VE5 start here.": "Parti dal Poggio dei Tigli (Colazza), a circa 466 m. Qui partono i segnavia bianco-rossi del sentiero VE5.",
   "Follow the signs for waymarked path VE5 past Oratorio di San Bernardo, Chiesa dell'Immacolata and La Rana to Alpe del Bosco. Come back the same way.": "Segui i segnavia del sentiero VE5 passando per Oratorio di San Bernardo, Chiesa dell'Immacolata e La Rana fino all’Alpe del Bosco. Torna per la stessa via.",
   "Waymarked path VE5 signs at Poggio dei Tigli; Oratorio di San Bernardo; Chiesa dell'Immacolata; La Rana; Alpe del Bosco; back the same way.": "Segnavia del sentiero VE5 al Poggio dei Tigli; Oratorio di San Bernardo; Chiesa dell'Immacolata; La Rana; Alpe del Bosco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Maria Assunta at Ghevio, near the walk": "La chiesa di Santa Maria Assunta a Ghevio, vicino al percorso"
 });
