@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Castello di Pontechianale, Pontechianale, where waymarked path U54A starts": "Castello di Pontechianale, Pontechianale, dove parte il sentiero U54A",
-  "Route map of Lago artificiale di Castello from Castello di Pontechianale: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Castello di Pontechianale al Lago artificiale di Castello: il tracciato e la salita, disegnati da ORMA",
+  "A deep blue lake between wooded and grassy slopes, with rocky mountains behind": "Un lago blu intenso tra pendii boscosi e prativi, con montagne rocciose sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Castello di Pontechianale (Pontechianale), at about 1,591 m. The red and white signs for waymarked path U54A start here.": "Parti dal Castello di Pontechianale (Pontechianale), a circa 1.591 m. Qui partono i segnavia bianco-rossi del sentiero U54A.",
   "Follow the signs for waymarked path U54A past Cappella dell'Assunta to Lago artificiale di Castello. Come back the same way.": "Segui i segnavia del sentiero U54A passando per Cappella dell'Assunta fino al Lago artificiale di Castello. Torna per la stessa via.",
   "Waymarked path U54A signs at Castello di Pontechianale; Cappella dell'Assunta; Lago artificiale di Castello; back the same way.": "Segnavia del sentiero U54A al Castello di Pontechianale; Cappella dell'Assunta; Lago artificiale di Castello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lake at Pontechianale that the walk reaches, with the mountains of the Varaita valley": "Il lago di Pontechianale, meta della passeggiata, con le montagne della Valle Varaita"
 });

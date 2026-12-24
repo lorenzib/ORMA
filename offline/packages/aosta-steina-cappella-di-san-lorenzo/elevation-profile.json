@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-steina-cappella-di-san-lorenzo",
+  "distanceKm": 9.6,
+  "ascentM": 727,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1318
+    },
+    {
+      "km": 0.7,
+      "elev": 1439
+    },
+    {
+      "km": 1.5,
+      "elev": 1624
+    },
+    {
+      "km": 2.2,
+      "elev": 1836
+    },
+    {
+      "km": 2.9,
+      "elev": 1874
+    },
+    {
+      "km": 3.7,
+      "elev": 1920
+    },
+    {
+      "km": 4.4,
+      "elev": 2019
+    },
+    {
+      "km": 4.8,
+      "elev": 2045
+    },
+    {
+      "km": 5,
+      "elev": 2031
+    },
+    {
+      "km": 5.7,
+      "elev": 1957
+    },
+    {
+      "km": 6.4,
+      "elev": 1886
+    },
+    {
+      "km": 7.2,
+      "elev": 1854
+    },
+    {
+      "km": 7.9,
+      "elev": 1704
+    },
+    {
+      "km": 8.6,
+      "elev": 1492
+    },
+    {
+      "km": 9.3,
+      "elev": 1337
+    },
+    {
+      "km": 9.6,
+      "elev": 1318
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+// aosta-courmayeur-rifugio-le-randonneur in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Courmayeur up across open slopes and pastures past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur, and back the same way": "il sentiero segnato da Courmayeur su pendii aperti e pascoli passando per Chiesa di San Pantaleone e Plan Chécrouit fino al Rifugio le Randonneur, e ritorno per la stessa via",
+  "The waymarked path from Courmayeur up across open slopes and pastures past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur, and back the same way: 10.4 km there and back with 755 m of climb, about 5 h 20.": "Il sentiero segnato da Courmayeur su pendii aperti e pascoli passando per Chiesa di San Pantaleone e Plan Chécrouit fino al Rifugio le Randonneur, e ritorno per la stessa via: 10,4 km andata e ritorno con 755 m di dislivello, circa 5 h 20.",
+  "Start at Courmayeur: 5.2 km and about 714 m up to Rifugio le Randonneur, then the same way back, about 5 h 20 in all, measured by ORMA. The top is at about 1,897 m, where snow lies late: a walk for summer and early autumn.": "Parti da Courmayeur: 5,2 km e circa 714 m di salita fino al Rifugio le Randonneur, poi ritorno per la stessa via, circa 5 h 20 in tutto, misurati da ORMA. Il punto più alto è a circa 1.897 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 4.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Courmayeur, where the waymarked path starts": "Courmayeur, dove parte il sentiero segnato",
+  "Route map of Rifugio le Randonneur from Courmayeur: its line and its climb, drawn by ORMA": "Mappa del percorso Da Courmayeur al Rifugio le Randonneur: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Courmayeur, at about 1,223 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Courmayeur, a circa 1.223 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chiesa di San Pantaleone e Plan Chécrouit fino al Rifugio le Randonneur. Torna per la stessa via.",
+  "The waymarked path signs at Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; back the same way.": "Segnavia del sentiero segnato a Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; ritorno per la stessa via.",
+  "Drinking water": "Acqua potabile",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

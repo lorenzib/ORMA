@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track, with stretches of quiet lane": "Strada forestale, con tratti di stradina tranquilla",
   "The car park at Centro Sci Fondo Regole": "Il parcheggio di Centro Sci Fondo Regole",
-  "Route map of Bait del Prinz from Centro Sci Fondo Regole: its line and its climb, drawn by ORMA": "Mappa del percorso Bait del Prinz da Centro Sci Fondo Regole: il tracciato e la salita, disegnati da ORMA",
+  "A wide green meadow ringed by a dark spruce forest under a blue sky": "Un ampio prato verde circondato da un fitto bosco di abeti sotto un cielo azzurro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Centro Sci Fondo Regole (about 1,299 m), where SAT path 514 begins.": "Parti dal parcheggio di Centro Sci Fondo Regole (circa 1.299 m), dove inizia il sentiero SAT 514.",
   "Follow the red and white signs for SAT path 514 towards Bait del Prinz. On the way the path passes Rifugio le Regole after about 2.5 km. It reaches Bait del Prinz (about 1,542 m) after 7.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 514 in direzione del Bait del Prinz. Lungo il percorso il sentiero passa per il Rifugio le Regole dopo circa 2,5 km. Arriva al Bait del Prinz (circa 1.542 m) dopo 7,3 km. Torna per la stessa via.",
   "SAT 514 signs from Centro Sci Fondo Regole; past Rifugio le Regole; on to Bait del Prinz; back the same way.": "Segnavia SAT 514 da Centro Sci Fondo Regole; oltre il Rifugio le Regole; fino al Bait del Prinz; ritorno per la stessa via.",
   "Sorgente Vel": "Sorgente Vel",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows of the Regole above Sarnonico": "I prati delle Regole sopra Sarnonico"
 });

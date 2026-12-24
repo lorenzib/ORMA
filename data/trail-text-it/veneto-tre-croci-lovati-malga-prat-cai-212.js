@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Keep away from the edge of the old quarry with your dog": "Stai lontano con il cane dal bordo della vecchia cava",
   "Steep CAI woodland path and forest track": "Ripido sentiero CAI nel bosco e strada forestale",
   "The hamlet of Lovati (about 947 m) above Campodalbero, Crespadoro, the published start": "La contrada Lovati (circa 947 m) sopra Campodalbero, Crespadoro, la partenza indicata",
-  "Route map of Lovati di Campodalbero to above Malga Prat (CAI 212): its line and its climb, drawn by ORMA": "Mappa del percorso Catena delle Tre Croci, sentiero CAI 212: da Lovati a Malga Prat: il tracciato e la salita, disegnati da ORMA",
+  "A grassy path through a bright green wood, with a red and white CAI sign on a post": "Un sentiero erboso in un bosco verde luminoso, con un cartello CAI bianco e rosso su un palo",
   "Mostly shaded in the beech and mixed woods of the Vaio Fontana Fredda.": "Quasi tutto all’ombra nei boschi di faggi e misti del Vaio Fontana Fredda.",
   "Start at the hamlet of Lovati (about 947 m) above Campodalbero, in the upper Valle del Chiampo, where CAI Vicenza starts path 212.": "Parti dalla contrada Lovati (circa 947 m) sopra Campodalbero, nell’alta Valle del Chiampo, dove il CAI di Vicenza fa partire il sentiero 212.",
   "From Lovati path 212 goes down to about 898 m to cross the torrent and path 208 (about 30 minutes). From there it climbs steeply through the Vaio Fontana Fredda and past an old quarry to meet paths 206 and 209 above Malga Prat, where the published line ends. Come back the same way.": "Da Lovati il sentiero 212 scende a circa 898 m ad attraversare il torrente e il sentiero 208 (circa 30 minuti). Da lì sale ripido attraverso il Vaio Fontana Fredda e oltre una vecchia cava fino ai sentieri 206 e 209 sopra Malga Prat, dove termina la traccia pubblicata. Torna per la stessa via.",
   "Path 212 down from Lovati across the torrent and path 208; steeply up the Vaio Fontana Fredda past the old quarry; to paths 206 and 209 above Malga Prat; back the same way.": "Sentiero 212 giù da Lovati oltre il torrente e il sentiero 208; ripido su per il Vaio Fontana Fredda oltre la vecchia cava; fino ai sentieri 206 e 209 sopra Malga Prat; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The woodland path on CAI 212 near Tre Croci": "Il sentiero nel bosco sul CAI 212 vicino a Tre Croci"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-margherita-la-pritta",
+  "distanceKm": 5.9,
+  "ascentM": 276,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 540
+    },
+    {
+      "km": 0.5,
+      "elev": 599
+    },
+    {
+      "km": 0.9,
+      "elev": 687
+    },
+    {
+      "km": 1.4,
+      "elev": 780
+    },
+    {
+      "km": 1.8,
+      "elev": 818
+    },
+    {
+      "km": 2.2,
+      "elev": 806
+    },
+    {
+      "km": 2.5,
+      "elev": 824
+    },
+    {
+      "km": 2.7,
+      "elev": 812
+    },
+    {
+      "km": 3.1,
+      "elev": 810
+    },
+    {
+      "km": 3.5,
+      "elev": 814
+    },
+    {
+      "km": 4,
+      "elev": 808
+    },
+    {
+      "km": 4.4,
+      "elev": 798
+    },
+    {
+      "km": 4.9,
+      "elev": 708
+    },
+    {
+      "km": 5.3,
+      "elev": 620
+    },
+    {
+      "km": 5.7,
+      "elev": 555
+    },
+    {
+      "km": 5.9,
+      "elev": 540
+    }
+  ]
+}

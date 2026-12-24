@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-haut-montsalier-banon",
+  "distanceKm": 5.2,
+  "ascentM": 166,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 775
+    },
+    {
+      "km": 0.4,
+      "elev": 783
+    },
+    {
+      "km": 0.9,
+      "elev": 829
+    },
+    {
+      "km": 1.2,
+      "elev": 850
+    },
+    {
+      "km": 1.6,
+      "elev": 832
+    },
+    {
+      "km": 2,
+      "elev": 838
+    },
+    {
+      "km": 2.4,
+      "elev": 871
+    },
+    {
+      "km": 2.6,
+      "elev": 892
+    },
+    {
+      "km": 2.8,
+      "elev": 871
+    },
+    {
+      "km": 3.2,
+      "elev": 838
+    },
+    {
+      "km": 3.6,
+      "elev": 832
+    },
+    {
+      "km": 4,
+      "elev": 850
+    },
+    {
+      "km": 4.4,
+      "elev": 804
+    },
+    {
+      "km": 4.8,
+      "elev": 784
+    },
+    {
+      "km": 4.9,
+      "elev": 772
+    },
+    {
+      "km": 5.1,
+      "elev": 775
+    },
+    {
+      "km": 5.2,
+      "elev": 775
+    }
+  ]
+}

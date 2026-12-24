@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-eissart-fau",
+  "distanceKm": 8.9,
+  "ascentM": 739,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 936
+    },
+    {
+      "km": 0.7,
+      "elev": 1103
+    },
+    {
+      "km": 1.4,
+      "elev": 1293
+    },
+    {
+      "km": 2.1,
+      "elev": 1384
+    },
+    {
+      "km": 2.2,
+      "elev": 1399
+    },
+    {
+      "km": 2.7,
+      "elev": 1373
+    },
+    {
+      "km": 3.4,
+      "elev": 1313
+    },
+    {
+      "km": 4.1,
+      "elev": 1311
+    },
+    {
+      "km": 4.8,
+      "elev": 1284
+    },
+    {
+      "km": 5.5,
+      "elev": 1317
+    },
+    {
+      "km": 6.1,
+      "elev": 1384
+    },
+    {
+      "km": 6.8,
+      "elev": 1397
+    },
+    {
+      "km": 7.5,
+      "elev": 1321
+    },
+    {
+      "km": 8.2,
+      "elev": 1127
+    },
+    {
+      "km": 8.8,
+      "elev": 936
+    },
+    {
+      "km": 8.9,
+      "elev": 936
+    }
+  ]
+}

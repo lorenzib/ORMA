@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chateau-des-graves-le-riau-jabron",
+  "distanceKm": 14.8,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 888
+    },
+    {
+      "km": 1.1,
+      "elev": 1007
+    },
+    {
+      "km": 2.3,
+      "elev": 960
+    },
+    {
+      "km": 3.4,
+      "elev": 890
+    },
+    {
+      "km": 4.5,
+      "elev": 771
+    },
+    {
+      "km": 5.6,
+      "elev": 639
+    },
+    {
+      "km": 6.7,
+      "elev": 628
+    },
+    {
+      "km": 7.9,
+      "elev": 629
+    },
+    {
+      "km": 8,
+      "elev": 628
+    },
+    {
+      "km": 9,
+      "elev": 660
+    },
+    {
+      "km": 10.1,
+      "elev": 754
+    },
+    {
+      "km": 11.2,
+      "elev": 887
+    },
+    {
+      "km": 12.3,
+      "elev": 949
+    },
+    {
+      "km": 13.3,
+      "elev": 1048
+    },
+    {
+      "km": 13.5,
+      "elev": 1046
+    },
+    {
+      "km": 14.6,
+      "elev": 898
+    },
+    {
+      "km": 14.8,
+      "elev": 888
+    }
+  ]
+}

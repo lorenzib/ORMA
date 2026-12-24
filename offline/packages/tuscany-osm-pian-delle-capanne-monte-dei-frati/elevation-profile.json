@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-pian-delle-capanne-monte-dei-frati",
+  "distanceKm": 3.7,
+  "ascentM": 334,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1035
+    },
+    {
+      "km": 0.3,
+      "elev": 1078
+    },
+    {
+      "km": 0.6,
+      "elev": 1130
+    },
+    {
+      "km": 0.9,
+      "elev": 1211
+    },
+    {
+      "km": 1.1,
+      "elev": 1286
+    },
+    {
+      "km": 1.4,
+      "elev": 1334
+    },
+    {
+      "km": 1.7,
+      "elev": 1369
+    },
+    {
+      "km": 1.8,
+      "elev": 1378
+    },
+    {
+      "km": 2,
+      "elev": 1371
+    },
+    {
+      "km": 2.2,
+      "elev": 1342
+    },
+    {
+      "km": 2.5,
+      "elev": 1291
+    },
+    {
+      "km": 2.8,
+      "elev": 1215
+    },
+    {
+      "km": 3.1,
+      "elev": 1143
+    },
+    {
+      "km": 3.4,
+      "elev": 1080
+    },
+    {
+      "km": 3.6,
+      "elev": 1046
+    },
+    {
+      "km": 3.7,
+      "elev": 1035
+    }
+  ]
+}

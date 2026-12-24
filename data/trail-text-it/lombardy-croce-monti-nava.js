@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Croce, Menaggio, where the waymarked path starts": "Croce, Menaggio, dove parte il sentiero segnato",
-  "Route map of Monti Nava from Croce: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Croce ai Monti Nava: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with stone steps on a hillside with bare trees and a blue sky": "Una piccola cappella bianca con gradini in pietra su un pendio con alberi spogli e cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Croce (Menaggio), at about 395 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti dalla Croce (Menaggio), a circa 395 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Chiesa dei Santi Pietro e Paolo, Chiesetta Madonna delle Grazie, Bocchetta di Nava and Monti di Nava to Monti Nava. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chiesa dei Santi Pietro e Paolo, Chiesetta Madonna delle Grazie, Bocchetta di Nava e Monti di Nava fino ai Monti Nava. Torna per la stessa via.",
   "The waymarked path signs at Croce; Chiesa dei Santi Pietro e Paolo; Chiesetta Madonna delle Grazie; Bocchetta di Nava; Monti di Nava; Monti Nava; back the same way.": "Segnavia del sentiero segnato alla Croce; Chiesa dei Santi Pietro e Paolo; Chiesetta Madonna delle Grazie; Bocchetta di Nava; Monti di Nava; Monti Nava; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna delle Grazie at Paullo, beside the walk": "La chiesetta della Madonna delle Grazie a Paullo, accanto al percorso"
 });

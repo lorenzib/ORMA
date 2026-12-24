@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 190 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 190 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "San Carlo di Cese, where path 203 starts": "San Carlo di Cese, dove parte il sentiero 203",
-  "Route map of San Carlo di Cese to Monte Penello: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Carlo di Cese al Monte Penello: il tracciato e la salita, disegnati da ORMA",
+  "A path winding up a grassy rounded hilltop under a pale summer sky": "Un sentiero che sale serpeggiando su una cima tondeggiante ed erbosa sotto un cielo estivo chiaro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Carlo di Cese. Path 203 starts here: follow its red and white waymarks.": "Parti da San Carlo di Cese. Il sentiero 203 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 203 to Monte Penello. Come back the same way.": "Segui i segnavia del sentiero 203 fino al Monte Penello. Torna per la stessa via.",
   "Path 203 waymarks from San Carlo di Cese; Monte Penello; back the same way.": "Segnavia del sentiero 203 da San Carlo di Cese; Monte Penello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path up the grassy top of Monte Penello": "Il sentiero sulla cima erbosa del Monte Penello"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-rocci-rivinin",
+  "distanceKm": 4.8,
+  "ascentM": 368,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 748
+    },
+    {
+      "km": 0.4,
+      "elev": 802
+    },
+    {
+      "km": 0.7,
+      "elev": 921
+    },
+    {
+      "km": 1.1,
+      "elev": 996
+    },
+    {
+      "km": 1.5,
+      "elev": 1021
+    },
+    {
+      "km": 1.8,
+      "elev": 1039
+    },
+    {
+      "km": 2.2,
+      "elev": 1080
+    },
+    {
+      "km": 2.4,
+      "elev": 1115
+    },
+    {
+      "km": 2.5,
+      "elev": 1094
+    },
+    {
+      "km": 2.9,
+      "elev": 1046
+    },
+    {
+      "km": 3.2,
+      "elev": 1030
+    },
+    {
+      "km": 3.6,
+      "elev": 1019
+    },
+    {
+      "km": 3.9,
+      "elev": 953
+    },
+    {
+      "km": 4.3,
+      "elev": 829
+    },
+    {
+      "km": 4.7,
+      "elev": 765
+    },
+    {
+      "km": 4.8,
+      "elev": 748
+    }
+  ]
+}

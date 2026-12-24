@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-casteldelfino-punto-panoramico",
+  "distanceKm": 4.8,
+  "ascentM": 534,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1294
+    },
+    {
+      "km": 0.4,
+      "elev": 1280
+    },
+    {
+      "km": 0.5,
+      "elev": 1269
+    },
+    {
+      "km": 0.7,
+      "elev": 1284
+    },
+    {
+      "km": 1.1,
+      "elev": 1394
+    },
+    {
+      "km": 1.5,
+      "elev": 1467
+    },
+    {
+      "km": 1.8,
+      "elev": 1620
+    },
+    {
+      "km": 2.2,
+      "elev": 1693
+    },
+    {
+      "km": 2.4,
+      "elev": 1760
+    },
+    {
+      "km": 2.5,
+      "elev": 1698
+    },
+    {
+      "km": 2.9,
+      "elev": 1634
+    },
+    {
+      "km": 3.2,
+      "elev": 1529
+    },
+    {
+      "km": 3.6,
+      "elev": 1419
+    },
+    {
+      "km": 4,
+      "elev": 1319
+    },
+    {
+      "km": 4.4,
+      "elev": 1270
+    },
+    {
+      "km": 4.7,
+      "elev": 1285
+    },
+    {
+      "km": 4.8,
+      "elev": 1294
+    }
+  ]
+}

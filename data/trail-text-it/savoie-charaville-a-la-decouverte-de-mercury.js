@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 140 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 140 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Charaville, Mercury, where the waymarked path starts": "Charaville, Mercury, dove parte il sentiero segnato",
-  "Route map of À la découverte de Mercury: its line and its climb, drawn by ORMA": "Mappa del percorso À la découverte de Mercury: il tracciato e la salita, disegnati da ORMA",
+  "A narrow lane between leafy green trees and grassy banks in summer sunshine": "Una stradina stretta tra alberi verdi e frondosi e scarpate erbose al sole d’estate",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Charaville (Mercury), at about 420 m. The yellow waymarks for the waymarked path start here.": "Parti da Charaville (Mercury), a circa 420 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path through woods and clearings, past Le Pont de l'Etanche, Le Cruet, Chevron and Église de la Chaire-de-Saint-Pierre, and round back to Charaville.": "Segui i segnavia del sentiero segnato tra boschi e radure, passando per Le Pont de l'Etanche, Le Cruet, Chevron e Église de la Chaire-de-Saint-Pierre, e torna a Charaville.",
   "The waymarked path signs at Charaville; Le Pont de l'Etanche; Le Cruet; Chevron; Église de la Chaire-de-Saint-Pierre; back to Charaville.": "Segnavia del sentiero segnato a Charaville; Le Pont de l'Etanche; Le Cruet; Chevron; Église de la Chaire-de-Saint-Pierre; ritorno a Charaville.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The quiet lane through the woods above Mercury": "La stradina tranquilla nel bosco sopra Mercury"
 });

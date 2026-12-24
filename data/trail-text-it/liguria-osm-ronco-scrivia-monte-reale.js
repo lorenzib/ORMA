@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Ronco Scrivia, where path 506 starts": "Ronco Scrivia, dove parte il sentiero 506",
-  "Route map of Ronco Scrivia to Monte Reale: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ronco Scrivia al Monte Reale: il tracciato e la salita, disegnati da ORMA",
+  "A town along a river in a deep green valley, seen from a wooded summit": "Un paese lungo un fiume in una profonda valle verde, visto da una cima boscosa",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ronco Scrivia. Path 506 starts here: follow its red and white waymarks.": "Parti da Ronco Scrivia. Il sentiero 506 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 506 to Monte Reale. Come back the same way.": "Segui i segnavia del sentiero 506 fino al Monte Reale. Torna per la stessa via.",
   "Path 506 waymarks from Ronco Scrivia; Monte Reale; back the same way.": "Segnavia del sentiero 506 da Ronco Scrivia; Monte Reale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ronco Scrivia from Monte Reale": "Ronco Scrivia dal Monte Reale"
 });

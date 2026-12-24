@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-villeneuve-proraye",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.4,
+    "ascentM": 679,
+    "highestPointM": 1347,
+    "expectedDuration": "4 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 14
+  },
+  "trailhead": {
+    "lat": 45.702481,
+    "lng": 7.207372,
+    "label": "Villeneuve, where waymarked path 1 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7013525,
+      "lng": 7.2064512,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7022447,
+      "lng": 7.2073896,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.702976,
+      "lng": 7.2089221,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7030507,
+      "lng": 7.209122,
+      "label": "Fontanile fluviale",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7026697,
+      "lng": 7.206396,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6993895,
+      "lng": 7.2089261,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6983776,
+      "lng": 7.2052821,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6976137,
+      "lng": 7.2044258,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6968611,
+      "lng": 7.2124825,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6952261,
+      "lng": 7.2156538,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.6928458,
+      "lng": 7.2218592,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Prorayé from Villeneuve": "Da Villeneuve a Prorayé",
+    "Villeneuve, where waymarked path 1 starts": "Villeneuve, dove parte il sentiero 1",
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

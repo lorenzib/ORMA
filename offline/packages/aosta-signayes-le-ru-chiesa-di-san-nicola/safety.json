@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-signayes-le-ru-chiesa-di-san-nicola",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 354,
+    "highestPointM": 1044,
+    "expectedDuration": "2 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 45.747974,
+    "lng": 7.318172,
+    "label": "Signayes-Le Ru, Aosta / Aoste, where waymarked path 7 starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7616052,
+      "lng": 7.2999378,
+      "label": "Fontana di Excenex",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7612239,
+      "lng": 7.2999607,
+      "label": "Excenex",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "The path crosses or follows a road for about 270 m in all: lead on there.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Chiesa di San Nicola from Signayes-Le Ru": "Da Signayes-Le Ru alla Chiesa di San Nicola",
+    "Signayes-Le Ru, Aosta / Aoste, where waymarked path 7 starts": "Signayes-Le Ru, Aosta / Aoste, dove parte il sentiero 7",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "The path crosses or follows a road for about 270 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 270 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

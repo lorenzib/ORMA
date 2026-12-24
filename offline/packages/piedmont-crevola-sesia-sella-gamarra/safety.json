@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crevola-sesia-sella-gamarra",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 7.5,
+    "ascentM": 726,
+    "highestPointM": 1194,
+    "expectedDuration": "4 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 97
+  },
+  "trailhead": {
+    "lat": 45.807866,
+    "lng": 8.256446,
+    "label": "Crevola Sesia, Varallo, where waymarked path 601 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 7.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sella Gamarra from Crevola Sesia": "Da Crevola Sesia alla Sella Gamarra",
+    "Crevola Sesia, Varallo, where waymarked path 601 starts": "Crevola Sesia, Varallo, dove parte il sentiero 601",
+    "About 7.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 7,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

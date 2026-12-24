@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-capoli-cortia",
+  "distanceKm": 6.8,
+  "ascentM": 264,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 754
+    },
+    {
+      "km": 0.5,
+      "elev": 708
+    },
+    {
+      "km": 1,
+      "elev": 741
+    },
+    {
+      "km": 1.6,
+      "elev": 732
+    },
+    {
+      "km": 2.1,
+      "elev": 753
+    },
+    {
+      "km": 2.5,
+      "elev": 782
+    },
+    {
+      "km": 2.6,
+      "elev": 778
+    },
+    {
+      "km": 3.1,
+      "elev": 717
+    },
+    {
+      "km": 3.4,
+      "elev": 680
+    },
+    {
+      "km": 3.5,
+      "elev": 695
+    },
+    {
+      "km": 4.1,
+      "elev": 757
+    },
+    {
+      "km": 4.6,
+      "elev": 766
+    },
+    {
+      "km": 5.1,
+      "elev": 753
+    },
+    {
+      "km": 5.6,
+      "elev": 731
+    },
+    {
+      "km": 6.1,
+      "elev": 722
+    },
+    {
+      "km": 6.7,
+      "elev": 737
+    },
+    {
+      "km": 6.8,
+      "elev": 754
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-dossi-ranina",
+  "distanceKm": 6,
+  "ascentM": 531,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 365
+    },
+    {
+      "km": 0.5,
+      "elev": 359
+    },
+    {
+      "km": 0.9,
+      "elev": 406
+    },
+    {
+      "km": 1.4,
+      "elev": 465
+    },
+    {
+      "km": 1.8,
+      "elev": 541
+    },
+    {
+      "km": 2.3,
+      "elev": 691
+    },
+    {
+      "km": 2.7,
+      "elev": 818
+    },
+    {
+      "km": 3,
+      "elev": 894
+    },
+    {
+      "km": 3.1,
+      "elev": 862
+    },
+    {
+      "km": 3.6,
+      "elev": 749
+    },
+    {
+      "km": 4,
+      "elev": 572
+    },
+    {
+      "km": 4.5,
+      "elev": 492
+    },
+    {
+      "km": 4.9,
+      "elev": 410
+    },
+    {
+      "km": 5.4,
+      "elev": 379
+    },
+    {
+      "km": 5.6,
+      "elev": 352
+    },
+    {
+      "km": 5.8,
+      "elev": 364
+    },
+    {
+      "km": 6,
+      "elev": 365
+    }
+  ]
+}

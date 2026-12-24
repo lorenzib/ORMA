@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-ferriere-lago-bino",
+  "distanceKm": 14.9,
+  "ascentM": 704,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 630
+    },
+    {
+      "km": 1.1,
+      "elev": 697
+    },
+    {
+      "km": 2.3,
+      "elev": 808
+    },
+    {
+      "km": 3.4,
+      "elev": 966
+    },
+    {
+      "km": 4.6,
+      "elev": 1095
+    },
+    {
+      "km": 5.7,
+      "elev": 1124
+    },
+    {
+      "km": 6.8,
+      "elev": 1204
+    },
+    {
+      "km": 7.4,
+      "elev": 1318
+    },
+    {
+      "km": 7.7,
+      "elev": 1270
+    },
+    {
+      "km": 8.9,
+      "elev": 1121
+    },
+    {
+      "km": 10,
+      "elev": 1112
+    },
+    {
+      "km": 11.1,
+      "elev": 1009
+    },
+    {
+      "km": 12.3,
+      "elev": 844
+    },
+    {
+      "km": 13.4,
+      "elev": 721
+    },
+    {
+      "km": 14.5,
+      "elev": 636
+    },
+    {
+      "km": 14.9,
+      "elev": 630
+    }
+  ]
+}

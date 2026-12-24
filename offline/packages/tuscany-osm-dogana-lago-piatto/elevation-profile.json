@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-dogana-lago-piatto",
+  "distanceKm": 13.5,
+  "ascentM": 712,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1081
+    },
+    {
+      "km": 1,
+      "elev": 1177
+    },
+    {
+      "km": 2.1,
+      "elev": 1336
+    },
+    {
+      "km": 3.1,
+      "elev": 1425
+    },
+    {
+      "km": 4.1,
+      "elev": 1500
+    },
+    {
+      "km": 5.1,
+      "elev": 1592
+    },
+    {
+      "km": 6.2,
+      "elev": 1679
+    },
+    {
+      "km": 6.8,
+      "elev": 1791
+    },
+    {
+      "km": 7,
+      "elev": 1739
+    },
+    {
+      "km": 8.1,
+      "elev": 1618
+    },
+    {
+      "km": 9.1,
+      "elev": 1521
+    },
+    {
+      "km": 10.1,
+      "elev": 1452
+    },
+    {
+      "km": 11.1,
+      "elev": 1352
+    },
+    {
+      "km": 12.2,
+      "elev": 1242
+    },
+    {
+      "km": 13.2,
+      "elev": 1114
+    },
+    {
+      "km": 13.5,
+      "elev": 1081
+    }
+  ]
+}

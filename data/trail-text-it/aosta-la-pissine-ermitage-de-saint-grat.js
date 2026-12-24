@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "La Pissine, Charvensod, where waymarked path 14I starts": "La Pissine, Charvensod, dove parte il sentiero 14I",
-  "Route map of Ermitage de Saint-Grat from La Pissine: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Pissine a Ermitage de Saint-Grat: il tracciato e la salita, disegnati da ORMA",
+  "A steep green pasture with scattered boulders and a fir wood above the Aosta valley": "Un ripido pascolo verde con massi sparsi e un bosco di abeti sopra la valle d'Aosta",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Pissine (Charvensod), at about 1,312 m; there is a car park. The red and white signs for waymarked path 14I start here.": "Parti da La Pissine (Charvensod), a circa 1.312 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 14I.",
   "Follow the signs for waymarked path 14I past Lezeres, Ausilieré, Chevrère and Combatissière to Ermitage de Saint-Grat. Come back the same way.": "Segui i segnavia del sentiero 14I passando per Lezeres, Ausilieré, Chevrère e Combatissière fino all’Eremo di San Grato. Torna per la stessa via.",
   "Waymarked path 14I signs at La Pissine; Lezeres; Ausilieré; Chevrère; Combatissière; Ermitage de Saint-Grat; back the same way.": "Segnavia del sentiero 14I a La Pissine; Lezeres; Ausilieré; Chevrère; Combatissière; Eremo di San Grato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pasture above Charvensod": "Pascolo sopra Charvensod"
 });

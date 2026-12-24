@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-langra-grangia-dell-orgiera",
+  "distanceKm": 6.8,
+  "ascentM": 649,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 982
+    },
+    {
+      "km": 0.5,
+      "elev": 1051
+    },
+    {
+      "km": 1.1,
+      "elev": 1113
+    },
+    {
+      "km": 1.5,
+      "elev": 1173
+    },
+    {
+      "km": 2.1,
+      "elev": 1337
+    },
+    {
+      "km": 2.6,
+      "elev": 1444
+    },
+    {
+      "km": 3.1,
+      "elev": 1514
+    },
+    {
+      "km": 3.4,
+      "elev": 1631
+    },
+    {
+      "km": 3.5,
+      "elev": 1570
+    },
+    {
+      "km": 4,
+      "elev": 1487
+    },
+    {
+      "km": 4.5,
+      "elev": 1380
+    },
+    {
+      "km": 5.1,
+      "elev": 1229
+    },
+    {
+      "km": 5.6,
+      "elev": 1137
+    },
+    {
+      "km": 6.1,
+      "elev": 1067
+    },
+    {
+      "km": 6.6,
+      "elev": 999
+    },
+    {
+      "km": 6.8,
+      "elev": 982
+    }
+  ]
+}

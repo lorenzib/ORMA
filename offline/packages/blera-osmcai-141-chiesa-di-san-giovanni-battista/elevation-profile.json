@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "blera-osmcai-141-chiesa-di-san-giovanni-battista",
+  "distanceKm": 5.7,
+  "ascentM": 76,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 254
+    },
+    {
+      "km": 0.4,
+      "elev": 260
+    },
+    {
+      "km": 0.9,
+      "elev": 292
+    },
+    {
+      "km": 1.3,
+      "elev": 300
+    },
+    {
+      "km": 1.8,
+      "elev": 312
+    },
+    {
+      "km": 2.2,
+      "elev": 330
+    },
+    {
+      "km": 2.7,
+      "elev": 337
+    },
+    {
+      "km": 2.9,
+      "elev": 338
+    },
+    {
+      "km": 3.1,
+      "elev": 335
+    },
+    {
+      "km": 3.5,
+      "elev": 330
+    },
+    {
+      "km": 3.9,
+      "elev": 312
+    },
+    {
+      "km": 4.4,
+      "elev": 300
+    },
+    {
+      "km": 4.8,
+      "elev": 292
+    },
+    {
+      "km": 5.2,
+      "elev": 262
+    },
+    {
+      "km": 5.5,
+      "elev": 248
+    },
+    {
+      "km": 5.6,
+      "elev": 263
+    },
+    {
+      "km": 5.7,
+      "elev": 254
+    }
+  ]
+}

@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "The car park at Gardecia": "Il parcheggio di Gardecia",
-  "Route map of Rifugio Paul Preuss from Gardecia: its line and its climb, drawn by ORMA": "Mappa del percorso Rifugio Paul Preuss da Gardecia: il tracciato e la salita, disegnati da ORMA",
+  "A white mountain hut with green shutters at the foot of huge grey Catinaccio cliffs": "Un rifugio bianco con le imposte verdi ai piedi delle enormi pareti grigie del Catinaccio",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Gardecia (about 1,954 m), where SAT path 546 begins.": "Parti dal parcheggio di Gardecia (circa 1.954 m), dove inizia il sentiero SAT 546.",
   "Follow the red and white signs for SAT path 546 towards Rifugio Paul Preuss. It reaches Rifugio Paul Preuss (about 2,229 m) after 2.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 546 in direzione del Rifugio Paul Preuss. Arriva al Rifugio Paul Preuss (circa 2.229 m) dopo 2,0 km. Torna per la stessa via.",
   "SAT 546 signs from Gardecia; on to Rifugio Paul Preuss; back the same way.": "Segnavia SAT 546 da Gardecia; fino al Rifugio Paul Preuss; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Stella Alpina at Gardecia": "Il Rifugio Stella Alpina a Gardecia"
 });

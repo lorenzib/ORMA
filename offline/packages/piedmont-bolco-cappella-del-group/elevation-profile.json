@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bolco-cappella-del-group",
+  "distanceKm": 7.7,
+  "ascentM": 737,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 802
+    },
+    {
+      "km": 0.6,
+      "elev": 911
+    },
+    {
+      "km": 1.2,
+      "elev": 1042
+    },
+    {
+      "km": 1.8,
+      "elev": 1125
+    },
+    {
+      "km": 2.3,
+      "elev": 1162
+    },
+    {
+      "km": 2.9,
+      "elev": 1359
+    },
+    {
+      "km": 3.5,
+      "elev": 1502
+    },
+    {
+      "km": 3.8,
+      "elev": 1539
+    },
+    {
+      "km": 4,
+      "elev": 1523
+    },
+    {
+      "km": 4.6,
+      "elev": 1394
+    },
+    {
+      "km": 5.2,
+      "elev": 1216
+    },
+    {
+      "km": 5.7,
+      "elev": 1146
+    },
+    {
+      "km": 6.3,
+      "elev": 1086
+    },
+    {
+      "km": 6.9,
+      "elev": 938
+    },
+    {
+      "km": 7.5,
+      "elev": 842
+    },
+    {
+      "km": 7.7,
+      "elev": 802
+    }
+  ]
+}

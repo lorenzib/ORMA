@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-pian-delle-capanne-monte-dei-frati",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.68,
+    "ascentM": 334,
+    "highestPointM": 1378,
+    "expectedDuration": "2 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 50
+  },
+  "trailhead": {
+    "lat": 43.65119,
+    "lng": 12.151239,
+    "label": "Pian delle Capanne, where path 808A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-19"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian delle Capanne to Monte dei Frati": "Da Pian delle Capanne al Monte dei Frati",
+    "Pian delle Capanne, where path 808A starts": "Pian delle Capanne, dove parte il sentiero 808A",
+    "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
+  }
+}

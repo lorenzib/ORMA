@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-passo-della-forcella-passo-delle-lame",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 13.6,
+    "ascentM": 675,
+    "highestPointM": 1304,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 96
+  },
+  "trailhead": {
+    "lat": 44.4627,
+    "lng": 9.335275,
+    "label": "Passo della Forcella, where path AV32 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 6.8 km of path AV32 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo della Forcella to Passo delle Lame": "Da Passo della Forcella al Passo delle Lame",
+    "Passo della Forcella, where path AV32 starts": "Passo della Forcella, dove parte il sentiero AV32",
+    "About 6.8 km of path AV32 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 6,8 km del sentiero AV32 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
+  }
+}

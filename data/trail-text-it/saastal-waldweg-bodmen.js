@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Panoramabrücke is a suspension bridge high over the gorge: keep your dog close on it": "Il Panoramabrücke è un ponte sospeso alto sopra la gola: tieni il cane vicino",
   "Wide forest track": "Ampia strada forestale",
   "The Panoramabrücke at the south end of Saas-Fee": "Il Panoramabrücke all’estremità sud di Saas-Fee",
-  "Route map of Through the Bodmen larch forest from Saas-Fee to Saas-Almagell: its line and its climb, drawn by ORMA": "Mappa del percorso Nel bosco di larici di Bodmen da Saas-Fee a Saas-Almagell: il tracciato e la salita, disegnati da ORMA",
+  "A footpath leading past chalets and spruces towards white glaciers on the peaks above": "Un sentiero che passa tra chalet e abeti verso i ghiacciai bianchi sulle cime sopra",
   "Almost all in the shade of the larch forest.": "Quasi tutto all’ombra del bosco di larici.",
   "Start at the Panoramabrücke at the south end of Saas-Fee, a few minutes from the bus terminal.": "Parti dal Panoramabrücke all’estremità sud di Saas-Fee, a pochi minuti dal terminal degli autobus.",
   "Cross the Panoramabrücke over the gorge and turn north-east straight after it on a lane that is still asphalt. The forest track goes gently through the larch forest, with views of Saas-Grund and the valley, to the Waldhaus Bodmen with its small animal zoo, and on down to the Webstube at the bridge in Saas-Almagell. Walk back the same way.": "Attraversa il Panoramabrücke sopra la gola e subito dopo gira verso nord-est su una stradina ancora asfaltata. La strada forestale corre dolce nel bosco di larici, con viste su Saas-Grund e sulla valle, fino al Waldhaus Bodmen con il suo piccolo zoo, e scende fino alla Webstube al ponte di Saas-Almagell. Torna per la stessa via.",
   "Over the Panoramabrücke; north-east on the lane; the forest track past the Waldhaus Bodmen; down to the Webstube in Saas-Almagell and back the same way.": "Sul Panoramabrücke; a nord-est sulla stradina; la strada forestale oltre il Waldhaus Bodmen; giù fino alla Webstube di Saas-Almagell e ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Saas-Fee and its glaciers from the path to Bodmen": "Saas-Fee e i suoi ghiacciai dal sentiero per Bodmen"
 });

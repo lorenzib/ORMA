@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Zanego, where path 424 starts": "Zanego, dove parte il sentiero 424",
-  "Route map of Zanego to Ameglia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zanego ad Ameglia: il tracciato e la salita, disegnati da ORMA",
+  "A hilltop village with a stone castle and tower, with the jagged Apuan Alps behind": "Un paese in collina con un castello di pietra e una torre, con le Alpi Apuane frastagliate sullo sfondo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Zanego. Path 424 starts here: follow its red and white waymarks.": "Parti da Zanego. Il sentiero 424 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 424 to Ameglia. Come back the same way.": "Segui i segnavia del sentiero 424 fino ad Ameglia. Torna per la stessa via.",
   "Path 424 waymarks from Zanego; Ameglia; back the same way.": "Segnavia del sentiero 424 da Zanego; Ameglia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ameglia and its castle below the Apuan Alps, where the walk ends": "Ameglia e il suo castello sotto le Alpi Apuane, dove finisce la passeggiata"
 });

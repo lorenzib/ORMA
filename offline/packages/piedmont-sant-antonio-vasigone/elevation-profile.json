@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sant-antonio-vasigone",
+  "distanceKm": 4.5,
+  "ascentM": 378,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 545
+    },
+    {
+      "km": 0.3,
+      "elev": 627
+    },
+    {
+      "km": 0.7,
+      "elev": 714
+    },
+    {
+      "km": 1,
+      "elev": 705
+    },
+    {
+      "km": 1.4,
+      "elev": 725
+    },
+    {
+      "km": 1.7,
+      "elev": 793
+    },
+    {
+      "km": 2.1,
+      "elev": 855
+    },
+    {
+      "km": 2.3,
+      "elev": 871
+    },
+    {
+      "km": 2.4,
+      "elev": 851
+    },
+    {
+      "km": 2.8,
+      "elev": 795
+    },
+    {
+      "km": 3.1,
+      "elev": 738
+    },
+    {
+      "km": 3.5,
+      "elev": 720
+    },
+    {
+      "km": 3.8,
+      "elev": 721
+    },
+    {
+      "km": 4.1,
+      "elev": 646
+    },
+    {
+      "km": 4.5,
+      "elev": 564
+    }
+  ]
+}

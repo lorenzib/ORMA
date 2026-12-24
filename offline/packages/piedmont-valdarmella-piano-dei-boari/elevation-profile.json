@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valdarmella-piano-dei-boari",
+  "distanceKm": 6.2,
+  "ascentM": 628,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1168
+    },
+    {
+      "km": 0.5,
+      "elev": 1285
+    },
+    {
+      "km": 1,
+      "elev": 1383
+    },
+    {
+      "km": 1.4,
+      "elev": 1419
+    },
+    {
+      "km": 1.9,
+      "elev": 1488
+    },
+    {
+      "km": 2.4,
+      "elev": 1642
+    },
+    {
+      "km": 2.8,
+      "elev": 1736
+    },
+    {
+      "km": 3.1,
+      "elev": 1800
+    },
+    {
+      "km": 3.2,
+      "elev": 1762
+    },
+    {
+      "km": 3.7,
+      "elev": 1667
+    },
+    {
+      "km": 4.2,
+      "elev": 1541
+    },
+    {
+      "km": 4.7,
+      "elev": 1449
+    },
+    {
+      "km": 5.1,
+      "elev": 1397
+    },
+    {
+      "km": 5.6,
+      "elev": 1306
+    },
+    {
+      "km": 6.1,
+      "elev": 1202
+    },
+    {
+      "km": 6.2,
+      "elev": 1168
+    }
+  ]
+}

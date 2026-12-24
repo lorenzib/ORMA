@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Mulino, Moggio, where waymarked path 726 starts": "Mulino, Moggio, dove parte il sentiero 726",
-  "Route map of Ca' Rovellasca from Mulino: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Mulino a Ca' Rovellasca: il tracciato e la salita, disegnati da ORMA",
+  "A clear mountain stream running between big boulders under leafy trees": "Un limpido torrente di montagna che scorre tra grandi massi sotto alberi frondosi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Mulino (Moggio), at about 887 m. The red and white signs for waymarked path 726 start here.": "Parti dal Mulino (Moggio), a circa 887 m. Qui partono i segnavia bianco-rossi del sentiero 726.",
   "Follow the signs for waymarked path 726 past Pé Gròss to Ca' Rovellasca. Come back the same way.": "Segui i segnavia del sentiero 726 passando per Pé Gròss fino a Ca' Rovellasca. Torna per la stessa via.",
   "Waymarked path 726 signs at Mulino; Pé Gròss; Ca' Rovellasca; back the same way.": "Segnavia del sentiero 726 al Mulino; Pé Gròss; Ca' Rovellasca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stream on the way to Ca' Rovellasca": "Il torrente lungo la strada per Ca' Rovellasca"
 });

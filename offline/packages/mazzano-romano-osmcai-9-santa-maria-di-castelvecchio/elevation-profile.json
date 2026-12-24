@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mazzano-romano-osmcai-9-santa-maria-di-castelvecchio",
+  "distanceKm": 2.2,
+  "ascentM": 115,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 220
+    },
+    {
+      "km": 0.2,
+      "elev": 217
+    },
+    {
+      "km": 0.3,
+      "elev": 191
+    },
+    {
+      "km": 0.5,
+      "elev": 150
+    },
+    {
+      "km": 0.7,
+      "elev": 137
+    },
+    {
+      "km": 0.8,
+      "elev": 101
+    },
+    {
+      "km": 1,
+      "elev": 106
+    },
+    {
+      "km": 1.2,
+      "elev": 106
+    },
+    {
+      "km": 1.3,
+      "elev": 101
+    },
+    {
+      "km": 1.5,
+      "elev": 137
+    },
+    {
+      "km": 1.6,
+      "elev": 150
+    },
+    {
+      "km": 1.8,
+      "elev": 191
+    },
+    {
+      "km": 2,
+      "elev": 215
+    },
+    {
+      "km": 2.1,
+      "elev": 220
+    },
+    {
+      "km": 2.2,
+      "elev": 220
+    }
+  ]
+}

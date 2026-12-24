@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-perotti-lago-moo",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 12.03,
+    "ascentM": 550,
+    "highestPointM": 1124,
+    "expectedDuration": "4 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 84
+  },
+  "trailhead": {
+    "lat": 44.654011,
+    "lng": 9.528737,
+    "label": "Perotti, where path 023 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.0 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Perotti to Lago Moo": "Da Perotti al Lago Moo",
+    "Perotti, where path 023 starts": "Perotti, dove parte il sentiero 023",
+    "About 2.0 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

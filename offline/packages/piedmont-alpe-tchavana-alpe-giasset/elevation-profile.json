@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-alpe-tchavana-alpe-giasset",
+  "distanceKm": 5.3,
+  "ascentM": 700,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1569
+    },
+    {
+      "km": 0.4,
+      "elev": 1667
+    },
+    {
+      "km": 0.8,
+      "elev": 1768
+    },
+    {
+      "km": 1.2,
+      "elev": 1876
+    },
+    {
+      "km": 1.6,
+      "elev": 1985
+    },
+    {
+      "km": 2,
+      "elev": 2118
+    },
+    {
+      "km": 2.4,
+      "elev": 2198
+    },
+    {
+      "km": 2.7,
+      "elev": 2269
+    },
+    {
+      "km": 2.8,
+      "elev": 2237
+    },
+    {
+      "km": 3.2,
+      "elev": 2151
+    },
+    {
+      "km": 3.6,
+      "elev": 2016
+    },
+    {
+      "km": 4,
+      "elev": 1912
+    },
+    {
+      "km": 4.4,
+      "elev": 1805
+    },
+    {
+      "km": 4.8,
+      "elev": 1699
+    },
+    {
+      "km": 5.2,
+      "elev": 1602
+    },
+    {
+      "km": 5.3,
+      "elev": 1569
+    }
+  ]
+}

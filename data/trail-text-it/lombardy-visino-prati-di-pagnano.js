@@ -1,0 +1,15 @@
+// lombardy-visino-prati-di-pagnano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "the waymarked path from Visino up across open slopes and pastures past Madonna del pozzo, Chiesa di Sant'Antonio Abate and Alpe di Megna to Prati di Pagnano, and back the same way": "il sentiero segnato da Visino su pendii aperti e pascoli passando per Madonna del pozzo, Chiesa di Sant'Antonio Abate e Alpe di Megna fino ai Prati di Pagnano, e ritorno per la stessa via",
+  "The waymarked path from Visino up across open slopes and pastures past Madonna del pozzo, Chiesa di Sant'Antonio Abate and Alpe di Megna to Prati di Pagnano, and back the same way: 8.6 km there and back with 540 m of climb, about 3 h 55.": "Il sentiero segnato da Visino su pendii aperti e pascoli passando per Madonna del pozzo, Chiesa di Sant'Antonio Abate e Alpe di Megna fino ai Prati di Pagnano, e ritorno per la stessa via: 8,6 km andata e ritorno con 540 m di dislivello, circa 3 h 55.",
+  "Start at Visino: 4.3 km and about 540 m up to Prati di Pagnano, then the same way back, about 3 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Visino: 4,3 km e circa 540 m di salita fino ai Prati di Pagnano, poi ritorno per la stessa via, circa 3 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "About 4.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Visino, Valbrona, where the waymarked path starts": "Visino, Valbrona, dove parte il sentiero segnato",
+  "Route map of Prati di Pagnano from Visino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Visino ai Prati di Pagnano: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Visino (Valbrona), at about 491 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Visino (Valbrona), a circa 491 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
+  "Follow the signs for the waymarked path past Madonna del pozzo, Chiesa di Sant'Antonio Abate and Alpe di Megna to Prati di Pagnano. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Madonna del pozzo, Chiesa di Sant'Antonio Abate e Alpe di Megna fino ai Prati di Pagnano. Torna per la stessa via.",
+  "The waymarked path signs at Visino; Madonna del pozzo; Chiesa di Sant'Antonio Abate; Alpe di Megna; Prati di Pagnano; back the same way.": "Segnavia del sentiero segnato a Visino; Madonna del pozzo; Chiesa di Sant'Antonio Abate; Alpe di Megna; Prati di Pagnano; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

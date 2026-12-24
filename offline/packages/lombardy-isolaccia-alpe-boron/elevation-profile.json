@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-isolaccia-alpe-boron",
+  "distanceKm": 13.6,
+  "ascentM": 747,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1351
+    },
+    {
+      "km": 1,
+      "elev": 1392
+    },
+    {
+      "km": 2.1,
+      "elev": 1543
+    },
+    {
+      "km": 3.1,
+      "elev": 1635
+    },
+    {
+      "km": 4.1,
+      "elev": 1746
+    },
+    {
+      "km": 5.2,
+      "elev": 1904
+    },
+    {
+      "km": 6.3,
+      "elev": 1979
+    },
+    {
+      "km": 6.7,
+      "elev": 2038
+    },
+    {
+      "km": 7.1,
+      "elev": 2000
+    },
+    {
+      "km": 8.1,
+      "elev": 1894
+    },
+    {
+      "km": 9.2,
+      "elev": 1785
+    },
+    {
+      "km": 10.2,
+      "elev": 1667
+    },
+    {
+      "km": 11.2,
+      "elev": 1598
+    },
+    {
+      "km": 12.3,
+      "elev": 1423
+    },
+    {
+      "km": 13.3,
+      "elev": 1361
+    },
+    {
+      "km": 13.5,
+      "elev": 1343
+    },
+    {
+      "km": 13.6,
+      "elev": 1351
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-eclause-la-flessia",
+  "distanceKm": 7.2,
+  "ascentM": 797,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1398
+    },
+    {
+      "km": 0.5,
+      "elev": 1478
+    },
+    {
+      "km": 1.1,
+      "elev": 1537
+    },
+    {
+      "km": 1.6,
+      "elev": 1631
+    },
+    {
+      "km": 2.2,
+      "elev": 1815
+    },
+    {
+      "km": 2.8,
+      "elev": 1908
+    },
+    {
+      "km": 3.3,
+      "elev": 2017
+    },
+    {
+      "km": 3.6,
+      "elev": 2114
+    },
+    {
+      "km": 3.7,
+      "elev": 2057
+    },
+    {
+      "km": 4.3,
+      "elev": 1937
+    },
+    {
+      "km": 4.8,
+      "elev": 1859
+    },
+    {
+      "km": 5.4,
+      "elev": 1686
+    },
+    {
+      "km": 5.9,
+      "elev": 1515
+    },
+    {
+      "km": 6.5,
+      "elev": 1490
+    },
+    {
+      "km": 7,
+      "elev": 1423
+    },
+    {
+      "km": 7.2,
+      "elev": 1398
+    }
+  ]
+}

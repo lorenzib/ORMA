@@ -23,7 +23,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Stony path": "Sentiero sassoso",
   "Steep, stony T2 path, about 3 km each way: watch its footing.": "Sentiero T2 ripido e sassoso, circa 3 km per senso: guarda dove mette le zampe.",
   "Guard dogs": "Cani da guardiania",
-  "Torrent": "Torrente",
+  "Torrent": "Torrent",
   "No water": "Niente acqua",
   "Little shade": "Poca ombra",
   "Sheep with patous in summer: keep close and go round the flock.": "In estate pecore con i patous: tienilo vicino e aggira il gregge.",

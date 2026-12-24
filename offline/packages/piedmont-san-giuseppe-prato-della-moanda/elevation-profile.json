@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-san-giuseppe-prato-della-moanda",
+  "distanceKm": 7.3,
+  "ascentM": 559,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1114
+    },
+    {
+      "km": 0.6,
+      "elev": 1174
+    },
+    {
+      "km": 1.1,
+      "elev": 1253
+    },
+    {
+      "km": 1.7,
+      "elev": 1313
+    },
+    {
+      "km": 2.2,
+      "elev": 1392
+    },
+    {
+      "km": 2.8,
+      "elev": 1459
+    },
+    {
+      "km": 3.3,
+      "elev": 1599
+    },
+    {
+      "km": 3.5,
+      "elev": 1676
+    },
+    {
+      "km": 3.8,
+      "elev": 1658
+    },
+    {
+      "km": 4.3,
+      "elev": 1475
+    },
+    {
+      "km": 4.9,
+      "elev": 1404
+    },
+    {
+      "km": 5.4,
+      "elev": 1332
+    },
+    {
+      "km": 6,
+      "elev": 1275
+    },
+    {
+      "km": 6.5,
+      "elev": 1198
+    },
+    {
+      "km": 7.1,
+      "elev": 1130
+    },
+    {
+      "km": 7.3,
+      "elev": 1114
+    }
+  ]
+}

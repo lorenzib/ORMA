@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-gora-chiesetta-di-san-girolamo",
+  "distanceKm": 6.3,
+  "ascentM": 795,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 431
+    },
+    {
+      "km": 0.4,
+      "elev": 423
+    },
+    {
+      "km": 0.5,
+      "elev": 461
+    },
+    {
+      "km": 1,
+      "elev": 655
+    },
+    {
+      "km": 1.4,
+      "elev": 803
+    },
+    {
+      "km": 1.9,
+      "elev": 913
+    },
+    {
+      "km": 2.4,
+      "elev": 1029
+    },
+    {
+      "km": 2.9,
+      "elev": 1165
+    },
+    {
+      "km": 3.1,
+      "elev": 1190
+    },
+    {
+      "km": 3.3,
+      "elev": 1182
+    },
+    {
+      "km": 3.8,
+      "elev": 1049
+    },
+    {
+      "km": 4.2,
+      "elev": 961
+    },
+    {
+      "km": 4.7,
+      "elev": 835
+    },
+    {
+      "km": 5.2,
+      "elev": 690
+    },
+    {
+      "km": 5.7,
+      "elev": 519
+    },
+    {
+      "km": 6.2,
+      "elev": 436
+    },
+    {
+      "km": 6.3,
+      "elev": 431
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sante-marie-osmcai-518a-tremonti",
+  "distanceKm": 6.2,
+  "ascentM": 349,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1103
+    },
+    {
+      "km": 0.5,
+      "elev": 1164
+    },
+    {
+      "km": 0.9,
+      "elev": 1236
+    },
+    {
+      "km": 1.4,
+      "elev": 1247
+    },
+    {
+      "km": 1.6,
+      "elev": 1250
+    },
+    {
+      "km": 1.9,
+      "elev": 1204
+    },
+    {
+      "km": 2.4,
+      "elev": 1092
+    },
+    {
+      "km": 2.9,
+      "elev": 1070
+    },
+    {
+      "km": 3.2,
+      "elev": 1064
+    },
+    {
+      "km": 3.3,
+      "elev": 1064
+    },
+    {
+      "km": 3.8,
+      "elev": 1083
+    },
+    {
+      "km": 4.2,
+      "elev": 1124
+    },
+    {
+      "km": 4.7,
+      "elev": 1250
+    },
+    {
+      "km": 5.1,
+      "elev": 1221
+    },
+    {
+      "km": 5.6,
+      "elev": 1178
+    },
+    {
+      "km": 6.1,
+      "elev": 1105
+    },
+    {
+      "km": 6.2,
+      "elev": 1103
+    }
+  ]
+}

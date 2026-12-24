@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetti-mecci-lago-terrasole",
+  "distanceKm": 9.9,
+  "ascentM": 699,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1080
+    },
+    {
+      "km": 0.8,
+      "elev": 1273
+    },
+    {
+      "km": 1.5,
+      "elev": 1388
+    },
+    {
+      "km": 2.3,
+      "elev": 1510
+    },
+    {
+      "km": 3,
+      "elev": 1560
+    },
+    {
+      "km": 3.8,
+      "elev": 1643
+    },
+    {
+      "km": 4.5,
+      "elev": 1730
+    },
+    {
+      "km": 4.9,
+      "elev": 1784
+    },
+    {
+      "km": 5.3,
+      "elev": 1752
+    },
+    {
+      "km": 6,
+      "elev": 1648
+    },
+    {
+      "km": 6.8,
+      "elev": 1575
+    },
+    {
+      "km": 7.6,
+      "elev": 1511
+    },
+    {
+      "km": 8.3,
+      "elev": 1405
+    },
+    {
+      "km": 9,
+      "elev": 1308
+    },
+    {
+      "km": 9.8,
+      "elev": 1100
+    },
+    {
+      "km": 9.9,
+      "elev": 1080
+    }
+  ]
+}

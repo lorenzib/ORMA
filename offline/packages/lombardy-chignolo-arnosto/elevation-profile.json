@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-chignolo-arnosto",
+  "distanceKm": 8.4,
+  "ascentM": 555,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 600
+    },
+    {
+      "km": 0.7,
+      "elev": 675
+    },
+    {
+      "km": 1.3,
+      "elev": 751
+    },
+    {
+      "km": 1.9,
+      "elev": 856
+    },
+    {
+      "km": 2.6,
+      "elev": 944
+    },
+    {
+      "km": 3.2,
+      "elev": 1076
+    },
+    {
+      "km": 3.3,
+      "elev": 1092
+    },
+    {
+      "km": 3.8,
+      "elev": 1062
+    },
+    {
+      "km": 4.4,
+      "elev": 1027
+    },
+    {
+      "km": 5,
+      "elev": 1076
+    },
+    {
+      "km": 5.7,
+      "elev": 968
+    },
+    {
+      "km": 6.3,
+      "elev": 898
+    },
+    {
+      "km": 6.9,
+      "elev": 757
+    },
+    {
+      "km": 7.6,
+      "elev": 699
+    },
+    {
+      "km": 8.2,
+      "elev": 632
+    },
+    {
+      "km": 8.4,
+      "elev": 600
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-giordano-bout-du-col",
+  "distanceKm": 5.7,
+  "ascentM": 268,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1501
+    },
+    {
+      "km": 0.4,
+      "elev": 1537
+    },
+    {
+      "km": 0.9,
+      "elev": 1618
+    },
+    {
+      "km": 1.3,
+      "elev": 1671
+    },
+    {
+      "km": 1.7,
+      "elev": 1698
+    },
+    {
+      "km": 2.2,
+      "elev": 1698
+    },
+    {
+      "km": 2.6,
+      "elev": 1716
+    },
+    {
+      "km": 2.9,
+      "elev": 1739
+    },
+    {
+      "km": 3,
+      "elev": 1725
+    },
+    {
+      "km": 3.4,
+      "elev": 1700
+    },
+    {
+      "km": 3.8,
+      "elev": 1699
+    },
+    {
+      "km": 4.3,
+      "elev": 1667
+    },
+    {
+      "km": 4.7,
+      "elev": 1658
+    },
+    {
+      "km": 5.1,
+      "elev": 1569
+    },
+    {
+      "km": 5.5,
+      "elev": 1495
+    },
+    {
+      "km": 5.6,
+      "elev": 1496
+    },
+    {
+      "km": 5.7,
+      "elev": 1501
+    }
+  ]
+}

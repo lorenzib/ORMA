@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-courmayeur-rifugio-le-randonneur",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 10.4,
+    "ascentM": 755,
+    "highestPointM": 1886,
+    "expectedDuration": "5 h 20 min",
+    "difficulty": "Hard",
+    "shadePercent": 14
+  },
+  "trailhead": {
+    "lat": 45.791649,
+    "lng": 6.972519,
+    "label": "Courmayeur, where the waymarked path starts"
+  },
+  "waypoints": [
+    {
+      "type": "water",
+      "lat": 45.7913002,
+      "lng": 6.9707523,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7917853,
+      "lng": 6.9725397,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7914068,
+      "lng": 6.9690922,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7898238,
+      "lng": 6.9639845,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.7908622,
+      "lng": 6.9443642,
+      "label": "Water point mapped in OpenStreetMap",
+      "reliability": "Not field-verified"
+    }
+  ],
+  "cautions": [
+    "About 4.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "Carry water even though water points are listed.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Rifugio le Randonneur from Courmayeur": "Da Courmayeur al Rifugio le Randonneur",
+    "Courmayeur, where the waymarked path starts": "Courmayeur, dove parte il sentiero segnato",
+    "About 4.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

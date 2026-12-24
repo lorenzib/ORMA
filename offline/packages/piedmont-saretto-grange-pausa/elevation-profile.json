@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-saretto-grange-pausa",
+  "distanceKm": 9.1,
+  "ascentM": 583,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1556
+    },
+    {
+      "km": 0.7,
+      "elev": 1593
+    },
+    {
+      "km": 1.4,
+      "elev": 1675
+    },
+    {
+      "km": 2.1,
+      "elev": 1789
+    },
+    {
+      "km": 2.8,
+      "elev": 1910
+    },
+    {
+      "km": 3.5,
+      "elev": 1975
+    },
+    {
+      "km": 4.2,
+      "elev": 2041
+    },
+    {
+      "km": 4.5,
+      "elev": 2080
+    },
+    {
+      "km": 4.7,
+      "elev": 2053
+    },
+    {
+      "km": 5.4,
+      "elev": 1987
+    },
+    {
+      "km": 6.1,
+      "elev": 1938
+    },
+    {
+      "km": 6.8,
+      "elev": 1820
+    },
+    {
+      "km": 7.5,
+      "elev": 1718
+    },
+    {
+      "km": 8.2,
+      "elev": 1613
+    },
+    {
+      "km": 8.9,
+      "elev": 1531
+    },
+    {
+      "km": 9.1,
+      "elev": 1556
+    }
+  ]
+}

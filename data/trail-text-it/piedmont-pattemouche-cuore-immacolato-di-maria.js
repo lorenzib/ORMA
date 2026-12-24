@@ -1,0 +1,18 @@
+// piedmont-pattemouche-cuore-immacolato-di-maria in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 379A from Pattemouche up across open slopes and pastures past Duc a Valle, Duc a Monte and Chezal to Cuore Immacolato di Maria, and back the same way": "il sentiero 379A da Pattemouche su pendii aperti e pascoli passando per Duc a Valle, Duc a Monte e Chezal fino al Cuore Immacolato di Maria, e ritorno per la stessa via",
+  "Waymarked path 379A from Pattemouche up across open slopes and pastures past Duc a Valle, Duc a Monte and Chezal to Cuore Immacolato di Maria, and back the same way: 4.3 km there and back with 280 m of climb, about 2 h.": "Il sentiero 379A da Pattemouche su pendii aperti e pascoli passando per Duc a Valle, Duc a Monte e Chezal fino al Cuore Immacolato di Maria, e ritorno per la stessa via: 4,3 km andata e ritorno con 280 m di dislivello, circa 2 h.",
+  "Start at Pattemouche: 2.2 km and about 280 m up to Cuore Immacolato di Maria, then the same way back, about 2 h in all, measured by ORMA. The top is at about 1,858 m, where snow lies late: a walk for summer and early autumn.": "Parti da Pattemouche: 2,2 km e circa 280 m di salita fino al Cuore Immacolato di Maria, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. Il punto più alto è a circa 1.858 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
+  "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "About 31% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 31% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "The path crosses or follows a road for about 170 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 170 m in tutto: lì tieni il cane al guinzaglio",
+  "Mountain path": "Sentiero di montagna",
+  "Pattemouche, Pragelato, where waymarked path 379A starts": "Pattemouche, Pragelato, dove parte il sentiero 379A",
+  "Route map of Cuore Immacolato di Maria from Pattemouche: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pattemouche al Cuore Immacolato di Maria: il tracciato e la salita, disegnati da ORMA",
+  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Start at Pattemouche (Pragelato), at about 1,578 m. The red and white signs for waymarked path 379A start here.": "Parti da Pattemouche (Pragelato), a circa 1.578 m. Qui partono i segnavia bianco-rossi del sentiero 379A.",
+  "Follow the signs for waymarked path 379A past Duc a Valle, Duc a Monte and Chezal to Cuore Immacolato di Maria. Come back the same way.": "Segui i segnavia del sentiero 379A passando per Duc a Valle, Duc a Monte e Chezal fino al Cuore Immacolato di Maria. Torna per la stessa via.",
+  "Waymarked path 379A signs at Pattemouche; Duc a Valle; Duc a Monte; Chezal; Cuore Immacolato di Maria; back the same way.": "Segnavia del sentiero 379A a Pattemouche; Duc a Valle; Duc a Monte; Chezal; Cuore Immacolato di Maria; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

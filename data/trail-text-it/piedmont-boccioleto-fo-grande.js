@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 0,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Boccioleto, where waymarked path 394 starts": "Boccioleto, dove parte il sentiero 394",
-  "Route map of Fò Grande from Boccioleto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boccioleto a Fò Grande: il tracciato e la salita, disegnati da ORMA",
+  "A painted chapel with an arched iron gate and a small bell tower, with wooded mountains behind": "Una cappella affrescata con un cancello ad arco in ferro e un piccolo campanile, con montagne boscose alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Boccioleto, at about 658 m; there is a car park. The red and white signs for waymarked path 394 start here.": "Parti da Boccioleto, a circa 658 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 394.",
   "Follow the signs for waymarked path 394 past Annunciazione, Moline, Oratorio dela Madonna del Carmine and Oro to Fò Grande. Come back the same way.": "Segui i segnavia del sentiero 394 passando per Annunciazione, Moline, Oratorio dela Madonna del Carmine e Oro fino a Fò Grande. Torna per la stessa via.",
   "Waymarked path 394 signs at Boccioleto; Annunciazione; Moline; Oratorio dela Madonna del Carmine; Oro; Fò Grande; back the same way.": "Segnavia del sentiero 394 a Boccioleto; Annunciazione; Moline; Oratorio dela Madonna del Carmine; Oro; Fò Grande; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna di Loreto at Boccioleto": "La cappella della Madonna di Loreto a Boccioleto"
 });

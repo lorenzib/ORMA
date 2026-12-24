@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-piateda-bacino-del-gaggio",
+  "distanceKm": 11.3,
+  "ascentM": 718,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 304
+    },
+    {
+      "km": 0.9,
+      "elev": 358
+    },
+    {
+      "km": 1.7,
+      "elev": 522
+    },
+    {
+      "km": 2.6,
+      "elev": 665
+    },
+    {
+      "km": 3.4,
+      "elev": 762
+    },
+    {
+      "km": 4.3,
+      "elev": 879
+    },
+    {
+      "km": 5.2,
+      "elev": 993
+    },
+    {
+      "km": 5.4,
+      "elev": 1032
+    },
+    {
+      "km": 6,
+      "elev": 1000
+    },
+    {
+      "km": 6.9,
+      "elev": 888
+    },
+    {
+      "km": 7.7,
+      "elev": 782
+    },
+    {
+      "km": 8.6,
+      "elev": 681
+    },
+    {
+      "km": 9.4,
+      "elev": 559
+    },
+    {
+      "km": 10.3,
+      "elev": 357
+    },
+    {
+      "km": 11.2,
+      "elev": 302
+    },
+    {
+      "km": 11.3,
+      "elev": 304
+    }
+  ]
+}

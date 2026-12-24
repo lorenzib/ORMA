@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "The car park at Rifugio Tita Piaz": "Il parcheggio del Rifugio Tita Piaz",
-  "Route map of Sentiero degli Alpini loop from Rifugio Tita Piaz: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Sentiero degli Alpini da Rifugio Tita Piaz: il tracciato e la salita, disegnati da ORMA",
+  "A larch-covered ridge with a grey rocky massif and cloudy sky behind": "Un crinale coperto di larici con un massiccio roccioso grigio e un cielo nuvoloso dietro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Rifugio Tita Piaz (about 1,417 m), where CAI path 238 begins.": "Parti dal parcheggio del Rifugio Tita Piaz (circa 1.417 m), dove inizia il sentiero CAI 238.",
   "Follow the red and white signs for CAI path 238 towards Rifugio Tita Piaz. On the way the path passes Ricovero Casera Nauleni after about 1.2 km, Ricovero Casera Colmaier after about 3.1 km, Monte Colmaier after about 4.2 km and Monte Nauleni after about 4.9 km. The path comes back round to Rifugio Tita Piaz after 6.4 km.": "Segui i segnavia bianco-rossi del sentiero CAI 238 in direzione del Rifugio Tita Piaz. Lungo il percorso il sentiero passa per Ricovero Casera Nauleni dopo circa 1,2 km, per Ricovero Casera Colmaier dopo circa 3,1 km, per il Monte Colmaier dopo circa 4,2 km e per il Monte Nauleni dopo circa 4,9 km. Il sentiero torna al Rifugio Tita Piaz dopo 6,4 km.",
   "CAI 238 signs from Rifugio Tita Piaz; past Ricovero Casera Nauleni; past Ricovero Casera Colmaier; past Monte Colmaier; past Monte Nauleni; round to Rifugio Tita Piaz.": "Segnavia CAI 238 dal Rifugio Tita Piaz; oltre Ricovero Casera Nauleni; oltre Ricovero Casera Colmaier; oltre il Monte Colmaier; oltre il Monte Nauleni; giro fino al Rifugio Tita Piaz.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wooded ridge near the Tita Piaz hut": "Il crinale boscoso vicino al rifugio Tita Piaz"
 });

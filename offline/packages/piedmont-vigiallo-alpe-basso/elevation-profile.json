@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-vigiallo-alpe-basso",
+  "distanceKm": 10.7,
+  "ascentM": 543,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 756
+    },
+    {
+      "km": 0.8,
+      "elev": 866
+    },
+    {
+      "km": 1.6,
+      "elev": 957
+    },
+    {
+      "km": 2.5,
+      "elev": 952
+    },
+    {
+      "km": 3.3,
+      "elev": 965
+    },
+    {
+      "km": 4.1,
+      "elev": 1035
+    },
+    {
+      "km": 4.9,
+      "elev": 1112
+    },
+    {
+      "km": 5.3,
+      "elev": 1144
+    },
+    {
+      "km": 5.6,
+      "elev": 1125
+    },
+    {
+      "km": 6.4,
+      "elev": 1054
+    },
+    {
+      "km": 7.2,
+      "elev": 981
+    },
+    {
+      "km": 8.1,
+      "elev": 940
+    },
+    {
+      "km": 8.8,
+      "elev": 963
+    },
+    {
+      "km": 9.7,
+      "elev": 920
+    },
+    {
+      "km": 10.5,
+      "elev": 784
+    },
+    {
+      "km": 10.7,
+      "elev": 756
+    }
+  ]
+}

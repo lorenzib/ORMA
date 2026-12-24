@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Serre, Elva, where waymarked path T23A starts": "Serre, Elva, dove parte il sentiero T23A",
-  "Route map of Elva from Serre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Serre a Elva: il tracciato e la salita, disegnati da ORMA",
+  "A grassy ridge with rocky outcrops leading to a summit, with mountain ranges behind": "Una cresta erbosa con affioramenti rocciosi che porta a una vetta, con catene montuose dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Serre (Elva), at about 1,633 m. The red and white signs for waymarked path T23A start here.": "Parti da Serre (Elva), a circa 1.633 m. Qui partono i segnavia bianco-rossi del sentiero T23A.",
   "Follow the signs for waymarked path T23A to Elva. Come back the same way.": "Segui i segnavia del sentiero T23A fino a Elva. Torna per la stessa via.",
   "Waymarked path T23A signs at Serre; Elva; back the same way.": "Segnavia del sentiero T23A a Serre; Elva; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Morfreid, the peak near the walk": "Il Monte Morfreid, la cima vicino alla passeggiata"
 });

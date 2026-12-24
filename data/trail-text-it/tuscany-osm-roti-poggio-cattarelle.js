@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Rotì, where path 454 starts": "Rotì, dove parte il sentiero 454",
-  "Route map of Rotì to Poggio Cattarelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rotì al Poggio Cattarelle: il tracciato e la salita, disegnati da ORMA",
+  "Old stone villa buildings in a green clearing among woods with young spring leaves": "Vecchi edifici in pietra di una villa in una radura verde tra boschi con le foglie giovani di primavera",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Rotì. Path 454 starts here: follow its red and white waymarks.": "Parti da Rotì. Il sentiero 454 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 454 to Poggio Cattarelle. Come back the same way.": "Segui i segnavia del sentiero 454 fino al Poggio Cattarelle. Torna per la stessa via.",
   "Path 454 waymarks from Rotì; Poggio Cattarelle; back the same way.": "Segnavia del sentiero 454 da Rotì; Poggio Cattarelle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Villa Guicciardini at Rotì from CAI path 54": "Villa Guicciardini a Rotì dal sentiero CAI 54"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-prailles-dessous-moline-vieille",
+  "distanceKm": 12.6,
+  "ascentM": 663,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1564
+    },
+    {
+      "km": 1,
+      "elev": 1624
+    },
+    {
+      "km": 1.9,
+      "elev": 1721
+    },
+    {
+      "km": 2.9,
+      "elev": 1820
+    },
+    {
+      "km": 3.9,
+      "elev": 1878
+    },
+    {
+      "km": 4.8,
+      "elev": 1950
+    },
+    {
+      "km": 5.8,
+      "elev": 2058
+    },
+    {
+      "km": 6.3,
+      "elev": 2227
+    },
+    {
+      "km": 6.6,
+      "elev": 2168
+    },
+    {
+      "km": 7.5,
+      "elev": 1958
+    },
+    {
+      "km": 8.5,
+      "elev": 1913
+    },
+    {
+      "km": 9.5,
+      "elev": 1819
+    },
+    {
+      "km": 10.4,
+      "elev": 1780
+    },
+    {
+      "km": 11.4,
+      "elev": 1671
+    },
+    {
+      "km": 12.3,
+      "elev": 1580
+    },
+    {
+      "km": 12.6,
+      "elev": 1564
+    }
+  ]
+}

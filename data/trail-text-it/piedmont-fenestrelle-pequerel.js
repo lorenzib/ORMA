@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Fenestrelle, where waymarked path 335B starts": "Fenestrelle, dove parte il sentiero 335B",
-  "Route map of Pequerel from Fenestrelle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fenestrelle a Pequerel: il tracciato e la salita, disegnati da ORMA",
+  "An old stone wash house with a slab roof beside a stone-paved path, with mountains behind": "Un vecchio lavatoio in pietra con il tetto in lose accanto a un sentiero lastricato, con le montagne dietro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Fenestrelle, at about 1,233 m. The red and white signs for waymarked path 335B start here.": "Parti da Fenestrelle, a circa 1.233 m. Qui partono i segnavia bianco-rossi del sentiero 335B.",
   "Follow the signs for waymarked path 335B to Pequerel. Come back the same way.": "Segui i segnavia del sentiero 335B fino a Pequerel. Torna per la stessa via.",
   "Waymarked path 335B signs at Fenestrelle; Pequerel; back the same way.": "Segnavia del sentiero 335B a Fenestrelle; Pequerel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old wash house near Borgata Pequerel": "L'antico lavatoio vicino alla Borgata Pequerel"
 });

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mulino-barale-parrocchiale-di-san-nicolao",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 11.2,
+    "ascentM": 160,
+    "highestPointM": 809,
+    "expectedDuration": "3 h 15 min",
+    "difficulty": "Moderate",
+    "shadePercent": 20
+  },
+  "trailhead": {
+    "lat": 44.285394,
+    "lng": 7.516955,
+    "label": "Mulino Barale, Robilante, where waymarked path L34 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Parrocchiale di San Nicolao from Mulino Barale": "Dal Mulino Barale a Parrocchiale di San Nicolao",
+    "Mulino Barale, Robilante, where waymarked path L34 starts": "Mulino Barale, Robilante, dove parte il sentiero L34",
+    "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-grosotto-prada-di-fuori",
+  "distanceKm": 7.7,
+  "ascentM": 687,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 588
+    },
+    {
+      "km": 0.6,
+      "elev": 620
+    },
+    {
+      "km": 1.2,
+      "elev": 709
+    },
+    {
+      "km": 1.8,
+      "elev": 818
+    },
+    {
+      "km": 2.4,
+      "elev": 968
+    },
+    {
+      "km": 2.9,
+      "elev": 1115
+    },
+    {
+      "km": 3.4,
+      "elev": 1239
+    },
+    {
+      "km": 4,
+      "elev": 1237
+    },
+    {
+      "km": 4.2,
+      "elev": 1249
+    },
+    {
+      "km": 4.6,
+      "elev": 1206
+    },
+    {
+      "km": 5.2,
+      "elev": 1018
+    },
+    {
+      "km": 5.8,
+      "elev": 862
+    },
+    {
+      "km": 6.4,
+      "elev": 721
+    },
+    {
+      "km": 7,
+      "elev": 639
+    },
+    {
+      "km": 7.6,
+      "elev": 597
+    },
+    {
+      "km": 7.7,
+      "elev": 588
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+// salle-osmcai-a1-salle in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "CAI path A1 from Caramanico Terme in the Majella – Caramanico, along through woods and clearings, past Area pic-nic \"Il Fratino\", to Salle, and back the same way": "il sentiero CAI A1 da Caramanico Terme nella zona Majella – Caramanico, tra boschi e radure, oltre Area pic-nic \"Il Fratino\", fino a Salle, e ritorno per la stessa via",
+  "CAI path A1 from Caramanico Terme through woods and clearings, past Area pic-nic \"Il Fratino\", to Salle at about 466 m: 8.3 km there and back with 174 m of climb, about 2 h 35.": "Il sentiero CAI A1 da Caramanico Terme tra boschi e radure, oltre Area pic-nic \"Il Fratino\", fino a Salle a circa 466 m: 8,3 km andata e ritorno con 174 m di dislivello, circa 2 h 35.",
+  "Start at Caramanico Terme: 4.2 km and about 102 m of climbing to Salle, then the same way back, about 2 h 35 in all, measured by ORMA.": "Parti da Caramanico Terme: 4,2 km e circa 102 m di salita fino a Salle, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurate da ORMA.",
+  "The Majella national park lets dogs on this path only on a lead, and keeps them out of its zone A": "Il Parco Nazionale della Majella ammette i cani su questo sentiero solo al guinzaglio, e li esclude dalla sua zona A",
+  "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro",
+  "About 6.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 6,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+  "Woodland path": "Sentiero nel bosco",
+  "Caramanico Terme, where CAI path A1 begins": "Caramanico Terme, dove inizia il sentiero CAI A1",
+  "Route map of Salle from Caramanico Terme: its line and its climb, drawn by ORMA": "Mappa del percorso Salle da Caramanico Terme: il tracciato e la salita, disegnati da ORMA",
+  "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
+  "Start at Caramanico Terme (about 440 m), where CAI path A1 begins by the road; park with care where parking is allowed.": "Parti da Caramanico Terme (circa 440 m), dove il sentiero CAI A1 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red and white signs for CAI path A1 towards Salle. On the way the path passes Area pic-nic \"Il Fratino\" after about 0.6 km. It reaches Salle (about 466 m) after 4.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI A1 in direzione Salle. Lungo il percorso il sentiero passa per Area pic-nic \"Il Fratino\" dopo circa 0,6 km. Arriva a Salle (circa 466 m) dopo 4,2 km. Torna per la stessa via.",
+  "CAI A1 signs from Caramanico Terme; past Area pic-nic \"Il Fratino\"; on to Salle; back the same way.": "Segnavia CAI A1 da Caramanico Terme; oltre Area pic-nic \"Il Fratino\"; fino a Salle; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

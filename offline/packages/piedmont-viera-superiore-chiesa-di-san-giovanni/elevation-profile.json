@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-viera-superiore-chiesa-di-san-giovanni",
+  "distanceKm": 5.4,
+  "ascentM": 359,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 842
+    },
+    {
+      "km": 0.4,
+      "elev": 946
+    },
+    {
+      "km": 0.8,
+      "elev": 980
+    },
+    {
+      "km": 1.2,
+      "elev": 1077
+    },
+    {
+      "km": 1.6,
+      "elev": 1161
+    },
+    {
+      "km": 2.1,
+      "elev": 1156
+    },
+    {
+      "km": 2.5,
+      "elev": 1141
+    },
+    {
+      "km": 2.8,
+      "elev": 1133
+    },
+    {
+      "km": 3.1,
+      "elev": 1173
+    },
+    {
+      "km": 3.2,
+      "elev": 1154
+    },
+    {
+      "km": 3.6,
+      "elev": 1161
+    },
+    {
+      "km": 4.1,
+      "elev": 1100
+    },
+    {
+      "km": 4.4,
+      "elev": 1016
+    },
+    {
+      "km": 4.8,
+      "elev": 963
+    },
+    {
+      "km": 5.2,
+      "elev": 872
+    },
+    {
+      "km": 5.4,
+      "elev": 842
+    }
+  ]
+}

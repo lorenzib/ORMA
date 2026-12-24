@@ -1,0 +1,15 @@
+// piedmont-borgata-saretto-borgata-orcino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T39 from Borgata Saretto along through the woods past Borgata Isaia, Borgata Centro, Borgata Bernard and Borgata Toschia to Borgata Orcino, and back the same way": "il sentiero T39 da Borgata Saretto nel bosco passando per Borgata Isaia, Borgata Centro, Borgata Bernard e Borgata Toschia fino a Borgata Orcino, e ritorno per la stessa via",
+  "Waymarked path T39 from Borgata Saretto along through the woods past Borgata Isaia, Borgata Centro, Borgata Bernard and Borgata Toschia to Borgata Orcino, and back the same way: 8.4 km there and back with 333 m of climb, about 3 h.": "Il sentiero T39 da Borgata Saretto nel bosco passando per Borgata Isaia, Borgata Centro, Borgata Bernard e Borgata Toschia fino a Borgata Orcino, e ritorno per la stessa via: 8,4 km andata e ritorno con 333 m di dislivello, circa 3 h.",
+  "Start at Borgata Saretto: 4.2 km and about 158 m up to Borgata Orcino, then the same way back, about 3 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Borgata Saretto: 4,2 km e circa 158 m di salita fino a Borgata Orcino, poi ritorno per la stessa via, circa 3 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
+  "Forest track and path": "Strada forestale e sentiero",
+  "Borgata Saretto, Roccabruna, where waymarked path T39 starts": "Borgata Saretto, Roccabruna, dove parte il sentiero T39",
+  "Route map of Borgata Orcino from Borgata Saretto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borgata Saretto a Borgata Orcino: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Borgata Saretto (Roccabruna), at about 975 m. The red and white signs for waymarked path T39 start here.": "Parti da Borgata Saretto (Roccabruna), a circa 975 m. Qui partono i segnavia bianco-rossi del sentiero T39.",
+  "Follow the signs for waymarked path T39 past Borgata Isaia, Borgata Centro, Borgata Bernard and Borgata Toschia to Borgata Orcino. Come back the same way.": "Segui i segnavia del sentiero T39 passando per Borgata Isaia, Borgata Centro, Borgata Bernard e Borgata Toschia fino a Borgata Orcino. Torna per la stessa via.",
+  "Waymarked path T39 signs at Borgata Saretto; Borgata Isaia; Borgata Centro; Borgata Bernard; Borgata Toschia; Borgata Orcino; back the same way.": "Segnavia del sentiero T39 a Borgata Saretto; Borgata Isaia; Borgata Centro; Borgata Bernard; Borgata Toschia; Borgata Orcino; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

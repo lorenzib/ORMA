@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "esperia-osmcai-966a-esperia",
+  "distanceKm": 5.3,
+  "ascentM": 345,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 273
+    },
+    {
+      "km": 0.4,
+      "elev": 302
+    },
+    {
+      "km": 0.8,
+      "elev": 319
+    },
+    {
+      "km": 1.2,
+      "elev": 368
+    },
+    {
+      "km": 1.6,
+      "elev": 424
+    },
+    {
+      "km": 2,
+      "elev": 521
+    },
+    {
+      "km": 2.4,
+      "elev": 579
+    },
+    {
+      "km": 2.6,
+      "elev": 613
+    },
+    {
+      "km": 2.8,
+      "elev": 580
+    },
+    {
+      "km": 3.1,
+      "elev": 559
+    },
+    {
+      "km": 3.5,
+      "elev": 442
+    },
+    {
+      "km": 3.9,
+      "elev": 388
+    },
+    {
+      "km": 4.4,
+      "elev": 329
+    },
+    {
+      "km": 4.7,
+      "elev": 306
+    },
+    {
+      "km": 5.2,
+      "elev": 269
+    },
+    {
+      "km": 5.3,
+      "elev": 273
+    }
+  ]
+}

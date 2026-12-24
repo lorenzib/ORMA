@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-shirouza-grangia-chaplet",
+  "distanceKm": 5.4,
+  "ascentM": 728,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1084
+    },
+    {
+      "km": 0.4,
+      "elev": 1184
+    },
+    {
+      "km": 0.8,
+      "elev": 1332
+    },
+    {
+      "km": 1.3,
+      "elev": 1449
+    },
+    {
+      "km": 1.6,
+      "elev": 1521
+    },
+    {
+      "km": 2.1,
+      "elev": 1597
+    },
+    {
+      "km": 2.4,
+      "elev": 1749
+    },
+    {
+      "km": 2.7,
+      "elev": 1800
+    },
+    {
+      "km": 2.8,
+      "elev": 1779
+    },
+    {
+      "km": 3.2,
+      "elev": 1666
+    },
+    {
+      "km": 3.6,
+      "elev": 1526
+    },
+    {
+      "km": 4,
+      "elev": 1467
+    },
+    {
+      "km": 4.4,
+      "elev": 1381
+    },
+    {
+      "km": 4.8,
+      "elev": 1240
+    },
+    {
+      "km": 5.3,
+      "elev": 1106
+    },
+    {
+      "km": 5.4,
+      "elev": 1084
+    }
+  ]
+}

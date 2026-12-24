@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-serre-uberto-pian-della-regina",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.3,
+    "ascentM": 181,
+    "highestPointM": 1731,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 5
+  },
+  "trailhead": {
+    "lat": 44.703327,
+    "lng": 7.1406,
+    "label": "Serre Uberto, Crissolo, where waymarked path V29 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "The path crosses or follows a road for about 100 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Pian della Regina from Serre Uberto": "Da Serre Uberto al Pian della Regina",
+    "Serre Uberto, Crissolo, where waymarked path V29 starts": "Serre Uberto, Crissolo, dove parte il sentiero V29",
+    "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia.",
+    "The path crosses or follows a road for about 100 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}

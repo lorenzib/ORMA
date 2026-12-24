@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sant-antonio-alpe-camino",
+  "distanceKm": 15.2,
+  "ascentM": 689,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1377
+    },
+    {
+      "km": 1.2,
+      "elev": 1420
+    },
+    {
+      "km": 2.3,
+      "elev": 1499
+    },
+    {
+      "km": 3.5,
+      "elev": 1564
+    },
+    {
+      "km": 4.6,
+      "elev": 1663
+    },
+    {
+      "km": 5.8,
+      "elev": 1785
+    },
+    {
+      "km": 6.9,
+      "elev": 1941
+    },
+    {
+      "km": 7.7,
+      "elev": 2028
+    },
+    {
+      "km": 7.9,
+      "elev": 2009
+    },
+    {
+      "km": 9,
+      "elev": 1833
+    },
+    {
+      "km": 10.2,
+      "elev": 1719
+    },
+    {
+      "km": 11.3,
+      "elev": 1569
+    },
+    {
+      "km": 12.5,
+      "elev": 1532
+    },
+    {
+      "km": 13.6,
+      "elev": 1433
+    },
+    {
+      "km": 14.8,
+      "elev": 1399
+    },
+    {
+      "km": 15.2,
+      "elev": 1377
+    }
+  ]
+}

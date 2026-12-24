@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-del-baghetto-san-matteo",
+  "distanceKm": 8.5,
+  "ascentM": 560,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 362
+    },
+    {
+      "km": 0.7,
+      "elev": 445
+    },
+    {
+      "km": 1.3,
+      "elev": 533
+    },
+    {
+      "km": 1.9,
+      "elev": 608
+    },
+    {
+      "km": 2.6,
+      "elev": 683
+    },
+    {
+      "km": 3.2,
+      "elev": 788
+    },
+    {
+      "km": 3.9,
+      "elev": 878
+    },
+    {
+      "km": 4.3,
+      "elev": 922
+    },
+    {
+      "km": 4.4,
+      "elev": 913
+    },
+    {
+      "km": 5.1,
+      "elev": 801
+    },
+    {
+      "km": 5.7,
+      "elev": 720
+    },
+    {
+      "km": 6.4,
+      "elev": 615
+    },
+    {
+      "km": 7,
+      "elev": 577
+    },
+    {
+      "km": 7.7,
+      "elev": 458
+    },
+    {
+      "km": 8.3,
+      "elev": 367
+    },
+    {
+      "km": 8.5,
+      "elev": 362
+    }
+  ]
+}

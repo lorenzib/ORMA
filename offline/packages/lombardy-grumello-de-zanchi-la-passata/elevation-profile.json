@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-grumello-de-zanchi-la-passata",
+  "distanceKm": 11.2,
+  "ascentM": 731,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 322
+    },
+    {
+      "km": 0.9,
+      "elev": 430
+    },
+    {
+      "km": 1.7,
+      "elev": 615
+    },
+    {
+      "km": 2.5,
+      "elev": 684
+    },
+    {
+      "km": 3.4,
+      "elev": 832
+    },
+    {
+      "km": 4.3,
+      "elev": 931
+    },
+    {
+      "km": 5.1,
+      "elev": 950
+    },
+    {
+      "km": 5.5,
+      "elev": 962
+    },
+    {
+      "km": 5.8,
+      "elev": 938
+    },
+    {
+      "km": 6.7,
+      "elev": 956
+    },
+    {
+      "km": 7.5,
+      "elev": 864
+    },
+    {
+      "km": 8.4,
+      "elev": 727
+    },
+    {
+      "km": 9.2,
+      "elev": 623
+    },
+    {
+      "km": 10.1,
+      "elev": 494
+    },
+    {
+      "km": 10.9,
+      "elev": 350
+    },
+    {
+      "km": 11.2,
+      "elev": 322
+    }
+  ]
+}

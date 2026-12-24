@@ -1,0 +1,311 @@
+[
+ {
+  "id": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+  "rel": 357957,
+  "ref": "276",
+  "regRef": "LPTN2760",
+  "A": "Passo della Doganaccia",
+  "B": "Passo della Calanca",
+  "loop": false,
+  "reversed": false,
+  "km1": 2.26,
+  "km": 4.51,
+  "up": 174,
+  "up1": 174,
+  "din": 96,
+  "e0": 1547,
+  "e1": 1722,
+  "emin": 1547,
+  "emax": 1722,
+  "scale": "E",
+  "keeper": "Club Alpino Italiano (CAI)",
+  "communes": [
+   "San Marcello Piteglio",
+   "Abetone Cutigliano"
+  ],
+  "protected": {
+   "IT5130006": [
+    "Monte Spigolino - Monte Gennaio",
+    "5/8"
+   ]
+  },
+  "ground": {
+   "path": 1678,
+   "track": 579,
+   "T2": 325
+  },
+  "shade": 11,
+  "via": [],
+  "seq": [],
+  "seqIt": [],
+  "water": [],
+  "areaName": "the Pistoia mountains",
+  "areaNameIt": "della Montagna Pistoiese",
+  "area": "Passo della Doganaccia – Passo della Calanca (San Marcello Piteglio, Abetone Cutigliano)",
+  "quote": "276 · Passo della Doganaccia – Passo della Calanca · difficoltà E · 2.6 km · tempo 1:20 · codice LPTN2760",
+  "official": "2.6 km, 1:20 h one way",
+  "startNote": null,
+  "startNoteIt": null,
+  "photoWanted": "no openly licensed photo taken on the line yet",
+  "protectedNote": null,
+  "livestock": false,
+  "hazards": [
+   [
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2)",
+    "Zona di peste suina africana: resta sul sentiero segnato (Regione Toscana, Ordinanza 4/2026, Allegato 2)"
+   ]
+  ],
+  "marks": null,
+  "marksIt": null,
+  "parkNames": [],
+  "pageName": "276: Passo della Doganaccia – Passo della Calanca",
+  "more": [],
+  "itName": "Dal Passo della Doganaccia al Passo della Calanca",
+  "keeperBy": "dal Club Alpino Italiano (CAI)"
+ },
+ {
+  "id": "tuscany-osm-belvedere-la-verginetta",
+  "rel": 2695182,
+  "ref": "280",
+  "regRef": "LPTN2800",
+  "A": "Belvedere",
+  "B": "La Verginetta",
+  "loop": false,
+  "reversed": false,
+  "km1": 4.61,
+  "km": 9.21,
+  "up": 357,
+  "up1": 233,
+  "din": 195,
+  "e0": 1380,
+  "e1": 1492,
+  "emin": 1312,
+  "emax": 1492,
+  "scale": "E",
+  "keeper": "Club Alpino Italiano (CAI)",
+  "communes": [
+   "Abetone Cutigliano"
+  ],
+  "protected": {
+   "EUAP0113": [
+    "Riserva naturale Abetone",
+    "14/14"
+   ],
+   "IT5130003": [
+    "Abetone",
+    "11/14"
+   ],
+   "IT4040001": [
+    "Monte Cimone, Libro Aperto, Lago di Pratignano",
+    "2/14"
+   ]
+  },
+  "ground": {
+   "path": 1928,
+   "track": 2282,
+   "lane": 318,
+   "road": 78,
+   "roadnames": [
+    "Strada Statale 12 dell'Abetone e del Brennero"
+   ],
+   "roadrefs": [
+    "SS12"
+   ]
+  },
+  "shade": 97,
+  "via": [],
+  "seq": [],
+  "seqIt": [],
+  "water": [],
+  "areaName": "the Pistoia mountains",
+  "areaNameIt": "della Montagna Pistoiese",
+  "area": "Belvedere – La Verginetta (Abetone Cutigliano)",
+  "quote": "280 · Percorso 502 – Foce delle Verginette · difficoltà E · 4.58 km · tempo 1:50 · codice LPTN2800",
+  "official": "4.58 km, 1:50 h one way",
+  "startNote": null,
+  "startNoteIt": null,
+  "photoWanted": "no openly licensed photo taken on the line yet",
+  "protectedNote": null,
+  "livestock": false,
+  "hazards": [
+   [
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2)",
+    "Zona di peste suina africana: resta sul sentiero segnato (Regione Toscana, Ordinanza 4/2026, Allegato 2)"
+   ]
+  ],
+  "marks": null,
+  "marksIt": null,
+  "parkNames": [],
+  "pageName": "280: Percorso 502 – Foce delle Verginette",
+  "more": [],
+  "itName": "Dal Belvedere alla Verginetta",
+  "keeperBy": "dal Club Alpino Italiano (CAI)"
+ },
+ {
+  "id": "tuscany-osm-rifugio-cantore-vivo-d-orcia",
+  "rel": 13909182,
+  "ref": "682",
+  "regRef": "LSIS6820",
+  "A": "Rifugio Cantore",
+  "B": "Vivo d’Orcia",
+  "loop": false,
+  "reversed": false,
+  "km1": 6.05,
+  "km": 12.09,
+  "up": 569,
+  "up1": 14,
+  "din": 273,
+  "e0": 1432,
+  "e1": 887,
+  "emin": 887,
+  "emax": 1432,
+  "scale": "E",
+  "keeper": "Club Alpino Italiano (CAI)",
+  "communes": [
+   "Castiglione d’Orcia",
+   "Abbadia San Salvatore"
+  ],
+  "protected": {},
+  "ground": {
+   "track": 2719,
+   "path": 3270,
+   "steps": 11,
+   "T2": 279,
+   "lane": 22,
+   "road": 24,
+   "roadnames": [
+    "Strada Provinciale Vetta dell'Amiata"
+   ],
+   "roadrefs": [
+    "SP81"
+   ]
+  },
+  "shade": 98,
+  "via": [],
+  "seq": [],
+  "seqIt": [],
+  "water": [],
+  "areaName": "Monte Amiata",
+  "areaNameIt": "del Monte Amiata",
+  "area": "Rifugio Cantore – Vivo d’Orcia (Castiglione d'Orcia, Abbadia San Salvatore)",
+  "quote": "682 · Rifugio Cantore – Vivo d’Orcia · difficoltà E · codice LSIS6820",
+  "official": null,
+  "startNote": null,
+  "startNoteIt": null,
+  "photoWanted": "no openly licensed photo taken on the line yet",
+  "protectedNote": null,
+  "livestock": false,
+  "hazards": [],
+  "marks": null,
+  "marksIt": null,
+  "parkNames": [],
+  "pageName": "682: Rifugio Cantore – Vivo d’Orcia",
+  "more": [],
+  "itName": "Dal Rifugio Cantore a Vivo d'Orcia",
+  "keeperBy": "dal Club Alpino Italiano (CAI)"
+ },
+ {
+  "id": "tuscany-osm-madonna-del-camicione-macinaie",
+  "rel": 13909142,
+  "ref": "647",
+  "regRef": "",
+  "A": "Madonna del Camicione",
+  "B": "Macinaie",
+  "loop": false,
+  "reversed": false,
+  "km1": 1.06,
+  "km": 2.12,
+  "up": 110,
+  "up1": 110,
+  "din": 51,
+  "e0": 1273,
+  "e1": 1384,
+  "emin": 1273,
+  "emax": 1384,
+  "scale": "E",
+  "keeper": "Club Alpino Italiano (CAI)",
+  "communes": [
+   "Castel del Piano"
+  ],
+  "protected": {},
+  "ground": {
+   "path": 148,
+   "track": 914
+  },
+  "shade": 100,
+  "via": [],
+  "seq": [],
+  "seqIt": [],
+  "water": [],
+  "areaName": "Monte Amiata",
+  "areaNameIt": "del Monte Amiata",
+  "area": "Madonna del Camicione – Macinaie (Castel del Piano)",
+  "quote": "647 · Madonna del Camicione – Macinaie · difficoltà E",
+  "official": null,
+  "startNote": null,
+  "startNoteIt": null,
+  "photoWanted": "no openly licensed photo taken on the line yet",
+  "protectedNote": null,
+  "livestock": false,
+  "hazards": [],
+  "marks": null,
+  "marksIt": null,
+  "parkNames": [],
+  "pageName": "647: Madonna del Camicione – Macinaie",
+  "more": [],
+  "itName": "Dalla Madonna del Camicione alle Macinaie",
+  "keeperBy": "dal Club Alpino Italiano (CAI)"
+ },
+ {
+  "id": "tuscany-osm-rifugio-amiatino-pozzo-della-stella",
+  "rel": 15016153,
+  "ref": "659",
+  "regRef": "LSIS6590",
+  "A": "Rifugio Amiatino",
+  "B": "Pozzo della Stella",
+  "loop": false,
+  "reversed": true,
+  "km1": 1.14,
+  "km": 2.28,
+  "up": 63,
+  "up1": 0,
+  "din": 44,
+  "e0": 1280,
+  "e1": 1216,
+  "emin": 1216,
+  "emax": 1284,
+  "scale": "E",
+  "keeper": "Club Alpino Italiano (CAI)",
+  "communes": [
+   "Abbadia San Salvatore"
+  ],
+  "protected": {},
+  "ground": {
+   "path": 1040,
+   "track": 102
+  },
+  "shade": 100,
+  "via": [],
+  "seq": [],
+  "seqIt": [],
+  "water": [],
+  "areaName": "Monte Amiata",
+  "areaNameIt": "del Monte Amiata",
+  "area": "Rifugio Amiatino – Pozzo della Stella (Abbadia San Salvatore)",
+  "quote": "659 · Rifugio Amiatino – Pozzo della Stella · difficoltà E · codice LSIS6590",
+  "official": null,
+  "startNote": null,
+  "startNoteIt": null,
+  "photoWanted": "no openly licensed photo taken on the line yet",
+  "protectedNote": null,
+  "livestock": false,
+  "hazards": [],
+  "marks": null,
+  "marksIt": null,
+  "parkNames": [],
+  "pageName": "659: Rifugio Amiatino – Pozzo della Stella",
+  "more": [],
+  "itName": "Dal Rifugio Amiatino al Pozzo della Stella",
+  "keeperBy": "dal Club Alpino Italiano (CAI)"
+ }
+]

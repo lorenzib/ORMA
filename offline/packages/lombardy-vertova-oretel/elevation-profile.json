@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-vertova-oretel",
+  "distanceKm": 8.9,
+  "ascentM": 633,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 401
+    },
+    {
+      "km": 0.7,
+      "elev": 441
+    },
+    {
+      "km": 1.3,
+      "elev": 511
+    },
+    {
+      "km": 2,
+      "elev": 623
+    },
+    {
+      "km": 2.7,
+      "elev": 726
+    },
+    {
+      "km": 3.4,
+      "elev": 847
+    },
+    {
+      "km": 4,
+      "elev": 931
+    },
+    {
+      "km": 4.4,
+      "elev": 1012
+    },
+    {
+      "km": 4.6,
+      "elev": 992
+    },
+    {
+      "km": 5.3,
+      "elev": 869
+    },
+    {
+      "km": 6,
+      "elev": 757
+    },
+    {
+      "km": 6.6,
+      "elev": 622
+    },
+    {
+      "km": 7.3,
+      "elev": 536
+    },
+    {
+      "km": 8,
+      "elev": 452
+    },
+    {
+      "km": 8.7,
+      "elev": 415
+    },
+    {
+      "km": 8.9,
+      "elev": 401
+    }
+  ]
+}

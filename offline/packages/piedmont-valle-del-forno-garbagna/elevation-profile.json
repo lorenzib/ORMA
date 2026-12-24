@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valle-del-forno-garbagna",
+  "distanceKm": 9.4,
+  "ascentM": 425,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 377
+    },
+    {
+      "km": 0.7,
+      "elev": 438
+    },
+    {
+      "km": 1.4,
+      "elev": 511
+    },
+    {
+      "km": 2.2,
+      "elev": 602
+    },
+    {
+      "km": 2.9,
+      "elev": 664
+    },
+    {
+      "km": 3.6,
+      "elev": 671
+    },
+    {
+      "km": 4.3,
+      "elev": 676
+    },
+    {
+      "km": 4.9,
+      "elev": 644
+    },
+    {
+      "km": 5.4,
+      "elev": 691
+    },
+    {
+      "km": 5.6,
+      "elev": 680
+    },
+    {
+      "km": 6.3,
+      "elev": 648
+    },
+    {
+      "km": 7.1,
+      "elev": 643
+    },
+    {
+      "km": 7.8,
+      "elev": 547
+    },
+    {
+      "km": 8.5,
+      "elev": 459
+    },
+    {
+      "km": 9.2,
+      "elev": 388
+    },
+    {
+      "km": 9.4,
+      "elev": 377
+    }
+  ]
+}

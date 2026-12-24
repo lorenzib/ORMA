@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Le Muret, Laval-en-Belledonne, where the waymarked path starts": "Le Muret, Laval-en-Belledonne, dove parte il sentiero segnato",
-  "Route map of Refuge d'Aiguebelle from Le Muret: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Muret al Refuge d'Aiguebelle: il tracciato e la salita, disegnati da ORMA",
+  "A stony track through a green mountain wood under a blue sky": "Una strada sassosa in un verde bosco di montagna sotto un cielo blu",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Muret (Laval-en-Belledonne), at about 1,405 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Muret (Laval-en-Belledonne), a circa 1.405 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Refuge d'Aiguebelle. The path climbs about 320 m to Refuge d'Aiguebelle, at about 1,726 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Refuge d'Aiguebelle. Si sale di circa 320 m fino al Refuge d'Aiguebelle, a circa 1.726 m. Torna per la stessa via.",
   "The waymarked path signs at Le Muret; Refuge d'Aiguebelle; back the same way.": "Segnavia del sentiero segnato a Le Muret; Refuge d'Aiguebelle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The stony track towards Refuge d'Aiguebelle": "La strada sassosa verso il Refuge d'Aiguebelle"
 });

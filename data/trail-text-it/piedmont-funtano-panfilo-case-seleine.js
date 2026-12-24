@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Funtano Panfìlo, Chiomonte, where waymarked path 817A starts": "Funtano Panfìlo, Chiomonte, dove parte il sentiero 817A",
-  "Route map of Case Seleine from Funtano Panfìlo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Funtano Panfìlo alle Case Seleine: il tracciato e la salita, disegnati da ORMA",
+  "A few houses at the edge of a wide green meadow, with snow-streaked mountains across the valley": "Alcune case al margine di un ampio prato verde, con montagne striate di neve oltre la valle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Funtano Panfìlo (Chiomonte), at about 808 m. The red and white signs for waymarked path 817A start here.": "Parti da Funtano Panfìlo (Chiomonte), a circa 808 m. Qui partono i segnavia bianco-rossi del sentiero 817A.",
   "Follow the signs for waymarked path 817A past Il Ban, Case Serpeiu and Case Bernard Roux to Case Seleine. Come back the same way.": "Segui i segnavia del sentiero 817A passando per Il Ban, Case Serpeiu e Case Bernard Roux fino alle Case Seleine. Torna per la stessa via.",
   "Waymarked path 817A signs at Funtano Panfìlo; Il Ban; Case Serpeiu; Case Bernard Roux; Case Seleine; back the same way.": "Segnavia del sentiero 817A a Funtano Panfìlo; Il Ban; Case Serpeiu; Case Bernard Roux; Case Seleine; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The houses of Bernard Roux di sotto above Chiomonte": "Le case di Bernard Roux di sotto sopra Chiomonte"
 });

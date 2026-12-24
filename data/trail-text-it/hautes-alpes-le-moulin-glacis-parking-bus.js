@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Moulin, Eygliers, where the waymarked path starts": "Le Moulin, Eygliers, dove parte il sentiero segnato",
-  "Route map of Glacis Parking Bus from Le Moulin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Moulin a Glacis Parking Bus: il tracciato e la salita, disegnati da ORMA",
+  "A path curving across a green field, with the mountains of the Durance valley beyond": "Un sentiero che curva in un campo verde, con le montagne della valle della Durance oltre",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Le Moulin (Eygliers), at about 894 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Moulin (Eygliers), a circa 894 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Milaure to Glacis Parking Bus. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Milaure fino a Glacis Parking Bus. Torna per la stessa via.",
   "The waymarked path signs at Le Moulin; Milaure; Glacis Parking Bus; back the same way.": "Segnavia del sentiero segnato a Le Moulin; Milaure; Glacis Parking Bus; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The landscape on the way down from Mont-Dauphin": "Il paesaggio scendendo da Mont-Dauphin"
 });

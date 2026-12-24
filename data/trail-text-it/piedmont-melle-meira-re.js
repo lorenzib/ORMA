@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 37% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Melle, where waymarked path U84 starts": "Melle, dove parte il sentiero U84",
-  "Route map of Meira Re from Melle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Melle a Meira Re: il tracciato e la salita, disegnati da ORMA",
+  "A stone village with a bell tower below a steep forested mountainside": "Un paese di pietra con campanile sotto un ripido versante boscoso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Melle, at about 688 m; there is a car park. The red and white signs for waymarked path U84 start here.": "Parti da Melle, a circa 688 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero U84.",
   "Follow the signs for waymarked path U84 past Sacrario Nazionale Mater Captivorum, Carona and Chiabreri to Meira Re. Come back the same way.": "Segui i segnavia del sentiero U84 passando per Sacrario Nazionale Mater Captivorum, Carona e Chiabreri fino a Meira Re. Torna per la stessa via.",
   "Waymarked path U84 signs at Melle; Sacrario Nazionale Mater Captivorum; Carona; Chiabreri; Meira Re; back the same way.": "Segnavia del sentiero U84 a Melle; Sacrario Nazionale Mater Captivorum; Carona; Chiabreri; Meira Re; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Melle in the Varaita valley, seen from just above the village where the walk starts": "Melle in Valle Varaita, vista appena sopra il paese da cui parte la camminata"
 });

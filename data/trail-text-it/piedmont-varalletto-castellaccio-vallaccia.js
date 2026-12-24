@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Varalletto Castellaccio, Varallo, where waymarked path 618 starts": "Varalletto Castellaccio, Varallo, dove parte il sentiero 618",
-  "Route map of Vallaccia from Varalletto Castellaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Varalletto Castellaccio a Vallaccia: il tracciato e la salita, disegnati da ORMA",
+  "An old stone wash-house under a wooden roof, with green mountains behind": "Un antico lavatoio in pietra sotto un tetto di legno, con montagne verdi alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Varalletto Castellaccio (Varallo), at about 477 m; there is a car park. The red and white signs for waymarked path 618 start here.": "Parti da Varalletto Castellaccio (Varallo), a circa 477 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 618.",
   "Follow the signs for waymarked path 618 past Chiesa di Santa Barbara to Vallaccia. Come back the same way.": "Segui i segnavia del sentiero 618 passando per Chiesa di Santa Barbara fino a Vallaccia. Torna per la stessa via.",
   "Waymarked path 618 signs at Varalletto Castellaccio; Chiesa di Santa Barbara; Vallaccia; back the same way.": "Segnavia del sentiero 618 a Varalletto Castellaccio; Chiesa di Santa Barbara; Vallaccia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old wash-house at Varallo": "L'antico lavatoio di Varallo"
 });

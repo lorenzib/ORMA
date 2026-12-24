@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-des-salettes-levens",
+  "distanceKm": 10.7,
+  "ascentM": 458,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 520
+    },
+    {
+      "km": 0.8,
+      "elev": 562
+    },
+    {
+      "km": 1.7,
+      "elev": 599
+    },
+    {
+      "km": 2.5,
+      "elev": 717
+    },
+    {
+      "km": 3.3,
+      "elev": 735
+    },
+    {
+      "km": 4.1,
+      "elev": 711
+    },
+    {
+      "km": 4.9,
+      "elev": 627
+    },
+    {
+      "km": 5.6,
+      "elev": 614
+    },
+    {
+      "km": 6.4,
+      "elev": 692
+    },
+    {
+      "km": 7.2,
+      "elev": 727
+    },
+    {
+      "km": 8,
+      "elev": 756
+    },
+    {
+      "km": 8.8,
+      "elev": 639
+    },
+    {
+      "km": 9.6,
+      "elev": 558
+    },
+    {
+      "km": 10.4,
+      "elev": 526
+    },
+    {
+      "km": 10.7,
+      "elev": 520
+    }
+  ]
+}

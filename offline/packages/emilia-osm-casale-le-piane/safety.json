@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-casale-le-piane",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 2.4,
+    "ascentM": 255,
+    "highestPointM": 898,
+    "expectedDuration": "1 h 40 min",
+    "difficulty": "Hard",
+    "shadePercent": 98
+  },
+  "trailhead": {
+    "lat": 44.673853,
+    "lng": 9.368057,
+    "label": "Casale, where path 135A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or briefly follows a road (about 210 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Casale to Le Piane": "Da Casale a Le Piane",
+    "Casale, where path 135A starts": "Casale, dove parte il sentiero 135A",
+    "The path crosses or briefly follows a road (about 210 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 210 m): lì tieni il cane al guinzaglio corto."
+  }
+}

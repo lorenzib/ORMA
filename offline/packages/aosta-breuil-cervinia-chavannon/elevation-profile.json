@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-breuil-cervinia-chavannon",
+  "distanceKm": 2.9,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 2008
+    },
+    {
+      "km": 0.2,
+      "elev": 2018
+    },
+    {
+      "km": 0.5,
+      "elev": 2042
+    },
+    {
+      "km": 0.7,
+      "elev": 2066
+    },
+    {
+      "km": 0.9,
+      "elev": 2100
+    },
+    {
+      "km": 1.1,
+      "elev": 2148
+    },
+    {
+      "km": 1.3,
+      "elev": 2209
+    },
+    {
+      "km": 1.5,
+      "elev": 2225
+    },
+    {
+      "km": 1.8,
+      "elev": 2171
+    },
+    {
+      "km": 2,
+      "elev": 2113
+    },
+    {
+      "km": 2.2,
+      "elev": 2078
+    },
+    {
+      "km": 2.4,
+      "elev": 2043
+    },
+    {
+      "km": 2.7,
+      "elev": 2029
+    },
+    {
+      "km": 2.9,
+      "elev": 2010
+    }
+  ]
+}

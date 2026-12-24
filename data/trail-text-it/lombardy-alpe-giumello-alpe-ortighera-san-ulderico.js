@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Giumello, Casargo, where waymarked path 670A starts": "Alpe Giumello, Casargo, dove parte il sentiero 670A",
-  "Route map of Alpe Ortighera - San Ulderico from Alpe Giumello: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Giumello all’Alpe Ortighera - San Ulderico: il tracciato e la salita, disegnati da ORMA",
+  "A grassy path climbing open meadows towards a wooded hilltop under a blue sky": "Un sentiero erboso che sale tra prati aperti verso una cima boscosa sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe Giumello (Casargo), at about 1,542 m. The red and white signs for waymarked path 670A start here.": "Parti dall’Alpe Giumello (Casargo), a circa 1.542 m. Qui partono i segnavia bianco-rossi del sentiero 670A.",
   "Follow the signs for waymarked path 670A past Chiesetta di Sant'Ulderico to Alpe Ortighera - San Ulderico. Come back the same way.": "Segui i segnavia del sentiero 670A passando per Chiesetta di Sant'Ulderico fino all’Alpe Ortighera - San Ulderico. Torna per la stessa via.",
   "Waymarked path 670A signs at Alpe Giumello; Chiesetta di Sant'Ulderico; Alpe Ortighera - San Ulderico; back the same way.": "Segnavia del sentiero 670A all’Alpe Giumello; Chiesetta di Sant'Ulderico; Alpe Ortighera - San Ulderico; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path from Pian di Giumello": "Il sentiero da Pian di Giumello"
 });

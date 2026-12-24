@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-carpaneto-la-cala",
+  "distanceKm": 13.6,
+  "ascentM": 523,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 757
+    },
+    {
+      "km": 1,
+      "elev": 835
+    },
+    {
+      "km": 2.1,
+      "elev": 852
+    },
+    {
+      "km": 3.1,
+      "elev": 900
+    },
+    {
+      "km": 4.1,
+      "elev": 915
+    },
+    {
+      "km": 5.2,
+      "elev": 1023
+    },
+    {
+      "km": 6.2,
+      "elev": 1091
+    },
+    {
+      "km": 6.4,
+      "elev": 1100
+    },
+    {
+      "km": 7.1,
+      "elev": 1088
+    },
+    {
+      "km": 8.1,
+      "elev": 1059
+    },
+    {
+      "km": 9.1,
+      "elev": 957
+    },
+    {
+      "km": 10.2,
+      "elev": 919
+    },
+    {
+      "km": 11.2,
+      "elev": 845
+    },
+    {
+      "km": 12.2,
+      "elev": 845
+    },
+    {
+      "km": 13.3,
+      "elev": 779
+    },
+    {
+      "km": 13.6,
+      "elev": 757
+    }
+  ]
+}

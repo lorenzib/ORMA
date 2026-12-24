@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Veleso, where waymarked path 431V starts": "Veleso, dove parte il sentiero 431V",
-  "Route map of Cresta NW M. Colmenacco from Veleso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Veleso a Cresta NW M. Colmenacco: il tracciato e la salita, disegnati da ORMA",
+  "The southern arm of Lake Como far below between wooded slopes, with the plain fading into haze": "Il ramo sud del Lago di Como molto più in basso tra versanti boscosi, con la pianura che sfuma nella foschia",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Veleso, at about 884 m. The red and white signs for waymarked path 431V start here.": "Parti da Veleso, a circa 884 m. Qui partono i segnavia bianco-rossi del sentiero 431V.",
   "Follow the signs for waymarked path 431V past Laorno di sotto, Monti di Erno and La Bolla to Cresta NW M. Colmenacco. Come back the same way.": "Segui i segnavia del sentiero 431V passando per Laorno di sotto, Monti di Erno e La Bolla fino a Cresta NW M. Colmenacco. Torna per la stessa via.",
   "Waymarked path 431V signs at Veleso; Laorno di sotto; Monti di Erno; La Bolla; Cresta NW M. Colmenacco; back the same way.": "Segnavia del sentiero 431V a Veleso; Laorno di sotto; Monti di Erno; La Bolla; Cresta NW M. Colmenacco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como from the viewpoint at Baita Miralario": "Il Lago di Como dal belvedere di Baita Miralario"
 });

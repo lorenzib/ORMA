@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 50 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 50 m): lì tieni il cane al guinzaglio corto",
   "Path and forest track": "Sentiero e strada forestale",
   "Ontignano, where path 706 starts": "Ontignano, dove parte il sentiero 706",
-  "Route map of Ontignano to San Clemente: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ontignano a San Clemente: il tracciato e la salita, disegnati da ORMA",
+  "The plain pale front of a country church with two wooden doors under a clear blue sky": "La semplice facciata chiara di una chiesa di campagna con due porte di legno sotto un cielo azzurro limpido",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ontignano. Path 706 starts here: follow its red and white waymarks.": "Parti da Ontignano. Il sentiero 706 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 706 to San Clemente. Come back the same way.": "Segui i segnavia del sentiero 706 fino a San Clemente. Torna per la stessa via.",
   "Path 706 waymarks from Ontignano; San Clemente; back the same way.": "Segnavia del sentiero 706 da Ontignano; San Clemente; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santa Maria Assunta at Ontignano": "La chiesa di Santa Maria Assunta a Ontignano"
 });

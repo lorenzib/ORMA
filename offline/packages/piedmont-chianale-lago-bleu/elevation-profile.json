@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-chianale-lago-bleu",
+  "distanceKm": 8.1,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1811
+    },
+    {
+      "km": 0.6,
+      "elev": 1871
+    },
+    {
+      "km": 1.2,
+      "elev": 1974
+    },
+    {
+      "km": 1.9,
+      "elev": 2094
+    },
+    {
+      "km": 2.5,
+      "elev": 2230
+    },
+    {
+      "km": 3.1,
+      "elev": 2333
+    },
+    {
+      "km": 3.7,
+      "elev": 2459
+    },
+    {
+      "km": 4.1,
+      "elev": 2526
+    },
+    {
+      "km": 4.2,
+      "elev": 2502
+    },
+    {
+      "km": 4.8,
+      "elev": 2361
+    },
+    {
+      "km": 5.5,
+      "elev": 2274
+    },
+    {
+      "km": 6.1,
+      "elev": 2133
+    },
+    {
+      "km": 6.7,
+      "elev": 1986
+    },
+    {
+      "km": 7.3,
+      "elev": 1909
+    },
+    {
+      "km": 7.9,
+      "elev": 1814
+    },
+    {
+      "km": 8,
+      "elev": 1810
+    },
+    {
+      "km": 8.1,
+      "elev": 1811
+    }
+  ]
+}

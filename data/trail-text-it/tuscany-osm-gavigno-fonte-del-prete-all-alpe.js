@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 180 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 180 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Gavigno, where path 462C starts": "Gavigno, dove parte il sentiero 462C",
-  "Route map of Gavigno to Fonte del prete all’Alpe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gavigno alla Fonte del prete all’Alpe: il tracciato e la salita, disegnati da ORMA",
+  "An old cobbled lane between leafy bushes and a low wall with a wooden fence": "Una vecchia strada acciottolata tra cespugli frondosi e un muretto con una staccionata di legno",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Gavigno. Path 462C starts here: follow its red and white waymarks.": "Parti da Gavigno. Il sentiero 462C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 462C to Fonte del prete all’Alpe. Come back the same way.": "Segui i segnavia del sentiero 462C fino alla Fonte del prete all’Alpe. Torna per la stessa via.",
   "Path 462C waymarks from Gavigno; Fonte del prete all’Alpe; back the same way.": "Segnavia del sentiero 462C da Gavigno; Fonte del prete all’Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The cobbled lane out of Gavigno": "La strada acciottolata che esce da Gavigno"
 });

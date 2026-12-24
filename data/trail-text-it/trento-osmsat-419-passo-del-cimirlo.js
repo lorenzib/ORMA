@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 2,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "The car park at Oltrecastello": "Il parcheggio di Oltrecastello",
-  "Route map of Passo del Cimirlo from Oltrecastello: its line and its climb, drawn by ORMA": "Mappa del percorso Passo del Cimirlo da Oltrecastello: il tracciato e la salita, disegnati da ORMA",
+  "The grey stone walls of an old fort in a sunny wood, with green grass in front": "Le mura in pietra grigia di un vecchio forte in un bosco soleggiato, con erba verde davanti",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Oltrecastello (about 486 m), where SAT path 419 begins.": "Parti dal parcheggio di Oltrecastello (circa 486 m), dove inizia il sentiero SAT 419.",
   "Follow the red and white signs for SAT path 419 towards Passo del Cimirlo. On the way the path passes Le fontane after about 1.2 km, Cima Celva after about 2.3 km, Celva Basso after about 2.8 km and Batteria Roncogno after about 3.3 km. It reaches Passo del Cimirlo (about 751 m) after 4.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero SAT 419 in direzione del Passo del Cimirlo. Lungo il percorso il sentiero passa per Le fontane dopo circa 1,2 km, per la Cima Celva dopo circa 2,3 km, per Celva Basso dopo circa 2,8 km e per Batteria Roncogno dopo circa 3,3 km. Arriva al Passo del Cimirlo (circa 751 m) dopo 4,1 km. Torna per la stessa via.",
   "SAT 419 signs from Oltrecastello; past Le fontane; past Cima Celva; past Celva Basso; past Batteria Roncogno; on to Passo del Cimirlo; back the same way.": "Segnavia SAT 419 da Oltrecastello; oltre Le fontane; oltre la Cima Celva; oltre Celva Basso; oltre Batteria Roncogno; fino al Passo del Cimirlo; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Forte Sella di Roncogno": "Il Forte Sella di Roncogno"
 });

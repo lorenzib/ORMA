@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Campolungo Inferiore, Bienno, where CAI path 772 starts": "Campolungo Inferiore, Bienno, dove parte il sentiero CAI 772",
-  "Route map of Passo del Crestoso from Campolungo Inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Campolungo Inferiore al Passo del Crestoso: il tracciato e la salita, disegnati da ORMA",
+  "A wide view over a deep valley with layered mountains, from a sunny grassy slope": "Un'ampia vista su una valle profonda con montagne a strati, da un pendio erboso soleggiato",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Campolungo Inferiore (Bienno), at about 1,423 m. The red and white signs for CAI path 772 start here.": "Parti da Campolungo Inferiore (Bienno), a circa 1.423 m. Qui partono i segnavia bianco-rossi del sentiero CAI 772.",
   "Follow the signs for CAI path 772 past Casera di Val Gabbia to Passo del Crestoso. Come back the same way.": "Segui i segnavia del sentiero CAI 772 passando per Casera di Val Gabbia fino al Passo del Crestoso. Torna per la stessa via.",
   "CAI path 772 signs at Campolungo Inferiore; Casera di Val Gabbia; Passo del Crestoso; back the same way.": "Segnavia del sentiero CAI 772 a Campolungo Inferiore; Casera di Val Gabbia; Passo del Crestoso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Val Grigna seen from the slopes of San Glisente": "La Val Grigna vista dalle pendici del San Glisente"
 });

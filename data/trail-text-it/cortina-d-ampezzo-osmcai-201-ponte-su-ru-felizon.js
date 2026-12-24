@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track": "Strada forestale",
   "The car park at Val Granda": "Il parcheggio della Val Granda",
-  "Route map of Ponte Su Ru Felizon from Val Granda: its line and its climb, drawn by ORMA": "Mappa del percorso Ponte Su Ru Felizon da Val Granda: il tracciato e la salita, disegnati da ORMA",
+  "A pale gravel track through a pine and larch wood": "Una strada di ghiaia chiara in un bosco di pini e larici",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Val Granda (about 1,381 m), where CAI path 201 begins.": "Parti dal parcheggio della Val Granda (circa 1.381 m), dove inizia il sentiero CAI 201.",
   "Follow the red and white signs for CAI path 201 towards Ponte Su Ru Felizon. It reaches Ponte Su Ru Felizon (about 1,717 m) after 3.8 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 201 in direzione del Ponte Su Ru Felizon. Arriva al Ponte Su Ru Felizon (circa 1.717 m) dopo 3,8 km. Torna per la stessa via.",
   "CAI 201 signs from Val Granda; on to Ponte Su Ru Felizon; back the same way.": "Segnavia CAI 201 dalla Val Granda; fino al Ponte Su Ru Felizon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The track through the woods of Val Granda": "La strada nel bosco della Val Granda"
 });

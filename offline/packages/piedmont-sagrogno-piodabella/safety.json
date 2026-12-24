@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sagrogno-piodabella",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.7,
+    "ascentM": 157,
+    "highestPointM": 1158,
+    "expectedDuration": "1 h 20 min",
+    "difficulty": "Moderate",
+    "shadePercent": 66
+  },
+  "trailhead": {
+    "lat": 46.13986,
+    "lng": 8.428446,
+    "label": "Sagrogno, Druogno, where waymarked path M07 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Piodabella from Sagrogno": "Da Sagrogno a Piodabella",
+    "Sagrogno, Druogno, where waymarked path M07 starts": "Sagrogno, Druogno, dove parte il sentiero M07",
+    "About 0.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
+  }
+}

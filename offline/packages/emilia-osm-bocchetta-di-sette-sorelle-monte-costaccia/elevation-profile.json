@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia",
+  "distanceKm": 2,
+  "ascentM": 100,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 806
+    },
+    {
+      "km": 0.2,
+      "elev": 820
+    },
+    {
+      "km": 0.3,
+      "elev": 833
+    },
+    {
+      "km": 0.5,
+      "elev": 857
+    },
+    {
+      "km": 0.6,
+      "elev": 885
+    },
+    {
+      "km": 0.8,
+      "elev": 897
+    },
+    {
+      "km": 0.9,
+      "elev": 914
+    },
+    {
+      "km": 1.1,
+      "elev": 914
+    },
+    {
+      "km": 1.2,
+      "elev": 900
+    },
+    {
+      "km": 1.4,
+      "elev": 885
+    },
+    {
+      "km": 1.5,
+      "elev": 863
+    },
+    {
+      "km": 1.7,
+      "elev": 833
+    },
+    {
+      "km": 1.8,
+      "elev": 820
+    },
+    {
+      "km": 2,
+      "elev": 805
+    }
+  ]
+}

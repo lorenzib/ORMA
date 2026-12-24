@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "pescasseroli-osmcai-p2-forca-d-acero",
+  "distanceKm": 2.6,
+  "ascentM": 37,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1505
+    },
+    {
+      "km": 0.2,
+      "elev": 1501
+    },
+    {
+      "km": 0.4,
+      "elev": 1501
+    },
+    {
+      "km": 0.6,
+      "elev": 1505
+    },
+    {
+      "km": 0.8,
+      "elev": 1508
+    },
+    {
+      "km": 1,
+      "elev": 1504
+    },
+    {
+      "km": 1.2,
+      "elev": 1525
+    },
+    {
+      "km": 1.3,
+      "elev": 1538
+    },
+    {
+      "km": 1.5,
+      "elev": 1509
+    },
+    {
+      "km": 1.8,
+      "elev": 1508
+    },
+    {
+      "km": 1.9,
+      "elev": 1504
+    },
+    {
+      "km": 2.2,
+      "elev": 1501
+    },
+    {
+      "km": 2.3,
+      "elev": 1500
+    },
+    {
+      "km": 2.5,
+      "elev": 1503
+    },
+    {
+      "km": 2.6,
+      "elev": 1505
+    }
+  ]
+}

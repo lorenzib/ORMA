@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-martinico-la-corna",
+  "distanceKm": 6.8,
+  "ascentM": 571,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 216
+    },
+    {
+      "km": 0.1,
+      "elev": 211
+    },
+    {
+      "km": 0.5,
+      "elev": 251
+    },
+    {
+      "km": 1,
+      "elev": 386
+    },
+    {
+      "km": 1.5,
+      "elev": 432
+    },
+    {
+      "km": 2,
+      "elev": 475
+    },
+    {
+      "km": 2.5,
+      "elev": 542
+    },
+    {
+      "km": 3,
+      "elev": 671
+    },
+    {
+      "km": 3.4,
+      "elev": 772
+    },
+    {
+      "km": 3.5,
+      "elev": 738
+    },
+    {
+      "km": 4,
+      "elev": 620
+    },
+    {
+      "km": 4.5,
+      "elev": 534
+    },
+    {
+      "km": 5.1,
+      "elev": 452
+    },
+    {
+      "km": 5.6,
+      "elev": 398
+    },
+    {
+      "km": 6.1,
+      "elev": 296
+    },
+    {
+      "km": 6.6,
+      "elev": 212
+    },
+    {
+      "km": 6.8,
+      "elev": 216
+    }
+  ]
+}

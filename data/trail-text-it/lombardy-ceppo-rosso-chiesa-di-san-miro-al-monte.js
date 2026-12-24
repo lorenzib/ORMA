@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ceppo Rosso, Canzo, where waymarked path 322 starts": "Ceppo Rosso, Canzo, dove parte il sentiero 322",
-  "Route map of Chiesa di San Miro al Monte from Ceppo Rosso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ceppo Rosso alla Chiesa di San Miro al Monte: il tracciato e la salita, disegnati da ORMA",
+  "Tall trees with ivy-covered trunks and a fallen log in a green wood": "Alberi alti con tronchi coperti d'edera e un tronco caduto in un bosco verde",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ceppo Rosso (Canzo), at about 416 m. The red and white signs for waymarked path 322 start here.": "Parti da Ceppo Rosso (Canzo), a circa 416 m. Qui partono i segnavia bianco-rossi del sentiero 322.",
   "Follow the signs for waymarked path 322 past Belvedere del sass de la prea, Prim'Alpe and Casa di Prim’Alpe to Chiesa di San Miro al Monte. Come back the same way.": "Segui i segnavia del sentiero 322 passando per Belvedere del sass de la prea, Prim'Alpe e Casa di Prim’Alpe fino alla Chiesa di San Miro al Monte. Torna per la stessa via.",
   "Waymarked path 322 signs at Ceppo Rosso; Belvedere del sass de la prea; Prim'Alpe; Casa di Prim’Alpe; Chiesa di San Miro al Monte; back the same way.": "Segnavia del sentiero 322 a Ceppo Rosso; Belvedere del sass de la prea; Prim'Alpe; Casa di Prim’Alpe; Chiesa di San Miro al Monte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The woods on the way to San Miro al Monte": "Il bosco sulla via per San Miro al Monte"
 });

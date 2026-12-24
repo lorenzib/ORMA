@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-porcigatone-costa-dei-rossi",
+  "distanceKm": 10.3,
+  "ascentM": 259,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 536
+    },
+    {
+      "km": 0.8,
+      "elev": 563
+    },
+    {
+      "km": 1.6,
+      "elev": 584
+    },
+    {
+      "km": 2.3,
+      "elev": 592
+    },
+    {
+      "km": 3.1,
+      "elev": 591
+    },
+    {
+      "km": 3.9,
+      "elev": 681
+    },
+    {
+      "km": 4.7,
+      "elev": 735
+    },
+    {
+      "km": 5.1,
+      "elev": 744
+    },
+    {
+      "km": 5.3,
+      "elev": 725
+    },
+    {
+      "km": 6.1,
+      "elev": 684
+    },
+    {
+      "km": 6.9,
+      "elev": 616
+    },
+    {
+      "km": 7.7,
+      "elev": 582
+    },
+    {
+      "km": 8.4,
+      "elev": 597
+    },
+    {
+      "km": 9.2,
+      "elev": 570
+    },
+    {
+      "km": 10.1,
+      "elev": 543
+    },
+    {
+      "km": 10.3,
+      "elev": 536
+    }
+  ]
+}

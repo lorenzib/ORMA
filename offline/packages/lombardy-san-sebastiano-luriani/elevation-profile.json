@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-san-sebastiano-luriani",
+  "distanceKm": 8,
+  "ascentM": 679,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 859
+    },
+    {
+      "km": 0.6,
+      "elev": 965
+    },
+    {
+      "km": 1.2,
+      "elev": 1081
+    },
+    {
+      "km": 1.8,
+      "elev": 1190
+    },
+    {
+      "km": 2.5,
+      "elev": 1299
+    },
+    {
+      "km": 2.9,
+      "elev": 1395
+    },
+    {
+      "km": 3.6,
+      "elev": 1510
+    },
+    {
+      "km": 4,
+      "elev": 1546
+    },
+    {
+      "km": 4.2,
+      "elev": 1542
+    },
+    {
+      "km": 4.8,
+      "elev": 1455
+    },
+    {
+      "km": 5.4,
+      "elev": 1318
+    },
+    {
+      "km": 6,
+      "elev": 1205
+    },
+    {
+      "km": 6.6,
+      "elev": 1121
+    },
+    {
+      "km": 7.2,
+      "elev": 996
+    },
+    {
+      "km": 7.8,
+      "elev": 893
+    },
+    {
+      "km": 8,
+      "elev": 859
+    }
+  ]
+}

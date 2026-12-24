@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pic-des-mouches-puyloubier",
+  "distanceKm": 8.9,
+  "ascentM": 643,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 346
+    },
+    {
+      "km": 0.7,
+      "elev": 411
+    },
+    {
+      "km": 1.4,
+      "elev": 571
+    },
+    {
+      "km": 2,
+      "elev": 705
+    },
+    {
+      "km": 2.7,
+      "elev": 811
+    },
+    {
+      "km": 3.4,
+      "elev": 860
+    },
+    {
+      "km": 4,
+      "elev": 956
+    },
+    {
+      "km": 4.4,
+      "elev": 989
+    },
+    {
+      "km": 4.6,
+      "elev": 974
+    },
+    {
+      "km": 5.3,
+      "elev": 904
+    },
+    {
+      "km": 6,
+      "elev": 837
+    },
+    {
+      "km": 6.6,
+      "elev": 752
+    },
+    {
+      "km": 7.3,
+      "elev": 643
+    },
+    {
+      "km": 8,
+      "elev": 438
+    },
+    {
+      "km": 8.6,
+      "elev": 357
+    },
+    {
+      "km": 8.9,
+      "elev": 346
+    }
+  ]
+}

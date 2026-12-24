@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-palo-monte-pagano",
+  "distanceKm": 12.1,
+  "ascentM": 672,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1650
+    },
+    {
+      "km": 1,
+      "elev": 1784
+    },
+    {
+      "km": 1.9,
+      "elev": 1855
+    },
+    {
+      "km": 2.8,
+      "elev": 1948
+    },
+    {
+      "km": 3.7,
+      "elev": 2057
+    },
+    {
+      "km": 4.6,
+      "elev": 2175
+    },
+    {
+      "km": 5.5,
+      "elev": 2286
+    },
+    {
+      "km": 6.2,
+      "elev": 2301
+    },
+    {
+      "km": 6.3,
+      "elev": 2288
+    },
+    {
+      "km": 7.2,
+      "elev": 2185
+    },
+    {
+      "km": 8.2,
+      "elev": 2086
+    },
+    {
+      "km": 9.1,
+      "elev": 1985
+    },
+    {
+      "km": 10,
+      "elev": 1874
+    },
+    {
+      "km": 10.9,
+      "elev": 1812
+    },
+    {
+      "km": 11.8,
+      "elev": 1691
+    },
+    {
+      "km": 12.1,
+      "elev": 1650
+    }
+  ]
+}

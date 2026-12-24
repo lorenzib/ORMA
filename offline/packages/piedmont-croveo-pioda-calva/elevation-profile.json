@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-croveo-pioda-calva",
+  "distanceKm": 5.5,
+  "ascentM": 527,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 797
+    },
+    {
+      "km": 0.4,
+      "elev": 827
+    },
+    {
+      "km": 0.8,
+      "elev": 955
+    },
+    {
+      "km": 1.3,
+      "elev": 950
+    },
+    {
+      "km": 1.7,
+      "elev": 1055
+    },
+    {
+      "km": 2.1,
+      "elev": 1194
+    },
+    {
+      "km": 2.5,
+      "elev": 1234
+    },
+    {
+      "km": 2.9,
+      "elev": 1229
+    },
+    {
+      "km": 3.1,
+      "elev": 1237
+    },
+    {
+      "km": 3.3,
+      "elev": 1210
+    },
+    {
+      "km": 3.7,
+      "elev": 1116
+    },
+    {
+      "km": 4.1,
+      "elev": 965
+    },
+    {
+      "km": 4.5,
+      "elev": 1003
+    },
+    {
+      "km": 5,
+      "elev": 883
+    },
+    {
+      "km": 5.4,
+      "elev": 799
+    },
+    {
+      "km": 5.5,
+      "elev": 797
+    }
+  ]
+}

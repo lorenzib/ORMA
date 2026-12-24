@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-close-breson",
+  "distanceKm": 9,
+  "ascentM": 731,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1459
+    },
+    {
+      "km": 0.7,
+      "elev": 1553
+    },
+    {
+      "km": 1.4,
+      "elev": 1651
+    },
+    {
+      "km": 2.1,
+      "elev": 1770
+    },
+    {
+      "km": 2.7,
+      "elev": 1954
+    },
+    {
+      "km": 3.4,
+      "elev": 2086
+    },
+    {
+      "km": 4.1,
+      "elev": 2175
+    },
+    {
+      "km": 4.4,
+      "elev": 2184
+    },
+    {
+      "km": 4.8,
+      "elev": 2173
+    },
+    {
+      "km": 5.5,
+      "elev": 2105
+    },
+    {
+      "km": 6.1,
+      "elev": 1983
+    },
+    {
+      "km": 6.8,
+      "elev": 1784
+    },
+    {
+      "km": 7.5,
+      "elev": 1644
+    },
+    {
+      "km": 8.2,
+      "elev": 1563
+    },
+    {
+      "km": 8.9,
+      "elev": 1467
+    },
+    {
+      "km": 9,
+      "elev": 1459
+    }
+  ]
+}

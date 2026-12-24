@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Damiano Macra, where waymarked path T20C starts": "San Damiano Macra, dove parte il sentiero T20C",
-  "Route map of San Mauro from San Damiano Macra: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Damiano Macra a San Mauro: il tracciato e la salita, disegnati da ORMA",
+  "A church and a few buildings on top of a wooded hill under a pale grey sky": "Una chiesa e pochi edifici in cima a una collina boscosa, sotto un cielo grigio chiaro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Damiano Macra, at about 755 m. The red and white signs for waymarked path T20C start here.": "Parti da San Damiano Macra, a circa 755 m. Qui partono i segnavia bianco-rossi del sentiero T20C.",
   "Follow the signs for waymarked path T20C past Chiesa della Confraternita La Crusà to San Mauro. Come back the same way.": "Segui i segnavia del sentiero T20C passando per Chiesa della Confraternita La Crusà fino a San Mauro. Torna per la stessa via.",
   "Waymarked path T20C signs at San Damiano Macra; Chiesa della Confraternita La Crusà; San Mauro; back the same way.": "Segnavia del sentiero T20C a San Damiano Macra; Chiesa della Confraternita La Crusà; San Mauro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Podio and the church of San Mauro, where the walk leads": "La borgata Podio e la chiesa di San Mauro, dove porta la camminata"
 });

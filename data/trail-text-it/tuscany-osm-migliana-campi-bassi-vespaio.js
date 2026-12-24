@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km of path 416A is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,5 km del sentiero 416A sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Migliana, where path 416A starts": "Migliana, dove parte il sentiero 416A",
-  "Route map of Migliana to Campi bassi Vespaio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Migliana a Campi bassi Vespaio: il tracciato e la salita, disegnati da ORMA",
+  "A small stone hut with a red tiled roof among trees and long grass": "Una piccola casetta in pietra con il tetto di tegole rosse tra gli alberi e l’erba alta",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Migliana. Path 416A starts here: follow its red and white waymarks.": "Parti da Migliana. Il sentiero 416A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 416A to Campi bassi Vespaio. Come back the same way.": "Segui i segnavia del sentiero 416A fino a Campi bassi Vespaio. Torna per la stessa via.",
   "Path 416A waymarks from Migliana; Campi bassi Vespaio; back the same way.": "Segnavia del sentiero 416A da Migliana; Campi bassi Vespaio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "An old chestnut-drying hut on the path of the shrines near Migliana": "Un vecchio metato sul sentiero dei tabernacoli vicino a Migliana"
 });

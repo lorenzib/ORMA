@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-sambuco-gias-sale",
+  "distanceKm": 10.3,
+  "ascentM": 764,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1185
+    },
+    {
+      "km": 0.8,
+      "elev": 1253
+    },
+    {
+      "km": 1.6,
+      "elev": 1348
+    },
+    {
+      "km": 2.3,
+      "elev": 1448
+    },
+    {
+      "km": 3.1,
+      "elev": 1626
+    },
+    {
+      "km": 3.9,
+      "elev": 1762
+    },
+    {
+      "km": 4.7,
+      "elev": 1870
+    },
+    {
+      "km": 5.1,
+      "elev": 1953
+    },
+    {
+      "km": 5.3,
+      "elev": 1910
+    },
+    {
+      "km": 6.1,
+      "elev": 1809
+    },
+    {
+      "km": 6.9,
+      "elev": 1679
+    },
+    {
+      "km": 7.7,
+      "elev": 1492
+    },
+    {
+      "km": 8.5,
+      "elev": 1375
+    },
+    {
+      "km": 9.2,
+      "elev": 1275
+    },
+    {
+      "km": 10,
+      "elev": 1195
+    },
+    {
+      "km": 10.3,
+      "elev": 1185
+    }
+  ]
+}

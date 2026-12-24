@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "La Rovinata, Lecco, where waymarked path 927-1 starts": "La Rovinata, Lecco, dove parte il sentiero 927-1",
-  "Route map of Monte Magnodeno from La Rovinata: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Rovinata al Monte Magnodeno: il tracciato e la salita, disegnati da ORMA",
+  "A path junction in a bright green spring wood": "Un incrocio di sentieri in un luminoso bosco verde di primavera",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Rovinata (Lecco), at about 499 m. The red and white signs for waymarked path 927-1 start here.": "Parti da La Rovinata (Lecco), a circa 499 m. Qui partono i segnavia bianco-rossi del sentiero 927-1.",
   "Follow the signs for waymarked path 927-1 past Punto panoramico sul Resegone to Monte Magnodeno. Come back the same way.": "Segui i segnavia del sentiero 927-1 passando per Punto panoramico sul Resegone fino al Monte Magnodeno. Torna per la stessa via.",
   "Waymarked path 927-1 signs at La Rovinata; Punto panoramico sul Resegone; Monte Magnodeno; back the same way.": "Segnavia del sentiero 927-1 a La Rovinata; Punto panoramico sul Resegone; Monte Magnodeno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The woods on the way to Monte Magnodeno": "I boschi verso il Monte Magnodeno"
 });

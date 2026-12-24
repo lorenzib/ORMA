@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bossoneis-bassa-delle-sette",
+  "distanceKm": 13.6,
+  "ascentM": 716,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 617
+    },
+    {
+      "km": 1,
+      "elev": 676
+    },
+    {
+      "km": 2.1,
+      "elev": 731
+    },
+    {
+      "km": 3.1,
+      "elev": 878
+    },
+    {
+      "km": 4.1,
+      "elev": 966
+    },
+    {
+      "km": 5.2,
+      "elev": 902
+    },
+    {
+      "km": 6.2,
+      "elev": 984
+    },
+    {
+      "km": 6.8,
+      "elev": 1151
+    },
+    {
+      "km": 7.1,
+      "elev": 1088
+    },
+    {
+      "km": 8.1,
+      "elev": 921
+    },
+    {
+      "km": 9.1,
+      "elev": 958
+    },
+    {
+      "km": 10.2,
+      "elev": 953
+    },
+    {
+      "km": 11.2,
+      "elev": 810
+    },
+    {
+      "km": 12.2,
+      "elev": 652
+    },
+    {
+      "km": 13.2,
+      "elev": 642
+    },
+    {
+      "km": 13.6,
+      "elev": 617
+    }
+  ]
+}

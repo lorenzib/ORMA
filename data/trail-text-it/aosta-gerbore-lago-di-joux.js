@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Gerbore, Saint-Nicolas, where waymarked path 17 starts": "Gerbore, Saint-Nicolas, dove parte il sentiero 17",
-  "Route map of Lago di Joux from Gerbore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Gerbore al Lago di Joux: il tracciato e la salita, disegnati da ORMA",
+  "A green lake ringed by a wooden fence, with larches and a small chalet behind": "Un lago verde cinto da una staccionata in legno, con larici e un piccolo chalet alle spalle",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Gerbore (Saint-Nicolas), at about 1,640 m. The red and white signs for waymarked path 17 start here.": "Parti da Gerbore (Saint-Nicolas), a circa 1.640 m. Qui partono i segnavia bianco-rossi del sentiero 17.",
   "Follow the signs for waymarked path 17 past Letanaz Desot and Barmaveraz to Lago di Joux. Come back the same way.": "Segui i segnavia del sentiero 17 passando per Letanaz Desot e Barmaveraz fino al Lago di Joux. Torna per la stessa via.",
   "Waymarked path 17 signs at Gerbore; Letanaz Desot; Barmaveraz; Lago di Joux; back the same way.": "Segnavia del sentiero 17 a Gerbore; Letanaz Desot; Barmaveraz; Lago di Joux; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lac du Joux, the lake the walk reaches": "Il Lago di Joux, il lago che la passeggiata raggiunge"
 });

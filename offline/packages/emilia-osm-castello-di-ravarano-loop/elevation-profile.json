@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-castello-di-ravarano-loop",
+  "distanceKm": 5.2,
+  "ascentM": 307,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 809
+    },
+    {
+      "km": 0.1,
+      "elev": 803
+    },
+    {
+      "km": 0.4,
+      "elev": 834
+    },
+    {
+      "km": 0.8,
+      "elev": 852
+    },
+    {
+      "km": 1.2,
+      "elev": 896
+    },
+    {
+      "km": 1.6,
+      "elev": 916
+    },
+    {
+      "km": 2,
+      "elev": 973
+    },
+    {
+      "km": 2.4,
+      "elev": 1026
+    },
+    {
+      "km": 2.7,
+      "elev": 1084
+    },
+    {
+      "km": 3.2,
+      "elev": 1109
+    },
+    {
+      "km": 3.6,
+      "elev": 1074
+    },
+    {
+      "km": 4,
+      "elev": 1020
+    },
+    {
+      "km": 4.3,
+      "elev": 986
+    },
+    {
+      "km": 4.7,
+      "elev": 903
+    },
+    {
+      "km": 5.1,
+      "elev": 841
+    },
+    {
+      "km": 5.2,
+      "elev": 816
+    }
+  ]
+}

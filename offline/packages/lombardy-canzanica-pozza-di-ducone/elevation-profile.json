@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-canzanica-pozza-di-ducone",
+  "distanceKm": 6.2,
+  "ascentM": 654,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 307
+    },
+    {
+      "km": 0.5,
+      "elev": 386
+    },
+    {
+      "km": 1,
+      "elev": 425
+    },
+    {
+      "km": 1.5,
+      "elev": 553
+    },
+    {
+      "km": 1.9,
+      "elev": 652
+    },
+    {
+      "km": 2.4,
+      "elev": 763
+    },
+    {
+      "km": 2.8,
+      "elev": 853
+    },
+    {
+      "km": 3.1,
+      "elev": 922
+    },
+    {
+      "km": 3.3,
+      "elev": 881
+    },
+    {
+      "km": 3.7,
+      "elev": 775
+    },
+    {
+      "km": 4.2,
+      "elev": 668
+    },
+    {
+      "km": 4.6,
+      "elev": 571
+    },
+    {
+      "km": 5.1,
+      "elev": 471
+    },
+    {
+      "km": 5.6,
+      "elev": 414
+    },
+    {
+      "km": 6.1,
+      "elev": 310
+    },
+    {
+      "km": 6.2,
+      "elev": 307
+    }
+  ]
+}

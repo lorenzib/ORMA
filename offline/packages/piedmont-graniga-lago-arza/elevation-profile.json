@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-graniga-lago-arza",
+  "distanceKm": 11.3,
+  "ascentM": 688,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1085
+    },
+    {
+      "km": 0.9,
+      "elev": 1223
+    },
+    {
+      "km": 1.7,
+      "elev": 1345
+    },
+    {
+      "km": 2.6,
+      "elev": 1481
+    },
+    {
+      "km": 3.4,
+      "elev": 1615
+    },
+    {
+      "km": 4.3,
+      "elev": 1635
+    },
+    {
+      "km": 5.2,
+      "elev": 1682
+    },
+    {
+      "km": 5.7,
+      "elev": 1756
+    },
+    {
+      "km": 5.9,
+      "elev": 1730
+    },
+    {
+      "km": 6.8,
+      "elev": 1649
+    },
+    {
+      "km": 7.6,
+      "elev": 1611
+    },
+    {
+      "km": 8.4,
+      "elev": 1540
+    },
+    {
+      "km": 9.3,
+      "elev": 1405
+    },
+    {
+      "km": 10.2,
+      "elev": 1247
+    },
+    {
+      "km": 11,
+      "elev": 1118
+    },
+    {
+      "km": 11.3,
+      "elev": 1085
+    }
+  ]
+}

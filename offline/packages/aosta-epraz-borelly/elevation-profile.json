@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-epraz-borelly",
+  "distanceKm": 9.8,
+  "ascentM": 765,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 724
+    },
+    {
+      "km": 0.8,
+      "elev": 770
+    },
+    {
+      "km": 1.5,
+      "elev": 925
+    },
+    {
+      "km": 2.2,
+      "elev": 1034
+    },
+    {
+      "km": 3,
+      "elev": 1167
+    },
+    {
+      "km": 3.7,
+      "elev": 1261
+    },
+    {
+      "km": 4.5,
+      "elev": 1414
+    },
+    {
+      "km": 4.8,
+      "elev": 1471
+    },
+    {
+      "km": 5.1,
+      "elev": 1434
+    },
+    {
+      "km": 5.8,
+      "elev": 1317
+    },
+    {
+      "km": 6.5,
+      "elev": 1190
+    },
+    {
+      "km": 7.3,
+      "elev": 1070
+    },
+    {
+      "km": 8,
+      "elev": 953
+    },
+    {
+      "km": 8.8,
+      "elev": 816
+    },
+    {
+      "km": 9.5,
+      "elev": 718
+    },
+    {
+      "km": 9.6,
+      "elev": 718
+    },
+    {
+      "km": 9.8,
+      "elev": 724
+    }
+  ]
+}

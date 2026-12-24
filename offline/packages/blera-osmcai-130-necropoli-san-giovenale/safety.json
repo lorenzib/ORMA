@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "blera-osmcai-130-necropoli-san-giovenale",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14,
+    "ascentM": 263,
+    "highestPointM": 329,
+    "expectedDuration": "4 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 42.274692,
+    "lng": 12.024202,
+    "label": "The car park at Blera"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Necropoli San Giovenale from Blera": "Necropoli San Giovenale da Blera",
+    "The car park at Blera": "Il parcheggio di Blera",
+    "About 2.5 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,5 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
+  }
+}

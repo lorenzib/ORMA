@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bassura-di-stroppo-sant-anna",
+  "distanceKm": 11.6,
+  "ascentM": 758,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 932
+    },
+    {
+      "km": 0.9,
+      "elev": 961
+    },
+    {
+      "km": 1.8,
+      "elev": 1095
+    },
+    {
+      "km": 2.7,
+      "elev": 1275
+    },
+    {
+      "km": 3.6,
+      "elev": 1314
+    },
+    {
+      "km": 4.4,
+      "elev": 1325
+    },
+    {
+      "km": 5.3,
+      "elev": 1346
+    },
+    {
+      "km": 5.8,
+      "elev": 1401
+    },
+    {
+      "km": 6,
+      "elev": 1354
+    },
+    {
+      "km": 6.9,
+      "elev": 1348
+    },
+    {
+      "km": 7.8,
+      "elev": 1290
+    },
+    {
+      "km": 8.7,
+      "elev": 1283
+    },
+    {
+      "km": 9.5,
+      "elev": 1154
+    },
+    {
+      "km": 10.5,
+      "elev": 1001
+    },
+    {
+      "km": 11.2,
+      "elev": 901
+    },
+    {
+      "km": 11.3,
+      "elev": 907
+    },
+    {
+      "km": 11.6,
+      "elev": 932
+    }
+  ]
+}

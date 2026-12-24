@@ -1,0 +1,15 @@
+// piedmont-uria-oratorio-della-visitazione in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path B04 from Urìa up through the woods past Cappella della Grotta di Lourdes and Oratorio di Santa Marta to Oratorio della Visitazione, and back the same way": "il sentiero B04 da Urìa nel bosco passando per Cappella della Grotta di Lourdes e Oratorio di Santa Marta fino all’Oratorio della Visitazione, e ritorno per la stessa via",
+  "Waymarked path B04 from Urìa up through the woods past Cappella della Grotta di Lourdes and Oratorio di Santa Marta to Oratorio della Visitazione, and back the same way: 3.0 km there and back with 452 m of climb, about 2 h 45.": "Il sentiero B04 da Urìa nel bosco passando per Cappella della Grotta di Lourdes e Oratorio di Santa Marta fino all’Oratorio della Visitazione, e ritorno per la stessa via: 3,0 km andata e ritorno con 452 m di dislivello, circa 2 h 45.",
+  "Start at Urìa: 1.5 km and about 452 m up to Oratorio della Visitazione, then the same way back, about 2 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Urìa: 1,5 km e circa 452 m di salita fino all’Oratorio della Visitazione, poi ritorno per la stessa via, circa 2 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Urìa, Calasca-Castiglione, where waymarked path B04 starts": "Urìa, Calasca-Castiglione, dove parte il sentiero B04",
+  "Route map of Oratorio della Visitazione from Urìa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Urìa all’Oratorio della Visitazione: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Urìa (Calasca-Castiglione), at about 490 m; there is a car park. The red and white signs for waymarked path B04 start here.": "Parti da Urìa (Calasca-Castiglione), a circa 490 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero B04.",
+  "Follow the signs for waymarked path B04 past Cappella della Grotta di Lourdes and Oratorio di Santa Marta to Oratorio della Visitazione. Come back the same way.": "Segui i segnavia del sentiero B04 passando per Cappella della Grotta di Lourdes e Oratorio di Santa Marta fino all’Oratorio della Visitazione. Torna per la stessa via.",
+  "Waymarked path B04 signs at Urìa; Cappella della Grotta di Lourdes; Oratorio di Santa Marta; Oratorio della Visitazione; back the same way.": "Segnavia del sentiero B04 a Urìa; Cappella della Grotta di Lourdes; Oratorio di Santa Marta; Oratorio della Visitazione; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

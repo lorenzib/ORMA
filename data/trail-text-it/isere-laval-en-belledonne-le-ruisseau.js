@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 34% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 34% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Laval-en-Belledonne, Froges, where the waymarked path starts": "Laval-en-Belledonne, Froges, dove parte il sentiero segnato",
-  "Route map of Le Ruisseau from Laval-en-Belledonne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laval-en-Belledonne a Le Ruisseau: il tracciato e la salita, disegnati da ORMA",
+  "A ruined square stone tower on a green meadow with mountains behind": "Una torre quadrata in pietra in rovina su un prato verde, con montagne sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Laval-en-Belledonne (Froges), at about 716 m. The yellow waymarks for the waymarked path start here.": "Parti da Laval-en-Belledonne (Froges), a circa 716 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Alpets to Le Ruisseau. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Alpets fino a Le Ruisseau. Torna per la stessa via.",
   "The waymarked path signs at Laval-en-Belledonne; Les Alpets; Le Ruisseau; back the same way.": "Segnavia del sentiero segnato a Laval-en-Belledonne; Les Alpets; Le Ruisseau; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tour de Montfallet, near the walk": "La Tour de Montfallet, vicino al percorso"
 });

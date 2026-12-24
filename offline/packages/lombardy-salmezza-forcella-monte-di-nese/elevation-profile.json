@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-salmezza-forcella-monte-di-nese",
+  "distanceKm": 7,
+  "ascentM": 570,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 336
+    },
+    {
+      "km": 0.5,
+      "elev": 405
+    },
+    {
+      "km": 1.1,
+      "elev": 480
+    },
+    {
+      "km": 1.6,
+      "elev": 586
+    },
+    {
+      "km": 2.1,
+      "elev": 666
+    },
+    {
+      "km": 2.7,
+      "elev": 771
+    },
+    {
+      "km": 3.2,
+      "elev": 814
+    },
+    {
+      "km": 3.5,
+      "elev": 876
+    },
+    {
+      "km": 3.7,
+      "elev": 850
+    },
+    {
+      "km": 4.2,
+      "elev": 787
+    },
+    {
+      "km": 4.7,
+      "elev": 701
+    },
+    {
+      "km": 5.3,
+      "elev": 618
+    },
+    {
+      "km": 5.8,
+      "elev": 517
+    },
+    {
+      "km": 6.3,
+      "elev": 431
+    },
+    {
+      "km": 6.9,
+      "elev": 349
+    },
+    {
+      "km": 7,
+      "elev": 336
+    }
+  ]
+}

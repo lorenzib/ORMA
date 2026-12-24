@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pas-d-entrages-digne",
+  "distanceKm": 12.5,
+  "ascentM": 685,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 595
+    },
+    {
+      "km": 1,
+      "elev": 769
+    },
+    {
+      "km": 1.9,
+      "elev": 913
+    },
+    {
+      "km": 2.9,
+      "elev": 993
+    },
+    {
+      "km": 3.8,
+      "elev": 1087
+    },
+    {
+      "km": 4.7,
+      "elev": 1056
+    },
+    {
+      "km": 5.7,
+      "elev": 1159
+    },
+    {
+      "km": 6.2,
+      "elev": 1187
+    },
+    {
+      "km": 6.7,
+      "elev": 1167
+    },
+    {
+      "km": 7.6,
+      "elev": 1070
+    },
+    {
+      "km": 8.5,
+      "elev": 1079
+    },
+    {
+      "km": 9.5,
+      "elev": 1003
+    },
+    {
+      "km": 10.4,
+      "elev": 919
+    },
+    {
+      "km": 11.4,
+      "elev": 789
+    },
+    {
+      "km": 12.3,
+      "elev": 598
+    },
+    {
+      "km": 12.5,
+      "elev": 595
+    }
+  ]
+}

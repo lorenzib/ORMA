@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,2 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Tetti Spa, Moiola, where waymarked path P75 starts": "Tetti Spa, Moiola, dove parte il sentiero P75",
-  "Route map of Col del Bal from Tetti Spa: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Tetti Spa al Col del Bal: il tracciato e la salita, disegnati da ORMA",
+  "A low stone chapel with a slate roof on a grassy rise, under a blue sky with clouds": "Una bassa cappella in pietra con tetto in lose su un rialzo erboso, sotto un cielo azzurro con nuvole",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Tetti Spa (Moiola), at about 962 m. The red and white signs for waymarked path P75 start here.": "Parti dai Tetti Spa (Moiola), a circa 962 m. Qui partono i segnavia bianco-rossi del sentiero P75.",
   "Follow the signs for waymarked path P75 past Tetto Masué to Col del Bal. Come back the same way.": "Segui i segnavia del sentiero P75 passando per Tetto Masué fino al Col del Bal. Torna per la stessa via.",
   "Waymarked path P75 signs at Tetti Spa; Tetto Masué; Col del Bal; back the same way.": "Segnavia del sentiero P75 ai Tetti Spa; Tetto Masué; Col del Bal; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna Assunta above Moiola, near the walk": "La cappella della Madonna Assunta sopra Moiola, vicino alla passeggiata"
 });

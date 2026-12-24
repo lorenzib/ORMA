@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Cornelli, Isola di Fondra, where CAI path 137 starts": "Cornelli, Isola di Fondra, dove parte il sentiero CAI 137",
-  "Route map of Giro delle contrade di Fondra: its line and its climb, drawn by ORMA": "Mappa del percorso Giro delle contrade di Fondra: il tracciato e la salita, disegnati da ORMA",
+  "A yellow church with a bell tower among houses, below a steep wooded mountain": "Una chiesa gialla con il campanile tra le case, sotto una ripida montagna boscosa",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cornelli (Isola di Fondra), at about 836 m. The red and white signs for CAI path 137 start here.": "Parti da Cornelli (Isola di Fondra), a circa 836 m. Qui partono i segnavia bianco-rossi del sentiero CAI 137.",
   "Follow the signs for CAI path 137 across open slopes and pastures, past Chiesetta di Pusdosso, Pusdosso and Fondra, and round back to Cornelli.": "Segui i segnavia del sentiero CAI 137 su pendii aperti e pascoli, passando per Chiesetta di Pusdosso, Pusdosso e Fondra, e torna a Cornelli.",
   "CAI path 137 signs at Cornelli; Chiesetta di Pusdosso; Pusdosso; Fondra; back to Cornelli.": "Segnavia del sentiero CAI 137 a Cornelli; Chiesetta di Pusdosso; Pusdosso; Fondra; ritorno a Cornelli.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Lorenzo at Isola di Fondra": "La chiesa di San Lorenzo a Isola di Fondra"
 });

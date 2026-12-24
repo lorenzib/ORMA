@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-domianaz-oratorio-rivaz-nissod",
+  "distanceKm": 4,
+  "ascentM": 584,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 741
+    },
+    {
+      "km": 0.3,
+      "elev": 815
+    },
+    {
+      "km": 0.6,
+      "elev": 875
+    },
+    {
+      "km": 0.9,
+      "elev": 978
+    },
+    {
+      "km": 1.2,
+      "elev": 1069
+    },
+    {
+      "km": 1.5,
+      "elev": 1164
+    },
+    {
+      "km": 1.8,
+      "elev": 1270
+    },
+    {
+      "km": 2.1,
+      "elev": 1334
+    },
+    {
+      "km": 2.4,
+      "elev": 1201
+    },
+    {
+      "km": 2.7,
+      "elev": 1104
+    },
+    {
+      "km": 3,
+      "elev": 982
+    },
+    {
+      "km": 3.3,
+      "elev": 903
+    },
+    {
+      "km": 3.7,
+      "elev": 820
+    },
+    {
+      "km": 3.9,
+      "elev": 754
+    },
+    {
+      "km": 4,
+      "elev": 741
+    }
+  ]
+}

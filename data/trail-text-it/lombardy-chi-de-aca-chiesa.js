@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Chi Dé Aca, Val Brembilla, where CAI path 592B starts": "Chi Dé Aca, Val Brembilla, dove parte il sentiero CAI 592B",
-  "Route map of Chiesa from Chi Dé Aca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chi Dé Aca alla Chiesa: il tracciato e la salita, disegnati da ORMA",
+  "A small cream-coloured shrine with a glazed niche on a stone base, among green trees": "Una piccola edicola color crema con una nicchia a vetri su una base in pietra, tra alberi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chi Dé Aca (Val Brembilla), at about 438 m. The red and white signs for CAI path 592B start here.": "Parti da Chi Dé Aca (Val Brembilla), a circa 438 m. Qui partono i segnavia bianco-rossi del sentiero CAI 592B.",
   "Follow the signs for CAI path 592B past Cerro Foppa, Culo d'asino, Cà Donzelli and Fienili to Chiesa. Come back the same way.": "Segui i segnavia del sentiero CAI 592B passando per Cerro Foppa, Culo d'asino, Cà Donzelli e Fienili fino alla Chiesa. Torna per la stessa via.",
   "CAI path 592B signs at Chi Dé Aca; Cerro Foppa; Culo d'asino; Cà Donzelli; Fienili; Chiesa; back the same way.": "Segnavia del sentiero CAI 592B a Chi Dé Aca; Cerro Foppa; Culo d'asino; Cà Donzelli; Fienili; Chiesa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A shrine near Chi Dé Aca": "Un'edicola vicino a Chi Dé Aca"
 });

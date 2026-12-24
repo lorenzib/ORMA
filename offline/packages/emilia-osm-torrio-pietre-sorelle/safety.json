@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-torrio-pietre-sorelle",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.64,
+    "ascentM": 109,
+    "highestPointM": 1185,
+    "expectedDuration": "45 min",
+    "difficulty": "Moderate",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 44.577201,
+    "lng": 9.447802,
+    "label": "Torrio, where path 107A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Torrio to Pietre Sorelle": "Da Torrio a Pietre Sorelle",
+    "Torrio, where path 107A starts": "Torrio, dove parte il sentiero 107A",
+    "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+  }
+}

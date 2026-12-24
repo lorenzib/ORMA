@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Casaglia, where path 535A starts": "Casaglia, dove parte il sentiero 535A",
-  "Route map of Casaglia to Poggio degli Allocchi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Casaglia al Poggio degli Allocchi: il tracciato e la salita, disegnati da ORMA",
+  "Wide green meadows and woods rolling towards forested hills under a pale sky": "Ampi prati verdi e boschi che si stendono verso colline boscose sotto un cielo chiaro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Casaglia. Path 535A starts here: follow its red and white waymarks.": "Parti da Casaglia. Il sentiero 535A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 535A to Poggio degli Allocchi. Come back the same way.": "Segui i segnavia del sentiero 535A fino al Poggio degli Allocchi. Torna per la stessa via.",
   "Path 535A waymarks from Casaglia; Poggio degli Allocchi; back the same way.": "Segnavia del sentiero 535A da Casaglia; Poggio degli Allocchi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows around Casaglia": "I prati attorno a Casaglia"
 });

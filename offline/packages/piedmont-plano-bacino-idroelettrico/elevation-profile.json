@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-plano-bacino-idroelettrico",
+  "distanceKm": 9.1,
+  "ascentM": 405,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 711
+    },
+    {
+      "km": 0.7,
+      "elev": 710
+    },
+    {
+      "km": 1.4,
+      "elev": 708
+    },
+    {
+      "km": 2.1,
+      "elev": 788
+    },
+    {
+      "km": 2.8,
+      "elev": 858
+    },
+    {
+      "km": 3.5,
+      "elev": 878
+    },
+    {
+      "km": 4.2,
+      "elev": 963
+    },
+    {
+      "km": 4.6,
+      "elev": 1001
+    },
+    {
+      "km": 4.8,
+      "elev": 992
+    },
+    {
+      "km": 5.5,
+      "elev": 907
+    },
+    {
+      "km": 6.1,
+      "elev": 883
+    },
+    {
+      "km": 6.8,
+      "elev": 776
+    },
+    {
+      "km": 7.5,
+      "elev": 729
+    },
+    {
+      "km": 8.2,
+      "elev": 721
+    },
+    {
+      "km": 8.9,
+      "elev": 709
+    },
+    {
+      "km": 9,
+      "elev": 686
+    },
+    {
+      "km": 9.1,
+      "elev": 711
+    }
+  ]
+}

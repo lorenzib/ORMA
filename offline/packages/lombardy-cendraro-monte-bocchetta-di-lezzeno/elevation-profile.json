@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-cendraro-monte-bocchetta-di-lezzeno",
+  "distanceKm": 6.2,
+  "ascentM": 785,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 234
+    },
+    {
+      "km": 0.5,
+      "elev": 312
+    },
+    {
+      "km": 1,
+      "elev": 388
+    },
+    {
+      "km": 1.4,
+      "elev": 549
+    },
+    {
+      "km": 1.9,
+      "elev": 699
+    },
+    {
+      "km": 2.4,
+      "elev": 846
+    },
+    {
+      "km": 2.9,
+      "elev": 946
+    },
+    {
+      "km": 3.1,
+      "elev": 1019
+    },
+    {
+      "km": 3.2,
+      "elev": 989
+    },
+    {
+      "km": 3.7,
+      "elev": 879
+    },
+    {
+      "km": 4.2,
+      "elev": 725
+    },
+    {
+      "km": 4.6,
+      "elev": 602
+    },
+    {
+      "km": 5.1,
+      "elev": 431
+    },
+    {
+      "km": 5.6,
+      "elev": 343
+    },
+    {
+      "km": 6.1,
+      "elev": 249
+    },
+    {
+      "km": 6.2,
+      "elev": 234
+    }
+  ]
+}

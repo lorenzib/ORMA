@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "sonnino-osmcai-502-fontana-la-savia",
+  "distanceKm": 7.3,
+  "ascentM": 408,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 474
+    },
+    {
+      "km": 0.6,
+      "elev": 580
+    },
+    {
+      "km": 1.1,
+      "elev": 710
+    },
+    {
+      "km": 1.7,
+      "elev": 734
+    },
+    {
+      "km": 2.2,
+      "elev": 750
+    },
+    {
+      "km": 2.8,
+      "elev": 751
+    },
+    {
+      "km": 3.3,
+      "elev": 772
+    },
+    {
+      "km": 3.4,
+      "elev": 788
+    },
+    {
+      "km": 3.8,
+      "elev": 788
+    },
+    {
+      "km": 4.3,
+      "elev": 754
+    },
+    {
+      "km": 4.9,
+      "elev": 764
+    },
+    {
+      "km": 5.4,
+      "elev": 739
+    },
+    {
+      "km": 6,
+      "elev": 740
+    },
+    {
+      "km": 6.5,
+      "elev": 628
+    },
+    {
+      "km": 7.1,
+      "elev": 505
+    },
+    {
+      "km": 7.3,
+      "elev": 474
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Forte Crocetta, where path 304C starts": "Forte Crocetta, dove parte il sentiero 304C",
-  "Route map of Forte Crocetta to Torre di Granarolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Forte Crocetta alla Torre di Granarolo: il tracciato e la salita, disegnati da ORMA",
+  "The stone walls of an old tower half hidden by trees beside a woodland path": "I muri di pietra di una vecchia torre seminascosti dagli alberi accanto a un sentiero nel bosco",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Forte Crocetta. Path 304C starts here: follow its red and white waymarks.": "Parti dal Forte Crocetta. Il sentiero 304C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 304C to Torre di Granarolo. Come back the same way.": "Segui i segnavia del sentiero 304C fino alla Torre di Granarolo. Torna per la stessa via.",
   "Path 304C waymarks from Forte Crocetta; Torre di Granarolo; back the same way.": "Segnavia del sentiero 304C dal Forte Crocetta; Torre di Granarolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torre Granara among the trees": "La Torre Granara tra gli alberi"
 });

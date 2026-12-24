@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-marrioccio-alpe-l-alpino",
+  "distanceKm": 6.4,
+  "ascentM": 654,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 612
+    },
+    {
+      "km": 0.5,
+      "elev": 717
+    },
+    {
+      "km": 1,
+      "elev": 828
+    },
+    {
+      "km": 1.5,
+      "elev": 861
+    },
+    {
+      "km": 2,
+      "elev": 943
+    },
+    {
+      "km": 2.4,
+      "elev": 1042
+    },
+    {
+      "km": 2.9,
+      "elev": 1197
+    },
+    {
+      "km": 3.2,
+      "elev": 1268
+    },
+    {
+      "km": 3.3,
+      "elev": 1232
+    },
+    {
+      "km": 3.8,
+      "elev": 1074
+    },
+    {
+      "km": 4.3,
+      "elev": 977
+    },
+    {
+      "km": 4.8,
+      "elev": 909
+    },
+    {
+      "km": 5.3,
+      "elev": 838
+    },
+    {
+      "km": 5.7,
+      "elev": 768
+    },
+    {
+      "km": 6.2,
+      "elev": 636
+    },
+    {
+      "km": 6.4,
+      "elev": 612
+    }
+  ]
+}

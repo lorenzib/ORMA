@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-villa-poma-alpe-fumanova",
+  "distanceKm": 6.6,
+  "ascentM": 629,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1589
+    },
+    {
+      "km": 0.5,
+      "elev": 1698
+    },
+    {
+      "km": 1,
+      "elev": 1806
+    },
+    {
+      "km": 1.5,
+      "elev": 1876
+    },
+    {
+      "km": 2,
+      "elev": 1949
+    },
+    {
+      "km": 2.5,
+      "elev": 2058
+    },
+    {
+      "km": 3,
+      "elev": 2166
+    },
+    {
+      "km": 3.3,
+      "elev": 2217
+    },
+    {
+      "km": 3.4,
+      "elev": 2180
+    },
+    {
+      "km": 3.9,
+      "elev": 2124
+    },
+    {
+      "km": 4.4,
+      "elev": 1990
+    },
+    {
+      "km": 4.9,
+      "elev": 1891
+    },
+    {
+      "km": 5.4,
+      "elev": 1848
+    },
+    {
+      "km": 5.9,
+      "elev": 1734
+    },
+    {
+      "km": 6.4,
+      "elev": 1615
+    },
+    {
+      "km": 6.6,
+      "elev": 1589
+    }
+  ]
+}

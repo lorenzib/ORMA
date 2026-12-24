@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "mazzano-romano-osmcai-1-mola-di-monte-gelato",
+  "distanceKm": 6.6,
+  "ascentM": 143,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 167
+    },
+    {
+      "km": 0.4,
+      "elev": 151
+    },
+    {
+      "km": 0.5,
+      "elev": 156
+    },
+    {
+      "km": 1,
+      "elev": 162
+    },
+    {
+      "km": 1.5,
+      "elev": 172
+    },
+    {
+      "km": 2,
+      "elev": 160
+    },
+    {
+      "km": 2.5,
+      "elev": 172
+    },
+    {
+      "km": 2.9,
+      "elev": 186
+    },
+    {
+      "km": 3,
+      "elev": 170
+    },
+    {
+      "km": 3.5,
+      "elev": 171
+    },
+    {
+      "km": 4,
+      "elev": 174
+    },
+    {
+      "km": 4.5,
+      "elev": 161
+    },
+    {
+      "km": 5,
+      "elev": 166
+    },
+    {
+      "km": 5.5,
+      "elev": 160
+    },
+    {
+      "km": 6,
+      "elev": 161
+    },
+    {
+      "km": 6.5,
+      "elev": 169
+    },
+    {
+      "km": 6.6,
+      "elev": 167
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-porcareccia-curgei",
+  "distanceKm": 6,
+  "ascentM": 656,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 592
+    },
+    {
+      "km": 0.5,
+      "elev": 656
+    },
+    {
+      "km": 0.9,
+      "elev": 790
+    },
+    {
+      "km": 1.4,
+      "elev": 876
+    },
+    {
+      "km": 1.8,
+      "elev": 984
+    },
+    {
+      "km": 2.3,
+      "elev": 1123
+    },
+    {
+      "km": 2.8,
+      "elev": 1163
+    },
+    {
+      "km": 3,
+      "elev": 1254
+    },
+    {
+      "km": 3.1,
+      "elev": 1215
+    },
+    {
+      "km": 3.6,
+      "elev": 1142
+    },
+    {
+      "km": 4.1,
+      "elev": 1044
+    },
+    {
+      "km": 4.5,
+      "elev": 904
+    },
+    {
+      "km": 5,
+      "elev": 822
+    },
+    {
+      "km": 5.4,
+      "elev": 687
+    },
+    {
+      "km": 5.9,
+      "elev": 615
+    },
+    {
+      "km": 6,
+      "elev": 592
+    }
+  ]
+}

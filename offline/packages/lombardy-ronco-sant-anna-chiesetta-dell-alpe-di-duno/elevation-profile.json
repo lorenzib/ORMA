@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ronco-sant-anna-chiesetta-dell-alpe-di-duno",
+  "distanceKm": 5.8,
+  "ascentM": 473,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 315
+    },
+    {
+      "km": 0.5,
+      "elev": 408
+    },
+    {
+      "km": 0.9,
+      "elev": 515
+    },
+    {
+      "km": 1.3,
+      "elev": 567
+    },
+    {
+      "km": 1.8,
+      "elev": 628
+    },
+    {
+      "km": 2.2,
+      "elev": 696
+    },
+    {
+      "km": 2.7,
+      "elev": 788
+    },
+    {
+      "km": 2.9,
+      "elev": 796
+    },
+    {
+      "km": 3,
+      "elev": 789
+    },
+    {
+      "km": 3.5,
+      "elev": 755
+    },
+    {
+      "km": 3.9,
+      "elev": 641
+    },
+    {
+      "km": 4.4,
+      "elev": 592
+    },
+    {
+      "km": 4.8,
+      "elev": 529
+    },
+    {
+      "km": 5.3,
+      "elev": 450
+    },
+    {
+      "km": 5.7,
+      "elev": 340
+    },
+    {
+      "km": 5.8,
+      "elev": 315
+    }
+  ]
+}

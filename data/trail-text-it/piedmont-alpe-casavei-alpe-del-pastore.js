@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Alpe Casavei, Varallo, where waymarked path 604 starts": "Alpe Casavei, Varallo, dove parte il sentiero 604",
-  "Route map of Alpe del Pastore from Alpe Casavei: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Casavei all’Alpe del Pastore: il tracciato e la salita, disegnati da ORMA",
+  "A grassy track through an open wood of tall trees and long grass": "Una traccia erbosa in un bosco aperto di alti alberi ed erba alta",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe Casavei (Varallo), at about 815 m. The red and white signs for waymarked path 604 start here.": "Parti dall’Alpe Casavei (Varallo), a circa 815 m. Qui partono i segnavia bianco-rossi del sentiero 604.",
   "Follow the signs for waymarked path 604 past Madonna dei Poveri, Sella della Bora, Sella Fajel o della Lepre and Alpe Fajei to Alpe del Pastore. Come back the same way.": "Segui i segnavia del sentiero 604 passando per Madonna dei Poveri, Sella della Bora, Sella Fajel o della Lepre e Alpe Fajei fino all’Alpe del Pastore. Torna per la stessa via.",
   "Waymarked path 604 signs at Alpe Casavei; Madonna dei Poveri; Sella della Bora; Sella Fajel o della Lepre; Alpe Fajei; Alpe del Pastore; back the same way.": "Segnavia del sentiero 604 all’Alpe Casavei; Madonna dei Poveri; Sella della Bora; Sella Fajel o della Lepre; Alpe Fajei; Alpe del Pastore; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The woods near Alpe Casavei": "Il bosco vicino all'Alpe Casavei"
 });

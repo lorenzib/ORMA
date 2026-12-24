@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 20% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sala al Barro, Galbiate, where waymarked path 311 starts": "Sala al Barro, Galbiate, dove parte il sentiero 311",
-  "Route map of Piani di Barra from Sala al Barro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sala al Barro ai Piani di Barra: il tracciato e la salita, disegnati da ORMA",
+  "Low ruined dry-stone walls on a green meadow, with woods behind": "Bassi muri a secco in rovina su un prato verde, con boschi sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Sala al Barro (Galbiate), at about 233 m. The red and white signs for waymarked path 311 start here.": "Parti da Sala al Barro (Galbiate), a circa 233 m. Qui partono i segnavia bianco-rossi del sentiero 311.",
   "Follow the signs for waymarked path 311 past Cologna, Coera, Vinargino and Scalögia to Piani di Barra. Come back the same way.": "Segui i segnavia del sentiero 311 passando per Cologna, Coera, Vinargino e Scalögia fino ai Piani di Barra. Torna per la stessa via.",
   "Waymarked path 311 signs at Sala al Barro; Cologna; Coera; Vinargino; Scalögia; Piani di Barra; back the same way.": "Segnavia del sentiero 311 a Sala al Barro; Cologna; Coera; Vinargino; Scalögia; Piani di Barra; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old stone ruins of the Piani di Barra, where the walk ends": "I resti in pietra dei Piani di Barra, dove finisce la passeggiata"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-govine-passo-croce-di-zone",
+  "distanceKm": 8.8,
+  "ascentM": 692,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 215
+    },
+    {
+      "km": 0.7,
+      "elev": 355
+    },
+    {
+      "km": 1.3,
+      "elev": 408
+    },
+    {
+      "km": 2,
+      "elev": 522
+    },
+    {
+      "km": 2.7,
+      "elev": 634
+    },
+    {
+      "km": 3.4,
+      "elev": 736
+    },
+    {
+      "km": 4,
+      "elev": 841
+    },
+    {
+      "km": 4.4,
+      "elev": 907
+    },
+    {
+      "km": 4.6,
+      "elev": 880
+    },
+    {
+      "km": 5.3,
+      "elev": 776
+    },
+    {
+      "km": 6,
+      "elev": 681
+    },
+    {
+      "km": 6.6,
+      "elev": 553
+    },
+    {
+      "km": 7.3,
+      "elev": 462
+    },
+    {
+      "km": 7.9,
+      "elev": 369
+    },
+    {
+      "km": 8.6,
+      "elev": 236
+    },
+    {
+      "km": 8.8,
+      "elev": 215
+    }
+  ]
+}

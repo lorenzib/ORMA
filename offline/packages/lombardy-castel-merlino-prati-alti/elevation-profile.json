@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-castel-merlino-prati-alti",
+  "distanceKm": 6.9,
+  "ascentM": 457,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 385
+    },
+    {
+      "km": 0.5,
+      "elev": 420
+    },
+    {
+      "km": 1.1,
+      "elev": 482
+    },
+    {
+      "km": 1.6,
+      "elev": 631
+    },
+    {
+      "km": 2.1,
+      "elev": 721
+    },
+    {
+      "km": 2.7,
+      "elev": 791
+    },
+    {
+      "km": 3.2,
+      "elev": 765
+    },
+    {
+      "km": 3.6,
+      "elev": 774
+    },
+    {
+      "km": 4.1,
+      "elev": 782
+    },
+    {
+      "km": 4.3,
+      "elev": 795
+    },
+    {
+      "km": 4.7,
+      "elev": 747
+    },
+    {
+      "km": 5.2,
+      "elev": 634
+    },
+    {
+      "km": 5.7,
+      "elev": 522
+    },
+    {
+      "km": 6.2,
+      "elev": 428
+    },
+    {
+      "km": 6.8,
+      "elev": 407
+    },
+    {
+      "km": 6.9,
+      "elev": 385
+    }
+  ]
+}

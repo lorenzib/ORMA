@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-chevrio-parco-monte-san-primo",
+  "distanceKm": 13.4,
+  "ascentM": 512,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 594
+    },
+    {
+      "km": 1.1,
+      "elev": 701
+    },
+    {
+      "km": 2.1,
+      "elev": 766
+    },
+    {
+      "km": 3.1,
+      "elev": 802
+    },
+    {
+      "km": 4.1,
+      "elev": 895
+    },
+    {
+      "km": 5.1,
+      "elev": 934
+    },
+    {
+      "km": 6.1,
+      "elev": 1040
+    },
+    {
+      "km": 6.7,
+      "elev": 1107
+    },
+    {
+      "km": 7,
+      "elev": 1090
+    },
+    {
+      "km": 8,
+      "elev": 965
+    },
+    {
+      "km": 9,
+      "elev": 915
+    },
+    {
+      "km": 10,
+      "elev": 835
+    },
+    {
+      "km": 11,
+      "elev": 776
+    },
+    {
+      "km": 12,
+      "elev": 704
+    },
+    {
+      "km": 13.1,
+      "elev": 632
+    },
+    {
+      "km": 13.4,
+      "elev": 594
+    }
+  ]
+}

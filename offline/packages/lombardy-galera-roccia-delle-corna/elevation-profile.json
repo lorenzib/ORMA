@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-galera-roccia-delle-corna",
+  "distanceKm": 2.6,
+  "ascentM": 340,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 526
+    },
+    {
+      "km": 0.2,
+      "elev": 567
+    },
+    {
+      "km": 0.4,
+      "elev": 641
+    },
+    {
+      "km": 0.6,
+      "elev": 708
+    },
+    {
+      "km": 0.8,
+      "elev": 769
+    },
+    {
+      "km": 1,
+      "elev": 818
+    },
+    {
+      "km": 1.2,
+      "elev": 851
+    },
+    {
+      "km": 1.4,
+      "elev": 832
+    },
+    {
+      "km": 1.6,
+      "elev": 832
+    },
+    {
+      "km": 1.8,
+      "elev": 781
+    },
+    {
+      "km": 1.9,
+      "elev": 728
+    },
+    {
+      "km": 2.1,
+      "elev": 655
+    },
+    {
+      "km": 2.3,
+      "elev": 588
+    },
+    {
+      "km": 2.6,
+      "elev": 533
+    }
+  ]
+}

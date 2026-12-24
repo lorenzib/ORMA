@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-cossogno-grup-dal-todum",
+  "distanceKm": 7,
+  "ascentM": 651,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 399
+    },
+    {
+      "km": 0.5,
+      "elev": 524
+    },
+    {
+      "km": 1.1,
+      "elev": 646
+    },
+    {
+      "km": 1.6,
+      "elev": 735
+    },
+    {
+      "km": 2.1,
+      "elev": 824
+    },
+    {
+      "km": 2.7,
+      "elev": 915
+    },
+    {
+      "km": 3.2,
+      "elev": 1003
+    },
+    {
+      "km": 3.5,
+      "elev": 1050
+    },
+    {
+      "km": 3.7,
+      "elev": 1036
+    },
+    {
+      "km": 4.2,
+      "elev": 942
+    },
+    {
+      "km": 4.7,
+      "elev": 851
+    },
+    {
+      "km": 5.3,
+      "elev": 757
+    },
+    {
+      "km": 5.8,
+      "elev": 690
+    },
+    {
+      "km": 6.3,
+      "elev": 548
+    },
+    {
+      "km": 6.9,
+      "elev": 429
+    },
+    {
+      "km": 7,
+      "elev": 399
+    }
+  ]
+}

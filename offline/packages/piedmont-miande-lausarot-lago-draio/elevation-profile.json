@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-miande-lausarot-lago-draio",
+  "distanceKm": 9.3,
+  "ascentM": 741,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1627
+    },
+    {
+      "km": 0.7,
+      "elev": 1733
+    },
+    {
+      "km": 1.4,
+      "elev": 1829
+    },
+    {
+      "km": 2.1,
+      "elev": 1939
+    },
+    {
+      "km": 2.8,
+      "elev": 2115
+    },
+    {
+      "km": 3.5,
+      "elev": 2233
+    },
+    {
+      "km": 4.2,
+      "elev": 2358
+    },
+    {
+      "km": 4.5,
+      "elev": 2375
+    },
+    {
+      "km": 4.8,
+      "elev": 2372
+    },
+    {
+      "km": 5.5,
+      "elev": 2263
+    },
+    {
+      "km": 6.2,
+      "elev": 2163
+    },
+    {
+      "km": 6.9,
+      "elev": 1996
+    },
+    {
+      "km": 7.6,
+      "elev": 1879
+    },
+    {
+      "km": 8.3,
+      "elev": 1754
+    },
+    {
+      "km": 9,
+      "elev": 1660
+    },
+    {
+      "km": 9.3,
+      "elev": 1627
+    }
+  ]
+}

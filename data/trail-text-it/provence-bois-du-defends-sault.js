@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Sheep graze here, guarded by large protection dogs (patous): keep your dog on a short lead, walk round the flock calmly and don’t stop to look": "Qui pascolano pecore sorvegliate da grandi cani da guardiania (patou): tieni il cane al guinzaglio corto, aggira il gregge con calma e non fermarti a guardare",
   "Tracks and woodland paths": "Piste e sentieri nel bosco",
   "The Parking de l’Hippodrome (Sault), the published start": "Il Parking de l’Hippodrome (Sault), la partenza ufficiale",
-  "Route map of Bois du Défends loop from Sault: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Bois du Défends da Sault: il tracciato e la salita, disegnati da ORMA",
+  "A wide earth clearing among pines and green bushes, with a yellow signpost on the right": "Un’ampia radura di terra tra pini e cespugli verdi, con un cartello giallo sulla destra",
   "Mostly shaded: about four fifths of the loop is in the woods.": "Quasi tutto all’ombra: circa quattro quinti dell’anello sono nel bosco.",
   "Start at the racecourse car park (Parking de l’Hippodrome) in Sault, the park’s start.": "Parti dal parcheggio dell’ippodromo (Parking de l’Hippodrome) a Sault, la partenza indicata dal parco.",
   "From the car park, walk back down on the side away from the racecourse, then turn left. At the “Le Défends” junction (804 m), go up to the right. At “Aven du Défends” (816 m), turn right and then right again. At the “Loutard du Loup” junction (809 m), go straight on back to the racecourse.": "Dal parcheggio torna giù dal lato opposto all’ippodromo, poi gira a sinistra. All’incrocio “Le Défends” (804 m) risali a destra. All’“Aven du Défends” (816 m) gira a destra e poi ancora a destra. All’incrocio “Loutard du Loup” (809 m) prosegui dritto fino all’ippodromo.",
   "Down away from the racecourse, then left; right up at Le Défends; right and right again at Aven du Défends; straight on at Loutard du Loup back to the racecourse.": "Giù dal lato opposto all’ippodromo, poi a sinistra; a destra in salita a Le Défends; a destra e ancora a destra all’Aven du Défends; dritto a Loutard du Loup fino all’ippodromo.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A forest crossing in the Bois du Défends above Sault": "Un incrocio nel bosco del Défends sopra Sault"
 });

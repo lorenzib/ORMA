@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Castellaccio, Tirano, where waymarked path 415 starts": "Castellaccio, Tirano, dove parte il sentiero 415",
-  "Route map of Bertola from Castellaccio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castellaccio a Bertola: il tracciato e la salita, disegnati da ORMA",
+  "The ruined walls and square tower of a medieval castle on a lawn, with wooded slopes behind": "Le mura in rovina e la torre quadrata di un castello medievale su un prato, con versanti boscosi alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Castellaccio (Tirano), at about 466 m. The red and white signs for waymarked path 415 start here.": "Parti da Castellaccio (Tirano), a circa 466 m. Qui partono i segnavia bianco-rossi del sentiero 415.",
   "Follow the signs for waymarked path 415 to Bertola. Come back the same way.": "Segui i segnavia del sentiero 415 fino a Bertola. Torna per la stessa via.",
   "Waymarked path 415 signs at Castellaccio; Bertola; back the same way.": "Segnavia del sentiero 415 a Castellaccio; Bertola; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Castello di Santa Maria above Tirano": "Il Castello di Santa Maria sopra Tirano"
 });

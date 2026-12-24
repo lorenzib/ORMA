@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-porcirette-soprane-rifugio-valcaira-ezio-arduino",
+  "distanceKm": 7,
+  "ascentM": 780,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1203
+    },
+    {
+      "km": 0.6,
+      "elev": 1347
+    },
+    {
+      "km": 1.1,
+      "elev": 1472
+    },
+    {
+      "km": 1.6,
+      "elev": 1602
+    },
+    {
+      "km": 2.1,
+      "elev": 1720
+    },
+    {
+      "km": 2.7,
+      "elev": 1803
+    },
+    {
+      "km": 3.2,
+      "elev": 1931
+    },
+    {
+      "km": 3.5,
+      "elev": 1983
+    },
+    {
+      "km": 3.6,
+      "elev": 1977
+    },
+    {
+      "km": 4.2,
+      "elev": 1827
+    },
+    {
+      "km": 4.7,
+      "elev": 1741
+    },
+    {
+      "km": 5.2,
+      "elev": 1637
+    },
+    {
+      "km": 5.8,
+      "elev": 1516
+    },
+    {
+      "km": 6.3,
+      "elev": 1369
+    },
+    {
+      "km": 6.8,
+      "elev": 1239
+    },
+    {
+      "km": 7,
+      "elev": 1203
+    }
+  ]
+}

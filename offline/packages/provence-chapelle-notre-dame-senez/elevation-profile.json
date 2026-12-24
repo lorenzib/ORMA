@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-notre-dame-senez",
+  "distanceKm": 12.8,
+  "ascentM": 289,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 785
+    },
+    {
+      "km": 1,
+      "elev": 821
+    },
+    {
+      "km": 2,
+      "elev": 793
+    },
+    {
+      "km": 2.9,
+      "elev": 831
+    },
+    {
+      "km": 3.9,
+      "elev": 815
+    },
+    {
+      "km": 4.9,
+      "elev": 755
+    },
+    {
+      "km": 5.8,
+      "elev": 728
+    },
+    {
+      "km": 6.3,
+      "elev": 721
+    },
+    {
+      "km": 6.7,
+      "elev": 723
+    },
+    {
+      "km": 7.6,
+      "elev": 736
+    },
+    {
+      "km": 8.6,
+      "elev": 814
+    },
+    {
+      "km": 9.5,
+      "elev": 833
+    },
+    {
+      "km": 10.5,
+      "elev": 771
+    },
+    {
+      "km": 11.5,
+      "elev": 815
+    },
+    {
+      "km": 12.5,
+      "elev": 797
+    },
+    {
+      "km": 12.8,
+      "elev": 785
+    }
+  ]
+}

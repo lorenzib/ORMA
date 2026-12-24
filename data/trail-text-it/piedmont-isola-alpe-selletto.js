@@ -1,0 +1,15 @@
+// piedmont-isola-alpe-selletto in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 219 from Isola up through the woods past Ponte Castellotto, Madonna del Rosario, Cima all'Erta and Fö dal lettre to Alpe Selletto, and back the same way": "il sentiero 219 da Isola nel bosco passando per Ponte Castellotto, Madonna del Rosario, Cima all'Erta e Fö dal lettre fino all’Alpe Selletto, e ritorno per la stessa via",
+  "Waymarked path 219 from Isola up through the woods past Ponte Castellotto, Madonna del Rosario, Cima all'Erta and Fö dal lettre to Alpe Selletto, and back the same way: 8.4 km there and back with 588 m of climb, about 4 h 10.": "Il sentiero 219 da Isola nel bosco passando per Ponte Castellotto, Madonna del Rosario, Cima all'Erta e Fö dal lettre fino all’Alpe Selletto, e ritorno per la stessa via: 8,4 km andata e ritorno con 588 m di dislivello, circa 4 h 10.",
+  "Start at Isola: 4.2 km and about 525 m up to Alpe Selletto, then the same way back, about 4 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Isola: 4,2 km e circa 525 m di salita fino all’Alpe Selletto, poi ritorno per la stessa via, circa 4 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 6.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 6,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Mountain path": "Sentiero di montagna",
+  "Isola, Vocca, where waymarked path 219 starts": "Isola, Vocca, dove parte il sentiero 219",
+  "Route map of Alpe Selletto from Isola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Isola all’Alpe Selletto: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Isola (Vocca), at about 520 m; there is a car park. The red and white signs for waymarked path 219 start here.": "Parti da Isola (Vocca), a circa 520 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 219.",
+  "Follow the signs for waymarked path 219 past Ponte Castellotto, Madonna del Rosario, Cima all'Erta and Fö dal lettre to Alpe Selletto. Come back the same way.": "Segui i segnavia del sentiero 219 passando per Ponte Castellotto, Madonna del Rosario, Cima all'Erta e Fö dal lettre fino all’Alpe Selletto. Torna per la stessa via.",
+  "Waymarked path 219 signs at Isola; Ponte Castellotto; Madonna del Rosario; Cima all'Erta; Fö dal lettre; Alpe Selletto; back the same way.": "Segnavia del sentiero 219 a Isola; Ponte Castellotto; Madonna del Rosario; Cima all'Erta; Fö dal lettre; Alpe Selletto; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

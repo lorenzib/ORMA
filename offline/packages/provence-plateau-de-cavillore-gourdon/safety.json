@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-plateau-de-cavillore-gourdon",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 300,
+    "highestPointM": 1032,
+    "expectedDuration": "3 h",
+    "difficulty": "Hard",
+    "shadePercent": 0
+  },
+  "trailhead": {
+    "lat": 43.721791,
+    "lng": 6.975608,
+    "label": "The entrance car park of Gourdon, below the castle (740 m), the published start"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.",
+    "The path on the plateau passes close to two sinkholes (avens) with narrow openings: keep your dog close and on the path there.",
+    "The loop crosses the RD 12 twice above Gourdon: put your dog on a lead at the crossings.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Plateau de Cavillore loop from Gourdon": "Anello del Plateau de Cavillore da Gourdon",
+    "The entrance car park of Gourdon, below the castle (740 m), the published start": "Il parcheggio all’ingresso di Gourdon, sotto il castello (740 m), la partenza ufficiale",
+    "In summer (from about mid-June to the end of September) access to the Alpes-Maritimes massifs is banned on red fire-risk days: check the next day’s map after 6 pm on risque-prevention-incendie.fr/alpes-maritimes before you go.": "D’estate (da metà giugno circa a fine settembre) nei giorni di rischio incendi rosso l’accesso ai massicci delle Alpi Marittime è vietato: controlla la mappa del giorno dopo, pubblicata alle 18, su risque-prevention-incendie.fr/alpes-maritimes prima di partire.",
+    "The path on the plateau passes close to two sinkholes (avens) with narrow openings: keep your dog close and on the path there.": "Sull’altopiano il sentiero passa vicino a due inghiottitoi (avens) dall’imbocco stretto: lì tieni il cane vicino e sul sentiero.",
+    "The loop crosses the RD 12 twice above Gourdon: put your dog on a lead at the crossings.": "L’anello attraversa due volte la RD 12 sopra Gourdon: metti il cane al guinzaglio agli attraversamenti."
+  }
+}

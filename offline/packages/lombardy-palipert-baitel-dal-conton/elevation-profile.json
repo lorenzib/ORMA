@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-palipert-baitel-dal-conton",
+  "distanceKm": 4,
+  "ascentM": 315,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1934
+    },
+    {
+      "km": 0.3,
+      "elev": 2013
+    },
+    {
+      "km": 0.6,
+      "elev": 2087
+    },
+    {
+      "km": 0.9,
+      "elev": 2168
+    },
+    {
+      "km": 1.3,
+      "elev": 2183
+    },
+    {
+      "km": 1.5,
+      "elev": 2236
+    },
+    {
+      "km": 1.8,
+      "elev": 2232
+    },
+    {
+      "km": 2,
+      "elev": 2254
+    },
+    {
+      "km": 2.1,
+      "elev": 2239
+    },
+    {
+      "km": 2.4,
+      "elev": 2239
+    },
+    {
+      "km": 2.7,
+      "elev": 2183
+    },
+    {
+      "km": 3,
+      "elev": 2184
+    },
+    {
+      "km": 3.3,
+      "elev": 2118
+    },
+    {
+      "km": 3.6,
+      "elev": 2013
+    },
+    {
+      "km": 3.9,
+      "elev": 1944
+    },
+    {
+      "km": 4,
+      "elev": 1934
+    }
+  ]
+}

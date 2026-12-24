@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Rondanina, where path 630 starts": "Rondanina, dove parte il sentiero 630",
-  "Route map of Rondanina to Cassingheno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rondanina a Cassingheno: il tracciato e la salita, disegnati da ORMA",
+  "A village of pastel houses below green terraced slopes, with wooded hills behind": "Un paese di case color pastello sotto pendii verdi terrazzati, con colline boscose dietro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Rondanina. Path 630 starts here: follow its red and white waymarks.": "Parti da Rondanina. Il sentiero 630 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 630 to Cassingheno. Come back the same way.": "Segui i segnavia del sentiero 630 fino a Cassingheno. Torna per la stessa via.",
   "Path 630 waymarks from Rondanina; Cassingheno; back the same way.": "Segnavia del sentiero 630 da Rondanina; Cassingheno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cassingheno among its terraced meadows, which the walk reaches": "Cassingheno tra i suoi prati terrazzati, a cui arriva la passeggiata"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-graticelle-laghetto-di-campomolle",
+  "distanceKm": 8.6,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 720
+    },
+    {
+      "km": 0.7,
+      "elev": 781
+    },
+    {
+      "km": 1.3,
+      "elev": 859
+    },
+    {
+      "km": 2,
+      "elev": 983
+    },
+    {
+      "km": 2.6,
+      "elev": 1120
+    },
+    {
+      "km": 3.3,
+      "elev": 1240
+    },
+    {
+      "km": 3.8,
+      "elev": 1284
+    },
+    {
+      "km": 4.3,
+      "elev": 1318
+    },
+    {
+      "km": 4.5,
+      "elev": 1312
+    },
+    {
+      "km": 5.1,
+      "elev": 1255
+    },
+    {
+      "km": 5.8,
+      "elev": 1159
+    },
+    {
+      "km": 6.4,
+      "elev": 1021
+    },
+    {
+      "km": 7.1,
+      "elev": 892
+    },
+    {
+      "km": 7.7,
+      "elev": 794
+    },
+    {
+      "km": 8.4,
+      "elev": 730
+    },
+    {
+      "km": 8.6,
+      "elev": 720
+    }
+  ]
+}

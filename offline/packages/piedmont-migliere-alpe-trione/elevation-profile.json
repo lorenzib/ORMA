@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-migliere-alpe-trione",
+  "distanceKm": 6.5,
+  "ascentM": 605,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1065
+    },
+    {
+      "km": 0.5,
+      "elev": 1119
+    },
+    {
+      "km": 1,
+      "elev": 1226
+    },
+    {
+      "km": 1.5,
+      "elev": 1360
+    },
+    {
+      "km": 2,
+      "elev": 1456
+    },
+    {
+      "km": 2.5,
+      "elev": 1547
+    },
+    {
+      "km": 3,
+      "elev": 1587
+    },
+    {
+      "km": 3.3,
+      "elev": 1642
+    },
+    {
+      "km": 3.4,
+      "elev": 1616
+    },
+    {
+      "km": 3.9,
+      "elev": 1551
+    },
+    {
+      "km": 4.4,
+      "elev": 1481
+    },
+    {
+      "km": 4.9,
+      "elev": 1383
+    },
+    {
+      "km": 5.4,
+      "elev": 1280
+    },
+    {
+      "km": 5.9,
+      "elev": 1145
+    },
+    {
+      "km": 6.4,
+      "elev": 1049
+    },
+    {
+      "km": 6.5,
+      "elev": 1065
+    }
+  ]
+}

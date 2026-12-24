@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponti-castignola-di-la",
+  "distanceKm": 7.5,
+  "ascentM": 662,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 304
+    },
+    {
+      "km": 0.6,
+      "elev": 447
+    },
+    {
+      "km": 1.1,
+      "elev": 541
+    },
+    {
+      "km": 1.7,
+      "elev": 587
+    },
+    {
+      "km": 2.3,
+      "elev": 712
+    },
+    {
+      "km": 2.8,
+      "elev": 795
+    },
+    {
+      "km": 3.4,
+      "elev": 894
+    },
+    {
+      "km": 3.7,
+      "elev": 959
+    },
+    {
+      "km": 3.9,
+      "elev": 927
+    },
+    {
+      "km": 4.4,
+      "elev": 837
+    },
+    {
+      "km": 5,
+      "elev": 737
+    },
+    {
+      "km": 5.6,
+      "elev": 612
+    },
+    {
+      "km": 6.2,
+      "elev": 566
+    },
+    {
+      "km": 6.7,
+      "elev": 475
+    },
+    {
+      "km": 7.3,
+      "elev": 344
+    },
+    {
+      "km": 7.5,
+      "elev": 304
+    }
+  ]
+}

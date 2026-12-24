@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-le-close-la-cliou",
+  "distanceKm": 3.2,
+  "ascentM": 321,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1459
+    },
+    {
+      "km": 0.3,
+      "elev": 1436
+    },
+    {
+      "km": 0.5,
+      "elev": 1383
+    },
+    {
+      "km": 0.7,
+      "elev": 1349
+    },
+    {
+      "km": 1,
+      "elev": 1378
+    },
+    {
+      "km": 1.2,
+      "elev": 1440
+    },
+    {
+      "km": 1.5,
+      "elev": 1496
+    },
+    {
+      "km": 1.6,
+      "elev": 1520
+    },
+    {
+      "km": 1.7,
+      "elev": 1502
+    },
+    {
+      "km": 2,
+      "elev": 1447
+    },
+    {
+      "km": 2.2,
+      "elev": 1387
+    },
+    {
+      "km": 2.4,
+      "elev": 1355
+    },
+    {
+      "km": 2.7,
+      "elev": 1382
+    },
+    {
+      "km": 2.9,
+      "elev": 1436
+    },
+    {
+      "km": 3.2,
+      "elev": 1459
+    }
+  ]
+}

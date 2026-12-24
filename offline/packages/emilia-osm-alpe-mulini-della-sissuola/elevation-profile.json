@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-alpe-mulini-della-sissuola",
+  "distanceKm": 2.4,
+  "ascentM": 175,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 865
+    },
+    {
+      "km": 0.2,
+      "elev": 841
+    },
+    {
+      "km": 0.4,
+      "elev": 823
+    },
+    {
+      "km": 0.6,
+      "elev": 798
+    },
+    {
+      "km": 0.7,
+      "elev": 764
+    },
+    {
+      "km": 0.9,
+      "elev": 708
+    },
+    {
+      "km": 1.1,
+      "elev": 695
+    },
+    {
+      "km": 1.3,
+      "elev": 697
+    },
+    {
+      "km": 1.5,
+      "elev": 705
+    },
+    {
+      "km": 1.7,
+      "elev": 758
+    },
+    {
+      "km": 1.9,
+      "elev": 797
+    },
+    {
+      "km": 2.1,
+      "elev": 822
+    },
+    {
+      "km": 2.2,
+      "elev": 839
+    },
+    {
+      "km": 2.4,
+      "elev": 864
+    }
+  ]
+}

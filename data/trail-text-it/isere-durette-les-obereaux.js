@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Durette, Autrans-Méaudre en Vercors, where the waymarked path starts": "Durette, Autrans-Méaudre en Vercors, dove parte il sentiero segnato",
-  "Route map of Les Obereaux from Durette: its line and its climb, drawn by ORMA": "Mappa del percorso Da Durette a Les Obereaux: il tracciato e la salita, disegnati da ORMA",
+  "A dirt forest road between green trees and a grassy bank, under a blue sky": "Una strada forestale di terra tra alberi verdi e una scarpata erbosa, sotto un cielo blu",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Durette (Autrans-Méaudre en Vercors), at about 1,185 m. The yellow waymarks for the waymarked path start here.": "Parti da Durette (Autrans-Méaudre en Vercors), a circa 1.185 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Les Obereaux. The path climbs about 340 m to Les Obereaux, at about 1,524 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Les Obereaux. Si sale di circa 340 m fino a Les Obereaux, a circa 1.524 m. Torna per la stessa via.",
   "The waymarked path signs at Durette; Les Obereaux; back the same way.": "Segnavia del sentiero segnato a Durette; Les Obereaux; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The forest road towards Les Obereaux": "La strada forestale verso Les Obereaux"
 });

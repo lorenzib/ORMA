@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Repos, Allevard, where the waymarked path starts": "Le Repos, Allevard, dove parte il sentiero segnato",
-  "Route map of Bajin from Le Repos: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Repos a Bajin: il tracciato e la salita, disegnati da ORMA",
+  "A green valley with a village and a small blue lake between wooded mountains": "Una valle verde con un paese e un laghetto blu tra montagne boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Repos (Allevard), at about 617 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Repos (Allevard), a circa 617 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Bajin. The path climbs about 320 m to Bajin, at about 934 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Bajin. Si sale di circa 320 m fino a Bajin, a circa 934 m. Torna per la stessa via.",
   "The waymarked path signs at Le Repos; Bajin; back the same way.": "Segnavia del sentiero segnato a Le Repos; Bajin; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Allevard valley with the Lac du Flumet, near the walk": "La valle di Allevard con il Lac du Flumet, vicino al percorso"
 });

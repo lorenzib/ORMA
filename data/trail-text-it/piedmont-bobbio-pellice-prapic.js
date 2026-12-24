@@ -1,0 +1,16 @@
+// piedmont-bobbio-pellice-prapic in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 125 from Bobbio Pellice up through the woods past Tempio Valdese, Serre Cruel, Forestet and Giausarant d'Amunt to Prapic, and back the same way": "il sentiero 125 da Bobbio Pellice nel bosco passando per Tempio Valdese, Serre Cruel, Forestet e Giausarant d'Amunt fino a Prapic, e ritorno per la stessa via",
+  "Waymarked path 125 from Bobbio Pellice up through the woods past Tempio Valdese, Serre Cruel, Forestet and Giausarant d'Amunt to Prapic, and back the same way: 12.1 km there and back with 759 m of climb, about 5 h 35.": "Il sentiero 125 da Bobbio Pellice nel bosco passando per Tempio Valdese, Serre Cruel, Forestet e Giausarant d'Amunt fino a Prapic, e ritorno per la stessa via: 12,1 km andata e ritorno con 759 m di dislivello, circa 5 h 35.",
+  "Start at Bobbio Pellice: 6.0 km and about 666 m up to Prapic, then the same way back, about 5 h 35 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Bobbio Pellice: 6,0 km e circa 666 m di salita fino a Prapic, poi ritorno per la stessa via, circa 5 h 35 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Forest track and mountain path": "Strada forestale e sentiero di montagna",
+  "Bobbio Pellice, where waymarked path 125 starts": "Bobbio Pellice, dove parte il sentiero 125",
+  "Route map of Prapic from Bobbio Pellice: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bobbio Pellice a Prapic: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Bobbio Pellice, at about 745 m; there is a car park. The red and white signs for waymarked path 125 start here.": "Parti da Bobbio Pellice, a circa 745 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 125.",
+  "Follow the signs for waymarked path 125 past Tempio Valdese, Serre Cruel, Forestet and Giausarant d'Amunt to Prapic. Come back the same way.": "Segui i segnavia del sentiero 125 passando per Tempio Valdese, Serre Cruel, Forestet e Giausarant d'Amunt fino a Prapic. Torna per la stessa via.",
+  "Waymarked path 125 signs at Bobbio Pellice; Tempio Valdese; Serre Cruel; Forestet; Giausarant d'Amunt; Prapic; back the same way.": "Segnavia del sentiero 125 a Bobbio Pellice; Tempio Valdese; Serre Cruel; Forestet; Giausarant d'Amunt; Prapic; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

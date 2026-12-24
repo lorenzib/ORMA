@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-grone-valico-di-san-fermo",
+  "distanceKm": 11.3,
+  "ascentM": 720,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 396
+    },
+    {
+      "km": 0.9,
+      "elev": 574
+    },
+    {
+      "km": 1.7,
+      "elev": 675
+    },
+    {
+      "km": 2.6,
+      "elev": 792
+    },
+    {
+      "km": 3.4,
+      "elev": 827
+    },
+    {
+      "km": 4.3,
+      "elev": 960
+    },
+    {
+      "km": 5.1,
+      "elev": 978
+    },
+    {
+      "km": 5.6,
+      "elev": 1049
+    },
+    {
+      "km": 5.9,
+      "elev": 1024
+    },
+    {
+      "km": 6.7,
+      "elev": 978
+    },
+    {
+      "km": 7.6,
+      "elev": 875
+    },
+    {
+      "km": 8.4,
+      "elev": 776
+    },
+    {
+      "km": 9.3,
+      "elev": 739
+    },
+    {
+      "km": 10.2,
+      "elev": 600
+    },
+    {
+      "km": 11,
+      "elev": 445
+    },
+    {
+      "km": 11.3,
+      "elev": 396
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-morasco-alpe-nefelgiu",
+  "distanceKm": 7.4,
+  "ascentM": 325,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1839
+    },
+    {
+      "km": 0.2,
+      "elev": 1800
+    },
+    {
+      "km": 0.6,
+      "elev": 1811
+    },
+    {
+      "km": 1.1,
+      "elev": 1866
+    },
+    {
+      "km": 1.7,
+      "elev": 1911
+    },
+    {
+      "km": 2.3,
+      "elev": 1976
+    },
+    {
+      "km": 2.8,
+      "elev": 2011
+    },
+    {
+      "km": 3.4,
+      "elev": 2042
+    },
+    {
+      "km": 3.7,
+      "elev": 2053
+    },
+    {
+      "km": 3.9,
+      "elev": 2039
+    },
+    {
+      "km": 4.4,
+      "elev": 2029
+    },
+    {
+      "km": 5,
+      "elev": 1981
+    },
+    {
+      "km": 5.5,
+      "elev": 1932
+    },
+    {
+      "km": 6.1,
+      "elev": 1886
+    },
+    {
+      "km": 6.7,
+      "elev": 1827
+    },
+    {
+      "km": 7.2,
+      "elev": 1800
+    },
+    {
+      "km": 7.4,
+      "elev": 1839
+    }
+  ]
+}

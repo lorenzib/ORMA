@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-oro-della-lamma-alpe-piana-dei-lavaggi",
+  "distanceKm": 10.5,
+  "ascentM": 469,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 929
+    },
+    {
+      "km": 0.4,
+      "elev": 903
+    },
+    {
+      "km": 0.8,
+      "elev": 924
+    },
+    {
+      "km": 1.6,
+      "elev": 949
+    },
+    {
+      "km": 2.4,
+      "elev": 975
+    },
+    {
+      "km": 3.2,
+      "elev": 1024
+    },
+    {
+      "km": 4,
+      "elev": 1016
+    },
+    {
+      "km": 4.8,
+      "elev": 1063
+    },
+    {
+      "km": 5.2,
+      "elev": 1106
+    },
+    {
+      "km": 5.5,
+      "elev": 1090
+    },
+    {
+      "km": 6.2,
+      "elev": 1023
+    },
+    {
+      "km": 7.1,
+      "elev": 1045
+    },
+    {
+      "km": 7.9,
+      "elev": 1005
+    },
+    {
+      "km": 8.6,
+      "elev": 926
+    },
+    {
+      "km": 9.4,
+      "elev": 951
+    },
+    {
+      "km": 10.2,
+      "elev": 927
+    },
+    {
+      "km": 10.5,
+      "elev": 929
+    }
+  ]
+}

@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 120 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 120 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Plan Debat, Doues, where waymarked path 9 starts": "Plan Debat, Doues, dove parte il sentiero 9",
-  "Route map of Col de Champillon from Plan Debat: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan Debat al Col de Champillon: il tracciato e la salita, disegnati da ORMA",
+  "A long wooden mountain hut on open green pasture, with a stony track in front": "Un lungo rifugio di legno su un pascolo verde aperto, con una mulattiera sassosa davanti",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan Debat (Doues), at about 2,083 m. The red and white signs for waymarked path 9 start here.": "Parti dal Plan Debat (Doues), a circa 2.083 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 past Rifugio Letey-Champillon to Col de Champillon. Come back the same way.": "Segui i segnavia del sentiero 9 passando per Rifugio Letey-Champillon fino al Col de Champillon. Torna per la stessa via.",
   "Waymarked path 9 signs at Plan Debat; Rifugio Letey-Champillon; Col de Champillon; back the same way.": "Segnavia del sentiero 9 al Plan Debat; Rifugio Letey-Champillon; Col de Champillon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio Letey at Champillon": "Il Rifugio Letey a Champillon"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-rova-passo-di-ganda",
+  "distanceKm": 7.4,
+  "ascentM": 700,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 387
+    },
+    {
+      "km": 0.6,
+      "elev": 483
+    },
+    {
+      "km": 1.1,
+      "elev": 618
+    },
+    {
+      "km": 1.7,
+      "elev": 787
+    },
+    {
+      "km": 2.3,
+      "elev": 932
+    },
+    {
+      "km": 2.8,
+      "elev": 1022
+    },
+    {
+      "km": 3.2,
+      "elev": 1056
+    },
+    {
+      "km": 3.4,
+      "elev": 1056
+    },
+    {
+      "km": 3.9,
+      "elev": 1051
+    },
+    {
+      "km": 4.4,
+      "elev": 1049
+    },
+    {
+      "km": 5,
+      "elev": 987
+    },
+    {
+      "km": 5.5,
+      "elev": 823
+    },
+    {
+      "km": 6.1,
+      "elev": 660
+    },
+    {
+      "km": 6.7,
+      "elev": 537
+    },
+    {
+      "km": 7.2,
+      "elev": 398
+    },
+    {
+      "km": 7.4,
+      "elev": 387
+    }
+  ]
+}

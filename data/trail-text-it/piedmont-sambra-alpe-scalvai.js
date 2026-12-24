@@ -1,0 +1,16 @@
+// piedmont-sambra-alpe-scalvai in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path 373 from Sambrà up through the woods past Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento and Alpe In Leu to Alpe Scalvai, and back the same way": "il sentiero 373 da Sambrà nel bosco passando per Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento e Alpe In Leu fino all’Alpe Scalvai, e ritorno per la stessa via",
+  "Waymarked path 373 from Sambrà up through the woods past Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento and Alpe In Leu to Alpe Scalvai, and back the same way: 8.7 km there and back with 668 m of climb, about 4 h 40.": "Il sentiero 373 da Sambrà nel bosco passando per Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento e Alpe In Leu fino all’Alpe Scalvai, e ritorno per la stessa via: 8,7 km andata e ritorno con 668 m di dislivello, circa 4 h 40.",
+  "Start at Sambrà: 4.4 km and about 652 m up to Alpe Scalvai, then the same way back, about 4 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Sambrà: 4,4 km e circa 652 m di salita fino all’Alpe Scalvai, poi ritorno per la stessa via, circa 4 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "About 8.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 8,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Sambrà, Boccioleto, where waymarked path 373 starts": "Sambrà, Boccioleto, dove parte il sentiero 373",
+  "Route map of Alpe Scalvai from Sambrà: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sambrà all’Alpe Scalvai: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Sambrà (Boccioleto), at about 715 m. The red and white signs for waymarked path 373 start here.": "Parti da Sambrà (Boccioleto), a circa 715 m. Qui partono i segnavia bianco-rossi del sentiero 373.",
+  "Follow the signs for waymarked path 373 past Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento and Alpe In Leu to Alpe Scalvai. Come back the same way.": "Segui i segnavia del sentiero 373 passando per Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento e Alpe In Leu fino all’Alpe Scalvai. Torna per la stessa via.",
+  "Waymarked path 373 signs at Sambrà; Cappella di San Gaudenzio; Santissimo Crocifisso; Alpe Sparavento; Alpe In Leu; Alpe Scalvai; back the same way.": "Segnavia del sentiero 373 a Sambrà; Cappella di San Gaudenzio; Santissimo Crocifisso; Alpe Sparavento; Alpe In Leu; Alpe Scalvai; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

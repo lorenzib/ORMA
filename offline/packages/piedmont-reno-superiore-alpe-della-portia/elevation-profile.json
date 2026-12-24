@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-reno-superiore-alpe-della-portia",
+  "distanceKm": 12,
+  "ascentM": 761,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1228
+    },
+    {
+      "km": 0.9,
+      "elev": 1417
+    },
+    {
+      "km": 1.8,
+      "elev": 1480
+    },
+    {
+      "km": 2.8,
+      "elev": 1501
+    },
+    {
+      "km": 3.7,
+      "elev": 1615
+    },
+    {
+      "km": 4.6,
+      "elev": 1695
+    },
+    {
+      "km": 5.5,
+      "elev": 1840
+    },
+    {
+      "km": 6,
+      "elev": 1941
+    },
+    {
+      "km": 6.2,
+      "elev": 1891
+    },
+    {
+      "km": 7.2,
+      "elev": 1728
+    },
+    {
+      "km": 8.1,
+      "elev": 1638
+    },
+    {
+      "km": 9,
+      "elev": 1533
+    },
+    {
+      "km": 9.9,
+      "elev": 1472
+    },
+    {
+      "km": 10.8,
+      "elev": 1447
+    },
+    {
+      "km": 11.7,
+      "elev": 1278
+    },
+    {
+      "km": 12,
+      "elev": 1228
+    }
+  ]
+}

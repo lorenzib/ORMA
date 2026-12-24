@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-pian-del-buco-addolorata",
+  "distanceKm": 11.9,
+  "ascentM": 601,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 467
+    },
+    {
+      "km": 0.9,
+      "elev": 519
+    },
+    {
+      "km": 1.8,
+      "elev": 490
+    },
+    {
+      "km": 2.7,
+      "elev": 529
+    },
+    {
+      "km": 3.6,
+      "elev": 576
+    },
+    {
+      "km": 4.5,
+      "elev": 761
+    },
+    {
+      "km": 5.4,
+      "elev": 906
+    },
+    {
+      "km": 5.9,
+      "elev": 990
+    },
+    {
+      "km": 6.2,
+      "elev": 946
+    },
+    {
+      "km": 7.1,
+      "elev": 836
+    },
+    {
+      "km": 8,
+      "elev": 663
+    },
+    {
+      "km": 8.9,
+      "elev": 545
+    },
+    {
+      "km": 9.8,
+      "elev": 505
+    },
+    {
+      "km": 10.7,
+      "elev": 483
+    },
+    {
+      "km": 11.6,
+      "elev": 483
+    },
+    {
+      "km": 11.9,
+      "elev": 467
+    }
+  ]
+}

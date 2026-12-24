@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "La Rana, Colazza, where waymarked path VF1 starts": "La Rana, Colazza, dove parte il sentiero VF1",
-  "Route map of Madonna del Rosario from La Rana: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Rana alla Madonna del Rosario: il tracciato e la salita, disegnati da ORMA",
+  "An old stone shrine with red geraniums and climbing ivy on a stone wall": "Una vecchia edicola in pietra con gerani rossi ed edera rampicante su un muro di sassi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Rana (Colazza), at about 573 m. The red and white signs for waymarked path VF1 start here.": "Parti da La Rana (Colazza), a circa 573 m. Qui partono i segnavia bianco-rossi del sentiero VF1.",
   "Follow the signs for waymarked path VF1 to Madonna del Rosario. Come back the same way.": "Segui i segnavia del sentiero VF1 fino alla Madonna del Rosario. Torna per la stessa via.",
   "Waymarked path VF1 signs at La Rana; Madonna del Rosario; back the same way.": "Segnavia del sentiero VF1 a La Rana; Madonna del Rosario; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wayside shrine at Fosseno": "Un'edicola votiva a Fosseno"
 });

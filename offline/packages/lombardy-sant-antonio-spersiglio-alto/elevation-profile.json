@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-sant-antonio-spersiglio-alto",
+  "distanceKm": 9.8,
+  "ascentM": 491,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 322
+    },
+    {
+      "km": 0.8,
+      "elev": 414
+    },
+    {
+      "km": 1.5,
+      "elev": 560
+    },
+    {
+      "km": 2.2,
+      "elev": 642
+    },
+    {
+      "km": 3,
+      "elev": 613
+    },
+    {
+      "km": 3.7,
+      "elev": 642
+    },
+    {
+      "km": 4.5,
+      "elev": 664
+    },
+    {
+      "km": 5.1,
+      "elev": 656
+    },
+    {
+      "km": 5.7,
+      "elev": 676
+    },
+    {
+      "km": 5.8,
+      "elev": 671
+    },
+    {
+      "km": 6.6,
+      "elev": 608
+    },
+    {
+      "km": 7.3,
+      "elev": 632
+    },
+    {
+      "km": 8.1,
+      "elev": 616
+    },
+    {
+      "km": 8.8,
+      "elev": 465
+    },
+    {
+      "km": 9.6,
+      "elev": 344
+    },
+    {
+      "km": 9.8,
+      "elev": 322
+    }
+  ]
+}

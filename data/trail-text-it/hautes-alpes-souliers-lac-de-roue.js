@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Souliers, Château-Ville-Vieille, where the waymarked path starts": "Souliers, Château-Ville-Vieille, dove parte il sentiero segnato",
-  "Route map of Lac de Roue from Souliers: its line and its climb, drawn by ORMA": "Mappa del percorso Da Souliers al Lac de Roue: il tracciato e la salita, disegnati da ORMA",
+  "A small hamlet on a sloping meadow, with golden larch forests and peaks around": "Un piccolo villaggio su un prato in pendenza, con boschi di larici dorati e cime tutt'intorno",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Souliers (Château-Ville-Vieille), at about 1,822 m. The yellow waymarks for the waymarked path start here.": "Parti da Souliers (Château-Ville-Vieille), a circa 1.822 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Saint-Pierre to Lac de Roue. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Saint-Pierre fino al Lac de Roue. Torna per la stessa via.",
   "The waymarked path signs at Souliers; Chapelle Saint-Pierre; Lac de Roue; back the same way.": "Segnavia del sentiero segnato a Souliers; Chapelle Saint-Pierre; Lac de Roue; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Souliers in autumn": "Il villaggio di Souliers in autunno"
 });

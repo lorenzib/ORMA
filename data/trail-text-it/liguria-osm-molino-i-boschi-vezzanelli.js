@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Molino i Boschi, where path 137 starts": "Molino i Boschi, dove parte il sentiero 137",
-  "Route map of Molino i Boschi to Vezzanelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molino i Boschi a Vezzanelli: il tracciato e la salita, disegnati da ORMA",
+  "A plain pink church standing on a grassy meadow, with a bare tree beside it": "Una semplice chiesa rosa su un prato erboso, con un albero spoglio accanto",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Molino i Boschi. Path 137 starts here: follow its red and white waymarks.": "Parti da Molino i Boschi. Il sentiero 137 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 137 to Vezzanelli. Come back the same way.": "Segui i segnavia del sentiero 137 fino a Vezzanelli. Torna per la stessa via.",
   "Path 137 waymarks from Molino i Boschi; Vezzanelli; back the same way.": "Segnavia del sentiero 137 da Molino i Boschi; Vezzanelli; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Madonna del Dragnone, near the walk": "Il santuario della Madonna del Dragnone, vicino alla passeggiata"
 });

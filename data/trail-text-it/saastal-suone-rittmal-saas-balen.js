@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cattle may graze the Rittmal meadows in summer: Valais law asks for a lead near livestock": "D’estate le mucche possono pascolare sui prati di Rittmal: la legge vallesana chiede il guinzaglio vicino al bestiame",
   "Farm lanes, forest tracks and a channel path": "Stradine agricole, strade nel bosco e un sentiero lungo il canale",
   "The public car park of Saas-Balen, after the bridge": "Il parcheggio pubblico di Saas-Balen, dopo il ponte",
-  "Route map of The Rittmal water channel above Saas-Balen: its line and its climb, drawn by ORMA": "Mappa del percorso La suone di Rittmal sopra Saas-Balen: il tracciato e la salita, disegnati da ORMA",
+  "A small wooden chalet on a green clearing among larches, with the channel path below": "Un piccolo chalet di legno in una radura verde tra i larici, con il sentiero del canale sotto",
   "Almost all shaded by the forest.": "Quasi tutto all’ombra del bosco.",
   "Start at the public car park of Saas-Balen, right after the bridge (Postbus 511 to “Saas-Balen, Dorf”).": "Parti dal parcheggio pubblico di Saas-Balen, subito dopo il ponte (Postbus 511 fino a “Saas-Balen, Dorf”).",
   "From Saas-Balen climb to Rittmal, where the Rittmal water channel winds almost unseen along the slope from the Fellbach to the Rittmal meadows. Follow it by the Längflüe to Matt, then come back down past the waterfall to Saas-Balen.": "Da Saas-Balen sali fino a Rittmal, dove la suone di Rittmal serpeggia quasi nascosta lungo il pendio dal Fellbach ai prati di Rittmal. Seguila per la Längflüe fino a Matt, poi scendi oltre la cascata fino a Saas-Balen.",
   "Up from Saas-Balen to Rittmal; along the channel by the Längflüe to Matt; down past the waterfall to Saas-Balen.": "Su da Saas-Balen fino a Rittmal; lungo il canale per la Längflüe fino a Matt; giù oltre la cascata fino a Saas-Balen.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A chalet on the slope above Saas-Balen": "Uno chalet sul pendio sopra Saas-Balen"
 });

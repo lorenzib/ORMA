@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+  "distanceKm": 4.5,
+  "ascentM": 174,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1547
+    },
+    {
+      "km": 0.4,
+      "elev": 1617
+    },
+    {
+      "km": 0.7,
+      "elev": 1628
+    },
+    {
+      "km": 1,
+      "elev": 1651
+    },
+    {
+      "km": 1.4,
+      "elev": 1653
+    },
+    {
+      "km": 1.7,
+      "elev": 1655
+    },
+    {
+      "km": 2,
+      "elev": 1713
+    },
+    {
+      "km": 2.1,
+      "elev": 1721
+    },
+    {
+      "km": 2.3,
+      "elev": 1719
+    },
+    {
+      "km": 2.7,
+      "elev": 1673
+    },
+    {
+      "km": 3,
+      "elev": 1652
+    },
+    {
+      "km": 3.4,
+      "elev": 1650
+    },
+    {
+      "km": 3.7,
+      "elev": 1622
+    },
+    {
+      "km": 4,
+      "elev": 1605
+    },
+    {
+      "km": 4.4,
+      "elev": 1570
+    },
+    {
+      "km": 4.5,
+      "elev": 1547
+    }
+  ]
+}

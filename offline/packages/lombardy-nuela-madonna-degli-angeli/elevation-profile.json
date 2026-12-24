@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-nuela-madonna-degli-angeli",
+  "distanceKm": 13.7,
+  "ascentM": 646,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 201
+    },
+    {
+      "km": 1,
+      "elev": 193
+    },
+    {
+      "km": 2.1,
+      "elev": 203
+    },
+    {
+      "km": 3.1,
+      "elev": 273
+    },
+    {
+      "km": 4.2,
+      "elev": 390
+    },
+    {
+      "km": 5.2,
+      "elev": 579
+    },
+    {
+      "km": 6.3,
+      "elev": 704
+    },
+    {
+      "km": 6.9,
+      "elev": 753
+    },
+    {
+      "km": 7.1,
+      "elev": 749
+    },
+    {
+      "km": 8.2,
+      "elev": 625
+    },
+    {
+      "km": 9.2,
+      "elev": 435
+    },
+    {
+      "km": 10.2,
+      "elev": 306
+    },
+    {
+      "km": 11.3,
+      "elev": 205
+    },
+    {
+      "km": 12.3,
+      "elev": 194
+    },
+    {
+      "km": 12.9,
+      "elev": 188
+    },
+    {
+      "km": 13.4,
+      "elev": 210
+    },
+    {
+      "km": 13.7,
+      "elev": 201
+    }
+  ]
+}

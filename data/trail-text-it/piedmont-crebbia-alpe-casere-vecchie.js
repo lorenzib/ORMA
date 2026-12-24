@@ -1,0 +1,15 @@
+// piedmont-crebbia-alpe-casere-vecchie in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path T08 from Crebbia up through the woods past Alpe dell' Urcia, Alpe Pra della Volta and Alpe Le Motte to Alpe Casere vecchie, and back the same way": "il sentiero T08 da Crebbia nel bosco passando per Alpe dell' Urcia, Alpe Pra della Volta e Alpe Le Motte fino all’Alpe Casere vecchie, e ritorno per la stessa via",
+  "Waymarked path T08 from Crebbia up through the woods past Alpe dell' Urcia, Alpe Pra della Volta and Alpe Le Motte to Alpe Casere vecchie, and back the same way: 5.1 km there and back with 780 m of climb, about 4 h 50.": "Il sentiero T08 da Crebbia nel bosco passando per Alpe dell' Urcia, Alpe Pra della Volta e Alpe Le Motte fino all’Alpe Casere vecchie, e ritorno per la stessa via: 5,1 km andata e ritorno con 780 m di dislivello, circa 4 h 50.",
+  "Start at Crebbia: 2.5 km and about 769 m up to Alpe Casere vecchie, then the same way back, about 4 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Crebbia: 2,5 km e circa 769 m di salita fino all’Alpe Casere vecchie, poi ritorno per la stessa via, circa 4 h 50 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
+  "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
+  "Woodland and meadow path": "Sentiero tra boschi e prati",
+  "Crebbia, Casale Corte Cerro, where waymarked path T08 starts": "Crebbia, Casale Corte Cerro, dove parte il sentiero T08",
+  "Route map of Alpe Casere vecchie from Crebbia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crebbia all’Alpe Casere vecchie: il tracciato e la salita, disegnati da ORMA",
+  "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
+  "Start at Crebbia (Casale Corte Cerro), at about 423 m; there is a car park. The red and white signs for waymarked path T08 start here.": "Parti da Crebbia (Casale Corte Cerro), a circa 423 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero T08.",
+  "Follow the signs for waymarked path T08 past Alpe dell' Urcia, Alpe Pra della Volta and Alpe Le Motte to Alpe Casere vecchie. Come back the same way.": "Segui i segnavia del sentiero T08 passando per Alpe dell' Urcia, Alpe Pra della Volta e Alpe Le Motte fino all’Alpe Casere vecchie. Torna per la stessa via.",
+  "Waymarked path T08 signs at Crebbia; Alpe dell' Urcia; Alpe Pra della Volta; Alpe Le Motte; Alpe Casere vecchie; back the same way.": "Segnavia del sentiero T08 a Crebbia; Alpe dell' Urcia; Alpe Pra della Volta; Alpe Le Motte; Alpe Casere vecchie; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

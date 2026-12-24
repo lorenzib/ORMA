@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-casale-di-tornolo-casoni",
+  "distanceKm": 3.2,
+  "ascentM": 227,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 711
+    },
+    {
+      "km": 0.2,
+      "elev": 737
+    },
+    {
+      "km": 0.5,
+      "elev": 765
+    },
+    {
+      "km": 0.7,
+      "elev": 815
+    },
+    {
+      "km": 1,
+      "elev": 852
+    },
+    {
+      "km": 1.2,
+      "elev": 894
+    },
+    {
+      "km": 1.5,
+      "elev": 911
+    },
+    {
+      "km": 1.6,
+      "elev": 937
+    },
+    {
+      "km": 1.7,
+      "elev": 925
+    },
+    {
+      "km": 1.9,
+      "elev": 896
+    },
+    {
+      "km": 2.2,
+      "elev": 863
+    },
+    {
+      "km": 2.4,
+      "elev": 824
+    },
+    {
+      "km": 2.6,
+      "elev": 776
+    },
+    {
+      "km": 2.9,
+      "elev": 746
+    },
+    {
+      "km": 3.1,
+      "elev": 714
+    },
+    {
+      "km": 3.2,
+      "elev": 710
+    }
+  ]
+}

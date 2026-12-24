@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "Colletto Piccolo di Velo, where CAI path 455 begins": "Colletto Piccolo di Velo, dove inizia il sentiero CAI 455",
-  "Route map of Busa Novegno from Colletto Piccolo di Velo: its line and its climb, drawn by ORMA": "Mappa del percorso Busa Novegno da Colletto Piccolo di Velo: il tracciato e la salita, disegnati da ORMA",
+  "A grassy slope with wildflowers and pines, and a signpost by a fence under a blue sky": "Un pendio erboso con fiori di campo e pini, e un cartello vicino a una staccionata sotto un cielo azzurro",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at Colletto Piccolo di Velo (about 882 m), where CAI path 455 begins by the road; park with care where parking is allowed.": "Parti da Colletto Piccolo di Velo (circa 882 m), dove il sentiero CAI 455 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 455 towards Busa Novegno. On the way the path passes Monte Rozzo Covole after about 2.2 km, Pozza Vaccaresse after about 4.8 km and Baita Baretela after about 5.3 km. It reaches Busa Novegno (about 1,521 m) after 6.0 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 455 in direzione della Busa Novegno. Lungo il percorso il sentiero passa per il Monte Rozzo Covole dopo circa 2,2 km, per la Pozza Vaccaresse dopo circa 4,8 km e per la Baita Baretela dopo circa 5,3 km. Arriva alla Busa Novegno (circa 1.521 m) dopo 6,0 km. Torna per la stessa via.",
   "CAI 455 signs from Colletto Piccolo di Velo; past Monte Rozzo Covole; past Pozza Vaccaresse; past Baita Baretela; on to Busa Novegno; back the same way.": "Segnavia CAI 455 da Colletto Piccolo di Velo; oltre il Monte Rozzo Covole; oltre la Pozza Vaccaresse; oltre la Baita Baretela; fino alla Busa Novegno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The grassy path near the Busa del Novegno": "Il sentiero erboso vicino alla Busa del Novegno"
 });

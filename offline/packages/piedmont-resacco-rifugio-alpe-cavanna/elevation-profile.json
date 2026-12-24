@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-resacco-rifugio-alpe-cavanna",
+  "distanceKm": 10,
+  "ascentM": 577,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 931
+    },
+    {
+      "km": 0.8,
+      "elev": 1021
+    },
+    {
+      "km": 1.5,
+      "elev": 1105
+    },
+    {
+      "km": 2.3,
+      "elev": 1194
+    },
+    {
+      "km": 3,
+      "elev": 1276
+    },
+    {
+      "km": 3.8,
+      "elev": 1379
+    },
+    {
+      "km": 4.6,
+      "elev": 1465
+    },
+    {
+      "km": 4.9,
+      "elev": 1500
+    },
+    {
+      "km": 5.2,
+      "elev": 1494
+    },
+    {
+      "km": 6,
+      "elev": 1409
+    },
+    {
+      "km": 6.7,
+      "elev": 1305
+    },
+    {
+      "km": 7.5,
+      "elev": 1214
+    },
+    {
+      "km": 8.3,
+      "elev": 1143
+    },
+    {
+      "km": 9,
+      "elev": 1038
+    },
+    {
+      "km": 9.8,
+      "elev": 965
+    },
+    {
+      "km": 10,
+      "elev": 931
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-perotti-lago-moo",
+  "distanceKm": 12,
+  "ascentM": 550,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 574
+    },
+    {
+      "km": 0.9,
+      "elev": 669
+    },
+    {
+      "km": 1.8,
+      "elev": 771
+    },
+    {
+      "km": 2.8,
+      "elev": 809
+    },
+    {
+      "km": 3.7,
+      "elev": 862
+    },
+    {
+      "km": 4.6,
+      "elev": 952
+    },
+    {
+      "km": 5.5,
+      "elev": 1104
+    },
+    {
+      "km": 6.3,
+      "elev": 1124
+    },
+    {
+      "km": 7.2,
+      "elev": 996
+    },
+    {
+      "km": 8.1,
+      "elev": 873
+    },
+    {
+      "km": 9,
+      "elev": 839
+    },
+    {
+      "km": 9.9,
+      "elev": 794
+    },
+    {
+      "km": 10.8,
+      "elev": 725
+    },
+    {
+      "km": 11.7,
+      "elev": 583
+    },
+    {
+      "km": 11.9,
+      "elev": 565
+    },
+    {
+      "km": 12,
+      "elev": 574
+    }
+  ]
+}

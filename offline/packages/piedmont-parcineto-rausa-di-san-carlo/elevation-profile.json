@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-parcineto-rausa-di-san-carlo",
+  "distanceKm": 6.6,
+  "ascentM": 696,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 766
+    },
+    {
+      "km": 0.5,
+      "elev": 831
+    },
+    {
+      "km": 1,
+      "elev": 961
+    },
+    {
+      "km": 1.5,
+      "elev": 1106
+    },
+    {
+      "km": 2,
+      "elev": 1201
+    },
+    {
+      "km": 2.5,
+      "elev": 1313
+    },
+    {
+      "km": 3,
+      "elev": 1392
+    },
+    {
+      "km": 3.3,
+      "elev": 1464
+    },
+    {
+      "km": 3.4,
+      "elev": 1433
+    },
+    {
+      "km": 4,
+      "elev": 1329
+    },
+    {
+      "km": 4.5,
+      "elev": 1241
+    },
+    {
+      "km": 5,
+      "elev": 1132
+    },
+    {
+      "km": 5.5,
+      "elev": 1022
+    },
+    {
+      "km": 6,
+      "elev": 877
+    },
+    {
+      "km": 6.5,
+      "elev": 791
+    },
+    {
+      "km": 6.6,
+      "elev": 766
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-del-bocco-di-bargone-bargone",
+  "distanceKm": 8.6,
+  "ascentM": 609,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 297
+    },
+    {
+      "km": 0.7,
+      "elev": 347
+    },
+    {
+      "km": 1.3,
+      "elev": 464
+    },
+    {
+      "km": 2,
+      "elev": 553
+    },
+    {
+      "km": 2.6,
+      "elev": 614
+    },
+    {
+      "km": 3.3,
+      "elev": 751
+    },
+    {
+      "km": 3.9,
+      "elev": 857
+    },
+    {
+      "km": 4.4,
+      "elev": 907
+    },
+    {
+      "km": 4.5,
+      "elev": 897
+    },
+    {
+      "km": 5.1,
+      "elev": 792
+    },
+    {
+      "km": 5.8,
+      "elev": 654
+    },
+    {
+      "km": 6.4,
+      "elev": 563
+    },
+    {
+      "km": 7.1,
+      "elev": 494
+    },
+    {
+      "km": 7.7,
+      "elev": 393
+    },
+    {
+      "km": 8.4,
+      "elev": 319
+    },
+    {
+      "km": 8.6,
+      "elev": 297
+    }
+  ]
+}

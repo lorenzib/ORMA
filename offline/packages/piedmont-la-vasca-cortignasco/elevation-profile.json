@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-la-vasca-cortignasco",
+  "distanceKm": 6.2,
+  "ascentM": 620,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 971
+    },
+    {
+      "km": 0.5,
+      "elev": 1075
+    },
+    {
+      "km": 1,
+      "elev": 1194
+    },
+    {
+      "km": 1.4,
+      "elev": 1266
+    },
+    {
+      "km": 1.9,
+      "elev": 1303
+    },
+    {
+      "km": 2.4,
+      "elev": 1376
+    },
+    {
+      "km": 2.8,
+      "elev": 1524
+    },
+    {
+      "km": 3.1,
+      "elev": 1592
+    },
+    {
+      "km": 3.2,
+      "elev": 1538
+    },
+    {
+      "km": 3.7,
+      "elev": 1405
+    },
+    {
+      "km": 4.2,
+      "elev": 1324
+    },
+    {
+      "km": 4.7,
+      "elev": 1285
+    },
+    {
+      "km": 5.1,
+      "elev": 1208
+    },
+    {
+      "km": 5.6,
+      "elev": 1110
+    },
+    {
+      "km": 6,
+      "elev": 1008
+    },
+    {
+      "km": 6.2,
+      "elev": 971
+    }
+  ]
+}

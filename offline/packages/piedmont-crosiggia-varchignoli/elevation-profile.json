@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-crosiggia-varchignoli",
+  "distanceKm": 13.9,
+  "ascentM": 710,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 397
+    },
+    {
+      "km": 1.1,
+      "elev": 522
+    },
+    {
+      "km": 2.1,
+      "elev": 611
+    },
+    {
+      "km": 3.2,
+      "elev": 641
+    },
+    {
+      "km": 4.2,
+      "elev": 711
+    },
+    {
+      "km": 5.3,
+      "elev": 747
+    },
+    {
+      "km": 5.5,
+      "elev": 788
+    },
+    {
+      "km": 6.3,
+      "elev": 685
+    },
+    {
+      "km": 7.2,
+      "elev": 640
+    },
+    {
+      "km": 8.3,
+      "elev": 772
+    },
+    {
+      "km": 9.3,
+      "elev": 719
+    },
+    {
+      "km": 10.4,
+      "elev": 645
+    },
+    {
+      "km": 11.5,
+      "elev": 594
+    },
+    {
+      "km": 12.5,
+      "elev": 540
+    },
+    {
+      "km": 13.6,
+      "elev": 429
+    },
+    {
+      "km": 13.9,
+      "elev": 397
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-cre-ronc-parme",
+  "distanceKm": 6.3,
+  "ascentM": 554,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 911
+    },
+    {
+      "km": 0.5,
+      "elev": 1000
+    },
+    {
+      "km": 1,
+      "elev": 1093
+    },
+    {
+      "km": 1.4,
+      "elev": 1190
+    },
+    {
+      "km": 1.9,
+      "elev": 1275
+    },
+    {
+      "km": 2.4,
+      "elev": 1348
+    },
+    {
+      "km": 2.9,
+      "elev": 1406
+    },
+    {
+      "km": 3.1,
+      "elev": 1466
+    },
+    {
+      "km": 3.3,
+      "elev": 1433
+    },
+    {
+      "km": 3.7,
+      "elev": 1360
+    },
+    {
+      "km": 4.2,
+      "elev": 1295
+    },
+    {
+      "km": 4.7,
+      "elev": 1205
+    },
+    {
+      "km": 5.2,
+      "elev": 1124
+    },
+    {
+      "km": 5.7,
+      "elev": 1037
+    },
+    {
+      "km": 6.1,
+      "elev": 914
+    },
+    {
+      "km": 6.3,
+      "elev": 911
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ponte-in-valtellina-sest",
+  "distanceKm": 9,
+  "ascentM": 714,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 489
+    },
+    {
+      "km": 0.7,
+      "elev": 562
+    },
+    {
+      "km": 1.4,
+      "elev": 638
+    },
+    {
+      "km": 2.1,
+      "elev": 776
+    },
+    {
+      "km": 2.7,
+      "elev": 917
+    },
+    {
+      "km": 3.4,
+      "elev": 1055
+    },
+    {
+      "km": 4.1,
+      "elev": 1120
+    },
+    {
+      "km": 4.4,
+      "elev": 1203
+    },
+    {
+      "km": 4.8,
+      "elev": 1120
+    },
+    {
+      "km": 5.5,
+      "elev": 1054
+    },
+    {
+      "km": 6.2,
+      "elev": 917
+    },
+    {
+      "km": 6.8,
+      "elev": 778
+    },
+    {
+      "km": 7.5,
+      "elev": 642
+    },
+    {
+      "km": 8.2,
+      "elev": 562
+    },
+    {
+      "km": 8.9,
+      "elev": 499
+    },
+    {
+      "km": 9,
+      "elev": 489
+    }
+  ]
+}

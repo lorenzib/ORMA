@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-belvedere-gorges-baudinard",
+  "distanceKm": 9.2,
+  "ascentM": 387,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 624
+    },
+    {
+      "km": 0.7,
+      "elev": 674
+    },
+    {
+      "km": 1.4,
+      "elev": 675
+    },
+    {
+      "km": 2.1,
+      "elev": 607
+    },
+    {
+      "km": 2.8,
+      "elev": 577
+    },
+    {
+      "km": 3.5,
+      "elev": 543
+    },
+    {
+      "km": 4.2,
+      "elev": 490
+    },
+    {
+      "km": 4.6,
+      "elev": 466
+    },
+    {
+      "km": 4.8,
+      "elev": 483
+    },
+    {
+      "km": 5.5,
+      "elev": 505
+    },
+    {
+      "km": 6.2,
+      "elev": 569
+    },
+    {
+      "km": 6.9,
+      "elev": 586
+    },
+    {
+      "km": 7.6,
+      "elev": 651
+    },
+    {
+      "km": 8.1,
+      "elev": 688
+    },
+    {
+      "km": 8.3,
+      "elev": 687
+    },
+    {
+      "km": 9,
+      "elev": 638
+    },
+    {
+      "km": 9.2,
+      "elev": 624
+    }
+  ]
+}

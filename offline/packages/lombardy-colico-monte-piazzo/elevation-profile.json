@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-colico-monte-piazzo",
+  "distanceKm": 14,
+  "ascentM": 606,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 212
+    },
+    {
+      "km": 1.1,
+      "elev": 267
+    },
+    {
+      "km": 2.1,
+      "elev": 362
+    },
+    {
+      "km": 3.2,
+      "elev": 469
+    },
+    {
+      "km": 4.2,
+      "elev": 585
+    },
+    {
+      "km": 5.3,
+      "elev": 640
+    },
+    {
+      "km": 6.4,
+      "elev": 725
+    },
+    {
+      "km": 7.1,
+      "elev": 772
+    },
+    {
+      "km": 7.3,
+      "elev": 755
+    },
+    {
+      "km": 8.3,
+      "elev": 665
+    },
+    {
+      "km": 9.4,
+      "elev": 589
+    },
+    {
+      "km": 10.4,
+      "elev": 498
+    },
+    {
+      "km": 11.5,
+      "elev": 411
+    },
+    {
+      "km": 12.5,
+      "elev": 294
+    },
+    {
+      "km": 13.6,
+      "elev": 231
+    },
+    {
+      "km": 14,
+      "elev": 212
+    }
+  ]
+}

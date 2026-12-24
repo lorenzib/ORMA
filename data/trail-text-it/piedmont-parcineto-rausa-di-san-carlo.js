@@ -1,0 +1,16 @@
+// piedmont-parcineto-rausa-di-san-carlo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "waymarked path B19 from Parcineto up through woods and clearings past Fontane, Balmo Fondo, Balmo Cima and Alpe Loro to Rausa di San Carlo, and back the same way": "il sentiero B19 da Parcineto tra boschi e radure passando per Fontane, Balmo Fondo, Balmo Cima e Alpe Loro fino a Rausa di San Carlo, e ritorno per la stessa via",
+  "Waymarked path B19 from Parcineto up through woods and clearings past Fontane, Balmo Fondo, Balmo Cima and Alpe Loro to Rausa di San Carlo, and back the same way: 6.6 km there and back with 696 m of climb, about 4 h 30.": "Il sentiero B19 da Parcineto tra boschi e radure passando per Fontane, Balmo Fondo, Balmo Cima e Alpe Loro fino a Rausa di San Carlo, e ritorno per la stessa via: 6,6 km andata e ritorno con 696 m di dislivello, circa 4 h 30.",
+  "Start at Parcineto: 3.3 km and about 696 m up to Rausa di San Carlo, then the same way back, about 4 h 30 in all, measured by ORMA. Part shaded, part open.": "Parti da Parcineto: 3,3 km e circa 696 m di salita fino a Rausa di San Carlo, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
+  "About 5.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
+  "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
+  "Mountain path": "Sentiero di montagna",
+  "Parcineto, Bannio Anzino, where waymarked path B19 starts": "Parcineto, Bannio Anzino, dove parte il sentiero B19",
+  "Route map of Rausa di San Carlo from Parcineto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Parcineto a Rausa di San Carlo: il tracciato e la salita, disegnati da ORMA",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
+  "Start at Parcineto (Bannio Anzino), at about 767 m. The red and white signs for waymarked path B19 start here.": "Parti da Parcineto (Bannio Anzino), a circa 767 m. Qui partono i segnavia bianco-rossi del sentiero B19.",
+  "Follow the signs for waymarked path B19 past Fontane, Balmo Fondo, Balmo Cima and Alpe Loro to Rausa di San Carlo. Come back the same way.": "Segui i segnavia del sentiero B19 passando per Fontane, Balmo Fondo, Balmo Cima e Alpe Loro fino a Rausa di San Carlo. Torna per la stessa via.",
+  "Waymarked path B19 signs at Parcineto; Fontane; Balmo Fondo; Balmo Cima; Alpe Loro; Rausa di San Carlo; back the same way.": "Segnavia del sentiero B19 a Parcineto; Fontane; Balmo Fondo; Balmo Cima; Alpe Loro; Rausa di San Carlo; ritorno per la stessa via.",
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+});

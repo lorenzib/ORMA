@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-notre-dame-de-bethleem-les-bastides-bevons",
+  "distanceKm": 10.2,
+  "ascentM": 316,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 677
+    },
+    {
+      "km": 0.8,
+      "elev": 749
+    },
+    {
+      "km": 1.6,
+      "elev": 749
+    },
+    {
+      "km": 2.3,
+      "elev": 746
+    },
+    {
+      "km": 3.1,
+      "elev": 737
+    },
+    {
+      "km": 3.9,
+      "elev": 773
+    },
+    {
+      "km": 4.7,
+      "elev": 803
+    },
+    {
+      "km": 5,
+      "elev": 860
+    },
+    {
+      "km": 5.3,
+      "elev": 829
+    },
+    {
+      "km": 6.1,
+      "elev": 780
+    },
+    {
+      "km": 6.9,
+      "elev": 764
+    },
+    {
+      "km": 7.7,
+      "elev": 735
+    },
+    {
+      "km": 8.4,
+      "elev": 753
+    },
+    {
+      "km": 9.2,
+      "elev": 777
+    },
+    {
+      "km": 9.9,
+      "elev": 696
+    },
+    {
+      "km": 10.2,
+      "elev": 677
+    }
+  ]
+}

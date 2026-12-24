@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-margno-chiesa-della-madonna-degli-alpini",
+  "distanceKm": 6.5,
+  "ascentM": 749,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 716
+    },
+    {
+      "km": 0.5,
+      "elev": 807
+    },
+    {
+      "km": 1,
+      "elev": 934
+    },
+    {
+      "km": 1.5,
+      "elev": 1039
+    },
+    {
+      "km": 2,
+      "elev": 1159
+    },
+    {
+      "km": 2.5,
+      "elev": 1338
+    },
+    {
+      "km": 3,
+      "elev": 1452
+    },
+    {
+      "km": 3.3,
+      "elev": 1473
+    },
+    {
+      "km": 3.5,
+      "elev": 1455
+    },
+    {
+      "km": 4,
+      "elev": 1359
+    },
+    {
+      "km": 4.5,
+      "elev": 1154
+    },
+    {
+      "km": 5,
+      "elev": 1059
+    },
+    {
+      "km": 5.5,
+      "elev": 951
+    },
+    {
+      "km": 6,
+      "elev": 810
+    },
+    {
+      "km": 6.4,
+      "elev": 727
+    },
+    {
+      "km": 6.5,
+      "elev": 716
+    }
+  ]
+}

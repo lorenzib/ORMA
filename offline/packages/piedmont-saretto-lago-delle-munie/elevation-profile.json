@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-saretto-lago-delle-munie",
+  "distanceKm": 9.3,
+  "ascentM": 727,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1674
+    },
+    {
+      "km": 0.7,
+      "elev": 1858
+    },
+    {
+      "km": 1.4,
+      "elev": 1987
+    },
+    {
+      "km": 2.1,
+      "elev": 2066
+    },
+    {
+      "km": 2.8,
+      "elev": 2188
+    },
+    {
+      "km": 3.5,
+      "elev": 2313
+    },
+    {
+      "km": 4.2,
+      "elev": 2374
+    },
+    {
+      "km": 4.6,
+      "elev": 2408
+    },
+    {
+      "km": 4.8,
+      "elev": 2396
+    },
+    {
+      "km": 5.5,
+      "elev": 2323
+    },
+    {
+      "km": 6.3,
+      "elev": 2216
+    },
+    {
+      "km": 7,
+      "elev": 2073
+    },
+    {
+      "km": 7.7,
+      "elev": 2018
+    },
+    {
+      "km": 8.4,
+      "elev": 1916
+    },
+    {
+      "km": 9.1,
+      "elev": 1726
+    },
+    {
+      "km": 9.3,
+      "elev": 1674
+    }
+  ]
+}

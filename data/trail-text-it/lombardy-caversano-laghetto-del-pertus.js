@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Caversano, Carenno, where waymarked path 817 starts": "Caversano, Carenno, dove parte il sentiero 817",
-  "Route map of Laghetto del Pertüs from Caversano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caversano a Laghetto del Pertüs: il tracciato e la salita, disegnati da ORMA",
+  "The small white church of the Madonna della Cintura beside an old stone barn, on a grassy slope": "La piccola chiesa bianca della Madonna della Cintura accanto a un vecchio fienile in pietra, su un pendio erboso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Caversano (Carenno), at about 670 m. The red and white signs for waymarked path 817 start here.": "Parti da Caversano (Carenno), a circa 670 m. Qui partono i segnavia bianco-rossi del sentiero 817.",
   "Follow the signs for waymarked path 817 past Boccio, Chiesa della Madonna della Cintura, Forcella Bassa and Cappella degli Alpini to Laghetto del Pertüs. Come back the same way.": "Segui i segnavia del sentiero 817 passando per Boccio, Chiesa della Madonna della Cintura, Forcella Bassa e Cappella degli Alpini fino a Laghetto del Pertüs. Torna per la stessa via.",
   "Waymarked path 817 signs at Caversano; Boccio; Chiesa della Madonna della Cintura; Forcella Bassa; Cappella degli Alpini; Laghetto del Pertüs; back the same way.": "Segnavia del sentiero 817 a Caversano; Boccio; Chiesa della Madonna della Cintura; Forcella Bassa; Cappella degli Alpini; Laghetto del Pertüs; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of the Madonna della Cintura": "La chiesa della Madonna della Cintura"
 });

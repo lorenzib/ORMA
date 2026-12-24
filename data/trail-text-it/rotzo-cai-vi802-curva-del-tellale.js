@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Curva del Tellale, where CAI path 802 begins": "Curva del Tellale, dove inizia il sentiero CAI 802",
-  "Route map of Altar Knotto loop from Curva del Tellale: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Altar Knotto da Curva del Tellale: il tracciato e la salita, disegnati da ORMA",
+  "Yellow broom and green slopes above wooded cliffs, with hazy mountains behind": "Ginestre gialle e pendii verdi sopra pareti boscose, con montagne nella foschia dietro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at Curva del Tellale (about 1,147 m), where CAI path 802 begins by the road; park with care where parking is allowed.": "Parti da Curva del Tellale (circa 1.147 m), dove il sentiero CAI 802 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 802 towards Curva del Tellale. On the way the path passes Alta Kugela after about 3.1 km. The path comes back round to Curva del Tellale after 4.9 km.": "Segui i segnavia bianco-rossi del sentiero CAI 802 in direzione Curva del Tellale. Lungo il percorso il sentiero passa per Alta Kugela dopo circa 3,1 km. Il sentiero torna a Curva del Tellale dopo 4,9 km.",
   "CAI 802 signs from Curva del Tellale; past Alta Kugela; round to Curva del Tellale.": "Segnavia CAI 802 da Curva del Tellale; oltre Alta Kugela; giro fino a Curva del Tellale.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the path near the Curva del Tellale": "La vista dal sentiero vicino alla Curva del Tellale"
 });

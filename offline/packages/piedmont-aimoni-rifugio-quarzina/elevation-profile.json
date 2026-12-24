@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-aimoni-rifugio-quarzina",
+  "distanceKm": 9.3,
+  "ascentM": 537,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1118
+    },
+    {
+      "km": 0.7,
+      "elev": 1201
+    },
+    {
+      "km": 1.4,
+      "elev": 1294
+    },
+    {
+      "km": 2.2,
+      "elev": 1378
+    },
+    {
+      "km": 2.8,
+      "elev": 1466
+    },
+    {
+      "km": 3.4,
+      "elev": 1509
+    },
+    {
+      "km": 3.5,
+      "elev": 1505
+    },
+    {
+      "km": 4.3,
+      "elev": 1393
+    },
+    {
+      "km": 4.8,
+      "elev": 1375
+    },
+    {
+      "km": 5.5,
+      "elev": 1481
+    },
+    {
+      "km": 6.2,
+      "elev": 1490
+    },
+    {
+      "km": 7,
+      "elev": 1400
+    },
+    {
+      "km": 7.7,
+      "elev": 1310
+    },
+    {
+      "km": 8.4,
+      "elev": 1229
+    },
+    {
+      "km": 9.1,
+      "elev": 1152
+    },
+    {
+      "km": 9.3,
+      "elev": 1118
+    }
+  ]
+}

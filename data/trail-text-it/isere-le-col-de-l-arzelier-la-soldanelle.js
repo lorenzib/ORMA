@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Col de l'Arzelier, Château-Bernard, where the waymarked path starts": "Le Col de l'Arzelier, Château-Bernard, dove parte il sentiero segnato",
-  "Route map of La Soldanelle from Le Col de l'Arzelier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Col de l'Arzelier a La Soldanelle: il tracciato e la salita, disegnati da ORMA",
+  "Two pale limestone peaks above a dark forest and a green meadow": "Due cime calcaree chiare sopra un bosco scuro e un prato verde",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Le Col de l'Arzelier (Château-Bernard), at about 1,161 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Col de l'Arzelier (Château-Bernard), a circa 1.161 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Soldanelle. The path climbs about 330 m to La Soldanelle, at about 1,494 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Soldanelle. Si sale di circa 330 m fino a La Soldanelle, a circa 1.494 m. Torna per la stessa via.",
   "The waymarked path signs at Le Col de l'Arzelier; La Soldanelle; back the same way.": "Segnavia del sentiero segnato a Le Col de l'Arzelier; La Soldanelle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Les Deux Sœurs seen from the Col de l'Arzelier": "Les Deux Sœurs viste dal Col de l'Arzelier"
 });

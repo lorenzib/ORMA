@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-case-carlinetti-monte-croce-di-ferro",
+  "distanceKm": 6.7,
+  "ascentM": 321,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 847
+    },
+    {
+      "km": 0.5,
+      "elev": 895
+    },
+    {
+      "km": 1,
+      "elev": 912
+    },
+    {
+      "km": 1.5,
+      "elev": 965
+    },
+    {
+      "km": 2,
+      "elev": 1009
+    },
+    {
+      "km": 2.5,
+      "elev": 1080
+    },
+    {
+      "km": 3,
+      "elev": 1135
+    },
+    {
+      "km": 3.5,
+      "elev": 1129
+    },
+    {
+      "km": 3.6,
+      "elev": 1135
+    },
+    {
+      "km": 4,
+      "elev": 1082
+    },
+    {
+      "km": 4.5,
+      "elev": 1032
+    },
+    {
+      "km": 5,
+      "elev": 978
+    },
+    {
+      "km": 5.5,
+      "elev": 938
+    },
+    {
+      "km": 6,
+      "elev": 886
+    },
+    {
+      "km": 6.5,
+      "elev": 861
+    },
+    {
+      "km": 6.7,
+      "elev": 847
+    }
+  ]
+}

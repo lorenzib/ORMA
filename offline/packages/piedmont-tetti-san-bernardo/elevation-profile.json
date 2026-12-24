@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-tetti-san-bernardo",
+  "distanceKm": 4.7,
+  "ascentM": 535,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 823
+    },
+    {
+      "km": 0.4,
+      "elev": 899
+    },
+    {
+      "km": 0.7,
+      "elev": 984
+    },
+    {
+      "km": 1.1,
+      "elev": 1067
+    },
+    {
+      "km": 1.4,
+      "elev": 1165
+    },
+    {
+      "km": 1.8,
+      "elev": 1230
+    },
+    {
+      "km": 2.2,
+      "elev": 1312
+    },
+    {
+      "km": 2.4,
+      "elev": 1358
+    },
+    {
+      "km": 2.5,
+      "elev": 1336
+    },
+    {
+      "km": 2.8,
+      "elev": 1254
+    },
+    {
+      "km": 3.2,
+      "elev": 1189
+    },
+    {
+      "km": 3.5,
+      "elev": 1081
+    },
+    {
+      "km": 3.9,
+      "elev": 996
+    },
+    {
+      "km": 4.3,
+      "elev": 915
+    },
+    {
+      "km": 4.6,
+      "elev": 831
+    },
+    {
+      "km": 4.7,
+      "elev": 823
+    }
+  ]
+}

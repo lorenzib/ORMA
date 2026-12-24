@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-ca-bongiascia-masun",
+  "distanceKm": 6.7,
+  "ascentM": 424,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 858
+    },
+    {
+      "km": 0.5,
+      "elev": 986
+    },
+    {
+      "km": 1,
+      "elev": 1069
+    },
+    {
+      "km": 1.5,
+      "elev": 1117
+    },
+    {
+      "km": 2,
+      "elev": 1125
+    },
+    {
+      "km": 2.6,
+      "elev": 1177
+    },
+    {
+      "km": 3.1,
+      "elev": 1187
+    },
+    {
+      "km": 3.3,
+      "elev": 1238
+    },
+    {
+      "km": 3.5,
+      "elev": 1219
+    },
+    {
+      "km": 4,
+      "elev": 1184
+    },
+    {
+      "km": 4.5,
+      "elev": 1137
+    },
+    {
+      "km": 5,
+      "elev": 1114
+    },
+    {
+      "km": 5.5,
+      "elev": 1088
+    },
+    {
+      "km": 6,
+      "elev": 1020
+    },
+    {
+      "km": 6.6,
+      "elev": 895
+    },
+    {
+      "km": 6.7,
+      "elev": 858
+    }
+  ]
+}

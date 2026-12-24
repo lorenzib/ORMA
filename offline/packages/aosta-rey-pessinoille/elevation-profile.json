@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-rey-pessinoille",
+  "distanceKm": 6.9,
+  "ascentM": 764,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1390
+    },
+    {
+      "km": 0.5,
+      "elev": 1454
+    },
+    {
+      "km": 1.1,
+      "elev": 1625
+    },
+    {
+      "km": 1.6,
+      "elev": 1749
+    },
+    {
+      "km": 2.1,
+      "elev": 1902
+    },
+    {
+      "km": 2.6,
+      "elev": 2023
+    },
+    {
+      "km": 3.1,
+      "elev": 2114
+    },
+    {
+      "km": 3.4,
+      "elev": 2151
+    },
+    {
+      "km": 3.6,
+      "elev": 2116
+    },
+    {
+      "km": 4.1,
+      "elev": 2064
+    },
+    {
+      "km": 4.6,
+      "elev": 1945
+    },
+    {
+      "km": 5.1,
+      "elev": 1783
+    },
+    {
+      "km": 5.7,
+      "elev": 1643
+    },
+    {
+      "km": 6.2,
+      "elev": 1500
+    },
+    {
+      "km": 6.7,
+      "elev": 1397
+    },
+    {
+      "km": 6.9,
+      "elev": 1390
+    }
+  ]
+}

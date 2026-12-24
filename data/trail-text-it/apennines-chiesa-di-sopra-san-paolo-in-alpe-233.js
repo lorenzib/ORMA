@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Chiesa di Sopra, Bagno di Romagna, where CAI path 233 starts": "Chiesa di Sopra, Bagno di Romagna, dove parte il sentiero CAI 233",
-  "Route map of San Paolo in Alpe from Chiesa di Sopra: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Chiesa di Sopra a San Paolo in Alpe: il tracciato e la salita, disegnati da ORMA",
+  "A tall narrow stone chapel with an arched window among sunlit trees": "Una cappella in pietra alta e stretta con una finestra ad arco tra alberi illuminati dal sole",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Chiesa di Sopra (Bagno di Romagna), at about 439 m. The red and white signs for CAI path 233 start here.": "Parti dalla Chiesa di Sopra (Bagno di Romagna), a circa 439 m. Qui partono i segnavia bianco-rossi del sentiero CAI 233.",
   "Follow the signs for CAI path 233 past Maesta' Ronconi to San Paolo in Alpe. Come back the same way.": "Segui i segnavia del sentiero CAI 233 passando per Maesta' Ronconi fino a San Paolo in Alpe. Torna per la stessa via.",
   "CAI path 233 signs at Chiesa di Sopra; Maesta' Ronconi; San Paolo in Alpe; back the same way.": "Segnavia del sentiero CAI 233 alla Chiesa di Sopra; Maesta' Ronconi; San Paolo in Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A small chapel on the path to San Paolo in Alpe": "Una piccola cappella sul sentiero per San Paolo in Alpe"
 });

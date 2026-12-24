@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-morca-selletto",
+  "distanceKm": 8.4,
+  "ascentM": 628,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 494
+    },
+    {
+      "km": 0.7,
+      "elev": 600
+    },
+    {
+      "km": 1.3,
+      "elev": 688
+    },
+    {
+      "km": 1.9,
+      "elev": 773
+    },
+    {
+      "km": 2.6,
+      "elev": 822
+    },
+    {
+      "km": 3.2,
+      "elev": 896
+    },
+    {
+      "km": 3.8,
+      "elev": 952
+    },
+    {
+      "km": 4.2,
+      "elev": 1086
+    },
+    {
+      "km": 4.4,
+      "elev": 1000
+    },
+    {
+      "km": 5,
+      "elev": 938
+    },
+    {
+      "km": 5.6,
+      "elev": 845
+    },
+    {
+      "km": 6.3,
+      "elev": 824
+    },
+    {
+      "km": 6.9,
+      "elev": 718
+    },
+    {
+      "km": 7.6,
+      "elev": 609
+    },
+    {
+      "km": 8.2,
+      "elev": 515
+    },
+    {
+      "km": 8.4,
+      "elev": 494
+    }
+  ]
+}

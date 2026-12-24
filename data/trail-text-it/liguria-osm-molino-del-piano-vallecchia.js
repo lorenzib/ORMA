@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Molino del Piano, where path 302 starts": "Molino del Piano, dove parte il sentiero 302",
-  "Route map of Molino del Piano to Vallecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molino del Piano a Vallecchia: il tracciato e la salita, disegnati da ORMA",
+  "An old humpbacked stone bridge over a grassy stream bed among trees": "Un vecchio ponte di pietra a schiena d’asino sopra un greto erboso tra gli alberi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Molino del Piano. Path 302 starts here: follow its red and white waymarks.": "Parti da Molino del Piano. Il sentiero 302 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 302 to Vallecchia. Come back the same way.": "Segui i segnavia del sentiero 302 fino a Vallecchia. Torna per la stessa via.",
   "Path 302 waymarks from Molino del Piano; Vallecchia; back the same way.": "Segnavia del sentiero 302 da Molino del Piano; Vallecchia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The old Bettigna bridge near Molino del Piano": "Il vecchio ponte Bettigna vicino a Molino del Piano"
 });

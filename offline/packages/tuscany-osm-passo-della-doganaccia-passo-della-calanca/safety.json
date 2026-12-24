@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "tuscany-osm-passo-della-doganaccia-passo-della-calanca",
+  "generatedAt": "2026-12-20T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 4.51,
+    "ascentM": 174,
+    "highestPointM": 1721,
+    "expectedDuration": "1 h 35 min",
+    "difficulty": "Moderate",
+    "shadePercent": 11
+  },
+  "trailhead": {
+    "lat": 44.12409,
+    "lng": 10.777634,
+    "label": "Passo della Doganaccia, where path 276 starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 0.3 km of path 276 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2).",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-20"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-20",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Passo della Doganaccia to Passo della Calanca": "Dal Passo della Doganaccia al Passo della Calanca",
+    "Passo della Doganaccia, where path 276 starts": "Passo della Doganaccia, dove parte il sentiero 276",
+    "About 0.3 km of path 276 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,3 km del sentiero 276 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia.",
+    "African swine fever zone: stay on the marked path (Regione Toscana, Ordinanza 4/2026, Allegato 2).": "Zona di peste suina africana: resta sul sentiero segnato (Regione Toscana, Ordinanza 4/2026, Allegato 2)."
+  }
+}
