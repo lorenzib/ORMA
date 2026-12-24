@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.109314,
     "lng": 13.692549,
-    "label": "Capo la Piaia, where CAI path 18C begins"
+    "label": "Madonna del Carmine, where CAI path 18C begins"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Madonna del Carmine from Capo la Piaia": "Madonna del Carmine da Capo la Piaia",
-    "Capo la Piaia, where CAI path 18C begins": "Capo la Piaia, dove inizia il sentiero CAI 18C",
+    "Capo la Piaia from Madonna del Carmine": "Capo la Piaia dalla Madonna del Carmine",
+    "Madonna del Carmine, where CAI path 18C begins": "Madonna del Carmine, dove inizia il sentiero CAI 18C",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

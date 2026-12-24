@@ -1819,8 +1819,8 @@
    "parking": true
   },
   "dest": {
-   "name": "Morgex",
-   "kind": "to-tag",
+   "name": "Pré-Saint-Didier",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1851,8 +1851,8 @@
   "e1": 1015,
   "src": "Regione Autonoma Valle d'Aosta;survey:CAI",
   "id": "aosta-liarey-morgex",
-  "slug": "morgex-from-liarey",
-  "area": "Liarey – Morgex (Morgex)",
+  "slug": "pre-saint-didier-from-liarey",
+  "area": "Liarey – Pré-Saint-Didier (Morgex)",
   "valley": "Courmayeur – Mont Blanc",
   "parkKeys": [],
   "n2k": null,

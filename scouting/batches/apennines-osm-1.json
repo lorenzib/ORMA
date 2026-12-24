@@ -1823,12 +1823,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Le Valli",
+   "name": "Ponte del Gorgolaio",
    "parking": false
   },
   "dest": {
-   "name": "I Poggioli",
-   "kind": "place=isolated_dwelling",
+   "name": "Le Valli",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1878,8 +1878,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-le-valli-i-poggioli-339",
-  "slug": "i-poggioli-from-le-valli",
-  "area": "Le Valli – I Poggioli (Premilcuore)"
+  "slug": "le-valli-from-ponte-del-gorgolaio",
+  "area": "Ponte del Gorgolaio – Le Valli (Premilcuore)"
  },
  {
   "rel": 4863941,
@@ -2990,8 +2990,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Valbona",
-   "kind": "tag",
+   "name": "Casa Findone",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -3037,8 +3037,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-casa-donnini-valbona-835b",
-  "slug": "valbona-from-casa-donnini",
-  "area": "Casa Donnini – Valbona (Berceto)"
+  "slug": "casa-findone-from-casa-donnini",
+  "area": "Casa Donnini – Casa Findone (Berceto)"
  },
  {
   "rel": 3154793,

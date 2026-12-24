@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-pascoso-casoli",
-  "name": "Pascoso to Casoli",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:44:00.846Z",
+  "name": "Pascoso to Foce del Termine",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.961Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 405132,
+  "packageBytes": 405185,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97188,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pascoso to Casoli OSM offline map",
+      "label": "Pascoso to Foce del Termine OSM offline map",
       "url": "map.svg",
-      "bytes": 150202,
-      "sha256": "f12823b80a62077b6d0faac15b543e1da3b63c136bddc5a71979091fb8a92329"
+      "bytes": 150222,
+      "sha256": "7cf120dff801a374e14e9e7e60b1e4aeb2c95fb75e2839c0862d3996967fc4d1"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pascoso to Casoli route",
+      "label": "Pascoso to Foce del Termine route",
       "url": "route.geojson",
-      "bytes": 38225,
-      "sha256": "70f01092351226d60688911999cc308782ea118bd8a3d0a41a16b42c38dcbe0d"
+      "bytes": 38235,
+      "sha256": "992250e11a966e9b43ec52eec72341e274f547312070a25039a5ba225d7ce608"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pascoso to Casoli routable footpath corridor",
+      "label": "Pascoso to Foce del Termine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 92977,
       "sha256": "10ba5d27a5e36b0d8124fc51298c558d0ccace3473fee428ca8dd0815df51f2a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pascoso to Casoli stored route elevation profile",
+      "label": "Pascoso to Foce del Termine stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 970,
       "sha256": "54de31aa69f95f87e992b52213f57d8442ba86632f89d6d023b6c93f5f8f54f6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pascoso to Casoli safety information",
+      "label": "Pascoso to Foce del Termine safety information",
       "url": "safety.json",
-      "bytes": 1525,
-      "sha256": "ecd41624eabf2e3568458c10be57941c0ecc5856c4cbe3e9eea1d558e9abae51"
+      "bytes": 1548,
+      "sha256": "56a9034462b193245bfea66552bd5d40917936bdbade6eafa0ea0fef9e3c00fb"
     }
   ]
 }

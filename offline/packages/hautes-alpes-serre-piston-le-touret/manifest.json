@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-serre-piston-le-touret",
-  "name": "Le Touret from Serre-Piston",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:10:47.633Z",
+  "name": "Sous les Estronques from Serre-Piston",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.126Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380696,
+  "packageBytes": 380746,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.66882,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Le Touret from Serre-Piston OSM offline map",
+      "label": "Sous les Estronques from Serre-Piston OSM offline map",
       "url": "map.svg",
-      "bytes": 130217,
-      "sha256": "fc41cca7331392b315fd614a38c68dee2ac8fc79b34a61df5ebf74c3dbf048b4"
+      "bytes": 130237,
+      "sha256": "e2414754532ecabf496afb82e2c37eee47ea30d83ba79b2c5153fc3b2d2f46bf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Le Touret from Serre-Piston route",
+      "label": "Sous les Estronques from Serre-Piston route",
       "url": "route.geojson",
-      "bytes": 57442,
-      "sha256": "5130978c4678cde6d0a3bce05b19d451d807532f4c409ca7271dced3236e4d1c"
+      "bytes": 57452,
+      "sha256": "3006140aed95896ce0ded82cc253070e5de68ab706328048479f4638efc48600"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Le Touret from Serre-Piston routable footpath corridor",
+      "label": "Sous les Estronques from Serre-Piston routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68805,
       "sha256": "2d9d50b51501bad1118038b44cd5ed8d396fbf77661d88773befa1d92992440f"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Le Touret from Serre-Piston stored route elevation profile",
+      "label": "Sous les Estronques from Serre-Piston stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "b52af8fa832bcf425b8c36f8fbcccebf7ee148a217c68b9d8904a29dcb0515e9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Le Touret from Serre-Piston safety information",
+      "label": "Sous les Estronques from Serre-Piston safety information",
       "url": "safety.json",
-      "bytes": 2053,
-      "sha256": "4607f22567f4fd68db18c8210320b83f62dd6d3b22a4256ee04db8785a3c1ef3"
+      "bytes": 2073,
+      "sha256": "e357e605c1dfd4f2d9f864e350f031881778f418d31da7b1e5705d51ca4867a3"
     }
   ]
 }

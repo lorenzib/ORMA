@@ -888,7 +888,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 7.0,
+  "km": 7,
   "km1": 3.5,
   "up": 491,
   "up1": 464,
@@ -1326,8 +1326,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Lago di Antrona",
-   "kind": "natural=water",
+   "name": "Alpe Ronco",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1342,12 +1342,6 @@
     "it": null,
     "kind": "waterway=waterfall",
     "at": 84
-   },
-   {
-    "name": "Alpe Ronco",
-    "it": null,
-    "kind": "place=hamlet",
-    "at": 154
    }
   ],
   "water": [],
@@ -1378,8 +1372,8 @@
   "e1": 1128,
   "src": "survey:CAI",
   "id": "piedmont-alpe-piana-lago-di-antrona",
-  "slug": "lago-di-antrona-from-alpe-piana",
-  "area": "Alpe Piana – Lago di Antrona (Antrona Schieranco)",
+  "slug": "alpe-ronco-from-alpe-piana",
+  "area": "Alpe Piana – Alpe Ronco (Antrona Schieranco)",
   "valley": "Macugnaga – Valle Anzasca",
   "parkKeys": [
    "alta-valle-antrona"
@@ -2153,7 +2147,7 @@
   "overlap": 0,
   "why": [],
   "km": 4.01,
-  "km1": 2.0,
+  "km1": 2,
   "up": 362,
   "up1": 362,
   "timeMin": 146,

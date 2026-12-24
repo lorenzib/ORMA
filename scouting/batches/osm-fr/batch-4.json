@@ -91,8 +91,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Montchaffey",
-   "kind": "to-tag",
+   "name": "Chenevier",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -121,9 +121,9 @@
   "e0": 897,
   "e1": 963,
   "id": "isere-montchaffrey-montchaffey",
-  "slug": "montchaffey-from-montchaffrey",
+  "slug": "chenevier-from-montchaffrey",
   "valley": "Grenoble – Belledonne",
-  "area": "Montchaffrey – Montchaffey (Vaulnaveys-le-Bas)",
+  "area": "Montchaffrey – Chenevier (Vaulnaveys-le-Bas)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -160,12 +160,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Le Moulin",
+   "name": "Château-Queyras",
    "parking": false
   },
   "dest": {
-   "name": "Château-Queyras",
-   "kind": "to-tag",
+   "name": "Les Arbourets",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -196,9 +196,9 @@
   "e0": 1391,
   "e1": 1802,
   "id": "hautes-alpes-le-moulin-chateau-queyras",
-  "slug": "chateau-queyras-from-le-moulin",
+  "slug": "les-arbourets-from-chateau-queyras",
   "valley": "Queyras – Guillestrois",
-  "area": "Le Moulin – Château-Queyras (Château-Ville-Vieille)",
+  "area": "Château-Queyras – Les Arbourets (Château-Ville-Vieille)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -623,12 +623,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Palier",
+   "name": "Serre Vial",
    "parking": false
   },
   "dest": {
-   "name": "Serre Vial",
-   "kind": "to-tag",
+   "name": "Palier",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -657,9 +657,9 @@
   "e0": 902,
   "e1": 1027,
   "id": "hautes-alpes-palier-serre-vial",
-  "slug": "serre-vial-from-palier",
+  "slug": "palier-from-serre-vial",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Palier – Serre Vial (Chorges)",
+  "area": "Serre Vial – Palier (Chorges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -778,12 +778,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Refuge Agnel",
+   "name": "Canal de Rouchas Frach",
    "parking": false
   },
   "dest": {
-   "name": "Refuge Agnel d'hiver",
-   "kind": "tourism=wilderness_hut",
+   "name": "Refuge Agnel",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -814,9 +814,9 @@
   "e0": 2264,
   "e1": 2575,
   "id": "hautes-alpes-refuge-agnel-refuge-agnel-d-hiver",
-  "slug": "refuge-agnel-d-hiver-from-refuge-agnel",
+  "slug": "refuge-agnel-from-canal-de-rouchas-frach",
   "valley": "Queyras – Guillestrois",
-  "area": "Refuge Agnel – Refuge Agnel d'hiver (Molines-en-Queyras)",
+  "area": "Canal de Rouchas Frach – Refuge Agnel (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -857,8 +857,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Le Queyras",
-   "kind": "to-tag",
+   "name": "Aiguillettes",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -889,9 +889,9 @@
   "e0": 1722,
   "e1": 2018,
   "id": "hautes-alpes-saint-antoine-le-queyras",
-  "slug": "le-queyras-from-saint-antoine",
+  "slug": "aiguillettes-from-saint-antoine",
   "valley": "Queyras – Guillestrois",
-  "area": "Saint-Antoine – Le Queyras (Ceillac)",
+  "area": "Saint-Antoine – Aiguillettes (Ceillac)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1240,8 +1240,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Draye de Ville",
-   "kind": "to-tag",
+   "name": "Sagnières",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1272,9 +1272,9 @@
   "e0": 2129,
   "e1": 2117,
   "id": "hautes-alpes-saint-veran-draye-de-ville",
-  "slug": "draye-de-ville-from-saint-veran",
+  "slug": "sagnieres-from-saint-veran",
   "valley": "Queyras – Guillestrois",
-  "area": "Saint-Véran – Draye de Ville (Saint-Véran)",
+  "area": "Saint-Véran – Sagnières (Saint-Véran)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -3738,7 +3738,7 @@
   "overlap": 0,
   "why": [],
   "km": 5.99,
-  "km1": 3.0,
+  "km1": 3,
   "up": 318,
   "up1": 305,
   "timeMin": 147,
@@ -3810,8 +3810,8 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 8.0,
-  "km1": 4.0,
+  "km": 8,
+  "km1": 4,
   "up": 695,
   "up1": 695,
   "timeMin": 282,
@@ -3859,12 +3859,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Chapy",
+   "name": "La Scie",
    "parking": false
   },
   "dest": {
    "name": "Église Saints-Jacques-et-Christophe",
-   "kind": "amenity=place_of_worship",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3907,9 +3907,9 @@
   "e0": 596,
   "e1": 734,
   "id": "isere-chapy-eglise-saints-jacques-et-christophe",
-  "slug": "eglise-saints-jacques-et-christophe-from-chapy",
+  "slug": "eglise-saints-jacques-et-christophe-from-la-scie",
   "valley": "Grenoble – Belledonne",
-  "area": "Chapy – Église Saints-Jacques-et-Christophe (Le Champ-près-Froges)",
+  "area": "La Scie – Église Saints-Jacques-et-Christophe (Le Champ-près-Froges)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

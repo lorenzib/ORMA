@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-claone-lavenone",
-  "name": "Lavenone from Claone",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:47:30.872Z",
+  "name": "Monte Zovo from Claone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.585Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 485194,
+  "packageBytes": 485205,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73589,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lavenone from Claone OSM offline map",
+      "label": "Monte Zovo from Claone OSM offline map",
       "url": "map.svg",
-      "bytes": 283385,
-      "sha256": "7e72da3e58b4ef26a0a279bf9c7ebe83429312d6561d40bca9bd95dc4fe971fc"
+      "bytes": 283389,
+      "sha256": "b000eb54487d9d13f72de8fc2f96fa7043b2ce2de3d2008fef55b918ee303a5c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lavenone from Claone route",
+      "label": "Monte Zovo from Claone route",
       "url": "route.geojson",
-      "bytes": 24406,
-      "sha256": "b1644582c9b9da7c3f01bede069cdf2a003857718c7e95a6abdd25f0643ed8d8"
+      "bytes": 24408,
+      "sha256": "5522131495f1c1009bfd943ada40a215eb8f670c2ff6873cdb85cd7deb328845"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lavenone from Claone routable footpath corridor",
+      "label": "Monte Zovo from Claone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53307,
       "sha256": "a680cfabde44f60c956ebe10f696a2870ce1eb40597ccecb6b10703d30a7bd76"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lavenone from Claone stored route elevation profile",
+      "label": "Monte Zovo from Claone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 919,
       "sha256": "bfd40f426efdf5b6f771ffd841bad9aaba751f538a0ae041b666379b2f5a966a"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lavenone from Claone safety information",
+      "label": "Monte Zovo from Claone safety information",
       "url": "safety.json",
-      "bytes": 1944,
-      "sha256": "c2f27f99cf43d98f2f01a0af60910ac2c5e492a2b3a6710844fce5215fa82822"
+      "bytes": 1949,
+      "sha256": "c81f1112b091d429caa8a8c4c1f7f33b8311009acc842bd849c460b3af33ea78"
     }
   ]
 }

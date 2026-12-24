@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "liguria-osm-casa-alpe-lungo-borsa",
       "properties": {
-        "name": "Casa Alpe to Lungo Borsa",
+        "name": "Lungo Borsa to Casa Alpe",
         "distanceKm": 13.07,
         "ascentM": 678,
         "durationHours": 5.25,

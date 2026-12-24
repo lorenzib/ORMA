@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "san-donato-val-di-comino-osmcai-123-forca-d-acero",
-  "name": "Forca d'Acero from Valico Inguagnera",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:48:16.305Z",
+  "name": "Valico Inguagnera from Forca d'Acero",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 385989,
+  "packageBytes": 385977,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.7269,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Forca d'Acero from Valico Inguagnera OSM offline map",
+      "label": "Valico Inguagnera from Forca d'Acero OSM offline map",
       "url": "map.svg",
       "bytes": 200576,
-      "sha256": "cd61ca8a4d655d5540c4590e59ca2a2bf8ef312d10afc4c5270f2a96de5e82b0"
+      "sha256": "d3a8de3e5073d8735a71925cff4abe47b6ecb1ab311e839a515a11918c0bf9ff"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Forca d'Acero from Valico Inguagnera route",
+      "label": "Valico Inguagnera from Forca d'Acero route",
       "url": "route.geojson",
       "bytes": 17520,
-      "sha256": "0b9b8f70b2782d668cb754691489812ade8b8ceaeaee75dad612a598ef859760"
+      "sha256": "721319c06bc6ac052682d1dea06048ceaa68312b65206437a89c7bdfe576f6b0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Forca d'Acero from Valico Inguagnera routable footpath corridor",
+      "label": "Valico Inguagnera from Forca d'Acero routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 43774,
       "sha256": "2faad66c0cac9fe14bbf39bef5fb8103cef43669e591dc5375435f8bca010260"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Forca d'Acero from Valico Inguagnera stored route elevation profile",
+      "label": "Valico Inguagnera from Forca d'Acero stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 960,
       "sha256": "446c28f7d26ae265995f3995f8c67c93f7230cae2c7e3e6cdcb9ee40ff1451e0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Forca d'Acero from Valico Inguagnera safety information",
+      "label": "Valico Inguagnera from Forca d'Acero safety information",
       "url": "safety.json",
-      "bytes": 1926,
-      "sha256": "34449ee521f91cc4dcb4ab3331c4e3ac571a51fad3bebbd019086ebd7dca3fea"
+      "bytes": 1914,
+      "sha256": "ec5bd726bf4d8562fcef7a2d92e6cd1419dbc6d13ce9fa111cccbca823e61a0b"
     }
   ]
 }

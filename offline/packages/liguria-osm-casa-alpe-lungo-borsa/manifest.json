@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-casa-alpe-lungo-borsa",
-  "name": "Casa Alpe to Lungo Borsa",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:40:07.971Z",
+  "name": "Lungo Borsa to Casa Alpe",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.903Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 856660,
+  "packageBytes": 856669,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.29926,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casa Alpe to Lungo Borsa OSM offline map",
+      "label": "Lungo Borsa to Casa Alpe OSM offline map",
       "url": "map.svg",
       "bytes": 407291,
-      "sha256": "98312cb61c032fb37729dccfd62608d4dcf4ba4d9ad8c1bf3636db643138a7c0"
+      "sha256": "7262c7b08284309a74f003c07c71a36e8a54e35fcafbc41f330425c77b9201f3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casa Alpe to Lungo Borsa route",
+      "label": "Lungo Borsa to Casa Alpe route",
       "url": "route.geojson",
       "bytes": 92423,
-      "sha256": "de0d6a977c4bd2ec3314f37b3b81332c2dab658b0e9c600e955813aba8983ead"
+      "sha256": "fd9db31af9a43eb9491d3953ed8a107ea018e9eb04115707773300cb022f9f4a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casa Alpe to Lungo Borsa routable footpath corridor",
+      "label": "Lungo Borsa to Casa Alpe routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 232738,
       "sha256": "c7110932eff185e1ad78046c5cd6d4988f10c87dd5a6239b38fd604385e4e694"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casa Alpe to Lungo Borsa stored route elevation profile",
+      "label": "Lungo Borsa to Casa Alpe stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 923,
       "sha256": "5b2180c6f0e5e147736f7cf8293acb07bc1e8276988a6b67b86a4476c1bf2d88"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casa Alpe to Lungo Borsa safety information",
+      "label": "Lungo Borsa to Casa Alpe safety information",
       "url": "safety.json",
-      "bytes": 2052,
-      "sha256": "0eb31b9307324e56a89a19faeacbc718688cc6dd95af074562318f1e43ad7cc1"
+      "bytes": 2061,
+      "sha256": "aa626a9a82981e68facd4035bf56089278bc1d6720e835d438d74a62429cd0a1"
     }
   ]
 }

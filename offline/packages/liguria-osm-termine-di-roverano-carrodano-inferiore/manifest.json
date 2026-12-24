@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-termine-di-roverano-carrodano-inferiore",
-  "name": "Termine di Roverano to Carrodano Inferiore",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:16:59.970Z",
+  "name": "Carrodano Inferiore to Termine di Roverano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.720Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 374175,
+  "packageBytes": 374176,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.22944,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Termine di Roverano to Carrodano Inferiore OSM offline map",
+      "label": "Carrodano Inferiore to Termine di Roverano OSM offline map",
       "url": "map.svg",
       "bytes": 148462,
-      "sha256": "d4260a196596efe5e9499d3996c43f837f1b5ce9a700086fee5a8370a4089230"
+      "sha256": "6a13470b18a8c1b7c81ea73a98f5e5ea0451c124f7cc4a7881b13ab38d83b3b4"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Termine di Roverano to Carrodano Inferiore route",
+      "label": "Carrodano Inferiore to Termine di Roverano route",
       "url": "route.geojson",
       "bytes": 33589,
-      "sha256": "09f4893b20978cd069b8033e1593b1341544ceda11cd4bc07d39b5f7cbcd784a"
+      "sha256": "0d452690ceba81adeafe89add38520da1fc585dea01e7eb1b39948fe3e1ec892"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Termine di Roverano to Carrodano Inferiore routable footpath corridor",
+      "label": "Carrodano Inferiore to Termine di Roverano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68238,
       "sha256": "2e60748019bbda1f7fb07d74769c897ce069ea9539aa1456a4ea4442c38fb34f"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Termine di Roverano to Carrodano Inferiore stored route elevation profile",
+      "label": "Carrodano Inferiore to Termine di Roverano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 990,
       "sha256": "825db9230d72d01fa801d8b71b69168698449686b8b15cf24393acbd99e7facc"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Termine di Roverano to Carrodano Inferiore safety information",
+      "label": "Carrodano Inferiore to Termine di Roverano safety information",
       "url": "safety.json",
-      "bytes": 1663,
-      "sha256": "03440c215a59acdab71fd235c23f9a16f4448a819008f4ef69054ecb2d44e580"
+      "bytes": 1664,
+      "sha256": "9d24d2acd98b1911176ad787ed28a903eb3363e5c0a88364bd1a313a9034dd14"
     }
   ]
 }

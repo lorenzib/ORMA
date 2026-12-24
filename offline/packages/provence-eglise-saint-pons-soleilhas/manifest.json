@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "provence-eglise-saint-pons-soleilhas",
-  "name": "Église Saint-Pons from Soleilhas",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T17:46:41.917Z",
+  "name": "Église Saint-Pons from the Route de Vauplane",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.983Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 317564,
+  "packageBytes": 317623,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.87643,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Église Saint-Pons from Soleilhas OSM offline map",
+      "label": "Église Saint-Pons from the Route de Vauplane OSM offline map",
       "url": "map.svg",
-      "bytes": 94168,
-      "sha256": "c3e71c40e480053419e433bc7be925434ae4e642fa5481c45fec07dd148756d0"
+      "bytes": 94192,
+      "sha256": "deff4db7d2d01e54a6e0a05ff8a98cda3df9127ea4a2fb95e489095d612a891c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Église Saint-Pons from Soleilhas route",
+      "label": "Église Saint-Pons from the Route de Vauplane route",
       "url": "route.geojson",
-      "bytes": 27002,
-      "sha256": "a6e36756cb65213f6547488ef8edc649f74d3e1258e1c6c5070241cd60cf50e2"
+      "bytes": 27014,
+      "sha256": "f59f4bcac14285673edcc508ad2f5c738b62774ea764bcba630baf05f0383b18"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Église Saint-Pons from Soleilhas routable footpath corridor",
+      "label": "Église Saint-Pons from the Route de Vauplane routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 71231,
       "sha256": "5626b888427f34ae81a37dd0c756221db0c047afa2427fecd7bc2feedde4fd98"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Église Saint-Pons from Soleilhas stored route elevation profile",
+      "label": "Église Saint-Pons from the Route de Vauplane stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 950,
       "sha256": "7a96f441035a82c9ab13448db0fed3b5353fb2183b42daaf44d858163769f0cd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Église Saint-Pons from Soleilhas safety information",
+      "label": "Église Saint-Pons from the Route de Vauplane safety information",
       "url": "safety.json",
-      "bytes": 2980,
-      "sha256": "a3a1cfa3bb4a306b76f21e65b540080791913a1f0239e0c5969057586498faac"
+      "bytes": 3003,
+      "sha256": "aadc97b045f6821fa450606715fff565d07d63acc5de2d33be28d561840f135c"
     }
   ]
 }

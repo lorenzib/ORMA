@@ -90,12 +90,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Montgenèvre",
+   "name": "Pont de la Durance",
    "parking": true
   },
   "dest": {
-   "name": "Pont de la Durance",
-   "kind": "to-tag",
+   "name": "Le Barral",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -124,9 +124,9 @@
   "e0": 1835,
   "e1": 2013,
   "id": "hautes-alpes-montgenevre-pont-de-la-durance",
-  "slug": "pont-de-la-durance-from-montgenevre",
+  "slug": "le-barral-from-pont-de-la-durance",
   "valley": "Briançonnais – Guisane",
-  "area": "Montgenèvre – Pont de la Durance (Montgenèvre)",
+  "area": "Pont de la Durance – Le Barral (Montgenèvre)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -775,12 +775,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Crésencoche",
+   "name": "Les Guichards",
    "parking": false
   },
   "dest": {
    "name": "Malanchereis",
-   "kind": "place=locality",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -811,9 +811,9 @@
   "e0": 641,
   "e1": 550,
   "id": "isere-cresencoche-malanchereis",
-  "slug": "malanchereis-from-cresencoche",
+  "slug": "malanchereis-from-les-guichards",
   "valley": "Chartreuse",
-  "area": "Crésencoche – Malanchereis (Biviers)",
+  "area": "Les Guichards – Malanchereis (Biviers)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -1326,12 +1326,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Peyre Haute",
+   "name": "Lauzet",
    "parking": false
   },
   "dest": {
-   "name": "Lauzet",
-   "kind": "to-tag",
+   "name": "Peyre Haute",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1360,9 +1360,9 @@
   "e0": 1051,
   "e1": 1164,
   "id": "hautes-alpes-peyre-haute-lauzet",
-  "slug": "lauzet-from-peyre-haute",
+  "slug": "peyre-haute-from-lauzet",
   "valley": "Queyras – Guillestrois",
-  "area": "Peyre Haute – Lauzet (Guillestre)",
+  "area": "Lauzet – Peyre Haute (Guillestre)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2221,7 +2221,7 @@
   "overlap": 0,
   "why": [],
   "km": 3.99,
-  "km1": 2.0,
+  "km1": 2,
   "up": 169,
   "up1": 151,
   "timeMin": 87,
@@ -2349,12 +2349,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Clot Loubine",
+   "name": "Arto",
    "parking": false
   },
   "dest": {
-   "name": "Arto",
-   "kind": "to-tag",
+   "name": "Clot Loubine",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2384,9 +2384,9 @@
   "e0": 1563,
   "e1": 1530,
   "id": "hautes-alpes-clot-loubine-arto",
-  "slug": "arto-from-clot-loubine",
+  "slug": "clot-loubine-from-arto",
   "valley": "Champsaur – Valgaudemar",
-  "area": "Clot Loubine – Arto (Ancelle)",
+  "area": "Arto – Clot Loubine (Ancelle)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2509,12 +2509,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Riou des Rousses",
+   "name": "Notre Dame du Berceau",
    "parking": false
   },
   "dest": {
-   "name": "Notre Dame du Berceau",
-   "kind": "to-tag",
+   "name": "Riou des Rousses",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2545,9 +2545,9 @@
   "e0": 2227,
   "e1": 2191,
   "id": "hautes-alpes-riou-des-rousses-notre-dame-du-berceau",
-  "slug": "notre-dame-du-berceau-from-riou-des-rousses",
+  "slug": "riou-des-rousses-from-notre-dame-du-berceau",
   "valley": "Queyras – Guillestrois",
-  "area": "Riou des Rousses – Notre Dame du Berceau (Molines-en-Queyras)",
+  "area": "Notre Dame du Berceau – Riou des Rousses (Molines-en-Queyras)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -2671,12 +2671,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "La Casse",
+   "name": "Pied la Casse",
    "parking": false
   },
   "dest": {
-   "name": "Pied la Casse",
-   "kind": "to-tag",
+   "name": "Les Bachasses",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2707,9 +2707,9 @@
   "e0": 1495,
   "e1": 1769,
   "id": "hautes-alpes-la-casse-pied-la-casse",
-  "slug": "pied-la-casse-from-la-casse",
+  "slug": "les-bachasses-from-pied-la-casse",
   "valley": "Queyras – Guillestrois",
-  "area": "La Casse – Pied la Casse (Château-Ville-Vieille)",
+  "area": "Pied la Casse – Les Bachasses (Château-Ville-Vieille)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -3391,12 +3391,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Le Roux",
+   "name": "Torrent du Bouchet",
    "parking": false
   },
   "dest": {
-   "name": "Torrent du Bouchet",
-   "kind": "to-tag",
+   "name": "Bois de la Brune",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3434,9 +3434,9 @@
   "e0": 1747,
   "e1": 1967,
   "id": "hautes-alpes-le-roux-torrent-du-bouchet",
-  "slug": "torrent-du-bouchet-from-le-roux",
+  "slug": "bois-de-la-brune-from-torrent-du-bouchet",
   "valley": "Queyras – Guillestrois",
-  "area": "Le Roux – Torrent du Bouchet (Abriès-Ristolas)",
+  "area": "Torrent du Bouchet – Bois de la Brune (Abriès-Ristolas)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",
@@ -3729,7 +3729,7 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 3.0,
+  "km": 3,
   "km1": 1.5,
   "up": 319,
   "up1": 319,
@@ -4494,8 +4494,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Ristolas Les Ayres",
-   "kind": "to-tag",
+   "name": "Les Plates",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -4526,9 +4526,9 @@
   "e0": 1610,
   "e1": 1670,
   "id": "hautes-alpes-ristolas-ristolas-les-ayres",
-  "slug": "ristolas-les-ayres-from-ristolas",
+  "slug": "les-plates-from-ristolas",
   "valley": "Queyras – Guillestrois",
-  "area": "Ristolas – Ristolas Les Ayres (Abriès-Ristolas)",
+  "area": "Ristolas – Les Plates (Abriès-Ristolas)",
   "loopName": null,
   "checked": "15 Dec 2026",
   "official": "département network",

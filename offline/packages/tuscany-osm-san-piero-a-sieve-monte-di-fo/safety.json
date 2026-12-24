@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.093987,
     "lng": 11.276374,
-    "label": "San Piero a Sieve, where path VD alt starts"
+    "label": "Passo della Futa, where path VD alt starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "San Piero a Sieve to Monte di Fò": "Da San Piero a Sieve al Monte di Fò",
-    "San Piero a Sieve, where path VD alt starts": "San Piero a Sieve, dove parte il sentiero VD alt",
+    "Passo della Futa to Bivio sentiero 352A": "Dal Passo della Futa al Bivio sentiero 352A",
+    "Passo della Futa, where path VD alt starts": "Passo della Futa, dove parte il sentiero VD alt",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }

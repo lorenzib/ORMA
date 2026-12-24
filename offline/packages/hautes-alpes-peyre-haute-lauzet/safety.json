@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.653904,
     "lng": 6.649569,
-    "label": "Peyre Haute, Guillestre, where the waymarked path starts"
+    "label": "Lauzet, Guillestre, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Lauzet from Peyre Haute": "Da Peyre Haute a Lauzet",
-    "Peyre Haute, Guillestre, where the waymarked path starts": "Peyre Haute, Guillestre, dove parte il sentiero segnato",
+    "Peyre Haute from Lauzet": "Da Lauzet a Peyre Haute",
+    "Lauzet, Guillestre, where the waymarked path starts": "Lauzet, Guillestre, dove parte il sentiero segnato",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

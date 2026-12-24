@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "isere-chapy-eglise-saints-jacques-et-christophe",
-  "name": "Église Saints-Jacques-et-Christophe from Chapy",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T03:04:34.706Z",
+  "name": "Église Saints-Jacques-et-Christophe from La Scie",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.142Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 260951,
+  "packageBytes": 260967,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.28173,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Église Saints-Jacques-et-Christophe from Chapy OSM offline map",
+      "label": "Église Saints-Jacques-et-Christophe from La Scie OSM offline map",
       "url": "map.svg",
-      "bytes": 90229,
-      "sha256": "8a22cae2b7214e20a99fb3adb76fa1feea8e66dab181c8c674f25051ffcf867f"
+      "bytes": 90233,
+      "sha256": "e72dfb39c8dfbf8e77561cbf4b6bb75eaabbdf86710a2609286995de625c5934"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Église Saints-Jacques-et-Christophe from Chapy route",
+      "label": "Église Saints-Jacques-et-Christophe from La Scie route",
       "url": "route.geojson",
-      "bytes": 10091,
-      "sha256": "9a18a8e413c51d0b9b40e202b8e81c09b261e808d322ef139c180f98942c4864"
+      "bytes": 10093,
+      "sha256": "6e9b2798a23f437cf47872179cab7100c3557fb7c07a5793e6f3a6731e350628"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Église Saints-Jacques-et-Christophe from Chapy routable footpath corridor",
+      "label": "Église Saints-Jacques-et-Christophe from La Scie routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36513,
       "sha256": "f7185bc90b52967f6b06214bd4debe40a0939814df5a93eb24427d2312af4b64"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Église Saints-Jacques-et-Christophe from Chapy stored route elevation profile",
+      "label": "Église Saints-Jacques-et-Christophe from La Scie stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 898,
       "sha256": "913c3bfd350ba6b690057bad468db14c285c56f974b193b7ac20060f093f714f"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Église Saints-Jacques-et-Christophe from Chapy safety information",
+      "label": "Église Saints-Jacques-et-Christophe from La Scie safety information",
       "url": "safety.json",
-      "bytes": 1987,
-      "sha256": "9151af2addb1a7d5e2413cc2a14bc485522a138b58beaa288a4510c3cf4ddc65"
+      "bytes": 1997,
+      "sha256": "4450e74e9e07ef36523a176e5f3b3119ea1cda9a0a7000bc85e69abe4a9c1cb5"
     }
   ]
 }

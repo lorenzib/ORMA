@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "hautes-alpes-col-de-barteaux-col-de-granon",
       "properties": {
-        "name": "Col de Granon from Col de Barteaux",
+        "name": "Col de Barteaux from Col de Granon",
         "distanceKm": 3,
         "ascentM": 76,
         "durationHours": 1,

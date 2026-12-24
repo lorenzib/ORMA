@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "hautes-alpes-palier-serre-vial",
       "properties": {
-        "name": "Serre Vial from Palier",
+        "name": "Palier from Serre Vial",
         "distanceKm": 2.5,
         "ascentM": 123,
         "durationHours": 1,

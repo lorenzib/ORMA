@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cortina-d-ampezzo-cai-bl451-campo-di-sotto",
-  "name": "Campo di Sotto from Pocol",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:54:27.052Z",
+  "name": "Pocol from Campo di Sotto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.397Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 289757,
+  "packageBytes": 289784,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.51577,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Campo di Sotto from Pocol OSM offline map",
+      "label": "Pocol from Campo di Sotto OSM offline map",
       "url": "map.svg",
       "bytes": 108020,
-      "sha256": "b2c63730aaac3d8828eda427b2d87d7c72df0c65f00ef19770ec1fc592b13afa"
+      "sha256": "acf98aa0ea9066b1db643a664127ef427c37309aa1dcb126f93662632079aa17"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Campo di Sotto from Pocol route",
+      "label": "Pocol from Campo di Sotto route",
       "url": "route.geojson",
       "bytes": 17513,
-      "sha256": "c53ace714cc2262c442c0713411512cedc5356b6566bafeebb793f3b75a05ce7"
+      "sha256": "d711439b93a1b46b6818b01e813e830593a1fd1424e6df721ddee3455e3c69be"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Campo di Sotto from Pocol routable footpath corridor",
+      "label": "Pocol from Campo di Sotto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 39876,
       "sha256": "421b80c8ba3bc13b31d65f6e88252f0ed48a0077775e23ea967e64009fb16c2c"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Campo di Sotto from Pocol stored route elevation profile",
+      "label": "Pocol from Campo di Sotto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 855,
       "sha256": "9c64108ca81ac6630aed3a43f7ef170215e256157f1da7547482fe2536b9ad3a"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Campo di Sotto from Pocol safety information",
+      "label": "Pocol from Campo di Sotto safety information",
       "url": "safety.json",
-      "bytes": 2260,
-      "sha256": "9021e51a92f5cc90b9eb11bf5cac680c83a220c61b57418f721cadec64c8481d"
+      "bytes": 2287,
+      "sha256": "c275ffeb165e95118bdf74c143c92adfb20fcacfd9a148becdbaa0798dc4d6b8"
     }
   ]
 }

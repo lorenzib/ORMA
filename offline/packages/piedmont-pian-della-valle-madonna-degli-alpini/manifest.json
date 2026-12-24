@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-pian-della-valle-madonna-degli-alpini",
-  "name": "Madonna degli Alpini from Pian della Valle",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:51.939Z",
+  "name": "Pian della Valle to the path 636 junction near Alpe Falconera",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.230Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 260040,
+  "packageBytes": 260138,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80206,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Madonna degli Alpini from Pian della Valle OSM offline map",
+      "label": "Pian della Valle to the path 636 junction near Alpe Falconera OSM offline map",
       "url": "map.svg",
-      "bytes": 84449,
-      "sha256": "295a743744b1618d3f3168f89e959d21c5eb5084a6a3e2d543c7fa6ac67bb684"
+      "bytes": 84487,
+      "sha256": "ef772838dbafe986ad3631f12ffe830c6e906c7df9f31fd703405a10cce44079"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Madonna degli Alpini from Pian della Valle route",
+      "label": "Pian della Valle to the path 636 junction near Alpe Falconera route",
       "url": "route.geojson",
-      "bytes": 11259,
-      "sha256": "bcc3e67eeb42f916871c25066ca2f958500c7d0fb823ec5e864270a93c796e7d"
+      "bytes": 11278,
+      "sha256": "23318a0e2c340e89ead4087ecced49462247cc07c5535948615c60d141adb9fd"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Madonna degli Alpini from Pian della Valle routable footpath corridor",
+      "label": "Pian della Valle to the path 636 junction near Alpe Falconera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40601,
       "sha256": "53682dd305255f866caa912bde7d69d63640ce2bb3545742316f29e1b168ba1b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Madonna degli Alpini from Pian della Valle stored route elevation profile",
+      "label": "Pian della Valle to the path 636 junction near Alpe Falconera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 847,
       "sha256": "4e3fcd44d0b05c0c1eba3d415a4396d07b31f207abb7b10ceb8d5ec87e8556c8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Madonna degli Alpini from Pian della Valle safety information",
+      "label": "Pian della Valle to the path 636 junction near Alpe Falconera safety information",
       "url": "safety.json",
-      "bytes": 1651,
-      "sha256": "8833191789ed1ba9e3f54ae33ed820902e3a374c4a5278f7591ddc8dba15e35c"
+      "bytes": 1692,
+      "sha256": "0211c4e60cb7cdc5e0324aeb06e55a3ba4d5c90d3a3785d51b55ef3394d46e6b"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-riou-des-rousses-notre-dame-du-berceau",
-  "name": "Notre Dame du Berceau from Riou des Rousses",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:20:27.110Z",
+  "name": "Riou des Rousses from Notre Dame du Berceau",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.110Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 345765,
+  "packageBytes": 345780,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.70513,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Notre Dame du Berceau from Riou des Rousses OSM offline map",
+      "label": "Riou des Rousses from Notre Dame du Berceau OSM offline map",
       "url": "map.svg",
       "bytes": 122784,
-      "sha256": "4eb05f98f1fbeb57f908736405c6b41fdc14bc8431683f8fec23984e4678f1d5"
+      "sha256": "7be96998b3a9c172570b8cc8182b529ac456ef653d31f459400bcf4cbdd47065"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Notre Dame du Berceau from Riou des Rousses route",
+      "label": "Riou des Rousses from Notre Dame du Berceau route",
       "url": "route.geojson",
       "bytes": 42780,
-      "sha256": "715ae29ba13a2b6d8eee7321c1f9999aa4a359c890db2b244fcaa1ece9e17944"
+      "sha256": "49c6c71460e63271c46e2cf5f7180c5fe782996a7c50ee1a1684b19d037bb987"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Notre Dame du Berceau from Riou des Rousses routable footpath corridor",
+      "label": "Riou des Rousses from Notre Dame du Berceau routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56196,
       "sha256": "65190927e557a342aa182b43a2d1e78bffaf723028c8ea11a981cd381d756bc1"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Notre Dame du Berceau from Riou des Rousses stored route elevation profile",
+      "label": "Riou des Rousses from Notre Dame du Berceau stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 962,
       "sha256": "d2d4b25f0efd25951f75d0a62d83f9d092c91bda5342f26625b77ec538e4a12c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Notre Dame du Berceau from Riou des Rousses safety information",
+      "label": "Riou des Rousses from Notre Dame du Berceau safety information",
       "url": "safety.json",
-      "bytes": 1810,
-      "sha256": "8bd07c34539856161b038b7a177fbb8dad06be52765892a106dce69397b0a692"
+      "bytes": 1825,
+      "sha256": "63ac5c7330e3bc7f7252459cc8fd1f2757ac89a7c0745889172546bf18cc19eb"
     }
   ]
 }
