@@ -328,6 +328,21 @@
           base.appendChild(socialRow);
         }
         base.appendChild(legal);
+        // The English guides do not load i18n.js, which adds this link on
+        // every other page, so they had no way to Italian (audit, 20 Dec 2026).
+        const guide = /^\/guides\/[\w-]+\.html$/.exec(window.location.pathname || '');
+        if(guide && !window.DoloPawsI18n && !legal.querySelector('.footer-lang')){
+          const other = document.createElement('a');
+          other.className = 'footer-lang';
+          other.lang = 'it';
+          other.href = '/it' + guide[0];
+          // A language is named in itself, never translated.
+          const ownName = 'Italiano';
+          other.textContent = ownName;
+          other.setAttribute('aria-label', 'Leggi ORMA in italiano');
+          other.addEventListener('click', () => { try { localStorage.setItem('dolopaws-lang', 'it'); } catch(e){} });
+          legal.appendChild(other);
+        }
       }
       footer.querySelector('.hp-footer-connect')?.remove();
 
@@ -870,19 +885,16 @@
         if(i18nKey) a.setAttribute('data-i18n', i18nKey);
         return a;
       }
-      menu.appendChild(menuDiv());
-      // Phones: the bell and Dog safety have no place in the bar or the tab
-      // bar, so they sit at the top of this menu (owner, 5 Dec).
-      const phoneSafety = menuItem(copy('saved.nav.safety', 'Dog safety'), 'safety-guide.html', 'saved.nav.safety');
-      phoneSafety.classList.add('nav-phone-only');
-      menu.appendChild(phoneSafety);
-      const phoneNews = menuItem(copy('mobile.notifications', 'Notifications'), 'account.html#notifications', 'mobile.notifications');
-      phoneNews.classList.add('nav-phone-only');
-      menu.appendChild(phoneNews);
+      // On a phone this menu is the dogs only (switch, add, edit): every
+      // place and the account lines are in the menu button beside it
+      // (audit, 20 Dec 2026). What follows is for the computer's menu, and
+      // styles.css hides it on phones.
+      const rest = el => { el.classList.add('nav-desk-only'); menu.appendChild(el); return el; };
+      rest(menuDiv());
       // Saved and Offline maps are not repeated here (owner, 16 Dec 2026):
       // Saved is in the top bar, and it holds the offline maps.
       // No Record a walk here (owner, 18 Dec 2026): recording is in the app.
-      menu.appendChild(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
+      rest(menuItem(copy('footer.drawRoute', 'Draw a route'), 'route-planner.html', 'footer.drawRoute'));
       // Recently viewed sits with the rest of this dog's things, as on the
       // desktop header. Shown only when there is something in it.
       const recent = recentTrails();
@@ -891,7 +903,7 @@
         recentKick.className = 'nav-dogmenu-kick';
         recentKick.textContent = copy('mobile.recentlyViewed', 'Recently viewed');
         recentKick.setAttribute('data-i18n', 'mobile.recentlyViewed');
-        menu.appendChild(recentKick);
+        rest(recentKick);
         recent.forEach(item => {
           // menuItem assigns innerHTML; a trail name is data, so it is set as
           // text, exactly as the group this replaced did.
@@ -910,14 +922,14 @@
             a.appendChild(area);
           }
           a.title = item.area ? item.name + ', ' + item.area : item.name;
-          menu.appendChild(a);
+          rest(a);
         });
       }
-      menu.appendChild(menuItem(copy('mobile.settings', 'Account settings'), 'account.html#details', 'mobile.settings'));
-      menu.appendChild(menuDiv());
+      rest(menuItem(copy('mobile.settings', 'Account settings'), 'account.html#details', 'mobile.settings'));
+      rest(menuDiv());
       const logout = document.createElement('button');
       logout.type = 'button';
-      logout.className = 'nav-dogmenu-item nav-dogmenu-logout';
+      logout.className = 'nav-dogmenu-item nav-dogmenu-logout nav-desk-only';
       logout.textContent = copy('mobile.logout', 'Log out');
       logout.setAttribute('data-i18n', 'mobile.logout');
       // One log out everywhere: the Account page's dialog, which asks whether
@@ -992,6 +1004,8 @@
       if(loggedIn) item('saved.nav.saved', 'Saved', 'saved.html', key === 'saved' && pageFile.toLowerCase() !== 'downloads.html');
       item('saved.nav.journal', 'Journal', 'journal.html', key === 'dog');
       item('mobile.offlineMaps', 'Offline maps', 'downloads.html', pageFile.toLowerCase() === 'downloads.html');
+      // Draw a route had no way in on a phone but the dog button (audit, 20 Dec 2026).
+      item('footer.drawRoute', 'Draw a route', 'route-planner.html', pageFile.toLowerCase() === 'route-planner.html');
       // The website has no Record tab (17 Dec 2026): recording is in the
       // app, and this line says so before the tap.
       if(!inApp){
@@ -1012,7 +1026,11 @@
       if(loggedIn){
         rule();
         item('mobile.notifications', 'Notifications', 'account.html#notifications', false);
-        item('mobile.settings', 'Account settings', 'account.html#details', false);
+        // In the app the plain account address is the Journal (app-you.js),
+        // so the list of sections had no way in: this line opens it (audit,
+        // 20 Dec 2026).
+        if(inApp) item('mobile.account', 'Account', 'account.html?sections=1', pageFile.toLowerCase() === 'account.html');
+        else item('mobile.settings', 'Account settings', 'account.html#details', false);
         rule();
         item('mobile.logout', 'Log out', 'account.html?logout=1', false);
         aboutRows();
@@ -1148,6 +1166,16 @@
         }
       }
       extras.forEach(el => linksEl.appendChild(el));
+      // A guest has no Saved: their Offline maps page is titled for what it is
+      // (audit, 20 Dec 2026).
+      if(pageFile.toLowerCase() === 'downloads.html'){
+        const heading = document.querySelector('h1.page-title');
+        if(heading){
+          const k = loggedIn ? 'saved.title' : 'mobile.offlineMaps';
+          heading.setAttribute('data-i18n', k);
+          heading.textContent = copy(k, loggedIn ? 'Saved' : 'Offline maps');
+        }
+      }
       linksEl.appendChild(buildPhoneMenu(loggedIn, key));
       // The signed-in homepage's own bar gets the same button.
       const homeActions = document.querySelector('#returningCustomerHomepage .li-top-actions');
