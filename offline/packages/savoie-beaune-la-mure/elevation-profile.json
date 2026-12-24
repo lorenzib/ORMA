@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-beaune-la-mure",
+  "distanceKm": 2.7,
+  "ascentM": 14,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1323
+    },
+    {
+      "km": 0.2,
+      "elev": 1337
+    },
+    {
+      "km": 0.4,
+      "elev": 1330
+    },
+    {
+      "km": 0.6,
+      "elev": 1329
+    },
+    {
+      "km": 0.8,
+      "elev": 1339
+    },
+    {
+      "km": 1,
+      "elev": 1330
+    },
+    {
+      "km": 1.3,
+      "elev": 1339
+    },
+    {
+      "km": 1.4,
+      "elev": 1339
+    },
+    {
+      "km": 1.6,
+      "elev": 1332
+    },
+    {
+      "km": 1.8,
+      "elev": 1337
+    },
+    {
+      "km": 2,
+      "elev": 1331
+    },
+    {
+      "km": 2.2,
+      "elev": 1330
+    },
+    {
+      "km": 2.4,
+      "elev": 1333
+    },
+    {
+      "km": 2.6,
+      "elev": 1324
+    },
+    {
+      "km": 2.7,
+      "elev": 1323
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-bon-revet-les-pres-du-ban",
+  "distanceKm": 3.2,
+  "ascentM": 343,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1764
+    },
+    {
+      "km": 0.2,
+      "elev": 1809
+    },
+    {
+      "km": 0.5,
+      "elev": 1846
+    },
+    {
+      "km": 0.7,
+      "elev": 1894
+    },
+    {
+      "km": 1,
+      "elev": 1939
+    },
+    {
+      "km": 1.2,
+      "elev": 1994
+    },
+    {
+      "km": 1.5,
+      "elev": 2065
+    },
+    {
+      "km": 1.6,
+      "elev": 2108
+    },
+    {
+      "km": 1.7,
+      "elev": 2091
+    },
+    {
+      "km": 1.9,
+      "elev": 2016
+    },
+    {
+      "km": 2.2,
+      "elev": 1960
+    },
+    {
+      "km": 2.4,
+      "elev": 1909
+    },
+    {
+      "km": 2.6,
+      "elev": 1861
+    },
+    {
+      "km": 2.9,
+      "elev": 1821
+    },
+    {
+      "km": 3.2,
+      "elev": 1772
+    }
+  ]
+}

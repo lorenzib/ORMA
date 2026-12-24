@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "haute-savoie-les-feuillerats-la-charniaz",
+  "distanceKm": 3.4,
+  "ascentM": 77,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1086
+    },
+    {
+      "km": 0.1,
+      "elev": 1076
+    },
+    {
+      "km": 0.3,
+      "elev": 1100
+    },
+    {
+      "km": 0.5,
+      "elev": 1121
+    },
+    {
+      "km": 0.8,
+      "elev": 1129
+    },
+    {
+      "km": 1,
+      "elev": 1133
+    },
+    {
+      "km": 1.3,
+      "elev": 1103
+    },
+    {
+      "km": 1.5,
+      "elev": 1108
+    },
+    {
+      "km": 1.8,
+      "elev": 1104
+    },
+    {
+      "km": 2,
+      "elev": 1106
+    },
+    {
+      "km": 2.3,
+      "elev": 1125
+    },
+    {
+      "km": 2.5,
+      "elev": 1138
+    },
+    {
+      "km": 2.8,
+      "elev": 1122
+    },
+    {
+      "km": 3.1,
+      "elev": 1105
+    },
+    {
+      "km": 3.3,
+      "elev": 1086
+    },
+    {
+      "km": 3.4,
+      "elev": 1086
+    }
+  ]
+}

@@ -23149,6 +23149,306 @@
       "name": "Terranera from Campana",
       "slug": "terranera-campana",
       "gloss": "CAI path 20B from Campana in the Valle dell’Aterno, up through the woods to Terranera, and back the same way"
+    },
+    "isere-pre-tardy-la-carriere": {
+      "name": "La Carrière from Pré Tardy",
+      "slug": "la-carriere-from-pre-tardy",
+      "gloss": "the waymarked path from Pré Tardy up through the woods to La Carrière, and back the same way"
+    },
+    "savoie-beaune-la-mure": {
+      "name": "La Mure from Beaune",
+      "slug": "la-mure-from-beaune",
+      "gloss": "the waymarked path from Beaune along across open slopes and pastures to La Mure, and back the same way"
+    },
+    "isere-le-chatelard-champ-des-narces": {
+      "name": "Champ des Narces from Le Châtelard",
+      "slug": "champ-des-narces-from-le-chatelard",
+      "gloss": "the waymarked path from Le Châtelard up through the woods to Champ des Narces, and back the same way"
+    },
+    "isere-merdaret-le-cret-du-tambour": {
+      "name": "Le Crêt du Tambour from Merdaret",
+      "slug": "le-cret-du-tambour-from-merdaret",
+      "gloss": "the waymarked path from Merdaret up across open slopes and pastures to Le Crêt du Tambour, and back the same way"
+    },
+    "isere-col-de-chalimont-belvedere-de-chateau-julien": {
+      "name": "Belvédère de Château Julien from Col de Chalimont",
+      "slug": "belvedere-de-chateau-julien-from-col-de-chalimont",
+      "gloss": "the waymarked path from Col de Chalimont up through the woods past Col de Chalimont to Belvédère de Château Julien, and back the same way"
+    },
+    "isere-les-gorges-du-bruyant-la-combe": {
+      "name": "La Combe from Les Gorges du Bruyant",
+      "slug": "la-combe-from-les-gorges-du-bruyant",
+      "gloss": "the waymarked path from Les Gorges du Bruyant along through woods and clearings past Les Gorges du Furon to La Combe, and back the same way"
+    },
+    "isere-col-de-l-allimas-serre-girardet": {
+      "name": "Serre Girardet from Col de l'Allimas",
+      "slug": "serre-girardet-from-col-de-l-allimas",
+      "gloss": "the waymarked path from Col de l'Allimas along through the woods past Col de l'Allimas to Serre Girardet, and back the same way"
+    },
+    "isere-les-clements-bois-sigu": {
+      "name": "Bois Sigü from Les Cléments",
+      "slug": "bois-sigu-from-les-clements",
+      "gloss": "the waymarked path from Les Cléments along through woods and clearings to Bois Sigü, and back the same way"
+    },
+    "isere-le-haut-bruyant-croix-de-lichou": {
+      "name": "Croix de Lichou from Le Haut Bruyant",
+      "slug": "croix-de-lichou-from-le-haut-bruyant",
+      "gloss": "the waymarked path from Le Haut Bruyant along across open slopes and pastures to Croix de Lichou, and back the same way"
+    },
+    "savoie-bon-revet-les-pres-du-ban": {
+      "name": "Les Prés du Ban from Bon Revet",
+      "slug": "les-pres-du-ban-from-bon-revet",
+      "gloss": "the waymarked path from Bon Revet up across open slopes and pastures to Les Prés du Ban, and back the same way"
+    },
+    "savoie-les-oches-les-soufflets": {
+      "name": "Les Soufflets from Les Oches",
+      "slug": "les-soufflets-from-les-oches",
+      "gloss": "the waymarked path from Les Oches up across open slopes and pastures to Les Soufflets, and back the same way"
+    },
+    "isere-la-correrie-pont-sarret": {
+      "name": "Pont Sarret from La Correrie",
+      "slug": "pont-sarret-from-la-correrie",
+      "gloss": "the waymarked path from La Correrie along through the woods to Pont Sarret, and back the same way"
+    },
+    "savoie-soney-mont-dessous": {
+      "name": "Mont Dessous from Soney",
+      "slug": "mont-dessous-from-soney",
+      "gloss": "the waymarked path from Soney up across open slopes and pastures past Chapelle Saint-Claude to Mont Dessous, and back the same way"
+    },
+    "savoie-chignin-les-petits-bois": {
+      "name": "Les Petits Bois from Chignin",
+      "slug": "les-petits-bois-from-chignin",
+      "gloss": "the waymarked path from Chignin up across open slopes and pastures to Les Petits Bois, and back the same way"
+    },
+    "haute-savoie-les-rays-est-mottal": {
+      "name": "Mottal from Les Rays-Est",
+      "slug": "mottal-from-les-rays-est",
+      "gloss": "the waymarked path from Les Rays-Est along through the woods to Mottal, and back the same way"
+    },
+    "savoie-la-combe-le-souailey": {
+      "name": "Le Souailey from La Combe",
+      "slug": "le-souailey-from-la-combe",
+      "gloss": "the waymarked path from La Combe up across open slopes and pastures to Le Souailey, and back the same way"
+    },
+    "isere-jean-babois-la-cerisiere": {
+      "name": "La Cerisière from Jean Babois",
+      "slug": "la-cerisiere-from-jean-babois",
+      "gloss": "the waymarked path from Jean Babois along through the woods to La Cerisière, and back the same way"
+    },
+    "hautes-alpes-saint-hilaire-cote-longue": {
+      "name": "Côte Longue from Saint-Hilaire",
+      "slug": "cote-longue-from-saint-hilaire",
+      "gloss": "the waymarked path from Saint-Hilaire along across open slopes and pastures past Chapelle Saint-Hilaire to Côte Longue, and back the same way"
+    },
+    "savoie-celliers-dessus-le-petit-mucillon": {
+      "name": "Le Petit Mucillon from Celliers Dessus",
+      "slug": "le-petit-mucillon-from-celliers-dessus",
+      "gloss": "the waymarked path from Celliers Dessus up through the woods to Le Petit Mucillon, and back the same way"
+    },
+    "hautes-alpes-le-lauzet-naillaud": {
+      "name": "Naillaud from Le Lauzet",
+      "slug": "naillaud-from-le-lauzet",
+      "gloss": "the waymarked path from Le Lauzet up across open slopes and pastures past Chapelle de Font Cibert, Chapelle Sainte-Madeleine and La Madeleine to Naillaud, and back the same way"
+    },
+    "savoie-sous-le-col-les-soufflets": {
+      "name": "Les Soufflets from Sous le Col",
+      "slug": "les-soufflets-from-sous-le-col",
+      "gloss": "the waymarked path from Sous le Col up across open slopes and pastures to Les Soufflets, and back the same way"
+    },
+    "isere-lolette-bec-de-l-aigle": {
+      "name": "Bec de l'Aigle from Lolette",
+      "slug": "bec-de-l-aigle-from-lolette",
+      "gloss": "the waymarked path from Lolette along through the woods to Bec de l'Aigle, and back the same way"
+    },
+    "savoie-les-mottes-saussaz-d-en-haut": {
+      "name": "Saussaz d'en Haut from Les Mottes",
+      "slug": "saussaz-d-en-haut-from-les-mottes",
+      "gloss": "the waymarked path from Les Mottes up across open slopes and pastures past La Léchère to Saussaz d'en Haut, and back the same way"
+    },
+    "savoie-les-avanays-le-megevan": {
+      "name": "Le Megevan from Les Avanays",
+      "slug": "le-megevan-from-les-avanays",
+      "gloss": "the waymarked path from Les Avanays up across open slopes and pastures past La Bourne to Le Megevan, and back the same way"
+    },
+    "haute-savoie-les-feuillerats-la-charniaz": {
+      "name": "La Charniaz from Les Feuillerats",
+      "slug": "la-charniaz-from-les-feuillerats",
+      "gloss": "the waymarked path from Les Feuillerats along through the woods to La Charniaz, and back the same way"
+    },
+    "isere-la-perriere-la-fontaine-eynard": {
+      "name": "La Fontaine Eynard from La Perrière",
+      "slug": "la-fontaine-eynard-from-la-perriere",
+      "gloss": "the waymarked path from La Perrière up through the woods to La Fontaine Eynard, and back the same way"
+    },
+    "isere-les-bouchards-le-rojasset": {
+      "name": "Le Rojasset from Les Bouchards",
+      "slug": "le-rojasset-from-les-bouchards",
+      "gloss": "the waymarked path from Les Bouchards along across open slopes and pastures past Les Guillets to Le Rojasset, and back the same way"
+    },
+    "savoie-le-col-bois-du-plan-sud": {
+      "name": "Bois du Plan - sud from Le Col",
+      "slug": "bois-du-plan-sud-from-le-col",
+      "gloss": "the waymarked path from Le Col down through the woods to Bois du Plan - sud, and back the same way"
+    },
+    "savoie-stiazieux-ruisseau-de-manant": {
+      "name": "Ruisseau de Manant from Stiazieux",
+      "slug": "ruisseau-de-manant-from-stiazieux",
+      "gloss": "the waymarked path from Stiazieux up through the woods to Ruisseau de Manant, and back the same way"
+    },
+    "savoie-la-grangette-roche-etoile": {
+      "name": "Roche Étoile from La Grangette",
+      "slug": "roche-etoile-from-la-grangette",
+      "gloss": "the waymarked path from La Grangette up across open slopes and pastures to Roche Étoile, and back the same way"
+    },
+    "savoie-les-saisies-sangliers": {
+      "name": "Sangliers from Les Saisies",
+      "slug": "sangliers-from-les-saisies",
+      "gloss": "the waymarked path from Les Saisies along across open slopes and pastures to Sangliers, and back the same way"
+    },
+    "savoie-plan-pitton-le-villaret": {
+      "name": "Le Villaret from Plan Pitton",
+      "slug": "le-villaret-from-plan-pitton",
+      "gloss": "the waymarked path from Plan Pitton up through the woods to Le Villaret, and back the same way"
+    },
+    "hautes-alpes-abries-le-fusteit": {
+      "name": "Le Fusteit from Abriès",
+      "slug": "le-fusteit-from-abries",
+      "gloss": "the waymarked path from Abriès up across open slopes and pastures past Le Varenc and Étang du Moussou to Le Fusteit, and back the same way"
+    },
+    "savoie-les-gencourt-l-archelle": {
+      "name": "L'Archelle from Les Gencourt",
+      "slug": "l-archelle-from-les-gencourt",
+      "gloss": "the waymarked path from Les Gencourt up through the woods to L'Archelle, and back the same way"
+    },
+    "savoie-fournieux-planvillard": {
+      "name": "Planvillard from Fournieux",
+      "slug": "planvillard-from-fournieux",
+      "gloss": "the waymarked path from Fournieux up across open slopes and pastures past Planvillard to Planvillard, and back the same way"
+    },
+    "isere-romage-bois-du-fournet": {
+      "name": "Bois du Fournet from Romage",
+      "slug": "bois-du-fournet-from-romage",
+      "gloss": "the waymarked path from Romage along through the woods to Bois du Fournet, and back the same way"
+    },
+    "isere-les-ruines-du-clos-du-merle-la-carriere": {
+      "name": "La Carrière from Les ruines du Clos du Merle",
+      "slug": "la-carriere-from-les-ruines-du-clos-du-merle",
+      "gloss": "the waymarked path from Les ruines du Clos du Merle along through the woods to La Carrière, and back the same way"
+    },
+    "isere-ruthiere-pont-de-donniere": {
+      "name": "Pont de Donnière from Ruthière",
+      "slug": "pont-de-donniere-from-ruthiere",
+      "gloss": "the waymarked path from Ruthière along through the woods to Pont de Donnière, and back the same way"
+    },
+    "savoie-longchamp-sous-rimollard": {
+      "name": "Sous Rimollard from Longchamp",
+      "slug": "sous-rimollard-from-longchamp",
+      "gloss": "the waymarked path from Longchamp along across open slopes and pastures to Sous Rimollard, and back the same way"
+    },
+    "isere-la-martiniere-refuge-des-narces": {
+      "name": "Refuge des Narces from La Martinière",
+      "slug": "refuge-des-narces-from-la-martiniere",
+      "gloss": "the waymarked path from La Martinière up through the woods past Les Narces to Refuge des Narces, and back the same way"
+    },
+    "savoie-girodiere-pre-abandonne": {
+      "name": "Pré Abandonné from Girodière",
+      "slug": "pre-abandonne-from-girodiere",
+      "gloss": "the waymarked path from Girodière up through the woods to Pré Abandonné, and back the same way"
+    },
+    "savoie-col-de-la-madeleine-sommet-madeleine": {
+      "name": "Sommet Madeleine from Col de la Madeleine",
+      "slug": "sommet-madeleine-from-col-de-la-madeleine",
+      "gloss": "the waymarked path from Col de la Madeleine up across open slopes and pastures to Sommet Madeleine, and back the same way"
+    },
+    "isere-la-moliere-les-cinq-chemins": {
+      "name": "Les Cinq Chemins from La Molière",
+      "slug": "les-cinq-chemins-from-la-moliere",
+      "gloss": "the waymarked path from La Molière up through the woods to Les Cinq Chemins, and back the same way"
+    },
+    "hautes-alpes-le-chateau-d-ancelle-coullon-du-chateau": {
+      "name": "Coullon du Château from Le Château d'Ancelle",
+      "slug": "coullon-du-chateau-from-le-chateau-d-ancelle",
+      "gloss": "the waymarked path from Le Château d'Ancelle up across open slopes and pastures to Coullon du Château, and back the same way"
+    },
+    "haute-savoie-alpage-de-cenise-col-de-cenise": {
+      "name": "Col de Cenise from Alpage de Cenise",
+      "slug": "col-de-cenise-from-alpage-de-cenise",
+      "gloss": "the waymarked path from Alpage de Cenise along across open slopes and pastures past Alpage de Cenise to Col de Cenise, and back the same way"
+    },
+    "haute-savoie-les-feuillerats-chasselaz-d-en-haut": {
+      "name": "Chasselaz d'en Haut from Les Feuillerats",
+      "slug": "chasselaz-d-en-haut-from-les-feuillerats",
+      "gloss": "the waymarked path from Les Feuillerats down through woods and clearings to Chasselaz d'en Haut, and back the same way"
+    },
+    "isere-combe-verte-charbonnieres": {
+      "name": "Charbonnières from Combe Verte",
+      "slug": "charbonnieres-from-combe-verte",
+      "gloss": "the waymarked path from Combe Verte along through the woods to Charbonnières, and back the same way"
+    },
+    "savoie-refuge-des-bucherons-les-resineux": {
+      "name": "Les Résineux from Refuge des Bûcherons",
+      "slug": "les-resineux-from-refuge-des-bucherons",
+      "gloss": "the waymarked path from Refuge des Bûcherons up across open slopes and pastures to Les Résineux, and back the same way"
+    },
+    "savoie-bermond-la-lanche": {
+      "name": "La Lanche from Bermond",
+      "slug": "la-lanche-from-bermond",
+      "gloss": "the waymarked path from Bermond along through woods and clearings to La Lanche, and back the same way"
+    },
+    "isere-la-motte-le-vert": {
+      "name": "Le Vert from La Motte",
+      "slug": "le-vert-from-la-motte",
+      "gloss": "the waymarked path from La Motte along through woods and clearings to Le Vert, and back the same way"
+    },
+    "isere-la-batie-ruisseau-de-chauplane": {
+      "name": "Ruisseau de Chauplane from La Bâtie",
+      "slug": "ruisseau-de-chauplane-from-la-batie",
+      "gloss": "the waymarked path from La Bâtie along through the woods to Ruisseau de Chauplane, and back the same way"
+    },
+    "savoie-benetant-le-chatelard": {
+      "name": "Le Châtelard from Bénétant",
+      "slug": "le-chatelard-from-benetant",
+      "gloss": "the waymarked path from Bénétant up through the woods to Le Châtelard, and back the same way"
+    },
+    "savoie-les-coudrets-cabane-du-bolchu": {
+      "name": "Cabane du Bolchu from Les Coudrets",
+      "slug": "cabane-du-bolchu-from-les-coudrets",
+      "gloss": "the waymarked path from Les Coudrets along across open slopes and pastures to Cabane du Bolchu, and back the same way"
+    },
+    "savoie-les-choseaux-ville-plan-de-la-villette": {
+      "name": "Plan de la Villette from Les Choseaux Ville",
+      "slug": "plan-de-la-villette-from-les-choseaux-ville",
+      "gloss": "the waymarked path from Les Choseaux Ville up through the woods to Plan de la Villette, and back the same way"
+    },
+    "savoie-le-grebau-roche-etoile": {
+      "name": "Roche Étoile from Le Grébau",
+      "slug": "roche-etoile-from-le-grebau",
+      "gloss": "the waymarked path from Le Grébau down through woods and clearings to Roche Étoile, and back the same way"
+    },
+    "savoie-le-gateau-tanieuvre": {
+      "name": "Tanieuvre from Le Gâteau",
+      "slug": "tanieuvre-from-le-gateau",
+      "gloss": "the waymarked path from Le Gâteau along through the woods to Tanieuvre, and back the same way"
+    },
+    "isere-le-coin-collaron": {
+      "name": "Collaron from Le Coin",
+      "slug": "collaron-from-le-coin",
+      "gloss": "the waymarked path from Le Coin up through the woods to Collaron, and back the same way"
+    },
+    "isere-la-bourgeat-le-naysord": {
+      "name": "Le Naysord from La Bourgeat",
+      "slug": "le-naysord-from-la-bourgeat",
+      "gloss": "the waymarked path from La Bourgeat along through woods and clearings past L'Envers to Le Naysord, and back the same way"
+    },
+    "isere-les-marceaux-le-vivier": {
+      "name": "Le Vivier from Les Marceaux",
+      "slug": "le-vivier-from-les-marceaux",
+      "gloss": "the waymarked path from Les Marceaux along through the woods to Le Vivier, and back the same way"
+    },
+    "savoie-la-rochette-sous-le-monthyon": {
+      "name": "Sous le Monthyon from La Rochette",
+      "slug": "sous-le-monthyon-from-la-rochette",
+      "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
     }
   }
 }
