@@ -21,7 +21,7 @@
   const safeLink=value=>/^https:\/\//i.test(String(value||''))?String(value):'';
   const requestOf=walk=>requests.get(walk.id)||{status:'open',licence:'',photoUrl:'',credit:'',note:''};
   const statusOf=walk=>STATUS_LABEL[requestOf(walk).status]?requestOf(walk).status:'open';
-  const regionLabel=value=>String(value||'').split('-').map(part=>part?part[0].toUpperCase()+part.slice(1):'').join(' ');
+  const regionLabel=value=>value==='frenchalps'?'French Alps':String(value||'').split('-').map(part=>part?part[0].toUpperCase()+part.slice(1):'').join(' ');
 
   async function api(){
     if(window.ORMABackoffice)return window.ORMABackoffice;
