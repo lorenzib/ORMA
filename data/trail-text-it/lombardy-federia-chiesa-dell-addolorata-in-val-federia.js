@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Federia, Livigno, where waymarked path 166 starts": "Federia, Livigno, dove parte il sentiero 166",
-  "Route map of Chiesa dell'Addolorata in Val Federia from Federia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Federia alla Chiesa dell'Addolorata in Val Federia: il tracciato e la salita, disegnati da ORMA",
+  "A small white church with a slender bell tower on a steep meadow, with a gravel track and wooded mountains": "Una piccola chiesa bianca con un campanile slanciato su un prato ripido, con una strada sterrata e montagne boscose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Federia (Livigno), at about 1,888 m. The red and white signs for waymarked path 166 start here.": "Parti da Federia (Livigno), a circa 1.888 m. Qui partono i segnavia bianco-rossi del sentiero 166.",
   "Follow the signs for waymarked path 166 to Chiesa dell'Addolorata in Val Federia. Come back the same way.": "Segui i segnavia del sentiero 166 fino alla Chiesetta di Federia. Torna per la stessa via.",
   "Waymarked path 166 signs at Federia; Chiesa dell'Addolorata in Val Federia; back the same way.": "Segnavia del sentiero 166 a Federia; Chiesetta di Federia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Chiesa dell’Addolorata in Val Federia, near the walk": "La chiesa dell’Addolorata in Val Federia, vicino alla passeggiata"
 });

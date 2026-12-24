@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "San Giacomo, where path 428 starts": "San Giacomo, dove parte il sentiero 428",
-  "Route map of San Giacomo to Costa di San Giacomo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Giacomo alla Costa di San Giacomo: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with an arched open front on a lawn under a clear blue sky": "Una piccola cappella bianca con un’apertura ad arco su un prato sotto un cielo azzurro limpido",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Giacomo. Path 428 starts here: follow its red and white waymarks.": "Parti da San Giacomo. Il sentiero 428 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 428 to Costa di San Giacomo. Come back the same way.": "Segui i segnavia del sentiero 428 fino alla Costa di San Giacomo. Torna per la stessa via.",
   "Path 428 waymarks from San Giacomo; Costa di San Giacomo; back the same way.": "Segnavia del sentiero 428 da San Giacomo; Costa di San Giacomo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of San Giacomo, where the walk starts": "La cappella di San Giacomo, da dove parte la passeggiata"
 });

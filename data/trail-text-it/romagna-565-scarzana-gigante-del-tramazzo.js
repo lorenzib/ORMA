@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "A steady climb of about 390 m: go at your dog’s pace": "Una salita costante di circa 390 m: segui il ritmo del cane",
   "Mountain path": "Sentiero di montagna",
   "Scarzana on the Tramazzo valley road above Tredozio, where CAI path 565 starts": "Scarzana sulla strada della valle del Tramazzo sopra Tredozio, dove parte il sentiero CAI 565",
-  "Route map of From Scarzana in the Tramazzo valley up CAI path 565 past the Gigante del Tramazzo to the ridge: its line and its climb, drawn by ORMA": "Mappa del percorso Da Scarzana al Gigante del Tramazzo e al crinale, sentiero CAI 565: il tracciato e la salita, disegnati da ORMA",
+  "A waterfall spilling down layered rock among dense green woods": "Una cascata che scende su rocce stratificate tra fitti boschi verdi",
   "Shaded all the way in the forest.": "All’ombra della foresta per tutto il percorso.",
   "Start at Scarzana, a hamlet on the road up the Tramazzo valley above Tredozio, on the Romagna side of the Foreste Casentinesi park, where CAI path 565 leaves the road.": "Parti da Scarzana, frazione sulla strada che sale la valle del Tramazzo sopra Tredozio, sul versante romagnolo del parco delle Foreste Casentinesi, dove il sentiero CAI 565 lascia la strada.",
   "Path 565 climbs from Scarzana on a mountain path through the forest past Ca’ Giovannetti and the Gigante del Tramazzo, a huge old tree, past Casa Valdanda and Pian Dragoni, to the ridge road (SP86) at the junction with path 553, at about 940 m. Come back the same way.": "Il sentiero 565 sale da Scarzana su un sentiero di montagna nella foresta oltre Ca’ Giovannetti e il Gigante del Tramazzo, un enorme albero secolare, oltre Casa Valdanda e Pian Dragoni, fino alla strada di crinale (SP86) al bivio con il sentiero 553, a circa 940 m. Torna per la stessa via.",
   "CAI 565 signs at Scarzana on the Tramazzo road; Ca’ Giovannetti; the Gigante del Tramazzo; Casa Valdanda; Pian Dragoni; the SP86 and the 553 junction; back the same way.": "Cartelli CAI 565 a Scarzana sulla strada del Tramazzo; Ca’ Giovannetti; il Gigante del Tramazzo; Casa Valdanda; Pian Dragoni; la SP86 e il bivio con il 553; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Acquacheta waterfall, near the walk": "La cascata dell’Acquacheta, vicino alla passeggiata"
 });

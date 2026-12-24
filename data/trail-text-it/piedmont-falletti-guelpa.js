@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 12% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 12% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Falletti, Camandona, where waymarked path L63 starts": "Falletti, Camandona, dove parte il sentiero L63",
-  "Route map of Guelpa from Falletti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Falletti a Guelpa: il tracciato e la salita, disegnati da ORMA",
+  "A pale chapel on a sunny lawn surrounded by tall trees": "Una cappella chiara su un prato soleggiato circondato da alti alberi",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Falletti (Camandona), at about 836 m. The red and white signs for waymarked path L63 start here.": "Parti da Falletti (Camandona), a circa 836 m. Qui partono i segnavia bianco-rossi del sentiero L63.",
   "Follow the signs for waymarked path L63 past Oratorio dei Santi Pietro e Paolo to Guelpa. Come back the same way.": "Segui i segnavia del sentiero L63 passando per Oratorio dei Santi Pietro e Paolo fino a Guelpa. Torna per la stessa via.",
   "Waymarked path L63 signs at Falletti; Oratorio dei Santi Pietro e Paolo; Guelpa; back the same way.": "Segnavia del sentiero L63 a Falletti; Oratorio dei Santi Pietro e Paolo; Guelpa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mazzucco sanctuary in the woods, near the walk": "Il santuario del Mazzucco nel bosco, vicino alla passeggiata"
 });

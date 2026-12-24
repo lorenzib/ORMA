@@ -24538,7 +24538,7 @@ function renderTrail(t){
       : returnTarget.startsWith('journal.html') ? tx('Back to journal')
       : returnTarget.startsWith('compare.html') ? tx('Back to comparison')
       : returnTarget.startsWith('collections.html') ? collectionReturnLabel(returnTarget)
-      : returnTarget.startsWith('/') ? tx('Back to your matches')
+      : returnTarget.startsWith('/') ? tx('Back to Explore')
       : tx('Back to trail results'));
   }
   const logWalkBtn = document.getElementById('logWalkBtn');

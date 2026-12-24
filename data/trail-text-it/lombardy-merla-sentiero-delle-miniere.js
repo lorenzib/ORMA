@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Merla, Primaluna, where the waymarked path starts": "Merla, Primaluna, dove parte il sentiero segnato",
-  "Route map of Sentiero delle Miniere: its line and its climb, drawn by ORMA": "Mappa del percorso Sentiero delle Miniere: il tracciato e la salita, disegnati da ORMA",
+  "Tall straight conifer trunks in a green forest with young trees below": "Alti tronchi dritti di conifere in un bosco verde, con giovani alberi sotto",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Merla (Primaluna), at about 570 m. The red and white signs for the waymarked path start here.": "Parti da Merla (Primaluna), a circa 570 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures and round back to Merla.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli e torna a Merla.",
   "The waymarked path signs at Merla; back to Merla.": "Segnavia del sentiero segnato a Merla; ritorno a Merla.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Conifer woods near the walk": "Boschi di conifere vicino alla passeggiata"
 });

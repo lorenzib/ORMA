@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The Lago Calamone has a road and a hut and is busy on summer weekends: keep your dog close at the lake": "Al Lago Calamone arrivano una strada e un rifugio e nei fine settimana d’estate c’è gente: tieni il cane vicino al lago",
   "Woodland path and tracks": "Sentiero e carrarecce nel bosco",
   "Borra Scura on the road up to the Lago Calamone (Ventasso), where CAI path 667A meets the road": "Borra Scura sulla strada per il Lago Calamone (Ventasso), dove il sentiero CAI 667A incontra la strada",
-  "Route map of From Borra Scura up CAI path 667A through the beech woods to the Lago Calamone below Monte Ventasso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Borra Scura al Lago Calamone nelle faggete del Ventasso, sentiero CAI 667A: il tracciato e la salita, disegnati da ORMA",
+  "A calm lake with grassy banks, ringed by green trees under a blue sky with light clouds": "Un lago calmo dalle rive erbose, circondato da alberi verdi sotto un cielo azzurro con nuvole leggere",
   "Half in the beech woods; open at the lake.": "Metà nelle faggete; scoperto al lago.",
   "Start at Borra Scura, a spot on Via Lago Calamone, the road up from Ramiseto to the Lago Calamone, where CAI path 667A meets the road.": "Parti da Borra Scura, sulla Via Lago Calamone, la strada che sale da Ramiseto al Lago Calamone, dove il sentiero CAI 667A incontra la strada.",
   "Path 667A climbs from Borra Scura through the beech woods on the slopes of Monte Ventasso, past the boards at La Quarta and the Val d’Albi, and comes down to the Lago Calamone, a small glacial lake under the mountain at about 1,400 m. Come back the same way.": "Il sentiero 667A sale da Borra Scura nelle faggete sulle pendici del Monte Ventasso, oltre le bacheche della Quarta e della Val d’Albi, e scende al Lago Calamone, un piccolo lago glaciale sotto la montagna a circa 1.400 m. Torna per la stessa via.",
   "CAI 667A signs at Borra Scura; the climb through the beech woods; the boards at La Quarta and the Val d’Albi; the Lago Calamone; back the same way.": "Cartelli CAI 667A a Borra Scura; la salita nelle faggete; le bacheche della Quarta e della Val d’Albi; il Lago Calamone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Calamone in spring, near the walk": "Il Lago Calamone in primavera, vicino alla passeggiata"
 });
