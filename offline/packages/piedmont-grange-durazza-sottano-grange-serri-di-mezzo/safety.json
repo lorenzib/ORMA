@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-grange-durazza-sottano-grange-serri-di-mezzo",
+  "generatedAt": "2026-12-10T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 5.6,
+    "ascentM": 251,
+    "highestPointM": 1854,
+    "expectedDuration": "2 h 5 min",
+    "difficulty": "Moderate",
+    "shadePercent": 36
+  },
+  "trailhead": {
+    "lat": 44.488954,
+    "lng": 6.983331,
+    "label": "Grange Durazza Sottano, Acceglio, where waymarked path T35A starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-10"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-10",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Grange Serri di Mezzo from Grange Durazza Sottano": "Dalle Grange Durazza Sottano alle Grange Serri di Mezzo",
+    "Grange Durazza Sottano, Acceglio, where waymarked path T35A starts": "Grange Durazza Sottano, Acceglio, dove parte il sentiero T35A",
+    "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
+  }
+}

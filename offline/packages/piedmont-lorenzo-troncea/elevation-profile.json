@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-lorenzo-troncea",
+  "distanceKm": 10.3,
+  "ascentM": 786,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1209
+    },
+    {
+      "km": 0.8,
+      "elev": 1266
+    },
+    {
+      "km": 1.6,
+      "elev": 1408
+    },
+    {
+      "km": 2.4,
+      "elev": 1639
+    },
+    {
+      "km": 2.9,
+      "elev": 1740
+    },
+    {
+      "km": 3.1,
+      "elev": 1721
+    },
+    {
+      "km": 3.9,
+      "elev": 1650
+    },
+    {
+      "km": 4.7,
+      "elev": 1591
+    },
+    {
+      "km": 5.5,
+      "elev": 1582
+    },
+    {
+      "km": 6.3,
+      "elev": 1638
+    },
+    {
+      "km": 7,
+      "elev": 1701
+    },
+    {
+      "km": 7.8,
+      "elev": 1667
+    },
+    {
+      "km": 8.6,
+      "elev": 1437
+    },
+    {
+      "km": 9.4,
+      "elev": 1299
+    },
+    {
+      "km": 10.1,
+      "elev": 1196
+    },
+    {
+      "km": 10.2,
+      "elev": 1211
+    },
+    {
+      "km": 10.3,
+      "elev": 1209
+    }
+  ]
+}

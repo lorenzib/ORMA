@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Chialvetta, Acceglio, where waymarked path S09A starts": "Chialvetta, Acceglio, dove parte il sentiero S09A",
-  "Route map of Sant'Anna from Chialvetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chialvetta a Sant'Anna: il tracciato e la salita, disegnati da ORMA",
+  "A chapel with a tall slender bell tower on a grassy slope, with mountains behind": "Una cappella con un campanile alto e snello su un pendio erboso, con montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chialvetta (Acceglio), at about 1,494 m. The red and white signs for waymarked path S09A start here.": "Parti da Chialvetta (Acceglio), a circa 1.494 m. Qui partono i segnavia bianco-rossi del sentiero S09A.",
   "Follow the signs for waymarked path S09A past Sant'Anna, Capanna Sociale Unerzio, Pratorotondo and Viviere to Sant'Anna. Come back the same way.": "Segui i segnavia del sentiero S09A passando per Sant'Anna, Capanna Sociale Unerzio, Pratorotondo e Viviere fino a Sant'Anna. Torna per la stessa via.",
   "Waymarked path S09A signs at Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; Sant'Anna; back the same way.": "Segnavia del sentiero S09A a Chialvetta; Sant'Anna; Capanna Sociale Unerzio; Pratorotondo; Viviere; Sant'Anna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Sant’Anna at Chialvetta, where the walk ends": "La cappella di Sant’Anna a Chialvetta, dove finisce la passeggiata"
 });

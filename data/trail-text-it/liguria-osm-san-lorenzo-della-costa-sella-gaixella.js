@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,0 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "San Lorenzo della Costa, where path 111 starts": "San Lorenzo della Costa, dove parte il sentiero 111",
-  "Route map of San Lorenzo della Costa to Sella Gaixella: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Lorenzo della Costa alla Sella Gaixella: il tracciato e la salita, disegnati da ORMA",
+  "Colourful houses and a tall bell tower on a green hillside of olive terraces under a blue sky": "Case colorate e un alto campanile su un pendio verde di terrazze a ulivi, sotto un cielo azzurro",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Lorenzo della Costa. Path 111 starts here: follow its red and white waymarks.": "Parti da San Lorenzo della Costa. Il sentiero 111 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 111 to Sella Gaixella. Come back the same way.": "Segui i segnavia del sentiero 111 fino alla Sella Gaixella. Torna per la stessa via.",
   "Path 111 waymarks from San Lorenzo della Costa; Sella Gaixella; back the same way.": "Segnavia del sentiero 111 da San Lorenzo della Costa; Sella Gaixella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Lorenzo della Costa among its olive terraces, where the walk starts": "San Lorenzo della Costa tra i suoi terrazzamenti di ulivi, dove parte la passeggiata"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Les Escoyeres, Arvieux, where the waymarked path starts": "Les Escoyeres, Arvieux, dove parte il sentiero segnato",
-  "Route map of Les Chabrières from Les Escoyeres: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Escoyeres a Les Chabrières: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel on a grassy hillside with shrubs and wooded mountain slopes behind": "Una piccola cappella in pietra su un pendio erboso con arbusti e versanti boscosi alle spalle",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Les Escoyeres (Arvieux), at about 1,554 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Escoyeres (Arvieux), a circa 1.554 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Chapelle Saint-Roch to Les Chabrières. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chapelle Saint-Roch fino a Les Chabrières. Torna per la stessa via.",
   "The waymarked path signs at Les Escoyeres; Chapelle Saint-Roch; Les Chabrières; back the same way.": "Segnavia del sentiero segnato a Les Escoyeres; Chapelle Saint-Roch; Les Chabrières; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of Les Escoyères, near the walk": "La cappella di Les Escoyères, vicino al percorso"
 });

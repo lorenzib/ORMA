@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-bossoneis-santuario-della-madonna-della-bassa",
+  "distanceKm": 7.5,
+  "ascentM": 603,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 560
+    },
+    {
+      "km": 0.6,
+      "elev": 617
+    },
+    {
+      "km": 1.1,
+      "elev": 734
+    },
+    {
+      "km": 1.7,
+      "elev": 775
+    },
+    {
+      "km": 2.3,
+      "elev": 886
+    },
+    {
+      "km": 2.8,
+      "elev": 974
+    },
+    {
+      "km": 3.4,
+      "elev": 1097
+    },
+    {
+      "km": 3.8,
+      "elev": 1148
+    },
+    {
+      "km": 3.9,
+      "elev": 1139
+    },
+    {
+      "km": 4.4,
+      "elev": 1009
+    },
+    {
+      "km": 5,
+      "elev": 918
+    },
+    {
+      "km": 5.6,
+      "elev": 807
+    },
+    {
+      "km": 6.2,
+      "elev": 767
+    },
+    {
+      "km": 6.7,
+      "elev": 655
+    },
+    {
+      "km": 7.3,
+      "elev": 574
+    },
+    {
+      "km": 7.5,
+      "elev": 560
+    }
+  ]
+}

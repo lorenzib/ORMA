@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Grange del Pis, Bobbio Pellice, where waymarked path 111 starts": "Grange del Pis, Bobbio Pellice, dove parte il sentiero 111",
-  "Route map of Colle della Gianna from Grange del Pis: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Grange del Pis al Colle della Gianna: il tracciato e la salita, disegnati da ORMA",
+  "A wide grassy mountain bowl with a few snow patches below a rocky ridge": "Un’ampia conca erbosa di montagna con qualche chiazza di neve sotto una cresta rocciosa",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Grange del Pis (Bobbio Pellice), at about 1,772 m. The red and white signs for waymarked path 111 start here.": "Parti dalle Grange del Pis (Bobbio Pellice), a circa 1.772 m. Qui partono i segnavia bianco-rossi del sentiero 111.",
   "Follow the signs for waymarked path 111 past Colle Proussera to Colle della Gianna. Come back the same way.": "Segui i segnavia del sentiero 111 passando per Colle Proussera fino al Colle della Gianna. Torna per la stessa via.",
   "Waymarked path 111 signs at Grange del Pis; Colle Proussera; Colle della Gianna; back the same way.": "Segnavia del sentiero 111 alle Grange del Pis; Colle Proussera; Colle della Gianna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The southern slopes below the Colle della Gianna, near the walk": "I pendii meridionali sotto il Colle della Gianna, vicino al percorso"
 });

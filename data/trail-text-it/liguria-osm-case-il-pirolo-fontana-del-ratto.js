@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 80 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 80 m): lì tieni il cane al guinzaglio corto",
   "Forest track": "Strada forestale",
   "Case il Pirolo, where path 153C starts": "Case il Pirolo, dove parte il sentiero 153C",
-  "Route map of Case il Pirolo to Fontana del Ratto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case il Pirolo a Fontana del Ratto: il tracciato e la salita, disegnati da ORMA",
+  "Green wooded hills falling away to distant blue mountains under white clouds": "Colline verdi e boscose che digradano verso lontane montagne azzurre sotto nuvole bianche",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Case il Pirolo. Path 153C starts here: follow its red and white waymarks.": "Parti da Case il Pirolo. Il sentiero 153C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 153C to Fontana del Ratto. Come back the same way.": "Segui i segnavia del sentiero 153C fino a Fontana del Ratto. Torna per la stessa via.",
   "Path 153C waymarks from Case il Pirolo; Fontana del Ratto; back the same way.": "Segnavia del sentiero 153C da Case il Pirolo; Fontana del Ratto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A view over wooded valleys near Rocchetta di Vara, near the walk": "Vista su valli boscose vicino a Rocchetta di Vara, vicino alla passeggiata"
 });

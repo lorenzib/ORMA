@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km of the loop is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Lago di Giacopiane, where path 358 starts": "Lago di Giacopiane, dove parte il sentiero 358",
-  "Route map of Lago di Giacopiane loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del lago di Giacopiane: il tracciato e la salita, disegnati da ORMA",
+  "A calm blue-green lake with low grassy hills on the far shore": "Un lago calmo verde-azzurro con basse colline erbose sulla riva opposta",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Lago di Giacopiane. Path 358 starts here: follow its red and white waymarks.": "Parti dal Lago di Giacopiane. Il sentiero 358 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 358 round the loop and back to Lago di Giacopiane.": "Segui i segnavia del sentiero 358 lungo tutto l’anello fino a tornare al Lago di Giacopiane.",
   "Path 358 waymarks from Lago di Giacopiane; back to Lago di Giacopiane.": "Segnavia del sentiero 358 dal Lago di Giacopiane; ritorno al Lago di Giacopiane.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Giacopiane, near the walk": "Il Lago di Giacopiane, vicino al percorso"
 });

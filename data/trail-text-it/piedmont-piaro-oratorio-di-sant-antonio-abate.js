@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Piaro, Campiglia Cervo, where waymarked path E82 starts": "Piaro, Campiglia Cervo, dove parte il sentiero E82",
-  "Route map of Oratorio di Sant'Antonio Abate from Piaro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piaro all’Oratorio di Sant'Antonio Abate: il tracciato e la salita, disegnati da ORMA",
+  "A steep green grassy ridge rising to a summit, with hazy mountains beyond": "Una ripida cresta erbosa e verde che sale verso la vetta, con montagne velate sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piaro (Campiglia Cervo), at about 992 m. The red and white signs for waymarked path E82 start here.": "Parti da Piaro (Campiglia Cervo), a circa 992 m. Qui partono i segnavia bianco-rossi del sentiero E82.",
   "Follow the signs for waymarked path E82 past Alpe Tegge del Campello and Tegge del Castelletto to Oratorio di Sant'Antonio Abate. Come back the same way.": "Segui i segnavia del sentiero E82 passando per Alpe Tegge del Campello e Tegge del Castelletto fino all’Oratorio di Sant'Antonio Abate. Torna per la stessa via.",
   "Waymarked path E82 signs at Piaro; Alpe Tegge del Campello; Tegge del Castelletto; Oratorio di Sant'Antonio Abate; back the same way.": "Segnavia del sentiero E82 a Piaro; Alpe Tegge del Campello; Tegge del Castelletto; Oratorio di Sant'Antonio Abate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cima del Bonom, the grassy ridge near the walk": "La Cima del Bonom, la cresta erbosa vicino alla passeggiata"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Seccio, Boccioleto, where waymarked path 390 starts": "Alpe Seccio, Boccioleto, dove parte il sentiero 390",
-  "Route map of Alpe Varmàa from Alpe Seccio: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Seccio all’Alpe Varmàa: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel with a slate roof and bell tower in a pasture below steep wooded slopes": "Una piccola cappella in pietra con tetto in lose e campanile in un pascolo sotto ripidi versanti boscosi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe Seccio (Boccioleto), at about 1,373 m. The red and white signs for waymarked path 390 start here.": "Parti dall’Alpe Seccio (Boccioleto), a circa 1.373 m. Qui partono i segnavia bianco-rossi del sentiero 390.",
   "Follow the signs for waymarked path 390 past Alpe Scarpia and Alpe Ruspol to Alpe Varmàa. Come back the same way.": "Segui i segnavia del sentiero 390 passando per Alpe Scarpia e Alpe Ruspol fino all’Alpe Varmàa. Torna per la stessa via.",
   "Waymarked path 390 signs at Alpe Seccio; Alpe Scarpia; Alpe Ruspol; Alpe Varmàa; back the same way.": "Segnavia del sentiero 390 all’Alpe Seccio; Alpe Scarpia; Alpe Ruspol; Alpe Varmàa; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Lorenzo at Alpe Seccio, where the walk starts": "L’oratorio di San Lorenzo all’Alpe Seccio, da dove parte la passeggiata"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km of path 136C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 0,6 km del sentiero 136C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "San Rocco, where path 136C starts": "San Rocco, dove parte il sentiero 136C",
-  "Route map of San Rocco to Passo del Barbiere: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Rocco al Passo del Barbiere: il tracciato e la salita, disegnati da ORMA",
+  "Houses and a domed church on a green wooded headland above a calm blue sea": "Case e una chiesa con cupola su un promontorio verde e boscoso sopra un mare azzurro e calmo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Rocco. Path 136C starts here: follow its red and white waymarks.": "Parti da San Rocco. Il sentiero 136C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 136C to Passo del Barbiere. Come back the same way.": "Segui i segnavia del sentiero 136C fino al Passo del Barbiere. Torna per la stessa via.",
   "Path 136C waymarks from San Rocco; Passo del Barbiere; back the same way.": "Segnavia del sentiero 136C da San Rocco; Passo del Barbiere; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Rocco di Camogli above the sea, where the walk starts": "San Rocco di Camogli sopra il mare, dove parte la passeggiata"
 });

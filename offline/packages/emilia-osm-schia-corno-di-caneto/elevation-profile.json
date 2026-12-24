@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "emilia-osm-schia-corno-di-caneto",
+  "distanceKm": 7.1,
+  "ascentM": 235,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1232
+    },
+    {
+      "km": 0.5,
+      "elev": 1250
+    },
+    {
+      "km": 1.1,
+      "elev": 1233
+    },
+    {
+      "km": 1.6,
+      "elev": 1234
+    },
+    {
+      "km": 2.2,
+      "elev": 1256
+    },
+    {
+      "km": 2.7,
+      "elev": 1342
+    },
+    {
+      "km": 3.2,
+      "elev": 1386
+    },
+    {
+      "km": 3.6,
+      "elev": 1416
+    },
+    {
+      "km": 3.8,
+      "elev": 1389
+    },
+    {
+      "km": 4.3,
+      "elev": 1336
+    },
+    {
+      "km": 4.8,
+      "elev": 1272
+    },
+    {
+      "km": 5.3,
+      "elev": 1225
+    },
+    {
+      "km": 5.4,
+      "elev": 1228
+    },
+    {
+      "km": 5.9,
+      "elev": 1235
+    },
+    {
+      "km": 6.5,
+      "elev": 1248
+    },
+    {
+      "km": 7,
+      "elev": 1237
+    },
+    {
+      "km": 7.1,
+      "elev": 1232
+    }
+  ]
+}

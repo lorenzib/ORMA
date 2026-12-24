@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "aosta-les-leonard-la-pierre",
+  "distanceKm": 7.4,
+  "ascentM": 685,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1382
+    },
+    {
+      "km": 0.6,
+      "elev": 1486
+    },
+    {
+      "km": 1.1,
+      "elev": 1590
+    },
+    {
+      "km": 1.7,
+      "elev": 1732
+    },
+    {
+      "km": 2.2,
+      "elev": 1861
+    },
+    {
+      "km": 2.8,
+      "elev": 1958
+    },
+    {
+      "km": 3.4,
+      "elev": 2032
+    },
+    {
+      "km": 3.7,
+      "elev": 2071
+    },
+    {
+      "km": 3.8,
+      "elev": 2059
+    },
+    {
+      "km": 4.4,
+      "elev": 1967
+    },
+    {
+      "km": 5,
+      "elev": 1902
+    },
+    {
+      "km": 5.5,
+      "elev": 1779
+    },
+    {
+      "km": 6.1,
+      "elev": 1634
+    },
+    {
+      "km": 6.6,
+      "elev": 1536
+    },
+    {
+      "km": 7.2,
+      "elev": 1417
+    },
+    {
+      "km": 7.4,
+      "elev": 1382
+    }
+  ]
+}

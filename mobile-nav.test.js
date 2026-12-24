@@ -557,7 +557,7 @@ describe('shared navigation hardening', () => {
     expect(guest.links.querySelectorAll('.nav-menubtn')).toHaveLength(1);
     expect(guestMenu.hidden).toBe(true);
     expect([...guestMenu.querySelectorAll('a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html', 'downloads.html', 'walk.html']);
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'journal.html', 'downloads.html', 'route-planner.html', 'walk.html']);
     // Record is a line in the menu that says where recording lives (17 Dec 2026).
     expect(guestMenu.querySelector('a[href="walk.html"]').textContent).toBe('Record a walk: get the app');
     expect(guestMenu.querySelector('[aria-current="page"]').getAttribute('href')).toBe('collections.html');
@@ -568,7 +568,7 @@ describe('shared navigation hardening', () => {
 
     const member = freshNav('/saved.html', { name:'Eddie', dogs:[] });
     expect([...member.links.querySelectorAll('.nav-phonemenu a')].map(a => a.getAttribute('href')))
-      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html', 'downloads.html', 'walk.html',
+      .toEqual(['./?view=explore', 'collections.html', 'safety-guide.html', 'saved.html', 'journal.html', 'downloads.html', 'route-planner.html', 'walk.html',
         'account.html#notifications', 'account.html#details', 'account.html?logout=1']);
     member.frame.remove();
 
@@ -609,8 +609,11 @@ describe('shared navigation hardening', () => {
     expect(links.querySelector('.topnav-record')).toBeNull();
     expect(nav.querySelectorAll('.nav-bellwrap')).toHaveLength(1);
     expect(nav.querySelector('.nav-user-name').textContent).toBe('Eddie');
-    const phoneOnly = [...nav.querySelectorAll('.nav-dogmenu .nav-phone-only')].map(a => a.getAttribute('href'));
-    expect(phoneOnly).toEqual(['safety-guide.html', 'account.html#notifications']);
+    // Audit of 20 Dec 2026: on a phone the dog menu is the dogs only; Dog
+    // safety and Notifications are in the menu button, not repeated here.
+    expect(nav.querySelectorAll('.nav-dogmenu:not(.nav-phonemenu) .nav-phone-only')).toHaveLength(0);
+    const deskOnly = [...nav.querySelectorAll('.nav-dogmenu:not(.nav-phonemenu) a.nav-desk-only')].map(a => a.getAttribute('href'));
+    expect(deskOnly).toEqual(expect.arrayContaining(['route-planner.html', 'account.html#details']));
 
     const bell = nav.querySelector('.nav-bellwrap');
     expect(bell.querySelector('button').getAttribute('data-i18n-aria-label')).toBe('mobile.notifications');

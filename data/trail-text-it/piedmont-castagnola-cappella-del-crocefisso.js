@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Castagnola, Valduggia, where waymarked path 795 starts": "Castagnola, Valduggia, dove parte il sentiero 795",
-  "Route map of Cappella del Crocefisso from Castagnola: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castagnola alla Cappella del Crocefisso: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a yellow porch among green trees and grass": "Una piccola cappella bianca con un portico giallo tra alberi verdi ed erba",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Castagnola (Valduggia), at about 754 m; there is a car park. The red and white signs for waymarked path 795 start here.": "Parti da Castagnola (Valduggia), a circa 754 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 795.",
   "Follow the signs for waymarked path 795 past Oratorio di San Grato, Soliva, Oratorio di San Giuseppe and Campiano to Cappella del Crocefisso. Come back the same way.": "Segui i segnavia del sentiero 795 passando per Oratorio di San Grato, Soliva, Oratorio di San Giuseppe e Campiano fino alla Cappella del Crocefisso. Torna per la stessa via.",
   "Waymarked path 795 signs at Castagnola; Oratorio di San Grato; Soliva; Oratorio di San Giuseppe; Campiano; Cappella del Crocefisso; back the same way.": "Segnavia del sentiero 795 a Castagnola; Oratorio di San Grato; Soliva; Oratorio di San Giuseppe; Campiano; Cappella del Crocefisso; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Giuseppe at Campiano, beside the walk": "L’oratorio di San Giuseppe a Campiano, accanto al percorso"
 });

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-valmaggia-pra-varde",
+  "distanceKm": 3.1,
+  "ascentM": 219,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 494
+    },
+    {
+      "km": 0.3,
+      "elev": 507
+    },
+    {
+      "km": 0.5,
+      "elev": 539
+    },
+    {
+      "km": 0.7,
+      "elev": 581
+    },
+    {
+      "km": 1,
+      "elev": 596
+    },
+    {
+      "km": 1.2,
+      "elev": 612
+    },
+    {
+      "km": 1.4,
+      "elev": 696
+    },
+    {
+      "km": 1.5,
+      "elev": 723
+    },
+    {
+      "km": 1.6,
+      "elev": 701
+    },
+    {
+      "km": 1.8,
+      "elev": 627
+    },
+    {
+      "km": 2.1,
+      "elev": 596
+    },
+    {
+      "km": 2.3,
+      "elev": 588
+    },
+    {
+      "km": 2.5,
+      "elev": 553
+    },
+    {
+      "km": 2.8,
+      "elev": 511
+    },
+    {
+      "km": 3,
+      "elev": 493
+    },
+    {
+      "km": 3.1,
+      "elev": 494
+    }
+  ]
+}
