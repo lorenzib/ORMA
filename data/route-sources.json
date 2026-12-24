@@ -32058,51 +32058,11 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T09:11:00.000Z"
     },
-    "segni-osmcai-702-campo-di-segni": {
-      "url": "https://www.openstreetmap.org/relation/11624159",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Monte Lupone – Campo di Segni",
-      "quote": "Sezione CAI di Colleferro · sentiero 702 · Campo di Segni -Monte Lupone",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
     "segni-osmcai-732-chiesa-di-san-pietro-segni": {
       "url": "https://www.openstreetmap.org/relation/11637035",
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
       "name": "Via Carpinetana, Segni – Chiesa di San Pietro",
       "quote": "Sezione CAI di Colleferro · sentiero 732 · Sentiero Storico via della Mola",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "ciciliano-osmcai-504-santuario-della-mentorella": {
-      "url": "https://www.openstreetmap.org/relation/3159689",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Tre Confini – Santuario della Mentorella",
-      "quote": "CAI Palestrina · sentiero 504 · Santuario della Mentorella (Parcheggio) – Tre Confini - innesto su sentiero 500",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
-      "url": "https://www.openstreetmap.org/relation/3328048",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Via Sacra, Rocca di Papa",
-      "quote": "Parco Regionale dei Castelli Romani · sentiero 509 · Circuito delle Faete",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "nemi-osmcai-511-lago-di-nemi": {
-      "url": "https://www.openstreetmap.org/relation/3328052",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Cappuccini di Albano",
-      "quote": "Parco Regionale dei Castelli Romani · sentiero 511 · Cappuccini di Albano – Lago di Nemi",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "nemi-osmcai-515a-lago-di-nemi": {
-      "url": "https://www.openstreetmap.org/relation/6286433",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Nemi – Lago di Nemi",
-      "quote": "Club Alpino Italiano · sentiero 515A · Lago di Nemi – Nemi",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T09:11:00.000Z"
     },
@@ -32175,14 +32135,6 @@
       "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
       "name": "Posticciola – Forcella di Posta",
       "quote": "Club Alpino Italiano · sentiero 373A · Posticciola – Forcella di Posta",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-21T09:11:00.000Z"
-    },
-    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
-      "url": "https://www.openstreetmap.org/relation/18069721",
-      "publisher": "Club Alpino Italiano (CAI) sections of Abruzzo, Lazio and Molise, waymarked path network, as mapped in OpenStreetMap",
-      "name": "Roccaranieri – Casarini",
-      "quote": "Rete Sentieristica dell'Abbazia di San Salvatore Maggiore · sentiero 01 · Rete Sentieristica Abbazia San Salvatore Maggiore",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T09:11:00.000Z"
     },

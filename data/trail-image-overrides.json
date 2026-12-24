@@ -9610,21 +9610,6 @@
       }
     },
     {
-      "id": "ciciliano-osmcai-504-santuario-della-mentorella",
-      "approvedReviewId": "orma-route-map-ciciliano-osmcai-504-santuario-della-mentorella",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/ciciliano-osmcai-504-santuario-della-mentorella-route-map.jpg",
-        "heroImage": "images/trails/ciciliano-osmcai-504-santuario-della-mentorella-route-map.jpg",
-        "imageAlt": "Route map of Santuario della Mentorella from Tre Confini: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "cimana-cimarte-land-art",
       "approvedReviewId": "orma-route-map-cimana-cimarte-land-art",
       "approvedAt": "2026-12-12T20:00:00.000Z",
@@ -31062,21 +31047,6 @@
       }
     },
     {
-      "id": "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt",
-      "approvedReviewId": "orma-route-map-longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt-route-map.jpg",
-        "heroImage": "images/trails/longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt-route-map.jpg",
-        "imageAlt": "Route map of Casarini from Roccaranieri: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "lorenzago-di-cadore-osmcai-325-passo-mauria",
       "approvedReviewId": "orma-route-map-lorenzago-di-cadore-osmcai-325-passo-mauria",
       "approvedAt": "2026-12-11T14:49:00.000Z",
@@ -32187,36 +32157,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Burgruine_Kh%C3%BCnburg-03-Eingang_Vorhof.jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "nemi-osmcai-511-lago-di-nemi",
-      "approvedReviewId": "orma-route-map-nemi-osmcai-511-lago-di-nemi",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/nemi-osmcai-511-lago-di-nemi-route-map.jpg",
-        "heroImage": "images/trails/nemi-osmcai-511-lago-di-nemi-route-map.jpg",
-        "imageAlt": "Route map of Lago di Nemi loop from Cappuccini di Albano: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "nemi-osmcai-515a-lago-di-nemi",
-      "approvedReviewId": "orma-route-map-nemi-osmcai-515a-lago-di-nemi",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/nemi-osmcai-515a-lago-di-nemi-route-map.jpg",
-        "heroImage": "images/trails/nemi-osmcai-515a-lago-di-nemi-route-map.jpg",
-        "imageAlt": "Route map of Lago di Nemi from Nemi: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
       }
     },
     {
@@ -51827,21 +51767,6 @@
       }
     },
     {
-      "id": "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta",
-      "approvedReviewId": "orma-route-map-rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta-route-map.jpg",
-        "heroImage": "images/trails/rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta-route-map.jpg",
-        "imageAlt": "Route map of Circuito delle Faete loop from Via Sacra, Rocca di Papa: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "rocca-di-papa-osmcai-517-la-forcella",
       "approvedReviewId": "orma-route-map-rocca-di-papa-osmcai-517-la-forcella",
       "approvedAt": "2026-12-21T09:11:00.000Z",
@@ -54573,21 +54498,6 @@
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Schneebedeckter_M%C3%B6serer_See.jpg",
         "imageSourceType": "licensed-source"
-      }
-    },
-    {
-      "id": "segni-osmcai-702-campo-di-segni",
-      "approvedReviewId": "orma-route-map-segni-osmcai-702-campo-di-segni",
-      "approvedAt": "2026-12-21T09:11:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/segni-osmcai-702-campo-di-segni-route-map.jpg",
-        "heroImage": "images/trails/segni-osmcai-702-campo-di-segni-route-map.jpg",
-        "imageAlt": "Route map of Campo di Segni from Monte Lupone: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
       }
     },
     {

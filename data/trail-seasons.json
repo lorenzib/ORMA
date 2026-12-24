@@ -8608,18 +8608,6 @@
         "highPoint": 1749
       }
     },
-    "ciciliano-osmcai-504-santuario-della-mentorella": {
-      "highPoint": 1087,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1087
-      }
-    },
     "cimana-cimarte-land-art": {
       "highPoint": 1217,
       "snow": {
@@ -27291,18 +27279,6 @@
         "highPoint": 1012
       }
     },
-    "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt": {
-      "highPoint": 693,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 693
-      }
-    },
     "lorenzago-di-cadore-osmcai-325-passo-mauria": {
       "highPoint": 1680,
       "snow": {
@@ -28399,30 +28375,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 858
-      }
-    },
-    "nemi-osmcai-511-lago-di-nemi": {
-      "highPoint": 650,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 650
-      }
-    },
-    "nemi-osmcai-515a-lago-di-nemi": {
-      "highPoint": 503,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "occasional",
-        "highPoint": 503
       }
     },
     "neukirchen-trattenbachtal-trattenbachalm": {
@@ -45550,18 +45502,6 @@
         "highPoint": 2094
       }
     },
-    "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta": {
-      "highPoint": 935,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 935
-      }
-    },
     "rocca-di-papa-osmcai-517-la-forcella": {
       "highPoint": 810,
       "snow": {
@@ -48012,18 +47952,6 @@
         ],
         "likelihood": "possible",
         "highPoint": 1342
-      }
-    },
-    "segni-osmcai-702-campo-di-segni": {
-      "highPoint": 1341,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1341
       }
     },
     "segni-osmcai-732-chiesa-di-san-pietro-segni": {

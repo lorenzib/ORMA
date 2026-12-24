@@ -90,86 +90,6 @@ const walks = [
   }
  },
  {
-  "id": "segni-osmcai-702-campo-di-segni",
-  "code": "702",
-  "rel": 11624159,
-  "page": "https://www.openstreetmap.org/relation/11624159",
-  "name": "Campo di Segni from Monte Lupone",
-  "slug": "campo-di-segni-monte-lupone",
-  "gloss": "CAI path 702 from Monte Lupone in the Monti Lepini, up through the woods to Campo di Segni, and back the same way",
-  "pageName": "Monte Lupone – Campo di Segni",
-  "loop": false,
-  "quote": "Sezione CAI di Colleferro · sentiero 702 · Campo di Segni -Monte Lupone",
-  "area": "Monte Lupone – Campo di Segni (Segni, Monti Lepini)",
-  "km1": 3.9,
-  "distance": 7.7,
-  "elevation": 516,
-  "hours": "3.71",
-  "comment": "Communes: Segni. Dog rules: Segni: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 702 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11624159 (ref 702, operator Sezione CAI di Colleferro, sac_scale -), chained 3854 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 504 m up and 12 m down one way, high point 1342 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "The car park at Monte Lupone",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at the car park at Monte Lupone (about 849 m), where CAI path 702 begins.",
-   "sequence": "Follow the red and white signs for CAI path 702 towards Campo di Segni. It reaches Campo di Segni (about 1,342 m) after 3.9 km. Come back the same way.",
-   "switches": "CAI 702 signs from Monte Lupone; on to Campo di Segni; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 702 and Campo di Segni from Monte Lupone, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 702 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Monte Lupone and Campo di Segni; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 516 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 702 (relation 11624159), between Monte Lupone and Campo di Segni, there and back on the same path: 7.7 km with 516 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 89,
-  "heat": "low",
-  "hazards": [
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI path in the Monti Lepini: from Monte Lupone (about 849 m) through the woods to Campo di Segni (about 1,342 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "In Segni the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Monte Lupone: 3.9 km and about 504 m of climbing to Campo di Segni, then the same way back, about 3 h 45 in all, measured by ORMA.",
-  "desc": "CAI path 702 from Monte Lupone through the woods to Campo di Segni at about 1,342 m: 7.7 km there and back with 516 m of climb, about 3 h 45.",
-  "sources": [
-   "Comune di Segni: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   },
-   {
-    "label": "Regione Lazio, DGR 612/2011 (PDF)",
-    "url": "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-702-11624159.gpx",
-   "km": 7.7,
-   "ascent": 516,
-   "time": "3:43"
-  },
-  "itName": "Campo di Segni da Monte Lupone",
-  "it": {
-   "gloss": "il sentiero CAI 702 dal Monte Lupone sui Monti Lepini, su nel bosco fino a Campo di Segni, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 702 dal Monte Lupone nel bosco fino a Campo di Segni a circa 1.342 m: 7,7 km andata e ritorno con 516 m di dislivello, circa 3 h 45.",
-   "tips": "Parti dal Monte Lupone: 3,9 km e circa 504 m di salita fino a Campo di Segni, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero CAI sui Monti Lepini: dal Monte Lupone (circa 849 m) nel bosco fino a Campo di Segni (circa 1.342 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Segni vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Il parcheggio del Monte Lupone",
-   "start": "Parti dal parcheggio del Monte Lupone (circa 849 m), dove inizia il sentiero CAI 702.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 702 in direzione Campo di Segni. Arriva a Campo di Segni (circa 1.342 m) dopo 3,9 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 702 dal Monte Lupone; fino a Campo di Segni; ritorno per la stessa via.",
-   "hazards": [
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
   "id": "segni-osmcai-732-chiesa-di-san-pietro-segni",
   "code": "732",
   "rel": 11637035,
@@ -241,348 +161,6 @@ const walks = [
    "switches": "Segnavia CAI 732 da Via Carpinetana, Segni; oltre Jo Laco; oltre Porta Saracena; fino alla Chiesa di San Pietro; ritorno per la stessa via.",
    "hazards": [
     "Circa 1,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
-  }
- },
- {
-  "id": "ciciliano-osmcai-504-santuario-della-mentorella",
-  "code": "504",
-  "rel": 3159689,
-  "page": "https://www.openstreetmap.org/relation/3159689",
-  "name": "Santuario della Mentorella from Tre Confini",
-  "slug": "santuario-della-mentorella-tre-confini",
-  "gloss": "CAI path 504 from Tre Confini in the Monti Prenestini, up through the woods to Santuario della Mentorella, and back the same way",
-  "pageName": "Tre Confini – Santuario della Mentorella",
-  "loop": false,
-  "quote": "CAI Palestrina · sentiero 504 · Santuario della Mentorella (Parcheggio) – Tre Confini - innesto su sentiero 500",
-  "area": "Tre Confini – Santuario della Mentorella (Ciciliano, Capranica Prenestina, Monti Prenestini)",
-  "km1": 1.5,
-  "distance": 2.9,
-  "elevation": 82,
-  "hours": "0.94",
-  "comment": "Communes: Ciciliano, Capranica Prenestina. Dog rules: Ciciliano: no commune rule found, national rule; Capranica Prenestina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 504 (CAI Palestrina), in no published register: OSM hiking relation 3159689 (ref 504, operator CAI Palestrina, sac_scale -), chained 1451 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 70 m up and 12 m down one way, high point 1090 m. Start access: car park within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "The car park at Tre Confini",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at the car park at Tre Confini (about 1,027 m), where CAI path 504 begins.",
-   "sequence": "Follow the red and white signs for CAI path 504 towards Santuario della Mentorella. It reaches Santuario della Mentorella (about 1,090 m) after 1.5 km. Come back the same way.",
-   "switches": "CAI 504 signs from Tre Confini; on to Santuario della Mentorella; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 504 and Santuario della Mentorella from Tre Confini, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 504 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Tre Confini and Santuario della Mentorella; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.9 km with 82 m of climb, about 0 h 55, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 504 (relation 3159689), between Tre Confini and Santuario della Mentorella, there and back on the same path: 2.9 km with 82 m of climb in all, about 0 h 55 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 93,
-  "heat": "low",
-  "hazards": [
-   "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "From late autumn to spring the path can hold snow and ice"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI path in the Monti Prenestini: from Tre Confini (about 1,027 m) through the woods to Santuario della Mentorella (about 1,090 m).",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "In Ciciliano and Capranica Prenestina the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Tre Confini: 1.5 km and about 70 m of climbing to Santuario della Mentorella, then the same way back, about 0 h 55 in all, measured by ORMA.",
-  "desc": "CAI path 504 from Tre Confini through the woods to Santuario della Mentorella at about 1,090 m: 2.9 km there and back with 82 m of climb, about 0 h 55.",
-  "sources": [
-   "Comune di Ciciliano: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked the comune website's Atti amministrativi generali list (regulations on TOSAP, IUC, videosorveglianza, beni comuni, etc.) and searched for dog ordinances: no polizia urbana/rurale regulation, animal-welfare regulation or dog ordinance online.), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Comune di Capranica Prenestina: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Searched the comune website (documenti e dati, site search 'regolamento' and 'cani'): only a 'Regolamento comunale per l'affidamento dei cani randagi' (stray-dog adoption) and the Fida Pascolo regulation (DCC 44/2018) appear; no polizia urbana/rurale regulation, animal-welfare regulation or dog ordi), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-504-3159689.gpx",
-   "km": 2.9,
-   "ascent": 82,
-   "time": "0:56"
-  },
-  "itName": "Santuario della Mentorella da Tre Confini",
-  "it": {
-   "gloss": "il sentiero CAI 504 da Tre Confini nella zona Monti Prenestini, su nel bosco fino al Santuario della Mentorella, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 504 da Tre Confini nel bosco fino al Santuario della Mentorella a circa 1.090 m: 2,9 km andata e ritorno con 82 m di dislivello, circa 0 h 55.",
-   "tips": "Parti da Tre Confini: 1,5 km e circa 70 m di salita fino al Santuario della Mentorella, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero CAI nella zona Monti Prenestini: da Tre Confini (circa 1.027 m) nel bosco fino al Santuario della Mentorella (circa 1.090 m).",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Ciciliano e Capranica Prenestina vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Il parcheggio di Tre Confini",
-   "start": "Parti dal parcheggio di Tre Confini (circa 1.027 m), dove inizia il sentiero CAI 504.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 504 in direzione del Santuario della Mentorella. Arriva al Santuario della Mentorella (circa 1.090 m) dopo 1,5 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 504 da Tre Confini; fino al Santuario della Mentorella; ritorno per la stessa via.",
-   "hazards": [
-    "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
-   ]
-  }
- },
- {
-  "id": "rocca-di-papa-osmcai-509-rocca-di-papa-via-delle-muretta",
-  "code": "509",
-  "rel": 3328048,
-  "page": "https://www.openstreetmap.org/relation/3328048",
-  "name": "Circuito delle Faete loop from Via Sacra, Rocca di Papa",
-  "slug": "circuito-delle-faete-via-sacra-rocca-di-papa",
-  "gloss": "CAI path 509, a loop from Via Sacra, Rocca di Papa through the woods, past Valle dei Caprari and Colle Iano, and back to the start",
-  "pageName": "Via Sacra, Rocca di Papa",
-  "loop": true,
-  "quote": "Parco Regionale dei Castelli Romani · sentiero 509 · Circuito delle Faete",
-  "area": "Via Sacra, Rocca di Papa (Rocca di Papa, Castelli Romani)",
-  "km1": 7.1,
-  "distance": 7.1,
-  "elevation": 277,
-  "hours": "2.50",
-  "comment": "Communes: Rocca di Papa. Dog rules: Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 775 m of quiet lanes in all; 2.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 509 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 3328048 (ref 509, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 7073 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 277 m up and 270 m down one way, high point 935 m. Start access: public road within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Via Sacra, Rocca di Papa, where CAI path 509 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Via Sacra, Rocca di Papa (about 787 m), where CAI path 509 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 509 towards Rocca di Papa, Via delle Muretta. On the way the path passes Valle dei Caprari after about 0.5 km, Colle Iano after about 1.3 km, La Forcella after about 2.5 km and Maschio delle Faete after about 3.5 km. The path comes back round to Via Sacra, Rocca di Papa after 7.1 km.",
-   "switches": "CAI 509 signs from Via Sacra, Rocca di Papa; past Valle dei Caprari; past Colle Iano; past La Forcella; past Maschio delle Faete; round to Via Sacra, Rocca di Papa."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 509 from Via Sacra, Rocca di Papa, round the loop past Valle dei Caprari and back to Via Sacra, Rocca di Papa, as the CAI path network numbers it.",
-  "shapeNote": "Path 509 is a waymarked loop from Via Sacra, Rocca di Papa kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani); no length, climb or time is published for it. ORMA measured them on its OSM line: 7.1 km with 277 m of climb, about 2 h 30.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 509 (relation 3328048): 7.1 km with 277 m of climb, about 2 h 30 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 93,
-  "heat": "low",
-  "hazards": [
-   "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried",
-   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park",
-   "About 2.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "About 775 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Forest track and mountain path, with stretches of quiet lane",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI loop in the Castelli Romani: from Via Sacra, Rocca di Papa (about 787 m) through the woods, past Valle dei Caprari and Colle Iano,, up to about 935 m, and back to the start.",
-  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
-  "dogNotes": "Keep your dog on a lead: Rocca di Papa’s rules for its communal woods require one, with a muzzle carried. Keep your dog on a lead for the whole walk: the Castelli Romani regional park rules ask for one everywhere in the park.",
-  "tips": "Start at Via Sacra, Rocca di Papa: the loop is 7.1 km with about 277 m of climbing, about 2 h 30 in all, measured by ORMA.",
-  "desc": "CAI path 509, a loop from Via Sacra, Rocca di Papa through the woods: 7.1 km with 277 m of climb, about 2 h 30.",
-  "sources": [
-   "Regolamento per la disciplina dell'accesso ed utilizzo dei boschi di proprietà comunale (DCC n. 33 of 7/10/2021). Per art. 1 it applies to all commune-owned woods, mostly chestnut coppice in the Castelli Romani park, as mapped in the Piano di Assestamento. Art. 13 'Conduzione dei cani' c.1: 'Tutti i cani devono essere condotti al guinzaglio con l'obbligo del proprietario di portare con sé una museruola da far indossare all'animale in caso si evidenzi un pericolo per l'incolumità pubblica o privata.' This is a lead rule for the communal woods, not the whole commune. The muzzle must be carried, not worn. The PDF is hosted on parchilazio.it, the regional parks site. The commune's Halley transparency portal loads by script and could not be read, so no polizia urbana or animal-welfare regulation was checked. Rocca di Papa also lies largely inside the Parco dei Castelli Romani (park Regolamento Art. 58: lead everywhere in the park).",
-   "Lead everywhere in the park. 'Piano del Parco dei Castelli Romani - Adeguamento alla L.R. 29/97 - Regolamento', Art. 58 'Introduzione e conduzione di cani': 'E’ vietato introdurre e condurre cani senza guinzaglio all’interno del Parco. Fanno eccezione al divieto di cui al precedente comma, i cani del soccorso, di servizio alle forze dell’ordine e per la guida di non vedenti. Analoga deroga vale nel caso di cani utilizzati per il pascolo di greggi ed armenti, purché sotto il costante e diretto controllo del loro conduttore e muniti di collare.' No lead length, no muzzle. The document cites park acts of 2007 (e.g. Deliberazione del Consiglio Direttivo n. 37 of 28 Aug 2007) but carries no adoption/approval date itself; regional approval of the plan was not confirmed. The founding law L.R. 13 gennaio 1984 n. 2 has no dog clause."
-  ],
-  "links": [
-   {
-    "label": "Rocca di Papa – Regolamento accesso e utilizzo boschi comunali (DCC 33/2021)",
-    "url": "https://www.parchilazio.it/documenti/schede/regolamentoaccessoboschi.pdf"
-   },
-   {
-    "label": "Parco dei Castelli Romani – Regolamento (Piano del Parco, adeguamento L.R. 29/97)",
-    "url": "https://www.parchilazio.it/documenti/schede/regolamento2.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-509-3328048.gpx",
-   "km": 7.1,
-   "ascent": 277,
-   "time": "2:30"
-  },
-  "itName": "Anello Circuito delle Faete da Via Sacra, Rocca di Papa",
-  "it": {
-   "gloss": "il sentiero CAI 509, un anello da Via Sacra, Rocca di Papa nel bosco, oltre la Valle dei Caprari e oltre il Colle Iano, e ritorno alla partenza",
-   "desc": "Il sentiero CAI 509, un anello da Via Sacra, Rocca di Papa nel bosco: 7,1 km con 277 m di dislivello, circa 2 h 30.",
-   "tips": "Parti da Via Sacra, Rocca di Papa: l’anello misura 7,1 km con circa 277 m di salita, circa 2 h 30 in tutto, misurate da ORMA.",
-   "terrainType": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo anello CAI nella zona Castelli Romani: da Via Sacra, Rocca di Papa (circa 787 m) nel bosco, oltre la Valle dei Caprari e oltre il Colle Iano,, fino a circa 935 m, e ritorno alla partenza.",
-   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane al guinzaglio: il regolamento dei boschi comunali di Rocca di Papa lo richiede, con la museruola al seguito. Tieni il cane al guinzaglio per tutto il percorso: il regolamento del Parco regionale dei Castelli Romani lo chiede in tutto il parco.",
-   "startLabel": "Via Sacra, Rocca di Papa, dove inizia il sentiero CAI 509",
-   "start": "Parti da Via Sacra, Rocca di Papa (circa 787 m), dove il sentiero CAI 509 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 509 in direzione Rocca di Papa, Via delle Muretta. Lungo il percorso il sentiero passa per la Valle dei Caprari dopo circa 0,5 km, per il Colle Iano dopo circa 1,3 km, per La Forcella dopo circa 2,5 km e per Maschio delle Faete dopo circa 3,5 km. Il sentiero torna a Via Sacra, Rocca di Papa dopo 7,1 km.",
-   "switches": "Segnavia CAI 509 da Via Sacra, Rocca di Papa; oltre la Valle dei Caprari; oltre il Colle Iano; oltre La Forcella; oltre Maschio delle Faete; giro fino a Via Sacra, Rocca di Papa.",
-   "hazards": [
-    "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito",
-    "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
-    "Circa 2,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Circa 775 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
-  }
- },
- {
-  "id": "nemi-osmcai-511-lago-di-nemi",
-  "code": "511",
-  "rel": 3328052,
-  "page": "https://www.openstreetmap.org/relation/3328052",
-  "name": "Lago di Nemi loop from Cappuccini di Albano",
-  "slug": "lago-di-nemi-cappuccini-di-albano",
-  "gloss": "CAI path 511, a loop from Cappuccini di Albano through the woods, past Il sassone and Fontana Tempesta, and back to the start",
-  "pageName": "Cappuccini di Albano",
-  "loop": true,
-  "quote": "Parco Regionale dei Castelli Romani · sentiero 511 · Cappuccini di Albano – Lago di Nemi",
-  "area": "Cappuccini di Albano (Nemi, Rocca di Papa, Albano Laziale, Castelli Romani)",
-  "km1": 6.7,
-  "distance": 6.7,
-  "elevation": 201,
-  "hours": "2.25",
-  "comment": "Communes: Nemi, Rocca di Papa, Albano Laziale. Dog rules: Nemi: no commune rule found, national rule; Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Albano Laziale: commune lead rule only on streets and in public places, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 1.4 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 511 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 3328052 (ref 511, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 6712 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 201 m up and 242 m down one way, high point 650 m. Start access: public road within 200 m (OSM). Shade 99% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Cappuccini di Albano, where CAI path 511 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Cappuccini di Albano (about 514 m), where CAI path 511 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 511 towards Lago di Nemi. On the way the path passes Il sassone after about 0.9 km, Fontana Tempesta after about 1.5 km, Discesa in salita after about 3.2 km and Alcova rupestre after about 3.8 km. The path comes back round to Cappuccini di Albano after 6.7 km.",
-   "switches": "CAI 511 signs from Cappuccini di Albano; past Il sassone; past Fontana Tempesta; past Discesa in salita; past Alcova rupestre; round to Cappuccini di Albano."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 511 from Cappuccini di Albano, round the loop past Il sassone and back to Cappuccini di Albano, as the CAI path network numbers it.",
-  "shapeNote": "Path 511 is a waymarked loop from Cappuccini di Albano kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani); no length, climb or time is published for it. ORMA measured them on its OSM line: 6.7 km with 201 m of climb, about 2 h 15.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 511 (relation 3328052): 6.7 km with 201 m of climb, about 2 h 15 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 99,
-  "heat": "low",
-  "hazards": [
-   "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried",
-   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park",
-   "About 1.4 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI loop in the Castelli Romani: from Cappuccini di Albano (about 514 m) through the woods, past Il sassone and Fontana Tempesta,, up to about 650 m, and back to the start.",
-  "waterDesc": "OpenStreetMap shows fountains at about 6.6 and 6.7 km from the start; check they are flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "Keep your dog on a lead: Rocca di Papa’s rules for its communal woods require one, with a muzzle carried. Keep your dog on a lead for the whole walk: the Castelli Romani regional park rules ask for one everywhere in the park.",
-  "tips": "Start at Cappuccini di Albano: the loop is 6.7 km with about 201 m of climbing, about 2 h 15 in all, measured by ORMA.",
-  "desc": "CAI path 511, a loop from Cappuccini di Albano through the woods: 6.7 km with 201 m of climb, about 2 h 15.",
-  "sources": [
-   "Comune di Nemi: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked Halley Amministrazione trasparente 'REGOLAMENTI' (category 138: contributi, videosorveglianza, NCC, contabilità, canone unico) and 'Atti generali' (only Regolamento Edilizio 2006), plus web searches: no polizia urbana, animal regulation or dog ordinance published. (Nemi lies in the Parco dei), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Regolamento per la disciplina dell'accesso ed utilizzo dei boschi di proprietà comunale (DCC n. 33 of 7/10/2021). Per art. 1 it applies to all commune-owned woods, mostly chestnut coppice in the Castelli Romani park, as mapped in the Piano di Assestamento. Art. 13 'Conduzione dei cani' c.1: 'Tutti i cani devono essere condotti al guinzaglio con l'obbligo del proprietario di portare con sé una museruola da far indossare all'animale in caso si evidenzi un pericolo per l'incolumità pubblica o privata.' This is a lead rule for the communal woods, not the whole commune. The muzzle must be carried, not worn. The PDF is hosted on parchilazio.it, the regional parks site. The commune's Halley transparency portal loads by script and could not be read, so no polizia urbana or animal-welfare regulation was checked. Rocca di Papa also lies largely inside the Parco dei Castelli Romani (park Regolamento Art. 58: lead everywhere in the park).",
-   "Regolamento per la detenzione e tutela degli animali (DCC n. 75 del 26/11/2003), Art. 21 'Accesso ai giardini, parchi ed aree pubbliche': dogs may enter 'tutte le aree pubbliche e di uso pubblico compresi i giardini e i parchi' and 'E' fatto obbligo di utilizzare il guinzaglio e, ove sia necessario, anche l'apposita museruola qualora gli animali possano determinare danni o disturbo agli altri frequentatori'; dogs banned from children's play areas. The wording 'aree pubbliche e di uso pubblico' is ambiguous (could reach public tracks), but it does not say 'su tutto il territorio comunale', so it is treated as town/public places. Muzzle only 'ove sia necessario'. The older Regolamento Comunale di Polizia Urbana (undated, pre-1981) Art. 21 bans dogs in public avenues and gardens 'se non a guinzaglio con museruola' and Art. 35 forbids 'far vagare cani non muniti di museruola' (hunting dogs exempt 'nelle vie di campagna' during the season); this is about roaming dogs, superseded in practice by the 2003 rules. Ordinanza sindacale n. 140 del 27/07/2026 (lead max 1.50 m + muzzle carried) only covered centro storico streets on 30 Jul-2 Aug 2026, expired.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Lead everywhere in the park. 'Piano del Parco dei Castelli Romani - Adeguamento alla L.R. 29/97 - Regolamento', Art. 58 'Introduzione e conduzione di cani': 'E’ vietato introdurre e condurre cani senza guinzaglio all’interno del Parco. Fanno eccezione al divieto di cui al precedente comma, i cani del soccorso, di servizio alle forze dell’ordine e per la guida di non vedenti. Analoga deroga vale nel caso di cani utilizzati per il pascolo di greggi ed armenti, purché sotto il costante e diretto controllo del loro conduttore e muniti di collare.' No lead length, no muzzle. The document cites park acts of 2007 (e.g. Deliberazione del Consiglio Direttivo n. 37 of 28 Aug 2007) but carries no adoption/approval date itself; regional approval of the plan was not confirmed. The founding law L.R. 13 gennaio 1984 n. 2 has no dog clause."
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   },
-   {
-    "label": "Rocca di Papa – Regolamento accesso e utilizzo boschi comunali (DCC 33/2021)",
-    "url": "https://www.parchilazio.it/documenti/schede/regolamentoaccessoboschi.pdf"
-   },
-   {
-    "label": "Albano Laziale: Regolamento detenzione e tutela degli animali (DCC 75/2003)",
-    "url": "https://comune.albanolaziale.rm.it/wp-content/uploads/2024/01/regolamento_animalid9e1.pdf"
-   },
-   {
-    "label": "Parco dei Castelli Romani – Regolamento (Piano del Parco, adeguamento L.R. 29/97)",
-    "url": "https://www.parchilazio.it/documenti/schede/regolamento2.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-511-3328052.gpx",
-   "km": 6.7,
-   "ascent": 201,
-   "time": "2:15"
-  },
-  "itName": "Anello Lago di Nemi da Cappuccini di Albano",
-  "it": {
-   "gloss": "il sentiero CAI 511, un anello da Cappuccini di Albano nel bosco, oltre Il sassone e oltre la Fontana Tempesta, e ritorno alla partenza",
-   "desc": "Il sentiero CAI 511, un anello da Cappuccini di Albano nel bosco: 6,7 km con 201 m di dislivello, circa 2 h 15.",
-   "tips": "Parti da Cappuccini di Albano: l’anello misura 6,7 km con circa 201 m di salita, circa 2 h 15 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo anello CAI nella zona Castelli Romani: da Cappuccini di Albano (circa 514 m) nel bosco, oltre Il sassone e oltre la Fontana Tempesta,, fino a circa 650 m, e ritorno alla partenza.",
-   "waterDesc": "OpenStreetMap indica fontane a circa 6,6 e 6,7 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane al guinzaglio: il regolamento dei boschi comunali di Rocca di Papa lo richiede, con la museruola al seguito. Tieni il cane al guinzaglio per tutto il percorso: il regolamento del Parco regionale dei Castelli Romani lo chiede in tutto il parco.",
-   "startLabel": "Cappuccini di Albano, dove inizia il sentiero CAI 511",
-   "start": "Parti da Cappuccini di Albano (circa 514 m), dove il sentiero CAI 511 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 511 in direzione del Lago di Nemi. Lungo il percorso il sentiero passa per Il sassone dopo circa 0,9 km, per la Fontana Tempesta dopo circa 1,5 km, per Discesa in salita dopo circa 3,2 km e per Alcova rupestre dopo circa 3,8 km. Il sentiero torna a Cappuccini di Albano dopo 6,7 km.",
-   "switches": "Segnavia CAI 511 da Cappuccini di Albano; oltre Il sassone; oltre la Fontana Tempesta; oltre Discesa in salita; oltre Alcova rupestre; giro fino a Cappuccini di Albano.",
-   "hazards": [
-    "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito",
-    "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
-    "Circa 1,4 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa"
-   ]
-  }
- },
- {
-  "id": "nemi-osmcai-515a-lago-di-nemi",
-  "code": "515A",
-  "rel": 6286433,
-  "page": "https://www.openstreetmap.org/relation/6286433",
-  "name": "Lago di Nemi from Nemi",
-  "slug": "lago-di-nemi-nemi",
-  "gloss": "CAI path 515A from Nemi in the Castelli Romani, up through woods and open meadows to Lago di Nemi, and back the same way",
-  "pageName": "Nemi – Lago di Nemi",
-  "loop": false,
-  "quote": "Club Alpino Italiano · sentiero 515A · Lago di Nemi – Nemi",
-  "area": "Nemi – Lago di Nemi (Nemi, Castelli Romani)",
-  "km1": 1.1,
-  "distance": 2.2,
-  "elevation": 167,
-  "hours": "1.17",
-  "comment": "Communes: Nemi. Dog rules: Nemi: no commune rule found, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 794 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 515A (Club Alpino Italiano), in no published register: OSM hiking relation 6286433 (ref 515A, operator Club Alpino Italiano, sac_scale -), chained 1099 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 167 m up and 0 m down one way, high point 517 m. Start access: public road within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Nemi, where CAI path 515A begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Nemi (about 342 m), where CAI path 515A begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 515A towards Lago di Nemi. It reaches Lago di Nemi (about 517 m) after 1.1 km. Come back the same way.",
-   "switches": "CAI 515A signs from Nemi; on to Lago di Nemi; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 515A and Lago di Nemi from Nemi, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 515A is a waymarked path kept by the Club Alpino Italiano (CAI), between Nemi and Lago di Nemi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.2 km with 167 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 515A (relation 6286433), between Nemi and Lago di Nemi, there and back on the same path: 2.2 km with 167 m of climb in all, about 1 h 10 (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 43,
-  "heat": "moderate",
-  "hazards": [
-   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park",
-   "About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
-   "About 794 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Mountain path through woods and meadows, with stretches of quiet lane",
-  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
-  "terrainDesc": "A quiet CAI path in the Castelli Romani: from Nemi (about 342 m) through woods and open meadows to Lago di Nemi (about 517 m).",
-  "waterDesc": "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "Keep your dog on a lead for the whole walk: the Castelli Romani regional park rules ask for one everywhere in the park.",
-  "tips": "Start at Nemi: 1.1 km and about 167 m of climbing to Lago di Nemi, then the same way back, about 1 h 10 in all, measured by ORMA.",
-  "desc": "CAI path 515A from Nemi through woods and open meadows to Lago di Nemi at about 517 m: 2.2 km there and back with 167 m of climb, about 1 h 10.",
-  "sources": [
-   "Comune di Nemi: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked Halley Amministrazione trasparente 'REGOLAMENTI' (category 138: contributi, videosorveglianza, NCC, contabilità, canone unico) and 'Atti generali' (only Regolamento Edilizio 2006), plus web searches: no polizia urbana, animal regulation or dog ordinance published. (Nemi lies in the Parco dei), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Lead everywhere in the park. 'Piano del Parco dei Castelli Romani - Adeguamento alla L.R. 29/97 - Regolamento', Art. 58 'Introduzione e conduzione di cani': 'E’ vietato introdurre e condurre cani senza guinzaglio all’interno del Parco. Fanno eccezione al divieto di cui al precedente comma, i cani del soccorso, di servizio alle forze dell’ordine e per la guida di non vedenti. Analoga deroga vale nel caso di cani utilizzati per il pascolo di greggi ed armenti, purché sotto il costante e diretto controllo del loro conduttore e muniti di collare.' No lead length, no muzzle. The document cites park acts of 2007 (e.g. Deliberazione del Consiglio Direttivo n. 37 of 28 Aug 2007) but carries no adoption/approval date itself; regional approval of the plan was not confirmed. The founding law L.R. 13 gennaio 1984 n. 2 has no dog clause."
-  ],
-  "links": [
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   },
-   {
-    "label": "Parco dei Castelli Romani – Regolamento (Piano del Parco, adeguamento L.R. 29/97)",
-    "url": "https://www.parchilazio.it/documenti/schede/regolamento2.pdf"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-515A-6286433.gpx",
-   "km": 2.2,
-   "ascent": 167,
-   "time": "1:10"
-  },
-  "itName": "Lago di Nemi da Nemi",
-  "it": {
-   "gloss": "il sentiero CAI 515A da Nemi nella zona Castelli Romani, su tra boschi e prati aperti fino al Lago di Nemi, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 515A da Nemi tra boschi e prati aperti fino al Lago di Nemi a circa 517 m: 2,2 km andata e ritorno con 167 m di dislivello, circa 1 h 10.",
-   "tips": "Parti da Nemi: 1,1 km e circa 167 m di salita fino al Lago di Nemi, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
-   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
-   "terrainDesc": "Un tranquillo sentiero CAI nella zona Castelli Romani: da Nemi (circa 342 m) tra boschi e prati aperti fino al Lago di Nemi (circa 517 m).",
-   "waterDesc": "OpenStreetMap indica una fontana a circa 0,1 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "Tieni il cane al guinzaglio per tutto il percorso: il regolamento del Parco regionale dei Castelli Romani lo chiede in tutto il parco.",
-   "startLabel": "Nemi, dove inizia il sentiero CAI 515A",
-   "start": "Parti da Nemi (circa 342 m), dove il sentiero CAI 515A inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 515A in direzione del Lago di Nemi. Arriva al Lago di Nemi (circa 517 m) dopo 1,1 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 515A da Nemi; fino al Lago di Nemi; ritorno per la stessa via.",
-   "hazards": [
-    "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
-    "Circa 0,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
-    "Circa 794 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
    ]
   }
  },
@@ -1294,86 +872,6 @@ const walks = [
   }
  },
  {
-  "id": "longone-sabino-osmcai-01-panorama-dai-casarini-su-calcariola-e-la-valle-del-salt",
-  "code": "01",
-  "rel": 18069721,
-  "page": "https://www.openstreetmap.org/relation/18069721",
-  "name": "Casarini from Roccaranieri",
-  "slug": "casarini-roccaranieri",
-  "gloss": "CAI path 01 from Roccaranieri in the Valle del Turano, up through the woods, past Ripone del riparo and La Grotta di Feliciano, to Casarini, and back the same way",
-  "pageName": "Roccaranieri – Casarini",
-  "loop": false,
-  "quote": "Rete Sentieristica dell'Abbazia di San Salvatore Maggiore · sentiero 01 · Rete Sentieristica Abbazia San Salvatore Maggiore",
-  "area": "Roccaranieri – Casarini (Longone Sabino, Rieti, Valle del Turano)",
-  "km1": 2.2,
-  "distance": 4.4,
-  "elevation": 270,
-  "hours": "1.99",
-  "comment": "Communes: Longone Sabino, Rieti. Dog rules: Longone Sabino: commune lead rule only on streets and in public places, national rule; Rieti: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 244 m of quiet lanes in all; no T2 or harder grade. CAI path 01 (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), in no published register: OSM hiking relation 18069721 (ref 01, operator Rete Sentieristica dell'Abbazia di San Salvatore Maggiore, sac_scale -), chained 2205 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 270 m up and 0 m down one way, high point 691 m. Start access: public road within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
-  "startLabel": "Roccaranieri, where CAI path 01 begins",
-  "guidance": {
-   "mode": "landmarks",
-   "start": "Start at Roccaranieri (about 421 m), where CAI path 01 begins by the road; park with care where parking is allowed.",
-   "sequence": "Follow the red and white signs for CAI path 01 towards Casarini. On the way the path passes Ripone del riparo after about 1.0 km and La Grotta di Feliciano after about 1.6 km. It reaches Casarini (about 689 m) after 2.2 km. Come back the same way.",
-   "switches": "CAI 01 signs from Roccaranieri; past Ripone del riparo; past La Grotta di Feliciano; on to Casarini; back the same way."
-  },
-  "routeNumbers": "Follow the red and white signs for CAI path 01 and Casarini from Roccaranieri, as the CAI path network numbers it, and come back the same way.",
-  "shapeNote": "Path 01 is a waymarked path kept by the Club Alpino Italiano (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), between Roccaranieri and Casarini; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 270 m of climb, about 2 h, all measured by ORMA on its OSM line.",
-  "elevationText": "Measured by ORMA on the OSM line of CAI path 01 (relation 18069721), between Roccaranieri and Casarini, there and back on the same path: 4.4 km with 270 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466).",
-  "photo": null,
-  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
-  "shade": 84,
-  "heat": "low",
-  "hazards": [
-   "About 244 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
-  ],
-  "terrainType": "Woodland path",
-  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
-  "terrainDesc": "A quiet CAI path in the Valle del Turano: from Roccaranieri (about 421 m) through the woods, past Ripone del riparo and La Grotta di Feliciano, to Casarini (about 689 m).",
-  "waterDesc": "OpenStreetMap shows fountains at about 1.9 and 2.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
-  "dogNotes": "In Longone Sabino and Rieti the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
-  "tips": "Start at Roccaranieri: 2.2 km and about 270 m of climbing to Casarini, then the same way back, about 2 h in all, measured by ORMA.",
-  "desc": "CAI path 01 from Roccaranieri through the woods, past Ripone del riparo and La Grotta di Feliciano, to Casarini at about 689 m: 4.4 km there and back with 270 m of climb, about 2 h.",
-  "sources": [
-   "Commune notice 'Obbligo corretta conduzione di animali' (19 Jul 2024) summarising Ordinanza n. 12/2024 of 17/07/2024: \"si ordina a tutti i proprietari e conduttori di cani, nell'accompagnare gli stessi su strade e luoghi pubblici o aperti al pubblico e nelle aree attrezzate adibite al gioco dei bimbi, che devono sempre essere condotti al guinzaglio e, se di taglia grossa o media o di indole mordace, muniti di museruola.\" Wording is 'strade e luoghi pubblici o aperti al pubblico' (ambiguous, no 'tutto il territorio'), so town_only. Muzzle must be worn by medium/large or biting dogs. The attached ordinance PDF (Ord.-12.24.pdf) is a scan with no text layer; quote is from the commune's own notice page. No polizia urbana/rurale or animal regulation found online.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
-   "Comune di Rieti: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
-  ],
-  "links": [
-   {
-    "label": "Comune di Longone Sabino – Ordinanza n. 12/2024 (conduzione cani)",
-    "url": "https://www.comune.longonesabino.ri.it/novita/obbligo-corretta-conduzione-di-animali/"
-   },
-   {
-    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
-    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
-   }
-  ],
-  "line": {
-   "guidefile": "osm-south-cai-4/osm-01-18069721.gpx",
-   "km": 4.4,
-   "ascent": 270,
-   "time": "1:59"
-  },
-  "itName": "Casarini da Roccaranieri",
-  "it": {
-   "gloss": "il sentiero CAI 01 da Roccaranieri in Valle del Turano, su nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Casarini, e ritorno per la stessa via",
-   "desc": "Il sentiero CAI 01 da Roccaranieri nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Casarini a circa 689 m: 4,4 km andata e ritorno con 270 m di dislivello, circa 2 h.",
-   "tips": "Parti da Roccaranieri: 2,2 km e circa 270 m di salita fino a Casarini, poi ritorno per la stessa via, circa 2 h in tutto, misurate da ORMA.",
-   "terrainType": "Sentiero nel bosco",
-   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
-   "terrainDesc": "Un tranquillo sentiero CAI in Valle del Turano: da Roccaranieri (circa 421 m) nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Casarini (circa 689 m).",
-   "waterDesc": "OpenStreetMap indica fontane a circa 1,9 e 2,2 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
-   "dogNotes": "A Longone Sabino e Rieti vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
-   "startLabel": "Roccaranieri, dove inizia il sentiero CAI 01",
-   "start": "Parti da Roccaranieri (circa 421 m), dove il sentiero CAI 01 inizia vicino alla strada; parcheggia con cura dove è consentito.",
-   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 01 in direzione Casarini. Lungo il percorso il sentiero passa per Ripone del riparo dopo circa 1,0 km e per La Grotta di Feliciano dopo circa 1,6 km. Arriva a Casarini (circa 689 m) dopo 2,2 km. Torna per la stessa via.",
-   "switches": "Segnavia CAI 01 da Roccaranieri; oltre Ripone del riparo; oltre La Grotta di Feliciano; fino a Casarini; ritorno per la stessa via.",
-   "hazards": [
-    "Circa 244 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
-   ]
-  }
- },
- {
   "id": "pescorocchiano-osmcai-479c-loc-colle-d-alessio",
   "code": "479C",
   "rel": 13895667,
@@ -1443,6 +941,422 @@ const walks = [
    "switches": "Segnavia CAI 479C da Canale; fino a Colle d'Alessio; ritorno per la stessa via.",
    "hazards": []
   }
+ },
+ {
+  "id": "segni-osmcai-702-monte-lupone",
+  "code": "702",
+  "rel": 11624159,
+  "page": "https://www.openstreetmap.org/relation/11624159",
+  "name": "Monte Lupone from Campo di Segni",
+  "slug": "monte-lupone-campo-di-segni",
+  "gloss": "CAI path 702 from Campo di Segni in the Monti Lepini, up through the woods to Monte Lupone, and back the same way",
+  "pageName": "Campo di Segni – Monte Lupone",
+  "loop": false,
+  "quote": "Sezione CAI di Colleferro · sentiero 702 · Campo di Segni -Monte Lupone",
+  "area": "Campo di Segni – Monte Lupone (Segni, Monti Lepini)",
+  "km1": 3.9,
+  "distance": 7.7,
+  "elevation": 516,
+  "hours": "3.71",
+  "comment": "Communes: Segni. Dog rules: Segni: no commune rule found, national rule; N2000 Lazio/Molise: no walker dog rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; no T2 or harder grade. CAI path 702 (Sezione CAI di Colleferro), in no published register: OSM hiking relation 11624159 (ref 702, operator Sezione CAI di Colleferro, sac_scale -), chained 3854 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 504 m up and 12 m down one way, high point 1342 m. Start access: car park within 200 m (OSM). Shade 89% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "The car park at Campo di Segni",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at the car park at Campo di Segni (about 849 m), where CAI path 702 begins.",
+   "sequence": "Follow the red and white signs for CAI path 702 towards Monte Lupone. It reaches Monte Lupone (about 1,342 m) after 3.9 km. Come back the same way.",
+   "switches": "CAI 702 signs from Campo di Segni; on to Monte Lupone; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 702 and Monte Lupone from Campo di Segni, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 702 is a waymarked path kept by the Club Alpino Italiano (Sezione CAI di Colleferro), between Campo di Segni and Monte Lupone; no length, climb or time is published for it. ORMA walks it there and back on the same path: 7.7 km with 516 m of climb, about 3 h 45, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 702 (relation 11624159), between Campo di Segni and Monte Lupone, there and back on the same path: 7.7 km with 516 m of climb in all, about 3 h 45 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 89,
+  "heat": "low",
+  "hazards": [
+   "From late autumn to spring the path can hold snow and ice"
+  ],
+  "terrainType": "Woodland path",
+  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
+  "terrainDesc": "A quiet CAI path in the Monti Lepini: from Campo di Segni (about 849 m) through the woods to Monte Lupone (about 1,342 m).",
+  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+  "dogNotes": "In Segni the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+  "tips": "Start at Campo di Segni: 3.9 km and about 504 m of climbing to Monte Lupone, then the same way back, about 3 h 45 in all, measured by ORMA.",
+  "desc": "CAI path 702 from Campo di Segni through the woods to Monte Lupone at about 1,342 m: 7.7 km there and back with 516 m of climb, about 3 h 45.",
+  "sources": [
+   "Comune di Segni: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Natura 2000: the line crosses IT6030043 Monti Lepini; Lazio’s conservation measures (DGR 612/2011 and the 2016 site measures) and Molise’s Matese ZSC measures (DGR 536/2017) set no dog rule for walkers (only hunting-dog training limits)"
+  ],
+  "links": [
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   },
+   {
+    "label": "Regione Lazio, DGR 612/2011 (PDF)",
+    "url": "https://www.regione.lazio.it/sites/default/files/documentazione/AMB_DGR_612_16_12_2011.pdf"
+   }
+  ],
+  "line": {
+   "guidefile": "fix-4/osm-702-11624159.gpx",
+   "km": 7.7,
+   "ascent": 516,
+   "time": "3:43"
+  },
+  "itName": "Monte Lupone da Campo di Segni",
+  "it": {
+   "gloss": "il sentiero CAI 702 da Campo di Segni sui Monti Lepini, su nel bosco fino al Monte Lupone, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 702 da Campo di Segni nel bosco fino al Monte Lupone a circa 1.342 m: 7,7 km andata e ritorno con 516 m di dislivello, circa 3 h 45.",
+   "tips": "Parti da Campo di Segni: 3,9 km e circa 504 m di salita fino al Monte Lupone, poi ritorno per la stessa via, circa 3 h 45 in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero nel bosco",
+   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+   "terrainDesc": "Un tranquillo sentiero CAI sui Monti Lepini: da Campo di Segni (circa 849 m) nel bosco fino al Monte Lupone (circa 1.342 m).",
+   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
+   "dogNotes": "A Segni vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
+   "startLabel": "Il parcheggio di Campo di Segni",
+   "start": "Parti dal parcheggio di Campo di Segni (circa 849 m), dove inizia il sentiero CAI 702.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 702 in direzione del Monte Lupone. Arriva al Monte Lupone (circa 1.342 m) dopo 3,9 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 702 da Campo di Segni; fino al Monte Lupone; ritorno per la stessa via.",
+   "hazards": [
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
+   ]
+  }
+ },
+ {
+  "id": "ciciliano-osmcai-504-tre-confini",
+  "code": "504",
+  "rel": 3159689,
+  "page": "https://www.openstreetmap.org/relation/3159689",
+  "name": "Tre Confini from Santuario della Mentorella",
+  "slug": "tre-confini-santuario-della-mentorella",
+  "gloss": "CAI path 504 from Santuario della Mentorella in the Monti Prenestini, up through the woods to Tre Confini, and back the same way",
+  "pageName": "Santuario della Mentorella – Tre Confini",
+  "loop": false,
+  "quote": "CAI Palestrina · sentiero 504 · Santuario della Mentorella (Parcheggio) – Tre Confini - innesto su sentiero 500",
+  "area": "Santuario della Mentorella – Tre Confini (Ciciliano, Capranica Prenestina, Monti Prenestini)",
+  "km1": 1.5,
+  "distance": 2.9,
+  "elevation": 82,
+  "hours": "0.94",
+  "comment": "Communes: Ciciliano, Capranica Prenestina. Dog rules: Ciciliano: no commune rule found, national rule; Capranica Prenestina: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 504 (CAI Palestrina), in no published register: OSM hiking relation 3159689 (ref 504, operator CAI Palestrina, sac_scale -), chained 1451 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 70 m up and 12 m down one way, high point 1090 m. Start access: car park within 200 m (OSM). Shade 93% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "The car park at Santuario della Mentorella",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at the car park at Santuario della Mentorella (about 1,027 m), where CAI path 504 begins.",
+   "sequence": "Follow the red and white signs for CAI path 504 towards Tre Confini. It reaches Tre Confini (about 1,090 m) after 1.5 km. Come back the same way.",
+   "switches": "CAI 504 signs from Santuario della Mentorella; on to Tre Confini; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 504 and Tre Confini from Santuario della Mentorella, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 504 is a waymarked path kept by the Club Alpino Italiano (CAI Palestrina), between Santuario della Mentorella and Tre Confini; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.9 km with 82 m of climb, about 0 h 55, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 504 (relation 3159689), between Santuario della Mentorella and Tre Confini, there and back on the same path: 2.9 km with 82 m of climb in all, about 0 h 55 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 93,
+  "heat": "low",
+  "hazards": [
+   "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
+   "From late autumn to spring the path can hold snow and ice"
+  ],
+  "terrainType": "Woodland path",
+  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
+  "terrainDesc": "A quiet CAI path in the Monti Prenestini: from Santuario della Mentorella (about 1,027 m) through the woods to Tre Confini (about 1,090 m).",
+  "waterDesc": "No fountain or spring is mapped on the way: bring water and a bowl for your dog.",
+  "dogNotes": "In Ciciliano and Capranica Prenestina the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+  "tips": "Start at Santuario della Mentorella: 1.5 km and about 70 m of climbing to Tre Confini, then the same way back, about 0 h 55 in all, measured by ORMA.",
+  "desc": "CAI path 504 from Santuario della Mentorella through the woods to Tre Confini at about 1,090 m: 2.9 km there and back with 82 m of climb, about 0 h 55.",
+  "sources": [
+   "Comune di Ciciliano: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked the comune website's Atti amministrativi generali list (regulations on TOSAP, IUC, videosorveglianza, beni comuni, etc.) and searched for dog ordinances: no polizia urbana/rurale regulation, animal-welfare regulation or dog ordinance online.), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Comune di Capranica Prenestina: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Searched the comune website (documenti e dati, site search 'regolamento' and 'cani'): only a 'Regolamento comunale per l'affidamento dei cani randagi' (stray-dog adoption) and the Fida Pascolo regulation (DCC 44/2018) appear; no polizia urbana/rurale regulation, animal-welfare regulation or dog ordi), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
+  ],
+  "links": [
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   }
+  ],
+  "line": {
+   "guidefile": "fix-4/osm-504-3159689.gpx",
+   "km": 2.9,
+   "ascent": 82,
+   "time": "0:56"
+  },
+  "itName": "Tre Confini da Santuario della Mentorella",
+  "it": {
+   "gloss": "il sentiero CAI 504 dal Santuario della Mentorella nella zona Monti Prenestini, su nel bosco fino a Tre Confini, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 504 dal Santuario della Mentorella nel bosco fino a Tre Confini a circa 1.090 m: 2,9 km andata e ritorno con 82 m di dislivello, circa 0 h 55.",
+   "tips": "Parti dal Santuario della Mentorella: 1,5 km e circa 70 m di salita fino a Tre Confini, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero nel bosco",
+   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+   "terrainDesc": "Un tranquillo sentiero CAI nella zona Monti Prenestini: dal Santuario della Mentorella (circa 1.027 m) nel bosco fino a Tre Confini (circa 1.090 m).",
+   "waterDesc": "Lungo il percorso non risultano fontane o sorgenti: porta acqua e una ciotola per il cane.",
+   "dogNotes": "A Ciciliano e Capranica Prenestina vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
+   "startLabel": "Il parcheggio del Santuario della Mentorella",
+   "start": "Parti dal parcheggio del Santuario della Mentorella (circa 1.027 m), dove inizia il sentiero CAI 504.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 504 in direzione Tre Confini. Arriva a Tre Confini (circa 1.090 m) dopo 1,5 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 504 dal Santuario della Mentorella; fino a Tre Confini; ritorno per la stessa via.",
+   "hazards": [
+    "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+    "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio"
+   ]
+  }
+ },
+ {
+  "id": "nemi-osmcai-511-cappuccini-di-albano",
+  "code": "511",
+  "rel": 3328052,
+  "page": "https://www.openstreetmap.org/relation/3328052",
+  "name": "Cappuccini di Albano from Nemi",
+  "slug": "cappuccini-di-albano-nemi",
+  "gloss": "CAI path 511 from Nemi in the Castelli Romani, along through the woods, past Il sassone and Fontana Tempesta, to Cappuccini di Albano, and back the same way",
+  "pageName": "Nemi – Cappuccini di Albano",
+  "loop": false,
+  "quote": "Parco Regionale dei Castelli Romani · sentiero 511 · Cappuccini di Albano – Lago di Nemi",
+  "area": "Nemi – Cappuccini di Albano (Nemi, Rocca di Papa, Albano Laziale, Castelli Romani)",
+  "km1": 6.7,
+  "distance": 13.4,
+  "elevation": 443,
+  "hours": "4.54",
+  "comment": "Communes: Nemi, Rocca di Papa, Albano Laziale. Dog rules: Nemi: no commune rule found, national rule; Rocca di Papa: communal woods regulation DCC 33/2021 Art. 13, lead and muzzle carried; Albano Laziale: commune lead rule only on streets and in public places, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 0 m of quiet lanes in all; 2.9 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 511 (Parco Regionale dei Castelli Romani), in no published register: OSM hiking relation 3328052 (ref 511, operator Parco Regionale dei Castelli Romani, sac_scale -), chained 6712 m one way. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 201 m up and 242 m down one way, high point 650 m. Start access: public road within 200 m (OSM). Shade 99% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "Nemi, where CAI path 511 begins",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at Nemi (about 514 m), where CAI path 511 begins by the road; park with care where parking is allowed.",
+   "sequence": "Follow the red and white signs for CAI path 511 towards Cappuccini di Albano. On the way the path passes Il sassone after about 0.9 km, Fontana Tempesta after about 1.5 km, Discesa in salita after about 3.2 km and Alcova rupestre after about 3.8 km. It reaches Cappuccini di Albano (about 467 m) after 6.7 km. Come back the same way.",
+   "switches": "CAI 511 signs from Nemi; past Il sassone; past Fontana Tempesta; past Discesa in salita; past Alcova rupestre; on to Cappuccini di Albano; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 511 and Cappuccini di Albano from Nemi, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 511 is a waymarked path kept by the Club Alpino Italiano (Parco Regionale dei Castelli Romani), between Nemi and Cappuccini di Albano; no length, climb or time is published for it. ORMA walks it there and back on the same path: 13.4 km with 443 m of climb, about 4 h 30, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 511 (relation 3328052), between Nemi and Cappuccini di Albano, there and back on the same path: 13.4 km with 443 m of climb in all, about 4 h 30 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 99,
+  "heat": "low",
+  "hazards": [
+   "Rocca di Papa asks for dogs on a lead in its communal woods, with a muzzle carried",
+   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park",
+   "About 2.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down"
+  ],
+  "terrainType": "Woodland path",
+  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
+  "terrainDesc": "A quiet CAI path in the Castelli Romani: from Nemi (about 514 m) through the woods, past Il sassone and Fontana Tempesta, to Cappuccini di Albano (about 467 m).",
+  "waterDesc": "OpenStreetMap shows fountains at about 6.6 and 6.7 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "Keep your dog on a lead: Rocca di Papa’s rules for its communal woods require one, with a muzzle carried. Keep your dog on a lead for the whole walk: the Castelli Romani regional park rules ask for one everywhere in the park.",
+  "tips": "Start at Nemi: 6.7 km and about 201 m of climbing to Cappuccini di Albano, then the same way back, about 4 h 30 in all, measured by ORMA.",
+  "desc": "CAI path 511 from Nemi through the woods, past Il sassone and Fontana Tempesta, to Cappuccini di Albano at about 467 m: 13.4 km there and back with 443 m of climb, about 4 h 30.",
+  "sources": [
+   "Comune di Nemi: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked Halley Amministrazione trasparente 'REGOLAMENTI' (category 138: contributi, videosorveglianza, NCC, contabilità, canone unico) and 'Atti generali' (only Regolamento Edilizio 2006), plus web searches: no polizia urbana, animal regulation or dog ordinance published. (Nemi lies in the Parco dei), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Regolamento per la disciplina dell'accesso ed utilizzo dei boschi di proprietà comunale (DCC n. 33 of 7/10/2021). Per art. 1 it applies to all commune-owned woods, mostly chestnut coppice in the Castelli Romani park, as mapped in the Piano di Assestamento. Art. 13 'Conduzione dei cani' c.1: 'Tutti i cani devono essere condotti al guinzaglio con l'obbligo del proprietario di portare con sé una museruola da far indossare all'animale in caso si evidenzi un pericolo per l'incolumità pubblica o privata.' This is a lead rule for the communal woods, not the whole commune. The muzzle must be carried, not worn. The PDF is hosted on parchilazio.it, the regional parks site. The commune's Halley transparency portal loads by script and could not be read, so no polizia urbana or animal-welfare regulation was checked. Rocca di Papa also lies largely inside the Parco dei Castelli Romani (park Regolamento Art. 58: lead everywhere in the park).",
+   "Regolamento per la detenzione e tutela degli animali (DCC n. 75 del 26/11/2003), Art. 21 'Accesso ai giardini, parchi ed aree pubbliche': dogs may enter 'tutte le aree pubbliche e di uso pubblico compresi i giardini e i parchi' and 'E' fatto obbligo di utilizzare il guinzaglio e, ove sia necessario, anche l'apposita museruola qualora gli animali possano determinare danni o disturbo agli altri frequentatori'; dogs banned from children's play areas. The wording 'aree pubbliche e di uso pubblico' is ambiguous (could reach public tracks), but it does not say 'su tutto il territorio comunale', so it is treated as town/public places. Muzzle only 'ove sia necessario'. The older Regolamento Comunale di Polizia Urbana (undated, pre-1981) Art. 21 bans dogs in public avenues and gardens 'se non a guinzaglio con museruola' and Art. 35 forbids 'far vagare cani non muniti di museruola' (hunting dogs exempt 'nelle vie di campagna' during the season); this is about roaming dogs, superseded in practice by the 2003 rules. Ordinanza sindacale n. 140 del 27/07/2026 (lead max 1.50 m + muzzle carried) only covered centro storico streets on 30 Jul-2 Aug 2026, expired.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Lead everywhere in the park. 'Piano del Parco dei Castelli Romani - Adeguamento alla L.R. 29/97 - Regolamento', Art. 58 'Introduzione e conduzione di cani': 'E’ vietato introdurre e condurre cani senza guinzaglio all’interno del Parco. Fanno eccezione al divieto di cui al precedente comma, i cani del soccorso, di servizio alle forze dell’ordine e per la guida di non vedenti. Analoga deroga vale nel caso di cani utilizzati per il pascolo di greggi ed armenti, purché sotto il costante e diretto controllo del loro conduttore e muniti di collare.' No lead length, no muzzle. The document cites park acts of 2007 (e.g. Deliberazione del Consiglio Direttivo n. 37 of 28 Aug 2007) but carries no adoption/approval date itself; regional approval of the plan was not confirmed. The founding law L.R. 13 gennaio 1984 n. 2 has no dog clause."
+  ],
+  "links": [
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   },
+   {
+    "label": "Rocca di Papa – Regolamento accesso e utilizzo boschi comunali (DCC 33/2021)",
+    "url": "https://www.parchilazio.it/documenti/schede/regolamentoaccessoboschi.pdf"
+   },
+   {
+    "label": "Albano Laziale: Regolamento detenzione e tutela degli animali (DCC 75/2003)",
+    "url": "https://comune.albanolaziale.rm.it/wp-content/uploads/2024/01/regolamento_animalid9e1.pdf"
+   },
+   {
+    "label": "Parco dei Castelli Romani – Regolamento (Piano del Parco, adeguamento L.R. 29/97)",
+    "url": "https://www.parchilazio.it/documenti/schede/regolamento2.pdf"
+   }
+  ],
+  "line": {
+   "guidefile": "fix-4/osm-511-3328052.gpx",
+   "km": 13.4,
+   "ascent": 443,
+   "time": "4:32"
+  },
+  "itName": "Cappuccini di Albano da Nemi",
+  "it": {
+   "gloss": "il sentiero CAI 511 da Nemi nella zona Castelli Romani, nel bosco, oltre Il sassone e oltre la Fontana Tempesta, fino a Cappuccini di Albano, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 511 da Nemi nel bosco, oltre Il sassone e oltre la Fontana Tempesta, fino a Cappuccini di Albano a circa 467 m: 13,4 km andata e ritorno con 443 m di dislivello, circa 4 h 30.",
+   "tips": "Parti da Nemi: 6,7 km e circa 201 m di salita fino a Cappuccini di Albano, poi ritorno per la stessa via, circa 4 h 30 in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero nel bosco",
+   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+   "terrainDesc": "Un tranquillo sentiero CAI nella zona Castelli Romani: da Nemi (circa 514 m) nel bosco, oltre Il sassone e oltre la Fontana Tempesta, fino a Cappuccini di Albano (circa 467 m).",
+   "waterDesc": "OpenStreetMap indica fontane a circa 6,6 e 6,7 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "Tieni il cane al guinzaglio: il regolamento dei boschi comunali di Rocca di Papa lo richiede, con la museruola al seguito. Tieni il cane al guinzaglio per tutto il percorso: il regolamento del Parco regionale dei Castelli Romani lo chiede in tutto il parco.",
+   "startLabel": "Nemi, dove inizia il sentiero CAI 511",
+   "start": "Parti da Nemi (circa 514 m), dove il sentiero CAI 511 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 511 in direzione Cappuccini di Albano. Lungo il percorso il sentiero passa per Il sassone dopo circa 0,9 km, per la Fontana Tempesta dopo circa 1,5 km, per Discesa in salita dopo circa 3,2 km e per Alcova rupestre dopo circa 3,8 km. Arriva a Cappuccini di Albano (circa 467 m) dopo 6,7 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 511 da Nemi; oltre Il sassone; oltre la Fontana Tempesta; oltre Discesa in salita; oltre Alcova rupestre; fino a Cappuccini di Albano; ritorno per la stessa via.",
+   "hazards": [
+    "Rocca di Papa chiede i cani al guinzaglio nei boschi comunali, con la museruola al seguito",
+    "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
+    "Circa 2,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa"
+   ]
+  }
+ },
+ {
+  "id": "nemi-osmcai-515a-nemi",
+  "code": "515A",
+  "rel": 6286433,
+  "page": "https://www.openstreetmap.org/relation/6286433",
+  "name": "Nemi from Lago di Nemi",
+  "slug": "nemi-lago-di-nemi",
+  "gloss": "CAI path 515A from Lago di Nemi in the Castelli Romani, up through woods and open meadows to Nemi, and back the same way",
+  "pageName": "Lago di Nemi – Nemi",
+  "loop": false,
+  "quote": "Club Alpino Italiano · sentiero 515A · Lago di Nemi – Nemi",
+  "area": "Lago di Nemi – Nemi (Nemi, Castelli Romani)",
+  "km1": 1.1,
+  "distance": 2.2,
+  "elevation": 167,
+  "hours": "1.17",
+  "comment": "Communes: Nemi. Dog rules: Nemi: no commune rule found, national rule; Castelli Romani regional park: Regolamento Art. 58, lead everywhere in the park. Protected areas on the line (OSM): Parco regionale dei Castelli Romani. Roads: 0 m of tertiary or bigger road in all, 794 m of quiet lanes in all; 0.5 km OSM sac_scale mountain_hiking (T2): caution line. CAI path 515A (Club Alpino Italiano), in no published register: OSM hiking relation 6286433 (ref 515A, operator Club Alpino Italiano, sac_scale -), chained 1099 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 167 m up and 0 m down one way, high point 517 m. Start access: public road within 200 m (OSM). Shade 43% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "Lago di Nemi, where CAI path 515A begins",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at Lago di Nemi (about 342 m), where CAI path 515A begins by the road; park with care where parking is allowed.",
+   "sequence": "Follow the red and white signs for CAI path 515A towards Nemi. It reaches Nemi (about 517 m) after 1.1 km. Come back the same way.",
+   "switches": "CAI 515A signs from Lago di Nemi; on to Nemi; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 515A and Nemi from Lago di Nemi, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 515A is a waymarked path kept by the Club Alpino Italiano (CAI), between Lago di Nemi and Nemi; no length, climb or time is published for it. ORMA walks it there and back on the same path: 2.2 km with 167 m of climb, about 1 h 10, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 515A (relation 6286433), between Lago di Nemi and Nemi, there and back on the same path: 2.2 km with 167 m of climb in all, about 1 h 10 (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 43,
+  "heat": "moderate",
+  "hazards": [
+   "The Castelli Romani regional park asks for dogs on a lead everywhere in the park",
+   "About 0.5 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down",
+   "About 794 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
+  ],
+  "terrainType": "Mountain path through woods and meadows, with stretches of quiet lane",
+  "shadeDesc": "Some shade: woods for part of the way, open slopes and meadows for the rest.",
+  "terrainDesc": "A quiet CAI path in the Castelli Romani: from Lago di Nemi (about 342 m) through woods and open meadows to Nemi (about 517 m).",
+  "waterDesc": "OpenStreetMap shows a fountain at about 0.1 km from the start; check it is flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "Keep your dog on a lead for the whole walk: the Castelli Romani regional park rules ask for one everywhere in the park.",
+  "tips": "Start at Lago di Nemi: 1.1 km and about 167 m of climbing to Nemi, then the same way back, about 1 h 10 in all, measured by ORMA.",
+  "desc": "CAI path 515A from Lago di Nemi through woods and open meadows to Nemi at about 517 m: 2.2 km there and back with 167 m of climb, about 1 h 10.",
+  "sources": [
+   "Comune di Nemi: no police or animal regulation with a dog rule was found online (checked 21 Dec 2026: Checked Halley Amministrazione trasparente 'REGOLAMENTI' (category 138: contributi, videosorveglianza, NCC, contabilità, canone unico) and 'Atti generali' (only Regolamento Edilizio 2006), plus web searches: no polizia urbana, animal regulation or dog ordinance published. (Nemi lies in the Parco dei), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Lead everywhere in the park. 'Piano del Parco dei Castelli Romani - Adeguamento alla L.R. 29/97 - Regolamento', Art. 58 'Introduzione e conduzione di cani': 'E’ vietato introdurre e condurre cani senza guinzaglio all’interno del Parco. Fanno eccezione al divieto di cui al precedente comma, i cani del soccorso, di servizio alle forze dell’ordine e per la guida di non vedenti. Analoga deroga vale nel caso di cani utilizzati per il pascolo di greggi ed armenti, purché sotto il costante e diretto controllo del loro conduttore e muniti di collare.' No lead length, no muzzle. The document cites park acts of 2007 (e.g. Deliberazione del Consiglio Direttivo n. 37 of 28 Aug 2007) but carries no adoption/approval date itself; regional approval of the plan was not confirmed. The founding law L.R. 13 gennaio 1984 n. 2 has no dog clause."
+  ],
+  "links": [
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   },
+   {
+    "label": "Parco dei Castelli Romani – Regolamento (Piano del Parco, adeguamento L.R. 29/97)",
+    "url": "https://www.parchilazio.it/documenti/schede/regolamento2.pdf"
+   }
+  ],
+  "line": {
+   "guidefile": "fix-4/osm-515A-6286433.gpx",
+   "km": 2.2,
+   "ascent": 167,
+   "time": "1:10"
+  },
+  "itName": "Nemi da Lago di Nemi",
+  "it": {
+   "gloss": "il sentiero CAI 515A dal Lago di Nemi nella zona Castelli Romani, su tra boschi e prati aperti fino a Nemi, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 515A dal Lago di Nemi tra boschi e prati aperti fino a Nemi a circa 517 m: 2,2 km andata e ritorno con 167 m di dislivello, circa 1 h 10.",
+   "tips": "Parti dal Lago di Nemi: 1,1 km e circa 167 m di salita fino a Nemi, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+   "shadeDesc": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
+   "terrainDesc": "Un tranquillo sentiero CAI nella zona Castelli Romani: dal Lago di Nemi (circa 342 m) tra boschi e prati aperti fino a Nemi (circa 517 m).",
+   "waterDesc": "OpenStreetMap indica una fontana a circa 0,1 km dalla partenza; verifica che sia attiva, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "Tieni il cane al guinzaglio per tutto il percorso: il regolamento del Parco regionale dei Castelli Romani lo chiede in tutto il parco.",
+   "startLabel": "Il Lago di Nemi, dove inizia il sentiero CAI 515A",
+   "start": "Parti dal Lago di Nemi (circa 342 m), dove il sentiero CAI 515A inizia vicino alla strada; parcheggia con cura dove è consentito.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 515A in direzione Nemi. Arriva a Nemi (circa 517 m) dopo 1,1 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 515A dal Lago di Nemi; fino a Nemi; ritorno per la stessa via.",
+   "hazards": [
+    "Il Parco regionale dei Castelli Romani chiede i cani al guinzaglio in tutto il parco",
+    "Circa 0,5 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
+    "Circa 794 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
+   ]
+  }
+ },
+ {
+  "id": "longone-sabino-osmcai-01-roccaranieri",
+  "code": "01",
+  "rel": 18069721,
+  "page": "https://www.openstreetmap.org/relation/18069721",
+  "name": "Roccaranieri from Casarini",
+  "slug": "roccaranieri-casarini",
+  "gloss": "CAI path 01 from Casarini in the Valle del Turano, up through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri, and back the same way",
+  "pageName": "Casarini – Roccaranieri",
+  "loop": false,
+  "quote": "Rete Sentieristica dell'Abbazia di San Salvatore Maggiore · sentiero 01 · Rete Sentieristica Abbazia San Salvatore Maggiore",
+  "area": "Casarini – Roccaranieri (Longone Sabino, Rieti, Valle del Turano)",
+  "km1": 2.2,
+  "distance": 4.4,
+  "elevation": 270,
+  "hours": "1.99",
+  "comment": "Communes: Longone Sabino, Rieti. Dog rules: Longone Sabino: commune lead rule only on streets and in public places, national rule; Rieti: no commune rule found, national rule. No park or reserve on the line in OSM. Roads: 0 m of tertiary or bigger road in all, 244 m of quiet lanes in all; no T2 or harder grade. CAI path 01 (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), in no published register: OSM hiking relation 18069721 (ref 01, operator Rete Sentieristica dell'Abbazia di San Salvatore Maggiore, sac_scale -), chained 2205 m one way, reversed to start at the road end. Climb and time measured on EU-DEM 25 m (10 m hysteresis) and DIN 33466: 270 m up and 0 m down one way, high point 691 m. Start access: public road within 200 m (OSM). Shade 84% from OSM forest polygons. Largest overlap with a live walk 0%. No photo on the line yet: the map stands as the picture (owner, 10 Dec 2026).",
+  "startLabel": "Casarini, where CAI path 01 begins",
+  "guidance": {
+   "mode": "landmarks",
+   "start": "Start at Casarini (about 421 m), where CAI path 01 begins by the road; park with care where parking is allowed.",
+   "sequence": "Follow the red and white signs for CAI path 01 towards Roccaranieri. On the way the path passes Ripone del riparo after about 1.0 km and La Grotta di Feliciano after about 1.6 km. It reaches Roccaranieri (about 689 m) after 2.2 km. Come back the same way.",
+   "switches": "CAI 01 signs from Casarini; past Ripone del riparo; past La Grotta di Feliciano; on to Roccaranieri; back the same way."
+  },
+  "routeNumbers": "Follow the red and white signs for CAI path 01 and Roccaranieri from Casarini, as the CAI path network numbers it, and come back the same way.",
+  "shapeNote": "Path 01 is a waymarked path kept by the Club Alpino Italiano (Rete Sentieristica dell'Abbazia di San Salvatore Maggiore), between Casarini and Roccaranieri; no length, climb or time is published for it. ORMA walks it there and back on the same path: 4.4 km with 270 m of climb, about 2 h, all measured by ORMA on its OSM line.",
+  "elevationText": "Measured by ORMA on the OSM line of CAI path 01 (relation 18069721), between Casarini and Roccaranieri, there and back on the same path: 4.4 km with 270 m of climb in all, about 2 h (EU-DEM 25 m, DIN 33466).",
+  "photo": null,
+  "photoWanted": "no Commons or Mapillary photo within 30 m of the line was found",
+  "shade": 84,
+  "heat": "low",
+  "hazards": [
+   "About 244 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there"
+  ],
+  "terrainType": "Woodland path",
+  "shadeDesc": "Mostly shaded: the path stays in the woods for most of the way.",
+  "terrainDesc": "A quiet CAI path in the Valle del Turano: from Casarini (about 421 m) through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri (about 689 m).",
+  "waterDesc": "OpenStreetMap shows fountains at about 1.9 and 2.2 km from the start; check they are flowing, and bring water and a bowl for your dog.",
+  "dogNotes": "In Longone Sabino and Rieti the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+  "tips": "Start at Casarini: 2.2 km and about 270 m of climbing to Roccaranieri, then the same way back, about 2 h in all, measured by ORMA.",
+  "desc": "CAI path 01 from Casarini through the woods, past Ripone del riparo and La Grotta di Feliciano, to Roccaranieri at about 689 m: 4.4 km there and back with 270 m of climb, about 2 h.",
+  "sources": [
+   "Commune notice 'Obbligo corretta conduzione di animali' (19 Jul 2024) summarising Ordinanza n. 12/2024 of 17/07/2024: \"si ordina a tutti i proprietari e conduttori di cani, nell'accompagnare gli stessi su strade e luoghi pubblici o aperti al pubblico e nelle aree attrezzate adibite al gioco dei bimbi, che devono sempre essere condotti al guinzaglio e, se di taglia grossa o media o di indole mordace, muniti di museruola.\" Wording is 'strade e luoghi pubblici o aperti al pubblico' (ambiguous, no 'tutto il territorio'), so town_only. Muzzle must be worn by medium/large or biting dogs. The attached ordinance PDF (Ord.-12.24.pdf) is a scan with no text layer; quote is from the commune's own notice page. No polizia urbana/rurale or animal regulation found online.; otherwise the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried",
+   "Comune di Rieti: no police or animal regulation with a dog rule was found online (checked 16 Dec 2026), so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in urban areas and places open to the public, and a muzzle carried"
+  ],
+  "links": [
+   {
+    "label": "Comune di Longone Sabino – Ordinanza n. 12/2024 (conduzione cani)",
+    "url": "https://www.comune.longonesabino.ri.it/novita/obbligo-corretta-conduzione-di-animali/"
+   },
+   {
+    "label": "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)",
+    "url": "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315"
+   }
+  ],
+  "line": {
+   "guidefile": "fix-4/osm-01-18069721.gpx",
+   "km": 4.4,
+   "ascent": 270,
+   "time": "1:59"
+  },
+  "itName": "Roccaranieri da Casarini",
+  "it": {
+   "gloss": "il sentiero CAI 01 da Casarini in Valle del Turano, su nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Roccaranieri, e ritorno per la stessa via",
+   "desc": "Il sentiero CAI 01 da Casarini nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Roccaranieri a circa 689 m: 4,4 km andata e ritorno con 270 m di dislivello, circa 2 h.",
+   "tips": "Parti da Casarini: 2,2 km e circa 270 m di salita fino a Roccaranieri, poi ritorno per la stessa via, circa 2 h in tutto, misurate da ORMA.",
+   "terrainType": "Sentiero nel bosco",
+   "shadeDesc": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+   "terrainDesc": "Un tranquillo sentiero CAI in Valle del Turano: da Casarini (circa 421 m) nel bosco, oltre Ripone del riparo e oltre La Grotta di Feliciano, fino a Roccaranieri (circa 689 m).",
+   "waterDesc": "OpenStreetMap indica fontane a circa 1,9 e 2,2 km dalla partenza; verifica che siano attive, e porta acqua e una ciotola per il cane.",
+   "dogNotes": "A Longone Sabino e Rieti vale la regola nazionale: guinzaglio di al massimo 1,5 m nei luoghi pubblici e museruola al seguito.",
+   "startLabel": "Casarini, dove inizia il sentiero CAI 01",
+   "start": "Parti da Casarini (circa 421 m), dove il sentiero CAI 01 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+   "sequence": "Segui i segnavia bianco-rossi del sentiero CAI 01 in direzione Roccaranieri. Lungo il percorso il sentiero passa per Ripone del riparo dopo circa 1,0 km e per La Grotta di Feliciano dopo circa 1,6 km. Arriva a Roccaranieri (circa 689 m) dopo 2,2 km. Torna per la stessa via.",
+   "switches": "Segnavia CAI 01 da Casarini; oltre Ripone del riparo; oltre La Grotta di Feliciano; fino a Roccaranieri; ritorno per la stessa via.",
+   "hazards": [
+    "Circa 244 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto"
+   ]
+  }
  }
 ];
 
@@ -1462,6 +1376,6 @@ module.exports = {
     linkLabel: w => `CAI path ${w.code}: ${w.pageName}`,
     header: () => "OSM south lane, CAI batch 2: graded CAI paths (cai_scale E/T) in northern Lazio (Tuscia, Monti Cimini, Valle del Treia, Veio, Soratte) plus five Majella paths on the park dog list and CAI 541 and 536 in the Monti Ausoni as lollipops",
   },
-  countNote: "with 18 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
+  countNote: "with 17 walks on CAI waymarked paths in Lazio, measured by ORMA on the OpenStreetMap line",
   walks,
 };
