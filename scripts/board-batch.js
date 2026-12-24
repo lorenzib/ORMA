@@ -33,6 +33,7 @@ const os = require('os');
 const path = require('path');
 const crypto = require('crypto');
 const { spawnSync } = require('child_process');
+const { boardLinesText } = require('./board-lines-file');
 
 const ROOT = path.resolve(__dirname, '..');
 const STEPS = ['lines', 'images', 'promote', 'seasons', 'records', 'generate', 'count', 'checks'];
@@ -784,7 +785,7 @@ function resolveMerge(spec, root, log) {
   for (const d of GENERATED_DIRS) if (conflicted.some(f => f.startsWith(d))) run(root, 'git', ['checkout', 'MERGE_HEAD', '--', d], { quiet: true, allowFail: true });
   const lines = JSON.parse(read(root, LINES));
   for (const f of mineLines) if (!lines.features.some(x => x.properties.trail_id === f.properties.trail_id)) lines.features.push(f);
-  write(root, LINES, `${JSON.stringify(lines, null, 1)}\n`);
+  write(root, LINES, boardLinesText(lines));
   const heights = JSON.parse(read(root, 'data/elevation-cache-board.json'));
   for (const k of Object.keys(mineHeights)) if (!(k in heights.points)) heights.points[k] = mineHeights[k];
   write(root, 'data/elevation-cache-board.json', JSON.stringify(heights));
