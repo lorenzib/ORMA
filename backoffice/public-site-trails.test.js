@@ -1101,8 +1101,11 @@ describe('the existing-site verification boundary',()=>{
     // Then 4536 and 4534 with 32 walks on waymarked FFRandonnée and
     // département paths in Drôme and Hautes-Alpes (OSM French Alps lane,
     // batch 7).
-    expect(catalogue).toHaveLength(4536);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4534);
+    // Then 4533 and 4531 with 29 walks on waymarked FFRandonnée and
+    // département paths in Drôme and Hautes-Alpes (OSM French Alps lane,
+    // batch 7).
+    expect(catalogue).toHaveLength(4533);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4531);
   });
 
   test('requires the artwork the public trail page needs',()=>{

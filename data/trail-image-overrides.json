@@ -16991,21 +16991,6 @@
       }
     },
     {
-      "id": "hautes-alpes-beaurepaire-le-moulin",
-      "approvedReviewId": "orma-route-map-hautes-alpes-beaurepaire-le-moulin",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/hautes-alpes-beaurepaire-le-moulin-route-map.jpg",
-        "heroImage": "images/trails/hautes-alpes-beaurepaire-le-moulin-route-map.jpg",
-        "imageAlt": "Route map of Le Moulin from Beaurepaire: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedReviewId": "orma-route-map-hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas",
       "approvedAt": "2026-12-15T22:00:00.000Z",
@@ -18178,21 +18163,6 @@
       }
     },
     {
-      "id": "hautes-alpes-les-farelles-les-selliers",
-      "approvedReviewId": "orma-route-map-hautes-alpes-les-farelles-les-selliers",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/hautes-alpes-les-farelles-les-selliers-route-map.jpg",
-        "heroImage": "images/trails/hautes-alpes-les-farelles-les-selliers-route-map.jpg",
-        "imageAlt": "Route map of Les Selliers from Les Farelles: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
       "id": "hautes-alpes-les-gerards-torrent-des-eyssirolles",
       "approvedReviewId": "panoramax-hautes-alpes-les-gerards-torrent-des-eyssirolles-on-route",
       "approvedAt": "2026-12-21T12:00:00.000Z",
@@ -18788,21 +18758,6 @@
         "imageIcon": "images/trails/hautes-alpes-saint-antoine-le-queyras-route-map.jpg",
         "heroImage": "images/trails/hautes-alpes-saint-antoine-le-queyras-route-map.jpg",
         "imageAlt": "Route map of Le Queyras from Saint-Antoine: its line and its climb, drawn by ORMA",
-        "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
-        "imageCreator": "ORMA",
-        "imageLicence": "ORMA-owned",
-        "imageSourceType": "orma-route-map"
-      }
-    },
-    {
-      "id": "hautes-alpes-saint-etienne-chapelle-saint-etienne",
-      "approvedReviewId": "orma-route-map-hautes-alpes-saint-etienne-chapelle-saint-etienne",
-      "approvedAt": "2026-12-15T22:00:00.000Z",
-      "fields": {
-        "imageIcon": "images/trails/hautes-alpes-saint-etienne-chapelle-saint-etienne-route-map.jpg",
-        "heroImage": "images/trails/hautes-alpes-saint-etienne-chapelle-saint-etienne-route-map.jpg",
-        "imageAlt": "Route map of Chapelle Saint-Étienne from Saint-Étienne: its line and its climb, drawn by ORMA",
         "imageCredit": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreditText": "ORMA route map of this walk, drawn from its line and its climb; photo wanted",
         "imageCreator": "ORMA",

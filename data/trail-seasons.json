@@ -15492,18 +15492,6 @@
         "highPoint": 994
       }
     },
-    "hautes-alpes-beaurepaire-le-moulin": {
-      "highPoint": 1013,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1013
-      }
-    },
     "hautes-alpes-bois-de-saint-hippolyte-le-mauvais-pas": {
       "highPoint": 1800,
       "snow": {
@@ -16557,18 +16545,6 @@
         "highPoint": 1966
       }
     },
-    "hautes-alpes-les-farelles-les-selliers": {
-      "highPoint": 1309,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1309
-      }
-    },
     "hautes-alpes-les-gerards-torrent-des-eyssirolles": {
       "highPoint": 1406,
       "snow": {
@@ -17124,18 +17100,6 @@
         ],
         "likelihood": "likely",
         "highPoint": 2018
-      }
-    },
-    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
-      "highPoint": 1247,
-      "snow": {
-        "months": [
-          1,
-          2,
-          12
-        ],
-        "likelihood": "possible",
-        "highPoint": 1247
       }
     },
     "hautes-alpes-saint-veran-draye-de-ville": {

@@ -22008,11 +22008,6 @@
       "slug": "source-de-l-adouin-from-les-mitallons",
       "gloss": "the waymarked path from Les Mitallons along across open slopes and pastures past Les Jaunes to Source de l'Adouin, and back the same way"
     },
-    "hautes-alpes-beaurepaire-le-moulin": {
-      "name": "Le Moulin from Beaurepaire",
-      "slug": "le-moulin-from-beaurepaire",
-      "gloss": "the waymarked path from Beaurepaire along through woods and clearings to Le Moulin, and back the same way"
-    },
     "drome-col-de-carri-crobache": {
       "name": "Crobache from Col de Carri",
       "slug": "crobache-from-col-de-carri",
@@ -22103,20 +22098,10 @@
       "slug": "col-de-ponet-et-marignac-from-le-moulin",
       "gloss": "the waymarked path from Le Moulin up through the woods to Col de Ponet et Marignac, and back the same way"
     },
-    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
-      "name": "Chapelle Saint-Étienne from Saint-Étienne",
-      "slug": "chapelle-saint-etienne-from-saint-etienne",
-      "gloss": "the waymarked path from Saint-Étienne along through the woods past Les Chaups to Chapelle Saint-Étienne, and back the same way"
-    },
     "drome-menee-gite-de-benevise": {
       "name": "Gîte de Bénevise from Menée",
       "slug": "gite-de-benevise-from-menee",
       "gloss": "the waymarked path from Menée up through woods and clearings past Église Saint-Jean-Baptiste to Gîte de Bénevise, and back the same way"
-    },
-    "hautes-alpes-les-farelles-les-selliers": {
-      "name": "Les Selliers from Les Farelles",
-      "slug": "les-selliers-from-les-farelles",
-      "gloss": "the waymarked path from Les Farelles up through the woods to Les Selliers, and back the same way"
     },
     "drome-les-maillefauds-col-des-aiguilles": {
       "name": "Col des Aiguilles from Les Maillefauds",

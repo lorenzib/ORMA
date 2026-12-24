@@ -35858,14 +35858,6 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
-    "hautes-alpes-beaurepaire-le-moulin": {
-      "url": "https://www.openstreetmap.org/relation/23093643",
-      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
-      "name": "La Clappe - Le Moulin",
-      "quote": "OpenStreetMap hiking route 23093643 · name La Clappe - Le Moulin · to Le Moulin · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-15T22:00:00.000Z"
-    },
     "drome-col-de-carri-crobache": {
       "url": "https://www.openstreetmap.org/relation/17448921",
       "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
@@ -36010,27 +36002,11 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
-    "hautes-alpes-saint-etienne-chapelle-saint-etienne": {
-      "url": "https://www.openstreetmap.org/relation/23114729",
-      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
-      "name": "Chapelle Saint-Étienne - Les Chaups",
-      "quote": "OpenStreetMap hiking route 23114729 · name Chapelle Saint-Étienne - Les Chaups · to Chapelle Saint-Étienne · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-15T22:00:00.000Z"
-    },
     "drome-menee-gite-de-benevise": {
       "url": "https://www.openstreetmap.org/relation/17607459",
       "publisher": "Département de la Drôme (signposted walking network, PDIPR), as mapped on OpenStreetMap",
       "name": "Menée – Gîte de Bénevise",
       "quote": "OpenStreetMap hiking route 17607459 · network lwn",
-      "foundBy": "orma-hand-audit",
-      "verifiedAt": "2026-12-15T22:00:00.000Z"
-    },
-    "hautes-alpes-les-farelles-les-selliers": {
-      "url": "https://www.openstreetmap.org/relation/23114714",
-      "publisher": "Département des Hautes-Alpes (signposted walking network, PDIPR), as mapped on OpenStreetMap",
-      "name": "Les Chaumattes - Les Selliers",
-      "quote": "OpenStreetMap hiking route 23114714 · name Les Chaumattes - Les Selliers · to Les Selliers · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
