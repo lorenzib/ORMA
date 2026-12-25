@@ -1,3 +1,4 @@
+import sys
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -6,12 +7,16 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parent
 PREVIOUS = ROOT / "revised-six-card" / "export"
 OUTPUT = ROOT / "final-six-card" / "export"
+# `--without-founder` draws the version with no picture of the founder.
+OUTPUT_WITHOUT_FOUNDER = ROOT / "final-six-card" / "export-without-founder"
 BACKGROUND = ROOT / "orma-bg.png"
+SITE_IMAGES = ROOT.parents[2]
 
 BRICOLAGE = ROOT / "fonts" / "BricolageGrotesque.ttf"
 INTER = ROOT / "fonts" / "Inter.ttf"
 
 CREAM = "#F4EFE4"
+FRAME = "#8FA898"
 SAGE = "#B9CABC"
 NUMBER = "#C4CEC7"
 
@@ -90,6 +95,18 @@ def draw_initialism_line(draw: ImageDraw.ImageDraw, xy: tuple[int, int]) -> None
         x += draw.textlength(text, font=selected_font)
 
 
+def paste_framed(canvas: Image.Image, path: Path, box: tuple[int, int, int, int], anchor: float = 0.5) -> None:
+    """Fill the frame `box` with a photo, cropped to fit; `anchor` 0 keeps the top."""
+    border = 5
+    width, height = box[2] - box[0] - border * 2, box[3] - box[1] - border * 2
+    photo = Image.open(path).convert("RGB")
+    scale = max(width / photo.width, height / photo.height)
+    photo = photo.resize((round(photo.width * scale), round(photo.height * scale)), Image.Resampling.LANCZOS)
+    left, top = (photo.width - width) // 2, round((photo.height - height) * anchor)
+    ImageDraw.Draw(canvas).rectangle((box[0], box[1], box[2] - 1, box[3] - 1), fill=FRAME)
+    canvas.paste(photo.crop((left, top, left + width, top + height)), (box[0] + border, box[1] + border))
+
+
 def card_one(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
@@ -131,13 +148,16 @@ def card_two(background: Image.Image) -> Image.Image:
     return image
 
 
-def card_three(background: Image.Image) -> Image.Image:
-    previous = Image.open(PREVIOUS / "orma-welcome-03.png").convert("RGB")
+def card_three(background: Image.Image, founder: bool = True) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
 
     framed_photo = (95, 177, 985, 666)
-    image.paste(previous.crop(framed_photo), framed_photo[:2])
+    if founder:
+        previous = Image.open(PREVIOUS / "orma-welcome-03.png").convert("RGB")
+        image.paste(previous.crop(framed_photo), framed_photo[:2])
+    else:
+        paste_framed(image, SITE_IMAGES / "about" / "freddy.jpg", framed_photo, anchor=0.7)
 
     draw_number(draw, 3)
     draw_spaced(draw, "THE DOG BEHIND ORMA", (105, 124), font(INTER, 29, "Bold"), 6, SAGE)
@@ -231,13 +251,16 @@ def card_five(background: Image.Image) -> Image.Image:
     return image
 
 
-def card_six(background: Image.Image) -> Image.Image:
-    previous = Image.open(PREVIOUS / "orma-welcome-06.png").convert("RGB")
+def card_six(background: Image.Image, founder: bool = True) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
 
     framed_photo = (640, 199, 1015, 695)
-    image.paste(previous.crop(framed_photo), framed_photo[:2])
+    if founder:
+        previous = Image.open(PREVIOUS / "orma-welcome-06.png").convert("RGB")
+        image.paste(previous.crop(framed_photo), framed_photo[:2])
+    else:
+        paste_framed(image, SITE_IMAGES / "lago-di-carezza.webp", framed_photo, anchor=0.2)
 
     draw_number(draw, 6)
     draw_spaced(draw, "THE JOURNEY AHEAD", (105, 124), font(INTER, 29, "Bold"), 6, SAGE)
@@ -266,7 +289,7 @@ def card_six(background: Image.Image) -> Image.Image:
     return image
 
 
-def build_preview(paths: list[Path]) -> None:
+def build_preview(paths: list[Path], output: Path) -> None:
     thumb_size = (324, 405)
     gap = 18
     margin = 24
@@ -277,21 +300,30 @@ def build_preview(paths: list[Path]) -> None:
         x = margin + (index % 3) * (thumb_size[0] + gap)
         y = margin + (index // 3) * (thumb_size[1] + gap)
         preview.paste(card, (x, y))
-    preview.save(OUTPUT / "orma-welcome-final-sequence.png", quality=95)
+    preview.save(output / "orma-welcome-final-sequence.png", quality=95)
 
 
 def main() -> None:
-    OUTPUT.mkdir(parents=True, exist_ok=True)
+    founder = "--without-founder" not in sys.argv[1:]
+    output = OUTPUT if founder else OUTPUT_WITHOUT_FOUNDER
+    output.mkdir(parents=True, exist_ok=True)
     background = Image.open(BACKGROUND).convert("RGB")
     output_paths: list[Path] = []
 
-    builders = [card_one, card_two, card_three, card_four, card_five, card_six]
+    builders = [
+        card_one,
+        card_two,
+        lambda image: card_three(image, founder),
+        card_four,
+        card_five,
+        lambda image: card_six(image, founder),
+    ]
     for number, builder in enumerate(builders, start=1):
-        output_path = OUTPUT / f"orma-welcome-{number:02d}.png"
+        output_path = output / f"orma-welcome-{number:02d}.png"
         builder(background).save(output_path, quality=95)
         output_paths.append(output_path)
 
-    build_preview(output_paths)
+    build_preview(output_paths, output)
 
 
 if __name__ == "__main__":

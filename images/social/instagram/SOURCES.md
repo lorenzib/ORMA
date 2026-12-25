@@ -3,6 +3,10 @@
 Checked on 25 December 2026. Read this before changing or posting a slide, and
 recheck the numbers on the day of posting.
 
+The welcome carousel has two versions, until one is chosen: with the founder's
+picture in `final-six-card/export/`, and without it in
+`final-six-card/export-without-founder/`.
+
 The slides to post are in `welcome-to-orma/final-six-card/export/`,
 `how-orma-works/export/` and `how-orma-assesses-a-trail/export/`. The older
 drafts in `welcome-to-orma/export/`, `welcome-to-orma/revised-six-card/` and
@@ -63,6 +67,8 @@ The pictures of the site on slides 2 to 5 come from the live pages through
 | Welcome 2 | Tre Cime, `source/IMG_5252.jpg` | Founder's own source file; photographer not recorded, to confirm |
 | Welcome 3 | Founder and dog, `source/IMG_9626.jpg` | As above |
 | Welcome 6 | Founder and dog, `source/IMG_7747.jpg` | As above |
+| Welcome 3, without the founder | Freddy, `images/about/freddy.jpg` | On the site's About page; photographer not recorded, to confirm |
+| Welcome 6, without the founder | Lago di Carezza, `images/lago-di-carezza.webp` | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 | How it works 3 | Lago di Carezza from above | ORMA-owned, `data/trail-image-overrides.json`, `osm-19974724` |
 | How it works 6 | Lago di Carezza | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 
