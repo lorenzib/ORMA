@@ -14,7 +14,27 @@ and reviewed examples are documented in
 
 ## Current version
 
-Version `1.10.0` gives dogs with a limit fairer steepness. A trail's terrain
+Version `1.11.0` (owner, 25 Dec 2026) gives the mountain and the day a weight.
+
+- **Mountain.** The trail level (`groundOf`, shown by `trail-level.js`) charges:
+  Moderate 6, Demanding 16; 3 and 10 for a high-fitness dog with nothing against
+  it. Steepness above the dog's limit and exposure charge the same ground, so
+  only what the level adds on top of them counts.
+- **Day.** Storms, freezing rain, rain, snow, wind and freezing days charge by
+  level (`WEATHER_COST`), 45 at most together. They come from the forecast for
+  08:00 to 19:00 (`dayWeather` in `trail-weather-window.js`). A storm always
+  keeps a walk out of the strong options.
+- **Season.** A walk below 1,600 m whose only season is "snow possible" is
+  charged for the snow forecast instead of the flat 25, when the forecast point
+  is within 300 m of its highest point. Board months, high walks, ski runs and
+  winter walks keep the 25; snow then charges only what it adds.
+- The homepage has one forecast for the whole area, so its snow depth is not
+  used there and the season answers. A trail page can differ from its card.
+
+For a guest dog in July with no forecast, strong / care / low moves from
+2588 / 1996 / 112 to 863 / 3415 / 418 on the 4,696 live walks.
+
+Version `1.10.0` gave dogs with a limit fairer steepness. A trail's terrain
 rank is its steepest grade anywhere, so one short steep step marked a whole
 walk steep: 263 of 368 Dolomites walks are rank 2. The score now reads the
 trail's height profile and counts a pitch only when it holds over 300 m or

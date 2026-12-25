@@ -67,6 +67,10 @@
         temperatureC: area.temperatureC - delta,
         hourlyTimes: area.hourlyTimes,
         hourlyTemps: shiftAll(area.hourlyTemps, delta),
+        hourly: area.hourly,
+        // One forecast for the whole area: its rain, storms and wind hold across
+        // it, its snow depth does not, so the season answers for snow here.
+        snowIsLocal: false,
         capturedAt: area.capturedAt,
       });
       return typeof api.scoringConditions === 'function' ? api.scoringConditions(snapshot) : snapshot;
@@ -93,6 +97,7 @@
         temperatureC: Number(current.temperature_2m),
         hourlyTimes,
         hourlyTemps,
+        hourly: hourly || null,
         capturedAt: Number.isFinite(Number(at)) ? Number(at) : Date.now(),
         date:targetDate || String(current.time).slice(0, 10),
         future:!!targetDate,
@@ -110,8 +115,8 @@
       const futureDate = targetDate && targetDate !== today ? targetDate : '';
       const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lng}`
         + (futureDate
-          ? `&hourly=temperature_2m&start_date=${futureDate}&end_date=${futureDate}&timezone=auto`
-          : '&current=temperature_2m&hourly=temperature_2m&forecast_days=1&timezone=auto');
+          ? `&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&start_date=${futureDate}&end_date=${futureDate}&timezone=auto`
+          : '&current=temperature_2m&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&forecast_days=1&timezone=auto');
       const requestVersion = loadVersion;
       try{
         const response = await request(url);
@@ -167,7 +172,7 @@
       await Promise.all(list.slice(0, 3).map(async trail => {
         if(!trail || !Number.isFinite(Number(trail.lat)) || !Number.isFinite(Number(trail.lng))) return;
         const url = `https://api.open-meteo.com/v1/forecast?latitude=${trail.lat}&longitude=${trail.lng}`
-          + '&current=temperature_2m&hourly=temperature_2m&forecast_days=1&timezone=auto';
+          + '&current=temperature_2m&hourly=temperature_2m,weather_code,precipitation,snowfall,snow_depth,wind_gusts_10m&forecast_days=1&timezone=auto';
         try{
           const response = await request(url);
           if(!response || !response.ok) return;
@@ -183,6 +188,8 @@
             temperatureC: Number(current.temperature_2m) - delta,
             hourlyTimes: (payload.hourly && payload.hourly.time) || null,
             hourlyTemps: shiftAll((payload.hourly && payload.hourly.temperature_2m) || null, delta),
+            hourly: payload.hourly || null,
+            elevationM: payload.elevation,
             capturedAt: snapshotAt,
           });
           found.set(trail.id, typeof api.scoringConditions === 'function'

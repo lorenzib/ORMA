@@ -122,6 +122,11 @@ terrain tolerance 2: steepness is not a limit for it. What can stop it is
 charged where it is recorded, as exposure or a route caution. Steepness still
 counts for low fitness and for every dog fact in the table above.
 
+From `1.11.0` the trail level and the day's weather are charged as well: the
+ground costs 6 (Moderate) or 16 (Demanding), 3 or 10 for a very fit dog, and
+storms, ice, rain, snow, wind and freezing days cost more on harder ground, up
+to 45 together. `SCORING.md` gives the rules.
+
 From `1.10.0` a single puppy, senior, orthopedic, cardiac or overweight fact
 leaves a dog of moderate or high fitness terrain tolerance 1, not 0: one limit
 softens steepness rather than ruling it out. Low fitness, or two of those facts
