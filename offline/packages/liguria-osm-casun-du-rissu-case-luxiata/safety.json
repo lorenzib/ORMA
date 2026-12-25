@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.260968,
     "lng": 9.607376,
-    "label": "Casun du Rissu, where path 621C starts"
+    "label": "Case Luxiata, where path 621C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Casun du Rissu to Case Luxiata": "Da Casun du Rissu a Case Luxiata",
-    "Casun du Rissu, where path 621C starts": "Casun du Rissu, dove parte il sentiero 621C",
+    "Case Luxiata to Casun du Rissu": "Da Case Luxiata a Casun du Rissu",
+    "Case Luxiata, where path 621C starts": "Case Luxiata, dove parte il sentiero 621C",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }
 }
