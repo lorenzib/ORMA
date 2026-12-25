@@ -90,6 +90,18 @@ describe('a walk whose picture is not a real photo', () => {
     }
   });
 
+  test('the trail page asks for the first photo, in the box and on the map, until one is shown', () => {
+    const reports = read('trail-reports.js');
+    expect(reports).toContain('paintFirstPhoto(visible.length === 0);');
+    expect(reports).toContain('noPhotos && provenance && provenance.needsPhoto(trail)');
+    expect(reports).toContain("firstPhotoBtn.addEventListener('click', () => openPhotoModal(firstPhotoBtn))");
+    expect(read('trail.html')).toMatch(/id="tpFirstPhoto" hidden>/);
+    expect(read('trail-layout.css')).toContain('.tl-phototile:has(+ .tl-add-photo) .tl-photo-wanted{display:none;}');
+    const words = read('i18n.js');
+    expect(words).toContain("'page.trail.firstPhotoTitle': 'Walked this? Add the first photo.'");
+    expect(words).toContain("'page.trail.firstPhotoTitle': 'Hai fatto questa passeggiata? Aggiungi la prima foto.'");
+  });
+
   test('the note is in Italian', () => {
     const context = { window:{} };
     new Function('window', read('i18n-phrases-it.js'))(context.window);
