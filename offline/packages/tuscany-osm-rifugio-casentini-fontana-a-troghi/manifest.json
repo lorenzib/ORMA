@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rifugio-casentini-fontana-a-troghi",
-  "name": "Rifugio Casentini loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:12.859Z",
+  "name": "Rifugio Casentini to Fontana a Troghi",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:51:29.229Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 307117,
+  "packageBytes": 331511,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.08505,
+    "south": 44.08519,
     "west": 10.60826,
-    "north": 44.1106,
-    "east": 10.639
+    "north": 44.11059,
+    "east": 10.63888
   },
   "image": {
     "width": 1200,
-    "height": 1388
+    "height": 1386
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 1388
+    "height": 1386
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1340,
-    "edgeCount": 1345,
-    "trailNodeCount": 281,
+    "nodeCount": 1337,
+    "edgeCount": 1342,
+    "trailNodeCount": 279,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 17,
-    "distanceKm": 4.2,
-    "ascentM": 307,
+    "distanceKm": 8.3,
+    "ascentM": 601,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rifugio Casentini loop OSM offline map",
+      "label": "Rifugio Casentini to Fontana a Troghi OSM offline map",
       "url": "map.svg",
-      "bytes": 99188,
-      "sha256": "e2644dfccd5f4fd74d29fbd1771436c802af5178d9a1a67e25078b94f8d4d98f"
+      "bytes": 105595,
+      "sha256": "c03b998de4f2f930c0aafaeb22ebaa3726abf52e0933752a8e088fb7fcde4a6e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rifugio Casentini loop route",
+      "label": "Rifugio Casentini to Fontana a Troghi route",
       "url": "route.geojson",
-      "bytes": 19074,
-      "sha256": "102d4d9c0751fa1082834d217d9305cd236d40b56822c005fa84ffd910b44462"
+      "bytes": 37193,
+      "sha256": "8325d7f0d6dd5a3bc1d49412326fc9001381a9d73b3e8c0c70ae3434cf601948"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rifugio Casentini loop routable footpath corridor",
+      "label": "Rifugio Casentini to Fontana a Troghi routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 64846,
-      "sha256": "8d499bd1977d3412029f1b22d998abd9f2e5dfaa8f9f2a21c2b49eabdb4259be"
+      "bytes": 64690,
+      "sha256": "d8a4943e6601df3c7beeac9667d94331e2e402c03cec085effc646579c165a75"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rifugio Casentini loop stored route elevation profile",
+      "label": "Rifugio Casentini to Fontana a Troghi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1008,
-      "sha256": "6ba84fb7284328950216683efed99eb15fe5d93d543f2c116acab4bcf742511d"
+      "sha256": "ba93ddb86dc4f4e35662b138f2f8f08669a22eb43f60bedb09361d303b5ac58a"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Rifugio Casentini loop safety information",
+      "label": "Rifugio Casentini to Fontana a Troghi safety information",
       "url": "safety.json",
-      "bytes": 1768,
-      "sha256": "2ad1f6d090a43187b7f05b5a9e5e9f64b8fbd4dfef495fa918b9a15f228323c4"
+      "bytes": 1792,
+      "sha256": "6e5f44c30998b37d1e7aab7529b245a202ce1e3b4241bdbbc627f848bc1045d3"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "foza-osmcai-860-meletta",
   "name": "Foza and Meletta loop from Località Cruni di Foza",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:56:14.028Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:08:32.218Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 664748,
+  "packageBytes": 666367,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89691,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 9.3,
-    "ascentM": 710,
+    "distanceKm": 9.7,
+    "ascentM": 709,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Foza and Meletta loop from Località Cruni di Foza OSM offline map",
       "url": "map.svg",
-      "bytes": 392491,
-      "sha256": "7ae5fb92081bb069ed6284b54ee2260560b80439ead4a886bc8bda078cf7cbf9"
+      "bytes": 392967,
+      "sha256": "0d19b53abe3ff1a180dff9963349ca1a91316d2eb9cfe0421c89aeef7127eeea"
     },
     {
       "role": "route",
       "required": true,
       "label": "Foza and Meletta loop from Località Cruni di Foza route",
       "url": "route.geojson",
-      "bytes": 39487,
-      "sha256": "6c187f598c164b7eb45fb6fa05d6dcfa921c801d03972cd5fe14786f59976166"
+      "bytes": 40640,
+      "sha256": "7a35ce50ec92a812a82ad9600b3b9ebd5155648fcad319e5664ce18dff5500e9"
     },
     {
       "role": "footpath-network",
@@ -217,7 +217,7 @@
       "label": "Foza and Meletta loop from Località Cruni di Foza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 107836,
-      "sha256": "1dee35bb6f895c8354f9cb9fa5fc2f56a0efc9b3cdffbb8e54eac5f31526c5c4"
+      "sha256": "811ca67b86a2ee8d8f3280c3fa76a1fa1be0938383c3f900e6a60416caa8ca15"
     },
     {
       "role": "elevation-profile",
@@ -225,15 +225,15 @@
       "label": "Foza and Meletta loop from Località Cruni di Foza stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 934,
-      "sha256": "8f0521e1dd85c7f1d12f25e31bbff5feaa3d2d85d4e85a2a8272e4bcd2d4a0aa"
+      "sha256": "6d42db2d906dfd6e4c395d3a9fe4b3f8e377a83fa6cf51693464fbc11b8f0783"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Foza and Meletta loop from Località Cruni di Foza safety information",
       "url": "safety.json",
-      "bytes": 2767,
-      "sha256": "8ab60e220c2de515f9f24336f1318dad09ce6cd657842830aef74a2afb1a1d1a"
+      "bytes": 2757,
+      "sha256": "b357aa9f82ed56840b7681dad228a0f58aa3674f5d205c0d722b5a7391b39358"
     }
   ]
 }

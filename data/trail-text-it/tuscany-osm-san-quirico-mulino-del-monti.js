@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "San Quirico, where path 263 starts": "San Quirico, dove parte il sentiero 263",
-  "Route map of San Quirico to Mulino del Monti: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Quirico al Mulino del Monti: il tracciato e la salita, disegnati da ORMA",
+  "A small village lit by the sun lies among wooded hills under a blue sky with white clouds": "Un piccolo borgo illuminato dal sole tra colline boscose, sotto un cielo azzurro con nuvole bianche",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at San Quirico. Path 263 starts here: follow its red and white waymarks.": "Parti da San Quirico. Il sentiero 263 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 263 to Mulino del Monti. Come back the same way.": "Segui i segnavia del sentiero 263 fino al Mulino del Monti. Torna per la stessa via.",
   "Path 263 waymarks from San Quirico; Mulino del Monti; back the same way.": "Segnavia del sentiero 263 da San Quirico; Mulino del Monti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of San Quirico, where the walk starts, among its hills": "Il borgo di San Quirico, dove inizia il percorso, tra le sue colline"
 });

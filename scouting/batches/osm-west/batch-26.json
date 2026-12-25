@@ -446,8 +446,8 @@
   "parks": [],
   "overlap": 3,
   "why": [],
-  "km": 8.0,
-  "km1": 4.0,
+  "km": 8,
+  "km1": 4,
   "up": 808,
   "up1": 808,
   "timeMin": 319,
@@ -487,12 +487,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Carona",
+   "name": "Via Antonio Locatelli",
    "parking": true
   },
   "dest": {
    "name": "Lago del Prato",
-   "kind": "natural=water",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -559,8 +559,8 @@
   "from": "Carona",
   "src": "survey:CAI",
   "id": "lombardy-carona-lago-del-prato",
-  "slug": "lago-del-prato-from-carona",
-  "area": "Carona – Lago del Prato (Carona)",
+  "slug": "lago-del-prato-from-via-antonio-locatelli",
+  "area": "Via Antonio Locatelli – Lago del Prato (Carona)",
   "valley": "Val Brembana",
   "parkKeys": [
    "orobie-bergamasche"
@@ -1060,7 +1060,7 @@
   "parks": [],
   "overlap": 1,
   "why": [],
-  "km": 7.0,
+  "km": 7,
   "km1": 3.5,
   "up": 722,
   "up1": 701,
@@ -2748,7 +2748,7 @@
   "trim": {
    "at": "Palazzina Sertorio",
    "kind": "tourism=alpine_hut",
-   "fullKm1": 9.0,
+   "fullKm1": 9,
    "keptKm1": 5.86
   },
   "from": "Forno di Coazze, Borgata Ferria",
@@ -3268,7 +3268,7 @@
   "overlap": 0,
   "why": [],
   "km": 5.99,
-  "km1": 3.0,
+  "km1": 3,
   "up": 533,
   "up1": 533,
   "timeMin": 216,
@@ -4593,7 +4593,7 @@
    "at": "San Bernardo",
    "kind": "amenity=place_of_worship",
    "fullKm1": 7.59,
-   "keptKm1": 4.0
+   "keptKm1": 4
   },
   "from": "Rossa",
   "src": "survey:CAI",

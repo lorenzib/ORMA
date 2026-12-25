@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "hautes-alpes-peyre-haute-lauzet",
       "properties": {
-        "name": "Lauzet from Peyre Haute",
+        "name": "Peyre Haute from Lauzet",
         "distanceKm": 3.5,
         "ascentM": 185,
         "durationHours": 1.42,

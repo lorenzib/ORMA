@@ -302,21 +302,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Le Palazzine",
+   "name": "Rifugio Rosa di Baremone",
    "parking": false
   },
   "dest": {
-   "name": "Rifugio Rosa di Baremone",
-   "kind": "to-tag",
+   "name": "Roccolo Pozze",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
-   {
-    "name": "Passo del Baremone",
-    "it": null,
-    "kind": "natural=saddle",
-    "at": 0
-   },
    {
     "name": "Piana dei Bandi",
     "it": null,
@@ -351,8 +345,8 @@
   "e1": 1007,
   "src": "survey:CAI",
   "id": "lombardy-le-palazzine-rifugio-rosa-di-baremone",
-  "slug": "rifugio-rosa-di-baremone-from-le-palazzine",
-  "area": "Le Palazzine – Rifugio Rosa di Baremone (Anfo)",
+  "slug": "roccolo-pozze-from-rifugio-rosa-di-baremone",
+  "area": "Rifugio Rosa di Baremone – Roccolo Pozze (Anfo)",
   "valley": "Lago d'Idro – Valle Sabbia",
   "parkKeys": [],
   "n2k": [
@@ -974,8 +968,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Rifugio Cacciatori",
-   "kind": "to-tag",
+   "name": "Praa Sciresöö",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1005,8 +999,8 @@
   "e1": 660,
   "src": "survey:CAI;REL;survey:CAIOSM",
   "id": "lombardy-alpe-del-vicere-rifugio-cacciatori",
-  "slug": "rifugio-cacciatori-from-alpe-del-vicere",
-  "area": "Alpe del Vicerè – Rifugio Cacciatori (Erba)",
+  "slug": "praa-sciresoo-from-alpe-del-vicere",
+  "area": "Alpe del Vicerè – Praa Sciresöö (Erba)",
   "valley": "Lake Como",
   "parkKeys": [],
   "n2k": [],
@@ -1790,13 +1784,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Vigolo",
+   "name": "Pressana",
    "parking": false
   },
   "dest": {
-   "name": "Chiesina di San Rocco",
-   "kind": "amenity=place_of_worship",
-   "it": "Chiesina di San Rocco"
+   "name": "Vigolo",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [],
   "water": [],
@@ -1825,8 +1819,8 @@
   "e1": 613,
   "src": "survey:CAI",
   "id": "lombardy-vigolo-chiesina-di-san-rocco",
-  "slug": "chiesina-di-san-rocco-from-vigolo",
-  "area": "Vigolo – Chiesina di San Rocco (Vigolo)",
+  "slug": "vigolo-from-pressana",
+  "area": "Pressana – Vigolo (Vigolo)",
   "valley": "Lake Iseo",
   "parkKeys": [],
   "n2k": [],
@@ -2867,7 +2861,7 @@
   "overlap": 0,
   "why": [],
   "km": 7.99,
-  "km1": 4.0,
+  "km1": 4,
   "up": 655,
   "up1": 655,
   "timeMin": 269,
@@ -2958,22 +2952,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Rifugio Rosa di Baremone",
+   "name": "Passo della Spina",
    "parking": false
   },
   "dest": {
-   "name": "Passo Spina",
-   "kind": "to-tag",
+   "name": "Casinello di Baremone",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
-  "via": [
-   {
-    "name": "Passo della Spina",
-    "it": null,
-    "kind": "natural=saddle",
-    "at": 0
-   }
-  ],
+  "via": [],
   "water": [],
   "lakeEnd": false,
   "shade": 0,
@@ -3000,8 +2987,8 @@
   "e1": 1461,
   "src": null,
   "id": "lombardy-rifugio-rosa-di-baremone-passo-spina",
-  "slug": "passo-spina-from-rifugio-rosa-di-baremone",
-  "area": "Rifugio Rosa di Baremone – Passo Spina (Anfo)",
+  "slug": "casinello-di-baremone-from-passo-della-spina",
+  "area": "Passo della Spina – Casinello di Baremone (Anfo)",
   "valley": "Lago d'Idro – Valle Sabbia",
   "parkKeys": [],
   "n2k": [],

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-gattaia-colla-di-casaglia",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 6.58,
-    "ascentM": 660,
-    "highestPointM": 963,
-    "expectedDuration": "3 h 10 min",
+    "routeType": "Loop",
+    "distanceKm": 12.3,
+    "ascentM": 712,
+    "highestPointM": 972,
+    "expectedDuration": "5 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -19,8 +19,8 @@
   },
   "waypoints": [],
   "cautions": [
-    "About 5.2 km of path 332 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
-    "About 1.1 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "About 4.7 km of path 332 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -31,19 +31,19 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Gattaia loop": "Anello di Gattaia",
+    "Gattaia to Poggio Pettinelle": "Da Gattaia al Poggio Pettinelle",
     "Gattaia, where path 332 starts": "Gattaia, dove parte il sentiero 332",
-    "About 5.2 km of path 332 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 5,2 km del sentiero 332 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 1.1 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 4.7 km of path 332 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,7 km del sentiero 332 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

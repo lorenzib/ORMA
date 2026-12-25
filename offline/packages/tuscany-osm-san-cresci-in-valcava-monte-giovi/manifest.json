@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
-  "name": "San Cresci in Valcava to Monte Giovi",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:01.189Z",
+  "name": "San Cresci in Valcava to Bivio sentiero 200",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.802Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 485562,
+  "packageBytes": 485597,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.87261,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Cresci in Valcava to Monte Giovi OSM offline map",
+      "label": "San Cresci in Valcava to Bivio sentiero 200 OSM offline map",
       "url": "map.svg",
-      "bytes": 229778,
-      "sha256": "915de9bf99ce82db18d4d2efe084f8fcd23106fd8491be3beecec506102fc489"
+      "bytes": 229792,
+      "sha256": "0f1aedc1984fbec4c88ce48b479fb4833b242b0772326131a24342c9a140d258"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Cresci in Valcava to Monte Giovi route",
+      "label": "San Cresci in Valcava to Bivio sentiero 200 route",
       "url": "route.geojson",
-      "bytes": 22122,
-      "sha256": "b0848aba66fc8b4b3a81af22326ad1fb64386a6024d34dca6183ba45013f8bb0"
+      "bytes": 22129,
+      "sha256": "1e8f9bc72b518f6547fdd2e04933b4c94cc361ed0b033413320575042a7ab468"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Cresci in Valcava to Monte Giovi routable footpath corridor",
+      "label": "San Cresci in Valcava to Bivio sentiero 200 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 109835,
       "sha256": "f2eab195d87b79d6c3ac1f8874203e49206f50cbd229a82fce141e5046485c60"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Cresci in Valcava to Monte Giovi stored route elevation profile",
+      "label": "San Cresci in Valcava to Bivio sentiero 200 stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 947,
       "sha256": "fbaef507f27346e01130f91b3933559b754fdd2451eb3f7ef3caa8cd0f6833e5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "San Cresci in Valcava to Monte Giovi safety information",
+      "label": "San Cresci in Valcava to Bivio sentiero 200 safety information",
       "url": "safety.json",
-      "bytes": 1647,
-      "sha256": "ce0eb0e7ac2440955741ab1880ed06d12b5912711827aa042e8f88edd3899764"
+      "bytes": 1661,
+      "sha256": "8582bf0b4a9823c87cec2c0cb9f03d46f11a6c21543d98814af74c7982487df9"
     }
   ]
 }

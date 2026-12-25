@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-cascata-della-brusia-bocconi-423",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Bocconi from Cascata della Brusia": "Dalla Cascata della Brusia a Bocconi",
+    "Valbura from Cascata della Brusia": "Dalla Cascata della Brusia a Valbura",
     "Cascata della Brusia, Portico e San Benedetto, where waymarked path 423 starts": "Cascata della Brusia, Portico e San Benedetto, dove parte il sentiero 423",
     "About 7.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 7,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

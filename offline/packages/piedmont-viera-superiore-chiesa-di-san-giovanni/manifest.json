@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-viera-superiore-chiesa-di-san-giovanni",
-  "name": "Chiesa di San Giovanni from Viera Superiore",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:41:57.622Z",
+  "name": "Bocchetta di Noveis from Viera Superiore",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.768Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 419435,
+  "packageBytes": 419420,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69841,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa di San Giovanni from Viera Superiore OSM offline map",
+      "label": "Bocchetta di Noveis from Viera Superiore OSM offline map",
       "url": "map.svg",
-      "bytes": 200108,
-      "sha256": "c99dd9a475858db61cc9125c70960b775bc26b21a93d95cfac17ce34000beef2"
+      "bytes": 200102,
+      "sha256": "511a542b7cd1a940732a6450bce237358e78b7521286e3070727d4c6eb5b73a8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa di San Giovanni from Viera Superiore route",
+      "label": "Bocchetta di Noveis from Viera Superiore route",
       "url": "route.geojson",
-      "bytes": 13417,
-      "sha256": "c53ced76359ca08c364eb6b98214d8bd954e26d151dce8f90dfb70cdd2189d86"
+      "bytes": 13414,
+      "sha256": "1e6b3891977653f2e54085032e35457bb2d0ff89d1f9ffc34e45f27a54a460c0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa di San Giovanni from Viera Superiore routable footpath corridor",
+      "label": "Bocchetta di Noveis from Viera Superiore routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 82065,
       "sha256": "fbd957a1ec5cdb2552053dd204fa0966fdb6ec6a6fa7e3b7584e6ae8201d7222"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa di San Giovanni from Viera Superiore stored route elevation profile",
+      "label": "Bocchetta di Noveis from Viera Superiore stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 956,
       "sha256": "63a3404af83b86d32559a1323c0f13b88734831497afd4f00e40a9886da536f7"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa di San Giovanni from Viera Superiore safety information",
+      "label": "Bocchetta di Noveis from Viera Superiore safety information",
       "url": "safety.json",
-      "bytes": 1656,
-      "sha256": "a4f0911f0243b9d54b8e1b94b3abd1b7c2a4372708b5e19c3657c20f6f94c9b8"
+      "bytes": 1650,
+      "sha256": "9e0062f60034cb41e51b6e6ad2146002f59d78761cd1b0ba94248bc87c23b39e"
     }
   ]
 }

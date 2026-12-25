@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-biagioni-casoni",
-  "distanceKm": 6.9,
-  "ascentM": 564,
+  "distanceKm": 6.2,
+  "ascentM": 439,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,68 +10,68 @@
       "elev": 552
     },
     {
-      "km": 0.1,
-      "elev": 549
+      "km": 0.2,
+      "elev": 532
     },
     {
       "km": 0.5,
-      "elev": 575
+      "elev": 546
     },
     {
-      "km": 1.1,
-      "elev": 651
+      "km": 1,
+      "elev": 634
     },
     {
-      "km": 1.6,
-      "elev": 721
+      "km": 1.4,
+      "elev": 693
     },
     {
-      "km": 2.1,
-      "elev": 796
+      "km": 1.9,
+      "elev": 764
     },
     {
-      "km": 2.6,
-      "elev": 884
+      "km": 2.4,
+      "elev": 837
+    },
+    {
+      "km": 2.8,
+      "elev": 932
     },
     {
       "km": 3.1,
-      "elev": 1005
+      "elev": 980
+    },
+    {
+      "km": 3.2,
+      "elev": 957
     },
     {
       "km": 3.7,
-      "elev": 1076
-    },
-    {
-      "km": 3.8,
-      "elev": 1091
+      "elev": 852
     },
     {
       "km": 4.2,
-      "elev": 1040
+      "elev": 785
     },
     {
-      "km": 4.7,
-      "elev": 921
+      "km": 4.6,
+      "elev": 707
     },
     {
-      "km": 5.2,
-      "elev": 890
-    },
-    {
-      "km": 5.8,
-      "elev": 806
-    },
-    {
-      "km": 6.3,
-      "elev": 713
-    },
-    {
-      "km": 6.8,
-      "elev": 664
-    },
-    {
-      "km": 6.9,
+      "km": 5.1,
       "elev": 650
+    },
+    {
+      "km": 5.6,
+      "elev": 586
+    },
+    {
+      "km": 6.1,
+      "elev": 532
+    },
+    {
+      "km": 6.2,
+      "elev": 552
     }
   ]
 }

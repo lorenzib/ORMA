@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "emilia-osm-porcigatone-costa-dei-rossi",
       "properties": {
-        "name": "Porcigatone to Costa dei Rossi",
+        "name": "Costa dei Rossi to Porcigatone",
         "distanceKm": 10.3,
         "ascentM": 259,
         "durationHours": 3.25,

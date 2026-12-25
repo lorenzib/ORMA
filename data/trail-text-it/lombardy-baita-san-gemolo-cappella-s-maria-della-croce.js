@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Baita San Gemolo, Valganna, where waymarked path 476 starts": "Baita San Gemolo, Valganna, dove parte il sentiero 476",
-  "Route map of Cappella S. Maria della Croce from Baita San Gemolo: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Baita San Gemolo alla Cappella S. Maria della Croce: il tracciato e la salita, disegnati da ORMA",
+  "A broad wooded mountain with pale rock bands rises above forested hills.": "Un’ampia montagna boscosa con fasce di roccia chiara si alza sopra colline coperte di boschi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Baita San Gemolo (Valganna), at about 468 m. The red and white signs for waymarked path 476 start here.": "Parti dalla Baita San Gemolo (Valganna), a circa 468 m. Qui partono i segnavia bianco-rossi del sentiero 476.",
   "Follow the signs for waymarked path 476 past Passo del Vescovo, Madonna delle Grazie and Montallegro to Cappella S. Maria della Croce. Come back the same way.": "Segui i segnavia del sentiero 476 passando per Passo del Vescovo, Madonna delle Grazie e Montallegro fino alla Cappella S. Maria della Croce. Torna per la stessa via.",
   "Waymarked path 476 signs at Baita San Gemolo; Passo del Vescovo; Madonna delle Grazie; Montallegro; Cappella S. Maria della Croce; back the same way.": "Segnavia del sentiero 476 alla Baita San Gemolo; Passo del Vescovo; Madonna delle Grazie; Montallegro; Cappella S. Maria della Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Campo dei Fiori seen from Monte Monarco, near the walk": "Il Campo dei Fiori visto dal Monte Monarco, vicino al percorso"
 });

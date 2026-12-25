@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Villa, Pavullo nel Frignano, where CAI path 516 starts": "La Villa, Pavullo nel Frignano, dove parte il sentiero CAI 516",
-  "Route map of La Villa round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello di La Villa: il tracciato e la salita, disegnati da ORMA",
+  "The sun sets behind trees at the edge of a green field, with hills in the distance.": "Il sole tramonta dietro gli alberi al bordo di un campo verde, con colline in lontananza.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Villa (Pavullo nel Frignano), at about 778 m. The red and white signs for CAI path 516 start here.": "Parti da La Villa (Pavullo nel Frignano), a circa 778 m. Qui partono i segnavia bianco-rossi del sentiero CAI 516.",
   "Follow the signs for CAI path 516 through the woods, past Castello di Monteobizzo, Monte della Campana and Poggio Castro, and round back to La Villa.": "Segui i segnavia del sentiero CAI 516 nel bosco, passando per Castello di Monteobizzo, Monte della Campana e Poggio Castro, e torna a La Villa.",
   "CAI path 516 signs at La Villa; Castello di Monteobizzo; Monte della Campana; Poggio Castro; back to La Villa.": "Segnavia del sentiero CAI 516 a La Villa; Castello di Monteobizzo; Monte della Campana; Poggio Castro; ritorno a La Villa.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Sunset over the hills of the Modena Apennines, near the walk": "Tramonto sulle colline dell’Appennino modenese, vicino al percorso"
 });

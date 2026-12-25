@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.0 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,0 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Castagna Gobba, Gardone Val Trompia, where CAI path 312 starts": "Castagna Gobba, Gardone Val Trompia, dove parte il sentiero CAI 312",
-  "Route map of Croce di Pezzolo from Castagna Gobba: its line and its climb, drawn by ORMA": "Mappa del percorso Da Castagna Gobba alla Croce di Pezzolo: il tracciato e la salita, disegnati da ORMA",
+  "A wooded island in a blue lake, seen from above green hills and lakeside villages.": "Un’isola boscosa in un lago azzurro, vista dall’alto oltre colline verdi e paesi sulla riva.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Castagna Gobba (Gardone Val Trompia), at about 439 m. The red and white signs for CAI path 312 start here.": "Parti da Castagna Gobba (Gardone Val Trompia), a circa 439 m. Qui partono i segnavia bianco-rossi del sentiero CAI 312.",
   "Follow the signs for CAI path 312 past Bivio della Madonnina to Croce di Pezzolo. Come back the same way.": "Segui i segnavia del sentiero CAI 312 passando per Bivio della Madonnina fino alla Croce di Pezzolo. Torna per la stessa via.",
   "CAI path 312 signs at Castagna Gobba; Bivio della Madonnina; Croce di Pezzolo; back the same way.": "Segnavia del sentiero CAI 312 a Castagna Gobba; Bivio della Madonnina; Croce di Pezzolo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Isola and Lake Iseo, near the walk": "Monte Isola e il Lago d’Iseo, vicino al percorso"
 });

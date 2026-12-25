@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.599588,
     "lng": 6.219367,
-    "label": "Clot Loubine, Ancelle, where the waymarked path starts"
+    "label": "Arto, Ancelle, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Arto from Clot Loubine": "Da Clot Loubine ad Arto",
-    "Clot Loubine, Ancelle, where the waymarked path starts": "Clot Loubine, Ancelle, dove parte il sentiero segnato",
+    "Clot Loubine from Arto": "Da Arto a Clot Loubine",
+    "Arto, Ancelle, where the waymarked path starts": "Arto, Ancelle, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

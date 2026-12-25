@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-staffa-macugnaga",
-  "name": "Macugnaga from Staffa",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:41.313Z",
+  "name": "Alpe Sonobierg from Staffa",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.447Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 349716,
+  "packageBytes": 349745,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96421,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Macugnaga from Staffa OSM offline map",
+      "label": "Alpe Sonobierg from Staffa OSM offline map",
       "url": "map.svg",
-      "bytes": 128977,
-      "sha256": "e3fddd621e54e270aeb2d6bb6d8c0bad6ab8b632a5fe9cefd1a765516d3cae18"
+      "bytes": 128987,
+      "sha256": "a2368c6158aa2827bbdb264d7727ec3ffb3334b1ae71a3202fa4a2938cd1a422"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Macugnaga from Staffa route",
+      "label": "Alpe Sonobierg from Staffa route",
       "url": "route.geojson",
-      "bytes": 30606,
-      "sha256": "56d9ff759a8925b62b002faf0ad2db78e1cacad1362d7e3351ce9577b84c185b"
+      "bytes": 30611,
+      "sha256": "a05d572c69a7f442e68008c694ef0e0f89e0a7b9c87b6fbe38f288a0d5e17f48"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Macugnaga from Staffa routable footpath corridor",
+      "label": "Alpe Sonobierg from Staffa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65683,
       "sha256": "429d0171891a3afe3ebdea271d8688317bfd2c304a4baa78d9f918c4f1950770"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Macugnaga from Staffa stored route elevation profile",
+      "label": "Alpe Sonobierg from Staffa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 936,
       "sha256": "76c5ebdd3019c3975b1417408ac610438abe9023d863a89e9c78dcbc23d4d3a1"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Macugnaga from Staffa safety information",
+      "label": "Alpe Sonobierg from Staffa safety information",
       "url": "safety.json",
-      "bytes": 2281,
-      "sha256": "a5953895c5336f042da42cb588624c36e771addca622249247784869442bc87c"
+      "bytes": 2295,
+      "sha256": "344a7839c203e5d121eb434d2faf62d71a4b238a2fdbcb41e9276e4555404278"
     }
   ]
 }

@@ -210,6 +210,35 @@ describe('the seal holds on the methods that verify a walk by hand',()=>{
       expect(held.filter(id=>id.startsWith('photo-'))).toEqual([]);
       expect(PHOTO_MAX_OFF_LINE_M).toBe(1000);
     });
+
+    // Owner's decision of 21 December 2026: a photograph of a named place
+    // within 500 m of the line is fine even when taken from farther away.
+    describe('a named place by the walk, photographed from afar',()=>{
+      const far={...trail,imageGeotag:{lat:46.55,lng:12.44}};
+      const photoHolds=t=>holdsFor({},t).filter(id=>id.startsWith('photo-'));
+      const showing=(name,metresFromLine,base=far)=>({...base,imageSubjectPlace:{name,metresFromLine}});
+      test('at 500 m or less it passes, wherever the camera was',()=>{
+        expect(photoHolds(showing('Monte Beni',7))).toEqual([]);
+        expect(photoHolds(showing('Monte Beni',0))).toEqual([]);
+        expect(photoHolds(showing('Monte Beni',500))).toEqual([]);
+      });
+      test('with no camera position it passes too',()=>{
+        expect(photoHolds(showing('Monte Beni',7,{...trail,imageGeotag:undefined,imagePlace:undefined}))).toEqual([]);
+      });
+      test('over 500 m the camera limit stands',()=>{
+        expect(photoHolds(showing('Monte Beni',501))).toEqual(['photo-off-the-line']);
+      });
+      test('with no named place, or half a record, the camera limit stands',()=>{
+        expect(photoHolds(far)).toEqual(['photo-off-the-line']);
+        for(const imageSubjectPlace of [null,{},{name:'Monte Beni'},{metresFromLine:7},{name:' ',metresFromLine:7},
+          {name:'Monte Beni',metresFromLine:null},{name:'Monte Beni',metresFromLine:'7'},{name:'Monte Beni',metresFromLine:-1}]){
+          expect(photoHolds({...far,imageSubjectPlace})).toEqual(['photo-off-the-line']);
+        }
+      });
+      test('it does not excuse a label naming a different town',()=>{
+        expect(photoHolds({...showing('Monte Beni',7),imagePlace:'Auronzo di Cadore'})).toEqual(['photo-wrong-place']);
+      });
+    });
   });
 });
 

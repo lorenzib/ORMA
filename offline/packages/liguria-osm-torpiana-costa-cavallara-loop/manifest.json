@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-torpiana-costa-cavallara-loop",
-  "name": "Torpiana and Costa Cavallara loop",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:48:39.712Z",
+  "name": "Torpiana to Foce di Cavagina by Costa Cavallara",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:58:14.464Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 453108,
+  "packageBytes": 480120,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.30798,
     "west": 9.73037,
-    "north": 44.32909,
+    "north": 44.32899,
     "east": 9.75321
   },
   "image": {
     "width": 1200,
-    "height": 1550
+    "height": 1543
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 1550
+    "height": 1543
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2324,
-    "edgeCount": 2332,
+    "nodeCount": 2321,
+    "edgeCount": 2329,
     "trailNodeCount": 317,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 3.6,
-    "ascentM": 373,
+    "pointCount": 17,
+    "distanceKm": 7.2,
+    "ascentM": 392,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Torpiana and Costa Cavallara loop OSM offline map",
+      "label": "Torpiana to Foce di Cavagina by Costa Cavallara OSM offline map",
       "url": "map.svg",
-      "bytes": 199110,
-      "sha256": "d0787be36e3269fbfbc2860ec9476264c9aa6123113abf283be03b00ff0038dd"
+      "bytes": 205994,
+      "sha256": "6f8c97bf6042f4daf22dc06db2c18beac3638014de1f05e971c9e626ab95da52"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Torpiana and Costa Cavallara loop route",
+      "label": "Torpiana to Foce di Cavagina by Costa Cavallara route",
       "url": "route.geojson",
-      "bytes": 20856,
-      "sha256": "2900b80bf7147e8f8067d56d7a23f5d8d71d69ea691f1137432af1c59bcdcbb7"
+      "bytes": 41018,
+      "sha256": "d7f55466e5627551d3470f2391f84fc224d200518c82ee8b951c2c3e986194f0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Torpiana and Costa Cavallara loop routable footpath corridor",
+      "label": "Torpiana to Foce di Cavagina by Costa Cavallara routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 109426,
-      "sha256": "61e19295d234633abbab5b1640fca7c0a3371e315107827ef114a5d57b06caed"
+      "bytes": 109280,
+      "sha256": "97386b0d6df398ea720b607531b09ae520e5e5577c32d46f9c584b0309cf1d78"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Torpiana and Costa Cavallara loop stored route elevation profile",
+      "label": "Torpiana to Foce di Cavagina by Costa Cavallara stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 893,
-      "sha256": "bbf34e7b9d5306048352a79300b755de5c953e4adb1787fde7c28ad4747b397c"
+      "bytes": 989,
+      "sha256": "97fd6db502c09cd812ca6e3a951ef92bec066553883fc7e7ea087f739ca6c992"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Torpiana and Costa Cavallara loop safety information",
+      "label": "Torpiana to Foce di Cavagina by Costa Cavallara safety information",
       "url": "safety.json",
-      "bytes": 1590,
-      "sha256": "e3d73091681d5c3d46978fad7d85af973a49ed5c0e421581aaeae1fee5c5c86c"
+      "bytes": 1606,
+      "sha256": "5dad1b696aa892361932c8e429ad2cb32018948da21e84a736d15f4e8a2f4bbb"
     }
   ]
 }

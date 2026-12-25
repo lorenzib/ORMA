@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.335458,
     "lng": 9.543699,
-    "label": "Casa Alpe, where path 618C starts"
+    "label": "Lungo Borsa, where path 618C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Casa Alpe to Lungo Borsa": "Da Casa Alpe a Lungo Borsa",
-    "Casa Alpe, where path 618C starts": "Casa Alpe, dove parte il sentiero 618C",
+    "Lungo Borsa to Casa Alpe": "Da Lungo Borsa alla Casa Alpe",
+    "Lungo Borsa, where path 618C starts": "Lungo Borsa, dove parte il sentiero 618C",
     "About 3.3 km of path 618C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,3 km del sentiero 618C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "The path crosses or briefly follows a road (about 170 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 170 m): lì tieni il cane al guinzaglio corto."
   }

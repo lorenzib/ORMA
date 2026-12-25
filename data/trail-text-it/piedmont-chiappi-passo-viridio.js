@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Chiappi, Castelmagno, where waymarked path R16 starts": "Chiappi, Castelmagno, dove parte il sentiero R16",
-  "Route map of Passo Viridio from Chiappi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chiappi al Passo Viridio: il tracciato e la salita, disegnati da ORMA",
+  "A large stone sanctuary with a bell tower on a green mountainside with a winding track above": "Un grande santuario in pietra con campanile su un versante verde con una strada sterrata che sale a tornanti",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chiappi (Castelmagno), at about 1,619 m. The red and white signs for waymarked path R16 start here.": "Parti da Chiappi (Castelmagno), a circa 1.619 m. Qui partono i segnavia bianco-rossi del sentiero R16.",
   "Follow the signs for waymarked path R16 to Passo Viridio. Come back the same way.": "Segui i segnavia del sentiero R16 fino al Passo Viridio. Torna per la stessa via.",
   "Waymarked path R16 signs at Chiappi; Passo Viridio; back the same way.": "Segnavia del sentiero R16 a Chiappi; Passo Viridio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of San Magno on its mountain slope, near the walk": "Il santuario di San Magno sul suo versante, vicino al percorso"
 });

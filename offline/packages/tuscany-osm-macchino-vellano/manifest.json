@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-macchino-vellano",
-  "name": "Macchino loop",
-  "version": "2026.12.20-beta.2",
-  "generatedAt": "2026-12-20T04:44:08.749Z",
+  "name": "Macchino to Vellano",
+  "version": "2026.12.24-beta.3",
+  "generatedAt": "2026-12-24T14:44:56.379Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 511812,
+  "packageBytes": 518804,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 43.93362,
-    "west": 10.71436,
-    "north": 43.95728,
+    "south": 43.93363,
+    "west": 10.71614,
+    "north": 43.95673,
     "east": 10.74965
   },
   "image": {
     "width": 1200,
-    "height": 1117
+    "height": 1149
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 1117
+    "height": 1149
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2636,
-    "edgeCount": 2630,
-    "trailNodeCount": 398,
+    "nodeCount": 2300,
+    "edgeCount": 2292,
+    "trailNodeCount": 389,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 5,
-    "ascentM": 84,
+    "pointCount": 16,
+    "distanceKm": 9.5,
+    "ascentM": 417,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Macchino loop OSM offline map",
+      "label": "Macchino to Vellano OSM offline map",
       "url": "map.svg",
-      "bytes": 232834,
-      "sha256": "6dd84db1904cabbf181fb4ed42e43d93b9179e8458a17f2f09a951f2824d5d0b"
+      "bytes": 232902,
+      "sha256": "33f8a556225efe4d412b334772013ed4a6e1764c6f726ba99a5c83a207343a1a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Macchino loop route",
+      "label": "Macchino to Vellano route",
       "url": "route.geojson",
-      "bytes": 26296,
-      "sha256": "b20a0d774f5a10f226471ff2967b8c194020cfba6dd9d24f0a34a94a147b87d2"
+      "bytes": 50428,
+      "sha256": "9bd69668afa0598a5fbd5c47328ce895cda6e6965350b761051a414ede9ef37f"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Macchino loop routable footpath corridor",
+      "label": "Macchino to Vellano routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 128767,
-      "sha256": "f713a4a53f3d7cd5a9616570f2052f292741527221f90a4711ce352c1b3a584e"
+      "bytes": 111772,
+      "sha256": "f39ad55b2950aa8e10057361c816e68f4812f93d07949b145983c7777361acef"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Macchino loop stored route elevation profile",
+      "label": "Macchino to Vellano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 824,
-      "sha256": "0342acdfc0fc617a65aa830025e5efff84a36d5b7e3de90a18934a1f2dc3ba37"
+      "bytes": 925,
+      "sha256": "16bc26c3b8efe64435fad2f079ad85a2f1afd81b459a5c32969ad95f74647d9b"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Macchino loop safety information",
+      "label": "Macchino to Vellano safety information",
       "url": "safety.json",
-      "bytes": 1858,
-      "sha256": "5e9c08c3a9d51a38a23855d8f65c82f9cf8ad337f36bacb9d49c62c97df64e23"
+      "bytes": 1544,
+      "sha256": "202bec5490e27e23c7b0af5e8b39d175aba9a469f2305734b2cebac9dacdabf4"
     }
   ]
 }

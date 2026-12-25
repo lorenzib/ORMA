@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-lagobisione-loop",
-  "generatedAt": "2026-12-21T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.49,
-    "ascentM": 420,
-    "highestPointM": 937,
-    "expectedDuration": "2 h 10 min",
+    "routeType": "Loop",
+    "distanceKm": 5.26,
+    "ascentM": 354,
+    "highestPointM": 882,
+    "expectedDuration": "2 h 35 min",
     "difficulty": "Hard",
     "shadePercent": 92
   },
@@ -19,8 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "About 1.5 km of path 149 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
-    "About 0.7 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -31,19 +30,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-21"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-21",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Lagobisione loop": "Anello di Lagobisione",
+    "Lagobisione to Pianelli": "Da Lagobisione a Pianelli",
     "Lagobisione, where path 149 starts": "Lagobisione, dove parte il sentiero 149",
-    "About 1.5 km of path 149 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,5 km del sentiero 149 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 0.7 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,7 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 0.5 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,5 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

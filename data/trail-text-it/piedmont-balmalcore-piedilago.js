@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Balmalcore, Baceno, where waymarked path G002 starts": "Balmalcore, Baceno, dove parte il sentiero G002",
-  "Route map of Piedilago from Balmalcore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Balmalcore a Piedilago: il tracciato e la salita, disegnati da ORMA",
+  "A small wooden and stone hut in a green clearing with tall trees around it": "Una piccola baita in legno e pietra in una radura verde circondata da alti alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Balmalcore (Baceno), at about 631 m. The red and white signs for waymarked path G002 start here.": "Parti da Balmalcore (Baceno), a circa 631 m. Qui partono i segnavia bianco-rossi del sentiero G002.",
   "Follow the signs for waymarked path G002 past Pioda, Oratorio di San Rocco, Piazza and Cagiogno to Piedilago. Come back the same way.": "Segui i segnavia del sentiero G002 passando per Pioda, Oratorio di San Rocco, Piazza e Cagiogno fino a Piedilago. Torna per la stessa via.",
   "Waymarked path G002 signs at Balmalcore; Pioda; Oratorio di San Rocco; Piazza; Cagiogno; Piedilago; back the same way.": "Segnavia del sentiero G002 a Balmalcore; Pioda; Oratorio di San Rocco; Piazza; Cagiogno; Piedilago; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows by the Orridi di Uriezzo, near the walk": "I prati presso gli Orridi di Uriezzo, vicino al percorso"
 });

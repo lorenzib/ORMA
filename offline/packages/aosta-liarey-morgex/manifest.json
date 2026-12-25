@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-liarey-morgex",
-  "name": "Morgex from Liarey",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:43:56.497Z",
+  "name": "Pré-Saint-Didier from Liarey",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.516Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 627122,
+  "packageBytes": 627177,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.74726,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Morgex from Liarey OSM offline map",
+      "label": "Pré-Saint-Didier from Liarey OSM offline map",
       "url": "map.svg",
-      "bytes": 281176,
-      "sha256": "45e762e9f6643180bc1381e91831f8f284edfd7044445b3239a4e90ad36f7e26"
+      "bytes": 281198,
+      "sha256": "1505ed2b1fb7ee758df85fac7aa2ba70ccc27abe2887b9ffb3f1aec353fc3708"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Morgex from Liarey route",
+      "label": "Pré-Saint-Didier from Liarey route",
       "url": "route.geojson",
-      "bytes": 30971,
-      "sha256": "675293447b175c06c8bfca4365b83851695f1bd4e44641040ff34078f8325007"
+      "bytes": 30982,
+      "sha256": "61a64c872c4eec57a6f449bd9e6274c8a1f22956d501eba2a6a779f3f400eb41"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Morgex from Liarey routable footpath corridor",
+      "label": "Pré-Saint-Didier from Liarey routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 191077,
       "sha256": "6eee20287fa2e45c95f038a4757fc269902bd3c4d2fc44dd2fbd9c264086d33a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Morgex from Liarey stored route elevation profile",
+      "label": "Pré-Saint-Didier from Liarey stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 923,
       "sha256": "d4bdf63dd0d51783d532ffadef360a7dac9f60a956f52f42ddeeaeee545eaf55"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Morgex from Liarey safety information",
+      "label": "Pré-Saint-Didier from Liarey safety information",
       "url": "safety.json",
-      "bytes": 1742,
-      "sha256": "c88e958b07526e9ddb812f3ec6e26249527a387f4c0f70e3107ee96698b774c8"
+      "bytes": 1764,
+      "sha256": "23bf2583e81ceeb71f3315f03ac1c4a2c00f6142bece95380aa040d8e93e3b8e"
     }
   ]
 }

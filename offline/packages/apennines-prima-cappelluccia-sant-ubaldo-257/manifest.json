@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-prima-cappelluccia-sant-ubaldo-257",
-  "name": "Sant'Ubaldo from Prima Cappelluccia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:17:52.456Z",
+  "name": "Prima Cappelluccia to the path 251 junction on Monte Ingino",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.938Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 376095,
+  "packageBytes": 376220,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.34926,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sant'Ubaldo from Prima Cappelluccia OSM offline map",
+      "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino OSM offline map",
       "url": "map.svg",
-      "bytes": 150060,
-      "sha256": "97bcfd659f40bccc4448abfac89c8f8434a784cf5147c39e5bc884602aa22f11"
+      "bytes": 150108,
+      "sha256": "896dd5dae2b069d36836a0b15318927883cd2c3e1eebee8cc74c1380f2be8023"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sant'Ubaldo from Prima Cappelluccia route",
+      "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino route",
       "url": "route.geojson",
-      "bytes": 17800,
-      "sha256": "0fa2b9fac2ff74703fd136c67d92e1c142a11304c4703891c0ae796d7651c3a9"
+      "bytes": 17824,
+      "sha256": "0d861ee9186b0fc5382ac3b83615315a05f33560de13b1cd0c39c8c0e6c98391"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sant'Ubaldo from Prima Cappelluccia routable footpath corridor",
+      "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 84444,
       "sha256": "56d5fc230466096bfd1e70e4099f336b10ee259922c88ac3831ef756d54c9d4b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sant'Ubaldo from Prima Cappelluccia stored route elevation profile",
+      "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 933,
       "sha256": "c22dadde4c117d80028bef880fe67d62c7fdd55ae323973bf38566b78ca7b943"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sant'Ubaldo from Prima Cappelluccia safety information",
+      "label": "Prima Cappelluccia to the path 251 junction on Monte Ingino safety information",
       "url": "safety.json",
-      "bytes": 1625,
-      "sha256": "3f3ebae62c47715dacf99e69f206303845c5618fde2868de92fdebf179c117c0"
+      "bytes": 1678,
+      "sha256": "de24b08d8c4e100be03acfd33f2ce4be3fbc7bc72c6ba513a86f70468eaa16e1"
     }
   ]
 }

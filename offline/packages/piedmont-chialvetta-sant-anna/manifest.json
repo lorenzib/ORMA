@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-chialvetta-sant-anna",
-  "name": "Sant'Anna from Chialvetta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:01.421Z",
+  "name": "Viviere from Chialvetta",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 321702,
+  "packageBytes": 321692,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.43001,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sant'Anna from Chialvetta OSM offline map",
+      "label": "Viviere from Chialvetta OSM offline map",
       "url": "map.svg",
-      "bytes": 138194,
-      "sha256": "b70a532067fd4f17c121ac70d5a0ba05de3033f3a1ebfab380a656c39f7dfdc0"
+      "bytes": 138190,
+      "sha256": "8c8a02aa76f1d9212c117383522b768da027b706de86e421e1ad4700734cf094"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sant'Anna from Chialvetta route",
+      "label": "Viviere from Chialvetta route",
       "url": "route.geojson",
-      "bytes": 15915,
-      "sha256": "f8283abdfcc98e8949747e954eba23c128c5e4645a2168d0f6db44c2daa87f73"
+      "bytes": 15913,
+      "sha256": "b70824f62c5510dde5bb97bd8fc687c43424bde46afed9a120ec23a38c41c280"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sant'Anna from Chialvetta routable footpath corridor",
+      "label": "Viviere from Chialvetta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 43725,
       "sha256": "502f5ec2715b7b476fbbf416b9e4dda78b40a02bcd972a867f593f561cceca6d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sant'Anna from Chialvetta stored route elevation profile",
+      "label": "Viviere from Chialvetta stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 938,
       "sha256": "8c7a4d35fa0a6dbd662590b25bbdd8455a0690cb10508b798dd29cba9810b7fa"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sant'Anna from Chialvetta safety information",
+      "label": "Viviere from Chialvetta safety information",
       "url": "safety.json",
-      "bytes": 1697,
-      "sha256": "1115e139278413fad7f7aec10218d4e58814413d6c3db571a6f95c3ef628c68a"
+      "bytes": 1693,
+      "sha256": "838520b3a48fa55afb3bb8a5fc83addd9a72b2d1784ddeb6dde30553f11df7aa"
     }
   ]
 }

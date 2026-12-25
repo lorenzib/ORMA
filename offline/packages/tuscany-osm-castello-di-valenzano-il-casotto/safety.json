@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castello-di-valenzano-il-casotto",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.37,
-    "ascentM": 449,
-    "highestPointM": 958,
-    "expectedDuration": "2 h 5 min",
+    "routeType": "Loop",
+    "distanceKm": 8.74,
+    "ascentM": 459,
+    "highestPointM": 956,
+    "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Castello di Valenzano loop": "Anello del Castello di Valenzano",
+    "Castello di Valenzano to Il Casotto": "Da Castello di Valenzano a Il Casotto",
     "Castello di Valenzano, where path 016 starts": "Castello di Valenzano, dove parte il sentiero 016",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

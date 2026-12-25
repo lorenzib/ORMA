@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-parrocchiale-di-molino-round-415",
-  "distanceKm": 6.1,
-  "ascentM": 115,
+  "distanceKm": 12.1,
+  "ascentM": 705,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,48 +10,24 @@
       "elev": 505
     },
     {
-      "km": 0.5,
-      "elev": 584
-    },
-    {
       "km": 0.9,
       "elev": 659
-    },
-    {
-      "km": 1.4,
-      "elev": 665
     },
     {
       "km": 1.8,
       "elev": 699
     },
     {
-      "km": 2.3,
-      "elev": 801
-    },
-    {
       "km": 2.8,
       "elev": 847
-    },
-    {
-      "km": 3.2,
-      "elev": 912
     },
     {
       "km": 3.7,
       "elev": 994
     },
     {
-      "km": 4.2,
-      "elev": 996
-    },
-    {
       "km": 4.6,
       "elev": 1044
-    },
-    {
-      "km": 5.1,
-      "elev": 1035
     },
     {
       "km": 5.6,
@@ -62,12 +38,36 @@
       "elev": 1045
     },
     {
-      "km": 6,
-      "elev": 993
+      "km": 6.3,
+      "elev": 1016
     },
     {
-      "km": 6.1,
-      "elev": 996
+      "km": 7.2,
+      "elev": 1013
+    },
+    {
+      "km": 8.1,
+      "elev": 971
+    },
+    {
+      "km": 9,
+      "elev": 888
+    },
+    {
+      "km": 9.9,
+      "elev": 776
+    },
+    {
+      "km": 10.9,
+      "elev": 649
+    },
+    {
+      "km": 11.8,
+      "elev": 567
+    },
+    {
+      "km": 12.1,
+      "elev": 505
     }
   ]
 }

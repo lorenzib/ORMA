@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-eglise-saint-michel-passage-de-garde-grosse",
+  "distanceKm": 2.8,
+  "ascentM": 247,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 541
+    },
+    {
+      "km": 0.2,
+      "elev": 545
+    },
+    {
+      "km": 0.4,
+      "elev": 561
+    },
+    {
+      "km": 0.7,
+      "elev": 604
+    },
+    {
+      "km": 0.9,
+      "elev": 681
+    },
+    {
+      "km": 1.1,
+      "elev": 702
+    },
+    {
+      "km": 1.3,
+      "elev": 750
+    },
+    {
+      "km": 1.4,
+      "elev": 770
+    },
+    {
+      "km": 1.5,
+      "elev": 750
+    },
+    {
+      "km": 1.7,
+      "elev": 709
+    },
+    {
+      "km": 1.9,
+      "elev": 683
+    },
+    {
+      "km": 2.2,
+      "elev": 608
+    },
+    {
+      "km": 2.4,
+      "elev": 567
+    },
+    {
+      "km": 2.6,
+      "elev": 548
+    },
+    {
+      "km": 2.8,
+      "elev": 541
+    }
+  ]
+}

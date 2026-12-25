@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "ovindoli-osmcai-10f-vado-di-pezza",
-  "name": "Vado di Pezza from Monte Canelle",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:27.720Z",
+  "name": "Monte Canelle from Vado di Pezza",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.755Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 224891,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Vado di Pezza from Monte Canelle OSM offline map",
+      "label": "Monte Canelle from Vado di Pezza OSM offline map",
       "url": "map.svg",
       "bytes": 71116,
-      "sha256": "3c0e1ecf389bfbc30837e82da7e454510991af75a47cb590479ebea8b817c062"
+      "sha256": "8529a907904e201632441fe0501eddf6189a33fc4869cfad15f263dcadaab5de"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Vado di Pezza from Monte Canelle route",
+      "label": "Monte Canelle from Vado di Pezza route",
       "url": "route.geojson",
       "bytes": 9516,
-      "sha256": "e685355ce6f26685aa6f435826e9b29a18aa7b2054f3e496f6cb8c52f5f69a8b"
+      "sha256": "c4a4749338fbb075c0b0a2f7e8b9b35db3d367ee966f4cf86e0ebee59750cad0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Vado di Pezza from Monte Canelle routable footpath corridor",
+      "label": "Monte Canelle from Vado di Pezza routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 19566,
       "sha256": "399a28dce22a9ecc75c8a0eebcebe450d2b63e56d05c6c32dbbabaa9cc30a128"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Vado di Pezza from Monte Canelle stored route elevation profile",
+      "label": "Monte Canelle from Vado di Pezza stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "a28395f5c27f6f679a1fa75c75ca222798f40dca1fe6bb07b7b2270f8239ded3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Vado di Pezza from Monte Canelle safety information",
+      "label": "Monte Canelle from Vado di Pezza safety information",
       "url": "safety.json",
       "bytes": 2514,
-      "sha256": "b85adba77f3455801d841b7e01109e35da2ef05dc5b6d27e27894000dc3af49e"
+      "sha256": "3fe7cf0d5d27f734a2c9b6ca2db75032c73b3ab65386711e6639eed999a9c6cb"
     }
   ]
 }

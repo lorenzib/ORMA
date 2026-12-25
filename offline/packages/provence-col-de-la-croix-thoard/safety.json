@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-la-croix-thoard",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 8.2,
+    "ascentM": 489,
+    "highestPointM": 1276,
+    "expectedDuration": "3 h 45 min",
+    "difficulty": "Hard",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 44.150298,
+    "lng": 6.148907,
+    "label": "The Place du Village car park in Thoard, by the village centre"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "The first 1.5 km out of Thoard, and the same on the way back, is on quiet tarmac lanes: keep your dog on a lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col de la Croix from Thoard": "Col de la Croix da Thoard",
+    "The Place du Village car park in Thoard, by the village centre": "Il parcheggio della Place du Village a Thoard, vicino al centro del paese",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "The first 1.5 km out of Thoard, and the same on the way back, is on quiet tarmac lanes: keep your dog on a lead there and watch for cars.": "Il primo chilometro e mezzo fuori da Thoard, e lo stesso al ritorno, è su stradine asfaltate tranquille: lì tieni il cane al guinzaglio e fai attenzione alle auto."
+  }
+}

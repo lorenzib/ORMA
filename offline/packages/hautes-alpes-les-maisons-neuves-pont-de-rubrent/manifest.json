@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-les-maisons-neuves-pont-de-rubrent",
-  "name": "Pont de Rubrent from Les Maisons Neuves",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:26:47.203Z",
+  "name": "Les Maisons Neuves from Pont de Rubrent",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.090Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 340781,
+  "packageBytes": 340772,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.76877,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Pont de Rubrent from Les Maisons Neuves OSM offline map",
+      "label": "Les Maisons Neuves from Pont de Rubrent OSM offline map",
       "url": "map.svg",
       "bytes": 104973,
-      "sha256": "0396555f18265e5038e19c9c741553216b2e05e373359bf8f74a6a6734d2dffd"
+      "sha256": "7157ebe9f4aaa77295814ffaffa840969b4613a2de5dd81ac5a85f9bd66d4912"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Pont de Rubrent from Les Maisons Neuves route",
+      "label": "Les Maisons Neuves from Pont de Rubrent route",
       "url": "route.geojson",
       "bytes": 17002,
-      "sha256": "4de1053b7d0bd64a8e8f9221df6999571900561f7906cc66120ecd5c569328c6"
+      "sha256": "bad9cdc1646b4bdfff903d3509a05003ad3386f2e580f68ab71bad8325e3a7f9"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Pont de Rubrent from Les Maisons Neuves routable footpath corridor",
+      "label": "Les Maisons Neuves from Pont de Rubrent routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 94820,
       "sha256": "ba996653c9af4e2248763ce6a5b8a75e2819c1745a3967c56c7b083b5b362b4b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Pont de Rubrent from Les Maisons Neuves stored route elevation profile",
+      "label": "Les Maisons Neuves from Pont de Rubrent stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 959,
       "sha256": "37e984414d58669cfe56990291320f255e8bf4344c7825f9ae847f0c225aa7aa"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Pont de Rubrent from Les Maisons Neuves safety information",
+      "label": "Les Maisons Neuves from Pont de Rubrent safety information",
       "url": "safety.json",
-      "bytes": 1794,
-      "sha256": "86146eeb1e4d92cf6cbe4f71eaca24c99c5c307a2cc60e8d06b8698c2ff19f75"
+      "bytes": 1785,
+      "sha256": "6833d7ef8a0fa5109b6db8e8337db35f9509b646f81597ca10a8084f11051d74"
     }
   ]
 }

@@ -1,0 +1,119 @@
+{
+  "note": "Loops whose drawn line ends more than 150 m from its start, on purpose. route-loop-gap.test.js fails for any other. Each says in its directions how to walk back to the start.",
+  "walks": {
+    "attimis-path-a11-sentiero-dei-folletti": {
+      "gapM": 155,
+      "backM": 280,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 160 m from the start: walk the last 280 m or so back along the lanes of Subit."
+    },
+    "campiglio-carisolo-centro-storico": {
+      "gapM": 151,
+      "backM": 230,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 150 m from the start: walk the last 230 m or so back along the lanes of Carisolo."
+    },
+    "cembra-pietra-del-futuro": {
+      "gapM": 372,
+      "backM": 440,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 370 m from the start: walk the last 440 m or so back along Via Lago and Via Principale, uphill into the village."
+    },
+    "ch-oa-256315297": {
+      "gapM": 170,
+      "backM": 180,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 170 m from the start: walk the last 180 m or so back along Richtstattstrasse."
+    },
+    "ch-oa-802066398": {
+      "gapM": 153,
+      "backM": 260,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 150 m from the start: walk the last 260 m or so back along Merenweg and the footpaths by the station."
+    },
+    "fassa-da-canazei-a-penia": {
+      "gapM": 228,
+      "backM": 660,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 230 m from the start: walk the last 660 m or so back along the paths by the river and Via del Piz."
+    },
+    "giudicarie-san-martino-bosco-scolpito": {
+      "gapM": 265,
+      "backM": 300,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 260 m from the start: walk the last 300 m or so back along the village lanes of Cologna."
+    },
+    "heidiland-bad-ragaz-guschachopf": {
+      "gapM": 186,
+      "backM": 240,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 190 m from the start: walk the last 240 m or so back along Valenserstrasse and Hintergasse."
+    },
+    "lugano-novaggio-sentiero-meraviglie": {
+      "gapM": 216,
+      "backM": 310,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 220 m from the start: walk the last 310 m or so back along the village streets of Novaggio."
+    },
+    "malcesine-faigo-san-michele": {
+      "gapM": 191,
+      "backM": 320,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 190 m from the start: walk the last 320 m or so back along the old streets of Malcesine, with a short stretch of pavement by the Gardesana road."
+    },
+    "osm-2179746": {
+      "gapM": 218,
+      "backM": 560,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 220 m from the start: walk the last 560 m or so back along the Castelfeder track."
+    },
+    "provence-chapelle-notre-dame-mezel": {
+      "gapM": 165,
+      "backM": 220,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 160 m from the start: walk the last 220 m or so back along the lanes of Mézel."
+    },
+    "provence-sentier-botanique-roseliere-sausset": {
+      "gapM": 197,
+      "backM": 200,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 200 m from the start: walk the last 200 m or so back along the Sentier Botanique itself."
+    },
+    "sibillini-n11-castelsantangelo-nocelleto-presenze-nascoste": {
+      "gapM": 216,
+      "backM": 230,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 220 m from the start: walk the last 230 m or so back along Via Valle di Corveto."
+    },
+    "sibillini-n15-san-ginesio-san-liberato-faggio": {
+      "gapM": 237,
+      "backM": 480,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 240 m from the start: walk the last 480 m or so back along a footpath."
+    },
+    "sibillini-n4-amandola-garulla-fragili-equilibri": {
+      "gapM": 169,
+      "backM": 200,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 170 m from the start: walk the last 200 m or so back along a dirt track."
+    },
+    "terragnolo-forra-del-lupo": {
+      "gapM": 157,
+      "backM": 180,
+      "why": "the published or waymarked route stops short of its start",
+      "directions": "The mapped line ends about 160 m from the start: walk the last 180 m or so back along a path and a lane."
+    },
+    "valgardena-cudan-dumat": {
+      "gapM": 316,
+      "backM": 450,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 320 m from the start: walk the last 450 m or so back along Streda Sneton."
+    },
+    "valle-gesso-colletto-della-lausa": {
+      "gapM": 466,
+      "backM": 750,
+      "why": "the published route itself starts and ends at two places in the village",
+      "directions": "The mapped line ends about 470 m from the start: walk the last 750 m or so back along Via Marconi and Via Angelo Barale."
+    }
+  }
+}

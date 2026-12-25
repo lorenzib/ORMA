@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-mounis-le-vancon",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.6,
+    "ascentM": 511,
+    "highestPointM": 1244,
+    "expectedDuration": "4 h",
+    "difficulty": "Hard",
+    "shadePercent": 99
+  },
+  "trailhead": {
+    "lat": 44.217963,
+    "lng": 6.079283,
+    "label": "The car park by the Le Vançon signpost (Saint-Geniez), where the GR de Pays to Thoard passes"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "About 5.8 km of the walk, there and back, is mapped as a mountain path (T2), with a short ford: watch your footing and keep your dog close there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Col de Mounis from Le Vançon": "Col de Mounis da Le Vançon",
+    "The car park by the Le Vançon signpost (Saint-Geniez), where the GR de Pays to Thoard passes": "Il parcheggio vicino alla palina Le Vançon (Saint-Geniez), dove passa il GR de Pays per Thoard",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire.",
+    "About 5.8 km of the walk, there and back, is mapped as a mountain path (T2), with a short ford: watch your footing and keep your dog close there.": "Circa 5,8 km del percorso, tra andata e ritorno, sono segnati come sentiero di montagna (T2), con un breve guado: fai attenzione a dove metti i piedi e lì tieni il cane vicino."
+  }
+}

@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.093794,
     "lng": 13.19241,
-    "label": "The car park at Sante Marie"
+    "label": "The car park at Tremonti"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Tremonti from Sante Marie": "Tremonti da Sante Marie",
-    "The car park at Sante Marie": "Il parcheggio di Sante Marie",
+    "Chiesetta di San Quirico from Tremonti": "Chiesetta di San Quirico da Tremonti",
+    "The car park at Tremonti": "Il parcheggio di Tremonti",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }
 }

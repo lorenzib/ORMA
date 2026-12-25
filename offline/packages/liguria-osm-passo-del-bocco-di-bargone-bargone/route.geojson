@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "liguria-osm-passo-del-bocco-di-bargone-bargone",
       "properties": {
-        "name": "Passo del Bocco di Bargone to Bargone",
+        "name": "Bargone to Passo del Bocco di Bargone",
         "distanceKm": 8.65,
         "ascentM": 609,
         "durationHours": 4.33,

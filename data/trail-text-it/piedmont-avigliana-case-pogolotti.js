@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Avigliana, where waymarked path 501 starts": "Avigliana, dove parte il sentiero 501",
-  "Route map of Case Pogolotti from Avigliana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Avigliana alle Case Pogolotti: il tracciato e la salita, disegnati da ORMA",
+  "A path beside a ruined wall looks over a town, a lake and distant mountains at dusk": "Un sentiero accanto a un muro in rovina guarda su un paese, un lago e montagne lontane al crepuscolo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Avigliana, at about 396 m; there is a car park. The red and white signs for waymarked path 501 start here.": "Parti da Avigliana, a circa 396 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 501.",
   "Follow the signs for waymarked path 501 past Santa Croce, Roca Sgaroira, Bertassi and Mortera to Case Pogolotti. Come back the same way.": "Segui i segnavia del sentiero 501 passando per Santa Croce, Roca Sgaroira, Bertassi e Mortera fino alle Case Pogolotti. Torna per la stessa via.",
   "Waymarked path 501 signs at Avigliana; Santa Croce; Roca Sgaroira; Bertassi; Mortera; Case Pogolotti; back the same way.": "Segnavia del sentiero 501 ad Avigliana; Santa Croce; Roca Sgaroira; Bertassi; Mortera; Case Pogolotti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Grande di Avigliana seen from the castle, near the walk": "Il Lago Grande di Avigliana visto dal castello, vicino al percorso"
 });

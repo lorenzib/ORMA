@@ -2912,7 +2912,7 @@
   "trim": {
    "at": "Colletto Partor",
    "kind": "place=locality",
-   "fullKm1": 21.0,
+   "fullKm1": 21,
    "keptKm1": 5.1
   },
   "from": "Vico canavese, Frazione Inverso, bivio 752-753",
@@ -3282,12 +3282,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Bivacco la Plana",
+   "name": "Colzate",
    "parking": false
   },
   "dest": {
    "name": "Chiesa della Madonna della Mercede",
-   "kind": "amenity=place_of_worship",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3352,15 +3352,17 @@
   "from": "Colzate",
   "src": "survey:CAI",
   "id": "lombardy-bivacco-la-plana-chiesa-della-madonna-della-mercede",
-  "slug": "chiesa-della-madonna-della-mercede-from-bivacco-la-plana",
-  "area": "Bivacco la Plana – Chiesa della Madonna della Mercede (Colzate)",
+  "slug": "chiesa-della-madonna-della-mercede-from-colzate",
+  "area": "Colzate – Chiesa della Madonna della Mercede (Colzate)",
   "valley": "Val Seriana",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "startNote": "The start is beside the valley road, about 1.7 km north of the centre of Colzate.",
+  "startNoteIt": "La partenza è accanto alla strada della valle, a circa 1,7 km a nord del centro di Colzate."
  },
  {
   "rel": 14636273,
@@ -4145,7 +4147,7 @@
   "trim": {
    "at": "Madonna della Neve di Canischio",
    "kind": "amenity=place_of_worship",
-   "fullKm1": 20.0,
+   "fullKm1": 20,
    "keptKm1": 7.51
   },
   "from": "Bivio 416A-452-461, Madonna di Bandito",

@@ -6,12 +6,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Buillet, Morgex, where waymarked path 15A starts": "Buillet, Morgex, dove parte il sentiero 15A",
-  "Route map of Testa d'Arpy from Buillet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Buillet alla Testa d'Arpy: il tracciato e la salita, disegnati da ORMA",
+  "Snowy Mont Blanc peaks above a deep green valley under a deep blue sky": "Le cime innevate del Monte Bianco sopra una profonda valle verde, sotto un cielo blu intenso",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Buillet (Morgex), at about 1,958 m; there is a car park. The red and white signs for waymarked path 15A start here.": "Parti da Buillet (Morgex), a circa 1.958 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 15A.",
   "Follow the signs for waymarked path 15A past Belvedere to Testa d'Arpy. Come back the same way.": "Segui i segnavia del sentiero 15A passando per Belvedere fino alla Testa d'Arpy. Torna per la stessa via.",
   "Waymarked path 15A signs at Buillet; Belvedere; Testa d'Arpy; back the same way.": "Segnavia del sentiero 15A a Buillet; Belvedere; Testa d'Arpy; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
   "Fontana": "Fontana",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mont Blanc massif from the Col d’Arpy viewpoint, near the walk": "Il massiccio del Monte Bianco dal belvedere del Col d’Arpy, vicino alla passeggiata"
 });

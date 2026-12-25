@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-prese-damon-prese-di-mezzo",
-  "name": "Prese di Mezzo from Prese Damon",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:50.867Z",
+  "name": "Prese Damon to the path 409 junction near Rifugio Brunello",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.439Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 205902,
+  "packageBytes": 206046,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.00956,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Prese di Mezzo from Prese Damon OSM offline map",
+      "label": "Prese Damon to the path 409 junction near Rifugio Brunello OSM offline map",
       "url": "map.svg",
-      "bytes": 45807,
-      "sha256": "3fdf8a6174c2453c7b798854746315da6b46c9236d90e64c0e2c38f0e5957467"
+      "bytes": 45861,
+      "sha256": "6c280f446c0afa1c00ea7400e0194b22a53de0b4f4f40ae7311e1041dd47543c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Prese di Mezzo from Prese Damon route",
+      "label": "Prese Damon to the path 409 junction near Rifugio Brunello route",
       "url": "route.geojson",
-      "bytes": 10704,
-      "sha256": "adcce8ccc590fe1fd009508a0952d0c0cfb016d52b9e27aa06d22f76595aa5e3"
+      "bytes": 10731,
+      "sha256": "a6f287afa9f3c81b5ae79b860852482fb9ea8e7f368f4915b1df8e569be3d94d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Prese di Mezzo from Prese Damon routable footpath corridor",
+      "label": "Prese Damon to the path 409 junction near Rifugio Brunello routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 25571,
       "sha256": "02a8cb32e87fa2a74dc598f95486392f15dcbe357aaae30fc2d35307b70cbf52"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Prese di Mezzo from Prese Damon stored route elevation profile",
+      "label": "Prese Damon to the path 409 junction near Rifugio Brunello stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 987,
       "sha256": "0fa6f8bf54761121f8a65370b60f078bd587cea9cd3bd3cfad15530d632d54ef"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Prese di Mezzo from Prese Damon safety information",
+      "label": "Prese Damon to the path 409 junction near Rifugio Brunello safety information",
       "url": "safety.json",
-      "bytes": 1600,
-      "sha256": "a31ec2d5adca65f38dd2c4012a0576d94fae9a1c6b1dfbeb40adaea1d91f5bb9"
+      "bytes": 1663,
+      "sha256": "427ade72899d3e925b5457fafbc5908c05751a3bc8242e13ce5982d22e8bdc15"
     }
   ]
 }

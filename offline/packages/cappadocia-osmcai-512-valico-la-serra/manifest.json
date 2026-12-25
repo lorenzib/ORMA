@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-512-valico-la-serra",
-  "name": "Valico la Serra from Le Fossette",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:18:23.115Z",
+  "name": "Le Fossette from Valico la Serra",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T21:33:32.629Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 555890,
+  "packageBytes": 555903,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.99385,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valico la Serra from Le Fossette OSM offline map",
+      "label": "Le Fossette from Valico la Serra OSM offline map",
       "url": "map.svg",
       "bytes": 293666,
-      "sha256": "7fdf59583cb0db36519c71427c8660d3c7532444ae5c3789ead28fd2e76f1877"
+      "sha256": "8eb7e8eff65460e334ae08ce43f3ff28293f70285d523b3b62a3dfc1d866f271"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valico la Serra from Le Fossette route",
+      "label": "Le Fossette from Valico la Serra route",
       "url": "route.geojson",
       "bytes": 19558,
-      "sha256": "f880586dbc20f0b63eda133234adf0ab4d3155425245a4080344f7d7b8d676fa"
+      "sha256": "8edd73c87f1f164385a40760ce76c14ed3a09d4e9648322a4fbcb64ae34d65f6"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valico la Serra from Le Fossette routable footpath corridor",
+      "label": "Le Fossette from Valico la Serra routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 118583,
       "sha256": "061ac635e92512f57376fc64c189949991a2d2a6aeff1acd3478297c3e5a05b7"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valico la Serra from Le Fossette stored route elevation profile",
+      "label": "Le Fossette from Valico la Serra stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 999,
       "sha256": "a9c1a6f141a6753c662482c5844696aa39068e65c98ac355de11b9ca99fbc1d3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valico la Serra from Le Fossette safety information",
+      "label": "Le Fossette from Valico la Serra safety information",
       "url": "safety.json",
-      "bytes": 1851,
-      "sha256": "41ef46e1a630f9cebdad86e3924ec98b896c3374a5717698049c632bba5a5d79"
+      "bytes": 1864,
+      "sha256": "07be6eb90f4de2640fa481d2bf03bb000b40af5c37bb8993b6437f48ad6838e6"
     }
   ]
 }

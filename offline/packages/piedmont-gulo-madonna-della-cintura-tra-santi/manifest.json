@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-gulo-madonna-della-cintura-tra-santi",
-  "name": "Madonna della Cintura tra Santi from Gulo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:32.410Z",
+  "name": "Case Ronchi from Gulo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.491Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 799944,
+  "packageBytes": 799844,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98912,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Madonna della Cintura tra Santi from Gulo OSM offline map",
+      "label": "Case Ronchi from Gulo OSM offline map",
       "url": "map.svg",
-      "bytes": 338730,
-      "sha256": "e0b8489f97f1fbda714df87fed22f2f7448c52dfabae7a9af0a05c7050e5501b"
+      "bytes": 338690,
+      "sha256": "a1000be3df6d8ca0ed840799d7380572d61fe63e68d116d77b89375b3f719694"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Madonna della Cintura tra Santi from Gulo route",
+      "label": "Case Ronchi from Gulo route",
       "url": "route.geojson",
-      "bytes": 58971,
-      "sha256": "b12526acae199bbc0798ffe0df9847009ddd5a18cef75551b306b73c770ac338"
+      "bytes": 58951,
+      "sha256": "eafbadfca85cb3ab6aa83d658f3d8a3346e4445ff8fb944516ecb09713684b04"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Madonna della Cintura tra Santi from Gulo routable footpath corridor",
+      "label": "Case Ronchi from Gulo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 278360,
       "sha256": "3050cc7b79bbe0dedc6992a2ad753c0d5d0a70f0f84d86c2194de8b2e04b4992"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Madonna della Cintura tra Santi from Gulo stored route elevation profile",
+      "label": "Case Ronchi from Gulo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "c7cb51c434b682f9af4ae1788efdc1188a9b5ba4a7b0da7893a0df8b230a163b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Madonna della Cintura tra Santi from Gulo safety information",
+      "label": "Case Ronchi from Gulo safety information",
       "url": "safety.json",
-      "bytes": 1710,
-      "sha256": "8b12da0f52d2eed544122726be199692343059aa63547499ae467d5616b91cba"
+      "bytes": 1670,
+      "sha256": "96d83904b029d1c87e2f8b563babef44d9082b76fa0d24401af1bac60014f7c4"
     }
   ]
 }

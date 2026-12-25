@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "borso-del-grappa-osmcai-190-localita-busa",
-  "name": "Località Busa from Località Campocroce",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T15:47:28.661Z",
+  "name": "Località Campocroce from Località Busa",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.879Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 531618,
+  "packageBytes": 531603,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81706,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Località Busa from Località Campocroce OSM offline map",
+      "label": "Località Campocroce from Località Busa OSM offline map",
       "url": "map.svg",
       "bytes": 308458,
-      "sha256": "897eee20353efcbc4229eb898f788b7c578228dfc5b1f60f68baa085290e2740"
+      "sha256": "3681247a3606fe3646645accde9a69a348c9d71f13061d5a4952f1db0f806ca7"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Località Busa from Località Campocroce route",
+      "label": "Località Campocroce from Località Busa route",
       "url": "route.geojson",
       "bytes": 25510,
-      "sha256": "b12b1a3e61c691d7ed664dd325bc29a7ad0d6f0bac64f319591a98aa7f97c93d"
+      "sha256": "a2b4d07c899d675049144b1cf13265ce37969a887e614609fc8101245295b1bc"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Località Busa from Località Campocroce routable footpath corridor",
+      "label": "Località Campocroce from Località Busa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 72929,
       "sha256": "a3445c46c162c986d9d64378b35de53abcf0c083c9c778635334a9e8b06f8825"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Località Busa from Località Campocroce stored route elevation profile",
+      "label": "Località Campocroce from Località Busa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 937,
       "sha256": "8e181dd2cab9fda63a541cd9074fd02a04717da87f5de70998a9879dc7f9a2f6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Località Busa from Località Campocroce safety information",
+      "label": "Località Campocroce from Località Busa safety information",
       "url": "safety.json",
-      "bytes": 2551,
-      "sha256": "dc06fd7dead15b24ea3737e83a72284c005d68effb5e996d66e2685b65f292b2"
+      "bytes": 2536,
+      "sha256": "bd61bfa16aa506b5d86c07af41889e13a17e830d5ee688d5d06f07ff06c6bcc2"
     }
   ]
 }

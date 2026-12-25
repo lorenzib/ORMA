@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 26% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 26% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Masseranga, Portula, where waymarked path G14 starts": "Masseranga, Portula, dove parte il sentiero G14",
-  "Route map of Santuario della Novareia from Masseranga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Masseranga al Santuario della Novareia: il tracciato e la salita, disegnati da ORMA",
+  "A wide stony riverbed with clear water and green trees on wooded hills": "Un ampio greto sassoso con acqua limpida e alberi verdi su colline boscose",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Masseranga (Portula), at about 509 m. The red and white signs for waymarked path G14 start here.": "Parti da Masseranga (Portula), a circa 509 m. Qui partono i segnavia bianco-rossi del sentiero G14.",
   "Follow the signs for waymarked path G14 past Cascine all' Oro and Santuario Beata Vergine della Novareia to Santuario della Novareia. Come back the same way.": "Segui i segnavia del sentiero G14 passando per Cascine all' Oro e Santuario Beata Vergine della Novareia fino al Santuario della Novareia. Torna per la stessa via.",
   "Waymarked path G14 signs at Masseranga; Cascine all' Oro; Santuario Beata Vergine della Novareia; Santuario della Novareia; back the same way.": "Segnavia del sentiero G14 a Masseranga; Cascine all' Oro; Santuario Beata Vergine della Novareia; Santuario della Novareia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sessera creek near Borgosesia, close to the walk": "Il torrente Sessera vicino a Borgosesia, non lontano dal percorso"
 });

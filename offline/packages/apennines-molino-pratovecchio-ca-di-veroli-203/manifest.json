@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-molino-pratovecchio-ca-di-veroli-203",
-  "name": "Cà di Veroli from Molino Pratovecchio",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:04:26.742Z",
+  "name": "Rio Petroso from Cà di Veroli",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:18:45.501Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 674946,
+  "packageBytes": 674889,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86821,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cà di Veroli from Molino Pratovecchio OSM offline map",
+      "label": "Rio Petroso from Cà di Veroli OSM offline map",
       "url": "map.svg",
-      "bytes": 395533,
-      "sha256": "5e6ce6f6e7c4d70e9bb9bd624d81bc3f898ce10c2369c5d0aa4182c2528ac55a"
+      "bytes": 395517,
+      "sha256": "bd466b9e9337b002d02a2af485a6e84b3dc225a4abc25593d05df4c36193090a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cà di Veroli from Molino Pratovecchio route",
+      "label": "Rio Petroso from Cà di Veroli route",
       "url": "route.geojson",
-      "bytes": 45466,
-      "sha256": "8b622158ec925fb8897cf6a4f6363fc616e5bb07b65a5908f2268cde73897e45"
+      "bytes": 45458,
+      "sha256": "071fb0d9c9fb3f1b82ae0bd47adf4fe8da37e93129eea654696b480dbb6db7cd"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cà di Veroli from Molino Pratovecchio routable footpath corridor",
+      "label": "Rio Petroso from Cà di Veroli routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 110023,
-      "sha256": "0bce87c5f9bf6ecd905d40d0b07f83fb3b2d90eb7cb8da162b773af04e19cbf2"
+      "sha256": "ba26f7fff32fbf1c4350481547792f037639e1ed34e93ac93439b1568329a1f1"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cà di Veroli from Molino Pratovecchio stored route elevation profile",
+      "label": "Rio Petroso from Cà di Veroli stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "4919fe7ec99657c0678c152030046df2cf65a55de47dbfde98720112272ee8ea"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cà di Veroli from Molino Pratovecchio safety information",
+      "label": "Rio Petroso from Cà di Veroli safety information",
       "url": "safety.json",
-      "bytes": 1750,
-      "sha256": "bb3dc91e067337dd4cf1470417f494e8e66b08d2f8d5e4999f34a3103eff5f1d"
+      "bytes": 1717,
+      "sha256": "e869222b5df8e7431149604ac06e78d289394b919e050c081b38f54c19d9dda2"
     }
   ]
 }

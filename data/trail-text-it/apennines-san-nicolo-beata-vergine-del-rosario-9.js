@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 150 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 150 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Nicolò, Sestola, where waymarked path 9 starts": "San Nicolò, Sestola, dove parte il sentiero 9",
-  "Route map of Beata Vergine del Rosario from San Nicolò: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Nicolò a Beata Vergine del Rosario: il tracciato e la salita, disegnati da ORMA",
+  "A stone castle stands on a rocky outcrop above a dense wood.": "Un castello in pietra su uno sperone roccioso sopra un fitto bosco.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at San Nicolò (Sestola), at about 1,021 m. The red and white signs for waymarked path 9 start here.": "Parti da San Nicolò (Sestola), a circa 1.021 m. Qui partono i segnavia bianco-rossi del sentiero 9.",
   "Follow the signs for waymarked path 9 to Beata Vergine del Rosario. Come back the same way.": "Segui i segnavia del sentiero 9 fino a Beata Vergine del Rosario. Torna per la stessa via.",
   "Waymarked path 9 signs at San Nicolò; Beata Vergine del Rosario; back the same way.": "Segnavia del sentiero 9 a San Nicolò; Beata Vergine del Rosario; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle at Sestola, near the walk": "Il castello di Sestola, vicino al percorso"
 });

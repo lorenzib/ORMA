@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.091613,
     "lng": 12.40222,
-    "label": "Fosso della Mola di Formello, where CAI path 207F begins"
+    "label": "Via della Porcineta, where CAI path 207F begins"
   },
   "waypoints": [],
   "cautions": [
@@ -39,7 +39,7 @@
     }
   ],
   "textIt": {
-    "Formello from Fosso della Mola di Formello": "Formello da Fosso della Mola di Formello",
-    "Fosso della Mola di Formello, where CAI path 207F begins": "Fosso della Mola di Formello, dove inizia il sentiero CAI 207F"
+    "Fosso della Mola di Formello from Via della Porcineta": "Fosso della Mola di Formello da Via della Porcineta",
+    "Via della Porcineta, where CAI path 207F begins": "Via della Porcineta, dove inizia il sentiero CAI 207F"
   }
 }

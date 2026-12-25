@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.505311,
     "lng": 11.989759,
-    "label": "The car park at Agai"
+    "label": "The car park at Castello di Andraz"
   },
   "waypoints": [
     {
@@ -63,8 +63,8 @@
     }
   ],
   "textIt": {
-    "Castello di Andraz from Agai": "Castello di Andraz da Agai",
-    "The car park at Agai": "Il parcheggio di Agai",
+    "Agai from Castello di Andraz": "Agai dal Castello di Andraz",
+    "The car park at Castello di Andraz": "Il parcheggio del Castello di Andraz",
     "About 1.9 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,9 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

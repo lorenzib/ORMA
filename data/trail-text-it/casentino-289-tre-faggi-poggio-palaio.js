@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The start is on the SP4 at the pass: keep your dog on a short lead at the road": "La partenza è sulla SP4 al passo: alla strada tieni il cane al guinzaglio corto",
   "Track and mountain path": "Pista e sentiero di montagna",
   "The Passo dei Tre Faggi on the SP4 between Corniolo and Campigna, where park path 289 starts": "Il Passo dei Tre Faggi sulla SP4 tra Corniolo e Campigna, dove parte il sentiero 289 del Parco",
-  "Route map of From the Passo dei Tre Faggi up park path 289 past Secchiete to the Poggio Palaio: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Passo dei Tre Faggi al Poggio Palaio, sentiero 289: il tracciato e la salita, disegnati da ORMA",
+  "Green rolling hills with low clouds drifting through the valleys": "Colline verdi e ondulate con nuvole basse che scorrono tra le valli",
   "Partly in the woods; open by the old farmsteads.": "In parte nel bosco; scoperto presso i vecchi poderi.",
   "Start at the Passo dei Tre Faggi, on the SP4 del Bidente road between Corniolo and Campigna, where park path 289 leaves the road.": "Parti dal Passo dei Tre Faggi, sulla SP4 del Bidente tra Corniolo e Campigna, dove il sentiero 289 del Parco lascia la strada.",
   "Path 289 leaves the pass on a track past the old farmsteads of Il Poderone and Casina San Francesco, crosses the Fosso delle Mandriacce and climbs on a mountain path past Secchiete and over the Poggio Palaio to the junction with path 253, at about 1,260 m. Come back the same way.": "Il sentiero 289 lascia il passo su una carrareccia oltre i vecchi poderi del Poderone e di Casina San Francesco, attraversa il Fosso delle Mandriacce e sale su un sentiero di montagna oltre Secchiete e il Poggio Palaio fino al bivio con il sentiero 253, a circa 1.260 m. Torna per la stessa via.",
   "Park path 289 signs at the Passo dei Tre Faggi; Il Poderone and Casina San Francesco; the Fosso delle Mandriacce; Secchiete; the Poggio Palaio; the 253 junction; back the same way.": "Cartelli del sentiero 289 al Passo dei Tre Faggi; il Poderone e Casina San Francesco; il Fosso delle Mandriacce; Secchiete; il Poggio Palaio; il bivio con il 253; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The forested hills around Campigna, near the walk": "Le colline boscose attorno a Campigna, vicino alla passeggiata"
 });

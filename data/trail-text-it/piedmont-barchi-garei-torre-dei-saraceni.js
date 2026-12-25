@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Barchi Garei, Ormea, where waymarked path A30 starts": "Barchi Garei, Ormea, dove parte il sentiero A30",
-  "Route map of Torre dei Saraceni from Barchi Garei: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barchi Garei alla Torre dei Saraceni: il tracciato e la salita, disegnati da ORMA",
+  "A small stone tower on top of a rocky crag in a green wooded valley": "Una piccola torre di pietra in cima a uno sperone roccioso in una verde valle boscosa",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Barchi Garei (Ormea), at about 666 m; there is a car park. The red and white signs for waymarked path A30 start here.": "Parti da Barchi Garei (Ormea), a circa 666 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero A30.",
   "Follow the signs for waymarked path A30 past Barchi and Barchi Cutui to Torre dei Saraceni. Come back the same way.": "Segui i segnavia del sentiero A30 passando per Barchi e Barchi Cutui fino alla Torre dei Saraceni. Torna per la stessa via.",
   "Waymarked path A30 signs at Barchi Garei; Barchi; Barchi Cutui; Torre dei Saraceni; back the same way.": "Segnavia del sentiero A30 a Barchi Garei; Barchi; Barchi Cutui; Torre dei Saraceni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Torre dei Saraceni on its rocky spur, where the walk leads": "La Torre dei Saraceni sul suo sperone roccioso, dove porta la camminata"
 });

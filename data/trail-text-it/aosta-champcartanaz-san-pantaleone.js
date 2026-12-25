@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Champcartanaz, Valtournenche, where waymarked path 34 starts": "Champcartanaz, Valtournenche, dove parte il sentiero 34",
-  "Route map of San Pantaleone from Champcartanaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Champcartanaz a San Pantaleone: il tracciato e la salita, disegnati da ORMA",
+  "A high green valley with larch woods and a small hamlet, below rocky mountains": "Un’alta valle verde con lariceti e una piccola frazione, sotto montagne rocciose",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Champcartanaz (Valtournenche), at about 1,515 m; there is a car park. The red and white signs for waymarked path 34 start here.": "Parti da Champcartanaz (Valtournenche), a circa 1.515 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 34.",
   "Follow the signs for waymarked path 34 past La Servaz, Pessey-Desot, Lavoré and Chamois to San Pantaleone. Come back the same way.": "Segui i segnavia del sentiero 34 passando per La Servaz, Pessey-Desot, Lavoré e Chamois fino a San Pantaleone. Torna per la stessa via.",
   "Waymarked path 34 signs at Champcartanaz; La Servaz; Pessey-Desot; Lavoré; Chamois; San Pantaleone; back the same way.": "Segnavia del sentiero 34 a Champcartanaz; La Servaz; Pessey-Desot; Lavoré; Chamois; San Pantaleone; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The meadows and forests around Chamois, near the walk": "I prati e i boschi intorno a Chamois, vicino al percorso"
 });

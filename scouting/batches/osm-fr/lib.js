@@ -26,6 +26,8 @@ const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
 // Italian article for "to <place>" / "at <place>" from the place's first word.
 const ART = [
+  [/^(Chiesa in Valmalenco|Rocca Canavese|Monte|Torre de. Busi)$/, 'a '], // villages, not a church, a fort or a peak
+  [/^(bivio|confine) /, 'al '], [/^(incrocio|innesto) /, 'all’'],
   [/^(Chalets|Granges|Lacs|Cabanes|Gorges|Aiguilles|Dents|Crêtes|Rochers|Balcons)\b/i, 'ai '], [/^(Refuge|Pic|Signal|Plateau|Belvédère|Chalet|Pont|Moulin|Fort|Château|Hameau|Sommet|Crêt|Mont|Col|Lac|Bec|Roc|Rocher|Cirque|Vallon|Torrent|Pas|Collet|Plan|Puy|Grand|Petit|Saut|Tour)\b/i, 'al '], [/^(Croix|Pointe|Tête|Dent|Cascade|Chapelle|Église|Source|Fontaine|Grotte|Cabane|Grange|Crête|Combe|Roche|Montagne|Tour|Aiguille|Cime|Forêt|Glacière|Maison|Bergerie|Baisse|Brèche|Porte|Petite|Grande)\b/i, 'alla '], [/^(Abbaye|Alpage|Oratoire|Ermitage|Observatoire|Étang|Ancien)\b/i, 'all’'],
   [/^(Laghi|Piani|Monti|Colli|Prati|Tetti)\s/i, 'ai '], [/^(Grange|Grance|Baite|Cascate|Case|Casere|Malghe|Alpi|Miniere|Cave|Rocche)\b/i, 'alle '], [/^(Alpe|Alpeggio|Abbazia|Oratorio|Eremo|Ospizio|Osservatorio)\b/i, 'all’'],
   [/^(Lago|Lac|Rifugio|Bivacco|Monte|Mont|Colle|Col|Passo|Pas|Pizzo|Piz|Pian|Piano|Plan|Santuario|Dosso|Sasso|Ponte|Mulino|Belvedere|Forte|Castello|Roccolo|Torrente|Rio|Bec|Corno|Colletto|Gias|Gouffre|Pilone|Tetto|Santuario|Cuore|Lac|Vallone|Sentiero|Ru|Rû|Canale|Poggio|Prato|Pra|Bric|Bosco|Villaggio|Borgo|Casone|Crot)\b/i, 'al '],
@@ -47,11 +49,12 @@ function pathLabel(f, it) {
 
 function names(f) {
   const dest = f.dest ? f.dest.name : null, start = f.start.name;
+  const destIt = f.dest && /^the /.test(dest) && f.dest.it ? f.dest.it : dest; // a path junction has no name of its own: its Italian is written out
   if (f.loop) {
     const n = f.loopName || `${start} round`;
     return { name: f.nameEn || n, itName: f.nameIt || `Anello ${daNm(start)}`.replace('Anello da ', 'Anello di ') };
   }
-  return { name: f.nameEn || `${dest} from ${start}`, itName: f.nameIt || `${cap(daNm(start))} ${aIt(dest)}`.replace('’ ', '’') };
+  return { name: f.nameEn || `${dest} from ${start}`, itName: f.nameIt || `${cap(daNm(start))} ${aIt(destIt)}`.replace('’ ', '’') };
 }
 
 // Waymark colours in France: GR red and white, GRP yellow and red, PR and the département networks yellow.

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-giogo-di-corella-corella",
-  "name": "Giogo di Corella to Corella",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:51:52.089Z",
+  "name": "Corella to Giogo di Corella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.522Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 770393,
+  "packageBytes": 770367,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.93528,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Giogo di Corella to Corella OSM offline map",
+      "label": "Corella to Giogo di Corella OSM offline map",
       "url": "map.svg",
       "bytes": 394303,
-      "sha256": "e16ab79e6ad44aa8d326659e89dea903ee1c6a5378c50b094cddbb001d3aa40b"
+      "sha256": "5f2c6038607c87a4797638bd970b3505f83ff48b374c909eb740ea4ec2e94053"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Giogo di Corella to Corella route",
+      "label": "Corella to Giogo di Corella route",
       "url": "route.geojson",
       "bytes": 80655,
-      "sha256": "b09a23400ea7efac58720868f7e22f1c9c78635eb44ee7105730bf82d3f6285f"
+      "sha256": "22af3dd3bdd3b0fe48bd6c0236236e1953f50e65d459008c3e7c74f5699af603"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Giogo di Corella to Corella routable footpath corridor",
+      "label": "Corella to Giogo di Corella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 171672,
       "sha256": "e5c380cc42da2a5988ec82da10eb8691055e1045488d080e1b5127d2fe71b1e0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Giogo di Corella to Corella stored route elevation profile",
+      "label": "Corella to Giogo di Corella stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 940,
       "sha256": "40b2d8d611797ee39c030ac5438bb9669ca2cbd0b35fde1294011d8fb3c31b26"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Giogo di Corella to Corella safety information",
+      "label": "Corella to Giogo di Corella safety information",
       "url": "safety.json",
-      "bytes": 1590,
-      "sha256": "44087516b2a9a0f897e2d5ead4eb50e997e810e8c7c1d83e265e03c2fe26ea8c"
+      "bytes": 1564,
+      "sha256": "3221367e8db0b3fb3fbcfd357109ddb26257769642a112d7c86d6d5f7e06b495"
     }
   ]
 }

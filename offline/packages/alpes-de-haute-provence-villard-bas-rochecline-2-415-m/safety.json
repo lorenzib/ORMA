@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-villard-bas-rochecline-2-415-m",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.6,
-    "ascentM": 701,
+    "routeType": "Loop",
+    "distanceKm": 9.3,
+    "ascentM": 758,
     "highestPointM": 2353,
-    "expectedDuration": "3 h",
+    "expectedDuration": "5 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 44
   },
@@ -30,16 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-15",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
+    "Rochecline from Villard Bas": "Da Villard Bas a Rochecline",
     "Villard Bas, Allos, where the waymarked path starts": "Villard Bas, Allos, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cattle or sheep may graze the meadows near the Hannig in summer: keep your dog on a lead there": "D’estate mucche o pecore possono pascolare sui prati vicino all’Hannig: tieni il cane al guinzaglio",
   "Wide track through the larch forest and alpine meadows": "Ampia strada nel bosco di larici e sui prati alpini",
   "The Wildi on the north edge of Saas-Fee": "La Wildi al margine nord di Saas-Fee",
-  "Route map of Up to the Hannig on the family path from Saas-Fee: its line and its climb, drawn by ORMA": "Mappa del percorso Su all’Hannig per il sentiero delle famiglie da Saas-Fee: il tracciato e la salita, disegnati da ORMA",
+  "A dirt path across a grassy slope, looking out to glaciated peaks and a deep valley": "Un sentiero di terra su un pendio erboso, con vista su cime con ghiacciai e una valle profonda",
   "Mostly shaded: larch forest for most of the climb, open meadows near the Hannig.": "Per lo più all’ombra: bosco di larici per gran parte della salita, prati aperti vicino all’Hannig.",
   "Start at the Wildi on the north edge of Saas-Fee, a few minutes on foot from the bus terminal.": "Parti dalla Wildi al margine nord di Saas-Fee, a pochi minuti a piedi dal terminal degli autobus.",
   "From the Wildi follow the track of the sledge run up past Bärufalla and Mälchbodu, in wide bends through the larch forest and over alpine meadows, to the Hannig at 2,336 m, with the Mischabel peaks and glaciers opposite. Come back down the same track.": "Dalla Wildi segui la strada della pista da slittino su oltre Bärufalla e Mälchbodu, con ampie curve nel bosco di larici e sui prati alpini, fino all’Hannig a 2.336 m, con le cime e i ghiacciai del Mischabel di fronte. Torna giù per la stessa strada.",
   "Wildi; up the sledge-run track past Bärufalla and Mälchbodu; to the Hannig and back the same way.": "Wildi; su per la strada della pista da slittino oltre Bärufalla e Mälchbodu; fino all’Hannig e ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A trail on the Hannig above Saas-Fee, with the peaks of the Saastal across the valley": "Un sentiero sull’Hannig sopra Saas-Fee, con le cime della Saastal oltre la valle"
 });

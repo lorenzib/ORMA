@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-palazzo-saitta-premilcuore-313",
-  "name": "Premilcuore from Palazzo Saitta",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:41:28.284Z",
+  "name": "La Macchia from Palazzo Saitta",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:16:40.427Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 721754,
+  "packageBytes": 721749,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.94589,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Premilcuore from Palazzo Saitta OSM offline map",
+      "label": "La Macchia from Palazzo Saitta OSM offline map",
       "url": "map.svg",
-      "bytes": 461716,
-      "sha256": "7d693c344cd5e9b15161c99ae8afd1b50b72f24ba11d107266656080a54d13b7"
+      "bytes": 461714,
+      "sha256": "1a5ac3de1e0efe7fe27d0a1f17d40bd327fcee5a06353063f153fb5b49be025b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Premilcuore from Palazzo Saitta route",
+      "label": "La Macchia from Palazzo Saitta route",
       "url": "route.geojson",
-      "bytes": 33236,
-      "sha256": "1a875727ff1e69fdfd18bc05eedf3b393f7ca664085ffdbfa9b3701e2baea6b2"
+      "bytes": 33235,
+      "sha256": "57702899d4e3173870184db37f2a574fa2536a82fd6943a389a02ef65360d1f0"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Premilcuore from Palazzo Saitta routable footpath corridor",
+      "label": "La Macchia from Palazzo Saitta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102923,
-      "sha256": "b2fb3eef2adb4127e480eff17956081512c229511510bddccfb579727ab996b1"
+      "sha256": "061603692571e08aec2cdfc9bc49ceefad019215835af3d4dbf52c1f721b283a"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Premilcuore from Palazzo Saitta stored route elevation profile",
+      "label": "La Macchia from Palazzo Saitta stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 947,
       "sha256": "b58bdeaf77aac110bc0071143b5a10cc17826600d3ea675aa5e68fcba7bd4ea9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Premilcuore from Palazzo Saitta safety information",
+      "label": "La Macchia from Palazzo Saitta safety information",
       "url": "safety.json",
-      "bytes": 1699,
-      "sha256": "d7bcfd125bce09d5abf706b5d337d8429fd448594d069eb238a16eb9c9af4913"
+      "bytes": 1697,
+      "sha256": "7ece93d49b656e6decdc9719c611ed8c6c528068a2f1cb1c4bfea1eac4702da4"
     }
   ]
 }

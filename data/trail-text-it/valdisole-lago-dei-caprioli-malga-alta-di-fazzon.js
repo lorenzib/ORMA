@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Farm animals at Malga Alta di Fazzon: cows, goats, sheep and pigs in summer": "Animali alla Malga Alta di Fazzon: mucche, capre, pecore e maiali in estate",
   "The forest road is shared with farm vehicles to the malga": "La strada forestale è condivisa con i mezzi agricoli fino alla malga",
   "Compacted forest road": "Strada forestale in terra battuta",
-  "Malga Alta di Fazzon, where the APT’s line begins (park by Malga Bassa, at the lake)": "Malga Alta di Fazzon, dove inizia la traccia dell'APT (parcheggia presso Malga Bassa, al lago)",
+  "The Lago dei Caprioli (park by Malga Bassa, at the lake)": "Il Lago dei Caprioli (parcheggia alla Malga Bassa, al lago)",
   "A wide summer view of Lago dei Caprioli, a green lake ringed by grass and spruce forest with stepping stones along the shore": "Un'ampia vista estiva del Lago dei Caprioli, un lago verde circondato da prato e bosco di abeti rossi con pietre di guado lungo la riva",
   "Mostly shaded: about 77% runs under trees, with open pasture at the malga.": "Per lo più all'ombra: circa il 77% corre sotto gli alberi, con pascolo aperto alla malga.",
   "A short climb through the woods from the Lago dei Caprioli to the working farm at Malga Alta di Fazzon, with a view over the upper Val di Peio, and back the same way.": "Una breve salita nel bosco dal Lago dei Caprioli alla malga in attività di Malga Alta di Fazzon, con vista sull’alta Val di Peio, e ritorno per la stessa via.",
@@ -25,7 +25,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Lago dei Caprioli": "Lago dei Caprioli",
   "Parking": "Parcheggio",
   "By Malga Bassa, beside the lake": "Vicino a Malga Bassa, accanto al lago",
-  "Not a numbered route: from the shore of the Lago dei Caprioli up through quiet woods on the forest road to Malga Alta di Fazzon (1,547 m), a working farm and restaurant with a view over the upper Val di Peio; back the same way. The APT suggests parking by Malga Bassa, beside the lake; its published line begins at Malga Alta.": "Percorso senza numero: dalla riva del Lago dei Caprioli sali attraverso boschi tranquilli sulla strada forestale fino a Malga Alta di Fazzon (1.547 m), azienda agricola attiva e ristorante con vista sull'alta Val di Peio; ritorno per la stessa strada. L'APT consiglia di parcheggiare presso Malga Bassa, accanto al lago; la sua traccia pubblicata inizia a Malga Alta.",
+  "Not a numbered route: from the shore of the Lago dei Caprioli up through quiet woods on the forest road to Malga Alta di Fazzon (1,547 m), a working farm and restaurant with a view over the upper Val di Peio; back the same way. The APT suggests parking by Malga Bassa, beside the lake.": "Percorso senza numero: dalla riva del Lago dei Caprioli sali attraverso boschi tranquilli sulla strada forestale fino a Malga Alta di Fazzon (1.547 m), azienda agricola attiva e ristorante con vista sull'alta Val di Peio; ritorno per la stessa strada. L'APT consiglia di parcheggiare presso Malga Bassa, accanto al lago.",
   "Drinking fountain": "Fontana",
   "Lago dei Caprioli in July": "Lago dei Caprioli a luglio"
 });

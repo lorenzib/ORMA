@@ -2500,8 +2500,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Lago artificiale di Castello",
-   "kind": "natural=water",
+   "name": "Pontechianale",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -2543,8 +2543,8 @@
   "e1": 1598,
   "src": "survey:CAI",
   "id": "piedmont-castello-di-pontechianale-lago-artificiale-di-castello",
-  "slug": "lago-artificiale-di-castello-from-castello-di-pontechianale",
-  "area": "Castello di Pontechianale – Lago artificiale di Castello (Pontechianale)",
+  "slug": "pontechianale-from-castello-di-pontechianale",
+  "area": "Castello di Pontechianale – Pontechianale (Pontechianale)",
   "valley": "Valle Po – Varaita",
   "parkKeys": [],
   "n2k": null,
@@ -2621,7 +2621,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 9.0,
+  "km": 9,
   "km1": 4.5,
   "up": 421,
   "up1": 332,
@@ -2969,8 +2969,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Cappella di San Rocco",
-   "kind": "amenity=place_of_worship",
+   "name": "Alpette",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3020,8 +3020,8 @@
   "e1": 969,
   "src": null,
   "id": "piedmont-gera-cappella-di-san-rocco",
-  "slug": "cappella-di-san-rocco-from-gera",
-  "area": "Gera – Cappella di San Rocco (Sparone)",
+  "slug": "alpette-from-gera",
+  "area": "Gera – Alpette (Sparone)",
   "valley": "Canavese – Gran Paradiso",
   "parkKeys": [],
   "n2k": null,
@@ -3221,7 +3221,7 @@
   "overlap": 0,
   "why": [],
   "km": 3.99,
-  "km1": 2.0,
+  "km1": 2,
   "up": 214,
   "up1": 186,
   "timeMin": 98,
@@ -3700,9 +3700,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Deccia",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path H09 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero H09"
   },
   "via": [],
   "water": [],
@@ -3732,15 +3732,16 @@
   "e1": 1311,
   "src": "survey:CAI",
   "id": "piedmont-alpe-deccia-inferiore-deccia",
-  "slug": "deccia-from-alpe-deccia-inferiore",
-  "area": "Alpe Deccia inferiore – Deccia (Crodo)",
+  "slug": "alpe-deccia-inferiore-to-path-h09-junction",
+  "area": "Alpe Deccia inferiore – path H09 junction (Crodo)",
   "valley": "Val Formazza – Antigorio",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Alpe Deccia inferiore to the path H09 junction"
  },
  {
   "rel": 15509762,

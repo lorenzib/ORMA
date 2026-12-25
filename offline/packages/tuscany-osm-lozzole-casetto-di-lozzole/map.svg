@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 844" role="img" aria-labelledby="title desc">
-  <title id="title">Lozzole to Casetto di Lozzole offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Lozzole to Casetto di Lozzole route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Casetto di Lozzole to Lozzole offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Casetto di Lozzole to Lozzole route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

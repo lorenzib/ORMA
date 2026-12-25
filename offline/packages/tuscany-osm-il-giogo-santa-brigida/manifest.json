@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-il-giogo-santa-brigida",
-  "name": "Il Giogo to Santa Brigida",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:57:54.077Z",
+  "name": "Santa Brigida to Il Giogo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.590Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 441951,
+  "packageBytes": 441968,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.85001,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Il Giogo to Santa Brigida OSM offline map",
+      "label": "Santa Brigida to Il Giogo OSM offline map",
       "url": "map.svg",
       "bytes": 149868,
-      "sha256": "ccc865cb05287fe3c27b3f56cae2e67f370a053ac764d5a0b790f28811590bf6"
+      "sha256": "e063c7d00cad408dac2dbac0948c45e6bc79e36c06f609a1c2e08d25f4f59fef"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Il Giogo to Santa Brigida route",
+      "label": "Santa Brigida to Il Giogo route",
       "url": "route.geojson",
       "bytes": 43233,
-      "sha256": "05a32e91073d4eab5d9e6cefcd4f05210a184051aa6e4242a192b29f8fd97a88"
+      "sha256": "747bf8cd00f431e12ba7714e8b4ec5343b0e9e7dfa4972a3f9a0aa5ea69ea87c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Il Giogo to Santa Brigida routable footpath corridor",
+      "label": "Santa Brigida to Il Giogo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 125085,
       "sha256": "8f3e125216751545cd3bcac5309840a4cf7215c61807925dde8db69c237f7abf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Il Giogo to Santa Brigida stored route elevation profile",
+      "label": "Santa Brigida to Il Giogo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 975,
       "sha256": "f2bea835b679df927e25c116d5e2e85367cfe9113987a82ea1bbbf9775fa76e0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Il Giogo to Santa Brigida safety information",
+      "label": "Santa Brigida to Il Giogo safety information",
       "url": "safety.json",
-      "bytes": 1557,
-      "sha256": "39cc5c5befbddd6f2f972600b0afb12abe34a8ba97197bc2bb77ebaae4d22e3d"
+      "bytes": 1574,
+      "sha256": "7418d4db0d03b3fd6abb58eeb9235f4df916a0a1b65a7a889066a963b24587d2"
     }
   ]
 }

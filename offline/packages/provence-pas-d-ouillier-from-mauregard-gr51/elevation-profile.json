@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-pas-d-ouillier-from-mauregard-gr51",
+  "distanceKm": 13.8,
+  "ascentM": 338,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 398
+    },
+    {
+      "km": 1.1,
+      "elev": 441
+    },
+    {
+      "km": 2.2,
+      "elev": 493
+    },
+    {
+      "km": 3.2,
+      "elev": 463
+    },
+    {
+      "km": 4.3,
+      "elev": 472
+    },
+    {
+      "km": 5.3,
+      "elev": 416
+    },
+    {
+      "km": 6.3,
+      "elev": 389
+    },
+    {
+      "km": 6.9,
+      "elev": 345
+    },
+    {
+      "km": 7.2,
+      "elev": 378
+    },
+    {
+      "km": 8.2,
+      "elev": 402
+    },
+    {
+      "km": 9.3,
+      "elev": 479
+    },
+    {
+      "km": 10.3,
+      "elev": 453
+    },
+    {
+      "km": 11.2,
+      "elev": 514
+    },
+    {
+      "km": 11.4,
+      "elev": 509
+    },
+    {
+      "km": 12.4,
+      "elev": 458
+    },
+    {
+      "km": 13.5,
+      "elev": 401
+    },
+    {
+      "km": 13.8,
+      "elev": 398
+    }
+  ]
+}

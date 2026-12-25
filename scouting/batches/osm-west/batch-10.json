@@ -1103,8 +1103,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Valmala",
-   "kind": "to-tag"
+   "name": "the path U84 junction near Meira Re",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero U84 presso Meira Re"
   },
   "via": [],
   "water": [],
@@ -1134,15 +1135,16 @@
   "e1": 1148,
   "src": "survey:CAI",
   "id": "piedmont-madonna-degli-arvatti-valmala",
-  "slug": "valmala-from-madonna-degli-arvatti",
-  "area": "Madonna degli Arvatti – Valmala (Busca)",
+  "slug": "madonna-degli-arvatti-to-path-u84-junction-near-meira-re",
+  "area": "Madonna degli Arvatti – path U84 junction near Meira Re (Busca)",
   "valley": "Valle Maira",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Madonna degli Arvatti to the path U84 junction near Meira Re"
  },
  {
   "rel": 7554738,
@@ -2170,8 +2172,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Molè",
-   "kind": "to-tag"
+   "name": "Vignoletto",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [
    {
@@ -2236,8 +2239,8 @@
   "e1": 737,
   "src": "survey:CAI",
   "id": "piedmont-case-comba-mole",
-  "slug": "mole-from-case-comba",
-  "area": "Case Comba – Molè (Chianocco)",
+  "slug": "vignoletto-from-case-comba",
+  "area": "Case Comba – Vignoletto (Chianocco)",
   "valley": "Valli di Lanzo",
   "parkKeys": [
    "orrido-chianocco",

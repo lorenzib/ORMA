@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-san-lorenzo-round-181",
-  "distanceKm": 8,
+  "distanceKm": 8.2,
   "ascentM": 598,
   "source": "ORMA route profile",
   "points": [
@@ -11,63 +11,63 @@
     },
     {
       "km": 0.6,
-      "elev": 745
+      "elev": 747
     },
     {
-      "km": 1.2,
-      "elev": 797
+      "km": 1.3,
+      "elev": 796
     },
     {
       "km": 1.9,
-      "elev": 884
+      "elev": 888
     },
     {
       "km": 2.5,
-      "elev": 951
+      "elev": 949
     },
     {
       "km": 3.1,
-      "elev": 1026
+      "elev": 1029
     },
     {
-      "km": 3.6,
-      "elev": 1103
+      "km": 3.7,
+      "elev": 1127
     },
     {
-      "km": 4.2,
-      "elev": 1277
+      "km": 4.3,
+      "elev": 1281
     },
     {
       "km": 4.5,
       "elev": 1287
     },
     {
-      "km": 4.8,
-      "elev": 1213
+      "km": 4.9,
+      "elev": 1227
     },
     {
-      "km": 5.4,
-      "elev": 1112
+      "km": 5.6,
+      "elev": 1053
     },
     {
-      "km": 6,
-      "elev": 1016
+      "km": 6.1,
+      "elev": 1000
     },
     {
-      "km": 6.6,
-      "elev": 911
+      "km": 6.8,
+      "elev": 891
     },
     {
-      "km": 7.2,
-      "elev": 808
-    },
-    {
-      "km": 7.8,
-      "elev": 740
+      "km": 7.4,
+      "elev": 796
     },
     {
       "km": 8,
-      "elev": 735
+      "elev": 726
+    },
+    {
+      "km": 8.2,
+      "elev": 692
     }
   ]
 }
