@@ -10,6 +10,7 @@ drafts in `welcome-to-orma/export/`, `welcome-to-orma/revised-six-card/` and
 picture and name, and use the old logo and colours. They are not for posting.
 
 The founder is not named or pictured on any slide (owner, 25 December 2026).
+ORMA is not spelled out as an acronym (owner, 25 December 2026).
 The logo and colours come from `images/brand/` and `styles.css` through
 `orma_slides.py`.
 
@@ -21,8 +22,7 @@ The logo and colours come from `images/brand/` and `styles.css` through
 | 2 | Born in the Dolomites, Tre Cime, "shaped my life and inspired our mission" | `about.html`, Our story |
 | 3 | Growing up hiking with Freddy, a terrier cross | `about.html`, Our story ("terrier mix") |
 | 4 | The route must adapt to the dog; knowing the terrain first | `about.html`, Our story |
-| 5 | Orma means a footprint or trace | `about.html`, definition |
-| 5 | Optimised Route Mapping for All dogs | **No source in the repository.** The founder's own wording, to confirm |
+| 5 | Orma means a footprint, a track, a trace | `about.html`, definition |
 | 6 | More than 4,600 verified dog walks | 4,659 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (4,696 walks in all) |
 | 6 | A walk is never just a walk; signed "Freddy's human" | `about.html`, Our story |
 

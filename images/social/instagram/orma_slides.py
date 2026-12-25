@@ -26,7 +26,6 @@ SAGE_DIM = "#E4EADF"
 SAFE, SAFE_SOFT = "#2C5C34", "#DCEBDD"
 INFO_SOFT = "#EAF3F6"
 LINE = "#DEDDD0"
-COVER_SAGE = "#C9D6CB"
 
 WIDTH, HEIGHT = 1080, 1350
 LEFT, RIGHT = 90, 990
@@ -147,13 +146,13 @@ def slide(number: int, cover: bool = False) -> Image.Image:
     logo = Image.open(LOGO).convert("RGBA").resize((84, 84), Image.Resampling.LANCZOS)
     image.paste(logo, (LEFT, 22), logo)
     draw.text((LEFT + 104, 64), "ORMA", font=heading(48), fill=BG, anchor="lm")
-    draw.text((RIGHT, 64), f"{number} / {SLIDES}", font=bold(34), fill=COVER_SAGE, anchor="rm")
+    draw.text((RIGHT, 64), f"{number} / {SLIDES}", font=bold(34), fill=SAGE_DIM, anchor="rm")
     return image
 
 
 def cover_slide(label: str, title: str, text: str) -> Image.Image:
     image = slide(1, cover=True)
-    eyebrow(image, 400, label, COVER_SAGE)
+    eyebrow(image, 400, label, SAGE_DIM)
     y = write(image, 470, title, heading(92), 98, BG)
     write(image, y + 36, text, body(43), 58, BG, width=840)
     return image

@@ -1,13 +1,13 @@
 import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw
+from PIL import Image
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT.parent))
 from orma_slides import (  # noqa: E402
-    ACCENT, IMAGES, INK, LEFT, RIGHT, TOP,
-    body, bold, cover_slide, eyebrow, heading, photo_in, save_carousel, slide, write, write_right,
+    IMAGES, LEFT, RIGHT, TOP,
+    body, cover_slide, eyebrow, heading, photo_in, save_carousel, slide, write, write_right,
 )
 
 
@@ -55,23 +55,14 @@ def card_four() -> Image.Image:
 
 def card_five() -> Image.Image:
     image = slide(5)
-    eyebrow(image, 290, "THE MEANING OF ORMA")
-    y = write(image, 360, "A footprint and a promise", heading(82), 88)
-    y = write(image, y + 34, "In Italian, orma means a footprint or trace left behind.", body(40), 53)
-    y = write(
-        image, y + 24,
+    eyebrow(image, 330, "THE MEANING OF ORMA")
+    y = write(image, 400, "A footprint left behind", heading(82), 88)
+    y = write(image, y + 36, "In Italian, orma means a footprint, a track, a trace.", body(42), 57)
+    write(
+        image, y + 34,
         "For us, it is the mark a dog leaves on a trail, and the one they leave on your life.",
-        body(40), 53,
+        heading(54), 62,
     )
-    y = write(image, y + 24, "It is also our promise:", body(40), 53)
-    draw = ImageDraw.Draw(image)
-    x = float(LEFT)
-    for initial, rest in (("O", "ptimised "), ("R", "oute "), ("M", "apping for "), ("A", "ll dogs")):
-        for text, selected, fill in ((initial, bold(40), ACCENT), (rest, body(40), INK)):
-            draw.text((x, y), text, font=selected, fill=fill)
-            x += draw.textlength(text, font=selected)
-    y = write(image, y + 53, "(and their humans),", body(40), 53)
-    write(image, y + 24, "so every adventure can begin with confidence.", body(40), 53)
     return image
 
 
