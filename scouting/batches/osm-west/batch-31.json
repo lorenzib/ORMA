@@ -591,8 +591,9 @@
    "parking": false
   },
   "dest": {
-   "name": "Chiesa di San Giovanni",
-   "kind": "to-tag"
+   "name": "Bocchetta di Noveis",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [],
   "water": [
@@ -634,8 +635,8 @@
   "from": "Bivio BIAG04-BIAG13, Chiesa di San Giovanni",
   "src": "survey:CAI",
   "id": "piedmont-viera-superiore-chiesa-di-san-giovanni",
-  "slug": "chiesa-di-san-giovanni-from-viera-superiore",
-  "area": "Viera Superiore – Chiesa di San Giovanni (Coggiola)",
+  "slug": "bocchetta-di-noveis-from-viera-superiore",
+  "area": "Viera Superiore – Bocchetta di Noveis (Coggiola)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
