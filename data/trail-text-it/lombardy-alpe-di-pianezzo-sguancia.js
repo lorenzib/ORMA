@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Alpe di Pianezzo, Valbrona, where waymarked path 321 starts": "Alpe di Pianezzo, Valbrona, dove parte il sentiero 321",
-  "Route map of Sguancia from Alpe di Pianezzo: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Pianezzo a Sguancia: il tracciato e la salita, disegnati da ORMA",
+  "A white mountain hut on a green slope below a rocky, wooded peak.": "Un rifugio bianco su un pendio verde, sotto una cima rocciosa e boscosa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe di Pianezzo (Valbrona), at about 1,219 m. The red and white signs for waymarked path 321 start here.": "Parti dall’Alpe di Pianezzo (Valbrona), a circa 1.219 m. Qui partono i segnavia bianco-rossi del sentiero 321.",
   "Follow the signs for waymarked path 321 past Colletta dei Corni to Sguancia. Come back the same way.": "Segui i segnavia del sentiero 321 passando per Colletta dei Corni fino a Sguancia. Torna per la stessa via.",
   "Waymarked path 321 signs at Alpe di Pianezzo; Colletta dei Corni; Sguancia; back the same way.": "Segnavia del sentiero 321 all’Alpe di Pianezzo; Colletta dei Corni; Sguancia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rifugio SEV below the Corni di Canzo, near the walk": "Il Rifugio SEV sotto i Corni di Canzo, vicino al percorso"
 });

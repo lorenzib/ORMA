@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
   "The car park at San Potito": "Il parcheggio di San Potito",
-  "Route map of Anello Pizzo di Ovindoli from San Potito: its line and its climb, drawn by ORMA": "Mappa del percorso Anello Pizzo di Ovindoli da San Potito: il tracciato e la salita, disegnati da ORMA",
+  "A small village among green trees at the foot of a rocky, wooded mountain under a blue sky": "Un piccolo paese tra alberi verdi ai piedi di una montagna rocciosa e boscosa, con il cielo azzurro",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at San Potito (about 1,122 m), where CAI path 11 D begins.": "Parti dal parcheggio di San Potito (circa 1.122 m), dove inizia il sentiero CAI 11 D.",
   "Follow the red and white signs for CAI path 11 D towards Pizzo di Ovindoli. The path comes back round to San Potito after 4.7 km.": "Segui i segnavia bianco-rossi del sentiero CAI 11 D in direzione Pizzo di Ovindoli. Il sentiero torna a San Potito dopo 4,7 km.",
   "CAI 11 D signs from San Potito; round to San Potito.": "Segnavia CAI 11 D da San Potito; giro fino a San Potito.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "San Potito below its mountain, where the walk starts": "San Potito ai piedi della montagna, dove parte il percorso"
 });

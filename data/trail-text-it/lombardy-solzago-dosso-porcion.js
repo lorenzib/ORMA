@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 24% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 24% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Solzago, Tavernerio, where waymarked path 308 starts": "Solzago, Tavernerio, dove parte il sentiero 308",
-  "Route map of Dosso Porcion from Solzago: its line and its climb, drawn by ORMA": "Mappa del percorso Da Solzago al Dosso Porcion: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and scattered houses, with a snowy mountain range on the horizon.": "Colline boscose e case sparse, con una catena di montagne innevate all’orizzonte.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Solzago (Tavernerio), at about 445 m. The red and white signs for waymarked path 308 start here.": "Parti da Solzago (Tavernerio), a circa 445 m. Qui partono i segnavia bianco-rossi del sentiero 308.",
   "Follow the signs for waymarked path 308 past Chiesa di San Giovanni Battista and Gilasca to Dosso Porcion. Come back the same way.": "Segui i segnavia del sentiero 308 passando per Chiesa di San Giovanni Battista e Gilasca fino al Dosso Porcion. Torna per la stessa via.",
   "Waymarked path 308 signs at Solzago; Chiesa di San Giovanni Battista; Gilasca; Dosso Porcion; back the same way.": "Segnavia del sentiero 308 a Solzago; Chiesa di San Giovanni Battista; Gilasca; Dosso Porcion; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Spina Verde hills and the Monte Rosa range seen from Camnago Volta, near the walk": "Le colline della Spina Verde e la catena del Monte Rosa viste da Camnago Volta, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Col de Gleize, Gap, where the waymarked path starts": "Col de Gleize, Gap, dove parte il sentiero segnato",
-  "Route map of Folletière from Col de Gleize: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Col de Gleize a Folletière: il tracciato e la salita, disegnati da ORMA",
+  "Golden autumn trees frame a wide valley with snow-capped mountains behind.": "Alberi dorati in autunno incorniciano un’ampia valle con montagne innevate sullo sfondo.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Col de Gleize (Gap), at about 1,695 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dal Col de Gleize (Gap), a circa 1.695 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Folletière. The path drops about 50 m to Folletière, at about 1,640 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Folletière. Si scende di circa 50 m fino a Folletière, a circa 1.640 m. Torna per la stessa via.",
   "The waymarked path signs at Col de Gleize; Folletière; back the same way.": "Segnavia del sentiero segnato al Col de Gleize; Folletière; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Champsaur valley and the Écrins from the path to the Pic de Gleize, near the walk": "La valle dello Champsaur e gli Écrins dal sentiero per il Pic de Gleize, vicino al percorso"
 });

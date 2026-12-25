@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Croce Vecchia, where path 907 starts": "Croce Vecchia, dove parte il sentiero 907",
-  "Route map of Croce Vecchia to San Miniato in Alpe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Croce Vecchia a San Miniato in Alpe: il tracciato e la salita, disegnati da ORMA",
+  "Sunlight falls between tall straight trunks onto a forest floor covered in brown leaves.": "La luce del sole filtra tra tronchi alti e dritti su un sottobosco coperto di foglie brune.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Croce Vecchia. Path 907 starts here: follow its red and white waymarks.": "Parti dalla Croce Vecchia. Il sentiero 907 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 907 to San Miniato in Alpe. Come back the same way.": "Segui i segnavia del sentiero 907 fino a San Miniato in Alpe. Torna per la stessa via.",
   "Path 907 waymarks from Croce Vecchia; San Miniato in Alpe; back the same way.": "Segnavia del sentiero 907 dalla Croce Vecchia; San Miniato in Alpe; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Sant’Antonio forest at Vallombrosa, near the walk": "Il bosco di Sant’Antonio a Vallombrosa, vicino al percorso"
 });

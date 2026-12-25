@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.9 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 1,9 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Rifugio Premuda": "Il parcheggio del Rifugio Premuda",
-  "Route map of Vedetta di Crogole from Rifugio Premuda: its line and its climb, drawn by ORMA": "Mappa del percorso Vedetta di Crogole da Rifugio Premuda: il tracciato e la salita, disegnati da ORMA",
+  "A white rocky summit rises above bare bushes and dark conifers under a clear blue sky.": "Una cima di roccia bianca si alza sopra cespugli spogli e conifere scure sotto un cielo azzurro.",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Rifugio Premuda (about 92 m), where CAI path 46 begins.": "Parti dal parcheggio del Rifugio Premuda (circa 92 m), dove inizia il sentiero CAI 46.",
   "Follow the red and white signs for CAI path 46 towards Vedetta di Crogole. On the way the path passes Stara torkla / Vecchio frantoio after about 0.9 km. It reaches Vedetta di Crogole (about 233 m) after 2.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 46 in direzione Vedetta di Crogole. Lungo il percorso il sentiero passa per Stara torkla / Vecchio frantoio dopo circa 0,9 km. Arriva a Vedetta di Crogole (circa 233 m) dopo 2,3 km. Torna per la stessa via.",
   "CAI 46 signs from Rifugio Premuda; past Stara torkla / Vecchio frantoio; on to Vedetta di Crogole; back the same way.": "Segnavia CAI 46 dal Rifugio Premuda; oltre Stara torkla / Vecchio frantoio; fino a Vedetta di Crogole; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A white limestone cliff in the Karst, near the walk": "Una parete di calcare bianco nel Carso, vicino al percorso"
 });

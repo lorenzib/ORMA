@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Margno, where waymarked path 661 starts": "Margno, dove parte il sentiero 661",
-  "Route map of Chiesa della Madonna degli Alpini from Margno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Margno alla Chiesa della Madonna degli Alpini: il tracciato e la salita, disegnati da ORMA",
+  "A church with a tall white bell tower and a wooden chalet are reflected in a still pond among meadows and trees": "Una chiesa con un alto campanile bianco e una baita in legno si riflettono in un laghetto calmo tra prati e alberi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Margno, at about 719 m. The red and white signs for waymarked path 661 start here.": "Parti da Margno, a circa 719 m. Qui partono i segnavia bianco-rossi del sentiero 661.",
   "Follow the signs for waymarked path 661 to Chiesa della Madonna degli Alpini. Come back the same way.": "Segui i segnavia del sentiero 661 fino alla Chiesa della Madonna degli Alpini. Torna per la stessa via.",
   "Waymarked path 661 signs at Margno; Chiesa della Madonna degli Alpini; back the same way.": "Segnavia del sentiero 661 a Margno; Chiesa della Madonna degli Alpini; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna degli Alpini church and its pond, which the walk reaches": "La chiesa della Madonna degli Alpini con il suo laghetto, dove arriva il percorso"
 });

@@ -8757,7 +8757,7 @@
     "lona-lases-sat-e474a-pian-del-gacc": {
       "url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
       "publisher": "Società degli Alpinisti Tridentini (SAT), Catasto dei sentieri (the Trentino path register) (sat.tn.it)",
-      "name": "Bosch dei Siori – Pian del Gacc",
+      "name": "Pian del Gac’ – Bivio Monte Gorsa",
       "quote": "Catasto SAT · E474A · PIAN DEL GACC VERSANTE N DEL MONTE GÓRSA · Difficoltà T · Lunghezza 1950 m",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T21:00:00.000Z"
@@ -11869,7 +11869,7 @@
     "piedmont-bouil-damian": {
       "url": "https://www.openstreetmap.org/relation/14985986",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Bouil – Damian",
+      "name": "Bouil – Ruhà",
       "quote": "OpenStreetMap hiking route 14985986 · ref R23 · to Monterosso Grana, località Damian, bivio CNAR01-CNAR23 · source survey:CAI · RPE/REI code ECNAR230 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
@@ -11877,7 +11877,7 @@
     "piedmont-porte-di-viu-madona-di-praculot": {
       "url": "https://www.openstreetmap.org/relation/7593751",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Porte di Viù – Madona di Praculot",
+      "name": "Porte di Viù – Viù",
       "quote": "OpenStreetMap hiking route 7593751 · ref 136 · to Madona di Praculot · operator Club Alpino Italiano · source survey:CAI · RPE/REI code ETON1360 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
@@ -12541,7 +12541,7 @@
     "aosta-pracharbon-praz-charbon": {
       "url": "https://www.openstreetmap.org/relation/14663989",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Valle d’Aosta path register), as mapped on OpenStreetMap",
-      "name": "Pracharbon – Praz Charbon",
+      "name": "Pracharbon – Lignod",
       "quote": "OpenStreetMap hiking route 14663989 · ref 1A · to Praz Charbon · source Regione Autonoma Valle d'Aosta;survey:CAI · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
@@ -14493,7 +14493,7 @@
     "piedmont-brovera-selle-di-pratetto": {
       "url": "https://www.openstreetmap.org/relation/11295455",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Brovera – Selle di Pratetto",
+      "name": "Selle di Pratetto – the path L71 junction near Cascina Monduro",
       "quote": "OpenStreetMap hiking route 11295455 · ref L64 · to Bivio BIAE92-BIAL64, Selle di Pratetto · source survey:CAI · RPE/REI code EBIAL640 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
@@ -14941,7 +14941,7 @@
     "piedmont-meire-di-fiour-meira-grangia-garnieri": {
       "url": "https://www.openstreetmap.org/relation/15034117",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Meire di Fiour – Meira Grangia Garnieri",
+      "name": "Rifugio Meira Garneri – the path U42 junction",
       "quote": "OpenStreetMap hiking route 15034117 · ref U42A · to Sampeyre, Meira Grangia Garnieri, bivio CNAU37A, CNAU42A · source survey:CAI · RPE/REI code ECNAU42A · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"
@@ -34701,7 +34701,7 @@
     "piedmont-viera-superiore-chiesa-di-san-giovanni": {
       "url": "https://www.openstreetmap.org/relation/11276294",
       "publisher": "Club Alpino Italiano (CAI) and the regional path network (Rete del Patrimonio Escursionistico del Piemonte), as mapped on OpenStreetMap",
-      "name": "Viera Superiore – Chiesa di San Giovanni",
+      "name": "Viera Superiore – Bocchetta di Noveis",
       "quote": "OpenStreetMap hiking route 11276294 · ref G04 · from Bivio BIAG04-BIAG13, Chiesa di San Giovanni · to Bivio BIAG02-BIAG04-BIAG07-BIAH07-BIAH12, Bocchetta di Noveis · source survey:CAI · RPE/REI code EBIAG040 · cai_scale E · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-10T22:00:00.000Z"

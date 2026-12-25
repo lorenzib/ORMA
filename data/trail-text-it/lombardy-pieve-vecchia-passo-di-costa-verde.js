@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,4 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Pieve Vecchia, Idro, where waymarked path 457 starts": "Pieve Vecchia, Idro, dove parte il sentiero 457",
-  "Route map of Passo di Costa Verde from Pieve Vecchia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pieve Vecchia al Passo di Costa Verde: il tracciato e la salita, disegnati da ORMA",
+  "A calm green river runs between wooded banks, with hills behind.": "Un fiume verde e calmo scorre tra rive boscose, con colline sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pieve Vecchia (Idro), at about 390 m; there is a car park. The red and white signs for waymarked path 457 start here.": "Parti da Pieve Vecchia (Idro), a circa 390 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 457.",
   "Follow the signs for waymarked path 457 to Passo di Costa Verde. Come back the same way.": "Segui i segnavia del sentiero 457 fino al Passo di Costa Verde. Torna per la stessa via.",
   "Waymarked path 457 signs at Pieve Vecchia; Passo di Costa Verde; back the same way.": "Segnavia del sentiero 457 a Pieve Vecchia; Passo di Costa Verde; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Chiese river at Pieve Vecchia, near the walk": "Il fiume Chiese a Pieve Vecchia, vicino al percorso"
 });

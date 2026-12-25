@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Prima Cappelluccia, Gubbio, where CAI path 257 starts": "Prima Cappelluccia, Gubbio, dove parte il sentiero CAI 257",
-  "Route map of Prima Cappelluccia to the path 251 junction on Monte Ingino: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Prima Cappelluccia al bivio col sentiero 251 sul Monte Ingino: il tracciato e la salita, disegnati da ORMA",
+  "Yellow flowering bushes and trees on a slope above a town, fields and distant hills.": "Cespugli dai fiori gialli e alberi su un pendio sopra una città, campi e colline lontane.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prima Cappelluccia (Gubbio), at about 639 m; there is a car park. The red and white signs for CAI path 257 start here.": "Parti dalla Prima Cappelluccia (Gubbio), a circa 639 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 257.",
   "Follow the signs for CAI path 257 past Terza Cappelluccia, Basilica di Sant'Ubaldo and Rocca del Monte Ingino to the path 251 junction on Monte Ingino. Come back the same way.": "Segui i segnavia del sentiero CAI 257 passando per Terza Cappelluccia, Basilica di Sant'Ubaldo e Rocca del Monte Ingino fino al bivio col sentiero 251 sul Monte Ingino. Torna per la stessa via.",
   "CAI path 257 signs at Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; the path 251 junction on Monte Ingino; back the same way.": "Segnavia del sentiero CAI 257 alla Prima Cappelluccia; Terza Cappelluccia; Basilica di Sant'Ubaldo; Rocca del Monte Ingino; bivio col sentiero 251 sul Monte Ingino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Gubbio and its plain seen from the hillside, near the walk": "Gubbio e la sua pianura viste dal versante, vicino al percorso"
 });

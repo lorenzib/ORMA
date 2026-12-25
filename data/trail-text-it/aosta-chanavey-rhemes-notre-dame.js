@@ -6,11 +6,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Chanavey, Rhêmes-Notre-Dame, where waymarked path 15A starts": "Chanavey, Rhêmes-Notre-Dame, dove parte il sentiero 15A",
-  "Route map of Rhêmes-Notre-Dame from Chanavey: its line and its climb, drawn by ORMA": "Mappa del percorso Da Chanavey a Rhêmes-Notre-Dame: il tracciato e la salita, disegnati da ORMA",
+  "A stream runs along a wide green valley between forests and steep mountains": "Un torrente percorre un’ampia valle verde tra boschi e montagne ripide",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Chanavey (Rhêmes-Notre-Dame), at about 1,722 m. The red and white signs for waymarked path 15A start here.": "Parti da Chanavey (Rhêmes-Notre-Dame), a circa 1.722 m. Qui partono i segnavia bianco-rossi del sentiero 15A.",
   "Follow the signs for waymarked path 15A to Rhêmes-Notre-Dame. Come back the same way.": "Segui i segnavia del sentiero 15A fino a Rhêmes-Notre-Dame. Torna per la stessa via.",
   "Waymarked path 15A signs at Chanavey; Rhêmes-Notre-Dame; back the same way.": "Segnavia del sentiero 15A a Chanavey; Rhêmes-Notre-Dame; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rhêmes Valley, near the walk": "La Valle di Rhêmes, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cèpp Ross, Caslino d'Erba, where waymarked path 348V starts": "Cèpp Ross, Caslino d'Erba, dove parte il sentiero 348V",
-  "Route map of Tàmon from Cèpp Ross: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cèpp Ross a Tàmon: il tracciato e la salita, disegnati da ORMA",
+  "A steep wooded slope with a band of cliffs rises above meadows and trees under a cloudy sky.": "Un ripido versante boscoso con una fascia di rocce si alza sopra prati e alberi sotto un cielo nuvoloso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cèpp Ross (Caslino d'Erba), at about 437 m; there is a car park. The red and white signs for waymarked path 348V start here.": "Parti da Cèpp Ross (Caslino d'Erba), a circa 437 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 348V.",
   "Follow the signs for waymarked path 348V to Tàmon. Come back the same way.": "Segui i segnavia del sentiero 348V fino a Tàmon. Torna per la stessa via.",
   "Waymarked path 348V signs at Cèpp Ross; Tàmon; back the same way.": "Segnavia del sentiero 348V a Cèpp Ross; Tàmon; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The green valley seen from Scarenna, near the walk": "La valle verde vista da Scarenna, vicino al percorso"
 });

@@ -1827,7 +1827,7 @@
   "ref": "910",
   "regRef": "LFIC9100",
   "A": "Vallombrosa",
-  "B": "Secchieta",
+  "B": "Bivio sentiero 912",
   "loop": false,
   "reversed": false,
   "km1": 1.47,
@@ -1867,7 +1867,7 @@
   "water": [],
   "areaName": "the Pratomagno",
   "areaNameIt": "del Pratomagno",
-  "area": "Vallombrosa – Secchieta (Reggello)",
+  "area": "Vallombrosa – Bivio sentiero 912 (Reggello)",
   "quote": "910 · Vallombrosa – Secchieta · difficoltà E · codice LFIC9100",
   "official": null,
   "startNote": null,
@@ -1881,7 +1881,8 @@
   "parkNames": [],
   "pageName": "910: Vallombrosa – Secchieta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "itName": "Da Vallombrosa al Bivio sentiero 912"
  },
  {
   "id": "tuscany-osm-talla-spedale",
@@ -3418,7 +3419,7 @@
   "ref": "309",
   "regRef": "LFIE3090",
   "A": "San Cresci in Valcava",
-  "B": "Monte Giovi",
+  "B": "Bivio sentiero 200",
   "loop": false,
   "reversed": true,
   "km1": 6.26,
@@ -3447,7 +3448,7 @@
   "water": [],
   "areaName": "the Mugello",
   "areaNameIt": "del Mugello",
-  "area": "San Cresci in Valcava – Monte Giovi (Borgo San Lorenzo)",
+  "area": "San Cresci in Valcava – Bivio sentiero 200 (Borgo San Lorenzo)",
   "quote": "309 · San Cresci in Valcava – Monte Giovi · difficoltà T · 6.3 km · salita 600 m · codice LFIE3090",
   "official": "6.3 km, 600 m of climb",
   "startNote": null,
@@ -3461,7 +3462,8 @@
   "parkNames": [],
   "pageName": "309: San Cresci in Valcava – Monte Giovi",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "itName": "Da San Cresci in Valcava al Bivio sentiero 200"
  },
  {
   "id": "tuscany-osm-badia-di-susinana-bacero",

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-farfossa-colle-di-cortano",
-  "name": "Colle di Cortano from Alpe Farfossa",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:11:27.905Z",
+  "name": "Colle di Cortano to the path VP4 junction near Alpe Montepiano",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.763Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 459848,
+  "packageBytes": 459994,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84377,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Colle di Cortano from Alpe Farfossa OSM offline map",
+      "label": "Colle di Cortano to the path VP4 junction near Alpe Montepiano OSM offline map",
       "url": "map.svg",
-      "bytes": 163002,
-      "sha256": "6d4e8028731f93832817e13a710f958f2ac44f74f0538a21d621a07f3102e518"
+      "bytes": 163056,
+      "sha256": "93fced216c8b81f7bd01a4565d5f170130ec4df51b626d1a5170d198e9b4d7a3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Colle di Cortano from Alpe Farfossa route",
+      "label": "Colle di Cortano to the path VP4 junction near Alpe Montepiano route",
       "url": "route.geojson",
-      "bytes": 40112,
-      "sha256": "a64be85f77615867e445a197a7643ed0cc6cc2e27e498bff8e4c2e9e63f28925"
+      "bytes": 40139,
+      "sha256": "292a3e9a9c29d0caa0857891ac7c1b90dc66d7366af6fd35b545e8f656021406"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Colle di Cortano from Alpe Farfossa routable footpath corridor",
+      "label": "Colle di Cortano to the path VP4 junction near Alpe Montepiano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 132866,
       "sha256": "bd3c2b30cbe8163a1f199159c5e3df5f67dd89b027f113b3a6290c3db183de98"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Colle di Cortano from Alpe Farfossa stored route elevation profile",
+      "label": "Colle di Cortano to the path VP4 junction near Alpe Montepiano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 939,
       "sha256": "405ac8aed2da9ad58ce75b32a5f613266aea7c1161d1b0a9ab967f8aaacafdaf"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Colle di Cortano from Alpe Farfossa safety information",
+      "label": "Colle di Cortano to the path VP4 junction near Alpe Montepiano safety information",
       "url": "safety.json",
-      "bytes": 1696,
-      "sha256": "45508dd93cb5d70ccfc3c248c37111aa4cda292d7eeec46d672985a835ea499c"
+      "bytes": 1761,
+      "sha256": "c23aee5e957e270f177574b7290657306719e87b42e6bbd60912e884b925b3bb"
     }
   ]
 }

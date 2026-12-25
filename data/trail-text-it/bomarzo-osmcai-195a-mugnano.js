@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 728 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 728 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "Mugnano, where CAI path 195A begins": "Mugnano, dove inizia il sentiero CAI 195A",
-  "Route map of Cagnemora from Mugnano: its line and its climb, drawn by ORMA": "Mappa del percorso Cagnemora da Mugnano: il tracciato e la salita, disegnati da ORMA",
+  "A stone village on a hill rising from green woods, with plains and hills in the distance": "Un borgo in pietra su un’altura che emerge dai boschi verdi, con pianure e colline in lontananza",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Mugnano (about 124 m), where CAI path 195A begins by the road; park with care where parking is allowed.": "Parti da Mugnano (circa 124 m), dove il sentiero CAI 195A inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 195A towards Cagnemora. On the way the path passes Poggio Rocchette after about 1.8 km and Iscrizione latina after about 2.3 km. It reaches Cagnemora (about 279 m) after 2.6 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 195A in direzione Cagnemora. Lungo il percorso il sentiero passa per Poggio Rocchette dopo circa 1,8 km e per Iscrizione latina dopo circa 2,3 km. Arriva a Cagnemora (circa 279 m) dopo 2,6 km. Torna per la stessa via.",
   "CAI 195A signs from Mugnano; past Poggio Rocchette; past Iscrizione latina; on to Cagnemora; back the same way.": "Segnavia CAI 195A da Mugnano; oltre Poggio Rocchette; oltre Iscrizione latina; fino a Cagnemora; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Bomarzo above the woods, near the walk": "Bomarzo sopra i boschi, vicino al percorso"
 });

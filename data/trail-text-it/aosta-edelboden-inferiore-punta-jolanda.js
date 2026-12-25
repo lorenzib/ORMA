@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Edelboden inferiore, Gressoney-La-Trinité, where waymarked path 5 starts": "Edelboden inferiore, Gressoney-La-Trinité, dove parte il sentiero 5",
-  "Route map of Punta Jolanda from Edelboden inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Edelboden inferiore alla Punta Jolanda: il tracciato e la salita, disegnati da ORMA",
+  "A mountain hut and a lift station on a green shoulder, with snowy peaks behind.": "Un rifugio e una stazione della seggiovia su un dosso verde, con cime innevate sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Edelboden inferiore (Gressoney-La-Trinité), at about 1,652 m; there is a car park. The red and white signs for waymarked path 5 start here.": "Parti da Edelboden inferiore (Gressoney-La-Trinité), a circa 1.652 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 5.",
   "Follow the signs for waymarked path 5 to Punta Jolanda. Come back the same way.": "Segui i segnavia del sentiero 5 fino alla Punta Jolanda. Torna per la stessa via.",
   "Waymarked path 5 signs at Edelboden inferiore; Punta Jolanda; back the same way.": "Segnavia del sentiero 5 a Edelboden inferiore; Punta Jolanda; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Punta Jolanda, which the walk reaches": "Punta Jolanda, meta del percorso"
 });

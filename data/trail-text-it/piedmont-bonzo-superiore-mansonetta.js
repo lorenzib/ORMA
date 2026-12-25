@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bonzo Superiore, Groscavallo, where CAI path 322A starts": "Bonzo Superiore, Groscavallo, dove parte il sentiero CAI 322A",
-  "Route map of Mansonetta from Bonzo Superiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bonzo Superiore a Mansonetta: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel on a green slope above a long wooded valley with a pointed peak": "Una piccola cappella di pietra su un verde pendio sopra una lunga valle boscosa con una cima aguzza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Bonzo Superiore (Groscavallo), at about 1,009 m; there is a car park. The red and white signs for CAI path 322A start here.": "Parti da Bonzo Superiore (Groscavallo), a circa 1.009 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 322A.",
   "Follow the signs for CAI path 322A to Mansonetta. Come back the same way.": "Segui i segnavia del sentiero CAI 322A fino a Mansonetta. Torna per la stessa via.",
   "CAI path 322A signs at Bonzo Superiore; Mansonetta; back the same way.": "Segnavia del sentiero CAI 322A a Bonzo Superiore; Mansonetta; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Val Grande di Lanzo from Rivotti, near the walk": "La Val Grande di Lanzo da Rivotti, vicino al percorso"
 });

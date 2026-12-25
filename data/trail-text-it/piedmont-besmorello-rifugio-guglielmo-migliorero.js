@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Besmorello, Vinadio, where waymarked path P26 starts": "Besmorello, Vinadio, dove parte il sentiero P26",
-  "Route map of Rifugio Guglielmo Migliorero from Besmorello: its line and its climb, drawn by ORMA": "Mappa del percorso Da Besmorello al Rifugio Guglielmo Migliorero: il tracciato e la salita, disegnati da ORMA",
+  "Two small green lakes and a mountain hut in a rocky basin below steep grey slopes": "Due laghetti verdi e un rifugio in una conca rocciosa sotto ripidi versanti grigi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Besmorello (Vinadio), at about 1,437 m. The red and white signs for waymarked path P26 start here.": "Parti da Besmorello (Vinadio), a circa 1.437 m. Qui partono i segnavia bianco-rossi del sentiero P26.",
   "Follow the signs for waymarked path P26 past Cascata del Pisciai to Rifugio Guglielmo Migliorero. Come back the same way.": "Segui i segnavia del sentiero P26 passando per Cascata del Pisciai fino al Rifugio Guglielmo Migliorero. Torna per la stessa via.",
   "Waymarked path P26 signs at Besmorello; Cascata del Pisciai; Rifugio Guglielmo Migliorero; back the same way.": "Segnavia del sentiero P26 a Besmorello; Cascata del Pisciai; Rifugio Guglielmo Migliorero; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lower Ischiator lakes and the Rifugio Migliorero seen from the ridge above, near the walk": "I laghi inferiori dell’Ischiator e il Rifugio Migliorero visti dalla cresta, vicino al percorso"
 });

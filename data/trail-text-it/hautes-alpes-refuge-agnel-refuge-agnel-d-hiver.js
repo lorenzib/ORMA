@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Canal de Rouchas Frach, Molines-en-Queyras, where the waymarked path starts": "Canal de Rouchas Frach, Molines-en-Queyras, dove parte il sentiero segnato",
-  "Route map of Refuge Agnel from Canal de Rouchas Frach: its line and its climb, drawn by ORMA": "Mappa del percorso Da Canal de Rouchas Frach al Refuge Agnel: il tracciato e la salita, disegnati da ORMA",
+  "A pointed bare peak above green pastures with a mountain road in front": "Una cima spoglia e appuntita sopra pascoli verdi, con una strada di montagna in primo piano",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Canal de Rouchas Frach (Molines-en-Queyras), at about 2,264 m. The yellow waymarks for the waymarked path start here.": "Parti da Canal de Rouchas Frach (Molines-en-Queyras), a circa 2.264 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Refuge Agnel. The path climbs about 310 m to Refuge Agnel, at about 2,575 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Refuge Agnel. Si sale di circa 310 m fino al Refuge Agnel, a circa 2.575 m. Torna per la stessa via.",
   "The waymarked path signs at Canal de Rouchas Frach; Refuge Agnel; back the same way.": "Segnavia del sentiero segnato a Canal de Rouchas Frach; Refuge Agnel; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains near the Col Agnel, near the walk": "Le montagne presso il Colle dell’Agnello, vicino al percorso"
 });
