@@ -14,7 +14,7 @@ const board = () => compactTrailBoard(buildTrailBoard({ slugs: { map: 'map-walk'
 ] }));
 
 async function open(remote){
-  document.documentElement.innerHTML = read('backoffice-hosted-photo-requests.html').replace(/<script[\s\S]*?<\/script>/g, '');
+  document.documentElement.innerHTML = read('backoffice-hosted-photo-requests.html');
   window.ORMABackoffice = remote;
   // eslint-disable-next-line no-eval
   window.eval(read('backoffice-photo-requests.js'));
