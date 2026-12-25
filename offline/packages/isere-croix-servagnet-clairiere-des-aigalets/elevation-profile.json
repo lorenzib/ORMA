@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-croix-servagnet-clairiere-des-aigalets",
+  "distanceKm": 4.5,
+  "ascentM": 193,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1247
+    },
+    {
+      "km": 0.3,
+      "elev": 1288
+    },
+    {
+      "km": 0.6,
+      "elev": 1300
+    },
+    {
+      "km": 0.8,
+      "elev": 1292
+    },
+    {
+      "km": 1.1,
+      "elev": 1294
+    },
+    {
+      "km": 1.4,
+      "elev": 1261
+    },
+    {
+      "km": 1.7,
+      "elev": 1243
+    },
+    {
+      "km": 2,
+      "elev": 1194
+    },
+    {
+      "km": 2.2,
+      "elev": 1157
+    },
+    {
+      "km": 2.4,
+      "elev": 1167
+    },
+    {
+      "km": 2.7,
+      "elev": 1230
+    },
+    {
+      "km": 3,
+      "elev": 1260
+    },
+    {
+      "km": 3.4,
+      "elev": 1294
+    },
+    {
+      "km": 3.8,
+      "elev": 1292
+    },
+    {
+      "km": 4.1,
+      "elev": 1286
+    },
+    {
+      "km": 4.4,
+      "elev": 1268
+    },
+    {
+      "km": 4.5,
+      "elev": 1247
+    }
+  ]
+}

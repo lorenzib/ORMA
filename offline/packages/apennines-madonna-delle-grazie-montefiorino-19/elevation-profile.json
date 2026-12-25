@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apennines-madonna-delle-grazie-montefiorino-19",
+  "distanceKm": 5.7,
+  "ascentM": 290,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 525
+    },
+    {
+      "km": 0.4,
+      "elev": 511
+    },
+    {
+      "km": 0.9,
+      "elev": 558
+    },
+    {
+      "km": 1.3,
+      "elev": 593
+    },
+    {
+      "km": 1.8,
+      "elev": 661
+    },
+    {
+      "km": 2.2,
+      "elev": 693
+    },
+    {
+      "km": 2.7,
+      "elev": 759
+    },
+    {
+      "km": 2.8,
+      "elev": 775
+    },
+    {
+      "km": 3,
+      "elev": 768
+    },
+    {
+      "km": 3.4,
+      "elev": 723
+    },
+    {
+      "km": 3.9,
+      "elev": 667
+    },
+    {
+      "km": 4.3,
+      "elev": 614
+    },
+    {
+      "km": 4.7,
+      "elev": 563
+    },
+    {
+      "km": 5.2,
+      "elev": 515
+    },
+    {
+      "km": 5.5,
+      "elev": 504
+    },
+    {
+      "km": 5.6,
+      "elev": 520
+    },
+    {
+      "km": 5.7,
+      "elev": 525
+    }
+  ]
+}

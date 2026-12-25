@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-la-grande-montagne-sous-le-bec-du-corbeau",
+  "generatedAt": "2026-12-15T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 3.2,
+    "ascentM": 151,
+    "highestPointM": 830,
+    "expectedDuration": "1 h 10 min",
+    "difficulty": "Moderate",
+    "shadePercent": 54
+  },
+  "trailhead": {
+    "lat": 45.519813,
+    "lng": 5.933182,
+    "label": "La Grande Montagne, Saint-Baldoph, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-15"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-15",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Sous le Bec du Corbeau from La Grande Montagne": "Da La Grande Montagne a Sous le Bec du Corbeau",
+    "La Grande Montagne, Saint-Baldoph, where the waymarked path starts": "La Grande Montagne, Saint-Baldoph, dove parte il sentiero segnato",
+    "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
+  }
+}
