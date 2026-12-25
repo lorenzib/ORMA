@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-sottocolle-bragalla",
-  "name": "Sottocolle to Bragalla",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:05:56.628Z",
+  "name": "Passo della Scoffera to Bragalla",
+  "version": "2026.12.24-beta.3",
+  "generatedAt": "2026-12-24T18:45:00.819Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1157759,
+  "packageBytes": 1157840,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.44356,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sottocolle to Bragalla OSM offline map",
+      "label": "Passo della Scoffera to Bragalla OSM offline map",
       "url": "map.svg",
-      "bytes": 770089,
-      "sha256": "1dc8a6adf454b3986bdd4df49667cbf7e373990f42594ca101f70654f5ee0b20"
+      "bytes": 770109,
+      "sha256": "ab2f02242bf7512bfeefe02ebffddd5ce994871c4fafa4fe1bac79e161198520"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sottocolle to Bragalla route",
+      "label": "Passo della Scoffera to Bragalla route",
       "url": "route.geojson",
-      "bytes": 43977,
-      "sha256": "d4a76cbedc958922b9192738036f3b9300963fafb80d51d17b3cebeb29cf3113"
+      "bytes": 43987,
+      "sha256": "470c0c758d3b6b597931d97bd990063182a44f45abc7961e8f7459ee419da440"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sottocolle to Bragalla routable footpath corridor",
+      "label": "Passo della Scoffera to Bragalla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 219508,
       "sha256": "ff616adb52411457a50319f8d14c7ed54c33bea45105d6b6a1c4848e28e89289"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sottocolle to Bragalla stored route elevation profile",
+      "label": "Passo della Scoffera to Bragalla stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 930,
       "sha256": "cfdd9a4cc25a86aa46fcaccf09af80b1ffc866af32de99262a3023288c4de595"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sottocolle to Bragalla safety information",
+      "label": "Passo della Scoffera to Bragalla safety information",
       "url": "safety.json",
-      "bytes": 2022,
-      "sha256": "ab6860f024e800cccc4bc50dee8e85e3f855e721fa77f607f2e1709e235ef4fb"
+      "bytes": 2073,
+      "sha256": "5e74f6426de4d9ec5fa29c827f7050166481b5322676ef84ec7a139876d836c5"
     }
   ]
 }

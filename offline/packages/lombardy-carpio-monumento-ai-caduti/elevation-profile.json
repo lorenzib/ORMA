@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-carpio-monumento-ai-caduti",
+  "distanceKm": 9.1,
+  "ascentM": 330,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 456
+    },
+    {
+      "km": 0.7,
+      "elev": 536
+    },
+    {
+      "km": 1.4,
+      "elev": 561
+    },
+    {
+      "km": 2.1,
+      "elev": 600
+    },
+    {
+      "km": 2.8,
+      "elev": 627
+    },
+    {
+      "km": 3.5,
+      "elev": 680
+    },
+    {
+      "km": 4.2,
+      "elev": 737
+    },
+    {
+      "km": 4.3,
+      "elev": 747
+    },
+    {
+      "km": 4.7,
+      "elev": 742
+    },
+    {
+      "km": 5.5,
+      "elev": 688
+    },
+    {
+      "km": 6.1,
+      "elev": 644
+    },
+    {
+      "km": 6.8,
+      "elev": 618
+    },
+    {
+      "km": 7.6,
+      "elev": 579
+    },
+    {
+      "km": 8.3,
+      "elev": 553
+    },
+    {
+      "km": 8.9,
+      "elev": 464
+    },
+    {
+      "km": 9.1,
+      "elev": 456
+    }
+  ]
+}

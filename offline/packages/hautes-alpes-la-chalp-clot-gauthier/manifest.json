@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-la-chalp-clot-gauthier",
-  "name": "Clot Gauthier from La Chalp",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:51.273Z",
+  "name": "Pont de Chanterane from Clot Gauthier",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.069Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 310827,
+  "packageBytes": 310893,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.71146,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Clot Gauthier from La Chalp OSM offline map",
+      "label": "Pont de Chanterane from Clot Gauthier OSM offline map",
       "url": "map.svg",
-      "bytes": 103452,
-      "sha256": "44ce7c40ab4048a7afdf173dcd0bd864024ec096d540e2347d8cf34f98d52b38"
+      "bytes": 103472,
+      "sha256": "4f0db08052118dbfab99d8ac68e0899ec71b9318cf8642730836ee465719e90d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Clot Gauthier from La Chalp route",
+      "label": "Pont de Chanterane from Clot Gauthier route",
       "url": "route.geojson",
-      "bytes": 19131,
-      "sha256": "6de8a77a9a71a1c625b5338f35f68e07b52da522ffe82bb5c1f140ee4283abde"
+      "bytes": 19141,
+      "sha256": "5907d9e7c1101eb7637acd72b2748b6497b0d56032dd55aaab74e19a8056afd6"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Clot Gauthier from La Chalp routable footpath corridor",
+      "label": "Pont de Chanterane from Clot Gauthier routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 64073,
       "sha256": "05f2db7d4b981f6f93e6c81b3d2df862dc910172fa51bcc3c148aaaa031a5128"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Clot Gauthier from La Chalp stored route elevation profile",
+      "label": "Pont de Chanterane from Clot Gauthier stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 898,
       "sha256": "e3ba9d40f5abf6b49021166889a779d3ae8d5aabcee3ed12a4f37541410ab635"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Clot Gauthier from La Chalp safety information",
+      "label": "Pont de Chanterane from Clot Gauthier safety information",
       "url": "safety.json",
-      "bytes": 2040,
-      "sha256": "3df76a28ccd62aa090e8b0cd3210211e92e7b5c5e5427bf989f8f4fe6757a4db"
+      "bytes": 2076,
+      "sha256": "c7ba4d436ab93e6a537451f74865d9278017bd28e58dd6ad578388514f78699b"
     }
   ]
 }

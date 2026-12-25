@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
   "name": "Panoramique de Chasse",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:46.097Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:09:18.281Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 282779,
+  "packageBytes": 284118,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.17489,
@@ -35,9 +35,9 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 17,
-    "distanceKm": 10.1,
-    "ascentM": 563,
+    "pointCount": 16,
+    "distanceKm": 10.5,
+    "ascentM": 564,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Panoramique de Chasse OSM offline map",
       "url": "map.svg",
-      "bytes": 86152,
-      "sha256": "b6e388a28cbba4ce966c4b4c07c367789454b64b401d761837ca6374f9bd362d"
+      "bytes": 86542,
+      "sha256": "05d2c877727054eb540ef88df5fd6a0bdf444b66b0a63b4663cbf9cb03ac0e16"
     },
     {
       "role": "route",
       "required": true,
       "label": "Panoramique de Chasse route",
       "url": "route.geojson",
-      "bytes": 29897,
-      "sha256": "f5e4fb13124b2a68d625db3f72f760d30f81fcc64be6ee74df9a4b7757ce85b9"
+      "bytes": 30899,
+      "sha256": "e3b296127559248abc2c367baea0eea0e18d8c976c7ad6d7ced2c736d9843b63"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Panoramique de Chasse routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42807,
-      "sha256": "6f5696a66bb94d9f1804eb5f55d23fbbaeb89bef228cf628a411a7d1062bb924"
+      "sha256": "4d0c77882d4dbaa9b950aabfce32456725523049aa8425b420638613108c997a"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Panoramique de Chasse stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 1016,
-      "sha256": "796daa75ca3afd5c4edfb2deeee81f11e9cb67bf88e478a516cf624b00ac9456"
+      "bytes": 966,
+      "sha256": "9fc7b30170e60a5a93a18b5ed9df433e85b73ea6e849551c94dc285e7cb59d95"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Panoramique de Chasse safety information",
       "url": "safety.json",
-      "bytes": 1674,
-      "sha256": "c74e275a94ed5da350da134c9060d7313a062684bf45d205ca640e5cf0d8b9f6"
+      "bytes": 1671,
+      "sha256": "02c9d146589e9526bbaec5eb333505d3e04c2222563d7b1f720f652cd5bec7f7"
     }
   ]
 }

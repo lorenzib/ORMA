@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-passo-del-rastrello-passo-calzavitello",
+  "distanceKm": 9.5,
+  "ascentM": 475,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1043
+    },
+    {
+      "km": 0.7,
+      "elev": 1112
+    },
+    {
+      "km": 1.5,
+      "elev": 1167
+    },
+    {
+      "km": 2.2,
+      "elev": 1037
+    },
+    {
+      "km": 2.9,
+      "elev": 949
+    },
+    {
+      "km": 3.7,
+      "elev": 971
+    },
+    {
+      "km": 4.3,
+      "elev": 934
+    },
+    {
+      "km": 4.7,
+      "elev": 890
+    },
+    {
+      "km": 4.9,
+      "elev": 903
+    },
+    {
+      "km": 5.7,
+      "elev": 960
+    },
+    {
+      "km": 6.4,
+      "elev": 922
+    },
+    {
+      "km": 7.1,
+      "elev": 995
+    },
+    {
+      "km": 7.8,
+      "elev": 1126
+    },
+    {
+      "km": 8.6,
+      "elev": 1130
+    },
+    {
+      "km": 9.3,
+      "elev": 1046
+    },
+    {
+      "km": 9.5,
+      "elev": 1043
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-bolladore-pradaccio",
+  "distanceKm": 6,
+  "ascentM": 265,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 857
+    },
+    {
+      "km": 0.5,
+      "elev": 927
+    },
+    {
+      "km": 0.9,
+      "elev": 956
+    },
+    {
+      "km": 1.4,
+      "elev": 928
+    },
+    {
+      "km": 1.8,
+      "elev": 941
+    },
+    {
+      "km": 2.3,
+      "elev": 983
+    },
+    {
+      "km": 2.7,
+      "elev": 1057
+    },
+    {
+      "km": 3,
+      "elev": 1094
+    },
+    {
+      "km": 3.1,
+      "elev": 1069
+    },
+    {
+      "km": 3.6,
+      "elev": 1008
+    },
+    {
+      "km": 4,
+      "elev": 953
+    },
+    {
+      "km": 4.5,
+      "elev": 929
+    },
+    {
+      "km": 4.9,
+      "elev": 941
+    },
+    {
+      "km": 5.4,
+      "elev": 926
+    },
+    {
+      "km": 5.8,
+      "elev": 883
+    },
+    {
+      "km": 6,
+      "elev": 857
+    }
+  ]
+}

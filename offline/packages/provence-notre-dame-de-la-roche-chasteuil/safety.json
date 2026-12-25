@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-notre-dame-de-la-roche-chasteuil",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 14.4,
+    "ascentM": 619,
+    "highestPointM": 1246,
+    "expectedDuration": "5 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 29
+  },
+  "trailhead": {
+    "lat": 43.837008,
+    "lng": 6.422178,
+    "label": "The hamlet of Chasteuil (Castellane), where the GR 4 leaves"
+  },
+  "waypoints": [],
+  "cautions": [
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Notre-Dame de la Roche from Chasteuil": "Notre-Dame de la Roche da Chasteuil",
+    "The hamlet of Chasteuil (Castellane), where the GR 4 leaves": "La frazione di Chasteuil (Castellane), da dove parte il GR 4",
+    "In summer the Alpes-de-Haute-Provence prefecture can close the massifs on high fire-risk days: check the map on risque-prevention-incendie.fr before you go.": "D’estate la prefettura delle Alpes-de-Haute-Provence può chiudere i massicci nei giorni di forte rischio incendi: controlla la mappa su risque-prevention-incendie.fr prima di partire."
+  }
+}

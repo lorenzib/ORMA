@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-parrocchia-santa-margherita-raina",
+  "distanceKm": 14.2,
+  "ascentM": 474,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 606
+    },
+    {
+      "km": 1.2,
+      "elev": 596
+    },
+    {
+      "km": 2.2,
+      "elev": 578
+    },
+    {
+      "km": 3.2,
+      "elev": 651
+    },
+    {
+      "km": 4.3,
+      "elev": 735
+    },
+    {
+      "km": 5.4,
+      "elev": 856
+    },
+    {
+      "km": 6.5,
+      "elev": 1009
+    },
+    {
+      "km": 6.7,
+      "elev": 1028
+    },
+    {
+      "km": 7.6,
+      "elev": 1028
+    },
+    {
+      "km": 8.6,
+      "elev": 891
+    },
+    {
+      "km": 9.7,
+      "elev": 747
+    },
+    {
+      "km": 10.8,
+      "elev": 663
+    },
+    {
+      "km": 11.9,
+      "elev": 579
+    },
+    {
+      "km": 13,
+      "elev": 595
+    },
+    {
+      "km": 14,
+      "elev": 600
+    },
+    {
+      "km": 14.2,
+      "elev": 606
+    }
+  ]
+}

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Forchetta, Serra Sant'Abbondio, where CAI path 273 starts": "La Forchetta, Serra Sant'Abbondio, dove parte il sentiero CAI 273",
-  "Route map of Serra Sant'Abbondio from La Forchetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Forchetta a Serra Sant'Abbondio: il tracciato e la salita, disegnati da ORMA",
+  "A stone monastery stands at the edge of a meadow, among wooded mountains.": "Un monastero in pietra al margine di un prato, tra montagne boscose.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at La Forchetta (Serra Sant'Abbondio), at about 777 m. The red and white signs for CAI path 273 start here.": "Parti da La Forchetta (Serra Sant'Abbondio), a circa 777 m. Qui partono i segnavia bianco-rossi del sentiero CAI 273.",
   "Follow the signs for CAI path 273 past Monte Val Canale and Rifugio della Gingualdese to Serra Sant'Abbondio. Come back the same way.": "Segui i segnavia del sentiero CAI 273 passando per Monte Val Canale e Rifugio della Gingualdese fino a Serra Sant'Abbondio. Torna per la stessa via.",
   "CAI path 273 signs at La Forchetta; Monte Val Canale; Rifugio della Gingualdese; Serra Sant'Abbondio; back the same way.": "Segnavia del sentiero CAI 273 a La Forchetta; Monte Val Canale; Rifugio della Gingualdese; Serra Sant'Abbondio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The monastery of Fonte Avellana, near the walk": "Il monastero di Fonte Avellana, vicino al percorso"
 });

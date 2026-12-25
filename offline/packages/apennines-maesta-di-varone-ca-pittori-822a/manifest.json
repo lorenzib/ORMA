@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-maesta-di-varone-ca-pittori-822a",
-  "name": "Ca' Pittori from Maestà di Varone",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T18:01:28.017Z",
+  "name": "Villa Boschini from Maestà di Varone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:26:15.405Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 284996,
+  "packageBytes": 285011,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.73795,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ca' Pittori from Maestà di Varone OSM offline map",
+      "label": "Villa Boschini from Maestà di Varone OSM offline map",
       "url": "map.svg",
-      "bytes": 76708,
-      "sha256": "337973359cd701c33710206f63e1bf6ee14b7f31ae0e6315a0acd36f85f7fade"
+      "bytes": 76714,
+      "sha256": "51e712344eff901695ff7c7a5ce5fc9550b6ce2393813682036d87815335cc2b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ca' Pittori from Maestà di Varone route",
+      "label": "Villa Boschini from Maestà di Varone route",
       "url": "route.geojson",
-      "bytes": 20076,
-      "sha256": "4b5891d9cba54a1720bed9ca9903b64a665c9176e5ce73d34211a76156cdafcb"
+      "bytes": 20079,
+      "sha256": "33fddd02831dad248cf8e9cae90a1b83ffc26afdaa15383499211de89ae28b32"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ca' Pittori from Maestà di Varone routable footpath corridor",
+      "label": "Villa Boschini from Maestà di Varone routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 64385,
-      "sha256": "be59e7a23985816adb541b1c5656f50c26fee3993f477dceee449e84b0b2504d"
+      "sha256": "9a7f71634584cda9fa9e0722d19c03ce359f3260b8df81c935112339ccf6ff6b"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ca' Pittori from Maestà di Varone stored route elevation profile",
+      "label": "Villa Boschini from Maestà di Varone stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "131618e99e86435e2f3c5e03b4c4adbf99f791d6fd2c283cf5fce88c3db29a1b"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ca' Pittori from Maestà di Varone safety information",
+      "label": "Villa Boschini from Maestà di Varone safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "bf204041d5c192bef630adf4c3cadf5ce926bdfc45d4fc8b27fe32a4400f985e"
+      "bytes": 1659,
+      "sha256": "e5a2b641258b85946ce3a81992e604990bf6c4fdff48911c8540fe383572e716"
     }
   ]
 }

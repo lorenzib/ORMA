@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vall-alta-albino-loop",
-  "distanceKm": 8,
+  "distanceKm": 8.3,
   "ascentM": 537,
   "source": "ORMA route profile",
   "points": [
@@ -10,28 +10,28 @@
       "elev": 430
     },
     {
-      "km": 0.6,
-      "elev": 528
+      "km": 0.7,
+      "elev": 535
     },
     {
-      "km": 1.2,
-      "elev": 570
+      "km": 1.3,
+      "elev": 568
     },
     {
-      "km": 1.8,
-      "elev": 680
+      "km": 1.9,
+      "elev": 695
     },
     {
       "km": 2.5,
-      "elev": 837
+      "elev": 854
     },
     {
-      "km": 3,
-      "elev": 879
+      "km": 3.2,
+      "elev": 862
     },
     {
-      "km": 3.7,
-      "elev": 859
+      "km": 3.8,
+      "elev": 869
     },
     {
       "km": 4.3,
@@ -39,35 +39,39 @@
     },
     {
       "km": 4.7,
-      "elev": 884
+      "elev": 894
     },
     {
-      "km": 4.8,
-      "elev": 849
+      "km": 5,
+      "elev": 842
     },
     {
-      "km": 5.5,
-      "elev": 803
+      "km": 5.6,
+      "elev": 799
     },
     {
-      "km": 6,
-      "elev": 732
+      "km": 6.2,
+      "elev": 708
     },
     {
-      "km": 6.6,
-      "elev": 675
+      "km": 6.9,
+      "elev": 566
     },
     {
-      "km": 7.2,
-      "elev": 560
+      "km": 7.5,
+      "elev": 493
     },
     {
-      "km": 7.8,
-      "elev": 451
+      "km": 8.1,
+      "elev": 429
     },
     {
-      "km": 8,
-      "elev": 439
+      "km": 8.2,
+      "elev": 425
+    },
+    {
+      "km": 8.3,
+      "elev": 430
     }
   ]
 }

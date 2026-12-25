@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "tuscany-osm-alpe-di-vitigliano-vitigliano",
       "properties": {
-        "name": "Alpe di Vitigliano to Vitigliano",
+        "name": "Vitigliano to Alpe di Vitigliano",
         "distanceKm": 12.12,
         "ascentM": 684,
         "durationHours": 5.17,

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-boschi-oratorio-di-san-bernardo",
-  "name": "Oratorio di San Bernardo from Boschi",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:37.128Z",
+  "name": "Boschi to the path L01 junction near Capomosso",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.246Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 520024,
+  "packageBytes": 520076,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.64491,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Oratorio di San Bernardo from Boschi OSM offline map",
+      "label": "Boschi to the path L01 junction near Capomosso OSM offline map",
       "url": "map.svg",
-      "bytes": 277213,
-      "sha256": "589bd6fc7ddbcf660064cbe22d118126a6047c897bc496355ab14bc14373b5b9"
+      "bytes": 277233,
+      "sha256": "af608bce4e02f0ffa8c7943788af56fe3503cc00ab848228826bcbdbd6c21e5e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Oratorio di San Bernardo from Boschi route",
+      "label": "Boschi to the path L01 junction near Capomosso route",
       "url": "route.geojson",
-      "bytes": 17274,
-      "sha256": "0640085894000fbd6d65b59956d4ec98197e1f163da27fa85b1d2a9784b0b302"
+      "bytes": 17284,
+      "sha256": "9247b0207b3675a82fa8461499d7ff586468e1fdadbcbe411b0d68aa4424f45c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Oratorio di San Bernardo from Boschi routable footpath corridor",
+      "label": "Boschi to the path L01 junction near Capomosso routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 101661,
       "sha256": "d33d13b28a7cbc2acf13626dd608b7eb455737f85e0d13ef33b5a03543ace858"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Oratorio di San Bernardo from Boschi stored route elevation profile",
+      "label": "Boschi to the path L01 junction near Capomosso stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 985,
       "sha256": "55053472692b6d5ea08e36afaa76b35dd0db79370c76b9c8b663c9b47c4af8fe"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Oratorio di San Bernardo from Boschi safety information",
+      "label": "Boschi to the path L01 junction near Capomosso safety information",
       "url": "safety.json",
-      "bytes": 1658,
-      "sha256": "8fbd49e52b38ccdb9cc977d3bd77f1031d5406c37f328649d34c000e5ff5bbe4"
+      "bytes": 1680,
+      "sha256": "58f28478b48dc75ef443ecba4095b83972feaad218a5de94031cd93e1a05954d"
     }
   ]
 }

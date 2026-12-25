@@ -51,6 +51,7 @@
     'mobile.recordInApp': 'Record a walk: get the app',
     'mobile.recentlyViewed': 'Recently viewed',
     'mobile.settings': 'Account settings',
+    'mobile.account': 'Account',
     'mobile.logout': 'Log out',
     'mobile.openMenu': 'Open menu',
     'mobile.closeMenu': 'Close menu',
@@ -1046,6 +1047,7 @@
     'hp.df.namePh': 'e.g. Luna',
     'hp.df.nameAria': 'Your dog\'s name',
     'hp.df.go': 'Show me walks',
+    'hp.df.look': 'Look around first',
     'hp.df.hello': 'Great, {name}\'s coming!',
     'hp.df.hello.anon': 'Great, let\'s go!',
     'hp.df.sizeQ': 'What size is {name}?',
@@ -2387,6 +2389,7 @@
     'mobile.recordInApp': 'Registra una passeggiata: scarica l’app',
     'mobile.recentlyViewed': 'Visti di recente',
     'mobile.settings': 'Impostazioni account',
+    'mobile.account': 'Account',
     'mobile.logout': 'Esci',
     'mobile.openMenu': 'Apri menu',
     'mobile.closeMenu': 'Chiudi menu',
@@ -3382,6 +3385,7 @@
     'hp.df.namePh': 'es. Luna',
     'hp.df.nameAria': 'Il nome del tuo cane',
     'hp.df.go': 'Mostrami le passeggiate',
+    'hp.df.look': 'Prima dai un’occhiata',
     'hp.df.hello': 'Perfetto, viene {name}!',
     'hp.df.hello.anon': 'Perfetto, andiamo!',
     'hp.df.sizeQ': 'Che taglia ha {name}?',
@@ -4988,6 +4992,17 @@
         location.href = '/it/' + match[1].replace(/^index\.html$/, '') + location.search + location.hash;
         return;
       }
+      // A walk's page has an Italian twin under /it/ as well. The footer
+      // link used to reload the English page, which only added a second
+      // link to tap at the top (audit, 20 Dec 2026): go there in one tap,
+      // after checking the twin exists.
+      if (/^\/trails\/[\w-]+\.html$/.test(path) && typeof fetch === 'function') {
+        const twin = '/it' + path;
+        fetch(twin, { method:'HEAD' })
+          .then(response => { if (response && response.ok) location.href = twin + location.search + location.hash; else location.reload(); })
+          .catch(() => location.reload());
+        return;
+      }
     }
     location.reload();
   }
@@ -5001,13 +5016,27 @@
     btn.lang = other;
     btn.textContent = other === 'it' ? 'Italiano' : 'English';
     btn.setAttribute('aria-label', other === 'it' ? 'Leggi ORMA in italiano' : 'Read ORMA in English');
-    btn.style.cssText = 'background:none;border:0;padding:0;font:inherit;font-size:12px;color:#D4DED3;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:24px;';
+    btn.style.cssText = 'background:none;border:0;padding:0;font:inherit;font-size:12px;color:#D4DED3;text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px;margin:-10px 0;';
     btn.addEventListener('click', () => switchLanguage(other));
     // Beside Privacy and Terms where the footer has them.
     (base.querySelector('.hp-footer-legal') || base).appendChild(btn);
   }
 
+  // With Italian chosen, the English Privacy and Terms showed English text
+  // under a line to tap (audit, 20 Dec 2026): open the Italian page at once.
+  // Not when arriving from the Italian page, whose own link says "read the
+  // English version", and only on an explicit choice, never on the
+  // browser's language alone.
+  function italianLegalTwin(pathname, stored, referrer){
+    if (stored !== 'it' || !/^\/(?:privacy|terms)\.html$/.test(pathname || '')) return '';
+    try { if (referrer && /^\/it\//.test(new URL(referrer).pathname)) return ''; } catch (e) {}
+    return '/it' + pathname;
+  }
   function init(){
+    try {
+      const twin = italianLegalTwin(location.pathname, localStorage.getItem(STORAGE_KEY), document.referrer);
+      if (twin) { location.replace(twin + location.search + location.hash); return; }
+    } catch (e) {}
     applyTranslations();
     routeToItalianCopies();
     injectFooterLanguage();

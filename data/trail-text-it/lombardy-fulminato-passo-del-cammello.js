@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Fulminato, Lecco, where waymarked path 918 starts": "Fulminato, Lecco, dove parte il sentiero 918",
-  "Route map of Passo del Cammello from Fulminato: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fulminato al Passo del Cammello: il tracciato e la salita, disegnati da ORMA",
+  "A small church with a bell tower in a green meadow, with woods and pale rocky mountains behind": "Una chiesetta con campanile in un prato verde, con boschi e montagne di roccia chiara alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fulminato (Lecco), at about 346 m. The red and white signs for waymarked path 918 start here.": "Parti da Fulminato (Lecco), a circa 346 m. Qui partono i segnavia bianco-rossi del sentiero 918.",
   "Follow the signs for waymarked path 918 past Chiesa della Beata Vergine Assunta and Versasio to Passo del Cammello. Come back the same way.": "Segui i segnavia del sentiero 918 passando per Chiesa della Beata Vergine Assunta e Versasio fino al Passo del Cammello. Torna per la stessa via.",
   "Waymarked path 918 signs at Fulminato; Chiesa della Beata Vergine Assunta; Versasio; Passo del Cammello; back the same way.": "Segnavia del sentiero 918 a Fulminato; Chiesa della Beata Vergine Assunta; Versasio; Passo del Cammello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of Beata Vergine Assunta at Versasio, with Monte San Martino and Coltignone behind, near the walk": "L’oratorio della Beata Vergine Assunta a Versasio, con il Monte San Martino e il Coltignone sullo sfondo, vicino al percorso"
 });

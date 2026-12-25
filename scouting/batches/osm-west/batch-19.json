@@ -964,12 +964,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Lanzo d'Intelvi",
+   "name": "Crotto Dogana",
    "parking": true
   },
   "dest": {
    "name": "Bocchetta d'Orimento",
-   "kind": "natural=saddle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1025,8 +1025,8 @@
   "e1": 1279,
   "src": "survey:CAI",
   "id": "lombardy-lanzo-d-intelvi-bocchetta-d-orimento",
-  "slug": "bocchetta-d-orimento-from-lanzo-d-intelvi",
-  "area": "Lanzo d'Intelvi – Bocchetta d'Orimento (Alta Valle Intelvi)",
+  "slug": "bocchetta-d-orimento-from-crotto-dogana",
+  "area": "Crotto Dogana – Bocchetta d'Orimento (Alta Valle Intelvi)",
   "valley": "Lake Como",
   "parkKeys": [],
   "n2k": [
@@ -1868,13 +1868,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Malga dell'Alpe",
+   "name": "Ponte dell'Alpe",
    "parking": true
   },
   "dest": {
-   "name": "Ponte dell'Alpe",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path 519 junction near Passo dell'Alpe",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 519 presso il Passo dell'Alpe"
   },
   "via": [],
   "water": [],
@@ -1903,8 +1903,8 @@
   "e1": 2441,
   "src": "survey:CAI;REL;survey:CAIOSM",
   "id": "lombardy-malga-dell-alpe-ponte-dell-alpe",
-  "slug": "ponte-dell-alpe-from-malga-dell-alpe",
-  "area": "Malga dell'Alpe – Ponte dell'Alpe (Valfurva)",
+  "slug": "ponte-dell-alpe-to-path-519-junction-near-passo-dell-alpe",
+  "area": "Ponte dell'Alpe – path 519 junction near Passo dell'Alpe (Valfurva)",
   "valley": "Bormio – Livigno",
   "parkKeys": [],
   "n2k": [
@@ -1921,7 +1921,8 @@
    "outside": 32
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe"
  },
  {
   "rel": 14758942,
@@ -2036,32 +2037,17 @@
   "rei": null,
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Canè",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Ponte della Valle",
-    "it": null,
-    "kind": "place=locality",
-    "at": 12
-   },
-   {
-    "name": "Stodegarda",
-    "it": null,
-    "kind": "place=locality",
-    "at": 22
-   },
-   {
-    "name": "Cortebona",
-    "it": null,
-    "kind": "place=locality",
-    "at": 134
-   }
-  ],
+  "dest": {
+   "name": "Cortebona",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [
    {
     "name": "",
@@ -2086,19 +2072,19 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 3.2,
-  "km1": 3.2,
-  "up": 258,
-  "up1": 258,
-  "timeMin": 76,
+  "km": 6.42,
+  "km1": 3.21,
+  "up": 257,
+  "up1": 257,
+  "timeMin": 137,
   "emin": 1513,
   "emax": 1771,
   "e0": 1513,
   "e1": 1765,
   "src": null,
   "id": "lombardy-cane-pe-de-corf",
-  "slug": "pe-de-corf",
-  "area": "Canè (Vione)",
+  "slug": "cortebona-from-cane",
+  "area": "Canè – Cortebona (Vione)",
   "valley": "Val Camonica",
   "parkKeys": [],
   "n2k": [
@@ -2108,16 +2094,14 @@
    }
   ],
   "checked": "10 Dec 2026",
-  "loopName": "Pè de corf",
-  "nameEn": "Pè de corf",
-  "nameIt": "Pè de corf",
   "stelvio": "cd",
   "stelvioZones": {
    "outside": 1749,
    "C": 1461
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "osmLoopName": "Pè de corf"
  },
  {
   "rel": 14750831,

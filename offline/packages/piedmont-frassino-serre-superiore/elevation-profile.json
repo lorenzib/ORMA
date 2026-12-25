@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-frassino-serre-superiore",
+  "distanceKm": 13,
+  "ascentM": 716,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 738
+    },
+    {
+      "km": 1,
+      "elev": 979
+    },
+    {
+      "km": 2,
+      "elev": 1040
+    },
+    {
+      "km": 2.8,
+      "elev": 1099
+    },
+    {
+      "km": 3,
+      "elev": 1080
+    },
+    {
+      "km": 4,
+      "elev": 1040
+    },
+    {
+      "km": 5,
+      "elev": 957
+    },
+    {
+      "km": 6,
+      "elev": 817
+    },
+    {
+      "km": 6.8,
+      "elev": 782
+    },
+    {
+      "km": 7.8,
+      "elev": 930
+    },
+    {
+      "km": 8.7,
+      "elev": 1023
+    },
+    {
+      "km": 9.8,
+      "elev": 1072
+    },
+    {
+      "km": 10.7,
+      "elev": 1066
+    },
+    {
+      "km": 11.7,
+      "elev": 1012
+    },
+    {
+      "km": 12.7,
+      "elev": 804
+    },
+    {
+      "km": 13,
+      "elev": 738
+    }
+  ]
+}

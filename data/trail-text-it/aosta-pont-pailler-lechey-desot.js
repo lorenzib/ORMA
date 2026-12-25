@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pont-Pailler, Courmayeur, where waymarked path 32 starts": "Pont-Pailler, Courmayeur, dove parte il sentiero 32",
-  "Route map of Lechey Desot from Pont-Pailler: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pont-Pailler a Lechey Desot: il tracciato e la salita, disegnati da ORMA",
+  "Jagged rocky peaks rise above a conifer forest and a green slope under a cloudy sky.": "Cime rocciose frastagliate si alzano sopra un bosco di conifere e un pendio verde sotto un cielo nuvoloso.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Pont-Pailler (Courmayeur), at about 1,505 m. The red and white signs for waymarked path 32 start here.": "Parti da Pont-Pailler (Courmayeur), a circa 1.505 m. Qui partono i segnavia bianco-rossi del sentiero 32.",
   "Follow the signs for waymarked path 32 to Lechey Desot. Come back the same way.": "Segui i segnavia del sentiero 32 fino a Lechey Desot. Torna per la stessa via.",
   "Waymarked path 32 signs at Pont-Pailler; Lechey Desot; back the same way.": "Segnavia del sentiero 32 a Pont-Pailler; Lechey Desot; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Aiguilles Rouges de Triolet from Arp Nouva Désot, near the walk": "Le Aiguilles Rouges de Triolet viste da Arp Nouva Désot, vicino al percorso"
 });

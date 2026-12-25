@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "formello-osmcai-207f-formello",
-  "name": "Formello from Fosso della Mola di Formello",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T21:02:29.732Z",
+  "name": "Fosso della Mola di Formello from Via della Porcineta",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.890Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 295839,
+  "packageBytes": 295867,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.08783,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Formello from Fosso della Mola di Formello OSM offline map",
+      "label": "Fosso della Mola di Formello from Via della Porcineta OSM offline map",
       "url": "map.svg",
-      "bytes": 121432,
-      "sha256": "879bee8c7239c8f177ed0475c97695a5e76fe0b1a015cb0f6508857546fa6ca5"
+      "bytes": 121454,
+      "sha256": "936dd6b0207f82d8189a73c36cbc2bfa3119d16e6a16958b6aedfc35bd960068"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Formello from Fosso della Mola di Formello route",
+      "label": "Fosso della Mola di Formello from Via della Porcineta route",
       "url": "route.geojson",
-      "bytes": 10721,
-      "sha256": "1514d297e9e1cc75bb951456bd27c38a8640c46735b8f07d4a08a64e2951fac5"
+      "bytes": 10732,
+      "sha256": "e53997cf990d08df3f702e41f0f323be08d6d369db7ed75d5f7399c5035f6796"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Formello from Fosso della Mola di Formello routable footpath corridor",
+      "label": "Fosso della Mola di Formello from Via della Porcineta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40207,
       "sha256": "01988f2d52160079bd08257bc37b26b03927e8c428fea78f3507f77cc9caf5fe"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Formello from Fosso della Mola di Formello stored route elevation profile",
+      "label": "Fosso della Mola di Formello from Via della Porcineta stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 878,
       "sha256": "214f8b912657246917d266a6956d01658a2a984436959388509b80ebd49fff50"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Formello from Fosso della Mola di Formello safety information",
+      "label": "Fosso della Mola di Formello from Via della Porcineta safety information",
       "url": "safety.json",
-      "bytes": 1368,
-      "sha256": "865522ff2d7b1792501878bf3c5f1b02811b3088ed22ac828097775f44877432"
+      "bytes": 1363,
+      "sha256": "41f2ba21bbce1829af017610b9e4ea856ec5e223bc9555f000d28b54470d3005"
     }
   ]
 }

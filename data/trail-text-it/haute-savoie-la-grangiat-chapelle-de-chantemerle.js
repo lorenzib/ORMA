@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "La Grangiat, Samoëns, where the waymarked path starts": "La Grangiat, Samoëns, dove parte il sentiero segnato",
-  "Route map of Chapelle de Chantemerle from La Grangiat: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Grangiat alla Chapelle de Chantemerle: il tracciato e la salita, disegnati da ORMA",
+  "A mown meadow with a hay bale lies below a rocky, wooded mountain in evening light.": "Un prato falciato con una balla di fieno sotto una montagna rocciosa e boscosa, nella luce della sera.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Grangiat (Samoëns), at about 841 m. The yellow waymarks for the waymarked path start here.": "Parti da La Grangiat (Samoëns), a circa 841 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Chapelle de Chantemerle. The path climbs about 270 m to Chapelle de Chantemerle, at about 1,112 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Chapelle de Chantemerle. Si sale di circa 270 m fino alla Chapelle de Chantemerle, a circa 1.112 m. Torna per la stessa via.",
   "The waymarked path signs at La Grangiat; Chapelle de Chantemerle; back the same way.": "Segnavia del sentiero segnato a La Grangiat; Chapelle de Chantemerle; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows at Les Plaignes above Samoëns, near the walk": "Prati a Les Plaignes, sopra Samoëns, vicino al percorso"
 });

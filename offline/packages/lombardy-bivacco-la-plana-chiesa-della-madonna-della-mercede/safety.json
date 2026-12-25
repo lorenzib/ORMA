@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.830834,
     "lng": 9.861488,
-    "label": "Bivacco la Plana, Colzate, where CAI path 526A starts"
+    "label": "Colzate, where CAI path 526A starts"
   },
   "waypoints": [],
   "cautions": [
@@ -42,8 +42,8 @@
     }
   ],
   "textIt": {
-    "Chiesa della Madonna della Mercede from Bivacco la Plana": "Dal Bivacco la Plana alla Chiesa della Madonna della Mercede",
-    "Bivacco la Plana, Colzate, where CAI path 526A starts": "Bivacco la Plana, Colzate, dove parte il sentiero CAI 526A",
+    "Chiesa della Madonna della Mercede from Colzate": "Da Colzate alla Chiesa della Madonna della Mercede",
+    "Colzate, where CAI path 526A starts": "Colzate, dove parte il sentiero CAI 526A",
     "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 1,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "About 11% of the walk is on quiet paved lanes: keep your dog close where cars may pass.": "Circa il 11% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto."
   }

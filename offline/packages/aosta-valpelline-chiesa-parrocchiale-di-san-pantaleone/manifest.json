@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-valpelline-chiesa-parrocchiale-di-san-pantaleone",
-  "name": "Chiesa parrocchiale di San Pantaleone from Valpelline",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:08.160Z",
+  "name": "Ollomont from Valpelline",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.430Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 627676,
+  "packageBytes": 627528,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.82159,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa parrocchiale di San Pantaleone from Valpelline OSM offline map",
+      "label": "Ollomont from Valpelline OSM offline map",
       "url": "map.svg",
-      "bytes": 362990,
-      "sha256": "260b4f3dbf2d210fa4846bf9dbc79c564b6380aec05113714269462313321b84"
+      "bytes": 362932,
+      "sha256": "295e9a1bb1ae069c9c42edd8eff99ca71933a671a5b9c130a6daa481cceabcca"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa parrocchiale di San Pantaleone from Valpelline route",
+      "label": "Ollomont from Valpelline route",
       "url": "route.geojson",
-      "bytes": 22801,
-      "sha256": "99400e0a698f255c00363957e4c20eeed7265e732d35faebee25b908b3015063"
+      "bytes": 22772,
+      "sha256": "691d5ca8e0ad769449bddcc68651f46611be72b6cbbf58f3395e98e5b2ce92a8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa parrocchiale di San Pantaleone from Valpelline routable footpath corridor",
+      "label": "Ollomont from Valpelline routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 116035,
       "sha256": "d8fea2ac5280d2559ce0aea01c02a1753455afb29e870432d1b15d65a06be2f8"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa parrocchiale di San Pantaleone from Valpelline stored route elevation profile",
+      "label": "Ollomont from Valpelline stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 962,
       "sha256": "e4dac96ee52466cdc3d270a424f42ea8c1479699612052cec2d09c5d8a821242"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa parrocchiale di San Pantaleone from Valpelline safety information",
+      "label": "Ollomont from Valpelline safety information",
       "url": "safety.json",
-      "bytes": 3655,
-      "sha256": "bec3af5ebe78fe1abd027dfbf4f02e374a9d4d20842b06bf9e8bc63a6b083fb8"
+      "bytes": 3594,
+      "sha256": "c371b41cda5d2e11578ea9bf5207fda5b1780ff0060e39e00faeac12f2be1311"
     }
   ]
 }

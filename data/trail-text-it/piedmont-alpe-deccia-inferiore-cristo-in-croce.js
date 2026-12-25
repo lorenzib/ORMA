@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Alpe Deccia inferiore, Crodo, where waymarked path H01A starts": "Alpe Deccia inferiore, Crodo, dove parte il sentiero H01A",
-  "Route map of Cristo in croce from Alpe Deccia inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Deccia inferiore a Cristo in croce: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a columned porch and a stone roof in a grassy clearing among tall trees": "Una piccola cappella bianca con portico a colonne e tetto in pietra, in una radura erbosa tra alti alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe Deccia inferiore (Crodo), at about 1,617 m. The red and white signs for waymarked path H01A start here.": "Parti dall’Alpe Deccia inferiore (Crodo), a circa 1.617 m. Qui partono i segnavia bianco-rossi del sentiero H01A.",
   "Follow the signs for waymarked path H01A past Compolo and Oratorio della Madonna di Salera to Cristo in croce. Come back the same way.": "Segui i segnavia del sentiero H01A passando per Compolo e Oratorio della Madonna di Salera fino a Cristo in croce. Torna per la stessa via.",
   "Waymarked path H01A signs at Alpe Deccia inferiore; Compolo; Oratorio della Madonna di Salera; Cristo in croce; back the same way.": "Segnavia del sentiero H01A all’Alpe Deccia inferiore; Compolo; Oratorio della Madonna di Salera; Cristo in croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Oratorio della Madonna di Salera in a forest clearing, near the walk": "L’Oratorio della Madonna di Salera in una radura del bosco, vicino alla passeggiata"
 });

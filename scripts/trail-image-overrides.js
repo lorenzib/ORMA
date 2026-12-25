@@ -7,6 +7,9 @@ const IMAGE_FIELDS = new Set([
   // labelled with -- so the seal can check it is a picture of this walk
   // (backoffice/workflows/research-methods.js).
   'imageGeotag','imagePlace',
+  // The named place the photograph shows and how far that place is from the
+  // line, {name, metresFromLine}: within 500 m the camera may stand farther off.
+  'imageSubjectPlace',
 ]);
 
 function applyTrailImageOverrides(trails, artifact){

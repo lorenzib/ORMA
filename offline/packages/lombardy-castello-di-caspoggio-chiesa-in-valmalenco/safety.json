@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.259346,
     "lng": 9.84268,
-    "label": "Castello di Caspoggio, Chiesa in Valmalenco, where the waymarked path starts"
+    "label": "Chiesa in Valmalenco, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Chiesa in Valmalenco from Castello di Caspoggio": "Dal Castello di Caspoggio alla Chiesa in Valmalenco",
-    "Castello di Caspoggio, Chiesa in Valmalenco, where the waymarked path starts": "Castello di Caspoggio, Chiesa in Valmalenco, dove parte il sentiero segnato",
+    "Lago di Chiesa from Chiesa in Valmalenco": "Da Chiesa in Valmalenco al Lago di Chiesa",
+    "Chiesa in Valmalenco, where the waymarked path starts": "Chiesa in Valmalenco, dove parte il sentiero segnato",
     "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }

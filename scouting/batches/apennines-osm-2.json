@@ -675,8 +675,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Gorro Sud",
-   "kind": "tag",
+   "name": "Riola",
+   "kind": "place",
    "it": null
   },
   "via": [
@@ -730,8 +730,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-cappellazzi-gorro-sud-830a",
-  "slug": "gorro-sud-from-cappellazzi",
-  "area": "Cappellazzi – Gorro Sud (Borgo Val di Taro)"
+  "slug": "riola-from-cappellazzi",
+  "area": "Cappellazzi – Riola (Borgo Val di Taro)"
  },
  {
   "rel": 10072159,
@@ -1379,7 +1379,7 @@
    "parking": false
   },
   "dest": {
-   "name": "Marsaglia",
+   "name": "U Curs",
    "kind": "tag",
    "it": null
   },
@@ -1428,8 +1428,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-metteglia-marsaglia-137",
-  "slug": "marsaglia-from-metteglia",
-  "area": "Metteglia – Marsaglia (Corte Brugnatella)"
+  "slug": "u-curs-from-metteglia",
+  "area": "Metteglia – U Curs (Corte Brugnatella)"
  },
  {
   "rel": 16127478,
@@ -1798,21 +1798,25 @@
   "op": "Club Alpino Italiano - Sezione di Parma",
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
-   "name": "Piastra di Varsi",
+   "name": "Città d'Umbria",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Tosca",
+   "kind": "place",
+   "it": null
+  },
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 34,
+  "shade": 68,
   "t2m": 0,
   "t3m": 0,
-  "lanePct": 29,
-  "mainm": 200,
-  "trackPct": 64,
+  "lanePct": 18,
+  "mainm": 0,
+  "trackPct": 82,
   "communes": [
    "Varsi"
   ],
@@ -1820,15 +1824,15 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 7.69,
-  "km1": 7.69,
-  "up": 347,
-  "up1": 347,
-  "timeMin": 197,
-  "emin": 368,
+  "km": 4.6,
+  "km1": 2.3,
+  "up": 330,
+  "up1": 0,
+  "timeMin": 140,
+  "emin": 618,
   "emax": 951,
   "e0": 951,
-  "e1": 715,
+  "e1": 618,
   "n2k": [
    {
     "code": "IT4020012",
@@ -1842,8 +1846,9 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-piastra-di-varsi-round-813",
-  "slug": "piastra-di-varsi-round",
-  "area": "Piastra di Varsi (Varsi)"
+  "slug": "tosca-from-citta-d-umbria",
+  "area": "Città d'Umbria – Tosca (Varsi)",
+  "dn1": 330
  },
  {
   "rel": 2317494,
@@ -1854,12 +1859,16 @@
   "op": "CAI Porretta Terme",
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Tre Croci",
    "parking": false
   },
-  "dest": null,
+  "dest": {
+   "name": "Casa Pacchioni",
+   "kind": "place",
+   "it": null
+  },
   "via": [],
   "water": [
    {
@@ -1885,11 +1894,11 @@
   "parks": [],
   "parkLead": false,
   "overlap": 0,
-  "km": 4.8,
+  "km": 9.6,
   "km1": 4.8,
-  "up": 172,
+  "up": 519,
   "up1": 172,
-  "timeMin": 112,
+  "timeMin": 238,
   "emin": 1059,
   "emax": 1277,
   "e0": 1234,
@@ -1900,8 +1909,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-tre-croci-round-141",
-  "slug": "tre-croci-round",
-  "area": "Tre Croci (Alto Reno Terme)"
+  "slug": "casa-pacchioni-from-tre-croci",
+  "area": "Tre Croci – Casa Pacchioni (Alto Reno Terme)"
  },
  {
   "rel": 3594385,
@@ -2152,8 +2161,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Il Convento",
-   "kind": "tag",
+   "name": "Fruzzi",
+   "kind": "place",
    "it": null
   },
   "via": [],
@@ -2187,8 +2196,8 @@
   "checked": "14 Dec 2026",
   "photo": null,
   "id": "apennines-buggiano-s-p-20-il-convento-575",
-  "slug": "s-p-20-il-convento-from-buggiano",
-  "area": "Buggiano – S. P. 20 (Il Convento) (Tredozio)"
+  "slug": "fruzzi-from-buggiano",
+  "area": "Buggiano – Fruzzi (Tredozio)"
  },
  {
   "rel": 6336520,

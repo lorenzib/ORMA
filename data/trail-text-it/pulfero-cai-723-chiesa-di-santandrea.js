@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 402 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 402 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Stupizza, where CAI path 723 begins": "Stupizza, dove inizia il sentiero CAI 723",
-  "Route map of Chiesa di Sant’Andrea from Stupizza: its line and its climb, drawn by ORMA": "Mappa del percorso Chiesa di Sant’Andrea da Stupizza: il tracciato e la salita, disegnati da ORMA",
+  "A wide bed of pale pebbles with a shallow river between wooded mountains.": "Un ampio letto di ciottoli chiari con un fiume poco profondo tra montagne boscose.",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Stupizza (about 206 m), where CAI path 723 begins by the road; park with care where parking is allowed.": "Parti da Stupizza (circa 206 m), dove il sentiero CAI 723 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 723 towards Chiesa di Sant’Andrea. It reaches Chiesa di Sant’Andrea (about 794 m) after 3.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 723 in direzione della Chiesa di Sant’Andrea. Arriva alla Chiesa di Sant’Andrea (circa 794 m) dopo 3,7 km. Torna per la stessa via.",
   "CAI 723 signs from Stupizza; on to Chiesa di Sant’Andrea; back the same way.": "Segnavia CAI 723 da Stupizza; fino alla Chiesa di Sant’Andrea; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Natisone river at Stupizza, near the walk": "Il fiume Natisone a Stupizza, vicino al percorso"
 });

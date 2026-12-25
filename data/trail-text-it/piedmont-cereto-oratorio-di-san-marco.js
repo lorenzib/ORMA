@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Cereto, Valduggia, where waymarked path 753 starts": "Cereto, Valduggia, dove parte il sentiero 753",
-  "Route map of Oratorio di San Marco from Cereto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cereto all’Oratorio di San Marco: il tracciato e la salita, disegnati da ORMA",
+  "A small church with an arched portico and bell tower beside a lane, with trees around": "Una piccola chiesa con portico ad archi e campanile accanto a una stradina, tra gli alberi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cereto (Valduggia), at about 453 m. The red and white signs for waymarked path 753 start here.": "Parti da Cereto (Valduggia), a circa 453 m. Qui partono i segnavia bianco-rossi del sentiero 753.",
   "Follow the signs for waymarked path 753 past Cerchiera and Casa Resegotti to Oratorio di San Marco. Come back the same way.": "Segui i segnavia del sentiero 753 passando per Cerchiera e Casa Resegotti fino all’Oratorio di San Marco. Torna per la stessa via.",
   "Waymarked path 753 signs at Cereto; Cerchiera; Casa Resegotti; Oratorio di San Marco; back the same way.": "Segnavia del sentiero 753 a Cereto; Cerchiera; Casa Resegotti; Oratorio di San Marco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Oratorio di San Marco, where the walk ends": "L’Oratorio di San Marco, dove finisce la camminata"
 });

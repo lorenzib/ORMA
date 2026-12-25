@@ -1,0 +1,632 @@
+[
+ {
+  "id": "apennines-campitello-round-185",
+  "spec": "apennines-osm-1.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-chiesa-parrocchiale-di-molino-round-415",
+  "spec": "apennines-osm-1.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-cascata-della-brusia-bocconi-423",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-palazzo-saitta-premilcuore-313",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-casetta-san-benedetto-in-alpe-417",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-poggiolino-corniolo-257",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-santa-maria-in-fantella-fantella-335",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-molino-pratovecchio-ca-di-veroli-203",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-chiesa-di-santa-maria-dei-miracoli-pianetto-b3i",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-casa-valogna-valogna-171a",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-castello-di-larciano-larciano-167b",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-maesta-di-varone-ca-pittori-822a",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-vallombraia-baracca-costa-di-malanotte-859",
+  "spec": "apennines-osm-1.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-cappellazzi-gorro-sud-830a",
+  "spec": "apennines-osm-2.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-metteglia-marsaglia-137",
+  "spec": "apennines-osm-2.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-piastra-di-varsi-round-813",
+  "spec": "apennines-osm-2.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-tre-croci-round-141",
+  "spec": "apennines-osm-2.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-buggiano-s-p-20-il-convento-575",
+  "spec": "apennines-osm-2.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-pian-del-monte-casa-crescentini-333",
+  "spec": "apennines-osm-3.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-san-vitale-casa-nuova-pianello-331",
+  "spec": "apennines-osm-3.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-falaschier-valico-di-castelletta-108",
+  "spec": "apennines-osm-4.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-forcatura-round-216",
+  "spec": "apennines-osm-4.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-valrapara-borgo-tufico-157",
+  "spec": "apennines-osm-4.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-caprareccia-round-116",
+  "spec": "apennines-osm-4.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-varano-round-svc",
+  "spec": "apennines-osm-4.js",
+  "act": "tb"
+ },
+ {
+  "id": "apennines-chiesa-madonna-del-monte-madonna-della-neve-206a",
+  "spec": "apennines-osm-4.js",
+  "act": "ends"
+ },
+ {
+  "id": "apennines-san-lorenzo-round-181",
+  "spec": "apennines-osm-1.js",
+  "act": "close"
+ },
+ {
+  "id": "liguria-osm-san-benedetto-beverino-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 15.46,
+  "up": 489,
+  "min": 310
+ },
+ {
+  "id": "tuscany-osm-salutio-loop",
+  "spec": "tuscany-osm-8.js",
+  "act": "tb",
+  "km": 15.5,
+  "up": 653,
+  "min": 337
+ },
+ {
+  "id": "fiamignano-osmcai-491-c-le-pacilli",
+  "spec": "osm-south-cai-1.js",
+  "act": "tb",
+  "km": 15.46,
+  "up": 627,
+  "min": 332
+ },
+ {
+  "id": "tuscany-osm-gattaia-colla-di-casaglia",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 12.3,
+  "up": 712,
+  "min": 320
+ },
+ {
+  "id": "liguria-osm-olmarello-monticello-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 12.2,
+  "up": 566,
+  "min": 274
+ },
+ {
+  "id": "tuscany-osm-vetricia-monte-altaretto",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 10.28,
+  "up": 776,
+  "min": 325
+ },
+ {
+  "id": "tuscany-osm-cerreto-maggio-sella-delle-colline",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 11.8,
+  "up": 342,
+  "min": 232
+ },
+ {
+  "id": "tuscany-osm-castello-di-valenzano-il-casotto",
+  "spec": "tuscany-osm-2.js",
+  "act": "tb",
+  "km": 8.74,
+  "up": 459,
+  "min": 212
+ },
+ {
+  "id": "liguria-osm-case-palazzo-monte-croce-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 12.12,
+  "up": 557,
+  "min": 271
+ },
+ {
+  "id": "tuscany-osm-biagioni-casoni",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 6.26,
+  "up": 439,
+  "min": 187
+ },
+ {
+  "id": "lombardy-cascina-barina-sentiero-gruppo-sella-lorenzini",
+  "spec": "osm-west-14.js",
+  "act": "tb",
+  "km": 9.78,
+  "up": 706,
+  "min": 299
+ },
+ {
+  "id": "tuscany-osm-macchino-vellano",
+  "spec": "tuscany-osm-5.js",
+  "act": "tb",
+  "km": 9.62,
+  "up": 417,
+  "min": 211
+ },
+ {
+  "id": "tuscany-osm-casoli-lucchio",
+  "spec": "tuscany-osm-2.js",
+  "act": "tb",
+  "km": 8.18,
+  "up": 629,
+  "min": 263
+ },
+ {
+  "id": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
+  "spec": "osm-fr-2.js",
+  "act": "tb",
+  "km": 7.72,
+  "up": 333,
+  "min": 169
+ },
+ {
+  "id": "liguria-osm-l-ago-monte-pistone-loop",
+  "spec": "liguria-osm-2.js",
+  "act": "tb",
+  "km": 8.52,
+  "up": 446,
+  "min": 207
+ },
+ {
+  "id": "apuane-osm-azzano-cava-delle-cervaiole",
+  "spec": "apuane-osm-2.js",
+  "act": "tb",
+  "km": 4.98,
+  "up": 557,
+  "min": 216
+ },
+ {
+  "id": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 6.46,
+  "up": 477,
+  "min": 201
+ },
+ {
+  "id": "alpes-de-haute-provence-villard-bas-rochecline-2-415-m",
+  "spec": "osm-fr-2.js",
+  "act": "tb",
+  "km": 9.34,
+  "up": 758,
+  "min": 312
+ },
+ {
+  "id": "tuscany-osm-rifugio-casentini-fontana-a-troghi",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 8.42,
+  "up": 601,
+  "min": 255
+ },
+ {
+  "id": "liguria-osm-bastia-bric-ciappe-loop",
+  "spec": "liguria-osm-2.js",
+  "act": "tb",
+  "km": 5.36,
+  "up": 231,
+  "min": 117
+ },
+ {
+  "id": "lombardy-cane-pe-de-corf",
+  "spec": "osm-west-19.js",
+  "act": "tb",
+  "km": 6.42,
+  "up": 257,
+  "min": 137
+ },
+ {
+  "id": "tuscany-osm-germagnano-loop",
+  "spec": "tuscany-osm-4.js",
+  "act": "tb",
+  "km": 6.0,
+  "up": 392,
+  "min": 171
+ },
+ {
+  "id": "tuscany-osm-ospedaletto-foce-a-giovo",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 5.36,
+  "up": 461,
+  "min": 188
+ },
+ {
+  "id": "liguria-osm-torpiana-costa-cavallara-loop",
+  "spec": "liguria-osm-1.js",
+  "act": "tb",
+  "km": 7.2,
+  "up": 392,
+  "min": 180
+ },
+ {
+  "id": "apuane-osm-giucano-localita-la-vagina",
+  "spec": "apuane-osm-2.js",
+  "act": "tb",
+  "km": 5.28,
+  "up": 346,
+  "min": 150
+ },
+ {
+  "id": "emilia-osm-lagobisione-loop",
+  "spec": "emilia-osm-1.js",
+  "act": "tb",
+  "km": 5.26,
+  "up": 354,
+  "min": 153
+ },
+ {
+  "id": "liguria-osm-san-nicolo-castellaro-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 4.86,
+  "up": 257,
+  "min": 119
+ },
+ {
+  "id": "apuane-osm-vergemoli-le-rocchette-loop",
+  "spec": "apuane-osm-1.js",
+  "act": "tb",
+  "km": 4.18,
+  "up": 378,
+  "min": 152
+ },
+ {
+  "id": "tuscany-osm-alpe-di-cavarzano-loop",
+  "spec": "tuscany-osm-8.js",
+  "act": "tb",
+  "km": 4.08,
+  "up": 210,
+  "min": 98
+ },
+ {
+  "id": "lombardy-osm-san-gregorio-colle-del-giogo",
+  "spec": "lombardy-osm-3.js",
+  "act": "tb",
+  "km": 4.1,
+  "up": 397,
+  "min": 158
+ },
+ {
+  "id": "liguria-osm-dosso-foce-di-dosso-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 3.3,
+  "up": 200,
+  "min": 89
+ },
+ {
+  "id": "tuscany-osm-canove-loop",
+  "spec": "tuscany-osm-8.js",
+  "act": "tb",
+  "km": 2.1,
+  "up": 80,
+  "min": 44
+ },
+ {
+  "id": "liguria-osm-panaceto-boscaccio-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "tb",
+  "km": 3.18,
+  "up": 122,
+  "min": 67
+ },
+ {
+  "id": "emilia-osm-prato-spilla-lago-verdarolo",
+  "spec": "emilia-osm-1.js",
+  "act": "tb",
+  "km": 3.14,
+  "up": 178,
+  "min": 81
+ },
+ {
+  "id": "apuane-osm-fivizzano-chiesina-tergagliana",
+  "spec": "apuane-osm-2.js",
+  "act": "tb",
+  "km": 5.06,
+  "up": 374,
+  "min": 158
+ },
+ {
+  "id": "tuscany-osm-biforco-ponte-di-camurano",
+  "spec": "tuscany-osm-1.js",
+  "act": "tb",
+  "km": 5.06,
+  "up": 314,
+  "min": 138
+ },
+ {
+  "id": "lombardy-plassacu-le-roche-loop",
+  "spec": "osm-west-22.js",
+  "act": "tb",
+  "km": 5.18,
+  "up": 318,
+  "min": 141
+ },
+ {
+  "id": "tuscany-osm-acqua-zolfina-balze",
+  "spec": "tuscany-osm-1.js",
+  "act": "close",
+  "km": 5.32,
+  "up": 113,
+  "min": 98,
+  "shape": null,
+  "link": 0,
+  "stem": 0,
+  "cutTail": 887,
+  "roads": [
+   "Via dell'Acqua Zolfina"
+  ]
+ },
+ {
+  "id": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
+  "spec": "osm-south-cai-1.js",
+  "act": "close",
+  "km": 11.58,
+  "up": 471,
+  "min": 249,
+  "shape": "lollipop",
+  "link": 796,
+  "stem": 183,
+  "cutTail": 456,
+  "roads": []
+ },
+ {
+  "id": "lombardy-roncacci-sentiero-dei-cervi",
+  "spec": "osm-west-18.js",
+  "act": "close",
+  "km": 12.27,
+  "up": 719,
+  "min": 321,
+  "shape": "lollipop",
+  "link": 1138,
+  "stem": 1128,
+  "cutTail": 0,
+  "roads": []
+ },
+ {
+  "id": "lombardy-osm-cornalba-loop",
+  "spec": "lombardy-osm-1.js",
+  "act": "close",
+  "km": 8.5,
+  "up": 711,
+  "min": 291,
+  "shape": "lollipop",
+  "link": 631,
+  "stem": 625,
+  "cutTail": 0,
+  "roads": []
+ },
+ {
+  "id": "foza-osmcai-860-meletta",
+  "spec": "osm-east-cai-1.js",
+  "act": "close",
+  "km": 9.7,
+  "up": 709,
+  "min": 298,
+  "shape": "lollipop",
+  "link": 366,
+  "stem": 337,
+  "cutTail": 0,
+  "roads": []
+ },
+ {
+  "id": "lombardy-osm-vall-alta-albino-loop",
+  "spec": "lombardy-osm-2.js",
+  "act": "close",
+  "km": 8.33,
+  "up": 537,
+  "min": 235,
+  "shape": null,
+  "link": 322,
+  "stem": 5,
+  "cutTail": 0,
+  "roads": [
+   "Via Colzine",
+   "Via Monte Grappa",
+   "Via Cantullo"
+  ]
+ },
+ {
+  "id": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
+  "spec": "osm-fr-1.js",
+  "act": "close",
+  "km": 10.48,
+  "up": 564,
+  "min": 258,
+  "shape": "lollipop",
+  "link": 361,
+  "stem": 344,
+  "cutTail": 0,
+  "roads": []
+ },
+ {
+  "id": "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta",
+  "spec": "tuscany-osm-8.js",
+  "act": "close",
+  "km": 10.31,
+  "up": 494,
+  "min": 236,
+  "shape": "lollipop",
+  "link": 287,
+  "stem": 256,
+  "cutTail": 0,
+  "roads": [
+   "S.C. Moscheta Rifredo (N.14)",
+   "Via Moscheta"
+  ]
+ },
+ {
+  "id": "tuscany-osm-moraduccio-loop",
+  "spec": "tuscany-osm-1.js",
+  "act": "close",
+  "km": 7.7,
+  "up": 420,
+  "min": 192,
+  "shape": null,
+  "link": 0,
+  "stem": 0,
+  "cutTail": 323,
+  "roads": [
+   "Via Moraduccio - Ronco"
+  ]
+ },
+ {
+  "id": "lombardy-borno-sentiero-degli-abeti-rossi",
+  "spec": "osm-west-6.js",
+  "act": "close",
+  "km": 5.55,
+  "up": 362,
+  "min": 157,
+  "shape": "lollipop",
+  "link": 233,
+  "stem": 205,
+  "cutTail": 0,
+  "roads": [
+   "Via San Fermo",
+   "Via San Fermo",
+   "Via San Fermo"
+  ]
+ },
+ {
+  "id": "liguria-osm-arenzano-sentiero-inglesi-loop",
+  "spec": "liguria-osm-3.js",
+  "act": "close",
+  "km": 5.15,
+  "up": 283,
+  "min": 128,
+  "shape": "lollipop",
+  "link": 362,
+  "stem": 353,
+  "cutTail": 0,
+  "roads": [
+   "Via Costa Frati",
+   "Via Guglielmo Marconi",
+   "Via Costa Boera"
+  ]
+ },
+ {
+  "id": "lombardy-caricatore-sentiero-della-valle-gandine",
+  "spec": "osm-west-13.js",
+  "act": "close",
+  "km": 4.38,
+  "up": 343,
+  "min": 142,
+  "shape": "lollipop",
+  "link": 210,
+  "stem": 203,
+  "cutTail": 0,
+  "roads": [
+   "Via Civine"
+  ]
+ },
+ {
+  "id": "lombardy-crocetta-percorso-dell-acqua",
+  "spec": "osm-west-3.js",
+  "act": "close",
+  "km": 10.26,
+  "up": 535,
+  "min": 248,
+  "shape": null,
+  "link": 0,
+  "stem": 0,
+  "cutTail": 183,
+  "roads": [
+   "Via Quattro Novembre",
+   "Via Vittorio Veneto",
+   "Via Imavilla"
+  ]
+ }
+]

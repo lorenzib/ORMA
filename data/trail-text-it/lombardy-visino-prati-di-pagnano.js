@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Visino, Valbrona, where the waymarked path starts": "Visino, Valbrona, dove parte il sentiero segnato",
-  "Route map of Prati di Pagnano from Visino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Visino ai Prati di Pagnano: il tracciato e la salita, disegnati da ORMA",
+  "A wide grassy path climbs a ridge to a summit cross, with hills in the distance": "Un largo sentiero erboso sale lungo la cresta verso una croce di vetta, con colline in lontananza",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Visino (Valbrona), at about 491 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Visino (Valbrona), a circa 491 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Madonna del pozzo, Chiesa di Sant'Antonio Abate and Alpe di Megna to Prati di Pagnano. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Madonna del pozzo, Chiesa di Sant'Antonio Abate e Alpe di Megna fino ai Prati di Pagnano. Torna per la stessa via.",
   "The waymarked path signs at Visino; Madonna del pozzo; Chiesa di Sant'Antonio Abate; Alpe di Megna; Prati di Pagnano; back the same way.": "Segnavia del sentiero segnato a Visino; Madonna del pozzo; Chiesa di Sant'Antonio Abate; Alpe di Megna; Prati di Pagnano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The north-east ridge of Monte Megna, near the walk": "La cresta nord-est del Monte Megna, vicino al percorso"
 });

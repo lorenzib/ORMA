@@ -126,6 +126,16 @@ describe('a run of the checks',()=>{
     expect(problems).toMatch(/crosses 2 municipalities/);
   });
 
+  test('a far camera is not a problem when the photograph shows a named place within 500 m of the line',async()=>{
+    const run=imageSubjectPlace=>freeSealChecksFor({...trail,imageSubjectPlace},
+      {fetchImpl,runQuery:overpass('Lozzo di Cadore'),retryPauseMs:0});
+    const near=await run({name:'Monte Beni',metresFromLine:500});
+    expect(near.photo.metresFromLine).toBeGreaterThan(1000);
+    expect(near.photo.onTheWalk).toBe(true);
+    expect(problemsIn(near).join(' | ')).not.toMatch(/photograph was taken/);
+    expect((await run({name:'Monte Beni',metresFromLine:501})).photo.onTheWalk).toBe(false);
+  });
+
   test('a lookup that fails is recorded and the others still run',async()=>{
     const entry=await freeSealChecksFor(trail,{fetchImpl,retryPauseMs:0,
       runQuery:async()=>{throw new Error('Overpass returned HTTP 502');}});

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Cappella del Crocifisso, Cravagliana, where waymarked path 574 starts": "Cappella del Crocifisso, Cravagliana, dove parte il sentiero 574",
-  "Route map of Colma Galmanna from Cappella del Crocifisso: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Cappella del Crocifisso alla Colma Galmanna: il tracciato e la salita, disegnati da ORMA",
+  "A pale church beside a mountain stream, with steep wooded slopes and a rocky peak behind": "Una chiesa chiara accanto a un torrente, con ripidi versanti boscosi e una cima rocciosa sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cappella del Crocifisso (Cravagliana), at about 679 m. The red and white signs for waymarked path 574 start here.": "Parti dalla Cappella del Crocifisso (Cravagliana), a circa 679 m. Qui partono i segnavia bianco-rossi del sentiero 574.",
   "Follow the signs for waymarked path 574 past Cappella del Crocifisso, Vergine Assunta, Oratorio di San Pietro e Paolo and Piova to Colma Galmanna. Come back the same way.": "Segui i segnavia del sentiero 574 passando per Cappella del Crocifisso, Vergine Assunta, Oratorio di San Pietro e Paolo e Piova fino alla Colma Galmanna. Torna per la stessa via.",
   "Waymarked path 574 signs at Cappella del Crocifisso; Cappella del Crocifisso; Vergine Assunta; Oratorio di San Pietro e Paolo; Piova; Colma Galmanna; back the same way.": "Segnavia del sentiero 574 alla Cappella del Crocifisso; Cappella del Crocifisso; Vergine Assunta; Oratorio di San Pietro e Paolo; Piova; Colma Galmanna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of San Michele at Nosuggio, near the walk": "La chiesa di San Michele a Nosuggio, vicino al percorso"
 });

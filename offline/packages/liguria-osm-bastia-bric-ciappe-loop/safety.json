@@ -1,15 +1,15 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-bastia-bric-ciappe-loop",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.68,
-    "ascentM": 177,
-    "highestPointM": 776,
-    "expectedDuration": "1 h",
-    "difficulty": "Easy",
+    "routeType": "Loop",
+    "distanceKm": 5.36,
+    "ascentM": 231,
+    "highestPointM": 774,
+    "expectedDuration": "1 h 55 min",
+    "difficulty": "Moderate",
     "shadePercent": 50
   },
   "trailhead": {
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Bastia and Bric Ciappe loop": "Anello di Bastia e del Bric Ciappe",
+    "Bastia to Bric delle Ciappe": "Da Bastia al Bric delle Ciappe",
     "Bastia, where path 501C starts": "Bastia, dove parte il sentiero 501C",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

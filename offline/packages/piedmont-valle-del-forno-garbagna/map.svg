@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1197" role="img" aria-labelledby="title desc">
-  <title id="title">Garbagna from Valle del Forno offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Garbagna from Valle del Forno route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Valle del Forno to the path 200 junction near Monte Trassa offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Valle del Forno to the path 200 junction near Monte Trassa route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

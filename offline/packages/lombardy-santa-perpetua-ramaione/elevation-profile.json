@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-santa-perpetua-ramaione",
+  "distanceKm": 5.9,
+  "ascentM": 749,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 440
+    },
+    {
+      "km": 0.5,
+      "elev": 460
+    },
+    {
+      "km": 0.9,
+      "elev": 571
+    },
+    {
+      "km": 1.4,
+      "elev": 702
+    },
+    {
+      "km": 1.8,
+      "elev": 878
+    },
+    {
+      "km": 2.3,
+      "elev": 946
+    },
+    {
+      "km": 2.7,
+      "elev": 1062
+    },
+    {
+      "km": 3,
+      "elev": 1121
+    },
+    {
+      "km": 3.2,
+      "elev": 1077
+    },
+    {
+      "km": 3.6,
+      "elev": 958
+    },
+    {
+      "km": 4.1,
+      "elev": 865
+    },
+    {
+      "km": 4.5,
+      "elev": 722
+    },
+    {
+      "km": 5,
+      "elev": 591
+    },
+    {
+      "km": 5.4,
+      "elev": 468
+    },
+    {
+      "km": 5.6,
+      "elev": 437
+    },
+    {
+      "km": 5.9,
+      "elev": 439
+    }
+  ]
+}

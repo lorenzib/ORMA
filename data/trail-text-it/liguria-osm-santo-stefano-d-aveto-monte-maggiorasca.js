@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 290 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 290 m): lì tieni il cane al guinzaglio corto",
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Santo Stefano d’Aveto, where path 308 starts": "Santo Stefano d’Aveto, dove parte il sentiero 308",
-  "Route map of Santo Stefano d’Aveto to Monte Maggiorasca: its line and its climb, drawn by ORMA": "Mappa del percorso Da Santo Stefano d’Aveto al Monte Maggiorasca: il tracciato e la salita, disegnati da ORMA",
+  "A wooded mountain with a rocky crest above a grassy slope, under a blue sky": "Una montagna boscosa con una cresta rocciosa sopra un pendio erboso, sotto un cielo azzurro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Santo Stefano d’Aveto. Path 308 starts here: follow its red and white waymarks.": "Parti da Santo Stefano d’Aveto. Il sentiero 308 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 308 to Monte Maggiorasca. Come back the same way.": "Segui i segnavia del sentiero 308 fino al Monte Maggiorasca. Torna per la stessa via.",
   "Path 308 waymarks from Santo Stefano d’Aveto; Monte Maggiorasca; back the same way.": "Segnavia del sentiero 308 da Santo Stefano d’Aveto; Monte Maggiorasca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Maggiorasca, the summit the walk climbs": "Il Monte Maggiorasca, la cima a cui sale la passeggiata"
 });

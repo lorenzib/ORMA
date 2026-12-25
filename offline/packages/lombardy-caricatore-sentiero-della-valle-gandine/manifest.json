@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-sentiero-della-valle-gandine",
   "name": "Sentiero della Valle Gandine",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T06:30:36.704Z",
+  "version": "2026.12.24-beta.3",
+  "generatedAt": "2026-12-24T15:12:21.905Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 491255,
+  "packageBytes": 494321,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.60879,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 4.2,
-    "ascentM": 349,
+    "distanceKm": 4.4,
+    "ascentM": 343,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Sentiero della Valle Gandine OSM offline map",
       "url": "map.svg",
-      "bytes": 235839,
-      "sha256": "b835da8188cb99dc2c51d1df8948bb900590658dede2b3667dfa7860835a2647"
+      "bytes": 237694,
+      "sha256": "a55109b27ad83a4e2050e94cdbad6ff0f4506a3ef3d821a28c4d173f38165057"
     },
     {
       "role": "route",
       "required": true,
       "label": "Sentiero della Valle Gandine route",
       "url": "route.geojson",
-      "bytes": 28370,
-      "sha256": "6af49289beb97ed60a06e9eb4658727a13655f35c877a0cd3d264d366556f178"
+      "bytes": 29590,
+      "sha256": "130afa09c44b3d5efda3710bef5fbeb3ea2cc56d32aa7c9e1586b5a6743a6fdd"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Sentiero della Valle Gandine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 102915,
-      "sha256": "38d011a402b32a647e338c8f54bf82af806f005a7b47571c4eb3703b25e20741"
+      "sha256": "31978e8b3141776479a9821b96531654b21e604db2cb99f5a4487a342f46b627"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero della Valle Gandine stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 945,
-      "sha256": "824206b44c3f636ef021d27c4308f7d692746d35003e8cff431603bca8030dc6"
+      "bytes": 939,
+      "sha256": "9911101d512916e2982e1dd7d32ad54eb15ea93243103d7770c5811667c425f7"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Sentiero della Valle Gandine safety information",
       "url": "safety.json",
-      "bytes": 1953,
-      "sha256": "6384741bbb9ba72b9b56ab0eca1ac0b20d1496ae4f115b73db58e9c77b3ab140"
+      "bytes": 1950,
+      "sha256": "9034c434297b50ec5c9ebd38cb31eb64fdd0429c779d24cde305b6a6b3dba08c"
     }
   ]
 }

@@ -1764,14 +1764,17 @@ body.map-fs-open #authModal{z-index:320;}
 .td2 .trail-map-box.map-fs:has(.hk-live) .map-corner,.trail-map-box.loop-composer-active .map-corner{display:none!important;}
 /* The photo tile takes the top-left corner the layers button left. */
 html.tl-d .td2 .trail-map-box .tl-phototile{left:14px;}
+html.tl-d .td2 .trail-map-box .tl-photo-credit{left:14px;}
 /* Not on the full-screen map: the corner is the Record button's there. */
 html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
+html.tl-d .trail-map-box.map-fs .tl-photo-credit{display:none;}
 
 /* The walk's photo in a pop-up: click outside, the X or Escape closes it. */
 .photo-pop{position:fixed;inset:0;z-index:420;display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top)) 16px max(16px,env(safe-area-inset-bottom));background:rgba(20,28,23,.72);}
 .photo-pop-in{position:relative;margin:0;max-width:min(1100px,100%);}
 .photo-pop-in img{display:block;max-width:100%;max-height:calc(100dvh - 96px);border-radius:14px;background:#DDE3D3;box-shadow:0 12px 40px rgba(0,0,0,.4);}
 .photo-pop-in figcaption{margin-top:8px;color:#F1EFE4;font:500 12px/1.4 'Inter',sans-serif;text-align:center;}
+.photo-pop-in figcaption a{color:inherit;text-decoration:underline;text-underline-offset:2px;}
 .photo-pop-close{position:absolute;top:10px;right:10px;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:rgba(255,255,255,.95);color:#27352B;box-shadow:0 2px 8px rgba(0,0,0,.3);cursor:pointer;}
 .photo-pop-close:focus-visible{outline:3px solid #FFD666;outline-offset:2px;}
 .tl-phototile,#tdHeroPhoto{cursor:zoom-in;}
@@ -1801,6 +1804,7 @@ html.tl-d .trail-map-box.map-fs .tl-phototile{display:none;}
   .td2 .trail-map-box.map-fs>.td2-elev .td2-mobile-card-body{display:block;}
   /* Right of the round back arrow (trail-layout.css). */
   html.tl-d .td2 .trail-map-box .tl-phototile{left:64px;}
+  html.tl-d .td2 .trail-map-box .tl-photo-credit{left:64px;}
   /* The Record button, bottom right, clears the open elevation strip. */
   .td2 .trail-map-box.map-fs:has(>.td2-elev:not([hidden])) .mobile-map-hike-slot{bottom:132px;}
   .td2 .trail-map-box.map-fs #mapHikeStatus{bottom:116px!important;}

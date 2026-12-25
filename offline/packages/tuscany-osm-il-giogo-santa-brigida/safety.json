@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 43.854348,
     "lng": 11.391764,
-    "label": "Il Giogo, where path 205 starts"
+    "label": "Santa Brigida, where path 205 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Il Giogo to Santa Brigida": "Dal Giogo a Santa Brigida",
-    "Il Giogo, where path 205 starts": "Il Giogo, dove parte il sentiero 205",
+    "Santa Brigida to Il Giogo": "Da Santa Brigida a Il Giogo",
+    "Santa Brigida, where path 205 starts": "Santa Brigida, dove parte il sentiero 205",
     "About 0.8 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 0,8 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

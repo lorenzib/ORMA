@@ -439,12 +439,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Piazzatorre",
+   "name": "Piazzo",
    "parking": false
   },
   "dest": {
    "name": "Torcola Vaga",
-   "kind": "to-tag",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -485,8 +485,8 @@
   "e1": 1712,
   "src": "survey:CAI",
   "id": "lombardy-piazzatorre-torcola-vaga",
-  "slug": "torcola-vaga-from-piazzatorre",
-  "area": "Piazzatorre – Torcola Vaga (Piazzatorre)",
+  "slug": "torcola-vaga-from-piazzo",
+  "area": "Piazzo – Torcola Vaga (Piazzatorre)",
   "valley": "Val Brembana",
   "parkKeys": [
    "orobie-bergamasche"
@@ -867,12 +867,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Naròzz",
+   "name": "Fornaci Villa",
    "parking": false
   },
   "dest": {
    "name": "Culcinera",
-   "kind": "place=locality",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -918,8 +918,8 @@
   "e1": 627,
   "src": null,
   "id": "lombardy-narozz-culcinera",
-  "slug": "culcinera-from-narozz",
-  "area": "Naròzz – Culcinera (Valmadrera)",
+  "slug": "culcinera-from-fornaci-villa",
+  "area": "Fornaci Villa – Culcinera (Valmadrera)",
   "valley": "Lake Como – Grigne",
   "parkKeys": [
    "monte-barro"
@@ -1022,7 +1022,7 @@
   "overlap": 0,
   "why": [],
   "km": 9.99,
-  "km1": 5.0,
+  "km1": 5,
   "up": 792,
   "up1": 459,
   "timeMin": 328,
@@ -1411,7 +1411,7 @@
   "overlap": 0,
   "why": [],
   "km": 4.01,
-  "km1": 2.0,
+  "km1": 2,
   "up": 221,
   "up1": 125,
   "timeMin": 101,
@@ -1750,13 +1750,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Grom",
+   "name": "Prima Baita Alpe Vaccaro",
    "parking": false
   },
   "dest": {
-   "name": "Prima Baita Alpe Vaccaro",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path 240 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero 240"
   },
   "via": [],
   "water": [],
@@ -1787,8 +1787,8 @@
   "e1": 1144,
   "src": "survey:CAI",
   "id": "lombardy-grom-prima-baita-alpe-vaccaro",
-  "slug": "prima-baita-alpe-vaccaro-from-grom",
-  "area": "Grom – Prima Baita Alpe Vaccaro (Parre)",
+  "slug": "prima-baita-alpe-vaccaro-to-path-240-junction",
+  "area": "Prima Baita Alpe Vaccaro – path 240 junction (Parre)",
   "valley": "Val Serina",
   "parkKeys": [
    "orobie-bergamasche"
@@ -1806,7 +1806,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Prima Baita Alpe Vaccaro to the path 240 junction"
  },
  {
   "rel": 11205863,

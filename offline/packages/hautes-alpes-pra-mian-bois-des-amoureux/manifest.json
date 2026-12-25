@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pra-mian-bois-des-amoureux",
-  "name": "Bois des Amoureux from Pra-Mian",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:11:46.340Z",
+  "name": "Pra-Mian from Bois des Amoureux",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.155Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 235629,
+  "packageBytes": 235656,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.70337,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Bois des Amoureux from Pra-Mian OSM offline map",
+      "label": "Pra-Mian from Bois des Amoureux OSM offline map",
       "url": "map.svg",
       "bytes": 53375,
-      "sha256": "c584f45e8e127a97a3d5d1f41b7b64c297cd450529de2384b058f918a8c95ba6"
+      "sha256": "2acff3831a21d778fbc21a687a442002a600040cfafa0698186b1f30580598eb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Bois des Amoureux from Pra-Mian route",
+      "label": "Pra-Mian from Bois des Amoureux route",
       "url": "route.geojson",
       "bytes": 12462,
-      "sha256": "20aac7682f125994efe1cd650c0866e15a04d68c07276cd82c8a6e039492b4dc"
+      "sha256": "acb1eec3db6a8031162a791df25aa464edb9a05011b3381a5696e280e5a38bbf"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Bois des Amoureux from Pra-Mian routable footpath corridor",
+      "label": "Pra-Mian from Bois des Amoureux routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 45958,
       "sha256": "a6318cd808f56036459dfc591c6a9c8837ffe7e3f63c3acc66298e0d90b33447"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Bois des Amoureux from Pra-Mian stored route elevation profile",
+      "label": "Pra-Mian from Bois des Amoureux stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 856,
       "sha256": "6111fbe6dc046669a127637ec487a11f7c9a16496a1bc7330cf406f039a9bdc9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Bois des Amoureux from Pra-Mian safety information",
+      "label": "Pra-Mian from Bois des Amoureux safety information",
       "url": "safety.json",
-      "bytes": 1745,
-      "sha256": "2775db765adfd05ef315cc60bcfb42ab5c1653ee80b3e97ecc99b39aac419f5a"
+      "bytes": 1772,
+      "sha256": "0f3496c4cc8933ecadcf69299e6f2ab6e6851204c518453e5028d794b0287693"
     }
   ]
 }

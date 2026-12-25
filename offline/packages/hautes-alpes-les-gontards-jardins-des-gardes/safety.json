@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.584059,
     "lng": 6.29059,
-    "label": "Les Gontards, Chorges, where the waymarked path starts"
+    "label": "Jardins des Gardes, Chorges, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Jardins des Gardes from Les Gontards": "Da Les Gontards a Jardins des Gardes",
-    "Les Gontards, Chorges, where the waymarked path starts": "Les Gontards, Chorges, dove parte il sentiero segnato",
+    "Les Gontards from Jardins des Gardes": "Da Jardins des Gardes a Les Gontards",
+    "Jardins des Gardes, Chorges, where the waymarked path starts": "Jardins des Gardes, Chorges, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

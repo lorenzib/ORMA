@@ -140,6 +140,9 @@
   var first = sectionFromHash();
   // A plain account.html is the list. An address that names a section
   // (#notifications) or a task (?edit=1, ?add=1, ?logout=1) opens that.
-  setList(!first && !window.location.hash && !window.location.search);
+  // ?sections=1 is the list too: the app's menu line "Account" uses it,
+  // because there the plain address opens the Journal (audit, 20 Dec 2026).
+  var listAsked = /(?:^|[?&])sections=1(?:&|$)/.test(window.location.search || '');
+  setList(!first && !window.location.hash && (!window.location.search || listAsked));
   if(first) go(first, window.location.hash === '#vet' ? 'vet' : null, { keepAddress:true });
 })();

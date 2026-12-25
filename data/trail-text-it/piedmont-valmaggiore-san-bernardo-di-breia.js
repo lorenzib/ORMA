@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Valmaggiore, Quarona, where waymarked path 735A starts": "Valmaggiore, Quarona, dove parte il sentiero 735A",
-  "Route map of San Bernardo di Breia from Valmaggiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valmaggiore a San Bernardo di Breia: il tracciato e la salita, disegnati da ORMA",
+  "A stone sanctuary with a small bell tower and a wooden fence among green trees": "Un santuario in pietra con un piccolo campanile e una staccionata di legno tra alberi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Valmaggiore (Quarona), at about 584 m; there is a car park. The red and white signs for waymarked path 735A start here.": "Parti da Valmaggiore (Quarona), a circa 584 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 735A.",
   "Follow the signs for waymarked path 735A past Alpe Nasso del Grand to San Bernardo di Breia. Come back the same way.": "Segui i segnavia del sentiero 735A passando per Alpe Nasso del Grand fino a San Bernardo di Breia. Torna per la stessa via.",
   "Waymarked path 735A signs at Valmaggiore; Alpe Nasso del Grand; San Bernardo di Breia; back the same way.": "Segnavia del sentiero 735A a Valmaggiore; Alpe Nasso del Grand; San Bernardo di Breia; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of the Beata Panacea al Monte, near the walk": "Il santuario della Beata Panacea al Monte, vicino al percorso"
 });

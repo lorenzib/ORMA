@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 43.777112,
     "lng": 10.509236,
-    "label": "Vorno, where path 124 starts"
+    "label": "Strada Comunale di Vorno, where path 124 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Vorno to Campo di Croce": "Da Vorno al Campo di Croce",
-    "Vorno, where path 124 starts": "Vorno, dove parte il sentiero 124",
+    "Strada Comunale di Vorno to Campo di Croce": "Dalla Strada Comunale di Vorno al Campo di Croce",
+    "Strada Comunale di Vorno, where path 124 starts": "Strada Comunale di Vorno, dove parte il sentiero 124",
     "About 2.4 km of path 124 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,4 km del sentiero 124 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

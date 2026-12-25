@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "piedmont-mondrone-alpe-praias",
+  "distanceKm": 6.3,
+  "ascentM": 138,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1266
+    },
+    {
+      "km": 0.5,
+      "elev": 1246
+    },
+    {
+      "km": 1,
+      "elev": 1196
+    },
+    {
+      "km": 1.4,
+      "elev": 1174
+    },
+    {
+      "km": 1.7,
+      "elev": 1165
+    },
+    {
+      "km": 1.9,
+      "elev": 1178
+    },
+    {
+      "km": 2.4,
+      "elev": 1184
+    },
+    {
+      "km": 2.9,
+      "elev": 1178
+    },
+    {
+      "km": 3.3,
+      "elev": 1197
+    },
+    {
+      "km": 3.8,
+      "elev": 1179
+    },
+    {
+      "km": 4.3,
+      "elev": 1176
+    },
+    {
+      "km": 4.7,
+      "elev": 1167
+    },
+    {
+      "km": 5.2,
+      "elev": 1181
+    },
+    {
+      "km": 5.7,
+      "elev": 1234
+    },
+    {
+      "km": 6.1,
+      "elev": 1250
+    },
+    {
+      "km": 6.3,
+      "elev": 1266
+    }
+  ]
+}

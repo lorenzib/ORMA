@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 36% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Oltre il Colle, where waymarked path H27 starts": "Oltre il Colle, dove parte il sentiero H27",
-  "Route map of Chiesa di Santa Maria Nascente from Oltre il Colle: its line and its climb, drawn by ORMA": "Mappa del percorso Da Oltre il Colle alla Chiesa di Santa Maria Nascente: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow and bare trees above a valley, with a snow-topped rocky mountain under heavy clouds": "Un prato verde e alberi spogli sopra una valle, con una montagna rocciosa innevata in cima sotto nuvole dense",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oltre il Colle, at about 1,018 m; there is a car park. The red and white signs for waymarked path H27 start here.": "Parti da Oltre il Colle, a circa 1.018 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero H27.",
   "Follow the signs for waymarked path H27 to Chiesa di Santa Maria Nascente. Come back the same way.": "Segui i segnavia del sentiero H27 fino alla Chiesa di Santa Maria Nascente. Torna per la stessa via.",
   "Waymarked path H27 signs at Oltre il Colle; Chiesa di Santa Maria Nascente; back the same way.": "Segnavia del sentiero H27 a Oltre il Colle; Chiesa di Santa Maria Nascente; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains around Oltre il Colle, near the walk": "Le montagne intorno a Oltre il Colle, vicino al percorso"
 });

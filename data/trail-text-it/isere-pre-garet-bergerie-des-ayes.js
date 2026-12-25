@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pré Garet, Chichilianne, where the waymarked path starts": "Pré Garet, Chichilianne, dove parte il sentiero segnato",
-  "Route map of Bergerie des Ayes from Pré Garet: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pré Garet alla Bergerie des Ayes: il tracciato e la salita, disegnati da ORMA",
+  "Red poppies in a green field below a flat-topped rock mountain with steep walls": "Papaveri rossi in un campo verde sotto una montagna di roccia dalla cima piatta e dalle pareti ripide",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pré Garet (Chichilianne), at about 990 m. The yellow waymarks for the waymarked path start here.": "Parti da Pré Garet (Chichilianne), a circa 990 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Bergerie des Ayes. The path climbs about 250 m to Bergerie des Ayes, at about 1,237 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Bergerie des Ayes. Si sale di circa 250 m fino alla Bergerie des Ayes, a circa 1.237 m. Torna per la stessa via.",
   "The waymarked path signs at Pré Garet; Bergerie des Ayes; back the same way.": "Segnavia del sentiero segnato a Pré Garet; Bergerie des Ayes; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Poppies in front of Mont Aiguille, near the walk": "Papaveri davanti al Mont Aiguille, vicino al percorso"
 });

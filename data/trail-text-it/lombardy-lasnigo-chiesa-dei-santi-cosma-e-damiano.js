@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 20 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 20 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Lasnigo, where waymarked path 341 starts": "Lasnigo, dove parte il sentiero 341",
-  "Route map of Chiesa dei Santi Cosma e Damiano from Lasnigo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Lasnigo alla Chiesa dei Santi Cosma e Damiano: il tracciato e la salita, disegnati da ORMA",
+  "A tall Romanesque stone bell tower beside a small church on a lawn, with mountains behind": "Un alto campanile romanico in pietra accanto a una piccola chiesa su un prato, con montagne sullo sfondo",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Lasnigo, at about 540 m. The red and white signs for waymarked path 341 start here.": "Parti da Lasnigo, a circa 540 m. Qui partono i segnavia bianco-rossi del sentiero 341.",
   "Follow the signs for waymarked path 341 past Gallegno and Chiesa del Santo Crocifisso del Lavello to Chiesa dei Santi Cosma e Damiano. Come back the same way.": "Segui i segnavia del sentiero 341 passando per Gallegno e Chiesa del Santo Crocifisso del Lavello fino alla Chiesa dei Santi Cosma e Damiano. Torna per la stessa via.",
   "Waymarked path 341 signs at Lasnigo; Gallegno; Chiesa del Santo Crocifisso del Lavello; Chiesa dei Santi Cosma e Damiano; back the same way.": "Segnavia del sentiero 341 a Lasnigo; Gallegno; Chiesa del Santo Crocifisso del Lavello; Chiesa dei Santi Cosma e Damiano; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santi Cosma e Damiano, where the walk arrives": "La chiesa dei Santi Cosma e Damiano, dove arriva la passeggiata"
 });

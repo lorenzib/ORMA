@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cerreto-maggio-sella-delle-colline",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 5.9,
-    "ascentM": 333,
-    "highestPointM": 676,
-    "expectedDuration": "2 h 5 min",
+    "routeType": "Loop",
+    "distanceKm": 11.8,
+    "ascentM": 342,
+    "highestPointM": 682,
+    "expectedDuration": "3 h 50 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Cerreto Maggio loop": "Anello di Cerreto Maggio",
+    "Cerreto Maggio to Sella delle Colline": "Da Cerreto Maggio alla Sella delle Colline",
     "Cerreto Maggio, where path 607 starts": "Cerreto Maggio, dove parte il sentiero 607",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

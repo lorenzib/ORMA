@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vetricia-monte-altaretto",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 5.14,
-    "ascentM": 639,
+    "routeType": "Loop",
+    "distanceKm": 10.28,
+    "ascentM": 776,
     "highestPointM": 1856,
-    "expectedDuration": "3 h",
+    "expectedDuration": "5 h 25 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Vetricia loop": "Anello di Vetricia",
+    "Vetricia to Passo dell’Altaretto": "Da Vetricia al Passo dell’Altaretto",
     "Vetricia, where path 26 starts": "Vetricia, dove parte il sentiero 26",
     "About 2.3 km of path 26 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,3 km del sentiero 26 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }

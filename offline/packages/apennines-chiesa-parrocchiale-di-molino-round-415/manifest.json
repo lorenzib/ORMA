@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-parrocchiale-di-molino-round-415",
-  "name": "Chiesa Parrocchiale di Molino round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T14:40:29.900Z",
+  "name": "Colle di Tramazzo from San Benedetto in Alpe",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:16:05.591Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 545273,
+  "packageBytes": 572754,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.97801,
-    "west": 11.6602,
-    "north": 44.01838,
-    "east": 11.7023
+    "west": 11.6603,
+    "north": 44.0182,
+    "east": 11.7022
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2339,
-    "edgeCount": 2334,
-    "trailNodeCount": 301,
+    "nodeCount": 2330,
+    "edgeCount": 2325,
+    "trailNodeCount": 297,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 6.1,
-    "ascentM": 115,
+    "distanceKm": 12.1,
+    "ascentM": 705,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa Parrocchiale di Molino round OSM offline map",
+      "label": "Colle di Tramazzo from San Benedetto in Alpe OSM offline map",
       "url": "map.svg",
-      "bytes": 288913,
-      "sha256": "0ca1239d81e586c88191b64cbdaafbe0880ac630b09517e5cd3e13373816cadd"
+      "bytes": 296978,
+      "sha256": "a7a92f850da78d171c0c8b89cd90f82956439723aa3a4f794c20840ce1028d26"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa Parrocchiale di Molino round route",
+      "label": "Colle di Tramazzo from San Benedetto in Alpe route",
       "url": "route.geojson",
-      "bytes": 20710,
-      "sha256": "92be465ff5d4b1602bb63de3048f8e4990d2b1aa0c424a0328e8f572e017564b"
+      "bytes": 40573,
+      "sha256": "765ed46d59c98f3f8de120a7c58022a912d98b56c050464b9be8fc0d1a2fb89b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa Parrocchiale di Molino round routable footpath corridor",
+      "label": "Colle di Tramazzo from San Benedetto in Alpe routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 111395,
-      "sha256": "447fae4ef8a3b5b456be1fbf1355eb61f039b59aba1755eeb55676e6403bac87"
+      "bytes": 110955,
+      "sha256": "153873d6af737bf5ab4d9cee85112673e34a53cf0caec077c0379616dff381e5"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa Parrocchiale di Molino round stored route elevation profile",
+      "label": "Colle di Tramazzo from San Benedetto in Alpe stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 950,
-      "sha256": "2e9d9ac6d0d0a0854008a3d9a50941115a8fd9e7da842de7a074f9c21f234f52"
+      "bytes": 955,
+      "sha256": "ad5b9141218489ef6d7786ac49ea6dd07393546c666ff585b1e9b475c180517a"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa Parrocchiale di Molino round safety information",
+      "label": "Colle di Tramazzo from San Benedetto in Alpe safety information",
       "url": "safety.json",
-      "bytes": 2072,
-      "sha256": "5899ee1834309d295ab46ec95970ebbeb968f63c0b0033bde6176c0e6adc1024"
+      "bytes": 2060,
+      "sha256": "6b836ef96d8264fc9f3d0cd2cf49cdc013cc7b0e58f511b40169bbc6f83eb56b"
     }
   ]
 }

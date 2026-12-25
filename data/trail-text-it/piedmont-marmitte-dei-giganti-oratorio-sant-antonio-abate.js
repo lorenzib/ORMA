@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.3 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,3 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Marmitte dei Giganti, Premia, where waymarked path G36 starts": "Marmitte dei Giganti, Premia, dove parte il sentiero G36",
-  "Route map of Oratorio Sant'Antonio Abate from Marmitte dei Giganti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Marmitte dei Giganti all’Oratorio Sant'Antonio Abate: il tracciato e la salita, disegnati da ORMA",
+  "A pale gravel track crosses green meadows below a rocky, wooded knoll, with mountains behind.": "Una strada bianca attraversa prati verdi sotto un’altura rocciosa e boscosa, con le montagne sullo sfondo.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Marmitte dei Giganti (Premia), at about 689 m. The red and white signs for waymarked path G36 start here.": "Parti da Marmitte dei Giganti (Premia), a circa 689 m. Qui partono i segnavia bianco-rossi del sentiero G36.",
   "Follow the signs for waymarked path G36 past Pianca, Quarensc and Cruppo to Oratorio Sant'Antonio Abate. Come back the same way.": "Segui i segnavia del sentiero G36 passando per Pianca, Quarensc e Cruppo fino all’Oratorio Sant'Antonio Abate. Torna per la stessa via.",
   "Waymarked path G36 signs at Marmitte dei Giganti; Pianca; Quarensc; Cruppo; Oratorio Sant'Antonio Abate; back the same way.": "Segnavia del sentiero G36 a Marmitte dei Giganti; Pianca; Quarensc; Cruppo; Oratorio Sant'Antonio Abate; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows in the Uriezzo gorges area, near the walk": "I prati nella zona degli Orridi di Uriezzo, vicino al percorso"
 });

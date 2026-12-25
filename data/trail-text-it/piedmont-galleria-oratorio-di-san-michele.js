@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 37% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Galleria, Valduggia, where waymarked path 765 starts": "Galleria, Valduggia, dove parte il sentiero 765",
-  "Route map of Oratorio di San Michele from Galleria: its line and its climb, drawn by ORMA": "Mappa del percorso Da Galleria all’Oratorio di San Michele: il tracciato e la salita, disegnati da ORMA",
+  "A stone oratory with a small bell tower and porch beside a track, among green woods": "Un oratorio di pietra con piccolo campanile e portico accanto a una carrareccia, tra boschi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Galleria (Valduggia), at about 579 m. The red and white signs for waymarked path 765 start here.": "Parti da Galleria (Valduggia), a circa 579 m. Qui partono i segnavia bianco-rossi del sentiero 765.",
   "Follow the signs for waymarked path 765 past Strona, Bertagnina, Chiesa di San Lorenzo and Oratorio della Natività della Madonna to Oratorio di San Michele. Come back the same way.": "Segui i segnavia del sentiero 765 passando per Strona, Bertagnina, Chiesa di San Lorenzo e Oratorio della Natività della Madonna fino all’Oratorio di San Michele. Torna per la stessa via.",
   "Waymarked path 765 signs at Galleria; Strona; Bertagnina; Chiesa di San Lorenzo; Oratorio della Natività della Madonna; Oratorio di San Michele; back the same way.": "Segnavia del sentiero 765 a Galleria; Strona; Bertagnina; Chiesa di San Lorenzo; Oratorio della Natività della Madonna; Oratorio di San Michele; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of the Natività della Madonna at Maretti, beside the walk": "L’oratorio della Natività della Madonna a Maretti, lungo la camminata"
 });

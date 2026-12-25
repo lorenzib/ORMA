@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-olmarello-monticello-loop",
-  "distanceKm": 6.1,
-  "ascentM": 535,
+  "distanceKm": 12.2,
+  "ascentM": 566,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,64 +10,64 @@
       "elev": 22
     },
     {
-      "km": 0.5,
-      "elev": 33
-    },
-    {
       "km": 0.9,
       "elev": 91
     },
     {
-      "km": 1.4,
-      "elev": 132
-    },
-    {
       "km": 1.9,
-      "elev": 197
-    },
-    {
-      "km": 2.3,
-      "elev": 221
+      "elev": 206
     },
     {
       "km": 2.8,
       "elev": 307
     },
     {
-      "km": 3.3,
-      "elev": 329
-    },
-    {
       "km": 3.7,
       "elev": 381
     },
     {
-      "km": 4.2,
-      "elev": 434
-    },
-    {
-      "km": 4.7,
-      "elev": 432
-    },
-    {
-      "km": 5.1,
-      "elev": 505
+      "km": 4.6,
+      "elev": 431
     },
     {
       "km": 5.6,
-      "elev": 539
+      "elev": 543
     },
     {
-      "km": 5.8,
-      "elev": 569
+      "km": 5.9,
+      "elev": 597
     },
     {
-      "km": 6,
-      "elev": 547
+      "km": 6.3,
+      "elev": 584
     },
     {
-      "km": 6.1,
-      "elev": 526
+      "km": 7.3,
+      "elev": 464
+    },
+    {
+      "km": 8.2,
+      "elev": 412
+    },
+    {
+      "km": 9.1,
+      "elev": 353
+    },
+    {
+      "km": 10,
+      "elev": 197
+    },
+    {
+      "km": 11,
+      "elev": 127
+    },
+    {
+      "km": 11.9,
+      "elev": 26
+    },
+    {
+      "km": 12.2,
+      "elev": 22
     }
   ]
 }

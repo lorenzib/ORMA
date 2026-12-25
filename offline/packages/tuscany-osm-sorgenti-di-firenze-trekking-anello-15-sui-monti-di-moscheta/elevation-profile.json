@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-sorgenti-di-firenze-trekking-anello-15-sui-monti-di-moscheta",
-  "distanceKm": 10,
-  "ascentM": 484,
+  "distanceKm": 10.3,
+  "ascentM": 494,
   "source": "ORMA route profile",
   "points": [
     {
@@ -14,60 +14,56 @@
       "elev": 566
     },
     {
-      "km": 1.5,
-      "elev": 645
+      "km": 1.6,
+      "elev": 667
     },
     {
-      "km": 2.3,
-      "elev": 709
+      "km": 2.4,
+      "elev": 704
     },
     {
       "km": 3.1,
-      "elev": 796
+      "elev": 822
     },
     {
-      "km": 3.8,
-      "elev": 870
+      "km": 3.9,
+      "elev": 881
     },
     {
-      "km": 4.6,
-      "elev": 963
+      "km": 4.7,
+      "elev": 948
     },
     {
-      "km": 5.3,
-      "elev": 980
-    },
-    {
-      "km": 6.1,
-      "elev": 960
+      "km": 5.5,
+      "elev": 970
     },
     {
       "km": 6.3,
-      "elev": 997
+      "elev": 998
     },
     {
-      "km": 6.7,
-      "elev": 956
+      "km": 7,
+      "elev": 910
     },
     {
-      "km": 7.5,
-      "elev": 848
+      "km": 7.7,
+      "elev": 801
     },
     {
-      "km": 8.3,
-      "elev": 768
+      "km": 8.5,
+      "elev": 737
     },
     {
-      "km": 9.1,
-      "elev": 676
+      "km": 9.3,
+      "elev": 640
     },
     {
-      "km": 9.8,
-      "elev": 601
+      "km": 10.1,
+      "elev": 566
     },
     {
-      "km": 10,
-      "elev": 567
+      "km": 10.3,
+      "elev": 584
     }
   ]
 }

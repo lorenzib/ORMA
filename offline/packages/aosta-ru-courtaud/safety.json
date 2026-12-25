@@ -1,27 +1,34 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-ru-courtaud",
-  "generatedAt": "2026-10-27T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "One way",
     "distanceKm": 5.9,
     "ascentM": 174,
-    "highestPointM": 2010,
+    "highestPointM": 1986,
     "expectedDuration": "1 h 45 min",
     "difficulty": "Moderate",
     "shadePercent": 41
   },
   "trailhead": {
-    "lat": 45.829565,
-    "lng": 7.705582,
+    "lat": 45.80977,
+    "lng": 7.676759,
     "label": "Parcheggio Barmasc, the register’s start"
   },
   "waypoints": [
     {
       "type": "water",
-      "lat": 45.815553,
-      "lng": 7.6781688,
+      "lat": 45.8094866,
+      "lng": 7.6777771,
+      "label": "Fonte di devozione",
+      "reliability": "Not field-verified"
+    },
+    {
+      "type": "water",
+      "lat": 45.8093589,
+      "lng": 7.675501,
       "label": "Drinking water",
       "reliability": "Not field-verified"
     },
@@ -34,16 +41,9 @@
     },
     {
       "type": "water",
-      "lat": 45.8093589,
-      "lng": 7.675501,
+      "lat": 45.815553,
+      "lng": 7.6781688,
       "label": "Drinking water",
-      "reliability": "Not field-verified"
-    },
-    {
-      "type": "water",
-      "lat": 45.8094866,
-      "lng": 7.6777771,
-      "label": "Fonte di devozione",
       "reliability": "Not field-verified"
     }
   ],
@@ -66,7 +66,7 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-27",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

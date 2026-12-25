@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "bordano-cai-838-monte-san-simeone",
-  "name": "Monte San Simeone from Interneppo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T18:56:35.655Z",
+  "name": "Monte Festa from Interneppo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.954Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587416,
+  "packageBytes": 587386,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.32182,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Monte San Simeone from Interneppo OSM offline map",
+      "label": "Monte Festa from Interneppo OSM offline map",
       "url": "map.svg",
-      "bytes": 232515,
-      "sha256": "84dab7a15a848c22acdccd12bf7087234352fb7957cd9f579f44655266102ae1"
+      "bytes": 232503,
+      "sha256": "03764f6803f036ca812eccb320684db6395721a1521bac93bfaa6e7efed0dc41"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Monte San Simeone from Interneppo route",
+      "label": "Monte Festa from Interneppo route",
       "url": "route.geojson",
-      "bytes": 68479,
-      "sha256": "37e30a1a3f10abdacaf3e9947e5209d11193958a98ec05e8b88c463209e8e6b2"
+      "bytes": 68473,
+      "sha256": "3974b38a94f5b65cee78fd93d4616f4165a6cecb63a1a3a44a100beb29e9bfa7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Monte San Simeone from Interneppo routable footpath corridor",
+      "label": "Monte Festa from Interneppo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 162068,
       "sha256": "c208ae7b4232aa135564a9bf749c1a093022e171a0999129164091900c19bf01"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Monte San Simeone from Interneppo stored route elevation profile",
+      "label": "Monte Festa from Interneppo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 877,
       "sha256": "16aea5513bc0b31bbe433504402b86ab0c17727d10c0802d952e26e4fd417fe8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Monte San Simeone from Interneppo safety information",
+      "label": "Monte Festa from Interneppo safety information",
       "url": "safety.json",
-      "bytes": 2244,
-      "sha256": "5e5557da1ec02bbdbba9ca9b8b9acf08f861748631a6c7cb5780659625379368"
+      "bytes": 2232,
+      "sha256": "3850ebcc4921a28ed94b9314b791401a8f8cfbf65f4144f6fb00b14624516f15"
     }
   ]
 }
