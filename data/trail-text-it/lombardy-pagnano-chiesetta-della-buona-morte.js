@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 250 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 250 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Pagnano, Asso, where waymarked path 343 starts": "Pagnano, Asso, dove parte il sentiero 343",
-  "Route map of Chiesetta della Buona Morte from Pagnano: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pagnano alla Chiesetta della Buona Morte: il tracciato e la salita, disegnati da ORMA",
+  "A sloping green meadow with trees, village roofs below and wooded mountains behind under a blue sky": "Un prato verde in pendio con alberi, tetti di paese più in basso e monti boscosi sullo sfondo sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Pagnano (Asso), at about 516 m; there is a car park. The red and white signs for waymarked path 343 start here.": "Parti da Pagnano (Asso), a circa 516 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 343.",
   "Follow the signs for waymarked path 343 past Cà Nova, Rezzago and Santa Maria Nascente to Chiesetta della Buona Morte. Come back the same way.": "Segui i segnavia del sentiero 343 passando per Cà Nova, Rezzago e Santa Maria Nascente fino alla Chiesetta della Buona Morte. Torna per la stessa via.",
   "Waymarked path 343 signs at Pagnano; Cà Nova; Rezzago; Santa Maria Nascente; Chiesetta della Buona Morte; back the same way.": "Segnavia del sentiero 343 a Pagnano; Cà Nova; Rezzago; Santa Maria Nascente; Chiesetta della Buona Morte; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows and mountains around Rezzago, near the walk": "Prati e monti intorno a Rezzago, vicino al percorso"
 });

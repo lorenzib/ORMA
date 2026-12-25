@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Combe-Lagier, Ceillac, where the waymarked path starts": "Combe-Lagier, Ceillac, dove parte il sentiero segnato",
-  "Route map of Chapelle Saint-Pierre et Saint-Paul from Combe-Lagier: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Combe-Lagier alla Chapelle Saint-Pierre et Saint-Paul: il tracciato e la salita, disegnati da ORMA",
+  "A group of stone and wood farm buildings stands on a grassy slope in a mountain valley": "Un gruppo di baite di pietra e legno su un pendio erboso in una valle di montagna",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Combe-Lagier (Ceillac), at about 1,987 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti dalla Combe-Lagier (Ceillac), a circa 1.987 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Serre, Valentin, La Baraque and Le Passor to Chapelle Saint-Pierre et Saint-Paul. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Serre, Valentin, La Baraque e Le Passor fino alla Chapelle Saint-Pierre et Saint-Paul. Torna per la stessa via.",
   "The waymarked path signs at Combe-Lagier; Le Serre; Valentin; La Baraque; Le Passor; Chapelle Saint-Pierre et Saint-Paul; back the same way.": "Segnavia del sentiero segnato alla Combe-Lagier; Le Serre; Valentin; La Baraque; Le Passor; Chapelle Saint-Pierre et Saint-Paul; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Bergeries du Bois Noir at Ceillac, near the walk": "Le Bergeries du Bois Noir a Ceillac, vicino al percorso"
 });

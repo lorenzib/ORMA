@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Prati di Sopra, Bagno di Romagna, where waymarked path VBT14 starts": "Prati di Sopra, Bagno di Romagna, dove parte il sentiero VBT14",
-  "Route map of Prati di Sopra round: its line and its climb, drawn by ORMA": "Mappa del percorso Anello dai Prati di Sopra: il tracciato e la salita, disegnati da ORMA",
+  "Water falls over layered rock into clear pools, seen between green leaves.": "L’acqua cade su rocce stratificate in pozze limpide, vista tra le foglie verdi.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Prati di Sopra (Bagno di Romagna), at about 494 m. The red and white signs for waymarked path VBT14 start here.": "Parti dai Prati di Sopra (Bagno di Romagna), a circa 494 m. Qui partono i segnavia bianco-rossi del sentiero VBT14.",
   "Follow the signs for waymarked path VBT14 through the woods, past Chiesa dei Santi Pietro e Apollinare in Poggio alla Lastra, and round back to Prati di Sopra.": "Segui i segnavia del sentiero VBT14 nel bosco, passando per Chiesa dei Santi Pietro e Apollinare in Poggio alla Lastra, e torna ai Prati di Sopra.",
   "Waymarked path VBT14 signs at Prati di Sopra; Chiesa dei Santi Pietro e Apollinare in Poggio alla Lastra; back to Prati di Sopra.": "Segnavia del sentiero VBT14 ai Prati di Sopra; Chiesa dei Santi Pietro e Apollinare in Poggio alla Lastra; ritorno ai Prati di Sopra.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The river above Poggio alla Lastra, near the walk": "Il fiume sopra Poggio alla Lastra, vicino al percorso"
 });

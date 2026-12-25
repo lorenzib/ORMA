@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "Santuario della Santissima Trinità at Santuario della Santissima Trinità": "Santuario della Santissima Trinità a Santuario della Santissima Trinità",
-  "Route map of Santuario della Santissima Trinità loop: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Santuario della Santissima Trinità: il tracciato e la salita, disegnati da ORMA",
+  "Forested mountains line a deep green valley under a blue sky.": "Montagne boscose fiancheggiano una profonda valle verde sotto un cielo azzurro.",
   "Some shade: woods for part of the way, open slopes and meadows for the rest.": "Un po’ d’ombra: bosco per una parte del percorso, pendii e prati aperti per il resto.",
   "Start at the car park at Santuario della Santissima Trinità (about 1,442 m), where CAI path 685 begins.": "Parti dal parcheggio di Santuario della Santissima Trinità (circa 1.442 m), dove inizia il sentiero CAI 685.",
   "Follow the red and white signs for CAI path 685 towards Santuario della Santissima Trinità. The path comes back round to Santuario della Santissima Trinità after 6.3 km.": "Segui i segnavia bianco-rossi del sentiero CAI 685 in direzione Santuario della Santissima Trinità. Il sentiero torna a Santuario della Santissima Trinità dopo 6,3 km.",
   "CAI 685 signs from Santuario della Santissima Trinità; round to Santuario della Santissima Trinità.": "Segnavia CAI 685 da Santuario della Santissima Trinità; giro fino a Santuario della Santissima Trinità.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooded Apennine valley, near the walk": "Una valle appenninica coperta di boschi, vicino al percorso"
 });

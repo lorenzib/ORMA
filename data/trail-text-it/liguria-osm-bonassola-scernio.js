@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path, forest track and quiet lanes and stone steps": "Sentiero, strada forestale e stradine tranquille e scalinate in pietra",
   "Bonassola, where path 664 starts": "Bonassola, dove parte il sentiero 664",
-  "Route map of Bonassola to Scernio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bonassola a Scernio: il tracciato e la salita, disegnati da ORMA",
+  "A turquoise bay with a long beach below a green headland under a blue sky.": "Una baia turchese con una lunga spiaggia sotto un promontorio verde e il cielo azzurro.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Bonassola. Path 664 starts here: follow its red and white waymarks.": "Parti da Bonassola. Il sentiero 664 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 664 to Scernio. Come back the same way.": "Segui i segnavia del sentiero 664 fino a Scernio. Torna per la stessa via.",
   "Path 664 waymarks from Bonassola; Scernio; back the same way.": "Segnavia del sentiero 664 da Bonassola; Scernio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The bay of Bonassola, near the walk": "La baia di Bonassola, vicino al percorso"
 });

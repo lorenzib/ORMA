@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Ornica, where waymarked path 107 starts": "Ornica, dove parte il sentiero 107",
-  "Route map of Alpeggio Valletto from Ornica: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ornica all’Alpeggio Valletto: il tracciato e la salita, disegnati da ORMA",
+  "A small waterfall drops into a green pool between large grey boulders and trees.": "Una piccola cascata si getta in una pozza verde tra grandi massi grigi e alberi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ornica, at about 954 m. The red and white signs for waymarked path 107 start here.": "Parti da Ornica, a circa 954 m. Qui partono i segnavia bianco-rossi del sentiero 107.",
   "Follow the signs for waymarked path 107 past Baite Cesur to Alpeggio Valletto. Come back the same way.": "Segui i segnavia del sentiero 107 passando per Baite Cesur fino all’Alpeggio Valletto. Torna per la stessa via.",
   "Waymarked path 107 signs at Ornica; Baite Cesur; Alpeggio Valletto; back the same way.": "Segnavia del sentiero 107 a Ornica; Baite Cesur; Alpeggio Valletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A waterfall and pool at Ornica, near the walk": "Una cascata con una pozza a Ornica, vicino al percorso"
 });

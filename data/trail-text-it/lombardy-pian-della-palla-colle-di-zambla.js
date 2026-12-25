@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Colle di Zambla, Oltre il Colle, where waymarked path H22 starts": "Colle di Zambla, Oltre il Colle, dove parte il sentiero H22",
-  "Route map of Pian della Palla from Colle di Zambla: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Colle di Zambla al Pian della Palla: il tracciato e la salita, disegnati da ORMA",
+  "Grey rocky peaks rise above a green meadow with a small hut and a chairlift station.": "Cime rocciose grigie si alzano sopra un prato verde con una piccola baita e una stazione della seggiovia.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Colle di Zambla (Oltre il Colle), at about 1,262 m. The red and white signs for waymarked path H22 start here.": "Parti dal Colle di Zambla (Oltre il Colle), a circa 1.262 m. Qui partono i segnavia bianco-rossi del sentiero H22.",
   "Follow the signs for waymarked path H22 past Passo della Crocetta and Calchera to Pian della Palla. Come back the same way.": "Segui i segnavia del sentiero H22 passando per Passo della Crocetta e Calchera fino al Pian della Palla. Torna per la stessa via.",
   "Waymarked path H22 signs at Colle di Zambla; Passo della Crocetta; Calchera; Pian della Palla; back the same way.": "Segnavia del sentiero H22 al Colle di Zambla; Passo della Crocetta; Calchera; Pian della Palla; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cima la Croce on Monte Alben from the Conca dell’Alben, near the walk": "Cima la Croce, sul Monte Alben, dalla Conca dell’Alben, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 25% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Colico, where waymarked path 617 starts": "Colico, dove parte il sentiero 617",
-  "Route map of Monte Piazzo from Colico: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colico al Monte Piazzo: il tracciato e la salita, disegnati da ORMA",
+  "A blue lake with a tree-lined shore below steep, rocky mountains.": "Un lago blu con la riva alberata sotto montagne ripide e rocciose.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Colico, at about 214 m. The red and white signs for waymarked path 617 start here.": "Parti da Colico, a circa 214 m. Qui partono i segnavia bianco-rossi del sentiero 617.",
   "Follow the signs for waymarked path 617 past Chiesa parrocchiale di San Giorgio, Chiesa parrocchiale di San Bernardino, Villatico and Posallo to Monte Piazzo. Come back the same way.": "Segui i segnavia del sentiero 617 passando per Chiesa parrocchiale di San Giorgio, Chiesa parrocchiale di San Bernardino, Villatico e Posallo fino al Monte Piazzo. Torna per la stessa via.",
   "Waymarked path 617 signs at Colico; Chiesa parrocchiale di San Giorgio; Chiesa parrocchiale di San Bernardino; Villatico; Posallo; Monte Piazzo; back the same way.": "Segnavia del sentiero 617 a Colico; Chiesa parrocchiale di San Giorgio; Chiesa parrocchiale di San Bernardino; Villatico; Posallo; Monte Piazzo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como near Villatico, near the walk": "Il lago di Como presso Villatico, vicino al percorso"
 });

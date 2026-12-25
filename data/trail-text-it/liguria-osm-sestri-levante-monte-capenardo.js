@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Sestri Levante, where path 403 starts": "Sestri Levante, dove parte il sentiero 403",
-  "Route map of Sestri Levante to Monte Capenardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sestri Levante al Monte Capenardo: il tracciato e la salita, disegnati da ORMA",
+  "A hillside village with a white bell tower among terraces and wooded hills": "Un paese in collina con un campanile bianco tra terrazzamenti e colline boscose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Sestri Levante. Path 403 starts here: follow its red and white waymarks.": "Parti da Sestri Levante. Il sentiero 403 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 403 to Monte Capenardo. Come back the same way.": "Segui i segnavia del sentiero 403 fino al Monte Capenardo. Torna per la stessa via.",
   "Path 403 waymarks from Sestri Levante; Monte Capenardo; back the same way.": "Segnavia del sentiero 403 da Sestri Levante; Monte Capenardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Loto in the hills behind Sestri Levante, near the walk": "Loto sulle colline alle spalle di Sestri Levante, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Rigoso, Monchio delle Corti, where CAI path 703 starts": "Rigoso, Monchio delle Corti, dove parte il sentiero CAI 703",
-  "Route map of Rifugio Albergo Prato Spilla from Rigoso: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rigoso al Rifugio Albergo Prato Spilla: il tracciato e la salita, disegnati da ORMA",
+  "A small lake below wooded mountains, with sun rays crossing a blue sky.": "Un piccolo lago ai piedi di monti boscosi, con i raggi del sole nel cielo azzurro.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rigoso (Monchio delle Corti), at about 1,129 m. The red and white signs for CAI path 703 start here.": "Parti da Rigoso (Monchio delle Corti), a circa 1.129 m. Qui partono i segnavia bianco-rossi del sentiero CAI 703.",
   "Follow the signs for CAI path 703 past Passo Sasseda to Rifugio Albergo Prato Spilla. Come back the same way.": "Segui i segnavia del sentiero CAI 703 passando per Passo Sasseda fino al Rifugio Albergo Prato Spilla. Torna per la stessa via.",
   "CAI path 703 signs at Rigoso; Passo Sasseda; Rifugio Albergo Prato Spilla; back the same way.": "Segnavia del sentiero CAI 703 a Rigoso; Passo Sasseda; Rifugio Albergo Prato Spilla; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago Squincio, near the walk": "Il Lago Squincio, vicino al percorso"
 });

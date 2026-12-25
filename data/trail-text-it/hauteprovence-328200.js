@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "At 2,400–2,500 m the weather turns fast and the cirque has no shelter: carry warm layers and turn back if a storm builds": "A 2.400–2.500 m il tempo cambia in fretta e il circo non offre riparo: porta indumenti caldi e torna indietro se si forma un temporale",
   "Old military track, then an alpine pasture path": "Vecchia pista militare, poi un sentiero tra i pascoli alpini",
   "The roadside lay-by on the Bonette–Restefond road, 1.5 km past the Lac des Eissaupres, Jausiers, the published start": "Lo slargo a bordo strada sulla strada della Bonette–Restefond, 1,5 km dopo il Lac des Eissaupres, Jausiers, la partenza ufficiale",
-  "Route map of Lac Verdet from the Restefond road: its line and its climb, drawn by ORMA": "Mappa del percorso Il Lac Verdet dalla strada del Restefond: il tracciato e la salita, disegnati da ORMA",
+  "A green mountain valley with a winding road, rocks and scattered conifers below bare peaks": "Una valle verde di montagna con una strada a tornanti, rocce e conifere sparse sotto cime spoglie",
   "No shade: open high pasture all the way.": "Nessuna ombra: alti pascoli aperti per tutto il percorso.",
   "From Barcelonnette take the D900 to Jausiers, then the road to the Col de la Bonette – Restefond; park on the old roadside lay-by 1.5 km past the Lac des Eissaupres (2,406 m).": "Da Barcelonnette prendi la D900 fino a Jausiers, poi la strada del Col de la Bonette – Restefond; parcheggia nel vecchio slargo a bordo strada 1,5 km dopo il Lac des Eissaupres (2.406 m).",
   "Follow the track that leaves level on the left: it crosses most of the cirque for 1.3 km to a junction. Climb left on the path to the Lac Verdet (2,503 m). Come back the same way.": "Segui la pista che parte in piano a sinistra: attraversa gran parte del circo per 1,3 km fino a un incrocio. Sali a sinistra sul sentiero fino al Lac Verdet (2.503 m). Torna per la stessa via.",
   "Level track on the left across the cirque for 1.3 km; left up the path at the junction to the Lac Verdet; back the same way.": "Pista in piano a sinistra attraverso il circo per 1,3 km; a sinistra su per il sentiero all’incrocio fino al Lac Verdet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley on the climb to the Col de la Bonette, near the walk": "La valle lungo la salita al Col de la Bonette, vicino al percorso"
 });

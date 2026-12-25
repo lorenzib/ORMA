@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.6 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,6 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Bedero Valcuvia, where path 380 starts": "Bedero Valcuvia, dove parte il sentiero 380",
-  "Route map of Bedero Valcuvia to Monte Scerre: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bedero Valcuvia al Monte Scerre: il tracciato e la salita, disegnati da ORMA",
+  "A wooded hill in autumn colours with farm buildings below it": "Una collina boscosa con i colori dell’autunno e una cascina ai suoi piedi",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Bedero Valcuvia. Path 380 starts here: follow its red and white waymarks.": "Parti da Bedero Valcuvia. Il sentiero 380 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 380 to Monte Scerre. Come back the same way.": "Segui i segnavia del sentiero 380 fino al Monte Scerre. Torna per la stessa via.",
   "Path 380 waymarks from Bedero Valcuvia; Monte Scerre; back the same way.": "Segnavia del sentiero 380 da Bedero Valcuvia; Monte Scerre; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Scerrè seen from Boarezzo, the hill the walk climbs": "Il Monte Scerrè visto da Boarezzo, il monte su cui sale il percorso"
 });

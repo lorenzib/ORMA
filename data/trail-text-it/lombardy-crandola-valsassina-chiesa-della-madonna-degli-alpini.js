@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Crandola Valsassina, where waymarked path 662 starts": "Crandola Valsassina, dove parte il sentiero 662",
-  "Route map of Chiesa della Madonna degli Alpini from Crandola Valsassina: its line and its climb, drawn by ORMA": "Mappa del percorso Da Crandola Valsassina alla Chiesa della Madonna degli Alpini: il tracciato e la salita, disegnati da ORMA",
+  "A pond reflects a wooden chalet, trees and a church with a tall slender bell tower": "Un laghetto riflette uno chalet di legno, gli alberi e una chiesa con un campanile alto e sottile",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Crandola Valsassina, at about 770 m. The red and white signs for waymarked path 662 start here.": "Parti da Crandola Valsassina, a circa 770 m. Qui partono i segnavia bianco-rossi del sentiero 662.",
   "Follow the signs for waymarked path 662 past Alpe Piazza, Alpe Grasso and Pian delle Betulle to Chiesa della Madonna degli Alpini. Come back the same way.": "Segui i segnavia del sentiero 662 passando per Alpe Piazza, Alpe Grasso e Pian delle Betulle fino alla Chiesa della Madonna degli Alpini. Torna per la stessa via.",
   "Waymarked path 662 signs at Crandola Valsassina; Alpe Piazza; Alpe Grasso; Pian delle Betulle; Chiesa della Madonna degli Alpini; back the same way.": "Segnavia del sentiero 662 a Crandola Valsassina; Alpe Piazza; Alpe Grasso; Pian delle Betulle; Chiesa della Madonna degli Alpini; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Madonna degli Alpini church the walk reaches, beside a pond": "La chiesa della Madonna degli Alpini, meta del percorso, accanto a un laghetto"
 });

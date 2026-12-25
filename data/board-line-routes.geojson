@@ -471959,7 +471959,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "lona-lases-sat-e474a-pian-del-gacc",
-    "name": "Pian del Gacc from Bosch dei Siori",
+    "name": "Bivio Monte Gorsa from Pian del Gac’",
     "operator": "Società degli Alpinisti Tridentini (SAT)",
     "source_url": "https://www.sat.tn.it/wp-content/uploads/2026/03/7.-Catasto-SAT-al-30.11.2025.pdf",
     "official": {
@@ -666347,7 +666347,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-bouil-damian",
-    "name": "Damian from Bouil",
+    "name": "Ruhà from Bouil",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/14985986",
     "official": {
@@ -667811,7 +667811,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-porte-di-viu-madona-di-praculot",
-    "name": "Madona di Praculot from Porte di Viù",
+    "name": "Viù from Porte di Viù",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/7593751",
     "official": {
@@ -703783,7 +703783,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "aosta-pracharbon-praz-charbon",
-    "name": "Praz Charbon from Pracharbon",
+    "name": "Lignod from Pracharbon",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/14663989",
     "official": {
@@ -829441,7 +829441,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-alpe-farfossa-colle-di-cortano",
-    "name": "Colle di Cortano from Alpe Farfossa",
+    "name": "Colle di Cortano to the path VP4 junction near Alpe Montepiano",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/8858817",
     "official": {
@@ -833342,7 +833342,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-brovera-selle-di-pratetto",
-    "name": "Selle di Pratetto from Brovera",
+    "name": "Selle di Pratetto to the path L71 junction near Cascina Monduro",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/11295455",
     "official": {
@@ -858764,7 +858764,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-meire-di-fiour-meira-grangia-garnieri",
-    "name": "Meira Grangia Garnieri from Meire di Fiour",
+    "name": "Rifugio Meira Garneri to the path U42 junction",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/15034117",
     "official": {
@@ -1516662,7 +1516662,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "tuscany-osm-vallombrosa-secchieta",
-    "name": "Vallombrosa to Secchieta",
+    "name": "Vallombrosa to Bivio sentiero 912",
     "operator": "Club Alpino Italiano (CAI), Tuscan sections",
     "source_url": "https://www.openstreetmap.org/relation/3276949",
     "official": {
@@ -1534008,7 +1534008,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "tuscany-osm-san-cresci-in-valcava-monte-giovi",
-    "name": "San Cresci in Valcava to Monte Giovi",
+    "name": "San Cresci in Valcava to Bivio sentiero 200",
     "operator": "Club Alpino Italiano (CAI), Tuscan sections",
     "source_url": "https://www.openstreetmap.org/relation/7738669",
     "official": {
@@ -1661552,7 +1661552,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "tuscany-osm-toppole-anghiari",
-    "name": "Toppole to Anghiari",
+    "name": "Toppole to Casello di San Lorenzo",
     "operator": "Club Alpino Italiano (CAI), Tuscan sections",
     "source_url": "https://www.openstreetmap.org/relation/14995517",
     "official": {
@@ -1810425,7 +1810425,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "lombardy-liano-parrochiale-san-pietro",
-    "name": "Parrochiale San Pietro from Liano",
+    "name": "Le Guine from Liano",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/7951917",
     "official": {
@@ -2145068,7 +2145068,7 @@
    "type": "Feature",
    "properties": {
     "trail_id": "piedmont-viera-superiore-chiesa-di-san-giovanni",
-    "name": "Chiesa di San Giovanni from Viera Superiore",
+    "name": "Bocchetta di Noveis from Viera Superiore",
     "operator": "Club Alpino Italiano (CAI)",
     "source_url": "https://www.openstreetmap.org/relation/11276294",
     "official": {

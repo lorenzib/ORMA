@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 46.130669,
     "lng": 11.20422,
-    "label": "The car park at Bosch dei Siori"
+    "label": "The car park at Pian del Gac’"
   },
   "waypoints": [
     {
@@ -56,8 +56,8 @@
     }
   ],
   "textIt": {
-    "Pian del Gacc from Bosch dei Siori": "Pian del Gacc da Bosch dei Siori",
-    "The car park at Bosch dei Siori": "Il parcheggio di Bosch dei Siori",
+    "Bivio Monte Gorsa from Pian del Gac’": "Bivio Monte Gorsa dal Pian del Gac’",
+    "The car park at Pian del Gac’": "Il parcheggio del Pian del Gac’",
     "Fornace asks for dogs on a lead in places open to the public.": "Fornace chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

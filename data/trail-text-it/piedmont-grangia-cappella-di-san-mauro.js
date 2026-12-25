@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 40 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 40 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Grangia, Stroppo, where waymarked path T30B starts": "Grangia, Stroppo, dove parte il sentiero T30B",
-  "Route map of Cappella di San Mauro from Grangia: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Grangia alla Cappella di San Mauro: il tracciato e la salita, disegnati da ORMA",
+  "A stone church with a bell tower on a hillside, above a deep valley in autumn colours": "Una chiesa in pietra con campanile su un pendio, sopra una valle profonda con i colori dell’autunno",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Grangia (Stroppo), at about 1,198 m. The red and white signs for waymarked path T30B start here.": "Parti dalla Grangia (Stroppo), a circa 1.198 m. Qui partono i segnavia bianco-rossi del sentiero T30B.",
   "Follow the signs for waymarked path T30B past Ruata Valle, Santa Maria di Morinesio and Morinesio to Cappella di San Mauro. Come back the same way.": "Segui i segnavia del sentiero T30B passando per Ruata Valle, Santa Maria di Morinesio e Morinesio fino alla Cappella di San Mauro. Torna per la stessa via.",
   "Waymarked path T30B signs at Grangia; Ruata Valle; Santa Maria di Morinesio; Morinesio; Cappella di San Mauro; back the same way.": "Segnavia del sentiero T30B alla Grangia; Ruata Valle; Santa Maria di Morinesio; Morinesio; Cappella di San Mauro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Santa Maria di Morinesio, near the walk": "Il santuario di Santa Maria di Morinesio, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.2 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and forest track": "Sentiero e strada forestale",
   "Ripafratta, where path 105 starts": "Ripafratta, dove parte il sentiero 105",
-  "Route map of Ripafratta to Sacrario della Romagna: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ripafratta a Sacrario della Romagna: il tracciato e la salita, disegnati da ORMA",
+  "A stream runs between grassy banks towards a wooded hill topped by a ruined fortress.": "Un corso d’acqua scorre tra argini erbosi verso una collina boscosa con una fortezza in rovina.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ripafratta. Path 105 starts here: follow its red and white waymarks.": "Parti da Ripafratta. Il sentiero 105 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 105 to Sacrario della Romagna. Come back the same way.": "Segui i segnavia del sentiero 105 fino a Sacrario della Romagna. Torna per la stessa via.",
   "Path 105 waymarks from Ripafratta; Sacrario della Romagna; back the same way.": "Segnavia del sentiero 105 da Ripafratta; Sacrario della Romagna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca di Ripafratta above a stream, near the walk": "La Rocca di Ripafratta sopra un corso d’acqua, vicino al percorso"
 });
