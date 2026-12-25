@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Châtellair, Doues, where waymarked path 1 starts": "Châtellair, Doues, dove parte il sentiero 1",
-  "Route map of Cappella di Santa Margherita from Châtellair: its line and its climb, drawn by ORMA": "Mappa del percorso Da Châtellair alla Cappella di Santa Margherita: il tracciato e la salita, disegnati da ORMA",
+  "Orange and green conifers below a dark mountain with snow on its summit": "Conifere arancioni e verdi sotto una montagna scura con la cima innevata",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Châtellair (Doues), at about 1,472 m; there is a car park. The red and white signs for waymarked path 1 start here.": "Parti da Châtellair (Doues), a circa 1.472 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 1.",
   "Follow the signs for waymarked path 1 to Cappella di Santa Margherita. Come back the same way.": "Segui i segnavia del sentiero 1 fino alla Cappella di Santa Margherita. Torna per la stessa via.",
   "Waymarked path 1 signs at Châtellair; Cappella di Santa Margherita; back the same way.": "Segnavia del sentiero 1 a Châtellair; Cappella di Santa Margherita; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn forest and mountains at Champillon, near the walk": "Bosco autunnale e montagne a Champillon, vicino al percorso"
 });

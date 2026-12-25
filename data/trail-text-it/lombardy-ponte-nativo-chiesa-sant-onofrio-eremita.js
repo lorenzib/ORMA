@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Ponte Nativo, Cunardo, where waymarked path 477 starts": "Ponte Nativo, Cunardo, dove parte il sentiero 477",
-  "Route map of Chiesa Sant'Onofrio Eremita from Ponte Nativo: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Ponte Nativo alla Chiesa Sant'Onofrio Eremita: il tracciato e la salita, disegnati da ORMA",
+  "A calm lake edged with reeds and trees, with wooded hills on both sides.": "Un lago calmo bordato di canne e alberi, con colline boscose ai due lati.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ponte Nativo (Cunardo), at about 426 m. The red and white signs for waymarked path 477 start here.": "Parti dal Ponte Nativo (Cunardo), a circa 426 m. Qui partono i segnavia bianco-rossi del sentiero 477.",
   "Follow the signs for waymarked path 477 past Crocifisso, Laghetto Ponte Nativo, Cascine Serra and Beata Vergine di Caravaggio to Chiesa Sant'Onofrio Eremita. Come back the same way.": "Segui i segnavia del sentiero 477 passando per Crocifisso, Laghetto Ponte Nativo, Cascine Serra e Beata Vergine di Caravaggio fino alla Chiesa Sant'Onofrio Eremita. Torna per la stessa via.",
   "Waymarked path 477 signs at Ponte Nativo; Crocifisso; Laghetto Ponte Nativo; Cascine Serra; Beata Vergine di Caravaggio; Chiesa Sant'Onofrio Eremita; back the same way.": "Segnavia del sentiero 477 al Ponte Nativo; Crocifisso; Laghetto Ponte Nativo; Cascine Serra; Beata Vergine di Caravaggio; Chiesa Sant'Onofrio Eremita; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lago di Ghirla, near the walk": "Il Lago di Ghirla, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Le Châtelard, Albertville, where the waymarked path starts": "Le Châtelard, Albertville, dove parte il sentiero segnato",
-  "Route map of Le Palatieux from Le Châtelard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Le Châtelard a Le Palatieux: il tracciato e la salita, disegnati da ORMA",
+  "Houses among trees and orchards with a long mountain ridge behind under a blue sky": "Case tra alberi e frutteti con una lunga cresta di montagne sullo sfondo sotto il cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Le Châtelard (Albertville), at about 704 m. The yellow waymarks for the waymarked path start here.": "Parti da Le Châtelard (Albertville), a circa 704 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Les Garzons, La Combaz and Bettecu to Le Palatieux. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Les Garzons, La Combaz e Bettecu fino a Le Palatieux. Torna per la stessa via.",
   "The waymarked path signs at Le Châtelard; Les Garzons; La Combaz; Bettecu; Le Palatieux; back the same way.": "Segnavia del sentiero segnato a Le Châtelard; Les Garzons; La Combaz; Bettecu; Le Palatieux; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Farette above Albertville, near the walk": "La borgata di Farette sopra Albertville, vicino al percorso"
 });

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Mountain path through woods and meadows": "Sentiero di montagna tra boschi e prati",
   "The car park at Petrella Liri": "Il parcheggio di Petrella Liri",
-  "Route map of Sella Girifalco from Petrella Liri: its line and its climb, drawn by ORMA": "Mappa del percorso Sella Girifalco da Petrella Liri: il tracciato e la salita, disegnati da ORMA",
+  "A row of houses sits on a wooded slope below a rocky mountainside.": "Una fila di case su un pendio boscoso sotto un versante roccioso.",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at the car park at Petrella Liri (about 1,095 m), where CAI path 576 begins.": "Parti dal parcheggio di Petrella Liri (circa 1.095 m), dove inizia il sentiero CAI 576.",
   "Follow the red and white signs for CAI path 576 towards Sella Girifalco. On the way the path passes Chiesa di San Giovanni after about 0.5 km and Monte Arunzo after about 3.1 km. It reaches Sella Girifalco (about 1,108 m) after 6.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 576 in direzione della Sella Girifalco. Lungo il percorso il sentiero passa per la Chiesa di San Giovanni dopo circa 0,5 km e per il Monte Arunzo dopo circa 3,1 km. Arriva alla Sella Girifalco (circa 1.108 m) dopo 6,4 km. Torna per la stessa via.",
   "CAI 576 signs from Petrella Liri; past Chiesa di San Giovanni; past Monte Arunzo; on to Sella Girifalco; back the same way.": "Segnavia CAI 576 da Petrella Liri; oltre la Chiesa di San Giovanni; oltre il Monte Arunzo; fino alla Sella Girifalco; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Pagliara dei Marsi, near the walk": "La frazione di Pagliara dei Marsi, vicino al percorso"
 });

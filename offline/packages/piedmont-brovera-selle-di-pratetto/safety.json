@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.644726,
     "lng": 8.062457,
-    "label": "Brovera, Tavigliano, where waymarked path L64 starts"
+    "label": "Selle di Pratetto, Tavigliano, where waymarked path L64 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Selle di Pratetto from Brovera": "Da Brovera a Selle di Pratetto",
-    "Brovera, Tavigliano, where waymarked path L64 starts": "Brovera, Tavigliano, dove parte il sentiero L64",
+    "Selle di Pratetto to the path L71 junction near Cascina Monduro": "Da Selle di Pratetto al bivio col sentiero L71 presso Cascina Monduro",
+    "Selle di Pratetto, Tavigliano, where waymarked path L64 starts": "Selle di Pratetto, Tavigliano, dove parte il sentiero L64",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

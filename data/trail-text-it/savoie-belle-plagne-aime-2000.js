@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Belle Plagne, La Plagne-Tarentaise, where the waymarked path starts": "Belle Plagne, La Plagne-Tarentaise, dove parte il sentiero segnato",
-  "Route map of Aime 2000 from Belle Plagne: its line and its climb, drawn by ORMA": "Mappa del percorso Da Belle Plagne ad Aime 2000: il tracciato e la salita, disegnati da ORMA",
+  "Pink alpine roses bloom in front of conifers and a pointed green mountain": "Rododendri rosa in fiore davanti a conifere e a una montagna verde e appuntita",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Belle Plagne (La Plagne-Tarentaise), at about 2,065 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Belle Plagne (La Plagne-Tarentaise), a circa 2.065 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Réservoir d'altitude Plagne Centre to Aime 2000. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Réservoir d'altitude Plagne Centre fino ad Aime 2000. Torna per la stessa via.",
   "The waymarked path signs at Belle Plagne; Réservoir d'altitude Plagne Centre; Aime 2000; back the same way.": "Segnavia del sentiero segnato a Belle Plagne; Réservoir d'altitude Plagne Centre; Aime 2000; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Alpine roses and the Mont Saint-Jacques near Belle Plagne, near the walk": "Rododendri e il Mont Saint-Jacques nei dintorni di Belle Plagne, vicino al percorso"
 });

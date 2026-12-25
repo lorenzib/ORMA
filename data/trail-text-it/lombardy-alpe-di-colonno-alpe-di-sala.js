@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Alpe di Colonno, Colonno, where the waymarked path starts": "Alpe di Colonno, Colonno, dove parte il sentiero segnato",
-  "Route map of Alpe di Sala from Alpe di Colonno: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe di Colonno all’Alpe di Sala: il tracciato e la salita, disegnati da ORMA",
+  "A rounded mountain with bare upper slopes and woods below, seen through branches": "Una montagna tondeggiante con pendii alti spogli e boschi più in basso, vista tra i rami",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe di Colonno (Colonno), at about 1,302 m. The red and white signs for the waymarked path start here.": "Parti dall’Alpe di Colonno (Colonno), a circa 1.302 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Alpe di Sala. Come back the same way.": "Segui i segnavia del sentiero segnato fino all’Alpe di Sala. Torna per la stessa via.",
   "The waymarked path signs at Alpe di Colonno; Alpe di Sala; back the same way.": "Segnavia del sentiero segnato all’Alpe di Colonno; Alpe di Sala; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Cima della Duaria seen from Garbagno, near the walk": "La Cima della Duaria vista da Garbagno, vicino al percorso"
 });

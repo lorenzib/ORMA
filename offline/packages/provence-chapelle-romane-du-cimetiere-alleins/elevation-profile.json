@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-chapelle-romane-du-cimetiere-alleins",
+  "distanceKm": 10,
+  "ascentM": 319,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 158
+    },
+    {
+      "km": 0.8,
+      "elev": 197
+    },
+    {
+      "km": 1.5,
+      "elev": 247
+    },
+    {
+      "km": 2.3,
+      "elev": 326
+    },
+    {
+      "km": 3.1,
+      "elev": 366
+    },
+    {
+      "km": 3.8,
+      "elev": 353
+    },
+    {
+      "km": 4.6,
+      "elev": 293
+    },
+    {
+      "km": 5.2,
+      "elev": 270
+    },
+    {
+      "km": 6,
+      "elev": 340
+    },
+    {
+      "km": 6.7,
+      "elev": 370
+    },
+    {
+      "km": 7.5,
+      "elev": 317
+    },
+    {
+      "km": 8.3,
+      "elev": 287
+    },
+    {
+      "km": 9,
+      "elev": 225
+    },
+    {
+      "km": 9.8,
+      "elev": 172
+    },
+    {
+      "km": 10,
+      "elev": 158
+    }
+  ]
+}

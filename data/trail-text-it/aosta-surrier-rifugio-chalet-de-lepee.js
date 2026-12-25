@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Surrier, Valgrisenche, where waymarked path 9A starts": "Surrier, Valgrisenche, dove parte il sentiero 9A",
-  "Route map of Rifugio Chalet de L’Épée from Surrier: its line and its climb, drawn by ORMA": "Mappa del percorso Da Surrier al Rifugio Chalet de L’Épée: il tracciato e la salita, disegnati da ORMA",
+  "A stream winds down a green valley towards a lake between wooded mountains": "Un torrente scende serpeggiando in una valle verde verso un lago tra montagne boscose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Surrier (Valgrisenche), at about 1,798 m; there is a car park. The red and white signs for waymarked path 9A start here.": "Parti da Surrier (Valgrisenche), a circa 1.798 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 9A.",
   "Follow the signs for waymarked path 9A past Alpe Monte Forclaz and L'Épée to Rifugio Chalet de L’Épée. Come back the same way.": "Segui i segnavia del sentiero 9A passando per Alpe Monte Forclaz e L'Épée fino al Rifugio Chalet de L’Épée. Torna per la stessa via.",
   "Waymarked path 9A signs at Surrier; Alpe Monte Forclaz; L'Épée; Rifugio Chalet de L’Épée; back the same way.": "Segnavia del sentiero 9A a Surrier; Alpe Monte Forclaz; L'Épée; Rifugio Chalet de L’Épée; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The valley of Valgrisenche with its lake in the distance, near the walk": "La Valgrisenche con il lago in lontananza, vicino al percorso"
 });

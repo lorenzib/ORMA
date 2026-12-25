@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Nicolò, Valfurva, where waymarked path 553 starts": "San Nicolò, Valfurva, dove parte il sentiero 553",
-  "Route map of Chiesa di Sant'Antonio from San Nicolò: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Nicolò alla Chiesa di Sant'Antonio: il tracciato e la salita, disegnati da ORMA",
+  "A shallow stream runs over stones between green banks, with a few houses below a wooded mountain.": "Un torrente poco profondo scorre tra i sassi e le rive verdi, con alcune case sotto una montagna boscosa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Nicolò (Valfurva), at about 1,331 m. The red and white signs for waymarked path 553 start here.": "Parti da San Nicolò (Valfurva), a circa 1.331 m. Qui partono i segnavia bianco-rossi del sentiero 553.",
   "Follow the signs for waymarked path 553 past Piazzo and Sant'Antonio to Chiesa di Sant'Antonio. Come back the same way.": "Segui i segnavia del sentiero 553 passando per Piazzo e Sant'Antonio fino alla Chiesa di Sant'Antonio. Torna per la stessa via.",
   "Waymarked path 553 signs at San Nicolò; Piazzo; Sant'Antonio; Chiesa di Sant'Antonio; back the same way.": "Segnavia del sentiero 553 a San Nicolò; Piazzo; Sant'Antonio; Chiesa di Sant'Antonio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Frodolfo stream at Sant’Antonio in Valfurva, near the walk": "Il torrente Frodolfo a Sant’Antonio in Valfurva, vicino al percorso"
 });

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 100 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 100 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Vendrogno, Bellano, where waymarked path 679 starts": "Vendrogno, Bellano, dove parte il sentiero 679",
-  "Route map of Chiesetta di San Girolamo from Vendrogno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vendrogno alla Chiesetta di San Girolamo: il tracciato e la salita, disegnati da ORMA",
+  "A leaf-strewn path climbs through trees, with houses in the sun beyond": "Un sentiero coperto di foglie sale tra gli alberi, con case al sole poco oltre",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vendrogno (Bellano), at about 748 m; there is a car park. The red and white signs for waymarked path 679 start here.": "Parti da Vendrogno (Bellano), a circa 748 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 679.",
   "Follow the signs for waymarked path 679 past Chiesa di Sant'Antonio Abate, Cortegasa, Oratorio di San Grato and Camaggiore to Chiesetta di San Girolamo. Come back the same way.": "Segui i segnavia del sentiero 679 passando per Chiesa di Sant'Antonio Abate, Cortegasa, Oratorio di San Grato e Camaggiore fino alla Chiesetta di San Girolamo. Torna per la stessa via.",
   "Waymarked path 679 signs at Vendrogno; Chiesa di Sant'Antonio Abate; Cortegasa; Oratorio di San Grato; Camaggiore; Chiesetta di San Girolamo; back the same way.": "Segnavia del sentiero 679 a Vendrogno; Chiesa di Sant'Antonio Abate; Cortegasa; Oratorio di San Grato; Camaggiore; Chiesetta di San Girolamo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path at Camaggiore, near the walk": "Il sentiero a Camaggiore, vicino al percorso"
 });

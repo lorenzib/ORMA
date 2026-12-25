@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Sambrà, Boccioleto, where waymarked path 373 starts": "Sambrà, Boccioleto, dove parte il sentiero 373",
-  "Route map of Alpe Scalvai from Sambrà: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sambrà all’Alpe Scalvai: il tracciato e la salita, disegnati da ORMA",
+  "Old stone and timber houses line a wooded slope above a stony stream bed.": "Vecchie case in pietra e legno su un pendio boscoso sopra il greto sassoso di un torrente.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Sambrà (Boccioleto), at about 715 m. The red and white signs for waymarked path 373 start here.": "Parti da Sambrà (Boccioleto), a circa 715 m. Qui partono i segnavia bianco-rossi del sentiero 373.",
   "Follow the signs for waymarked path 373 past Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento and Alpe In Leu to Alpe Scalvai. Come back the same way.": "Segui i segnavia del sentiero 373 passando per Cappella di San Gaudenzio, Santissimo Crocifisso, Alpe Sparavento e Alpe In Leu fino all’Alpe Scalvai. Torna per la stessa via.",
   "Waymarked path 373 signs at Sambrà; Cappella di San Gaudenzio; Santissimo Crocifisso; Alpe Sparavento; Alpe In Leu; Alpe Scalvai; back the same way.": "Segnavia del sentiero 373 a Sambrà; Cappella di San Gaudenzio; Santissimo Crocifisso; Alpe Sparavento; Alpe In Leu; Alpe Scalvai; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hamlet of Piaggiogna Inferiore, near the walk": "La frazione di Piaggiogna Inferiore, vicino al percorso"
 });

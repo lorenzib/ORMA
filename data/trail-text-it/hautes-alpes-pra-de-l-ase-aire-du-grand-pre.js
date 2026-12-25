@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Aire du Grand Pré, Chorges, where the waymarked path starts": "Aire du Grand Pré, Chorges, dove parte il sentiero segnato",
-  "Route map of Pra de l'Ase from Aire du Grand Pré: its line and its climb, drawn by ORMA": "Mappa del percorso Da Aire du Grand Pré al Pra de l'Ase: il tracciato e la salita, disegnati da ORMA",
+  "A curved pebble beach meets a calm lake with mountains behind under a cloudy sky.": "Una spiaggia di ciottoli curva su un lago calmo, con montagne sullo sfondo sotto un cielo nuvoloso.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Aire du Grand Pré (Chorges), at about 786 m. The yellow waymarks for the waymarked path start here.": "Parti da Aire du Grand Pré (Chorges), a circa 786 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Pra de l'Ase. The path keeps roughly level to Pra de l'Ase, at about 782 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Pra de l'Ase. Il percorso resta più o meno in quota fino al Pra de l'Ase, a circa 782 m. Torna per la stessa via.",
   "The waymarked path signs at Aire du Grand Pré; Pra de l'Ase; back the same way.": "Segnavia del sentiero segnato ad Aire du Grand Pré; Pra de l'Ase; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lake shore at Chorges, near the walk": "La riva del lago a Chorges, vicino al percorso"
 });

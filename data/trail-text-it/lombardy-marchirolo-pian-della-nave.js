@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Marchirolo, where waymarked path 412C starts": "Marchirolo, dove parte il sentiero 412C",
-  "Route map of Pian della Nave from Marchirolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Marchirolo al Pian della Nave: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills in early spring colours with a wide valley and a mountain beyond": "Colline boscose nei colori di inizio primavera, con un’ampia valle e una montagna oltre",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Marchirolo, at about 509 m. The red and white signs for waymarked path 412C start here.": "Parti da Marchirolo, a circa 509 m. Qui partono i segnavia bianco-rossi del sentiero 412C.",
   "Follow the signs for waymarked path 412C past Chiesa di San Francesco d'Assisi, Chiesa di San Martino, Chiesa di San Paolo and Colle della Nave to Pian della Nave. Come back the same way.": "Segui i segnavia del sentiero 412C passando per Chiesa di San Francesco d'Assisi, Chiesa di San Martino, Chiesa di San Paolo e Colle della Nave fino al Pian della Nave. Torna per la stessa via.",
   "Waymarked path 412C signs at Marchirolo; Chiesa di San Francesco d'Assisi; Chiesa di San Martino; Chiesa di San Paolo; Colle della Nave; Pian della Nave; back the same way.": "Segnavia del sentiero 412C a Marchirolo; Chiesa di San Francesco d'Assisi; Chiesa di San Martino; Chiesa di San Paolo; Colle della Nave; Pian della Nave; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The view from the top of Monte La Nave, near the walk": "La vista dalla vetta del Monte La Nave, vicino al percorso"
 });

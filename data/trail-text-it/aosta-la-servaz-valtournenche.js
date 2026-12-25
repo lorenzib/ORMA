@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "La Servaz, Valtournenche, where waymarked path 33 starts": "La Servaz, Valtournenche, dove parte il sentiero 33",
-  "Route map of Valtournenche from La Servaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Servaz a Valtournenche: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone and wood houses on a steep slope surrounded by trees.": "Un gruppo di case in pietra e legno su un pendio ripido, circondato dagli alberi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Servaz (Valtournenche), at about 1,503 m. The red and white signs for waymarked path 33 start here.": "Parti da La Servaz (Valtournenche), a circa 1.503 m. Qui partono i segnavia bianco-rossi del sentiero 33.",
   "Follow the signs for waymarked path 33 past Fontaney, Le Crou-Dessus, La Murenche and Champcartanaz to Valtournenche. Come back the same way.": "Segui i segnavia del sentiero 33 passando per Fontaney, Le Crou-Dessus, La Murenche e Champcartanaz fino a Valtournenche. Torna per la stessa via.",
   "Waymarked path 33 signs at La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; back the same way.": "Segnavia del sentiero 33 a La Servaz; Fontaney; Le Crou-Dessus; La Murenche; Champcartanaz; Valtournenche; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
   "Fontaine Abbé Amé Gorret": "Fontana dell'abbé Amé Gorret",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Old houses of Paquier in Valtournenche, near the walk": "Le vecchie case di Paquier a Valtournenche, vicino al percorso"
 });

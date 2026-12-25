@@ -4355,13 +4355,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Alpe Farfossa",
+   "name": "Colle di Cortano",
    "parking": false
   },
   "dest": {
-   "name": "Colle di Cortano",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path VP4 junction near Alpe Montepiano",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero VP4 presso Alpe Montepiano"
   },
   "via": [
    {
@@ -4403,15 +4403,16 @@
   "e1": 699,
   "src": "survey:CAI",
   "id": "piedmont-alpe-farfossa-colle-di-cortano",
-  "slug": "colle-di-cortano-from-alpe-farfossa",
-  "area": "Alpe Farfossa – Colle di Cortano (Armeno)",
+  "slug": "colle-di-cortano-to-path-vp4-junction-near-alpe-montepiano",
+  "area": "Colle di Cortano – path VP4 junction near Alpe Montepiano (Armeno)",
   "valley": "Lago d'Orta",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Colle di Cortano to the path VP4 junction near Alpe Montepiano"
  },
  {
   "rel": 16682140,

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-les-bruyeres-arboretum",
+  "distanceKm": 2.4,
+  "ascentM": 28,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1003
+    },
+    {
+      "km": 0.2,
+      "elev": 999
+    },
+    {
+      "km": 0.3,
+      "elev": 997
+    },
+    {
+      "km": 0.4,
+      "elev": 998
+    },
+    {
+      "km": 0.6,
+      "elev": 999
+    },
+    {
+      "km": 0.7,
+      "elev": 1006
+    },
+    {
+      "km": 0.9,
+      "elev": 1008
+    },
+    {
+      "km": 1.1,
+      "elev": 1031
+    },
+    {
+      "km": 1.2,
+      "elev": 1031
+    },
+    {
+      "km": 1.3,
+      "elev": 1029
+    },
+    {
+      "km": 1.5,
+      "elev": 1008
+    },
+    {
+      "km": 1.6,
+      "elev": 1006
+    },
+    {
+      "km": 1.8,
+      "elev": 999
+    },
+    {
+      "km": 2,
+      "elev": 998
+    },
+    {
+      "km": 2.2,
+      "elev": 1000
+    },
+    {
+      "km": 2.3,
+      "elev": 1002
+    },
+    {
+      "km": 2.4,
+      "elev": 1003
+    }
+  ]
+}

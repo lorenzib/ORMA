@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Rebrun, Vars, where the waymarked path starts": "Rebrun, Vars, dove parte il sentiero segnato",
-  "Route map of Combe Chauvet from Rebrun: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rebrun alla Combe Chauvet: il tracciato e la salita, disegnati da ORMA",
+  "A small wooden boardwalk crosses wet grass among conifers in the sun.": "Una passerella di legno attraversa l’erba umida tra le conifere al sole.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rebrun (Vars), at about 1,950 m. The yellow waymarks for the waymarked path start here.": "Parti da Rebrun (Vars), a circa 1.950 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Combe Chauvet. The path climbs about 90 m to Combe Chauvet, at about 2,039 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino alla Combe Chauvet. Si sale di circa 90 m fino alla Combe Chauvet, a circa 2.039 m. Torna per la stessa via.",
   "The waymarked path signs at Rebrun; Combe Chauvet; back the same way.": "Segnavia del sentiero segnato a Rebrun; Combe Chauvet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path along the Rebrun stream at Vars, near the walk": "Il sentiero lungo il torrente di Rebrun a Vars, vicino al percorso"
 });

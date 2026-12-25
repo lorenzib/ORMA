@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path": "Sentiero nel bosco",
   "The car park at Tremonti": "Il parcheggio di Tremonti",
-  "Route map of Chiesetta di San Quirico from Tremonti: its line and its climb, drawn by ORMA": "Mappa del percorso Chiesetta di San Quirico da Tremonti: il tracciato e la salita, disegnati da ORMA",
+  "A small village sits in a gap between two rocky, wooded mountains under a blue sky": "Un piccolo paese in una sella tra due montagne rocciose e boscose sotto il cielo azzurro",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Tremonti (about 1,103 m), where CAI path 518A begins.": "Parti dal parcheggio di Tremonti (circa 1.103 m), dove inizia il sentiero CAI 518A.",
   "Follow the red and white signs for CAI path 518A towards Chiesetta di San Quirico. On the way the path passes Chiesetta degli Alpini after about 2.4 km and Area Picnic after about 2.8 km. It reaches Chiesetta di San Quirico (about 1,065 m) after 3.1 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 518A in direzione della Chiesetta di San Quirico. Lungo il percorso il sentiero passa per la Chiesetta degli Alpini dopo circa 2,4 km e per Area Picnic dopo circa 2,8 km. Arriva alla Chiesetta di San Quirico (circa 1.065 m) dopo 3,1 km. Torna per la stessa via.",
   "CAI 518A signs from Tremonti; past Chiesetta degli Alpini; past Area Picnic; on to Chiesetta di San Quirico; back the same way.": "Segnavia CAI 518A da Tremonti; oltre la Chiesetta degli Alpini; oltre Area Picnic; fino alla Chiesetta di San Quirico; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tremonti in its gap between two mountains, near the walk": "Tremonti nella sella tra due montagne, vicino al percorso"
 });

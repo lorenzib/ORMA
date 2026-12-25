@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Zambla Bassa, Oltre il Colle, where waymarked path H29 starts": "Zambla Bassa, Oltre il Colle, dove parte il sentiero H29",
-  "Route map of Cappella Forcella from Zambla Bassa: its line and its climb, drawn by ORMA": "Mappa del percorso Da Zambla Bassa alla Cappella Forcella: il tracciato e la salita, disegnati da ORMA",
+  "Green meadows with stone farm buildings and woodland lie below a rocky mountain with patches of snow": "Prati verdi con cascine di pietra e boschi sotto una montagna rocciosa con chiazze di neve",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Zambla Bassa (Oltre il Colle), at about 1,049 m. The red and white signs for waymarked path H29 start here.": "Parti da Zambla Bassa (Oltre il Colle), a circa 1.049 m. Qui partono i segnavia bianco-rossi del sentiero H29.",
   "Follow the signs for waymarked path H29 past Chiesa di Santa Lucia to Cappella Forcella. Come back the same way.": "Segui i segnavia del sentiero H29 passando per Chiesa di Santa Lucia fino alla Cappella Forcella. Torna per la stessa via.",
   "Waymarked path H29 signs at Zambla Bassa; Chiesa di Santa Lucia; Cappella Forcella; back the same way.": "Segnavia del sentiero H29 a Zambla Bassa; Chiesa di Santa Lucia; Cappella Forcella; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Alben seen between Zambla and Plaza Arera, near the walk": "Il Monte Alben visto tra Zambla e Plaza Arera, vicino al percorso"
 });

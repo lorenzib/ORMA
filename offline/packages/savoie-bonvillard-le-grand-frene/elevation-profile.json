@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-bonvillard-le-grand-frene",
+  "distanceKm": 3,
+  "ascentM": 96,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1345
+    },
+    {
+      "km": 0.2,
+      "elev": 1341
+    },
+    {
+      "km": 0.5,
+      "elev": 1332
+    },
+    {
+      "km": 0.7,
+      "elev": 1351
+    },
+    {
+      "km": 0.9,
+      "elev": 1362
+    },
+    {
+      "km": 1.1,
+      "elev": 1387
+    },
+    {
+      "km": 1.4,
+      "elev": 1395
+    },
+    {
+      "km": 1.5,
+      "elev": 1415
+    },
+    {
+      "km": 1.6,
+      "elev": 1407
+    },
+    {
+      "km": 1.8,
+      "elev": 1389
+    },
+    {
+      "km": 2,
+      "elev": 1375
+    },
+    {
+      "km": 2.3,
+      "elev": 1340
+    },
+    {
+      "km": 2.5,
+      "elev": 1337
+    },
+    {
+      "km": 2.6,
+      "elev": 1322
+    },
+    {
+      "km": 2.7,
+      "elev": 1334
+    },
+    {
+      "km": 2.9,
+      "elev": 1343
+    },
+    {
+      "km": 3,
+      "elev": 1345
+    }
+  ]
+}

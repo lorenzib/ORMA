@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Saint-Jacques-des-Allemands, Ayas, where waymarked path 4A starts": "Saint-Jacques-des-Allemands, Ayas, dove parte il sentiero 4A",
-  "Route map of Alpe Tournalin Inferiore from Saint-Jacques-des-Allemands: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Jacques-des-Allemands all’Alpe Tournalin Inferiore: il tracciato e la salita, disegnati da ORMA",
+  "A mountain valley with dense green forest and rocky peaks under a cloudy sky": "Una valle di montagna con fitti boschi verdi e cime rocciose sotto un cielo nuvoloso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Saint-Jacques-des-Allemands (Ayas), at about 1,698 m; there is a car park. The red and white signs for waymarked path 4A start here.": "Parti da Saint-Jacques-des-Allemands (Ayas), a circa 1.698 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 4A.",
   "Follow the signs for waymarked path 4A past Les Péyoz, Les Droles, Alpe Nannaz Inferiore and Alpe Giardin to Alpe Tournalin Inferiore. Come back the same way.": "Segui i segnavia del sentiero 4A passando per Les Péyoz, Les Droles, Alpe Nannaz Inferiore e Alpe Giardin fino all’Alpe Tournalin Inferiore. Torna per la stessa via.",
   "Waymarked path 4A signs at Saint-Jacques-des-Allemands; Les Péyoz; Les Droles; Alpe Nannaz Inferiore; Alpe Giardin; Alpe Tournalin Inferiore; back the same way.": "Segnavia del sentiero 4A a Saint-Jacques-des-Allemands; Les Péyoz; Les Droles; Alpe Nannaz Inferiore; Alpe Giardin; Alpe Tournalin Inferiore; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Vallone delle Cime Bianche, near the walk": "Il Vallone delle Cime Bianche, vicino al percorso"
 });

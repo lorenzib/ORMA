@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-bourg-menu-serre-de-la-terre",
+  "distanceKm": 3.2,
+  "ascentM": 127,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1037
+    },
+    {
+      "km": 0.3,
+      "elev": 1054
+    },
+    {
+      "km": 0.5,
+      "elev": 1061
+    },
+    {
+      "km": 0.7,
+      "elev": 1060
+    },
+    {
+      "km": 1,
+      "elev": 1071
+    },
+    {
+      "km": 1.2,
+      "elev": 1125
+    },
+    {
+      "km": 1.5,
+      "elev": 1145
+    },
+    {
+      "km": 1.6,
+      "elev": 1165
+    },
+    {
+      "km": 1.7,
+      "elev": 1158
+    },
+    {
+      "km": 1.9,
+      "elev": 1128
+    },
+    {
+      "km": 2.2,
+      "elev": 1086
+    },
+    {
+      "km": 2.4,
+      "elev": 1070
+    },
+    {
+      "km": 2.7,
+      "elev": 1067
+    },
+    {
+      "km": 2.9,
+      "elev": 1054
+    },
+    {
+      "km": 3.2,
+      "elev": 1037
+    }
+  ]
+}

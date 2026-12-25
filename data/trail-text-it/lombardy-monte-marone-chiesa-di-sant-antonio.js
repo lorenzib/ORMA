@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Monte Marone, Marone, where CAI path 264A starts": "Monte Marone, Marone, dove parte il sentiero CAI 264A",
-  "Route map of Chiesa di Sant'Antonio from Monte Marone: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Monte Marone alla Chiesa di Sant'Antonio: il tracciato e la salita, disegnati da ORMA",
+  "Pale earth pillars, some capped with boulders, rise from a green wooded valley.": "Pilastri di terra chiara, alcuni con un masso in cima, spuntano da una valle verde e boscosa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Monte Marone (Marone), at about 366 m. The red and white signs for CAI path 264A start here.": "Parti dal Monte Marone (Marone), a circa 366 m. Qui partono i segnavia bianco-rossi del sentiero CAI 264A.",
   "Follow the signs for CAI path 264A to Chiesa di Sant'Antonio. Come back the same way.": "Segui i segnavia del sentiero CAI 264A fino alla Chiesa di Sant'Antonio. Torna per la stessa via.",
   "CAI path 264A signs at Monte Marone; Chiesa di Sant'Antonio; back the same way.": "Segnavia del sentiero CAI 264A al Monte Marone; Chiesa di Sant'Antonio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Earth pyramids near Lake Iseo, near the walk": "Le piramidi di terra vicino al Lago d’Iseo, vicino al percorso"
 });
