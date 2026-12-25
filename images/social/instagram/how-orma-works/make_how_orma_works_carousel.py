@@ -31,9 +31,9 @@ def card_two() -> Image.Image:
     image = slide(2)
     eyebrow(image, 180, "STEP ONE · YOUR DOG")
     draw_profile_panel(image)
-    y = write(image, 756, "Tell us who is walking", heading(74), 80)
-    y = write(image, y + 22, "Create a profile once with your dog’s fitness, age, health and build.", body(39), 52)
-    write(image, y + 28, "Those details shape every match score across ORMA.", heading(50), 57)
+    y = write(image, 756, "Who’s on the other end of the lead?", heading(66), 72)
+    y = write(image, y + 22, "The marathon runner? The pup with big ideas? The old friend who still wants to come? Tell us their fitness, age, health and build.", body(39), 52)
+    write(image, y + 28, "We carry that into every match.", heading(50), 57)
     return image
 
 
@@ -43,40 +43,40 @@ def card_three() -> Image.Image:
     # Mittlerer Rundweg am Karer See (osm-19974724), which trail-level.js rates Moderate.
     photo_in(image, IMAGES / "trails" / "osm-19974724-ewxarw0prqxi8gcwumxt.jpg", (LEFT, TOP, RIGHT, 700), anchor=0.85)
     pill(image, (118, 628), "Trail level: Moderate", SAGE_DIM, INK, size=26)
-    y = write(image, 756, "We score the trail itself", heading(74), 80)
+    y = write(image, 756, "Then we read the mountain", heading(74), 80)
     y = write(
         image, y + 22,
-        "Terrain, exposure and hazards set the trail level. Distance, climb, descents, heat, shade and water add the detail.",
+        "Steep ground, drops and scree set the trail level. Distance, climb, heat, shade and water hint at how the day will feel under their paws.",
         body(38), 50,
     )
-    write(image, y + 28, "The trail level stays the same for every dog.", heading(50), 57)
+    write(image, y + 28, "The level is the same for every dog. The day isn’t.", heading(50), 57)
     return image
 
 
 def card_four() -> Image.Image:
     image = slide(4)
     eyebrow(image, 300, "STEP THREE · THE MATCH")
-    y = write(image, 370, "One level for the mountain. One match for your dog.", heading(82), 88)
+    y = write(image, 370, "One mountain.\nOne dog.\nOne match.", heading(82), 88)
     y = write(
         image, y + 36,
-        "We compare each route with your dog’s fitness, age, health and build to show a personalised match percentage and the cautions behind it.",
+        "We set the route beside your dog’s fitness, age, health and build, then show you a match percentage and the cautions behind it.",
         body(41), 55,
     )
-    write(image, y + 44, "Nothing hidden.", heading(58), 64)
+    write(image, y + 44, "You see what we see.", heading(58), 64)
     return image
 
 
 def card_five() -> Image.Image:
     image = slide(5)
     eyebrow(image, 290, "WHAT THE SCORE MEANS")
-    y = write(image, 360, "Clarity, not certainty", heading(82), 88)
+    y = write(image, 360, "A good partner tells you what they don’t know", heading(74), 80)
     y = write(
         image, y + 34,
-        "Verified trails can earn the strongest match. Imported or incomplete routes are capped until we know more.",
+        "If we haven’t finished checking a route, its match is held back until we know more.",
         body(40), 53,
     )
-    y = write(image, y + 26, "A blank answer about your dog never counts for or against a trail.", body(40), 53)
-    write(image, y + 44, "The score surfaces risks early. The decision is always yours.", heading(56), 63)
+    y = write(image, y + 26, "If you leave an answer about your dog blank, it never counts for or against a trail.", body(40), 53)
+    write(image, y + 44, "The score is a guide, not a guarantee. When in doubt, choose the gentler trail.", heading(54), 61)
     return image
 
 
@@ -99,23 +99,23 @@ def card_six() -> Image.Image:
     draw_trail_card(image)
     write(
         image, TOP + 50,
-        "Search a valley or browse our collections. Compare distance, terrain, shade, water and the match for your dog.",
+        "Pick a valley. Compare distance, climb, shade, water and the match for your dog.",
         body(39), 54, width=460,
     )
     y = write(
         image, 840,
-        "Know the trail. Understand the match. Choose the walk that feels right for both of you.",
-        heading(61), 68,
+        "Lace up. Clip the lead. Go at their pace.",
+        heading(80), 86,
     )
-    write_right(image, y + 32, "Start at app-orma.com  →")
+    write_right(image, y + 32, "Find your walk at app-orma.com  →")
     return image
 
 
 def main() -> None:
     cover = cover_slide(
         "HOW ORMA WORKS",
-        "A trail match built around your dog",
-        "A clearer way to understand the mountain before you set out.",
+        "Same trail.\nTwo dogs.\nTwo different days.",
+        "Here is how ORMA helps you find the walk that fits yours.",
     )
     slides = [cover, card_two(), card_three(), card_four(), card_five(), card_six()]
     save_carousel(slides, ROOT / "export", "orma-how-it-works", "orma-how-it-works-sequence.png")

@@ -18,38 +18,39 @@ The logo and colours come from `images/brand/` and `styles.css` through
 
 | Slide | Claim | Source |
 |---|---|---|
-| 1 | The personalised trail guide for dogs and their humans | Site footer, `about.html` |
-| 2 | Born in the Dolomites, Tre Cime, "shaped my life and inspired our mission" | `about.html`, Our story |
-| 3 | Growing up hiking with Freddy, a terrier cross | `about.html`, Our story ("terrier mix") |
-| 4 | The route must adapt to the dog; knowing the terrain first | `about.html`, Our story |
-| 5 | Orma means a footprint, a track, a trace | `about.html`, definition |
+| 1, 3 | Freddy, a terrier cross, set the pace; from whirlwind to careful old dog | `about.html`, Our story ("Learning to match my stride to his") |
+| 2 | Born in the Dolomites; the Tre Cime in the logo | `about.html`, Our story |
+| 4 | The route adapts to the dog, the ground matters more with age | `about.html`, Our story; `how-scoring-works.html`, rules on drops, steepness and descents |
+| 5 | Orma means a footprint, a trace | `about.html`, definition |
 | 6 | More than 4,600 verified dog walks | 4,659 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (4,696 walks in all) |
-| 6 | A walk is never just a walk; signed "Freddy's human" | `about.html`, Our story |
+| 6 | Across the Alps and beyond | The same files: Italy, France, Switzerland, Austria and Germany, with Liguria, Provence and the Apennines |
+| 6 | Find walks that fit your dog, not just your destination | Lead line chosen by the owner, 25 December 2026 |
 
 ## How ORMA works
 
 | Slide | Claim | Source |
 |---|---|---|
-| 1 | A trail match built around your dog | `how-scoring-works.html`, Two scores |
-| 2 | Fitness, age, health and build shape every match | `how-scoring-works.html`, Step 2; `dog-wizard.js` |
-| 3 | Terrain, exposure and hazards set the level, the same for every dog | `trail-level.js`; `how-scoring-works.html`, Step 1 |
+| 1 | Same trail, two dogs, two different days | `how-scoring-works.html`, Step 3 ("Same trail, two dogs, two scores") |
+| 2 | Fitness, age, health and build go into every match | `how-scoring-works.html`, Step 2; `dog-wizard.js` |
+| 3 | Steep ground, drops and scree set the level, the same for every dog | `trail-level.js`; `how-scoring-works.html`, Step 1 |
 | 3 | Trail level: Moderate, on the photo | Mittlerer Rundweg am Karer See (`osm-19974724`), Moderate in `trail-level.js` |
-| 4 | A match percentage and the cautions behind it; nothing hidden | `how-scoring-works.html`, Step 3 and "Every rule and what it costs" |
-| 5 | Imported or incomplete routes are capped | Held at 80 in `scoring/recommendation-v1.js` |
+| 4 | A match percentage and the cautions behind it | `how-scoring-works.html`, Step 3 and "Every rule and what it costs" |
+| 5 | A route not fully checked is held back | Held at 80 in `scoring/recommendation-v1.js` |
 | 5 | A blank answer never counts for or against a trail | `how-scoring-works.html`, Step 2 |
-| 6 | Search, collections, compare | `browse-trails.html`, `collections.html`, `compare-page.js` |
+| 5 | A guide, not a guarantee; choose the gentler trail | `how-scoring-works.html` |
+| 6 | Compare distance, climb, shade, water and match | `compare-page.js` |
 | 6 | Lago di Carezza Loop: 1.5 km, 21 m climb, 60% shade, water mapped | `lago-carezza` in `data/regions/dolomites-trails.js` |
 
 ## How ORMA assesses a trail
 
 | Slide | Claim | Source |
 |---|---|---|
-| 1, 2 | What we record about a route | `how-scoring-works.html`, Step 1 |
+| 1, 2 | What we record: surface, drops, hazards, shade, water, heat, dog rules | `how-scoring-works.html`, Step 1 |
 | 3 | Easy, Moderate or Demanding, set by the ground alone | `trail-level.js`; `how-scoring-works.html`, Step 1 |
-| 4 | Fitness, age, health and build; what each demand takes off | `how-scoring-works.html`, Steps 2 and 3 |
-| 5 | Held at 80% until path, drops, ground and dog rules are checked | `CRITICAL_CATEGORIES` in `scoring/recommendation-v1.js` |
-| 6 | Verified means checked against recorded sources | `VERIFICATION.md`, Trail tiers; `verified.sources` on each walk |
-| 6 | Reviewed, Imported | `how-scoring-works.html`, How well we know the trail |
+| 4 | Age, joints and a thick coat change the score; what each demand takes off | `how-scoring-works.html`, Step 2 and "Every rule and what it costs" |
+| 5 | No match above 80% until path, drops, ground and dog rules are checked | `CRITICAL_CATEGORIES` in `scoring/recommendation-v1.js` |
+| 6 | Verified means checked against recorded sources, not walked | `VERIFICATION.md`, Trail tiers; `verified.sources` on each walk |
+| 6 | Reviewed, Imported; a guide, not a guarantee | `how-scoring-works.html`, How well we know the trail |
 
 Verified does **not** mean walked. No walk in the data is recorded as walked by
 ORMA, so no slide may say so.

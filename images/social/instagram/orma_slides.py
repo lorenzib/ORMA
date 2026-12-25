@@ -100,7 +100,14 @@ def photo_in(image: Image.Image, path: Path, box: Box, anchor: float = 0.5, radi
 
 def write(image: Image.Image, y: int, text: str, selected: ImageFont.FreeTypeFont, leading: int,
           fill: str = INK, x: int = LEFT, width: int = RIGHT - LEFT) -> int:
-    """Wrap and draw text, and return the y just under it."""
+    """Wrap and draw text, and return the y just under it. A newline starts a new line."""
+    for part in text.split("\n"):
+        y = write_line(image, y, part, selected, leading, fill, x, width)
+    return y
+
+
+def write_line(image: Image.Image, y: int, text: str, selected: ImageFont.FreeTypeFont, leading: int,
+               fill: str, x: int, width: int) -> int:
     draw = ImageDraw.Draw(image)
     line = ""
     for word in text.split():

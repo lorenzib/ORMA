@@ -55,11 +55,11 @@ def card_six() -> Image.Image:
     eyebrow(image, 180, "WHAT WE KNOW, WE LABEL")
     y = write(
         image, draw_labels_panel(image) + 48,
-        "Verified trails are checked against recorded sources, such as a tourist board, a park or a waymarked route. Imported routes stay clearly labelled until we have checked them.",
+        "Verified means checked against recorded sources, such as a tourist board, a park or a waymarked route. It doesn’t mean we have walked it.",
         body(38), 51,
     )
-    y = write(image, y + 34, "The score surfaces risks early. The decision is always yours.", heading(56), 63)
-    write_right(image, y + 32, "Read the methodology at app-orma.com  →", 30)
+    y = write(image, y + 34, "The score is a guide, not a guarantee. When in doubt, choose the gentler trail.", heading(54), 61)
+    write_right(image, y + 32, "See how we score at app-orma.com  →", 30)
     return image
 
 
@@ -67,31 +67,31 @@ def main() -> None:
     slides = [
         cover_slide(
             "HOW ORMA ASSESSES A TRAIL",
-            "Before a trail earns an ORMA score",
-            "We look beyond distance and difficulty to understand what the route asks of a dog.",
+            "What does this trail ask of your dog?",
+            "It is the question we put to every mountain before it gets a score.",
         ),
         picture_slide(
             2, "STEP ONE · THE MOUNTAIN", lambda image: paste_capture(image, "trail-facts.png"),
-            "We assess the trail itself",
-            "Distance, ascent, terrain, exposure and recorded hazards establish the route’s physical demands.",
-            "Shade, water, heat risk and dog-access rules add what matters to a dog.",
+            "First, we read the ground",
+            "Distance and climb are only the start. We look at the surface, the drops and the hazards on record.",
+            "Then what a dog feels first: shade, water and heat. And whether dogs are welcome at all.",
         ),
         picture_slide(
             3, "TWO SCORES ON EVERY TRAIL", lambda image: paste_capture(image, "two-scores.png"),
-            "One level for the mountain",
-            "Every trail is Easy, Moderate or Demanding. The ground alone sets that level, and it stays the same for every dog.",
-            "The personalised match comes next.",
+            "The mountain doesn’t play favourites",
+            "Easy, Moderate or Demanding: the ground alone sets the level, and it is the same for a Chihuahua and a husky.",
+            "What changes is the match.",
         ),
         picture_slide(
             4, "STEP TWO · THE MATCH", lambda image: paste_capture(image, "dog-limits.png"),
-            "Then we ask who is walking",
-            "We compare the route with a dog’s fitness, age, health and build.",
-            "ORMA shows what each demand takes off the score, and the cautions behind it.",
+            "Then we meet your dog",
+            "Young legs, old hips, a thick coat in July. Fitness, age, health and build all change what a climb costs.",
+            "You see what each demand takes off the score, and why.",
         ),
         picture_slide(
             5, "STEP THREE · OUR CONFIDENCE", lambda image: paste_capture(image, "held-at-80.png"),
-            "A score is only as good as its evidence",
-            "Until we have checked the path, drops, ground and dog rules, a match is held at 80%, no matter how perfect it looks.",
+            "In the mountains, honesty comes first",
+            "Until we have checked the path, drops, ground and dog rules, no match goes above 80%, however good it looks.",
             "The missing points are our homework, not your dog’s.",
         ),
         card_six(),
