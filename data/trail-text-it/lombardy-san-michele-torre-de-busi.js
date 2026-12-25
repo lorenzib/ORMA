@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Torre de' Busi, where waymarked path 819 starts": "Torre de' Busi, dove parte il sentiero 819",
-  "Route map of Carenno from Torre de' Busi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Torre de' Busi a Carenno: il tracciato e la salita, disegnati da ORMA",
+  "A narrow grassy path covered in fallen leaves runs through green and yellow woodland": "Uno stretto sentiero erboso coperto di foglie attraversa un bosco verde e giallo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Torre de' Busi, at about 468 m. The red and white signs for waymarked path 819 start here.": "Parti da Torre de' Busi, a circa 468 m. Qui partono i segnavia bianco-rossi del sentiero 819.",
   "Follow the signs for waymarked path 819 past Ceresole to Carenno. Come back the same way.": "Segui i segnavia del sentiero 819 passando per Ceresole fino a Carenno. Torna per la stessa via.",
   "Waymarked path 819 signs at Torre de' Busi; Ceresole; Carenno; back the same way.": "Segnavia del sentiero 819 a Torre de' Busi; Ceresole; Carenno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The start of path 823 at Torre de’ Busi, near the walk": "L’inizio del sentiero 823 a Torre de’ Busi, vicino al percorso"
 });

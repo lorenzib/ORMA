@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 43.974756,
     "lng": 11.494467,
-    "label": "Alpe di Vitigliano, where path 326 starts"
+    "label": "Vitigliano, where path 326 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Alpe di Vitigliano to Vitigliano": "Da Alpe di Vitigliano a Vitigliano",
-    "Alpe di Vitigliano, where path 326 starts": "Alpe di Vitigliano, dove parte il sentiero 326",
+    "Vitigliano to Alpe di Vitigliano": "Da Vitigliano all’Alpe di Vitigliano",
+    "Vitigliano, where path 326 starts": "Vitigliano, dove parte il sentiero 326",
     "About 0.3 km of path 326 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,3 km del sentiero 326 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Cendraro Monte, Lezzeno, where waymarked path 438 starts": "Cendraro Monte, Lezzeno, dove parte il sentiero 438",
-  "Route map of Bocchetta di Lezzeno from Cendraro Monte: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cendraro Monte alla Bocchetta di Lezzeno: il tracciato e la salita, disegnati da ORMA",
+  "Red-roofed houses lie among trees beside a wide blue lake framed by mountains.": "Case dai tetti rossi tra gli alberi in riva a un ampio lago blu incorniciato dalle montagne.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Cendraro Monte (Lezzeno), at about 236 m. The red and white signs for waymarked path 438 start here.": "Parti da Cendraro Monte (Lezzeno), a circa 236 m. Qui partono i segnavia bianco-rossi del sentiero 438.",
   "Follow the signs for waymarked path 438 past Chiesa della Madonna dei Ceppi and I Monti to Bocchetta di Lezzeno. Come back the same way.": "Segui i segnavia del sentiero 438 passando per Chiesa della Madonna dei Ceppi e I Monti fino alla Bocchetta di Lezzeno. Torna per la stessa via.",
   "Waymarked path 438 signs at Cendraro Monte; Chiesa della Madonna dei Ceppi; I Monti; Bocchetta di Lezzeno; back the same way.": "Segnavia del sentiero 438 a Cendraro Monte; Chiesa della Madonna dei Ceppi; I Monti; Bocchetta di Lezzeno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lezzeno along Lake Como, near the walk": "Lezzeno lungo il lago di Como, vicino al percorso"
 });

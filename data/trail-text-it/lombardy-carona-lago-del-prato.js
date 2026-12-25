@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "Via Antonio Locatelli, Carona, where CAI path 210 starts": "Via Antonio Locatelli, Carona, dove parte il sentiero CAI 210",
-  "Route map of Lago del Prato from Via Antonio Locatelli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Via Antonio Locatelli al Lago del Prato: il tracciato e la salita, disegnati da ORMA",
+  "A stream runs through a green valley with scattered trees towards a rocky peak dusted with snow": "Un torrente attraversa una valle verde con alberi sparsi, verso una cima rocciosa spruzzata di neve",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Via Antonio Locatelli (Carona), at about 1,245 m; there is a car park. The red and white signs for CAI path 210 start here.": "Parti da Via Antonio Locatelli (Carona), a circa 1.245 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 210.",
   "Follow the signs for CAI path 210 past Pagliari, Cascata della Val Sambuzza and Il dosso to Lago del Prato. Come back the same way.": "Segui i segnavia del sentiero CAI 210 passando per Pagliari, Cascata della Val Sambuzza e Il dosso fino al Lago del Prato. Torna per la stessa via.",
   "CAI path 210 signs at Via Antonio Locatelli; Pagliari; Cascata della Val Sambuzza; Il dosso; Lago del Prato; back the same way.": "Segnavia del sentiero CAI 210 a Via Antonio Locatelli; Pagliari; Cascata della Val Sambuzza; Il dosso; Lago del Prato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain valley and stream above Carona, near the walk": "Una valle con torrente sopra Carona, vicino al percorso"
 });

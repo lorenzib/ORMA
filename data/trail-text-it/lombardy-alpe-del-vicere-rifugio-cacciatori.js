@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Alpe del Vicerè, Erba, where waymarked path 316 starts": "Alpe del Vicerè, Erba, dove parte il sentiero 316",
-  "Route map of Praa Sciresöö from Alpe del Vicerè: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe del Vicerè a Praa Sciresöö: il tracciato e la salita, disegnati da ORMA",
+  "A wooden footbridge crosses a small stream in a bright green wood.": "Una passerella di legno attraversa un piccolo torrente in un bosco verde brillante.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Alpe del Vicerè (Erba), at about 934 m. The red and white signs for waymarked path 316 start here.": "Parti dall’Alpe del Vicerè (Erba), a circa 934 m. Qui partono i segnavia bianco-rossi del sentiero 316.",
   "Follow the signs for waymarked path 316 to Praa Sciresöö. Come back the same way.": "Segui i segnavia del sentiero 316 fino a Praa Sciresöö. Torna per la stessa via.",
   "Waymarked path 316 signs at Alpe del Vicerè; Praa Sciresöö; back the same way.": "Segnavia del sentiero 316 all’Alpe del Vicerè; Praa Sciresöö; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A wooden bridge over the Bova stream at Erba, near the walk": "Un ponte di legno sul torrente Bova a Erba, vicino al percorso"
 });

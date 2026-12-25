@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-porte-di-viu-madona-di-praculot",
-  "name": "Madona di Praculot from Porte di Viù",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:36:42.467Z",
+  "name": "Viù from Porte di Viù",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.778Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 432312,
+  "packageBytes": 432242,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.23311,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Madona di Praculot from Porte di Viù OSM offline map",
+      "label": "Viù from Porte di Viù OSM offline map",
       "url": "map.svg",
-      "bytes": 188751,
-      "sha256": "d6cf033d93afe64032dc1eaaf57bdf0d719ccb5a914249bcb3252a1e4a68d377"
+      "bytes": 188723,
+      "sha256": "3df37724cc0f6554c3577bad28c99536064eb82940299e9a9d1627df8a185a8a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Madona di Praculot from Porte di Viù route",
+      "label": "Viù from Porte di Viù route",
       "url": "route.geojson",
-      "bytes": 29571,
-      "sha256": "6c5941c7902f8765b7db726a945e6635c6642d27fbde80559311ec6feb8f5396"
+      "bytes": 29557,
+      "sha256": "37b066252ed24cb6bc0d934c32c2c9778f0c4a530ac5f86d669a71f064e5b19b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Madona di Praculot from Porte di Viù routable footpath corridor",
+      "label": "Viù from Porte di Viù routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89750,
       "sha256": "7e0f397320c30d778049a2daca337af0a9ce25bcc11b0354a9c7050975a642ac"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Madona di Praculot from Porte di Viù stored route elevation profile",
+      "label": "Viù from Porte di Viù stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 939,
       "sha256": "a0f6429394ce757a648db00abcc9e304fa27f340925b5f35a5b157c38bc00e21"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Madona di Praculot from Porte di Viù safety information",
+      "label": "Viù from Porte di Viù safety information",
       "url": "safety.json",
-      "bytes": 2068,
-      "sha256": "4f011ed7056a3ef1170a5f09842a8e37a096dd44550fe7757ad2f98b86f64f84"
+      "bytes": 2040,
+      "sha256": "d0071d56d1ca074e58c9a215c69979021c449e39af289ded0e30c5ae6fd6bd5e"
     }
   ]
 }

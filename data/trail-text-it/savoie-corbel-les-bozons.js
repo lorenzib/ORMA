@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Corbel, where the waymarked path starts": "Corbel, dove parte il sentiero segnato",
-  "Route map of Les Bozons from Corbel: its line and its climb, drawn by ORMA": "Mappa del percorso Da Corbel a Les Bozons: il tracciato e la salita, disegnati da ORMA",
+  "A small church stands among trees and meadows below a pale rocky peak.": "Una piccola chiesa tra alberi e prati, sotto una cima di roccia chiara.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Corbel, at about 851 m. The yellow waymarks for the waymarked path start here.": "Parti da Corbel, a circa 851 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Église Saint-Jean-Baptiste and Les Guillermin to Les Bozons. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Église Saint-Jean-Baptiste e Les Guillermin fino a Les Bozons. Torna per la stessa via.",
@@ -14,5 +14,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Drinking water": "Acqua potabile",
   "Fontaine Marie Golin": "Fontaine Marie Golin",
   "Fontaine Sanou": "Fontaine Sanou",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Pointe de Thivelet above Corbel, near the walk": "La Pointe de Thivelet sopra Corbel, vicino al percorso"
 });

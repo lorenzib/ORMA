@@ -296,21 +296,15 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Meire di Fiour",
+   "name": "Rifugio Meira Garneri",
    "parking": false
   },
   "dest": {
-   "name": "Meira Grangia Garnieri",
-   "kind": "to-tag"
+   "name": "the path U42 junction",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero U42"
   },
-  "via": [
-   {
-    "name": "Rifugio Meira Garneri",
-    "it": null,
-    "kind": "tourism=alpine_hut",
-    "at": 0
-   }
-  ],
+  "via": [],
   "water": [],
   "lakeEnd": false,
   "shade": 85,
@@ -337,15 +331,16 @@
   "e1": 1827,
   "src": "survey:CAI",
   "id": "piedmont-meire-di-fiour-meira-grangia-garnieri",
-  "slug": "meira-grangia-garnieri-from-meire-di-fiour",
-  "area": "Meire di Fiour – Meira Grangia Garnieri (Sampeyre)",
+  "slug": "rifugio-meira-garneri-to-path-u42-junction",
+  "area": "Rifugio Meira Garneri – path U42 junction (Sampeyre)",
   "valley": "Valle Po – Varaita",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Rifugio Meira Garneri to the path U42 junction"
  },
  {
   "rel": 12531995,

@@ -5,10 +5,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Start at Monacato: 4.7 km and about 349 m of climbing to Montecassino, then the same way back, about 3 h 40 in all, measured by ORMA.": "Parti da Monacato: 4,7 km e circa 349 m di salita fino a Montecassino, poi ritorno per la stessa via, circa 3 h 40 in tutto, misurate da ORMA.",
   "Forest track": "Strada forestale",
   "Monacato, where CAI path 801 begins": "Monacato, dove inizia il sentiero CAI 801",
-  "Route map of Montecassino from Monacato: its line and its climb, drawn by ORMA": "Mappa del percorso Montecassino da Monacato: il tracciato e la salita, disegnati da ORMA",
+  "A large pale abbey stands on a wooded hill with mountains behind it.": "Una grande abbazia chiara su un colle boscoso, con le montagne sullo sfondo.",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Monacato (about 203 m), where CAI path 801 begins by the road; park with care where parking is allowed.": "Parti da Monacato (circa 203 m), dove il sentiero CAI 801 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 801 towards Montecassino. On the way the path passes Aia di Murro after about 1.9 km. It reaches Montecassino (about 439 m) after 4.7 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 801 in direzione Montecassino. Lungo il percorso il sentiero passa per Aia di Murro dopo circa 1,9 km. Arriva a Montecassino (circa 439 m) dopo 4,7 km. Torna per la stessa via.",
   "CAI 801 signs from Monacato; past Aia di Murro; on to Montecassino; back the same way.": "Segnavia CAI 801 da Monacato; oltre Aia di Murro; fino a Montecassino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The abbey of Montecassino on its wooded hill, near the walk": "L’abbazia di Montecassino sul suo colle boscoso, vicino al percorso"
 });

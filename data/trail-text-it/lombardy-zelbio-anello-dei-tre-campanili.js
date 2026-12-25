@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 90 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 90 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Zelbio, where the waymarked path starts": "Zelbio, dove parte il sentiero segnato",
-  "Route map of Anello dei tre campanili: its line and its climb, drawn by ORMA": "Mappa del percorso Anello dei tre campanili: il tracciato e la salita, disegnati da ORMA",
+  "A small village on the edge of a wooded slope, with mountains behind.": "Un piccolo paese al margine di un pendio boscoso, con le montagne sullo sfondo.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Zelbio, at about 759 m. The red and white signs for the waymarked path start here.": "Parti da Zelbio, a circa 759 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path across open slopes and pastures, past Erno, Sant' Antonio Abate, chiesa dell'addolorata and Veleso, and round back to Zelbio.": "Segui i segnavia del sentiero segnato su pendii aperti e pascoli, passando per Erno, Sant' Antonio Abate, chiesa dell'addolorata e Veleso, e torna a Zelbio.",
   "The waymarked path signs at Zelbio; Erno; Sant' Antonio Abate; chiesa dell'addolorata; Veleso; back to Zelbio.": "Segnavia del sentiero segnato a Zelbio; Erno; Sant' Antonio Abate; chiesa dell'addolorata; Veleso; ritorno a Zelbio.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Zelbio seen from Veleso, near the walk": "Zelbio vista da Veleso, vicino al percorso"
 });

@@ -1000,8 +1000,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Parrochiale San Pietro",
-   "kind": "to-tag",
+   "name": "Le Guine",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1056,8 +1056,8 @@
   "e1": 632,
   "src": "survey:CAI",
   "id": "lombardy-liano-parrochiale-san-pietro",
-  "slug": "parrochiale-san-pietro-from-liano",
-  "area": "Liano – Parrochiale San Pietro (Roè Volciano)",
+  "slug": "le-guine-from-liano",
+  "area": "Liano – Le Guine (Roè Volciano)",
   "valley": "Alto Garda Bresciano",
   "parkKeys": [],
   "n2k": [],

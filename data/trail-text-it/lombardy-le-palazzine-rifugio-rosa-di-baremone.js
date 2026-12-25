@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Rifugio Rosa di Baremone, Anfo, where CAI path 432 starts": "Rifugio Rosa di Baremone, Anfo, dove parte il sentiero CAI 432",
-  "Route map of Roccolo Pozze from Rifugio Rosa di Baremone: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Rifugio Rosa di Baremone al Roccolo Pozze: il tracciato e la salita, disegnati da ORMA",
+  "A wide valley floor and the tip of a lake lie between long mountain ridges.": "Un ampio fondovalle e la punta di un lago tra lunghe dorsali montuose.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rifugio Rosa di Baremone (Anfo), at about 1,423 m. The red and white signs for CAI path 432 start here.": "Parti dal Rifugio Rosa di Baremone (Anfo), a circa 1.423 m. Qui partono i segnavia bianco-rossi del sentiero CAI 432.",
   "Follow the signs for CAI path 432 past Piana dei Bandi to Roccolo Pozze. Come back the same way.": "Segui i segnavia del sentiero CAI 432 passando per Piana dei Bandi fino al Roccolo Pozze. Torna per la stessa via.",
   "CAI path 432 signs at Rifugio Rosa di Baremone; Piana dei Bandi; Roccolo Pozze; back the same way.": "Segnavia del sentiero CAI 432 al Rifugio Rosa di Baremone; Piana dei Bandi; Roccolo Pozze; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Chiese valley, near the walk": "La valle del Chiese, vicino al percorso"
 });

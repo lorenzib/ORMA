@@ -261,12 +261,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Brovera",
+   "name": "Selle di Pratetto",
    "parking": true
   },
   "dest": {
-   "name": "Selle di Pratetto",
-   "kind": "to-tag"
+   "name": "the path L71 junction near Cascina Monduro",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero L71 presso Cascina Monduro"
   },
   "via": [],
   "water": [],
@@ -296,15 +297,16 @@
   "e1": 933,
   "src": "survey:CAI",
   "id": "piedmont-brovera-selle-di-pratetto",
-  "slug": "selle-di-pratetto-from-brovera",
-  "area": "Brovera – Selle di Pratetto (Tavigliano)",
+  "slug": "selle-di-pratetto-to-path-l71-junction-near-cascina-monduro",
+  "area": "Selle di Pratetto – path L71 junction near Cascina Monduro (Tavigliano)",
   "valley": "Biella valleys",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Selle di Pratetto to the path L71 junction near Cascina Monduro"
  },
  {
   "rel": 16685230,

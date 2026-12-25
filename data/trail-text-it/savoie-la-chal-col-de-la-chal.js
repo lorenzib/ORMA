@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",
   "La Chal, Saint-Jean-d'Arves, where the waymarked path starts": "La Chal, Saint-Jean-d'Arves, dove parte il sentiero segnato",
-  "Route map of Col de la chal from La Chal: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Chal al Col de la chal: il tracciato e la salita, disegnati da ORMA",
+  "Steep green pastures with two small huts and a range of rocky mountains behind": "Ripidi pascoli verdi con due piccole baite e una catena di montagne rocciose sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Chal (Saint-Jean-d'Arves), at about 1,589 m. The yellow waymarks for the waymarked path start here.": "Parti da La Chal (Saint-Jean-d'Arves), a circa 1.589 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Notre-Dame de la Présentation, La Battua Dessous, La Battua and Crêt de Pralud to Col de la chal. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Notre-Dame de la Présentation, La Battua Dessous, La Battua e Crêt de Pralud fino al Col de la chal. Torna per la stessa via.",
   "The waymarked path signs at La Chal; Notre-Dame de la Présentation; La Battua Dessous; La Battua; Crêt de Pralud; Col de la chal; back the same way.": "Segnavia del sentiero segnato a La Chal; Notre-Dame de la Présentation; La Battua Dessous; La Battua; Crêt de Pralud; Col de la chal; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Pastures in the valley of the Arves, near the walk": "Pascoli nella valle degli Arves, vicino al percorso"
 });
