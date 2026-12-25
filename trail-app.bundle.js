@@ -8300,7 +8300,7 @@ ${points}
     if(!value || Number.isNaN(date.getTime())) return tx('date unavailable');
     try{
       return new Intl.DateTimeFormat(
-        document.documentElement.lang || 'en-GB',
+        (typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'),
         { dateStyle: 'medium' }
       ).format(date);
     }catch(error){
@@ -18562,7 +18562,7 @@ function initHikeMode(map, trail, options){
           <p class="hk-outcome-intro">${esc(window.t('hike.suitPrivate'))}</p>
           <div class="hk-outcome-options" id="hkOutcomeOptions" role="radiogroup" aria-labelledby="hkSuitQ"></div>
           <div class="hk-outcome-followups" id="hkOutcomeFollowups" hidden>
-            <label for="hkWaterAccuracy">${esc(tx('Was the listed water information accurate?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkWaterAccuracy">${esc(tx('Was the listed water information accurate?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkWaterAccuracy">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="accurate">${esc(tx('Yes, it was accurate'))}</option>
@@ -18570,35 +18570,35 @@ function initHikeMode(map, trail, options){
               <option value="more_than_listed">${esc(tx('More water than listed'))}</option>
               <option value="not_checked">${esc(tx('I did not check'))}</option>
             </select>
-            <label for="hkLivestock">${esc(tx('Did you encounter livestock?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkLivestock">${esc(tx('Did you encounter livestock?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkLivestock">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="none">${esc(tx('No livestock at all'))}</option>
               <option value="seen_at_distance">${esc(tx('Seen, but at a distance'))}</option>
               <option value="close_encounter">${esc(tx('Passed close to them'))}</option>
             </select>
-            <label for="hkOffLead">${esc(tx('Were dogs off-lead on this route?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkOffLead">${esc(tx('Were dogs off-lead on this route?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkOffLead">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="all_on_lead">${esc(tx('Everyone kept dogs on the lead'))}</option>
               <option value="some_off_lead">${esc(tx('Some dogs were off-lead'))}</option>
               <option value="mostly_off_lead">${esc(tx('Most dogs were off-lead'))}</option>
             </select>
-            <label for="hkCrowding">${esc(tx('How busy was it?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkCrowding">${esc(tx('How busy was it?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkCrowding">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="quiet">${esc(tx('Quiet, room to give space'))}</option>
               <option value="moderate">${esc(tx('Steady foot traffic'))}</option>
               <option value="busy">${esc(tx('Busy throughout'))}</option>
             </select>
-            <label for="hkEnjoyment">${esc(tx('Did {name} enjoy it?', { name: dogName }))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkEnjoyment">${esc(tx('Did {name} enjoy it?', { name: dogName }))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkEnjoyment">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="loved_it">${esc(tx('Loved it'))}</option>
               <option value="fine">${esc(tx('Took it in their stride'))}</option>
               <option value="struggled">${esc(tx('Struggled with it'))}</option>
             </select>
-            <label for="hkReactiveFit">${esc(tx('Would you recommend it for a reactive dog?'))} <span>${esc(tx('Optional'))}</span></label>
+            <label for="hkReactiveFit">${esc(tx('Would you recommend it for a reactive dog?'))} <span>${esc(tx('(optional)'))}</span></label>
             <select id="hkReactiveFit">
               <option value="">${esc(tx('Prefer not to answer'))}</option>
               <option value="yes">${esc(tx('Yes, there is room to pass'))}</option>
@@ -18610,7 +18610,7 @@ function initHikeMode(map, trail, options){
               ${esc(tx('A posted restriction was missing from ORMA'))}
             </label>
             <fieldset>
-              <legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('Optional'))}</span></legend>
+              <legend>${esc(tx('Any material hazard we should account for?'))} <span>${esc(tx('(optional)'))}</span></legend>
               <div class="hk-hazard-options">
                 <label><input type="checkbox" value="surface"> ${esc(tx('Surface'))}</label>
                 <label><input type="checkbox" value="exposure"> ${esc(tx('Exposure'))}</label>
@@ -19685,7 +19685,7 @@ function initDetailPois(map, trail){
     const parsed=/^\d{4}-\d{2}-\d{2}$/.test(date||'')?new Date(`${date}T12:00:00`):null;
     if(!parsed||Number.isNaN(parsed.getTime()))return date;
     try{
-      return parsed.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short'});
+      return parsed.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'),{weekday:'long',day:'numeric',month:'short'});
     }catch(error){ return date; }
   }
 
@@ -20229,7 +20229,7 @@ function initDetailPois(map, trail){
       </div>
       <div class="orma-pop__thumbs" data-photo-grid></div>
       <p class="orma-pop__note" data-photo-count></p>
-      <label class="orma-pop__q"><span class="orma-pop__lab">${esc(tx('Caption'))} <small>${esc(tx('Optional'))}</small></span><input type="text" maxlength="140" data-photo-caption placeholder="${esc(tx('What is happening in this photo?'))}"></label>
+      <label class="orma-pop__q"><span class="orma-pop__lab">${esc(tx('Caption'))} <small>${esc(tx('(optional)'))}</small></span><input type="text" maxlength="140" data-photo-caption placeholder="${esc(tx('What is happening in this photo?'))}"></label>
       <p class="orma-pop__status" data-pop-status role="alert" hidden></p>`,
       `<button type="button" class="orma-pop__btn orma-pop__btn--primary" data-photo-submit disabled></button><button type="button" class="orma-pop__link" data-pop-close>${esc(tx('Cancel'))}</button>`
     );
@@ -20388,11 +20388,11 @@ function initDetailPois(map, trail){
       root.dispatchEvent(new CustomEvent('orma-review-sent', { detail:{ trailId:trail.id, queued:!!result.queued } }));
       if(!handle.isOpen()) return;
       sent(handle, {
-        title: tx('Write a review'),
-        heading: tx('Review sent'),
+        title: tx('Review sent'),
+        heading: tx('Thank you'),
         text: result.queued
           ? (result.message || tx('Review saved on this device, waiting to sync when you reconnect.'))
-          : tx('Thank you. It appears here once we have checked it.'),
+          : tx('Your review appears here once we have checked it.'),
       });
     });
     paint(state.rating);
@@ -20456,7 +20456,7 @@ function initDetailPois(map, trail){
 
     const drop = canPhoto ? `<div class="orma-pop__q"><div class="orma-pop__drop"><span class="orma-pop__ico" data-orma-icon="line:camera"></span><p>${signsAsk
       ? tx('A photo of the signpost is the most useful thing you can send.')
-      : tx('A photo helps us check it faster.')} <small>${tx('Optional')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-fix-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-fix-photo-input></div>
+      : tx('A photo helps us check it faster.')} <small>${tx('(optional)')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-fix-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-fix-photo-input></div>
       <div class="orma-pop__thumbs" data-fix-photos></div></div>` : '';
 
     handle.fill(
@@ -20726,7 +20726,7 @@ function initTrailReports(map, trail){
 
     reviewListEl.innerHTML = visible.slice(0, 3).map(review => {
       const date = reviewDate(review);
-      const dateLabel = date ? date.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : tx('Recently');
+      const dateLabel = date ? date.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day: 'numeric', month: 'short', year: 'numeric' }) : tx('Recently');
       const dogName = review.dogContext && review.dogContext.name;
       const reviewer = dogName ? tx('{name}’s human', { name:trEsc(dogName) }) : tx('A ORMA member');
       const stars = [1, 2, 3, 4, 5].map(n => starSvgIcon(n <= Number(review.rating), 13)).join('');
@@ -20950,7 +20950,7 @@ function initTrailReports(map, trail){
       listEl.innerHTML = flags.map(f => {
         const t = FLAG_TYPES[f.type] || FLAG_TYPES.other;
         const d = flagDate(f);
-        const dateStr = d ? d.toLocaleDateString(undefined, { day: 'numeric', month: 'short', year: 'numeric' }) : '';
+        const dateStr = d ? d.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { day: 'numeric', month: 'short', year: 'numeric' }) : '';
         const kmChip = (typeof f.km === 'number')
           ? `<span style="font-size:11px;font-weight:700;background:rgba(0,0,0,.07);padding:2px 8px;border-radius:10px;margin-left:8px;">km ${num(f.km)}</span>` : '';
         const removeLink = (uid && f.uid === uid)
@@ -27507,12 +27507,12 @@ if(document.querySelector('.td2')){
           let heatDay = null;
           let coldDay = null;
           fcDays.innerHTML = d.daily.time.map((iso, i) => {
-            const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'short' });
+            const label = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'short' });
             const hi = Math.round(d.daily.temperature_2m_max[i]);
             const lo = Math.round(d.daily.temperature_2m_min[i]);
             const b = dayBadge(hi);
-            if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
-            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString(undefined, { weekday: 'long' });
+            if (b.t === 'Heat' && !heatDay) heatDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'long' });
+            if ((b.t === 'Cold' || b.t === 'Freezing') && !coldDay) coldDay = i === 0 ? tx('Today') : new Date(iso).toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday: 'long' });
             return `<div class="td2-fcday${i ? ' brd' : ''}">`
               + `<span class="d${i ? '' : ' now'}">${label}</span>`
               + `<span class="ic">${iconFor(d.daily.weathercode[i])}</span>`

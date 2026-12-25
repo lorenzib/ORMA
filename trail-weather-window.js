@@ -140,7 +140,7 @@
     const parsed=/^\d{4}-\d{2}-\d{2}$/.test(date||'')?new Date(`${date}T12:00:00`):null;
     if(!parsed||Number.isNaN(parsed.getTime()))return date;
     try{
-      return parsed.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'short'});
+      return parsed.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'),{weekday:'long',day:'numeric',month:'short'});
     }catch(error){ return date; }
   }
 

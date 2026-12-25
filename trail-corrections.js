@@ -48,7 +48,7 @@
 
     const drop = canPhoto ? `<div class="orma-pop__q"><div class="orma-pop__drop"><span class="orma-pop__ico" data-orma-icon="line:camera"></span><p>${signsAsk
       ? tx('A photo of the signpost is the most useful thing you can send.')
-      : tx('A photo helps us check it faster.')} <small>${tx('Optional')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-fix-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-fix-photo-input></div>
+      : tx('A photo helps us check it faster.')} <small>${tx('(optional)')}</small></p><button type="button" class="orma-pop__btn orma-pop__btn--small" data-fix-photo>${tx('Add a photo')}</button><input type="file" accept="image/*" multiple hidden data-fix-photo-input></div>
       <div class="orma-pop__thumbs" data-fix-photos></div></div>` : '';
 
     handle.fill(

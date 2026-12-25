@@ -33,7 +33,7 @@
     if(isNaN(d)) return '';
     var opts = { day: 'numeric', month: 'short' };
     if(withYear) opts.year = 'numeric';
-    return d.toLocaleDateString(lang, opts);
+    return d.toLocaleDateString(!lang || lang === 'en' ? 'en-GB' : lang, opts);
   }
 
   // What goes on the card, decided without drawing anything: newest stamps
