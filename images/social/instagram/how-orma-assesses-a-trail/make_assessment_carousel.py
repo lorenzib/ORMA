@@ -76,35 +76,39 @@ def draw_number(draw: ImageDraw.ImageDraw, current: int) -> None:
     draw.text((1010 - width, 58), label, font=selected_font, fill=NUMBER)
 
 
-def paste_ui_crop(
-    canvas: Image.Image,
-    source: Image.Image,
-    crop: tuple[int, int, int, int],
-    destination: tuple[int, int, int, int],
-    frame_width: int = 7,
-) -> None:
-    cropped = source.crop(crop).convert("RGB")
-    x1, y1, x2, y2 = destination
-    inner_w = x2 - x1 - frame_width * 2
-    inner_h = y2 - y1 - frame_width * 2
-    source_ratio = cropped.width / cropped.height
-    target_ratio = inner_w / inner_h
-    if source_ratio > target_ratio:
-        resized_h = inner_h
-        resized_w = round(resized_h * source_ratio)
-        resized = cropped.resize((resized_w, resized_h), Image.Resampling.LANCZOS)
-        left = (resized_w - inner_w) // 2
-        fitted = resized.crop((left, 0, left + inner_w, inner_h))
-    else:
-        resized_w = inner_w
-        resized_h = round(resized_w / source_ratio)
-        resized = cropped.resize((resized_w, resized_h), Image.Resampling.LANCZOS)
-        top = (resized_h - inner_h) // 2
-        fitted = resized.crop((0, top, inner_w, top + inner_h))
+def paste_capture(canvas: Image.Image, name: str, top: int = 174, frame_width: int = 7) -> int:
+    """Frame a whole capture at full slide width and return the frame's bottom edge."""
+    capture = Image.open(CAPTURES / name).convert("RGB")
+    left, right = 105, 975
+    inner_w = right - left - frame_width * 2
+    inner_h = round(capture.height * inner_w / capture.width)
+    bottom = top + inner_h + frame_width * 2
+    ImageDraw.Draw(canvas).rounded_rectangle((left, top, right, bottom), radius=10, fill=SAGE)
+    fitted = capture.resize((inner_w, inner_h), Image.Resampling.LANCZOS)
+    canvas.paste(fitted, (left + frame_width, top + frame_width))
+    return bottom
 
+
+def draw_labels_panel(canvas: Image.Image) -> int:
+    """The three trust labels, drawn here because the site's own wording for
+    Verified ("official sources") does not hold for every verified walk."""
     draw = ImageDraw.Draw(canvas)
-    draw.rounded_rectangle(destination, radius=10, fill=SAGE)
-    canvas.paste(fitted, (x1 + frame_width, y1 + frame_width))
+    box = (105, 174, 975, 552)
+    draw.rounded_rectangle(box, radius=24, fill="#E9E5D9", outline=SAGE, width=4)
+    label_font = font(INTER, 23, "Bold")
+    rows = [
+        ("VERIFIED BY ORMA", "#D3E6D6", "#24583A", "Checked against recorded sources."),
+        ("REVIEWED BY ORMA", "#D9DDD2", "#52665B", "Checked, with something still missing."),
+        ("IMPORTED", "#D3E8E6", "#1F6A66", "From OpenStreetMap. Not checked by us yet."),
+    ]
+    y = 202
+    for label, fill, ink, meaning in rows:
+        width = draw.textlength(label, font=label_font)
+        draw.rounded_rectangle((143, y, 143 + width + 36, y + 42), radius=21, fill=fill)
+        draw.text((161, y + 6), label, font=label_font, fill=ink)
+        draw.text((143, y + 52), meaning, font=font(INTER, 29, "Regular"), fill="#20372C")
+        y += 112
+    return box[3]
 
 
 def card_one(background: Image.Image) -> Image.Image:
@@ -132,14 +136,14 @@ def card_one(background: Image.Image) -> Image.Image:
     return image
 
 
-def card_two(background: Image.Image, trail_capture: Image.Image) -> Image.Image:
+def card_two(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
     draw_number(draw, 2)
     draw_spaced(draw, "STEP ONE · THE MOUNTAIN", (105, 104), font(INTER, 28, "Bold"))
-    paste_ui_crop(image, trail_capture, (0, 135, 810, 387), (105, 174, 975, 444))
+    bottom = paste_capture(image, "trail-facts.png")
 
-    y = draw_wrapped(draw, "We assess the trail itself", (105, 500), font(BRICOLAGE, 70, "SemiBold"), 850, 74)
+    y = draw_wrapped(draw, "We assess the trail itself", (105, bottom + 58), font(BRICOLAGE, 70, "SemiBold"), 850, 74)
     y += 26
     y = draw_wrapped(
         draw,
@@ -152,7 +156,7 @@ def card_two(background: Image.Image, trail_capture: Image.Image) -> Image.Image
     y += 32
     draw_wrapped(
         draw,
-        "Shade, water, heat risk and dog-access rules add the detail standard maps miss.",
+        "Shade, water, heat risk and dog-access rules add what matters to a dog.",
         (105, y),
         font(BRICOLAGE, 48, "SemiBold"),
         850,
@@ -161,18 +165,18 @@ def card_two(background: Image.Image, trail_capture: Image.Image) -> Image.Image
     return image
 
 
-def card_three(background: Image.Image, scoring_capture: Image.Image) -> Image.Image:
+def card_three(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
     draw_number(draw, 3)
-    draw_spaced(draw, "TWO SCORES, NEVER MIXED", (105, 104), font(INTER, 28, "Bold"))
-    paste_ui_crop(image, scoring_capture, (284, 400, 996, 675), (105, 174, 975, 520))
+    draw_spaced(draw, "TWO SCORES ON EVERY TRAIL", (105, 104), font(INTER, 28, "Bold"))
+    bottom = paste_capture(image, "two-scores.png")
 
-    y = draw_wrapped(draw, "One rating for the mountain", (105, 585), font(BRICOLAGE, 68, "SemiBold"), 850, 72)
+    y = draw_wrapped(draw, "One level for the mountain", (105, bottom + 58), font(BRICOLAGE, 68, "SemiBold"), 850, 72)
     y += 24
     y = draw_wrapped(
         draw,
-        "Every trail is classified as Low-risk, Moderate or Caution. That judgement describes the route and stays the same for every dog.",
+        "Every trail is Easy, Moderate or Demanding. The ground alone sets that level, and it stays the same for every dog.",
         (105, y),
         font(INTER, 37, "Regular"),
         850,
@@ -183,14 +187,14 @@ def card_three(background: Image.Image, scoring_capture: Image.Image) -> Image.I
     return image
 
 
-def card_four(background: Image.Image, trail_capture: Image.Image) -> Image.Image:
+def card_four(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
     draw_number(draw, 4)
     draw_spaced(draw, "STEP TWO · THE MATCH", (105, 104), font(INTER, 28, "Bold"))
-    paste_ui_crop(image, trail_capture, (25, 409, 1256, 880), (105, 174, 975, 527))
+    bottom = paste_capture(image, "dog-limits.png")
 
-    y = draw_wrapped(draw, "Then we ask who is walking", (105, 590), font(BRICOLAGE, 67, "SemiBold"), 850, 71)
+    y = draw_wrapped(draw, "Then we ask who is walking", (105, bottom + 58), font(BRICOLAGE, 67, "SemiBold"), 850, 71)
     y += 25
     y = draw_wrapped(
         draw,
@@ -203,7 +207,7 @@ def card_four(background: Image.Image, trail_capture: Image.Image) -> Image.Imag
     y += 30
     draw_wrapped(
         draw,
-        "ORMA shows why it may fit, the cautions behind the score, and what still needs checking.",
+        "ORMA shows what each demand takes off the score, and the cautions behind it.",
         (105, y),
         font(BRICOLAGE, 47, "SemiBold"),
         850,
@@ -212,17 +216,17 @@ def card_four(background: Image.Image, trail_capture: Image.Image) -> Image.Imag
     return image
 
 
-def card_five(background: Image.Image, scoring_capture: Image.Image) -> Image.Image:
+def card_five(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
     draw_number(draw, 5)
     draw_spaced(draw, "STEP THREE · OUR CONFIDENCE", (105, 104), font(INTER, 27, "Bold"), spacing=5)
-    paste_ui_crop(image, scoring_capture, (284, 1245, 996, 1545), (105, 174, 975, 538))
+    bottom = paste_capture(image, "held-at-80.png")
 
     y = draw_wrapped(
         draw,
         "A score is only as good as its evidence",
-        (105, 604),
+        (105, bottom + 58),
         font(BRICOLAGE, 66, "SemiBold"),
         850,
         70,
@@ -230,7 +234,7 @@ def card_five(background: Image.Image, scoring_capture: Image.Image) -> Image.Im
     y += 25
     y = draw_wrapped(
         draw,
-        "Until a trail is verified, its match is capped at about 80%, no matter how perfect it looks.",
+        "Until we have checked the path, drops, ground and dog rules, a match is held at 80%, no matter how perfect it looks.",
         (105, y),
         font(INTER, 38, "Regular"),
         850,
@@ -248,17 +252,17 @@ def card_five(background: Image.Image, scoring_capture: Image.Image) -> Image.Im
     return image
 
 
-def card_six(background: Image.Image, scoring_capture: Image.Image) -> Image.Image:
+def card_six(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
     draw_number(draw, 6)
     draw_spaced(draw, "WHAT WE KNOW, WE LABEL", (105, 104), font(INTER, 28, "Bold"))
-    paste_ui_crop(image, scoring_capture, (284, 1825, 996, 2188), (105, 174, 975, 566))
+    bottom = draw_labels_panel(image)
 
     y = draw_wrapped(
         draw,
-        "Verified trails are walked, measured and reviewed by ORMA, with a dog. Imported routes remain clearly labelled until we have verified them.",
-        (105, 625),
+        "Verified trails are checked against recorded sources, such as a tourist board, a park or a waymarked route. Imported routes stay clearly labelled until we have checked them.",
+        (105, bottom + 58),
         font(INTER, 37, "Regular"),
         850,
         49,
@@ -300,15 +304,13 @@ def build_preview(paths: list[Path]) -> None:
 def main() -> None:
     OUTPUT.mkdir(parents=True, exist_ok=True)
     background = Image.open(BACKGROUND).convert("RGB")
-    trail_capture = Image.open(CAPTURES / "trail-detail-full.png").convert("RGB")
-    scoring_capture = Image.open(CAPTURES / "scoring-page-full.png").convert("RGB")
     builders = [
         lambda: card_one(background),
-        lambda: card_two(background, trail_capture),
-        lambda: card_three(background, scoring_capture),
-        lambda: card_four(background, trail_capture),
-        lambda: card_five(background, scoring_capture),
-        lambda: card_six(background, scoring_capture),
+        lambda: card_two(background),
+        lambda: card_three(background),
+        lambda: card_four(background),
+        lambda: card_five(background),
+        lambda: card_six(background),
     ]
     paths: list[Path] = []
     for number, builder in enumerate(builders, start=1):

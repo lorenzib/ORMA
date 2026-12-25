@@ -90,6 +90,24 @@ def draw_initialism_line(draw: ImageDraw.ImageDraw, xy: tuple[int, int]) -> None
         x += draw.textlength(text, font=selected_font)
 
 
+def card_one(background: Image.Image) -> Image.Image:
+    image = background.copy()
+    draw = ImageDraw.Draw(image)
+    draw_number(draw, 1)
+    draw_spaced(draw, "OUR STORY", (105, 436), font(INTER, 29, "Bold"), 6, SAGE)
+    y = draw_wrapped(draw, "Welcome to ORMA", (105, 508), font(BRICOLAGE, 90, "SemiBold"), 620, 94)
+    y += 44
+    draw_wrapped(
+        draw,
+        "The personalised trail guide for dogs and their humans.",
+        (105, y),
+        font(INTER, 43, "Regular"),
+        820,
+        62,
+    )
+    return image
+
+
 def card_two(background: Image.Image) -> Image.Image:
     previous = Image.open(PREVIOUS / "orma-welcome-02.png").convert("RGB")
     image = background.copy()
@@ -144,6 +162,31 @@ def card_three(background: Image.Image) -> Image.Image:
     return image
 
 
+def card_four(background: Image.Image) -> Image.Image:
+    image = background.copy()
+    draw = ImageDraw.Draw(image)
+    draw_number(draw, 4)
+    draw_spaced(draw, "OUR FOUNDING PRINCIPLE", (105, 320), font(INTER, 29, "Bold"), 6, SAGE)
+    y = draw_wrapped(
+        draw,
+        "The route must adapt to the dog, never the other way around.",
+        (105, 398),
+        font(BRICOLAGE, 78, "SemiBold"),
+        800,
+        84,
+    )
+    y += 42
+    draw_wrapped(
+        draw,
+        "Knowing the terrain before setting out protects more than their safety. It preserves the joy of the walk.",
+        (105, y),
+        font(INTER, 42, "Regular"),
+        850,
+        58,
+    )
+    return image
+
+
 def card_five(background: Image.Image) -> Image.Image:
     image = background.copy()
     draw = ImageDraw.Draw(image)
@@ -189,17 +232,37 @@ def card_five(background: Image.Image) -> Image.Image:
 
 
 def card_six(background: Image.Image) -> Image.Image:
-    image = Image.open(PREVIOUS / "orma-welcome-06.png").convert("RGB")
+    previous = Image.open(PREVIOUS / "orma-welcome-06.png").convert("RGB")
+    image = background.copy()
     draw = ImageDraw.Draw(image)
 
-    # Remove the old left-aligned credit without disturbing the background art.
-    fill = image.getpixel((90, 1055))
-    draw.rectangle((82, 1028, 600, 1105), fill=fill)
+    framed_photo = (640, 199, 1015, 695)
+    image.paste(previous.crop(framed_photo), framed_photo[:2])
+
+    draw_number(draw, 6)
+    draw_spaced(draw, "THE JOURNEY AHEAD", (105, 124), font(INTER, 29, "Bold"), 6, SAGE)
+    # The count is in ../SOURCES.md: 4,659 verified walks on 25 December 2026.
+    draw_wrapped(
+        draw,
+        "As we launch, ORMA features more than 4,600 verified dog walks, and as we expand, our purpose remains simple. We map these routes because",
+        (105, 392),
+        font(INTER, 36, "Regular"),
+        500,
+        49,
+    )
+    y = draw_wrapped(
+        draw,
+        "a walk is never just a walk when shared with a dog. It is an act of partnership, curiosity, and joy.",
+        (105, 730),
+        font(BRICOLAGE, 66, "SemiBold"),
+        880,
+        72,
+    )
 
     selected_font = font(INTER, 34, "Bold")
     credit = "Benedetta, Founder of ORMA"
     width = draw.textbbox((0, 0), credit, font=selected_font)[2]
-    draw.text((975 - width, 1042), credit, font=selected_font, fill=CREAM)
+    draw.text((975 - width, y + 40), credit, font=selected_font, fill=CREAM)
     return image
 
 
@@ -222,20 +285,10 @@ def main() -> None:
     background = Image.open(BACKGROUND).convert("RGB")
     output_paths: list[Path] = []
 
-    builders = {
-        2: lambda: card_two(background),
-        3: lambda: card_three(background),
-        5: lambda: card_five(background),
-        6: lambda: card_six(background),
-    }
-
-    for number in range(1, 7):
+    builders = [card_one, card_two, card_three, card_four, card_five, card_six]
+    for number, builder in enumerate(builders, start=1):
         output_path = OUTPUT / f"orma-welcome-{number:02d}.png"
-        if number in builders:
-            image = builders[number]()
-        else:
-            image = Image.open(PREVIOUS / f"orma-welcome-{number:02d}.png").convert("RGB")
-        image.save(output_path, quality=95)
+        builder(background).save(output_path, quality=95)
         output_paths.append(output_path)
 
     build_preview(output_paths)

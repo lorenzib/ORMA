@@ -113,13 +113,13 @@ def pill(
     return box
 
 
-def fit_crop(source: Image.Image, size: tuple[int, int]) -> Image.Image:
+def fit_crop(source: Image.Image, size: tuple[int, int], anchor: float = 0.5) -> Image.Image:
     target_w, target_h = size
     image = source.convert("RGB")
     scale = max(target_w / image.width, target_h / image.height)
     resized = image.resize((round(image.width * scale), round(image.height * scale)), Image.Resampling.LANCZOS)
     left = (resized.width - target_w) // 2
-    top = (resized.height - target_h) // 2
+    top = round((resized.height - target_h) * anchor)
     return resized.crop((left, top, left + target_w, top + target_h))
 
 
@@ -212,15 +212,15 @@ def card_three(background: Image.Image) -> Image.Image:
     frame = (105, 177, 975, 620)
     draw.rounded_rectangle(frame, radius=8, fill=SAGE)
     photo_box = (113, 185, 967, 612)
-    source = Image.open(REPO_ROOT / "images" / "boucle-du-lac-vert.webp")
-    image.paste(fit_crop(source, (photo_box[2] - photo_box[0], photo_box[3] - photo_box[1])), photo_box[:2])
+    source = Image.open(REPO_ROOT / "images" / "trails" / "osm-19974724-ewxarw0prqxi8gcwumxt.jpg")
+    image.paste(fit_crop(source, (photo_box[2] - photo_box[0], photo_box[3] - photo_box[1]), anchor=0.85), photo_box[:2])
 
-    pill(draw, (148, 522), "TRAIL RATING · MODERATE", "#F2E5C9", "#7B5519", font(INTER, 21, "Bold"), 18, 9)
+    pill(draw, (148, 522), "TRAIL LEVEL · MODERATE", "#F2E5C9", "#7B5519", font(INTER, 21, "Bold"), 18, 9)
     y = draw_wrapped(draw, "We score the trail itself", (105, 684), font(BRICOLAGE, 72, "SemiBold"), 850, 76)
     y += 25
     y = draw_wrapped(
         draw,
-        "Terrain, exposure and hazards form the trail rating. Distance, climb, descents, heat, shade and water add the detail.",
+        "Terrain, exposure and hazards set the trail level. Distance, climb, descents, heat, shade and water add the detail.",
         (105, y),
         font(INTER, 37, "Regular"),
         850,
@@ -229,7 +229,7 @@ def card_three(background: Image.Image) -> Image.Image:
     y += 28
     draw_wrapped(
         draw,
-        "The trail rating stays the same for every dog.",
+        "The trail level stays the same for every dog.",
         (105, y),
         font(BRICOLAGE, 48, "SemiBold"),
         850,
@@ -245,7 +245,7 @@ def card_four(background: Image.Image) -> Image.Image:
     draw_spaced(draw, "STEP THREE · THE MATCH", (105, 302), font(INTER, 29, "Bold"))
     y = draw_wrapped(
         draw,
-        "One rating for the mountain. One match for your dog.",
+        "One level for the mountain. One match for your dog.",
         (105, 392),
         font(BRICOLAGE, 74, "SemiBold"),
         850,
@@ -283,7 +283,7 @@ def card_five(background: Image.Image) -> Image.Image:
     y += 28
     y = draw_wrapped(
         draw,
-        "A missing fact is treated neutrally, never guessed.",
+        "A blank answer about your dog never counts for or against a trail.",
         (105, y),
         font(INTER, 39, "Regular"),
         850,
@@ -311,10 +311,10 @@ def draw_trail_card(image: Image.Image) -> None:
     image.paste(fit_crop(source, (photo_box[2] - photo_box[0], photo_box[3] - photo_box[1])), photo_box[:2])
     pill(draw, (674, 364), "MATCH FOR YOUR DOG", ACCENT, "#FFFFFF", font(INTER, 18, "Bold"), 14, 7)
     draw.text((674, 426), "Lago di Carezza Loop", font=font(BRICOLAGE, 26, "SemiBold"), fill=INK)
-    draw.text((674, 473), "1.3 km  ·  20 m climb", font=font(INTER, 19, "Bold"), fill=SOFT_INK)
+    draw.text((674, 473), "1.5 km  ·  21 m climb", font=font(INTER, 19, "Bold"), fill=SOFT_INK)
     draw.line((674, 516, 938, 516), fill=PAPER_LINE, width=2)
     draw.text((674, 542), "Shade", font=font(INTER, 18, "Regular"), fill=SOFT_INK)
-    draw.text((900, 542), "70%", font=font(INTER, 18, "Bold"), fill=INK)
+    draw.text((900, 542), "60%", font=font(INTER, 18, "Bold"), fill=INK)
     draw.text((674, 579), "Water", font=font(INTER, 18, "Regular"), fill=SOFT_INK)
     draw.text((870, 579), "Mapped", font=font(INTER, 18, "Bold"), fill=INK)
 
