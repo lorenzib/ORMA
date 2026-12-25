@@ -113,8 +113,9 @@ the engine have nothing to read there yet, so they never charge:
 
 The season does charge: a month outside the walk's best months costs 25.
 
-`how-scoring-works.html` lists only rules that can charge a live walk. When one
-of the above starts to, add its row back in English and Italian;
+`how-scoring-works.html` says what can lower a match, never the points (owner,
+25 Dec 2026), and names only rules that can charge a live walk. When one of the
+above starts to, add it in English and Italian;
 `how-scoring-works-current.test.js` fails until the page says so.
 
 ## Consumer rule

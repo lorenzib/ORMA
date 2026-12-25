@@ -110,20 +110,14 @@
   .sc-dogname small{display:block;margin-top:2px;font:500 12px/1.4 'Inter',sans-serif;color:var(--ink-soft,#6b6350);}
   .sc-sum{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 0;border-bottom:1px dashed #E0D8C6;font-size:13px;color:var(--ink-soft,#6b6350);font-variant-numeric:tabular-nums;}
   .sc-sum b{font:700 13px 'Inter',sans-serif;color:var(--ink,#22312A);white-space:nowrap;}
+  .sc-dogwhy{margin:4px 0 0;font-size:14px;line-height:1.5;color:var(--ink-soft,#6b6350);}
+  .sc-step-factors{grid-column:1/-1;}
+  .sc-step-factors h3{margin:0;}
+  .scoring-article ul.sc-factors{margin:12px 0;}
   .sc-sum--total{flex-wrap:wrap;align-items:center;border-bottom:none;padding-top:10px;}
   .sc-sum--total b{font-size:19px;color:#C98A2E;}
   .sc-sum--total .sc-band-chip{white-space:normal;line-height:1.25;}
   .sc-legend{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;}
-  .sc-ledger-disclosure{margin:20px 0 0;border:1px solid #D4CCBA;border-radius:16px;background:#fff;overflow:hidden;}
-  .sc-ledger-disclosure summary{cursor:pointer;list-style:none;padding:17px 20px;font:700 13px 'Inter',sans-serif;color:var(--ink,#22312A);display:flex;align-items:center;justify-content:space-between;gap:16px;}
-  .sc-ledger-disclosure summary::-webkit-details-marker{display:none;}
-  .sc-ledger-disclosure summary:after{content:"+";font-size:22px;font-weight:400;}
-  .sc-ledger-disclosure[open] summary:after{content:"−";}
-  .sc-ledger{border-top:1px solid var(--paper-line,#E5DECF);padding:4px 20px;}
-  .sc-mathrow{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--paper-line,#E5DECF);font-size:12.5px;color:var(--ink-soft,#6b6350);}
-  .sc-mathrow:last-of-type{border-bottom:none;}
-  .sc-mathrow b{font-weight:700;color:var(--ink,#22312A);white-space:nowrap;}
-  @media (max-width:640px){.sc-mathrow b{white-space:normal;text-align:right;flex:0 0 auto;max-width:42%;}}
   /* One vertical rhythm for the whole section */
   .guide-section h3{margin:40px 0 8px;}
   .guide-section h3 + p{margin:0 0 4px;}
@@ -267,45 +261,22 @@
       <div class="sc-dogs" role="group" aria-label="Due cani sullo stesso sentiero">
         <div class="sc-dogcard" data-dog="bruna">
           <div class="sc-doghead"><img class="sc-dogface" src="/images/editorial/scoring-dogs/bruna-labrador.png" width="46" height="46" alt="Bruna, una labrador dal mantello giallo"><span class="sc-dogname">Bruna<small>6 anni, labrador, soffre il caldo</small></span></div>
-          <div class="sc-sum"><span>Si parte da</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distanza</span><b>−10</b></div>
-          <div class="sc-sum"><span>Dislivello</span><b>−4</b></div>
-          <div class="sc-sum"><span>Caldo o ombra, il più alto</span><b>−10</b></div>
+          <p class="sc-dogwhy">Un po’ lungo per lei, con più dislivello del solito e poca ombra.</p>
           <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--good">Con attenzione</span><b style="color:#C98A2E;">76%</b></div>
         </div>
         <div class="sc-dogcard" data-dog="luna">
           <div class="sc-doghead"><img class="sc-dogface" src="/images/editorial/scoring-dogs/luna-border-collie.png" width="46" height="46" alt="Luna, una giovane border collie bianca e nera"><span class="sc-dogname">Luna<small>3 anni, border collie, molto in forma</small></span></div>
-          <div class="sc-sum"><span>Si parte da</span><b>100%</b></div>
-          <div class="sc-sum"><span>Distanza</span><b>0</b></div>
-          <div class="sc-sum"><span>Dislivello</span><b>0</b></div>
-          <div class="sc-sum"><span>Caldo o ombra, il più alto</span><b>−5</b></div>
+          <p class="sc-dogwhy">Ben alla sua portata. Pesa solo la poca ombra.</p>
           <div class="sc-sum sc-sum--total"><span class="sc-band-chip sc-band-chip--great">Ottima scelta</span><b style="color:#4A7856;">95%</b></div>
         </div>
       </div>
         <p class="sc-photo-credit">Foto dei cani: <a href="https://commons.wikimedia.org/wiki/File:Labrador_Retriever_yellow_portrait.jpg" rel="noopener">Franca</a>, CC BY 2.0; <a href="https://commons.wikimedia.org/wiki/File:Border_Collie_-_Isla_female_4_years_old.JPG" rel="noopener">Bellpej</a>, CC BY-SA 2.5, da Wikimedia Commons.</p>
       </div>
-      <details class="sc-more">
-        <summary>Vedi tutte le regole e quanto costano</summary>
-        <div class="sc-ledger">
-        <div class="sc-mathrow"><span>Ogni livello di pendenza oltre quello adatto al cane (dolce, moderatamente ripido, ripido), per i cani indicati nel passo 2</span><b>−10</b></div>
-        <div class="sc-mathrow"><span>Ogni chilometro oltre la distanza comoda del cane</span><b>−5, fino a −35</b></div>
-        <div class="sc-mathrow"><span>Ogni 100 m di dislivello in più</span><b>−4, fino a −20</b></div>
-        <div class="sc-mathrow"><span>Ogni 100 m di discesa oltre i 400 m, per cani anziani o molto grandi, o con problemi di articolazioni o schiena</span><b>−4, fino a −20</b></div>
-        <div class="sc-mathrow"><span>Un percorso registrato come esposto. Il costo più alto vale per cani anziani, con problemi di articolazioni o schiena, o che vedono poco</span><b>−30 o −40</b></div>
-        <div class="sc-mathrow"><span>Caldo sul percorso, di più per i cani che lo soffrono: razze brachicefale o dal pelo folto, problemi di cuore o sovrappeso</span><b>da −4 a −25</b></div>
-        <div class="sc-mathrow"><span>Sotto il 40% di ombra, sotto il 20%. Caldo e ombra sono un solo pericolo, quindi conta solo il più alto dei due</span><b>−5, −10</b></div>
-        <div class="sc-mathrow"><span>Il caldo di oggi, quando abbiamo una previsione</span><b>da −4 a −25</b></div>
-        <div class="sc-mathrow"><span>Caldo e ombra in una giornata prevista sempre sotto i 22 °C</span><b>nessun costo</b></div>
-        <div class="sc-mathrow"><span>Un mese fuori dalla stagione migliore del sentiero</span><b>−25</b></div>
-        <div class="sc-mathrow"><span>Ogni avvertenza registrata sul percorso, come roccia tagliente, ghiaione o un attraversamento stradale</span><b>−4, fino a −10</b></div>
-        <div class="sc-mathrow"><span>Le stesse avvertenze, per cani anziani o con problemi di articolazioni o schiena</span><b>−6, fino a −15</b></div>
-        <div class="sc-mathrow"><span>Percorso, esposizione, fondo o regole per i cani non ancora controllati</span><b>trattenuto a 80, mai un'Ottima scelta</b></div>
-        <div class="sc-mathrow"><span>Cani vietati sul percorso</span><b>mai consigliato</b></div>
-        <div class="sc-mathrow"><span>Una seggiovia aperta da cui dipende il percorso</span><b>mai consigliato</b></div>
-        <div class="sc-mathrow"><span>La stessa seggiovia, per un cane fino a 8 kg che hai detto di tenere in braccio</span><b>−20, mai un'Ottima scelta</b></div>
-        <div class="sc-mathrow"><span>Punti d'acqua e obbligo di guinzaglio</span><b>mostrati, nessun costo</b></div>
-        </div>
-      </details>
+      <div class="sc-step-factors">
+      <h3>Cosa abbassa la compatibilità</h3>
+      <ul class="sc-list sc-factors"><li><b>Distanza e dislivello</b><span>Più lungo o più alto di una giornata comoda per il tuo cane.</span></li><li><b>Discese lunghe</b><span>Oltre i 400 m, per cani anziani o molto grandi, o con problemi di articolazioni o schiena.</span></li><li><b>Pendenza</b><span>Più ripido di quanto il cane regga, per i cani indicati nel passo 2.</span></li><li><b>Salti</b><span>Un percorso registrato come esposto. Di più per cani anziani, con problemi di articolazioni o schiena, o che vedono poco.</span></li><li><b>Caldo e ombra</b><span>Di più per razze brachicefale o dal pelo folto, problemi di cuore o sovrappeso. Caldo del percorso e ombra non contano in una giornata prevista sempre sotto i 22 °C.</span></li><li><b>Stagione</b><span>Un mese fuori dalla stagione migliore del sentiero.</span></li><li><b>Avvertenze</b><span>Come roccia tagliente, ghiaione o un attraversamento stradale. Di più per cani anziani, o con problemi di articolazioni o schiena.</span></li><li><b>Non ancora controllato</b><span>Percorso, esposizione, fondo o regole per i cani che non abbiamo controllato. Mai un’Ottima scelta.</span></li><li><b>Mai consigliato</b><span>Cani vietati sul percorso, o una seggiovia aperta da cui dipende. La seggiovia è ammessa solo per un cane fino a 8 kg che hai detto di tenere in braccio.</span></li></ul>
+      <p class="sc-small">Punti d’acqua e obbligo di guinzaglio sono mostrati nella pagina del sentiero, ma non cambiano il punteggio.</p>
+      </div>
     </section>
 
     <div class="sc-panel">
