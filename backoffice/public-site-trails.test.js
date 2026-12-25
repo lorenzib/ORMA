@@ -1117,8 +1117,10 @@ describe('the existing-site verification boundary',()=>{
     // Haute-Provence, the Var and the Calanques.
     // Then 4696 and 4694 with 6 walks on CAI waymarked paths in Lazio,
     // measured by ORMA on the OpenStreetMap line
-    expect(catalogue).toHaveLength(4696);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4694);
+    // Then 4719 and 4717 with 23 walks on waymarked OSM/CAI paths in the
+    // Emilia-Romagna Apennines (Apennines OSM batch 6).
+    expect(catalogue).toHaveLength(4719);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4717);
   });
 
   test('requires the artwork the public trail page needs',()=>{

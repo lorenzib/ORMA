@@ -23755,6 +23755,121 @@
       "name": "Terranera from Campana",
       "slug": "terranera-campana",
       "gloss": "CAI path 20B from Campana in the Valle dell’Aterno, up through the woods to Terranera, and back the same way"
+    },
+    "apennines-presa-alta-rifugio-cesare-battisti-629": {
+      "name": "Rifugio Cesare Battisti from Presa Alta",
+      "slug": "rifugio-cesare-battisti-from-presa-alta",
+      "gloss": "CAI path 629 from Presa Alta up through the woods to Rifugio Cesare Battisti, and back the same way"
+    },
+    "apennines-casa-principe-ca-severino-478": {
+      "name": "Ca' Severino from Casa Principe",
+      "slug": "ca-severino-from-casa-principe",
+      "gloss": "CAI path 478 from Casa Principe down through the woods past Santi Faustino e Giovita, Castello di Monfestino and Cascate del Bucamante to Ca' Severino, and back the same way"
+    },
+    "apennines-ca-pavoni-eremo-di-bismantova-697a": {
+      "name": "Eremo di Bismantova from Cà Pavoni",
+      "slug": "eremo-di-bismantova-from-ca-pavoni",
+      "gloss": "CAI path 697A from Cà Pavoni up through the woods to Eremo di Bismantova, and back the same way"
+    },
+    "apennines-mulino-giovannetti-riccovolto-vecchio-30": {
+      "name": "Riccovolto Vecchio from Mulino Giovannetti",
+      "slug": "riccovolto-vecchio-from-mulino-giovannetti",
+      "gloss": "waymarked path 30 from Mulino Giovannetti up through woods and clearings to Riccovolto Vecchio, and back the same way"
+    },
+    "apennines-casa-gattino-lustrola-131a": {
+      "name": "Lustrola from Casa Gattino",
+      "slug": "lustrola-from-casa-gattino",
+      "gloss": "CAI path 131A from Casa Gattino up through the woods to Lustrola, and back the same way"
+    },
+    "apennines-montese-mingolino-di-sopra-440a": {
+      "name": "Mingolino di Sopra from Montese",
+      "slug": "mingolino-di-sopra-from-montese",
+      "gloss": "waymarked path 440A from Montese through the woods to Mingolino di Sopra, and back the same way"
+    },
+    "apennines-canova-torre-della-famaticcia-192": {
+      "name": "Torre della Famaticcia from Canova",
+      "slug": "torre-della-famaticcia-from-canova",
+      "gloss": "CAI path 192 from Canova through the woods past Trincee Linea Gotica and Monte della Spe to Torre della Famaticcia, and back the same way"
+    },
+    "apennines-abetaia-gaggio-montano-347": {
+      "name": "Gaggio Montano from Abetaia",
+      "slug": "gaggio-montano-from-abetaia",
+      "gloss": "CAI path 347 from Abetaia down across open slopes and pastures to Gaggio Montano, and back the same way"
+    },
+    "apennines-torre-della-famaticcia-boricelle-186": {
+      "name": "Boricelle from Torre della Famaticcia",
+      "slug": "boricelle-from-torre-della-famaticcia",
+      "gloss": "CAI path 186 from Torre della Famaticcia through the woods to Boricelle, and back the same way"
+    },
+    "apennines-laghetti-dell-eden-fornace-188": {
+      "name": "Fornace from Laghetti dell'Eden",
+      "slug": "fornace-from-laghetti-dell-eden",
+      "gloss": "waymarked path 188 from Laghetti dell'Eden through the woods to Fornace, and back the same way"
+    },
+    "apennines-san-martino-vedettola-176": {
+      "name": "Vedettola from San Martino",
+      "slug": "vedettola-from-san-martino",
+      "gloss": "waymarked path 176 from San Martino up through woods and clearings past Pieve di Roffeno to Vedettola, and back the same way"
+    },
+    "apennines-la-casella-fulero-158": {
+      "name": "Fulero from La Casella",
+      "slug": "fulero-from-la-casella",
+      "gloss": "CAI path 158 from La Casella through the woods past Monte della Castellana to Fulero, and back the same way"
+    },
+    "apennines-san-martino-di-prada-santuario-di-montovolo-178": {
+      "name": "Santuario di Montovolo from San Martino di Prada",
+      "slug": "santuario-di-montovolo-from-san-martino-di-prada",
+      "gloss": "CAI path 178 from San Martino di Prada up through the woods to Santuario di Montovolo, and back the same way"
+    },
+    "apennines-campigna-le-cullacce-5411453": {
+      "name": "Le Cullacce from Campigna",
+      "slug": "le-cullacce-from-campigna",
+      "gloss": "the waymarked path from Campigna through the woods to Le Cullacce, and back the same way"
+    },
+    "apennines-rocchetta-monte-le-malee-602b": {
+      "name": "Monte Le Malee from Rocchetta",
+      "slug": "monte-le-malee-from-rocchetta",
+      "gloss": "waymarked path 602B from Rocchetta up through woods and clearings to Monte Le Malee, and back the same way"
+    },
+    "apennines-madonna-delle-grazie-montefiorino-19": {
+      "name": "Montefiorino from Madonna delle Grazie",
+      "slug": "montefiorino-from-madonna-delle-grazie",
+      "gloss": "waymarked path 19 from Madonna delle Grazie up through woods and clearings to Montefiorino, and back the same way"
+    },
+    "apennines-castello-delle-carpinete-valestra-618x": {
+      "name": "Valestra from Castello delle Carpinete",
+      "slug": "valestra-from-castello-delle-carpinete",
+      "gloss": "waymarked path 618X from Castello delle Carpinete through woods and clearings to Valestra, and back the same way"
+    },
+    "apennines-monumento-ai-caduti-tapognana-618y": {
+      "name": "Tapognana from Monumento ai Caduti",
+      "slug": "tapognana-from-monumento-ai-caduti",
+      "gloss": "waymarked path 618Y from Monumento ai Caduti through the woods to Tapognana, and back the same way"
+    },
+    "apennines-san-francesco-d-assisi-taviano-sdvp": {
+      "name": "Taviano from San Francesco d'Assisi",
+      "slug": "taviano-from-san-francesco-d-assisi",
+      "gloss": "CAI path SDvP from San Francesco d'Assisi through the woods to Taviano, and back the same way"
+    },
+    "apennines-rifugio-lagdei-rifugio-giovanni-mariotti-e1": {
+      "name": "Rifugio Giovanni Mariotti from Rifugio Lagdei",
+      "slug": "rifugio-giovanni-mariotti-from-rifugio-lagdei",
+      "gloss": "waymarked path E1 from Rifugio Lagdei up through the woods to Rifugio Giovanni Mariotti, and back the same way"
+    },
+    "apennines-lago-cerretano-round-15916940": {
+      "name": "Lago Cerretano round",
+      "slug": "lago-cerretano-round",
+      "gloss": "a waymarked loop from Lago Cerretano through the woods, back to the start"
+    },
+    "apennines-cerreto-laghi-round-15917036": {
+      "name": "Cerreto Laghi round",
+      "slug": "cerreto-laghi-round",
+      "gloss": "a waymarked loop from Cerreto Laghi through the woods past Passo Crocetta, Monte Zuccalone and Lago Vivaio, back to the start"
+    },
+    "apennines-chiesa-di-san-prospero-round-sp14": {
+      "name": "Chiesa di San Prospero round",
+      "slug": "chiesa-di-san-prospero-round",
+      "gloss": "waymarked path SP14, a waymarked loop from Chiesa di San Prospero through the woods past Targa Enrico Zambonini and Poggio Faggiolo, back to the start"
     }
   }
 }

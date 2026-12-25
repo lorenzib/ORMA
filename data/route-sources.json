@@ -37377,6 +37377,190 @@
       "quote": "Club Alpino Italiano · sentiero 20B · Campana – Terranera",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-21T18:48:00.000Z"
+    },
+    "apennines-presa-alta-rifugio-cesare-battisti-629": {
+      "url": "https://www.openstreetmap.org/relation/2239314",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Presa Alta – Rifugio Cesare Battisti",
+      "quote": "OpenStreetMap hiking route 2239314 · ref 629 · to Rifugio Battisti · operator CAI Reggio Emilia · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-casa-principe-ca-severino-478": {
+      "url": "https://www.openstreetmap.org/relation/7875356",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Principe – Ca' Severino",
+      "quote": "OpenStreetMap hiking route 7875356 · ref 478 · operator CAI Serramazzoni · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-ca-pavoni-eremo-di-bismantova-697a": {
+      "url": "https://www.openstreetmap.org/relation/8004441",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Cà Pavoni – Eremo di Bismantova",
+      "quote": "OpenStreetMap hiking route 8004441 · ref 697A · operator CAI Castelnovo Ne' Monti · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-mulino-giovannetti-riccovolto-vecchio-30": {
+      "url": "https://www.openstreetmap.org/relation/8015292",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Mulino Giovannetti – Riccovolto Vecchio",
+      "quote": "OpenStreetMap hiking route 8015292 · ref 30 · to Il Monte · operator Comunità Montana Modena Ovest · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-casa-gattino-lustrola-131a": {
+      "url": "https://www.openstreetmap.org/relation/6336505",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Casa Gattino – Lustrola",
+      "quote": "OpenStreetMap hiking route 6336505 · ref 131A · to Granaglione Cimitero (Bivio perc. 103A) · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-montese-mingolino-di-sopra-440a": {
+      "url": "https://www.openstreetmap.org/relation/7752850",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 440A",
+      "quote": "OpenStreetMap hiking route 7752850 · name Percorso CAI 440A · ref 440A · to Percorso 440 · operator Comunità Montana Appennino Modena Est · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-canova-torre-della-famaticcia-192": {
+      "url": "https://www.openstreetmap.org/relation/7756912",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Castel d'Aiano - Monte della Spe - Famaticcia",
+      "quote": "OpenStreetMap hiking route 7756912 · name Castel d'Aiano - Monte della Spe - Famaticcia · ref 192 · to Famaticcia · operator CAI Bologna · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-abetaia-gaggio-montano-347": {
+      "url": "https://www.openstreetmap.org/relation/7757100",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Abetaia – Gaggio Montano",
+      "quote": "OpenStreetMap hiking route 7757100 · ref 347 · to Gaggio Montano · operator CAI Porretta Terme · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-torre-della-famaticcia-boricelle-186": {
+      "url": "https://www.openstreetmap.org/relation/7768149",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 186",
+      "quote": "OpenStreetMap hiking route 7768149 · name Percorso CAI 186 · ref 186 · to Percorso 201 · operator CAI Bologna · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-laghetti-dell-eden-fornace-188": {
+      "url": "https://www.openstreetmap.org/relation/10402690",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Laghetti dell'Eden – Fornace",
+      "quote": "OpenStreetMap hiking route 10402690 · ref 188 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-san-martino-vedettola-176": {
+      "url": "https://www.openstreetmap.org/relation/10403042",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "San Martino – Vedettola",
+      "quote": "OpenStreetMap hiking route 10403042 · ref 176 · to Percorso 201 · cai_scale T · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-la-casella-fulero-158": {
+      "url": "https://www.openstreetmap.org/relation/10443390",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 158",
+      "quote": "OpenStreetMap hiking route 10443390 · name Percorso CAI 158 · ref 158 · to Bivio percorso CAI 201 · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-san-martino-di-prada-santuario-di-montovolo-178": {
+      "url": "https://www.openstreetmap.org/relation/10622839",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso CAI 178",
+      "quote": "OpenStreetMap hiking route 10622839 · name Percorso CAI 178 · ref 178 · to Montovolo · operator CAI Bologna · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-campigna-le-cullacce-5411453": {
+      "url": "https://www.openstreetmap.org/relation/5411453",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Natura Cullacce",
+      "quote": "OpenStreetMap hiking route 5411453 · name Sentiero Natura Cullacce · operator Parco Nazionale delle Foreste Casentinesi · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-rocchetta-monte-le-malee-602b": {
+      "url": "https://www.openstreetmap.org/relation/10157279",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Rocchetta – Monte Le Malee",
+      "quote": "OpenStreetMap hiking route 10157279 · ref 602B · to Monte Le Malee · operator Comune di Castellarano · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-madonna-delle-grazie-montefiorino-19": {
+      "url": "https://www.openstreetmap.org/relation/10188459",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Madonna delle Grazie - Corzago - Montefiorino",
+      "quote": "OpenStreetMap hiking route 10188459 · name Madonna delle Grazie - Corzago - Montefiorino · ref 19 · operator Comunità Montana Modena Ovest · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-castello-delle-carpinete-valestra-618x": {
+      "url": "https://www.openstreetmap.org/relation/11875696",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Castello delle Carpinete – Valestra",
+      "quote": "OpenStreetMap hiking route 11875696 · ref 618X · to Valestra · cai_scale E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-monumento-ai-caduti-tapognana-618y": {
+      "url": "https://www.openstreetmap.org/relation/11875805",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Monumento ai Caduti – Tapognana",
+      "quote": "OpenStreetMap hiking route 11875805 · ref 618Y · to Tapognana · cai_scale E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-san-francesco-d-assisi-taviano-sdvp": {
+      "url": "https://www.openstreetmap.org/relation/11982753",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero dei Ducati Variante Pizzoni",
+      "quote": "OpenStreetMap hiking route 11982753 · name Sentiero dei Ducati Variante Pizzoni · ref SDvP · to Taviano · operator CAI Reggio Emilia · cai_scale E · network rwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-rifugio-lagdei-rifugio-giovanni-mariotti-e1": {
+      "url": "https://www.openstreetmap.org/relation/12347840",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "E1 Toscana 03 Variante 3.1",
+      "quote": "OpenStreetMap hiking route 12347840 · name E1 Toscana 03 Variante 3.1 · ref E1 · to Rifugio Giovanni Mariotti · cai_scale E · network iwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-lago-cerretano-round-15916940": {
+      "url": "https://www.openstreetmap.org/relation/15916940",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso Marrone",
+      "quote": "OpenStreetMap hiking route 15916940 · name Percorso Marrone · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-cerreto-laghi-round-15917036": {
+      "url": "https://www.openstreetmap.org/relation/15917036",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Percorso Verde Chiaro",
+      "quote": "OpenStreetMap hiking route 15917036 · name Percorso Verde Chiaro · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
+    },
+    "apennines-chiesa-di-san-prospero-round-sp14": {
+      "url": "https://www.openstreetmap.org/relation/16462613",
+      "publisher": "Club Alpino Italiano (CAI) and the Emilia-Romagna path network, as mapped on OpenStreetMap",
+      "name": "Sentiero Partigiani 14 - sentiero di Enrico l'anarchico",
+      "quote": "OpenStreetMap hiking route 16462613 · name Sentiero Partigiani 14 - sentiero di Enrico l'anarchico · ref SP14 · operator Istoreco · cai_scale E · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-24T12:00:00.000Z"
     }
   }
 }
