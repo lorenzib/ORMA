@@ -123,6 +123,7 @@
   .sc-mathrow{display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px dashed var(--paper-line,#E5DECF);font-size:12.5px;color:var(--ink-soft,#6b6350);}
   .sc-mathrow:last-of-type{border-bottom:none;}
   .sc-mathrow b{font-weight:700;color:var(--ink,#22312A);white-space:nowrap;}
+  @media (max-width:640px){.sc-mathrow b{white-space:normal;text-align:right;flex:0 0 auto;max-width:42%;}}
   /* One vertical rhythm for the whole section */
   .guide-section h3{margin:40px 0 8px;}
   .guide-section h3 + p{margin:0 0 4px;}
@@ -235,7 +236,7 @@
       <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 1</span><h2>Valutiamo il sentiero</h2></div>
       <p>Prima di qualsiasi cane, registriamo il terreno, lo sforzo e le condizioni. Il livello del percorso dipende solo dal terreno.</p>
-      <ul class="sc-list"><li><b>Il terreno</b><span>fondo, salti, ghiaioni, cavi</span></li><li><b>Lo sforzo</b><span>distanza, salita, discesa</span></li><li><b>Le condizioni</b><span>ombra, caldo, acqua, regole per i cani</span></li></ul>
+      <ul class="sc-list"><li><b>Il terreno</b><span>fondo, salti, ghiaioni, cavi</span></li><li><b>Lo sforzo</b><span>distanza, salita, discesa</span></li><li><b>Le condizioni</b><span>stagione, ombra, caldo, acqua, regole per i cani</span></li></ul>
       <div class="sc-inline-score" data-score-card>
         <div class="sc-score-options" aria-label="Possibili livelli del percorso">
           <button type="button" class="sc-score-option sc-score-option--low" data-score-option data-explanation="Dolce per tutto il percorso: il tratto più ripido su 300 m resta sotto il 10%, senza fondo difficile e senza salti accanto al sentiero." aria-pressed="false">Facile</button>
@@ -251,10 +252,10 @@
       <img class="sc-step-photo sc-step-photo--dog" src="/images/orma-how-add-dog.jpg?v=20260821-1" srcset="/images/orma-how-add-dog.jpg?v=20260821-1 1x, /images/orma-how-add-dog-1920.jpg?v=20260821-1 2x" alt="Un cane su un sentiero nel bosco in montagna" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 2</span><h2>Aggiungi il tuo cane</h2></div>
-      <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Una risposta lasciata in bianco non conta mai né a favore né contro un sentiero.</p>
+      <p>La forma fisica dice quanto lontano e quanto in alto. Età, salute e corporatura possono abbassarla. Se non indichi la forma fisica, usiamo quella moderata.</p>
       <table class="sc-fit"><thead><tr><th></th><th scope="col">Distanza</th><th scope="col">Dislivello</th></tr></thead><tbody><tr><th scope="row">Forma bassa</th><td>5 km</td><td>250 m</td></tr><tr><th scope="row">Moderata</th><td>10 km</td><td>600 m</td></tr><tr><th scope="row">Alta</th><td>18 km</td><td>1200 m</td></tr></tbody></table>
-      <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani anziani e quelli con problemi alle articolazioni.</p>
-      <p class="sc-small">Richiamo, bestiame, traffico e folla contano solo se ce ne parli.</p>
+      <p class="sc-small" id="pendenza">Un sentiero è ripido dove sale del 18% o più per almeno 300 m, e dolce sotto il 10%. La pendenza conta per la forma bassa, i cuccioli, i cani dagli 8 anni in su, i problemi di articolazioni, schiena, cuore o peso, le zampe corte e i cani dai 45 kg in su. Conta anche se chiedi pendenze più dolci.</p>
+      <p class="sc-small">Richiamo, bestiame, traffico, folla e durata preferita non cambiano ancora il punteggio.</p>
       </div>
     </section>
 
@@ -262,7 +263,7 @@
       <img class="sc-step-photo sc-step-photo--walking-pair" src="/images/orma-how-match.jpg?v=20260821-4" srcset="/images/orma-how-match.jpg?v=20260821-4 1x, /images/orma-how-match-1920.jpg?v=20260821-4 2x" alt="Un cane e una persona che camminano insieme su un sentiero delle Dolomiti" loading="lazy" decoding="async" width="960" height="600">
       <div class="sc-step-text">
       <div class="sc-step-head"><span class="sc-step-kick">Passo 3</span><h2>Spieghiamo la compatibilità</h2></div>
-      <p>Il tuo cane viene confrontato con tutti i dati del passo 1, non solo con il livello. Stesso sentiero, due cani, due punteggi.</p>
+      <p>Il tuo cane viene confrontato con i dati del passo 1, non solo con il livello. Stesso sentiero nella stagione giusta, due cani, due punteggi.</p>
       <div class="sc-dogs" role="group" aria-label="Due cani sullo stesso sentiero">
         <div class="sc-dogcard" data-dog="bruna">
           <div class="sc-doghead"><img class="sc-dogface" src="/images/editorial/scoring-dogs/bruna-labrador.png" width="46" height="46" alt="Bruna, una labrador dal mantello giallo"><span class="sc-dogname">Bruna<small>6 anni, labrador, soffre il caldo</small></span></div>
@@ -286,28 +287,23 @@
       <details class="sc-more">
         <summary>Vedi tutte le regole e quanto costano</summary>
         <div class="sc-ledger">
-        <div class="sc-mathrow"><span>Ogni grado di pendenza oltre quanto il cane regga, per forma bassa, cuccioli, cani anziani, con problemi di articolazioni o schiena, a zampe corte e molto grandi</span><b>−10</b></div>
+        <div class="sc-mathrow"><span>Ogni livello di pendenza oltre quello adatto al cane (dolce, moderatamente ripido, ripido), per i cani indicati nel passo 2</span><b>−10</b></div>
         <div class="sc-mathrow"><span>Ogni chilometro oltre la distanza comoda del cane</span><b>−5, fino a −35</b></div>
         <div class="sc-mathrow"><span>Ogni 100 m di dislivello in più</span><b>−4, fino a −20</b></div>
-        <div class="sc-mathrow"><span>Discese lunghe oltre 400 m, per cani anziani, molto grandi o con articolazioni delicate</span><b>fino a −20</b></div>
-        <div class="sc-mathrow"><span>Cenge esposte e salti di roccia, di più per cani anziani o che vedono poco</span><b>da −30 a −40</b></div>
-        <div class="sc-mathrow"><span>Caldo sul percorso, di più per cani brachicefali e dal pelo folto</span><b>da −4 a −25</b></div>
+        <div class="sc-mathrow"><span>Ogni 100 m di discesa oltre i 400 m, per cani anziani o molto grandi, o con problemi di articolazioni o schiena</span><b>−4, fino a −20</b></div>
+        <div class="sc-mathrow"><span>Un percorso registrato come esposto. Il costo più alto vale per cani anziani, con problemi di articolazioni o schiena, o che vedono poco</span><b>−30 o −40</b></div>
+        <div class="sc-mathrow"><span>Caldo sul percorso, di più per i cani che lo soffrono: razze brachicefale o dal pelo folto, problemi di cuore o sovrappeso</span><b>da −4 a −25</b></div>
         <div class="sc-mathrow"><span>Sotto il 40% di ombra, sotto il 20%. Caldo e ombra sono un solo pericolo, quindi conta solo il più alto dei due</span><b>−5, −10</b></div>
         <div class="sc-mathrow"><span>Il caldo di oggi, quando abbiamo una previsione</span><b>da −4 a −25</b></div>
+        <div class="sc-mathrow"><span>Caldo e ombra in una giornata prevista sempre sotto i 22 °C</span><b>nessun costo</b></div>
+        <div class="sc-mathrow"><span>Un mese fuori dalla stagione migliore del sentiero</span><b>−25</b></div>
         <div class="sc-mathrow"><span>Ogni avvertenza registrata sul percorso, come roccia tagliente, ghiaione o un attraversamento stradale</span><b>−4, fino a −10</b></div>
-        <div class="sc-mathrow"><span>Un tratto che segnaliamo da evitare</span><b>−20</b></div>
-        <div class="sc-mathrow"><span>Regole stagionali di accesso, finché non verifichi la data</span><b>trattenuto a 84</b></div>
+        <div class="sc-mathrow"><span>Le stesse avvertenze, per cani anziani o con problemi di articolazioni o schiena</span><b>−6, fino a −15</b></div>
         <div class="sc-mathrow"><span>Percorso, esposizione, fondo o regole per i cani non ancora controllati</span><b>trattenuto a 80, mai un'Ottima scelta</b></div>
         <div class="sc-mathrow"><span>Cani vietati sul percorso</span><b>mai consigliato</b></div>
         <div class="sc-mathrow"><span>Una seggiovia aperta da cui dipende il percorso</span><b>mai consigliato</b></div>
         <div class="sc-mathrow"><span>La stessa seggiovia, per un cane fino a 8 kg che hai detto di tenere in braccio</span><b>−20, mai un'Ottima scelta</b></div>
-        <div class="sc-mathrow"><span>Bestiame al pascolo, pesato su richiamo, istinto predatorio e disinvoltura con gli animali</span><b>fino a −38</b></div>
-        <div class="sc-mathrow"><span>Fauna selvatica sul percorso, per un cane che insegue</span><b>fino a −20</b></div>
-        <div class="sc-mathrow"><span>Terreno chiuso, dove non riesci a tenere il cane a vista</span><b>fino a −10</b></div>
-        <div class="sc-mathrow"><span>Strade e traffico, per un cane che non se ne fida</span><b>fino a −22</b></div>
-        <div class="sc-mathrow"><span>Sentieri affollati, per un cane che ha bisogno di spazio</span><b>fino a −16</b></div>
-        <div class="sc-mathrow"><span>Un percorso ben oltre la durata che preferisci</span><b>fino a −10</b></div>
-        <div class="sc-mathrow"><span>Tutto il comportamento insieme, qualunque sia il totale</span><b>tetto a −45</b></div>
+        <div class="sc-mathrow"><span>Punti d'acqua e obbligo di guinzaglio</span><b>mostrati, nessun costo</b></div>
         </div>
       </details>
     </section>
@@ -316,9 +312,9 @@
       <section class="guide-section">
         <div class="sc-trust-title">Quanto conosciamo il sentiero</div>
         <div class="sc-trust">
-          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFICATO DA ORMA</span><p>Controllato su fonti ufficiali, come l'ente turistico o il parco, con indicazioni che puoi seguire.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-verified">VERIFICATO DA ORMA</span><p>Controllato su fonti ufficiali, come l'ente turistico, il parco o il club alpino, con indicazioni che puoi seguire.</p></div>
           <div class="sc-trust-row"><span class="badge-pill badge-reviewed">REVISIONATO DA ORMA</span><p>Lo abbiamo controllato, ma manca ancora qualcosa. La pagina del sentiero dice cosa.</p></div>
-          <div class="sc-trust-row"><span class="badge-pill badge-imported">IMPORTATO</span><p>Da OpenStreetMap. Non ancora controllato da noi.</p></div>
+          <div class="sc-trust-row"><span class="badge-pill badge-imported">NON ANCORA VERIFICATO</span><p>Da OpenStreetMap. Non ancora controllato da noi.</p></div>
         </div>
       </section>
     </div>
