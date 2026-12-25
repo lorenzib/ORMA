@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-benedetto-beverino-loop",
-  "distanceKm": 7.8,
-  "ascentM": 241,
+  "distanceKm": 15.5,
+  "ascentM": 489,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,68 +10,68 @@
       "elev": 216
     },
     {
-      "km": 0.6,
-      "elev": 248
-    },
-    {
       "km": 1.2,
-      "elev": 275
-    },
-    {
-      "km": 1.8,
-      "elev": 275
+      "elev": 287
     },
     {
       "km": 2.4,
-      "elev": 241
+      "elev": 235
     },
     {
-      "km": 3,
-      "elev": 278
+      "km": 3.5,
+      "elev": 350
     },
     {
-      "km": 3.6,
-      "elev": 348
-    },
-    {
-      "km": 3.7,
-      "elev": 349
-    },
-    {
-      "km": 4.2,
-      "elev": 332
-    },
-    {
-      "km": 4.8,
-      "elev": 280
-    },
-    {
-      "km": 5.4,
-      "elev": 195
+      "km": 4.7,
+      "elev": 302
     },
     {
       "km": 5.5,
-      "elev": 189
+      "elev": 186
     },
     {
-      "km": 6,
-      "elev": 241
-    },
-    {
-      "km": 6.6,
-      "elev": 254
+      "km": 5.9,
+      "elev": 226
     },
     {
       "km": 7.1,
-      "elev": 232
+      "elev": 241
     },
     {
-      "km": 7.7,
-      "elev": 223
+      "km": 8,
+      "elev": 217
     },
     {
-      "km": 7.8,
-      "elev": 194
+      "km": 9.2,
+      "elev": 263
+    },
+    {
+      "km": 10.4,
+      "elev": 218
+    },
+    {
+      "km": 11.6,
+      "elev": 350
+    },
+    {
+      "km": 11.8,
+      "elev": 351
+    },
+    {
+      "km": 12.8,
+      "elev": 261
+    },
+    {
+      "km": 14,
+      "elev": 280
+    },
+    {
+      "km": 15.1,
+      "elev": 236
+    },
+    {
+      "km": 15.5,
+      "elev": 216
     }
   ]
 }

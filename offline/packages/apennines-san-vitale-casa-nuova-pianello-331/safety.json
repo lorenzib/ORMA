@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-san-vitale-casa-nuova-pianello-331",
-  "generatedAt": "2026-12-20T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -31,17 +31,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-20",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Casa Nuova Pianello from San Vitale": "Da San Vitale alla Casa Nuova Pianello",
+    "Casa Crescentini from San Vitale": "Da San Vitale alla Casa Crescentini",
     "San Vitale, Urbino, where CAI path 331 starts": "San Vitale, Urbino, dove parte il sentiero CAI 331",
     "About 2.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

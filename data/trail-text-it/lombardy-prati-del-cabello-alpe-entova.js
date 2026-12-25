@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Prati del Cabello, Chiesa in Valmalenco, where waymarked path 331 starts": "Prati del Cabello, Chiesa in Valmalenco, dove parte il sentiero 331",
-  "Route map of Alpe Entova from Prati del Cabello: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Prati del Cabello all’Alpe Entova: il tracciato e la salita, disegnati da ORMA",
+  "Low stone huts stand in a bright green pasture below a dark forest.": "Basse baite in pietra in un pascolo verde brillante sotto un bosco scuro.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prati del Cabello (Chiesa in Valmalenco), at about 1,445 m. The red and white signs for waymarked path 331 start here.": "Parti dai Prati del Cabello (Chiesa in Valmalenco), a circa 1.445 m. Qui partono i segnavia bianco-rossi del sentiero 331.",
   "Follow the signs for waymarked path 331 past Allevamento Trote to Alpe Entova. Come back the same way.": "Segui i segnavia del sentiero 331 passando per Allevamento Trote fino all’Alpe Entova. Torna per la stessa via.",
   "Waymarked path 331 signs at Prati del Cabello; Allevamento Trote; Alpe Entova; back the same way.": "Segnavia del sentiero 331 ai Prati del Cabello; Allevamento Trote; Alpe Entova; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Alpe Entova, which the walk reaches": "L’Alpe Entova, meta del percorso"
 });

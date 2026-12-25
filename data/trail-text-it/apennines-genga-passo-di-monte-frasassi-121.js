@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Genga, where waymarked path 121 starts": "Genga, dove parte il sentiero 121",
-  "Route map of Passo di Monte Frasassi from Genga: its line and its climb, drawn by ORMA": "Mappa del percorso Da Genga al Passo di Monte Frasassi: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills and distant mountains seen over trees and a wooden fence.": "Colline boscose e monti lontani visti oltre gli alberi e una staccionata di legno.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Genga, at about 250 m. The red and white signs for waymarked path 121 start here.": "Parti da Genga, a circa 250 m. Qui partono i segnavia bianco-rossi del sentiero 121.",
   "Follow the signs for waymarked path 121 past Chiesa Di San Cristoforo A Vallemania to Passo di Monte Frasassi. Come back the same way.": "Segui i segnavia del sentiero 121 passando per Chiesa Di San Cristoforo A Vallemania fino al Passo di Monte Frasassi. Torna per la stessa via.",
   "Waymarked path 121 signs at Genga; Chiesa Di San Cristoforo A Vallemania; Passo di Monte Frasassi; back the same way.": "Segnavia del sentiero 121 a Genga; Chiesa Di San Cristoforo A Vallemania; Passo di Monte Frasassi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View over the hills at Genga, near the walk": "Vista sulle colline di Genga, vicino al percorso"
 });

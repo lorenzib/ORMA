@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.27373,
     "lng": 12.026057,
-    "label": "The car park at Villa San Giovanni in Tuscia"
+    "label": "The car park at Blera"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Chiesa di San Giovanni Battista from Villa San Giovanni in Tuscia": "Chiesa di San Giovanni Battista da Villa San Giovanni in Tuscia",
-    "The car park at Villa San Giovanni in Tuscia": "Il parcheggio di Villa San Giovanni in Tuscia",
+    "Villa San Giovanni in Tuscia from Blera": "Villa San Giovanni in Tuscia da Blera",
+    "The car park at Blera": "Il parcheggio di Blera",
     "About 2.2 km of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 2,2 km del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto."
   }
 }

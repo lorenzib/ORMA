@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-biforco-ponte-di-camurano",
-  "name": "Biforco loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:27.609Z",
+  "name": "Biforco to Ponte di Camurano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:04:26.192Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 559926,
+  "packageBytes": 573545,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.05981,
@@ -35,9 +35,9 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 2.5,
-    "ascentM": 166,
+    "pointCount": 15,
+    "distanceKm": 5.1,
+    "ascentM": 314,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Biforco loop OSM offline map",
+      "label": "Biforco to Ponte di Camurano OSM offline map",
       "url": "map.svg",
-      "bytes": 385543,
-      "sha256": "cc20939219ad88e411ea2e91ac610299ca287e65ab25a745965da294b55045f6"
+      "bytes": 389319,
+      "sha256": "6b2fdd08cef09f06ea31eaa1a58a68ae9755ad928b8fa7bcbf02d56d9baac859"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Biforco loop route",
+      "label": "Biforco to Ponte di Camurano route",
       "url": "route.geojson",
-      "bytes": 10311,
-      "sha256": "2ccc7842cd18d706444a18553dbb347085757695b0af886de0557a80c6a9229e"
+      "bytes": 20088,
+      "sha256": "53ab6d8c0af9fa122419bf6aa34b1754854506972d53cb1e3b276015df58b385"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Biforco loop routable footpath corridor",
+      "label": "Biforco to Ponte di Camurano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 39992,
-      "sha256": "973dee41da5a24e137609a257357c7558c9ce8f3ab035e663f5f0eaad4341ea3"
+      "sha256": "cfd052cd35196c3bef8b9c17fb72a8ac6f0f0b9437b691facab1d57dc8f9e7c8"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Biforco loop stored route elevation profile",
+      "label": "Biforco to Ponte di Camurano stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 838,
-      "sha256": "357e38343dc8610462f587fd5f5eea13651f9dc841c32e2b06cc1c0736d4d950"
+      "bytes": 886,
+      "sha256": "2a9de0cd00ef290e8078b351d21bf4bccb9f16d53b24f6bb6b3552a6007c5d49"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Biforco loop safety information",
+      "label": "Biforco to Ponte di Camurano safety information",
       "url": "safety.json",
-      "bytes": 2009,
-      "sha256": "cbd397f899f9992fa1817e61cfa6de2f0f159af3c2249e7143d0ca6512e799a7"
+      "bytes": 2027,
+      "sha256": "7d184cdb33bc64bedd22961fde64e922a7a83f6d9806daf13b34b9596fe4dbbd"
     }
   ]
 }

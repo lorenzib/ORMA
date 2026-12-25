@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-chasse-panoramique-de-chasse",
-  "generatedAt": "2026-12-15T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 10.1,
-    "ascentM": 563,
-    "highestPointM": 1659,
-    "expectedDuration": "4 h 10 min",
+    "routeType": "Loop",
+    "distanceKm": 10.5,
+    "ascentM": 564,
+    "highestPointM": 1685,
+    "expectedDuration": "4 h 20 min",
     "difficulty": "Hard",
     "shadePercent": 24
   },
@@ -30,12 +30,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-15",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

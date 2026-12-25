@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-capeu-gros-from-ollioules-gr51",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 561,
+    "highestPointM": 413,
+    "expectedDuration": "4 h 15 min",
+    "difficulty": "Hard",
+    "shadePercent": 13
+  },
+  "trailhead": {
+    "lat": 43.150583,
+    "lng": 5.841833,
+    "label": "The car park with the GR 51 information board in Ollioules, on the Route de la Pointe à Ollioules"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Heat risk is high on this walk: start early and carry extra water.",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.",
+    "The first 2.8 km follow lanes and streets round the edge of Ollioules, with 65 m on the Route du Gros Cerveau: keep your dog on a short lead there and watch for cars.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Capeu Gros from Ollioules": "Capeu Gros da Ollioules",
+    "The car park with the GR 51 information board in Ollioules, on the Route de la Pointe à Ollioules": "Il parcheggio con il pannello informativo del GR 51 a Ollioules, sulla Route de la Pointe à Ollioules",
+    "In summer (from about mid-June to mid-September) the Var prefecture closes the massifs on high fire-risk days (red level): check the next day’s map in the evening on risque-prevention-incendie.fr/var before you go.": "D’estate (da metà giugno circa a metà settembre) la prefettura del Var chiude i massicci nei giorni di forte rischio incendi (livello rosso): controlla la sera la mappa del giorno dopo su risque-prevention-incendie.fr/var prima di partire.",
+    "Summer days are very hot here and shade is patchy: walk early in the morning, carry plenty of water for your dog and keep away from hot rock and tarmac.": "D’estate qui fa molto caldo e l’ombra è scarsa: cammina la mattina presto, porta molta acqua per il cane e tienilo lontano da rocce e asfalto roventi.",
+    "The first 2.8 km follow lanes and streets round the edge of Ollioules, with 65 m on the Route du Gros Cerveau: keep your dog on a short lead there and watch for cars.": "I primi 2,8 km seguono stradine e vie ai margini di Ollioules, con 65 m sulla Route du Gros Cerveau: tieni il cane al guinzaglio corto e fai attenzione alle auto."
+  }
+}

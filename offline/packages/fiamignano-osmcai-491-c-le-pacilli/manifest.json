@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "fiamignano-osmcai-491-c-le-pacilli",
-  "name": "Colle Pacilli loop from Settefonti",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:22:48.073Z",
+  "name": "Colle Pacilli from Settefonti",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:33:15.220Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 673387,
+  "packageBytes": 705663,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.29629,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 15,
-    "distanceKm": 7.7,
-    "ascentM": 336,
+    "distanceKm": 15.5,
+    "ascentM": 627,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Colle Pacilli loop from Settefonti OSM offline map",
+      "label": "Colle Pacilli from Settefonti OSM offline map",
       "url": "map.svg",
-      "bytes": 450965,
-      "sha256": "3b0a8231eb76e469843faedf13ac7125045bb11cb864b6411a0e83ebef714827"
+      "bytes": 460067,
+      "sha256": "b0988ad9e13472bbdecd2c992cc5079446a36136fb636f7ea70f156d2122aebb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Colle Pacilli loop from Settefonti route",
+      "label": "Colle Pacilli from Settefonti route",
       "url": "route.geojson",
-      "bytes": 23755,
-      "sha256": "ceba3cf9f57d7e329a850a1bc702a5daf5dc597ff33ea355d1edf8e23f6610e1"
+      "bytes": 46937,
+      "sha256": "5834ea005ce2b848877d6e575b1b769814471ed7c4d9f30ff73c8427748150c9"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Colle Pacilli loop from Settefonti routable footpath corridor",
+      "label": "Colle Pacilli from Settefonti routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 75011,
-      "sha256": "06e7c85c762b0880882db042a869eeef4bf0f4d0080842c1cc50bbad5b4d8df2"
+      "sha256": "6d8ace593c6f3b6a1edea20535466a7d2da244f6e01b16ffffd513a7feb19ace"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Colle Pacilli loop from Settefonti stored route elevation profile",
+      "label": "Colle Pacilli from Settefonti stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 900,
-      "sha256": "5fd1273cacddb4d11df08a0804a7ce2641cf80052d1b4016db56b3e6bda90125"
+      "bytes": 907,
+      "sha256": "c06414877b25f29361de97c531c84ff791d03c9046338a51227fa66ef6f8a37a"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Colle Pacilli loop from Settefonti safety information",
+      "label": "Colle Pacilli from Settefonti safety information",
       "url": "safety.json",
-      "bytes": 1523,
-      "sha256": "e4e2a18017b7c8531d4f08589a08a30f33b44414d0544547412ee2d6c161e344"
+      "bytes": 1508,
+      "sha256": "0756d764bf4ebde2a7a02f51a10dca86b7ae560826f4b2f8a3ad623866765cfd"
     }
   ]
 }

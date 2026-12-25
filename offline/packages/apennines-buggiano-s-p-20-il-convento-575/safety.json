@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-buggiano-s-p-20-il-convento-575",
-  "generatedAt": "2026-12-18T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -31,17 +31,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-15"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-18",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Il Convento from Buggiano": "Da Buggiano al Convento",
+    "Fruzzi from Buggiano": "Da Buggiano a Fruzzi",
     "Buggiano, Tredozio, where CAI path 575 starts": "Buggiano, Tredozio, dove parte il sentiero CAI 575",
     "About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
     "The path crosses or follows a road for about 50 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio."

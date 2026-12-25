@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bessimo Inferiore, Rogno, where waymarked path 139 starts": "Bessimo Inferiore, Rogno, dove parte il sentiero 139",
-  "Route map of Anfurro from Bessimo Inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bessimo Inferiore ad Anfurro: il tracciato e la salita, disegnati da ORMA",
+  "A small church with a bell tower on a meadow, with a wide valley and mountains behind": "Una piccola chiesa con campanile su un prato, con un’ampia valle e montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bessimo Inferiore (Rogno), at about 260 m. The red and white signs for waymarked path 139 start here.": "Parti da Bessimo Inferiore (Rogno), a circa 260 m. Qui partono i segnavia bianco-rossi del sentiero 139.",
   "Follow the signs for waymarked path 139 to Anfurro. Come back the same way.": "Segui i segnavia del sentiero 139 fino ad Anfurro. Torna per la stessa via.",
   "Waymarked path 139 signs at Bessimo Inferiore; Anfurro; back the same way.": "Segnavia del sentiero 139 a Bessimo Inferiore; Anfurro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Anfurro above the Val Camonica, beside the walk": "La chiesa di Anfurro sopra la Val Camonica, accanto al percorso"
 });

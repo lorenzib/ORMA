@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-castello-di-larciano-larciano-167b",
-  "name": "Larciano from Castello di Larciano",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:16:26.665Z",
+  "name": "Bagno di Romagna from Castello di Larciano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:21:13.530Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 668968,
+  "packageBytes": 669008,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.82918,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Larciano from Castello di Larciano OSM offline map",
+      "label": "Bagno di Romagna from Castello di Larciano OSM offline map",
       "url": "map.svg",
-      "bytes": 435174,
-      "sha256": "e61a0325ef7a0e5efbd9a09607d2b83ac09699d990ba18594e617cfba1657543"
+      "bytes": 435190,
+      "sha256": "8ff48bf464af20e89d965c570b81390cfebd8ac55153f9eead6fdb08ba62f2e8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Larciano from Castello di Larciano route",
+      "label": "Bagno di Romagna from Castello di Larciano route",
       "url": "route.geojson",
-      "bytes": 32167,
-      "sha256": "d1c483d2c7d85c7c27ddcb2067072d0aa61a04e256a47084a70682f806c337e2"
+      "bytes": 32175,
+      "sha256": "93694bd5bd9cd5e88b30fa34b65070ee20cd15040a3938e60f766f0502a3fd99"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Larciano from Castello di Larciano routable footpath corridor",
+      "label": "Bagno di Romagna from Castello di Larciano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77803,
-      "sha256": "57cb42ab8d5a72190a117e3006743b5a3bc34ec1594b037fef2ddbf3f6cc1b6a"
+      "sha256": "cd576fcdaf0d46807b1832d44f80b026bc217381b9803097bdf8ca5a6b5fa0ad"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Larciano from Castello di Larciano stored route elevation profile",
+      "label": "Bagno di Romagna from Castello di Larciano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 937,
       "sha256": "f35bc7effdb932cb5e9fc1edc9f31bfb483f99af152dab8e643617d1e3f550dd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Larciano from Castello di Larciano safety information",
+      "label": "Bagno di Romagna from Castello di Larciano safety information",
       "url": "safety.json",
-      "bytes": 1654,
-      "sha256": "2a5768165960df2cdde95e767789bb2f136d8ca79c4ccfed4d77cfe01ffaa5d1"
+      "bytes": 1670,
+      "sha256": "4d3080a4b946d835ad98d62f67e6e494db06af78e902781bfc09f60a08d5eb50"
     }
   ]
 }

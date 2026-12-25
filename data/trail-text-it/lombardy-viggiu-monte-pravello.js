@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 28% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 28% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Viggiù, where waymarked path 460 starts": "Viggiù, dove parte il sentiero 460",
-  "Route map of Monte Pravello from Viggiù: its line and its climb, drawn by ORMA": "Mappa del percorso Da Viggiù al Monte Pravello: il tracciato e la salita, disegnati da ORMA",
+  "A spreading tree above a low dry-stone wall and a path covered with leaves in a green wood.": "Un albero dai rami larghi sopra un basso muro a secco e un sentiero coperto di foglie, in un bosco verde.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Viggiù, at about 498 m; there is a car park. The red and white signs for waymarked path 460 start here.": "Parti da Viggiù, a circa 498 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 460.",
   "Follow the signs for waymarked path 460 past Chiesa della Beata Vergine del Rosario, Chiesa Parrocchiale di Santo Stefano, Chiesa di Santa Maria Nascente and Rezzara to Monte Pravello. Come back the same way.": "Segui i segnavia del sentiero 460 passando per Chiesa della Beata Vergine del Rosario, Chiesa Parrocchiale di Santo Stefano, Chiesa di Santa Maria Nascente e Rezzara fino al Monte Pravello. Torna per la stessa via.",
   "Waymarked path 460 signs at Viggiù; Chiesa della Beata Vergine del Rosario; Chiesa Parrocchiale di Santo Stefano; Chiesa di Santa Maria Nascente; Rezzara; Monte Pravello; back the same way.": "Segnavia del sentiero 460 a Viggiù; Chiesa della Beata Vergine del Rosario; Chiesa Parrocchiale di Santo Stefano; Chiesa di Santa Maria Nascente; Rezzara; Monte Pravello; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Woods and old stone walls at the Monte Orsa fort, near the walk": "Bosco e vecchi muri in pietra al forte del Monte Orsa, vicino al percorso"
 });

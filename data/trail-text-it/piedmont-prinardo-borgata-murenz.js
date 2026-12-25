@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Prinardo, Argentera, where waymarked path P62B starts": "Prinardo, Argentera, dove parte il sentiero P62B",
-  "Route map of Borgata Murenz from Prinardo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Prinardo a Borgata Murenz: il tracciato e la salita, disegnati da ORMA",
+  "A high wall of pale layered rock under a deep blue sky": "Un’alta parete di roccia chiara a strati sotto un cielo blu intenso",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Prinardo (Argentera), at about 1,461 m. The red and white signs for waymarked path P62B start here.": "Parti da Prinardo (Argentera), a circa 1.461 m. Qui partono i segnavia bianco-rossi del sentiero P62B.",
   "Follow the signs for waymarked path P62B to Borgata Murenz. Come back the same way.": "Segui i segnavia del sentiero P62B fino a Borgata Murenz. Torna per la stessa via.",
   "Waymarked path P62B signs at Prinardo; Borgata Murenz; back the same way.": "Segnavia del sentiero P62B a Prinardo; Borgata Murenz; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The rock walls of the Barricate in the Valle Stura, near the walk": "Le pareti rocciose delle Barricate in Valle Stura, vicino al percorso"
 });

@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campigno-percorso-cai-555-taglio-della-regina",
-  "name": "Campigno loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:26.527Z",
+  "name": "Campigno to Taglio della Regina",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:48:50.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 337025,
+  "packageBytes": 351612,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.00962,
+    "south": 44.00966,
     "west": 11.58621,
-    "north": 44.02634,
-    "east": 11.62497
+    "north": 44.0263,
+    "east": 11.62478
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 918,
-    "edgeCount": 916,
-    "trailNodeCount": 168,
+    "nodeCount": 911,
+    "edgeCount": 909,
+    "trailNodeCount": 166,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 3.2,
-    "ascentM": 441,
+    "pointCount": 16,
+    "distanceKm": 6.4,
+    "ascentM": 477,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Campigno loop OSM offline map",
+      "label": "Campigno to Taglio della Regina OSM offline map",
       "url": "map.svg",
-      "bytes": 157424,
-      "sha256": "63dd1d4312a82ce6fecaaa1bcd473c24f30334cd17b56e379588761bd45a9f64"
+      "bytes": 161621,
+      "sha256": "6887c9fe06cb365dbaa86131b81e5b3e8b3460f8a7e9a5ca8020b0dec460f41d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Campigno loop route",
+      "label": "Campigno to Taglio della Regina route",
       "url": "route.geojson",
-      "bytes": 11341,
-      "sha256": "54b885001dc7cdfaf8becffc241c4fe8405070dcf67734fbeccf944eff3fdac0"
+      "bytes": 21992,
+      "sha256": "106e9e25752c61e09c35b9cd8fd7ebc5793f8921d981f1fd1191362b95620f2a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Campigno loop routable footpath corridor",
+      "label": "Campigno to Taglio della Regina routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 44090,
-      "sha256": "60257e7eb594772043eee72ec8cdce5b22daffc8470ca091de36a758be21a216"
+      "bytes": 43754,
+      "sha256": "3fbe540f964d06421459fc733ebd76c532b64ffb8fd64a04a5001b6b744c3958"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Campigno loop stored route elevation profile",
+      "label": "Campigno to Taglio della Regina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 906,
-      "sha256": "4481e3f6bf8fa29e7754b9e126fc2ff5b2d8903efcd78a40a37bc115dcce8c7f"
+      "bytes": 956,
+      "sha256": "1bfc9b7d6dad7048df5352f5f7dfdf8690cb6ddd2e923e50715ed06357c69266"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Campigno loop safety information",
+      "label": "Campigno to Taglio della Regina safety information",
       "url": "safety.json",
-      "bytes": 2031,
-      "sha256": "6f21835c45140e88b0453a835e0d86e5f7fa40e41e11b7658ef6397da8abf029"
+      "bytes": 2056,
+      "sha256": "e22bf149af636d335176ecc0e91394eca3da9e956240f3dabb19b2adfb351d94"
     }
   ]
 }

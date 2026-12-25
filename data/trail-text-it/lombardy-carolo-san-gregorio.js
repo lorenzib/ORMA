@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 32% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 32% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Carolo, Ponte in Valtellina, where waymarked path 264 starts": "Carolo, Ponte in Valtellina, dove parte il sentiero 264",
-  "Route map of San Gregorio from Carolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Carolo a San Gregorio: il tracciato e la salita, disegnati da ORMA",
+  "A grassy, rocky slope looks over a wooded side valley, a wide valley floor and high mountains.": "Un pendio di erba e rocce affacciato su una valle laterale boscosa, un ampio fondovalle e alte montagne.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Carolo (Ponte in Valtellina), at about 345 m. The red and white signs for waymarked path 264 start here.": "Parti da Carolo (Ponte in Valtellina), a circa 345 m. Qui partono i segnavia bianco-rossi del sentiero 264.",
   "Follow the signs for waymarked path 264 past Chiesa di San Rocco and Chiesa parrocchiale di San Luigi to San Gregorio. Come back the same way.": "Segui i segnavia del sentiero 264 passando per Chiesa di San Rocco e Chiesa parrocchiale di San Luigi fino a San Gregorio. Torna per la stessa via.",
   "Waymarked path 264 signs at Carolo; Chiesa di San Rocco; Chiesa parrocchiale di San Luigi; San Gregorio; back the same way.": "Segnavia del sentiero 264 a Carolo; Chiesa di San Rocco; Chiesa parrocchiale di San Luigi; San Gregorio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Valtellina seen from the Val d’Arigna, near the walk": "La Valtellina vista dalla Val d’Arigna, vicino al percorso"
 });

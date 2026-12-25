@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-duno-cuveglio",
-  "name": "Cuveglio from Duno",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:47:02.363Z",
+  "name": "Vallalta from Duno",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.652Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 541137,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cuveglio from Duno OSM offline map",
+      "label": "Vallalta from Duno OSM offline map",
       "url": "map.svg",
       "bytes": 291638,
-      "sha256": "b2f00dcc5f3a419d95532f520d9b247651a193d9168058e75fc086c330e9960c"
+      "sha256": "5f15030c2dbd32f9a9d2ed344962cf1528f1dd9e4094d07056f52337078ea151"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cuveglio from Duno route",
+      "label": "Vallalta from Duno route",
       "url": "route.geojson",
       "bytes": 21228,
-      "sha256": "96c2e0c337b415eca088bf03aad5d6bd84680b18a7c5335adc3c01bae517785f"
+      "sha256": "f4b75eec6b86831f9220477c851719dd6bf85b66f3ab7f1d31170f2341750fbe"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cuveglio from Duno routable footpath corridor",
+      "label": "Vallalta from Duno routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 103955,
       "sha256": "b8fae3bdafd08969ac0916829076e72bb0dff82c71cead66e6a9a120067d9fdf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cuveglio from Duno stored route elevation profile",
+      "label": "Vallalta from Duno stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 871,
       "sha256": "484fc8ef0fe53d016602fc721a975200cab8b83c8768c1bd172e5f13f0585395"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cuveglio from Duno safety information",
+      "label": "Vallalta from Duno safety information",
       "url": "safety.json",
       "bytes": 2212,
-      "sha256": "a237eae51931ca59ac5fb53f997760c6643871cdbc1002348073f94c9fde2bb6"
+      "sha256": "ece8e16fe4fd986a431eb9e90eb07376efcd7ea8f5625e273bd4317cb0ddf133"
     }
   ]
 }

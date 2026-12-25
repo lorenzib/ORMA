@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lorenzago-di-cadore-osmcai-325-passo-mauria",
-  "name": "Passo Mauria from Ricovero Miaron",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:40:25.932Z",
+  "name": "Ricovero Miaron from Passo Mauria",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.291Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 264500,
+  "packageBytes": 264492,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.44713,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Passo Mauria from Ricovero Miaron OSM offline map",
+      "label": "Ricovero Miaron from Passo Mauria OSM offline map",
       "url": "map.svg",
       "bytes": 73927,
-      "sha256": "88f33a0eb6b12c8cd8a764f6a482c8eab648d04033b323d0a0904e8a4cde7c47"
+      "sha256": "98364fe7eabb3d118b81edc1df2d05855fec8eb2424cc4970477c5fa1398821e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Passo Mauria from Ricovero Miaron route",
+      "label": "Ricovero Miaron from Passo Mauria route",
       "url": "route.geojson",
       "bytes": 39079,
-      "sha256": "2db6eba389fe4dfa172869146e223b2dbf95901d5bf2f1a278d05946abcbab83"
+      "sha256": "ecd18650e622e36f3b17da85bbb03420a01bb5030c9cbb69fd7fbd246097b947"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Passo Mauria from Ricovero Miaron routable footpath corridor",
+      "label": "Ricovero Miaron from Passo Mauria routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27527,
       "sha256": "14d86a9a16f417716d2c218b880230ea5d0a1db4e575820191cced4dd93292ad"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Passo Mauria from Ricovero Miaron stored route elevation profile",
+      "label": "Ricovero Miaron from Passo Mauria stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 954,
       "sha256": "1c9c4d1f579bb128c7ebc5a0d616310995bbfab32df725bc71e69f4552aef307"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Passo Mauria from Ricovero Miaron safety information",
+      "label": "Ricovero Miaron from Passo Mauria safety information",
       "url": "safety.json",
-      "bytes": 1780,
-      "sha256": "a97a7d95c16dc57fec37f788042716b5554bbbe5046cce86f5a0d26af00f4a1d"
+      "bytes": 1772,
+      "sha256": "1530db55ecadb58573b72661959c630396e9eccb7fd8ca5222233e7bb23cb903"
     }
   ]
 }

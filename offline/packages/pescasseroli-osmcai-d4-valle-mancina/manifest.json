@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "pescasseroli-osmcai-d4-valle-mancina",
-  "name": "Valle Mancina from Pescasseroli",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:45:13.410Z",
+  "name": "Valle Mancina from Via Fonte Fracassi",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.791Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 479259,
+  "packageBytes": 479307,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.77234,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valle Mancina from Pescasseroli OSM offline map",
+      "label": "Valle Mancina from Via Fonte Fracassi OSM offline map",
       "url": "map.svg",
-      "bytes": 296940,
-      "sha256": "4e316f1b9181fbefa7882dacaf9bee6a9bfcde200dd697fabd06ad3643d6ed52"
+      "bytes": 296952,
+      "sha256": "5dc2ee054a868e0df5de24a93876f5f458bc13f4b586975ec96adbc87405553c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valle Mancina from Pescasseroli route",
+      "label": "Valle Mancina from Via Fonte Fracassi route",
       "url": "route.geojson",
-      "bytes": 16150,
-      "sha256": "f6d34e2a72d67f55f51cca01f4591ceaf887ee7c756b23be097228ab8d52988f"
+      "bytes": 16156,
+      "sha256": "5e14eafc9f2b2adead8a10e32e979598c814fc5504119273ec4a1b8b598a6c7e"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valle Mancina from Pescasseroli routable footpath corridor",
+      "label": "Valle Mancina from Via Fonte Fracassi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 41554,
       "sha256": "32bdb64e4bc53201fcd67b198730b05e52910fd48fa5d83899ad062a53400072"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valle Mancina from Pescasseroli stored route elevation profile",
+      "label": "Valle Mancina from Via Fonte Fracassi stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 949,
       "sha256": "3b6a5548f151b15b0bdb21105a3e67c4b13c45efb00d79f0d3eb2df4b4d46b29"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valle Mancina from Pescasseroli safety information",
+      "label": "Valle Mancina from Via Fonte Fracassi safety information",
       "url": "safety.json",
-      "bytes": 2433,
-      "sha256": "1206bb7c75810233d23a5f35928786c84e2c2030e220ac3d4e766fa051b9a87e"
+      "bytes": 2463,
+      "sha256": "2c06670dbfe6ea2a78fddb08f2903dbc172fd7bda3b55eba921eb2cde5fc536c"
     }
   ]
 }

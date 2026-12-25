@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rifugio-casentini-fontana-a-troghi",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.21,
-    "ascentM": 307,
+    "routeType": "Loop",
+    "distanceKm": 8.42,
+    "ascentM": 601,
     "highestPointM": 1299,
-    "expectedDuration": "2 h 5 min",
+    "expectedDuration": "4 h 15 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Rifugio Casentini loop": "Anello del Rifugio Casentini",
+    "Rifugio Casentini to Fontana a Troghi": "Da Rifugio Casentini a Fontana a Troghi",
     "Rifugio Casentini, where path 14 starts": "Rifugio Casentini, dove parte il sentiero 14",
     "About 4.1 km of path 14 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 4,1 km del sentiero 14 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }

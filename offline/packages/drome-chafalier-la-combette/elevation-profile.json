@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-chafalier-la-combette",
+  "distanceKm": 4.1,
+  "ascentM": 205,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 690
+    },
+    {
+      "km": 0.3,
+      "elev": 714
+    },
+    {
+      "km": 0.6,
+      "elev": 733
+    },
+    {
+      "km": 0.9,
+      "elev": 778
+    },
+    {
+      "km": 1.2,
+      "elev": 708
+    },
+    {
+      "km": 1.6,
+      "elev": 672
+    },
+    {
+      "km": 1.9,
+      "elev": 705
+    },
+    {
+      "km": 2.2,
+      "elev": 705
+    },
+    {
+      "km": 2.5,
+      "elev": 674
+    },
+    {
+      "km": 2.8,
+      "elev": 707
+    },
+    {
+      "km": 3.1,
+      "elev": 776
+    },
+    {
+      "km": 3.4,
+      "elev": 737
+    },
+    {
+      "km": 3.7,
+      "elev": 714
+    },
+    {
+      "km": 4,
+      "elev": 692
+    },
+    {
+      "km": 4.1,
+      "elev": 690
+    }
+  ]
+}

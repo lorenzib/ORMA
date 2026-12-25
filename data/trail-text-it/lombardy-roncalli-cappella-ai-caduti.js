@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 70 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 70 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Roncalli, Vedeseta, where waymarked path 156 starts": "Roncalli, Vedeseta, dove parte il sentiero 156",
-  "Route map of Cappella ai caduti from Roncalli: its line and its climb, drawn by ORMA": "Mappa del percorso Da Roncalli alla Cappella ai caduti: il tracciato e la salita, disegnati da ORMA",
+  "A single dark tree stands on a grassy ridge with hazy mountains and clouds behind": "Un albero scuro isolato su un crinale erboso, con montagne velate e nuvole sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Roncalli (Vedeseta), at about 673 m. The red and white signs for waymarked path 156 start here.": "Parti da Roncalli (Vedeseta), a circa 673 m. Qui partono i segnavia bianco-rossi del sentiero 156.",
   "Follow the signs for waymarked path 156 past Cantelli, Carigone and Gas to Cappella ai caduti. Come back the same way.": "Segui i segnavia del sentiero 156 passando per Cantelli, Carigone e Gas fino alla Cappella ai caduti. Torna per la stessa via.",
   "Waymarked path 156 signs at Roncalli; Cantelli; Carigone; Gas; Cappella ai caduti; back the same way.": "Segnavia del sentiero 156 a Roncalli; Cantelli; Carigone; Gas; Cappella ai caduti; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A lone tree on the Sentiero dei grandi alberi by Morterone, near the walk": "Un albero solitario sul Sentiero dei grandi alberi a Morterone, vicino al percorso"
 });

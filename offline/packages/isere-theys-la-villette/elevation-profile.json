@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "isere-theys-la-villette",
+  "distanceKm": 6.4,
+  "ascentM": 208,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 654
+    },
+    {
+      "km": 0.5,
+      "elev": 737
+    },
+    {
+      "km": 1,
+      "elev": 774
+    },
+    {
+      "km": 1.5,
+      "elev": 808
+    },
+    {
+      "km": 1.9,
+      "elev": 834
+    },
+    {
+      "km": 2.4,
+      "elev": 809
+    },
+    {
+      "km": 2.9,
+      "elev": 810
+    },
+    {
+      "km": 3.3,
+      "elev": 815
+    },
+    {
+      "km": 3.8,
+      "elev": 814
+    },
+    {
+      "km": 4.3,
+      "elev": 827
+    },
+    {
+      "km": 4.5,
+      "elev": 839
+    },
+    {
+      "km": 4.8,
+      "elev": 824
+    },
+    {
+      "km": 5.2,
+      "elev": 782
+    },
+    {
+      "km": 5.7,
+      "elev": 755
+    },
+    {
+      "km": 6.2,
+      "elev": 673
+    },
+    {
+      "km": 6.4,
+      "elev": 654
+    }
+  ]
+}

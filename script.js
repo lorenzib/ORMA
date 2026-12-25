@@ -3102,8 +3102,16 @@ function liReadList(){
   } catch(e){}
   return [];
 }
-function refreshLiBellBadge(){
+// The Explore bell shows the number of unread notices, as the bell on every
+// other page does; it used to be a plain dot (audit, 20 Dec 2026).
+function liPaintBell(unread){
   const dot = document.getElementById('liBellDot');
+  if(!dot) return;
+  const count = Number(unread) || 0;
+  dot.hidden = count === 0;
+  dot.textContent = count > 0 ? String(count) : '';
+}
+function refreshLiBellBadge(){
   let bellUnread = 0;
   try {
     if(window.DoloPawsNotifFeed && typeof trails !== 'undefined'){
@@ -3119,7 +3127,7 @@ function refreshLiBellBadge(){
       }));
     }
   } catch(e){}
-  if(dot) dot.hidden = bellUnread === 0;
+  liPaintBell(bellUnread);
   refreshLiBellBadgeLive();
 }
 
@@ -3156,16 +3164,13 @@ function refreshLiBellBadgeLive(){
     try { localStorage.setItem('dolopaws-notif-seen', JSON.stringify(migratedRead)); } catch(e){}
     const unread = window.DoloPawsNotifFeed.badgeCount(feed, migratedRead);
     try { localStorage.setItem('dolopaws-notif-unread', String(unread)); } catch(e){}
-    const dot = document.getElementById('liBellDot');
-    if(dot) dot.hidden = unread === 0;
+    liPaintBell(unread);
     window.dispatchEvent(new CustomEvent('dolopaws-notifications-changed', { detail:{ unread } }));
   });
 }
 
 window.addEventListener('dolopaws-notifications-changed', (event) => {
-  const unread = Number(event.detail && event.detail.unread) || 0;
-  const dot = document.getElementById('liBellDot');
-  if(dot) dot.hidden = unread === 0;
+  liPaintBell(Number(event.detail && event.detail.unread) || 0);
 });
 
 function initLoggedInShell(){

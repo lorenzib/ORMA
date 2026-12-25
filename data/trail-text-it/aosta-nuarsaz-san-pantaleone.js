@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Nuarsaz, Antey-Saint-André, where waymarked path 2 starts": "Nuarsaz, Antey-Saint-André, dove parte il sentiero 2",
-  "Route map of San Pantaleone from Nuarsaz: its line and its climb, drawn by ORMA": "Mappa del percorso Da Nuarsaz a San Pantaleone: il tracciato e la salita, disegnati da ORMA",
+  "A cluster of stone-roofed houses on a grassy shelf above forest and a deep mountain valley.": "Un gruppo di case con tetti in pietra su un ripiano erboso, sopra il bosco e una profonda valle alpina.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Nuarsaz (Antey-Saint-André), at about 1,123 m; there is a car park. The red and white signs for waymarked path 2 start here.": "Parti da Nuarsaz (Antey-Saint-André), a circa 1.123 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 2.",
   "Follow the signs for waymarked path 2 past Barma Chamois, La Ville, Corgnolaz and Chamois to San Pantaleone. Come back the same way.": "Segui i segnavia del sentiero 2 passando per Barma Chamois, La Ville, Corgnolaz e Chamois fino a San Pantaleone. Torna per la stessa via.",
   "Waymarked path 2 signs at Nuarsaz; Barma Chamois; La Ville; Corgnolaz; Chamois; San Pantaleone; back the same way.": "Segnavia del sentiero 2 a Nuarsaz; Barma Chamois; La Ville; Corgnolaz; Chamois; San Pantaleone; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A hamlet at Chamois above the valley, near the walk": "Una frazione di Chamois sopra la valle, vicino al percorso"
 });

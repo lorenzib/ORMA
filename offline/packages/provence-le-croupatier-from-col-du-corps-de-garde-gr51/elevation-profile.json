@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-le-croupatier-from-col-du-corps-de-garde-gr51",
+  "distanceKm": 4.7,
+  "ascentM": 111,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 392
+    },
+    {
+      "km": 0.4,
+      "elev": 458
+    },
+    {
+      "km": 0.7,
+      "elev": 498
+    },
+    {
+      "km": 1.1,
+      "elev": 496
+    },
+    {
+      "km": 1.5,
+      "elev": 494
+    },
+    {
+      "km": 1.8,
+      "elev": 491
+    },
+    {
+      "km": 2.2,
+      "elev": 483
+    },
+    {
+      "km": 2.5,
+      "elev": 481
+    },
+    {
+      "km": 2.9,
+      "elev": 491
+    },
+    {
+      "km": 3.2,
+      "elev": 492
+    },
+    {
+      "km": 3.6,
+      "elev": 496
+    },
+    {
+      "km": 3.8,
+      "elev": 500
+    },
+    {
+      "km": 4,
+      "elev": 499
+    },
+    {
+      "km": 4.3,
+      "elev": 464
+    },
+    {
+      "km": 4.7,
+      "elev": 391
+    }
+  ]
+}

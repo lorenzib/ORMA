@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Forest track": "Strada forestale",
   "Abbadia a Isola, where path 101 starts": "Abbadia a Isola, dove parte il sentiero 101",
-  "Route map of Abbadia a Isola to Il Mandorlo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Abbadia a Isola a Il Mandorlo: il tracciato e la salita, disegnati da ORMA",
+  "A ring of medieval walls and towers crowns a low hill with trees and terraces.": "Una cerchia di mura e torri medievali corona una bassa collina con alberi e terrazzamenti.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Abbadia a Isola. Path 101 starts here: follow its red and white waymarks.": "Parti da Abbadia a Isola. Il sentiero 101 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 101 to Il Mandorlo. Come back the same way.": "Segui i segnavia del sentiero 101 fino a Il Mandorlo. Torna per la stessa via.",
   "Path 101 waymarks from Abbadia a Isola; Il Mandorlo; back the same way.": "Segnavia del sentiero 101 da Abbadia a Isola; Il Mandorlo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The walls of Monteriggioni on their hill, near the walk": "Le mura di Monteriggioni sulla loro collina, vicino al percorso"
 });

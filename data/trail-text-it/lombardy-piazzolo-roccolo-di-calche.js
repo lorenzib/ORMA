@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 4.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 4,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Piazzolo, where waymarked path 122 starts": "Piazzolo, dove parte il sentiero 122",
-  "Route map of Roccolo di Calche from Piazzolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Piazzolo al Roccolo di Calche: il tracciato e la salita, disegnati da ORMA",
+  "A small mountain village on a green slope, surrounded by thick forest.": "Un piccolo paese di montagna su un pendio verde, circondato da fitti boschi.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piazzolo, at about 721 m. The red and white signs for waymarked path 122 start here.": "Parti da Piazzolo, a circa 721 m. Qui partono i segnavia bianco-rossi del sentiero 122.",
   "Follow the signs for waymarked path 122 to Roccolo di Calche. Come back the same way.": "Segui i segnavia del sentiero 122 fino al Roccolo di Calche. Torna per la stessa via.",
   "Waymarked path 122 signs at Piazzolo; Roccolo di Calche; back the same way.": "Segnavia del sentiero 122 a Piazzolo; Roccolo di Calche; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Piazzolo among the woods, near the walk": "Piazzolo in mezzo ai boschi, vicino al percorso"
 });

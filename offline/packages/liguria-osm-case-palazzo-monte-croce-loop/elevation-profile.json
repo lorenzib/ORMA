@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-case-palazzo-monte-croce-loop",
-  "distanceKm": 6.1,
-  "ascentM": 503,
+  "distanceKm": 12.1,
+  "ascentM": 557,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,64 +10,64 @@
       "elev": 131
     },
     {
-      "km": 0.1,
-      "elev": 129
-    },
-    {
-      "km": 0.5,
-      "elev": 149
-    },
-    {
       "km": 0.9,
       "elev": 180
-    },
-    {
-      "km": 1.4,
-      "elev": 223
     },
     {
       "km": 1.9,
       "elev": 259
     },
     {
-      "km": 2.3,
-      "elev": 293
-    },
-    {
       "km": 2.8,
-      "elev": 337
-    },
-    {
-      "km": 3.2,
-      "elev": 369
+      "elev": 354
     },
     {
       "km": 3.7,
-      "elev": 419
-    },
-    {
-      "km": 4.1,
-      "elev": 429
+      "elev": 426
     },
     {
       "km": 4.6,
       "elev": 484
     },
     {
-      "km": 5.1,
-      "elev": 505
-    },
-    {
       "km": 5.5,
       "elev": 556
     },
     {
-      "km": 6,
-      "elev": 583
+      "km": 5.8,
+      "elev": 585
     },
     {
-      "km": 6.1,
-      "elev": 573
+      "km": 6.3,
+      "elev": 585
+    },
+    {
+      "km": 7.2,
+      "elev": 552
+    },
+    {
+      "km": 8.1,
+      "elev": 449
+    },
+    {
+      "km": 9,
+      "elev": 345
+    },
+    {
+      "km": 10,
+      "elev": 304
+    },
+    {
+      "km": 10.9,
+      "elev": 220
+    },
+    {
+      "km": 11.8,
+      "elev": 137
+    },
+    {
+      "km": 12.1,
+      "elev": 131
     }
   ]
 }

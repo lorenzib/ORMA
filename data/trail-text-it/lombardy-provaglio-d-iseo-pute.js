@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 160 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 160 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Provaglio d'Iseo, where CAI path 290 starts": "Provaglio d'Iseo, dove parte il sentiero CAI 290",
-  "Route map of Pute from Provaglio d'Iseo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Provaglio d'Iseo a Pute: il tracciato e la salita, disegnati da ORMA",
+  "A long blue lake between mountains, with a town on the shore and a green meadow in front": "Un lungo lago blu tra le montagne, con una cittadina sulla riva e un prato verde in primo piano",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Provaglio d'Iseo, at about 216 m. The red and white signs for CAI path 290 start here.": "Parti da Provaglio d'Iseo, a circa 216 m. Qui partono i segnavia bianco-rossi del sentiero CAI 290.",
   "Follow the signs for CAI path 290 past Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa and Imbocasso to Pute. Come back the same way.": "Segui i segnavia del sentiero CAI 290 passando per Chiesa di San Bernardo, Santuario della Madonna del Corno, Il Mafa e Imbocasso fino a Pute. Torna per la stessa via.",
   "CAI path 290 signs at Provaglio d'Iseo; Chiesa di San Bernardo; Santuario della Madonna del Corno; Il Mafa; Imbocasso; Pute; back the same way.": "Segnavia del sentiero CAI 290 a Provaglio d'Iseo; Chiesa di San Bernardo; Santuario della Madonna del Corno; Il Mafa; Imbocasso; Pute; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View over Lake Iseo, near the walk": "Vista sul Lago d’Iseo, vicino al percorso"
 });

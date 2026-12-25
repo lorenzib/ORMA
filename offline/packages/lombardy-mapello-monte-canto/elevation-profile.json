@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "lombardy-mapello-monte-canto",
+  "distanceKm": 15.2,
+  "ascentM": 559,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 251
+    },
+    {
+      "km": 0.2,
+      "elev": 250
+    },
+    {
+      "km": 1.2,
+      "elev": 302
+    },
+    {
+      "km": 2.3,
+      "elev": 384
+    },
+    {
+      "km": 3.5,
+      "elev": 470
+    },
+    {
+      "km": 4.6,
+      "elev": 478
+    },
+    {
+      "km": 5.8,
+      "elev": 568
+    },
+    {
+      "km": 6.9,
+      "elev": 618
+    },
+    {
+      "km": 7.6,
+      "elev": 683
+    },
+    {
+      "km": 7.9,
+      "elev": 632
+    },
+    {
+      "km": 9.1,
+      "elev": 618
+    },
+    {
+      "km": 10.2,
+      "elev": 527
+    },
+    {
+      "km": 11.4,
+      "elev": 479
+    },
+    {
+      "km": 12.5,
+      "elev": 394
+    },
+    {
+      "km": 13.7,
+      "elev": 350
+    },
+    {
+      "km": 15,
+      "elev": 250
+    },
+    {
+      "km": 15.2,
+      "elev": 251
+    }
+  ]
+}

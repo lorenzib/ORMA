@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Forest track and mountain path, with stretches of quiet lane": "Strada forestale e sentiero di montagna, con tratti di stradina tranquilla",
   "The car park at Recoaro Terme": "Il parcheggio di Recoaro Terme",
-  "Route map of Monte Spitz from Recoaro Terme: its line and its climb, drawn by ORMA": "Mappa del percorso Monte Spitz da Recoaro Terme: il tracciato e la salita, disegnati da ORMA",
+  "Sharp pale peaks rise behind trees with rust-coloured autumn leaves.": "Cime chiare e aguzze si alzano dietro alberi dalle foglie color ruggine in autunno.",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Recoaro Terme (about 494 m), where CAI path 133 begins.": "Parti dal parcheggio di Recoaro Terme (circa 494 m), dove inizia il sentiero CAI 133.",
   "Follow the red and white signs for CAI path 133 towards Monte Spitz. It reaches Monte Spitz (about 1,062 m) after 4.2 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 133 in direzione del Monte Spitz. Arriva al Monte Spitz (circa 1.062 m) dopo 4,2 km. Torna per la stessa via.",
   "CAI 133 signs from Recoaro Terme; on to Monte Spitz; back the same way.": "Segnavia CAI 133 da Recoaro Terme; fino al Monte Spitz; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Rocky peaks from the Sentiero dei Grandi Alberi at Recoaro Mille, near the walk": "Cime rocciose dal Sentiero dei Grandi Alberi a Recoaro Mille, vicino al percorso"
 });

@@ -1072,12 +1072,12 @@
   "network": "rwn",
   "loop": false,
   "start": {
-   "name": "Castello di Caspoggio",
+   "name": "Chiesa in Valmalenco",
    "parking": false
   },
   "dest": {
-   "name": "Chiesa in Valmalenco",
-   "kind": "to-tag",
+   "name": "Lago di Chiesa",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -1112,8 +1112,8 @@
   "e1": 1600,
   "src": null,
   "id": "lombardy-castello-di-caspoggio-chiesa-in-valmalenco",
-  "slug": "chiesa-in-valmalenco-from-castello-di-caspoggio",
-  "area": "Castello di Caspoggio – Chiesa in Valmalenco (Chiesa in Valmalenco)",
+  "slug": "lago-di-chiesa-from-chiesa-in-valmalenco",
+  "area": "Chiesa in Valmalenco – Lago di Chiesa (Chiesa in Valmalenco)",
   "valley": "Valmalenco",
   "parkKeys": [],
   "n2k": [],
@@ -1606,7 +1606,7 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 11.0,
+  "km": 11,
   "km1": 5.5,
   "up": 399,
   "up1": 246,
@@ -2726,15 +2726,15 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 10.43,
-  "km1": 10.43,
-  "up": 555,
-  "up1": 555,
-  "timeMin": 256,
+  "km": 10.26,
+  "km1": 10.26,
+  "up": 535,
+  "up1": 535,
+  "timeMin": 248,
   "emin": 817,
   "emax": 1171,
   "e0": 883,
-  "e1": 888,
+  "e1": 883,
   "src": null,
   "id": "lombardy-crocetta-percorso-dell-acqua",
   "slug": "percorso-dell-acqua",
@@ -3248,7 +3248,7 @@
   ],
   "overlap": 0,
   "why": [],
-  "km": 5.0,
+  "km": 5,
   "km1": 2.5,
   "up": 394,
   "up1": 367,
@@ -4355,13 +4355,13 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Alpe Farfossa",
+   "name": "Colle di Cortano",
    "parking": false
   },
   "dest": {
-   "name": "Colle di Cortano",
-   "kind": "to-tag",
-   "it": null
+   "name": "the path VP4 junction near Alpe Montepiano",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": "bivio col sentiero VP4 presso Alpe Montepiano"
   },
   "via": [
    {
@@ -4403,15 +4403,16 @@
   "e1": 699,
   "src": "survey:CAI",
   "id": "piedmont-alpe-farfossa-colle-di-cortano",
-  "slug": "colle-di-cortano-from-alpe-farfossa",
-  "area": "Alpe Farfossa – Colle di Cortano (Armeno)",
+  "slug": "colle-di-cortano-to-path-vp4-junction-near-alpe-montepiano",
+  "area": "Colle di Cortano – path VP4 junction near Alpe Montepiano (Armeno)",
   "valley": "Lago d'Orta",
   "parkKeys": [],
   "n2k": null,
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "nameEn": "Colle di Cortano to the path VP4 junction near Alpe Montepiano"
  },
  {
   "rel": 16682140,

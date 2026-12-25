@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.823749,
     "lng": 9.704798,
-    "label": "Frerola (Algua), where path 597 starts"
+    "label": "Bracca, where path 597 starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Frerola (Algua) to Bracca": "Da Frerola (Algua) a Bracca",
-    "Frerola (Algua), where path 597 starts": "Frerola (Algua), dove parte il sentiero 597",
+    "Bracca to Frerola": "Da Bracca a Frerola",
+    "Bracca, where path 597 starts": "Bracca, dove parte il sentiero 597",
     "About 3.3 km of path 597 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,3 km del sentiero 597 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

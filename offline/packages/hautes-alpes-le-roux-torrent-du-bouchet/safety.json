@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.815362,
     "lng": 6.947641,
-    "label": "Le Roux, Abriès-Ristolas, where the waymarked path starts"
+    "label": "Torrent du Bouchet, Abriès-Ristolas, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Torrent du Bouchet from Le Roux": "Da Le Roux al Torrent du Bouchet",
-    "Le Roux, Abriès-Ristolas, where the waymarked path starts": "Le Roux, Abriès-Ristolas, dove parte il sentiero segnato",
+    "Bois de la Brune from Torrent du Bouchet": "Dal Torrent du Bouchet a Bois de la Brune",
+    "Torrent du Bouchet, Abriès-Ristolas, where the waymarked path starts": "Torrent du Bouchet, Abriès-Ristolas, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

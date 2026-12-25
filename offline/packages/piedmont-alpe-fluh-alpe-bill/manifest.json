@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-fluh-alpe-bill",
-  "name": "Alpe Bill from Alpe Fluh",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T13:23:14.570Z",
+  "name": "Alpe Bill from Pecetto di Sotto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.934Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290100,
+  "packageBytes": 290152,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97011,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Alpe Bill from Alpe Fluh OSM offline map",
+      "label": "Alpe Bill from Pecetto di Sotto OSM offline map",
       "url": "map.svg",
-      "bytes": 92227,
-      "sha256": "3e5b3795aa83e1c1bbacd33a4bbae1a1e9cac75e5527a25cd205214b2cc1c19c"
+      "bytes": 92241,
+      "sha256": "530d09d3487deccdbce85ec73d5a6e80ecfaf9325297eeb6d141f7673eaabf2c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Alpe Bill from Alpe Fluh route",
+      "label": "Alpe Bill from Pecetto di Sotto route",
       "url": "route.geojson",
-      "bytes": 26994,
-      "sha256": "987ad67672d2ef3535b3185e236f7a39046b00a2ac1f662fcfcf8533430fec86"
+      "bytes": 27001,
+      "sha256": "2b01d60f41cc3acd3619c06a11db63d7e2d40817493a8a113163f97394bc24ec"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Alpe Bill from Alpe Fluh routable footpath corridor",
+      "label": "Alpe Bill from Pecetto di Sotto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 46715,
       "sha256": "f87c28e171f2688557046457f3d1a4a8b763dd20b2ae622ca6999d489f934e68"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Alpe Bill from Alpe Fluh stored route elevation profile",
+      "label": "Alpe Bill from Pecetto di Sotto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 888,
       "sha256": "b39794984977e714fd3b96ffce44bc197d726c7c52ec5b8dd914ee54945fd3d4"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Alpe Bill from Alpe Fluh safety information",
+      "label": "Alpe Bill from Pecetto di Sotto safety information",
       "url": "safety.json",
-      "bytes": 2043,
-      "sha256": "3f60281fd04bdcc1e49c33966a639de1b356ce4a7fd951fb8286a7527b20caed"
+      "bytes": 2074,
+      "sha256": "86e1426a243dd3155fd78aac2b76247c030bd16aaa501e979541fba055a002f4"
     }
   ]
 }

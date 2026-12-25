@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Rocca di Monte Battaglia, Casola Valsenio, where CAI path 623 starts": "Rocca di Monte Battaglia, Casola Valsenio, dove parte il sentiero CAI 623",
-  "Route map of Chiesa di Santa Maria Assunta in Baffadi from Rocca di Monte Battaglia: its line and its climb, drawn by ORMA": "Mappa del percorso Dalla Rocca di Monte Battaglia alla Chiesa di Santa Maria Assunta in Baffadi: il tracciato e la salita, disegnati da ORMA",
+  "A ruined stone tower stands on a grassy hilltop with trees behind under a grey sky.": "Una torre in pietra in rovina su una cima erbosa, con alberi alle spalle, sotto un cielo grigio.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Rocca di Monte Battaglia (Casola Valsenio), at about 691 m. The red and white signs for CAI path 623 start here.": "Parti dalla Rocca di Monte Battaglia (Casola Valsenio), a circa 691 m. Qui partono i segnavia bianco-rossi del sentiero CAI 623.",
   "Follow the signs for CAI path 623 past Monte Scappa to Chiesa di Santa Maria Assunta in Baffadi. Come back the same way.": "Segui i segnavia del sentiero CAI 623 passando per Monte Scappa fino alla Chiesa di Santa Maria Assunta in Baffadi. Torna per la stessa via.",
   "CAI path 623 signs at Rocca di Monte Battaglia; Monte Scappa; Chiesa di Santa Maria Assunta in Baffadi; back the same way.": "Segnavia del sentiero CAI 623 alla Rocca di Monte Battaglia; Monte Scappa; Chiesa di Santa Maria Assunta in Baffadi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The tower of Monte Battaglia, where the walk starts": "La torre di Monte Battaglia, dove parte il percorso"
 });

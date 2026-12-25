@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-giucano-localita-la-vagina",
-  "name": "Giucano loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:29:56.185Z",
+  "name": "Giucano to La Vagina",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:58:32.605Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 291531,
+  "packageBytes": 314004,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.14015,
     "west": 9.99386,
-    "north": 44.1554,
-    "east": 10.02189
+    "north": 44.15524,
+    "east": 10.02184
   },
   "image": {
     "width": 1200,
-    "height": 910
+    "height": 902
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 910
+    "height": 902
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 808,
-    "edgeCount": 807,
-    "trailNodeCount": 267,
+    "nodeCount": 804,
+    "edgeCount": 803,
+    "trailNodeCount": 260,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 2.6,
-    "ascentM": 297,
+    "pointCount": 17,
+    "distanceKm": 5.2,
+    "ascentM": 346,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Giucano loop OSM offline map",
+      "label": "Giucano to La Vagina OSM offline map",
       "url": "map.svg",
-      "bytes": 110757,
-      "sha256": "7d17b703852b774579d750386ad4e8fc877f62df9788d50156d9a82cb9a1dea7"
+      "bytes": 116599,
+      "sha256": "d4aeabf52f2b5606213eef4182721bac76d454769dc61c09cb00a6207bf32023"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Giucano loop route",
+      "label": "Giucano to La Vagina route",
       "url": "route.geojson",
-      "bytes": 17897,
-      "sha256": "1d18d8e602e60f8ed27f540922f0cbf1ae9a132a50fe4068f469f121ae3cd80e"
+      "bytes": 34576,
+      "sha256": "998430bb44304a8b4f052459005b4fe79ceefb9e6ed3bfae785044b137d06261"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Giucano loop routable footpath corridor",
+      "label": "Giucano to La Vagina routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 39256,
-      "sha256": "e5f83b41786b50ffdb0b0bfe8678bf326a3aaf98f1064fca24b47160a455bb3e"
+      "bytes": 39052,
+      "sha256": "09160ad5588e45eaf90bed2199deec1cbcc6d94127db791ef07f1d4e51463fd6"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Giucano loop stored route elevation profile",
+      "label": "Giucano to La Vagina stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 836,
-      "sha256": "21412ffa6a067046db422909d13667c4e59196f149b15b6a3812c8bf620460df"
+      "bytes": 982,
+      "sha256": "d6a5e5e797c865590fd88931abd0660fc565859ebfece201edded8e28104e0da"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Giucano loop safety information",
+      "label": "Giucano to La Vagina safety information",
       "url": "safety.json",
-      "bytes": 1552,
-      "sha256": "d7a958525b0d093d1e7145deae0a5c92490c9f740786e4217c412e459fa4e75d"
+      "bytes": 1562,
+      "sha256": "211d1703b236901cfd1e534751e132e229afa1704710461436483dfbd5ba8a48"
     }
   ]
 }

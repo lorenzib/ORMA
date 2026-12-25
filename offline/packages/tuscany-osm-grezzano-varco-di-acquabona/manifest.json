@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-grezzano-varco-di-acquabona",
-  "name": "Grezzano to Varco di Acquabona",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:47:11.088Z",
+  "name": "Risolaia to Varco di Acquabona",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.806Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 662336,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Grezzano to Varco di Acquabona OSM offline map",
+      "label": "Risolaia to Varco di Acquabona OSM offline map",
       "url": "map.svg",
       "bytes": 285006,
-      "sha256": "4007a12894951019ae4ed531afd71cfc8c4be82ef6bb7b5638d2966469d583f5"
+      "sha256": "4e047b868ec839c034272926d3c8d6ff7c37f4210c788876bacfd6bc460556eb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Grezzano to Varco di Acquabona route",
+      "label": "Risolaia to Varco di Acquabona route",
       "url": "route.geojson",
       "bytes": 74180,
-      "sha256": "24ac42e5cef73fc732997ee4a3072a9463fa41fcf7067fd5d77ed27d333f9734"
+      "sha256": "b93246a051217a2897ef73c55bb20876b03eb92fb8c44777726dae42ea09b720"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Grezzano to Varco di Acquabona routable footpath corridor",
+      "label": "Risolaia to Varco di Acquabona routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 179387,
       "sha256": "ccb0461b058f80eaefaf28e10dfc88314786a7c6a6a846a2c390d221dd7f9626"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Grezzano to Varco di Acquabona stored route elevation profile",
+      "label": "Risolaia to Varco di Acquabona stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 939,
       "sha256": "abeec61b3ad8fe551d243b7d81d1514bd2459d63e8219e84fe426cb036c0c5af"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Grezzano to Varco di Acquabona safety information",
+      "label": "Risolaia to Varco di Acquabona safety information",
       "url": "safety.json",
       "bytes": 1591,
-      "sha256": "e7341b70d43ee5c564388b4498889b02f7ca2fd14b11c2130a659d675036a132"
+      "sha256": "83a526a6b9f4ceaf2157ea58d33817832faff2b6dde0f06dee48d1652dfd28bf"
     }
   ]
 }

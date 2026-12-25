@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 41.740808,
     "lng": 13.814083,
-    "label": "Valico Inguagnera, where CAI path 123 begins"
+    "label": "Forca d'Acero, where CAI path 123 begins"
   },
   "waypoints": [],
   "cautions": [
@@ -42,8 +42,8 @@
     }
   ],
   "textIt": {
-    "Forca d'Acero from Valico Inguagnera": "Forca d'Acero da Valico Inguagnera",
-    "Valico Inguagnera, where CAI path 123 begins": "Il Valico Inguagnera, dove inizia il sentiero CAI 123",
+    "Valico Inguagnera from Forca d'Acero": "Valico Inguagnera da Forca d'Acero",
+    "Forca d'Acero, where CAI path 123 begins": "Il Forca d'Acero, dove inizia il sentiero CAI 123",
     "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

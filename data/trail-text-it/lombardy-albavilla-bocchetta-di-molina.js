@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Albavilla, where waymarked path 18 starts": "Albavilla, dove parte il sentiero 18",
-  "Route map of Bocchetta di Molina from Albavilla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Albavilla alla Bocchetta di Molina: il tracciato e la salita, disegnati da ORMA",
+  "Dirt paths cross a grassy saddle below a small wooded rise.": "Sentieri sterrati attraversano una sella erbosa sotto una piccola altura boscosa.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Albavilla, at about 536 m. The red and white signs for waymarked path 18 start here.": "Parti da Albavilla, a circa 536 m. Qui partono i segnavia bianco-rossi del sentiero 18.",
   "Follow the signs for waymarked path 18 past Pian della Rovere and San Pedar to Bocchetta di Molina. Come back the same way.": "Segui i segnavia del sentiero 18 passando per Pian della Rovere e San Pedar fino alla Bocchetta di Molina. Torna per la stessa via.",
   "Waymarked path 18 signs at Albavilla; Pian della Rovere; San Pedar; Bocchetta di Molina; back the same way.": "Segnavia del sentiero 18 ad Albavilla; Pian della Rovere; San Pedar; Bocchetta di Molina; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Bocchetta di Molina, which the walk reaches": "La Bocchetta di Molina, meta del percorso"
 });

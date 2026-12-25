@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-calcinere-parrocchiale-di-sant-antonio-abate",
-  "name": "Parrocchiale di Sant'Antonio Abate from Calcinere",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:55.742Z",
+  "name": "Calcinere to the path V41 junction near Meire Giaset",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.463Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 590043,
+  "packageBytes": 590064,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.669,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Parrocchiale di Sant'Antonio Abate from Calcinere OSM offline map",
+      "label": "Calcinere to the path V41 junction near Meire Giaset OSM offline map",
       "url": "map.svg",
-      "bytes": 357351,
-      "sha256": "18dc8719d6b2190f7e53e51ff876497595c3ea5d3757531c7fed3bd1d85474d5"
+      "bytes": 357357,
+      "sha256": "ff2e7fb5b1e0e79700a9d3d28d6851543aba50a1e84f24eca8bba07479864829"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Parrocchiale di Sant'Antonio Abate from Calcinere route",
+      "label": "Calcinere to the path V41 junction near Meire Giaset route",
       "url": "route.geojson",
-      "bytes": 39624,
-      "sha256": "6bf6963ae63ee4e49cd0e869c40f7dbe82e870008787f61b9b21410271fa98e6"
+      "bytes": 39627,
+      "sha256": "141e516c120b6fe4c9931a937c665bd0359e2541ec6d6f625de9955f1c774bff"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Parrocchiale di Sant'Antonio Abate from Calcinere routable footpath corridor",
+      "label": "Calcinere to the path V41 junction near Meire Giaset routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 68464,
       "sha256": "9609a842c5ac58ad69e7ce00172a0ac47e43c851292bbc80cfe3111f024c65ed"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Parrocchiale di Sant'Antonio Abate from Calcinere stored route elevation profile",
+      "label": "Calcinere to the path V41 junction near Meire Giaset stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1003,
       "sha256": "4e708195980e441c522aafd91077a398ed5180757bfcb29916dd8b2b09a2a127"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Parrocchiale di Sant'Antonio Abate from Calcinere safety information",
+      "label": "Calcinere to the path V41 junction near Meire Giaset safety information",
       "url": "safety.json",
-      "bytes": 2368,
-      "sha256": "9069b814c078d89891d941401d6764a9c331574b4bb1ae8aac36da0375fe4ae4"
+      "bytes": 2380,
+      "sha256": "2460580f48824ff3f81127b1fdc64f2e0f75f390620129ec0c4128715ac431b4"
     }
   ]
 }

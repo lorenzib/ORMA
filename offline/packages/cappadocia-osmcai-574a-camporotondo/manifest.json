@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-574a-camporotondo",
-  "name": "Camporotondo from Pian delle Scagne",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:19:16.455Z",
+  "name": "Pian delle Scagne from Camporotondo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.762Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 341335,
+  "packageBytes": 341320,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.97083,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Camporotondo from Pian delle Scagne OSM offline map",
+      "label": "Pian delle Scagne from Camporotondo OSM offline map",
       "url": "map.svg",
       "bytes": 174843,
-      "sha256": "de9b235cf54cf12bd2adbe4c4f04988562d003a1d7d75fe6692af3a9862e024a"
+      "sha256": "40fdb72bf91ca13e205cbfab8cd5dcf1cb55451f0feca208f098c46378e37709"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Camporotondo from Pian delle Scagne route",
+      "label": "Pian delle Scagne from Camporotondo route",
       "url": "route.geojson",
       "bytes": 5458,
-      "sha256": "13360ae7d5f94d953b9e1c6150327eafc4481961bcc9ef1a5923a2aaef90cc67"
+      "sha256": "e058adeb0ebc8c9fcc8cbeae562bf1a48c8929ebea758e03e57c6b01f0ebce96"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Camporotondo from Pian delle Scagne routable footpath corridor",
+      "label": "Pian delle Scagne from Camporotondo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36724,
       "sha256": "368b62110ea8066ec7bd9dccaeacf8929c49c24f040bff462fdbe76486fbabc7"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Camporotondo from Pian delle Scagne stored route elevation profile",
+      "label": "Pian delle Scagne from Camporotondo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 796,
       "sha256": "ee4d4e30248799312ecfc314f4d9748470eadf82a9694e9eb7b84bc6d54e7523"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Camporotondo from Pian delle Scagne safety information",
+      "label": "Pian delle Scagne from Camporotondo safety information",
       "url": "safety.json",
-      "bytes": 2281,
-      "sha256": "b10bcd80b121356855db93c50a2a36dc54c3220bf3ea71fe0ce6cc7090713a29"
+      "bytes": 2266,
+      "sha256": "75d1878a5d92f4a50d1463b87f93cfc8b4d7617a92a6a49d9cf3686edb038bac"
     }
   ]
 }

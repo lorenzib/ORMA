@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-scala-della-forcella-rifugio-monte-vaccaro",
-  "name": "Scala della Forcella to Rifugio Monte Vaccaro",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:24:19.471Z",
+  "name": "Rifugio Monte Vaccaro to Scala della Forcella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.531Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 290403,
+  "packageBytes": 290405,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90403,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Scala della Forcella to Rifugio Monte Vaccaro OSM offline map",
+      "label": "Rifugio Monte Vaccaro to Scala della Forcella OSM offline map",
       "url": "map.svg",
       "bytes": 84333,
-      "sha256": "5c95f1b81712da0c42df5e846d122534de324e7be3c84c11470eeada35f49372"
+      "sha256": "d7d7fa83254a4cfe4cd230d02ef21454912b01bf2b6b232777ad9c6c195c5a88"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Scala della Forcella to Rifugio Monte Vaccaro route",
+      "label": "Rifugio Monte Vaccaro to Scala della Forcella route",
       "url": "route.geojson",
       "bytes": 33999,
-      "sha256": "d7a68c05cd8cd677ae8c3e45f3ebf408207164ca0f8c74da15a964ef93674205"
+      "sha256": "69eea21bf35e281effd6d8159dcf9d14a7c4c68de7d794366aceddcae3d49a07"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Scala della Forcella to Rifugio Monte Vaccaro routable footpath corridor",
+      "label": "Rifugio Monte Vaccaro to Scala della Forcella routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47670,
       "sha256": "ef1a36f257d2dd183bd4666c1427062f1fb6e8c9e1bd45a69c5c4990c5c193c7"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Scala della Forcella to Rifugio Monte Vaccaro stored route elevation profile",
+      "label": "Rifugio Monte Vaccaro to Scala della Forcella stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1019,
       "sha256": "d831bfe11d2a0f882d9a37671a5758b40aa845836e0b73f0b77737a7034ec045"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Scala della Forcella to Rifugio Monte Vaccaro safety information",
+      "label": "Rifugio Monte Vaccaro to Scala della Forcella safety information",
       "url": "safety.json",
-      "bytes": 2149,
-      "sha256": "e2f852d838154a884296f569042fb2ca78c622313ae92c3755555ee70e376de1"
+      "bytes": 2151,
+      "sha256": "8a316f1bc527ad0bd7ff65355725a844ce68692b16dc2be7ad69b00f24faaa0b"
     }
   ]
 }

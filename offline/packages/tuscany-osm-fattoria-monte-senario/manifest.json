@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-fattoria-monte-senario",
-  "name": "Fattoria to Monte Senario",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:14.914Z",
+  "name": "Fattoria to Il Giogo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.976Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 207681,
+  "packageBytes": 207655,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.9002,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Fattoria to Monte Senario OSM offline map",
+      "label": "Fattoria to Il Giogo OSM offline map",
       "url": "map.svg",
-      "bytes": 40293,
-      "sha256": "1180e15a8bdd613fa6e9f62d60ff4ea161cf19dc2e43ac70b39b7c0008b4c2b3"
+      "bytes": 40283,
+      "sha256": "245ffd76d6d15ce66b458b681026bbe66581d6b146df81ac1de227f1b2b343d3"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Fattoria to Monte Senario route",
+      "label": "Fattoria to Il Giogo route",
       "url": "route.geojson",
-      "bytes": 8559,
-      "sha256": "22aca66fdb06743cc7ff643b05990472f41c8c66233b361ce2925f1e90e3c983"
+      "bytes": 8554,
+      "sha256": "d02f233a49ad367678e7e18c9acf208c894322085c7a2c30cc2a57f791c8984f"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Fattoria to Monte Senario routable footpath corridor",
+      "label": "Fattoria to Il Giogo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 34971,
       "sha256": "29e8452344006c6dcbab6319d9e6b1b5cad57de96bcfbe555abb5d9a9fd818bf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Fattoria to Monte Senario stored route elevation profile",
+      "label": "Fattoria to Il Giogo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 881,
       "sha256": "715ade987a6fe37a0c7c1ea81c22aa27840071d6f9afbc3c3cb369b10296d568"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Fattoria to Monte Senario safety information",
+      "label": "Fattoria to Il Giogo safety information",
       "url": "safety.json",
-      "bytes": 1744,
-      "sha256": "75d32399893c150ecb2eefc846917a4844053832a9f7cb286e6628265865f97a"
+      "bytes": 1733,
+      "sha256": "c1e9e4f40a73cade638c2c6e3455d08e87fb9f7ac2c06057d55fe925cdc63883"
     }
   ]
 }

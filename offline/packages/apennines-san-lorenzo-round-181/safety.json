@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-san-lorenzo-round-181",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 8,
+    "routeType": "Loop",
+    "distanceKm": 8.2,
     "ascentM": 598,
     "highestPointM": 1287,
-    "expectedDuration": "4 h 5 min",
+    "expectedDuration": "4 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 47
   },
@@ -31,12 +31,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.3 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,3 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Cappelletta di Pej, where path 121A starts": "Cappelletta di Pej, dove parte il sentiero 121A",
-  "Route map of Cappelletta di Pej to Pej: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cappelletta di Pej a Pej: il tracciato e la salita, disegnati da ORMA",
+  "A ridge covered in dense green woods under a blue sky with thin white clouds": "Un crinale coperto di fitti boschi verdi sotto un cielo azzurro con sottili nuvole bianche",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cappelletta di Pej. Path 121A starts here: follow its red and white waymarks.": "Parti dalla Cappelletta di Pej. Il sentiero 121A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 121A to Pej. Come back the same way.": "Segui i segnavia del sentiero 121A fino a Pej. Torna per la stessa via.",
   "Path 121A waymarks from Cappelletta di Pej; Pej; back the same way.": "Segnavia del sentiero 121A dalla Cappelletta di Pej; Pej; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Cavalmurone, near the walk": "Il Monte Cavalmurone, vicino al percorso"
 });

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-frerola-algua-bracca",
-  "name": "Frerola (Algua) to Bracca",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:42:48.971Z",
+  "name": "Bracca to Frerola",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.581Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1152541,
+  "packageBytes": 1152474,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.81709,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Frerola (Algua) to Bracca OSM offline map",
+      "label": "Bracca to Frerola OSM offline map",
       "url": "map.svg",
-      "bytes": 653385,
-      "sha256": "a8bf9963ddf6a8d4f3c2c38c39b774022d2f4c8d5891a2e42f47d30c785fdf58"
+      "bytes": 653369,
+      "sha256": "c2288b9bb3c375fa058646d607db0a99d90e6f4f5b7bd9711b812c035a3e0e54"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Frerola (Algua) to Bracca route",
+      "label": "Bracca to Frerola route",
       "url": "route.geojson",
-      "bytes": 86292,
-      "sha256": "a70771212efe5bb78613bfbbe4d9008ba434887d2b66d5bd11c53443823d4653"
+      "bytes": 86284,
+      "sha256": "9b48c9db92969d0f8164021b85c70fa6f8d2633826e2c335457ab9ff1ed33304"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Frerola (Algua) to Bracca routable footpath corridor",
+      "label": "Bracca to Frerola routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 288946,
       "sha256": "cedfa45359eaf2e7b51a6e42c5b7e0f3713fb7492392f9f5f46d75ac98bbf581"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Frerola (Algua) to Bracca stored route elevation profile",
+      "label": "Bracca to Frerola stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 931,
       "sha256": "a34a7f5ad29e830cbeaa834a8a559b6ee61d9fdbfd18e68b40c790aa6becca7d"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Frerola (Algua) to Bracca safety information",
+      "label": "Bracca to Frerola safety information",
       "url": "safety.json",
-      "bytes": 1754,
-      "sha256": "88e19754cb683453e627bb689edfe5db28d5a2af230e4eec0ecabe11eae6c96d"
+      "bytes": 1711,
+      "sha256": "bbcc67b14b0f33e36f10e41696b2fad04720163f21bfe6f3d9e62c0ff791b05e"
     }
   ]
 }

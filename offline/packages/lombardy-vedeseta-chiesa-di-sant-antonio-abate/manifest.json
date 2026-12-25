@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-vedeseta-chiesa-di-sant-antonio-abate",
-  "name": "Chiesa di Sant'Antonio Abate from Vedeseta",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:24.125Z",
+  "name": "Vedeseta to the path 156 junction near Avolasio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.262Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 358709,
+  "packageBytes": 358737,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88381,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa di Sant'Antonio Abate from Vedeseta OSM offline map",
+      "label": "Vedeseta to the path 156 junction near Avolasio OSM offline map",
       "url": "map.svg",
-      "bytes": 168778,
-      "sha256": "f7cc2177fdb8b8a84395401ffd528740ffe59075164d00863ce5641639d6ed05"
+      "bytes": 168788,
+      "sha256": "3402b414567866aa752ab3e60445f3155f201bf31ef4f1f19ea2f3ae84250379"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa di Sant'Antonio Abate from Vedeseta route",
+      "label": "Vedeseta to the path 156 junction near Avolasio route",
       "url": "route.geojson",
-      "bytes": 9272,
-      "sha256": "95dfc83742e1c8b2e07f7aa80391884e7fb0cdbf203f73be96c2273fc0f61a4a"
+      "bytes": 9277,
+      "sha256": "7a3050cef3ceaf423704605933ee310992672e6f72790492e818b82878c1643c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa di Sant'Antonio Abate from Vedeseta routable footpath corridor",
+      "label": "Vedeseta to the path 156 junction near Avolasio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 56729,
       "sha256": "cc5a437e3118e695564e23e8a6ee447ad7e7649e95608386849d1231e95426eb"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa di Sant'Antonio Abate from Vedeseta stored route elevation profile",
+      "label": "Vedeseta to the path 156 junction near Avolasio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "419a1ee41b3ea36835e1e8d27693bb5978e15b5ab0bd1e8db55c264d913cddfb"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa di Sant'Antonio Abate from Vedeseta safety information",
+      "label": "Vedeseta to the path 156 junction near Avolasio safety information",
       "url": "safety.json",
-      "bytes": 1756,
-      "sha256": "6d07334082472c16beb153055c7140c8e6ec8ea049792c28a3bfa39c2c041ea5"
+      "bytes": 1769,
+      "sha256": "59ea6f34dc57c02ece12a231cd322fb51a641c276f1f5d2f845f9feb28779ddd"
     }
   ]
 }

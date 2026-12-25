@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 5.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 5,7 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Ponzate, Tavernerio, where waymarked path 383 starts": "Ponzate, Tavernerio, dove parte il sentiero 383",
-  "Route map of Baita Fabrizio from Ponzate: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ponzate alla Baita Fabrizio: il tracciato e la salita, disegnati da ORMA",
+  "A view over a long blue lake between green mountains from a grassy summit with a signpost": "Vista su un lungo lago blu tra montagne verdi da una cima erbosa con un cartello",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Ponzate (Tavernerio), at about 521 m; there is a car park. The red and white signs for waymarked path 383 start here.": "Parti da Ponzate (Tavernerio), a circa 521 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 383.",
   "Follow the signs for waymarked path 383 to Baita Fabrizio. Come back the same way.": "Segui i segnavia del sentiero 383 fino alla Baita Fabrizio. Torna per la stessa via.",
   "Waymarked path 383 signs at Ponzate; Baita Fabrizio; back the same way.": "Segnavia del sentiero 383 a Ponzate; Baita Fabrizio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake Como seen from Monte Boletto, near the walk": "Il Lago di Como visto dal Monte Boletto, vicino al percorso"
 });

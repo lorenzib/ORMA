@@ -273,8 +273,9 @@
    "parking": true
   },
   "dest": {
-   "name": "Pont Canavese",
-   "kind": "to-tag"
+   "name": "Alpe Piazza",
+   "kind": "named end of the line, checked 24 Dec 2026",
+   "it": null
   },
   "via": [
    {
@@ -348,8 +349,8 @@
   "from": "Pont Canavese, Santa Maria",
   "src": "survey:CAI",
   "id": "piedmont-frassinetto-pont-canavese",
-  "slug": "pont-canavese-from-frassinetto",
-  "area": "Frassinetto – Pont Canavese (Frassinetto)",
+  "slug": "alpe-piazza-from-frassinetto",
+  "area": "Frassinetto – Alpe Piazza (Frassinetto)",
   "valley": "Canavese – Gran Paradiso",
   "parkKeys": [],
   "n2k": null,
@@ -1273,8 +1274,8 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 4.0,
-  "km1": 2.0,
+  "km": 4,
+  "km1": 2,
   "up": 237,
   "up1": 237,
   "timeMin": 106,

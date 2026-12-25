@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.3 km of path 314B is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,3 km del sentiero 314B sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Brinzio, where path 314B starts": "Brinzio, dove parte il sentiero 314B",
-  "Route map of Brinzio to Monte Martica: its line and its climb, drawn by ORMA": "Mappa del percorso Da Brinzio al Monte Martica: il tracciato e la salita, disegnati da ORMA",
+  "A rounded wooded mountain with the pale steps of a quarry on its side": "Un monte boscoso e arrotondato con i gradoni chiari di una cava sul fianco",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Brinzio. Path 314B starts here: follow its red and white waymarks.": "Parti da Brinzio. Il sentiero 314B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 314B to Monte Martica. Come back the same way.": "Segui i segnavia del sentiero 314B fino al Monte Martica. Torna per la stessa via.",
   "Path 314B waymarks from Brinzio; Monte Martica; back the same way.": "Segnavia del sentiero 314B da Brinzio; Monte Martica; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Martica and its old porphyry quarry, the mountain the walk climbs": "Il Monte Martica con la cava di porfido, la montagna su cui sale la passeggiata"
 });
