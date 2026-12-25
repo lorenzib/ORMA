@@ -3,14 +3,15 @@
 Checked on 25 December 2026. Read this before changing or posting a slide, and
 recheck the numbers on the day of posting.
 
-The welcome carousel has two versions, until one is chosen: with the founder's
-picture in `final-six-card/export/`, and without it in
-`final-six-card/export-without-founder/`.
-
 The slides to post are in `welcome-to-orma/final-six-card/export/`,
 `how-orma-works/export/` and `how-orma-assesses-a-trail/export/`. The older
 drafts in `welcome-to-orma/export/`, `welcome-to-orma/revised-six-card/` and
-`agreed-carousel.html` still say "150+" and are not for posting.
+`agreed-carousel.html` still say "150+", show the founder's
+picture and name, and use the old logo and colours. They are not for posting.
+
+The founder is not named or pictured on any slide (owner, 25 December 2026).
+The logo and colours come from `images/brand/` and `styles.css` through
+`orma_slides.py`.
 
 ## Welcome to ORMA
 
@@ -23,7 +24,7 @@ drafts in `welcome-to-orma/export/`, `welcome-to-orma/revised-six-card/` and
 | 5 | Orma means a footprint or trace | `about.html`, definition |
 | 5 | Optimised Route Mapping for All dogs | **No source in the repository.** The founder's own wording, to confirm |
 | 6 | More than 4,600 verified dog walks | 4,659 walks in `data/regions/*-trails.js` that `trust/evidence-v1.js` calls `route-audited`, each with a verified graduation record (4,696 walks in all) |
-| 6 | A walk is never just a walk | `about.html`, Our story |
+| 6 | A walk is never just a walk; signed "Freddy's human" | `about.html`, Our story |
 
 ## How ORMA works
 
@@ -65,10 +66,8 @@ The pictures of the site on slides 2 to 5 come from the live pages through
 | Slide | Photo | Rights |
 |---|---|---|
 | Welcome 2 | Tre Cime, `source/IMG_5252.jpg` | Founder's own source file; photographer not recorded, to confirm |
-| Welcome 3 | Founder and dog, `source/IMG_9626.jpg` | As above |
-| Welcome 6 | Founder and dog, `source/IMG_7747.jpg` | As above |
-| Welcome 3, without the founder | Freddy, `images/about/freddy.jpg` | On the site's About page; photographer not recorded, to confirm |
-| Welcome 6, without the founder | Lago di Carezza, `images/lago-di-carezza.webp` | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
+| Welcome 3 | Freddy, `images/about/freddy.jpg` | On the site's About page; photographer not recorded, to confirm |
+| Welcome 6 | Lago di Carezza, `images/lago-di-carezza.webp` | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 | How it works 3 | Lago di Carezza from above | ORMA-owned, `data/trail-image-overrides.json`, `osm-19974724` |
 | How it works 6 | Lago di Carezza | ORMA-owned, `data/trail-image-overrides.json`, `lago-carezza` |
 

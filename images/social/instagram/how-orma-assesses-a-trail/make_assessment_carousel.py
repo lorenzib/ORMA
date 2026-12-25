@@ -1,323 +1,102 @@
+import sys
 from pathlib import Path
 
-from PIL import Image, ImageDraw, ImageFont
-
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent
-OUTPUT = ROOT / "export"
-CAPTURES = ROOT / "ui-captures"
-WELCOME = ROOT.parent / "welcome-to-orma"
-BACKGROUND = WELCOME / "orma-bg.png"
-BRICOLAGE = WELCOME / "fonts" / "BricolageGrotesque.ttf"
-INTER = WELCOME / "fonts" / "Inter.ttf"
-
-CREAM = "#F4EFE4"
-SAGE = "#B9CABC"
-NUMBER = "#C4CEC7"
+sys.path.insert(0, str(ROOT.parent))
+from orma_slides import (  # noqa: E402
+    ACCENT, INFO_SOFT, INK, INK_SOFT, LEFT, LINE, RIGHT, SAFE, SAFE_SOFT, SAGE_DIM, TOP,
+    body, cover_slide, eyebrow, heading, panel, pill, rounded_mask, save_carousel, slide, write, write_right,
+)
 
 
-def font(path: Path, size: int, variation: str = "Regular") -> ImageFont.FreeTypeFont:
-    loaded = ImageFont.truetype(str(path), size=size)
-    loaded.set_variation_by_name(variation.encode())
-    return loaded
-
-
-def wrap_lines(draw: ImageDraw.ImageDraw, text: str, selected_font: ImageFont.FreeTypeFont, width: int) -> list[str]:
-    words = text.split()
-    lines: list[str] = []
-    current = ""
-    for word in words:
-        candidate = word if not current else f"{current} {word}"
-        if draw.textbbox((0, 0), candidate, font=selected_font)[2] <= width:
-            current = candidate
-        else:
-            if current:
-                lines.append(current)
-            current = word
-    if current:
-        lines.append(current)
-    return lines
-
-
-def draw_wrapped(
-    draw: ImageDraw.ImageDraw,
-    text: str,
-    xy: tuple[int, int],
-    selected_font: ImageFont.FreeTypeFont,
-    width: int,
-    line_height: int,
-    fill: str = CREAM,
-) -> int:
-    x, y = xy
-    for line in wrap_lines(draw, text, selected_font, width):
-        draw.text((x, y), line, font=selected_font, fill=fill)
-        y += line_height
-    return y
-
-
-def draw_spaced(
-    draw: ImageDraw.ImageDraw,
-    text: str,
-    xy: tuple[int, int],
-    selected_font: ImageFont.FreeTypeFont,
-    spacing: int = 6,
-    fill: str = SAGE,
-) -> None:
-    x, y = xy
-    for character in text:
-        draw.text((x, y), character, font=selected_font, fill=fill)
-        x += draw.textlength(character, font=selected_font) + spacing
-
-
-def draw_number(draw: ImageDraw.ImageDraw, current: int) -> None:
-    selected_font = font(INTER, 38, "Bold")
-    label = f"{current} / 6"
-    width = draw.textbbox((0, 0), label, font=selected_font)[2]
-    draw.text((1010 - width, 58), label, font=selected_font, fill=NUMBER)
-
-
-def paste_capture(canvas: Image.Image, name: str, top: int = 174, frame_width: int = 7) -> int:
-    """Frame a whole capture at full slide width and return the frame's bottom edge."""
-    capture = Image.open(CAPTURES / name).convert("RGB")
-    left, right = 105, 975
-    inner_w = right - left - frame_width * 2
-    inner_h = round(capture.height * inner_w / capture.width)
-    bottom = top + inner_h + frame_width * 2
-    ImageDraw.Draw(canvas).rounded_rectangle((left, top, right, bottom), radius=10, fill=SAGE)
-    fitted = capture.resize((inner_w, inner_h), Image.Resampling.LANCZOS)
-    canvas.paste(fitted, (left + frame_width, top + frame_width))
+def paste_capture(image: Image.Image, name: str) -> int:
+    """Frame a picture of the site at full width and return the frame's bottom edge."""
+    capture = Image.open(ROOT / "ui-captures" / name).convert("RGB")
+    border, width = 3, RIGHT - LEFT - 6
+    size = (width, round(capture.height * width / capture.width))
+    bottom = TOP + size[1] + border * 2
+    panel(image, (LEFT, TOP, RIGHT, bottom), LINE, None, 24)
+    fitted = capture.resize(size, Image.Resampling.LANCZOS)
+    image.paste(fitted, (LEFT + border, TOP + border), rounded_mask(size, 21))
     return bottom
 
 
-def draw_labels_panel(canvas: Image.Image) -> int:
+def picture_slide(number: int, label: str, bottom_of, title: str, text: str, closing: str) -> Image.Image:
+    image = slide(number)
+    eyebrow(image, 180, label)
+    y = write(image, bottom_of(image) + 54, title, heading(70), 76)
+    y = write(image, y + 22, text, body(39), 52)
+    write(image, y + 30, closing, heading(50), 57)
+    return image
+
+
+def draw_labels_panel(image: Image.Image) -> int:
     """The three trust labels, drawn here because the site's own wording for
     Verified ("official sources") does not hold for every verified walk."""
-    draw = ImageDraw.Draw(canvas)
-    box = (105, 174, 975, 552)
-    draw.rounded_rectangle(box, radius=24, fill="#E9E5D9", outline=SAGE, width=4)
-    label_font = font(INTER, 23, "Bold")
     rows = [
-        ("VERIFIED BY ORMA", "#D3E6D6", "#24583A", "Checked against recorded sources."),
-        ("REVIEWED BY ORMA", "#D9DDD2", "#52665B", "Checked, with something still missing."),
-        ("IMPORTED", "#D3E8E6", "#1F6A66", "From OpenStreetMap. Not checked by us yet."),
+        ("VERIFIED BY ORMA", SAFE_SOFT, SAFE, "Checked against recorded sources."),
+        ("REVIEWED BY ORMA", SAGE_DIM, INK_SOFT, "Checked, with something still missing."),
+        ("IMPORTED", INFO_SOFT, ACCENT, "From OpenStreetMap. Not checked by us yet."),
     ]
-    y = 202
+    bottom = TOP + 28 + len(rows) * 116
+    panel(image, (LEFT, TOP, RIGHT, bottom))
+    y = TOP + 26
     for label, fill, ink, meaning in rows:
-        width = draw.textlength(label, font=label_font)
-        draw.rounded_rectangle((143, y, 143 + width + 36, y + 42), radius=21, fill=fill)
-        draw.text((161, y + 6), label, font=label_font, fill=ink)
-        draw.text((143, y + 52), meaning, font=font(INTER, 29, "Regular"), fill="#20372C")
-        y += 112
-    return box[3]
+        pill(image, (128, y), label, fill, ink)
+        ImageDraw.Draw(image).text((128, y + 56), meaning, font=body(31), fill=INK)
+        y += 116
+    return bottom
 
 
-def card_one(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 1)
-    draw_spaced(draw, "HOW ORMA ASSESSES A TRAIL", (105, 322), font(INTER, 27, "Bold"), spacing=5)
-    y = draw_wrapped(
-        draw,
-        "Before a trail earns an ORMA score",
-        (105, 410),
-        font(BRICOLAGE, 78, "SemiBold"),
-        850,
-        82,
-    )
-    y += 44
-    draw_wrapped(
-        draw,
-        "We look beyond distance and difficulty to understand what the route asks of a dog.",
-        (105, y),
-        font(INTER, 42, "Regular"),
-        820,
-        55,
-    )
-    return image
-
-
-def card_two(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 2)
-    draw_spaced(draw, "STEP ONE · THE MOUNTAIN", (105, 104), font(INTER, 28, "Bold"))
-    bottom = paste_capture(image, "trail-facts.png")
-
-    y = draw_wrapped(draw, "We assess the trail itself", (105, bottom + 58), font(BRICOLAGE, 70, "SemiBold"), 850, 74)
-    y += 26
-    y = draw_wrapped(
-        draw,
-        "Distance, ascent, terrain, exposure and recorded hazards establish the route's physical demands.",
-        (105, y),
-        font(INTER, 38, "Regular"),
-        850,
-        50,
-    )
-    y += 32
-    draw_wrapped(
-        draw,
-        "Shade, water, heat risk and dog-access rules add what matters to a dog.",
-        (105, y),
-        font(BRICOLAGE, 48, "SemiBold"),
-        850,
-        55,
-    )
-    return image
-
-
-def card_three(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 3)
-    draw_spaced(draw, "TWO SCORES ON EVERY TRAIL", (105, 104), font(INTER, 28, "Bold"))
-    bottom = paste_capture(image, "two-scores.png")
-
-    y = draw_wrapped(draw, "One level for the mountain", (105, bottom + 58), font(BRICOLAGE, 68, "SemiBold"), 850, 72)
-    y += 24
-    y = draw_wrapped(
-        draw,
-        "Every trail is Easy, Moderate or Demanding. The ground alone sets that level, and it stays the same for every dog.",
-        (105, y),
-        font(INTER, 37, "Regular"),
-        850,
-        49,
-    )
-    y += 30
-    draw.text((105, y), "The personalised match comes next.", font=font(BRICOLAGE, 47, "SemiBold"), fill=CREAM)
-    return image
-
-
-def card_four(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 4)
-    draw_spaced(draw, "STEP TWO · THE MATCH", (105, 104), font(INTER, 28, "Bold"))
-    bottom = paste_capture(image, "dog-limits.png")
-
-    y = draw_wrapped(draw, "Then we ask who is walking", (105, bottom + 58), font(BRICOLAGE, 67, "SemiBold"), 850, 71)
-    y += 25
-    y = draw_wrapped(
-        draw,
-        "We compare the route with a dog's fitness, age, health and build.",
-        (105, y),
-        font(INTER, 39, "Regular"),
-        850,
-        51,
-    )
-    y += 30
-    draw_wrapped(
-        draw,
-        "ORMA shows what each demand takes off the score, and the cautions behind it.",
-        (105, y),
-        font(BRICOLAGE, 47, "SemiBold"),
-        850,
-        54,
-    )
-    return image
-
-
-def card_five(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 5)
-    draw_spaced(draw, "STEP THREE · OUR CONFIDENCE", (105, 104), font(INTER, 27, "Bold"), spacing=5)
-    bottom = paste_capture(image, "held-at-80.png")
-
-    y = draw_wrapped(
-        draw,
-        "A score is only as good as its evidence",
-        (105, bottom + 58),
-        font(BRICOLAGE, 66, "SemiBold"),
-        850,
-        70,
-    )
-    y += 25
-    y = draw_wrapped(
-        draw,
-        "Until we have checked the path, drops, ground and dog rules, a match is held at 80%, no matter how perfect it looks.",
-        (105, y),
-        font(INTER, 38, "Regular"),
-        850,
-        50,
-    )
-    y += 32
-    draw_wrapped(
-        draw,
-        "The missing points are our homework, not your dog's.",
-        (105, y),
-        font(BRICOLAGE, 48, "SemiBold"),
-        850,
-        55,
-    )
-    return image
-
-
-def card_six(background: Image.Image) -> Image.Image:
-    image = background.copy()
-    draw = ImageDraw.Draw(image)
-    draw_number(draw, 6)
-    draw_spaced(draw, "WHAT WE KNOW, WE LABEL", (105, 104), font(INTER, 28, "Bold"))
-    bottom = draw_labels_panel(image)
-
-    y = draw_wrapped(
-        draw,
+def card_six() -> Image.Image:
+    image = slide(6)
+    eyebrow(image, 180, "WHAT WE KNOW, WE LABEL")
+    y = write(
+        image, draw_labels_panel(image) + 48,
         "Verified trails are checked against recorded sources, such as a tourist board, a park or a waymarked route. Imported routes stay clearly labelled until we have checked them.",
-        (105, bottom + 58),
-        font(INTER, 37, "Regular"),
-        850,
-        49,
+        body(38), 51,
     )
-    y += 44
-    y = draw_wrapped(
-        draw,
-        "The score surfaces risks early. The decision is always yours.",
-        (105, y),
-        font(BRICOLAGE, 56, "SemiBold"),
-        850,
-        62,
-    )
-    cta = "Read the methodology at app-orma.com  →"
-    cta_font = font(INTER, 28, "Bold")
-    width = draw.textbbox((0, 0), cta, font=cta_font)[2]
-    draw.text((975 - width, min(y + 50, 1225)), cta, font=cta_font, fill=SAGE)
+    y = write(image, y + 34, "The score surfaces risks early. The decision is always yours.", heading(56), 63)
+    write_right(image, y + 32, "Read the methodology at app-orma.com  →", 30)
     return image
-
-
-def build_preview(paths: list[Path]) -> None:
-    thumb_size = (324, 405)
-    gap = 18
-    margin = 24
-    preview = Image.new(
-        "RGB",
-        (margin * 2 + thumb_size[0] * 3 + gap * 2, margin * 2 + thumb_size[1] * 2 + gap),
-        "#F3F1EC",
-    )
-    for index, path in enumerate(paths):
-        card = Image.open(path).convert("RGB")
-        card.thumbnail(thumb_size, Image.Resampling.LANCZOS)
-        x = margin + (index % 3) * (thumb_size[0] + gap)
-        y = margin + (index // 3) * (thumb_size[1] + gap)
-        preview.paste(card, (x, y))
-    preview.save(OUTPUT / "orma-assessment-sequence.png", quality=95)
 
 
 def main() -> None:
-    OUTPUT.mkdir(parents=True, exist_ok=True)
-    background = Image.open(BACKGROUND).convert("RGB")
-    builders = [
-        lambda: card_one(background),
-        lambda: card_two(background),
-        lambda: card_three(background),
-        lambda: card_four(background),
-        lambda: card_five(background),
-        lambda: card_six(background),
+    slides = [
+        cover_slide(
+            "HOW ORMA ASSESSES A TRAIL",
+            "Before a trail earns an ORMA score",
+            "We look beyond distance and difficulty to understand what the route asks of a dog.",
+        ),
+        picture_slide(
+            2, "STEP ONE · THE MOUNTAIN", lambda image: paste_capture(image, "trail-facts.png"),
+            "We assess the trail itself",
+            "Distance, ascent, terrain, exposure and recorded hazards establish the route’s physical demands.",
+            "Shade, water, heat risk and dog-access rules add what matters to a dog.",
+        ),
+        picture_slide(
+            3, "TWO SCORES ON EVERY TRAIL", lambda image: paste_capture(image, "two-scores.png"),
+            "One level for the mountain",
+            "Every trail is Easy, Moderate or Demanding. The ground alone sets that level, and it stays the same for every dog.",
+            "The personalised match comes next.",
+        ),
+        picture_slide(
+            4, "STEP TWO · THE MATCH", lambda image: paste_capture(image, "dog-limits.png"),
+            "Then we ask who is walking",
+            "We compare the route with a dog’s fitness, age, health and build.",
+            "ORMA shows what each demand takes off the score, and the cautions behind it.",
+        ),
+        picture_slide(
+            5, "STEP THREE · OUR CONFIDENCE", lambda image: paste_capture(image, "held-at-80.png"),
+            "A score is only as good as its evidence",
+            "Until we have checked the path, drops, ground and dog rules, a match is held at 80%, no matter how perfect it looks.",
+            "The missing points are our homework, not your dog’s.",
+        ),
+        card_six(),
     ]
-    paths: list[Path] = []
-    for number, builder in enumerate(builders, start=1):
-        output_path = OUTPUT / f"orma-assessment-{number:02d}.png"
-        builder().save(output_path, quality=95)
-        paths.append(output_path)
-    build_preview(paths)
+    save_carousel(slides, ROOT / "export", "orma-assessment", "orma-assessment-sequence.png")
 
 
 if __name__ == "__main__":
