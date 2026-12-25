@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Combe, Caprie, where CAI path 571A starts": "Combe, Caprie, dove parte il sentiero CAI 571A",
-  "Route map of Fontana Barale from Combe: its line and its climb, drawn by ORMA": "Mappa del percorso Da Combe a Fontana Barale: il tracciato e la salita, disegnati da ORMA",
+  "A craggy grey rock summit with a small structure on top under a clear blue sky": "Una cima di roccia grigia e frastagliata con una piccola costruzione in vetta sotto un cielo azzurro e limpido",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Combe (Caprie), at about 1,121 m. The red and white signs for CAI path 571A start here.": "Parti da Combe (Caprie), a circa 1.121 m. Qui partono i segnavia bianco-rossi del sentiero CAI 571A.",
   "Follow the signs for CAI path 571A past Colle Arponetto to Fontana Barale. Come back the same way.": "Segui i segnavia del sentiero CAI 571A passando per Colle Arponetto fino a Fontana Barale. Torna per la stessa via.",
   "CAI path 571A signs at Combe; Colle Arponetto; Fontana Barale; back the same way.": "Segnavia del sentiero CAI 571A a Combe; Colle Arponetto; Fontana Barale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rocca Sella on Monte Caprasio, near the walk": "La Rocca Sella sul Monte Caprasio, vicino al percorso"
 });

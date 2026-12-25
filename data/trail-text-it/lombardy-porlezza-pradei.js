@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 10% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 10% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Porlezza, where waymarked path 624 starts": "Porlezza, dove parte il sentiero 624",
-  "Route map of Pradei from Porlezza: its line and its climb, drawn by ORMA": "Mappa del percorso Da Porlezza a Pradei: il tracciato e la salita, disegnati da ORMA",
+  "A small blue lake on a green valley floor, with wooded hills and blue mountains behind": "Un piccolo lago blu in un fondovalle verde, con colline boscose e montagne azzurre dietro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Porlezza, at about 287 m. The red and white signs for waymarked path 624 start here.": "Parti da Porlezza, a circa 287 m. Qui partono i segnavia bianco-rossi del sentiero 624.",
   "Follow the signs for waymarked path 624 past Chiesa di Santa Marta and Monte di Palo to Pradei. Come back the same way.": "Segui i segnavia del sentiero 624 passando per Chiesa di Santa Marta e Monte di Palo fino a Pradei. Torna per la stessa via.",
   "Waymarked path 624 signs at Porlezza; Chiesa di Santa Marta; Monte di Palo; Pradei; back the same way.": "Segnavia del sentiero 624 a Porlezza; Chiesa di Santa Marta; Monte di Palo; Pradei; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago di Piano seen from Monte di Palo, near the walk": "Il Lago di Piano visto da Monte di Palo, vicino al percorso"
 });

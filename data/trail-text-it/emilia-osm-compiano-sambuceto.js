@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 250 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 250 m): lì tieni il cane al guinzaglio corto",
   "Forest track and quiet lanes": "Strada forestale e stradine tranquille",
   "Compiano, where path 815B starts": "Compiano, dove parte il sentiero 815B",
-  "Route map of Compiano to Sambuceto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Compiano a Sambuceto: il tracciato e la salita, disegnati da ORMA",
+  "A square stone castle with round corner towers above a steep slope of green trees": "Un castello di pietra quadrato con torri rotonde agli angoli sopra un ripido pendio di alberi verdi",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Compiano. Path 815B starts here: follow its red and white waymarks.": "Parti da Compiano. Il sentiero 815B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 815B to Sambuceto. Come back the same way.": "Segui i segnavia del sentiero 815B fino a Sambuceto. Torna per la stessa via.",
   "Path 815B waymarks from Compiano; Sambuceto; back the same way.": "Segnavia del sentiero 815B da Compiano; Sambuceto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The castle of Compiano above its wooded slope, near the walk": "Il castello di Compiano sopra il suo pendio boscoso, vicino al percorso"
 });

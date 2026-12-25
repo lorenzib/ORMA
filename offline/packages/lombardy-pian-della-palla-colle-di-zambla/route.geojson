@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "lombardy-pian-della-palla-colle-di-zambla",
       "properties": {
-        "name": "Colle di Zambla from Pian della Palla",
+        "name": "Pian della Palla from Colle di Zambla",
         "distanceKm": 5.7,
         "ascentM": 114,
         "durationHours": 1.75,

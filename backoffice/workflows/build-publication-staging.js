@@ -389,8 +389,11 @@ function buildPublicationStaging(editorialQueue, execution, reviewQueue, options
     // Read against the record as it will be published: the line it carries and
     // the photograph it keeps or gains.
     const photo=retainedImage?{heroImage:retainedImage.heroImage,imageIcon:retainedImage.imageIcon,
-      imageGeotag:existingTrail?.imageGeotag||null,imagePlace:existingTrail?.imagePlace||null}
-      :hero?{heroImage:hero.assetUrl,imageGeotag:hero.geotag||null,imagePlace:hero.place||null}
+      imageGeotag:existingTrail?.imageGeotag||null,imagePlace:existingTrail?.imagePlace||null,
+      imageSubjectPlace:existingTrail?.imageSubjectPlace||null}
+      :hero?{heroImage:hero.assetUrl,imageGeotag:hero.geotag||null,imagePlace:hero.place||null,
+        // Never the old photograph's: a new picture shows its own place.
+        imageSubjectPlace:hero.subjectPlace||null}
         :{heroImage:null,imageIcon:null};
     const research=researchMethodHolds(item,{...(existingTrail||{}),...photo},
       {freeChecks:freeChecksFor(freeSealChecks,target?.trailId||item.candidateId)});

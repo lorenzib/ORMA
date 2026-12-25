@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Oratorio di Santa Maria Maddalena, Cusio, where waymarked path 109B starts": "Oratorio di Santa Maria Maddalena, Cusio, dove parte il sentiero 109B",
-  "Route map of Piani dell'Avaro from Oratorio di Santa Maria Maddalena: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Oratorio di Santa Maria Maddalena ai Piani dell'Avaro: il tracciato e la salita, disegnati da ORMA",
+  "Grassy mountains above wide pastures and a dark wooded slope, under a blue sky with clouds.": "Montagne erbose sopra ampi pascoli e un versante di bosco scuro, sotto un cielo azzurro con nuvole.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Oratorio di Santa Maria Maddalena (Cusio), at about 1,263 m. The red and white signs for waymarked path 109B start here.": "Parti dall’Oratorio di Santa Maria Maddalena (Cusio), a circa 1.263 m. Qui partono i segnavia bianco-rossi del sentiero 109B.",
   "Follow the signs for waymarked path 109B to Piani dell'Avaro. Come back the same way.": "Segui i segnavia del sentiero 109B fino ai Piani dell'Avaro. Torna per la stessa via.",
   "Waymarked path 109B signs at Oratorio di Santa Maria Maddalena; Piani dell'Avaro; back the same way.": "Segnavia del sentiero 109B all’Oratorio di Santa Maria Maddalena; Piani dell'Avaro; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Avaro and its pastures, near the walk": "Il Monte Avaro e i suoi pascoli, vicino al percorso"
 });

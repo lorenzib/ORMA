@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.565855,
     "lng": 6.282199,
-    "label": "Les Chaumasses, Chorges, where the waymarked path starts"
+    "label": "Serre Gontier, Chorges, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Serre Gontier from Les Chaumasses": "Da Les Chaumasses a Serre Gontier",
-    "Les Chaumasses, Chorges, where the waymarked path starts": "Les Chaumasses, Chorges, dove parte il sentiero segnato",
+    "Clot Chaud from Serre Gontier": "Da Serre Gontier a Clot Chaud",
+    "Serre Gontier, Chorges, where the waymarked path starts": "Serre Gontier, Chorges, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

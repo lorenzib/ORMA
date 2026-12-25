@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-vergemoli-le-rocchette-loop",
-  "generatedAt": "2026-12-10T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.09,
+    "routeType": "Loop",
+    "distanceKm": 4.18,
     "ascentM": 378,
-    "highestPointM": 998,
-    "expectedDuration": "1 h 30 min",
+    "highestPointM": 997,
+    "expectedDuration": "2 h 30 min",
     "difficulty": "Hard",
     "shadePercent": 94
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-10",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Vergemoli and Le Rocchette loop": "Anello di Vergemoli e delle Rocchette",
+    "Vergemoli to Le Rocchette": "Da Vergemoli a Le Rocchette",
     "Vergemoli, where path 132 starts": "Vergemoli, dove parte il sentiero 132",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

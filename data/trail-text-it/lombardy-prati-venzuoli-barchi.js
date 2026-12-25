@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Prati Venzuoli, Chiesa in Valmalenco, where waymarked path 335 starts": "Prati Venzuoli, Chiesa in Valmalenco, dove parte il sentiero 335",
-  "Route map of Barchi from Prati Venzuoli: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Prati Venzuoli a Barchi: il tracciato e la salita, disegnati da ORMA",
+  "A lake in a conifer forest with a jagged mountain and white clouds behind": "Un lago in un bosco di conifere con una montagna frastagliata e nuvole bianche sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Prati Venzuoli (Chiesa in Valmalenco), at about 1,412 m. The red and white signs for waymarked path 335 start here.": "Parti dai Prati Venzuoli (Chiesa in Valmalenco), a circa 1.412 m. Qui partono i segnavia bianco-rossi del sentiero 335.",
   "Follow the signs for waymarked path 335 to Barchi. Come back the same way.": "Segui i segnavia del sentiero 335 fino a Barchi. Torna per la stessa via.",
   "Waymarked path 335 signs at Prati Venzuoli; Barchi; back the same way.": "Segnavia del sentiero 335 ai Prati Venzuoli; Barchi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Palù in its forest, seen from the east, near the walk": "Il Lago Palù nel bosco, visto da est, vicino al percorso"
 });

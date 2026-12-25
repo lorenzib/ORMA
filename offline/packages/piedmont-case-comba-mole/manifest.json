@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-case-comba-mole",
-  "name": "Molè from Case Comba",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:05:19.625Z",
+  "name": "Vignoletto from Case Comba",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.598Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1273839,
+  "packageBytes": 1273864,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.13819,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Molè from Case Comba OSM offline map",
+      "label": "Vignoletto from Case Comba OSM offline map",
       "url": "map.svg",
-      "bytes": 556639,
-      "sha256": "2186f0557a993ac586f21836c0c06158173dce74e91f89fa2a6f02b02be6b438"
+      "bytes": 556649,
+      "sha256": "1c26c342cd9f11a886c2bee40ab6b903c6963ce9cc76d3f05ee5d8dd2efb1c5d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Molè from Case Comba route",
+      "label": "Vignoletto from Case Comba route",
       "url": "route.geojson",
-      "bytes": 85357,
-      "sha256": "ca7ddf03d58c559634485cc078214dcb27a11a60552c85d6862c5dfc1efe3c7d"
+      "bytes": 85362,
+      "sha256": "18855b759b2ee73cbb2a4baf7dffe4e2763f85facfcde7a6b50ee4b8cdb04208"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Molè from Case Comba routable footpath corridor",
+      "label": "Vignoletto from Case Comba routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 508047,
       "sha256": "509ef8ad550797d65724ccc2a41d1d777b8e7faec2e6f8b73c77ec7bb5e82a4d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Molè from Case Comba stored route elevation profile",
+      "label": "Vignoletto from Case Comba stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 927,
       "sha256": "69b737529be397fa0a83b8472098f138a3f672bd712a25a3c6f4abd5970cb075"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Molè from Case Comba safety information",
+      "label": "Vignoletto from Case Comba safety information",
       "url": "safety.json",
-      "bytes": 1636,
-      "sha256": "92497ba472c62c7f62cfe252cdcc06e21a052298a7903abb5f16485e95ca789a"
+      "bytes": 1646,
+      "sha256": "74336b5f0f8774139aa894672ad30c9fb77c8c54da1ef30a58128ebc182d8910"
     }
   ]
 }

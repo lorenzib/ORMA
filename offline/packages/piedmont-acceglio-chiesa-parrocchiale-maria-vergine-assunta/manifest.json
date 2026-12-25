@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-acceglio-chiesa-parrocchiale-maria-vergine-assunta",
-  "name": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:20.239Z",
+  "name": "Grange Serri Soprano from Acceglio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.296Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 403015,
+  "packageBytes": 402910,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.47158,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio OSM offline map",
+      "label": "Grange Serri Soprano from Acceglio OSM offline map",
       "url": "map.svg",
-      "bytes": 204728,
-      "sha256": "5631930e9fdd73a6c0a86ca59fc44fc40c270f21a0fa1cc1c99ec92225ea4c4e"
+      "bytes": 204686,
+      "sha256": "85d6f38b85ff0a74c7594d1eb7d08a9d7eeec97c14d14aafe28039612f1ae989"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio route",
+      "label": "Grange Serri Soprano from Acceglio route",
       "url": "route.geojson",
-      "bytes": 27324,
-      "sha256": "7322f28118bc78d37214529996d89719228f2530eb2cbe27e18dea613a1a8e4d"
+      "bytes": 27303,
+      "sha256": "72f2c41b8df1cebab1354139a423d542386b8350661788cc01a800e9ae07e7d1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio routable footpath corridor",
+      "label": "Grange Serri Soprano from Acceglio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47004,
       "sha256": "3493708469a715d1f2132df1afc7732e75b51b8d04d9f7289976782d9448c07a"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio stored route elevation profile",
+      "label": "Grange Serri Soprano from Acceglio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 972,
       "sha256": "ae4940660bcc7f9f86ef340dbcceef5c9d7d02c0af1a72a879189acef2e57937"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa parrocchiale Maria Vergine Assunta from Acceglio safety information",
+      "label": "Grange Serri Soprano from Acceglio safety information",
       "url": "safety.json",
-      "bytes": 1754,
-      "sha256": "eb20bf2f6aca7375c8ba6cc5fde6542069090771816f6e81fdfc7f59be287325"
+      "bytes": 1712,
+      "sha256": "55711bd33feae81d3ad60e3a59924145bc90ab0ac641fbebf0b1342dbe90027e"
     }
   ]
 }

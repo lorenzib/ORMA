@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Tetti Bertinetti, Baldissero Torinese, where waymarked path GTC starts": "Tetti Bertinetti, Baldissero Torinese, dove parte il sentiero GTC",
-  "Route map of Superga from Tetti Bertinetti: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Tetti Bertinetti a Superga: il tracciato e la salita, disegnati da ORMA",
+  "A large domed baroque basilica with a columned portico under a clear blue sky": "Una grande basilica barocca con cupola e portico a colonne sotto un cielo azzurro limpido",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tetti Bertinetti (Baldissero Torinese), at about 314 m; there is a car park. The red and white signs for waymarked path GTC start here.": "Parti dai Tetti Bertinetti (Baldissero Torinese), a circa 314 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero GTC.",
   "Follow the signs for waymarked path GTC past Villa Albano to Superga. Come back the same way.": "Segui i segnavia del sentiero GTC passando per Villa Albano fino a Superga. Torna per la stessa via.",
   "Waymarked path GTC signs at Tetti Bertinetti; Villa Albano; Superga; back the same way.": "Segnavia del sentiero GTC ai Tetti Bertinetti; Villa Albano; Superga; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Basilica of Superga, where the walk ends": "La Basilica di Superga, dove arriva la passeggiata"
 });

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-roux-torrent-du-bouchet",
-  "name": "Torrent du Bouchet from Le Roux",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:21:25.028Z",
+  "name": "Bois de la Brune from Torrent du Bouchet",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.078Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 254609,
+  "packageBytes": 254687,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.80446,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Torrent du Bouchet from Le Roux OSM offline map",
+      "label": "Bois de la Brune from Torrent du Bouchet OSM offline map",
       "url": "map.svg",
-      "bytes": 52476,
-      "sha256": "edfa07590bebeffdaa7c73a953a3bfe9f9ebdb8e98072ff93569101c53a12199"
+      "bytes": 52494,
+      "sha256": "4b9b4196a14e788504d4fc8408d953e82a07ed53bbcde8728e383dc6064b0eaf"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Torrent du Bouchet from Le Roux route",
+      "label": "Bois de la Brune from Torrent du Bouchet route",
       "url": "route.geojson",
-      "bytes": 19544,
-      "sha256": "c2f180abc8d7f8549dbf08d86273a53656aace1eaa676c5e9c281ff612630ad9"
+      "bytes": 19553,
+      "sha256": "1c3e8bb85b643663c5e140fcc6cae692ea2a9413e6ecf1112eafb7f577b0e247"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Torrent du Bouchet from Le Roux routable footpath corridor",
+      "label": "Bois de la Brune from Torrent du Bouchet routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 58716,
       "sha256": "87940afdbced9f0f8113e5fdbd75698bd28a8ff47f529edbf3cd8fbb72d949ad"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Torrent du Bouchet from Le Roux stored route elevation profile",
+      "label": "Bois de la Brune from Torrent du Bouchet stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 899,
       "sha256": "40686235d555e96726551706c035c1e61712fd3b2ef8b691de703ef661c684e6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Torrent du Bouchet from Le Roux safety information",
+      "label": "Bois de la Brune from Torrent du Bouchet safety information",
       "url": "safety.json",
-      "bytes": 1741,
-      "sha256": "4576731d7e6187b87a3fc2ec5aaba478c4685ebf9c3c216d301641f83d5f0fdc"
+      "bytes": 1792,
+      "sha256": "8bc08eea5b684db67a6365e8ff78fcf57627c11495a5d45bcbd02ffe5f2d7cce"
     }
   ]
 }

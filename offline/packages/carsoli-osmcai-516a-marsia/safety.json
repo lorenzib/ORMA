@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.072047,
     "lng": 13.180946,
-    "label": "The car park at Cippo Giovanni Nazzaro"
+    "label": "The car park at Marsia"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Marsia from Cippo Giovanni Nazzaro": "Marsia da Cippo Giovanni Nazzaro",
-    "The car park at Cippo Giovanni Nazzaro": "Il parcheggio di Cippo Giovanni Nazzaro",
+    "Cippo Giovanni Nazzaro from Marsia": "Cippo Giovanni Nazzaro da Marsia",
+    "The car park at Marsia": "Il parcheggio di Marsia",
     "Part of the walk is in a Natura 2000 site, where Abruzzo allows only dogs vaccinated against distemper.": "Parte del percorso è in un sito Natura 2000, dove l’Abruzzo ammette solo cani vaccinati contro il cimurro.",
     "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
   }

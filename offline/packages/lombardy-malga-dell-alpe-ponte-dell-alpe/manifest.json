@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-malga-dell-alpe-ponte-dell-alpe",
-  "name": "Ponte dell'Alpe from Malga dell'Alpe",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:05:46.911Z",
+  "name": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.893Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 213489,
+  "packageBytes": 213620,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.3722,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ponte dell'Alpe from Malga dell'Alpe OSM offline map",
+      "label": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe OSM offline map",
       "url": "map.svg",
-      "bytes": 48618,
-      "sha256": "405f245f12b6412594579e1ab3c80508adace57bb890394c47396bcc54bf9630"
+      "bytes": 48668,
+      "sha256": "21952e939cbf98143686db4c856978f7269cae34b3a3a110814f2bc64d02c014"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ponte dell'Alpe from Malga dell'Alpe route",
+      "label": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe route",
       "url": "route.geojson",
-      "bytes": 8713,
-      "sha256": "30581204c78d614f778f4f79b0bb409829ce9cc33ddeba3abfae20ac0d3776f9"
+      "bytes": 8738,
+      "sha256": "c23892e3ed0a24ac073317b2518aae815a258c9b56b2ba6ae22120f888936b13"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ponte dell'Alpe from Malga dell'Alpe routable footpath corridor",
+      "label": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 31930,
       "sha256": "8788fe6cffcd1604fdcf278fece497aec585facf7d74a26a60181c13f123b910"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ponte dell'Alpe from Malga dell'Alpe stored route elevation profile",
+      "label": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 904,
       "sha256": "5c9caef7d76f832cc61ed66e8e7480621a736e580cf26b6eda638b6e16c7f5c7"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ponte dell'Alpe from Malga dell'Alpe safety information",
+      "label": "Ponte dell'Alpe to the path 519 junction near Passo dell'Alpe safety information",
       "url": "safety.json",
-      "bytes": 2091,
-      "sha256": "5da382671abf8679305f0d9d88f0c635dcbb7374ce8bc80dea39e6114b7f0255"
+      "bytes": 2147,
+      "sha256": "5e20565b20cb3fd07801674a2fecd93394ba95f7464ea3ec0778308f4e4d7b32"
     }
   ]
 }

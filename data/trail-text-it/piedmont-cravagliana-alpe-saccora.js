@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Cravagliana, where waymarked path 572 starts": "Cravagliana, dove parte il sentiero 572",
-  "Route map of Alpe Saccora from Cravagliana: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cravagliana all’Alpe Saccora: il tracciato e la salita, disegnati da ORMA",
+  "A small painted wayside chapel with red flowers in front of dense green trees": "Una piccola cappella votiva dipinta con fiori rossi davanti a fitti alberi verdi",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Cravagliana, at about 625 m; there is a car park. The red and white signs for waymarked path 572 start here.": "Parti da Cravagliana, a circa 625 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 572.",
   "Follow the signs for waymarked path 572 past La Piana, Prà della Sella, Sassello Inferiore and Cuel to Alpe Saccora. Come back the same way.": "Segui i segnavia del sentiero 572 passando per La Piana, Prà della Sella, Sassello Inferiore e Cuel fino all’Alpe Saccora. Torna per la stessa via.",
   "Waymarked path 572 signs at Cravagliana; La Piana; Prà della Sella; Sassello Inferiore; Cuel; Alpe Saccora; back the same way.": "Segnavia del sentiero 572 a Cravagliana; La Piana; Prà della Sella; Sassello Inferiore; Cuel; Alpe Saccora; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The wayside chapel of the Madonna at Cravagliana, near the walk": "La cappella della Madonna a Cravagliana, vicino al percorso"
 });

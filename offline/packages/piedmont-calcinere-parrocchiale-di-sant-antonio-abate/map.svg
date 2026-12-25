@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1184" role="img" aria-labelledby="title desc">
-  <title id="title">Parrocchiale di Sant'Antonio Abate from Calcinere offline trail map</title>
-  <desc id="desc">A locally rendered OpenStreetMap basemap with the Parrocchiale di Sant'Antonio Abate from Calcinere route, surrounding paths, roads and useful points.</desc>
+  <title id="title">Calcinere to the path V41 junction near Meire Giaset offline trail map</title>
+  <desc id="desc">A locally rendered OpenStreetMap basemap with the Calcinere to the path V41 junction near Meire Giaset route, surrounding paths, roads and useful points.</desc>
   <defs>
     <filter id="route-shadow" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1d2d25" flood-opacity=".35"/></filter>
   </defs>

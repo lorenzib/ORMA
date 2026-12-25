@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "emilia-osm-prato-spilla-lago-verdarolo",
-  "name": "Prato Spilla loop",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:17:17.325Z",
+  "name": "Prato Spilla to Lago Verdarolo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:02:46.185Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 184411,
+  "packageBytes": 189772,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.35536,
@@ -36,7 +36,7 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 14,
-    "distanceKm": 1.6,
+    "distanceKm": 3.1,
     "ascentM": 178,
     "source": "ORMA route profile",
     "demPackaged": false
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Prato Spilla loop OSM offline map",
+      "label": "Prato Spilla to Lago Verdarolo OSM offline map",
       "url": "map.svg",
-      "bytes": 34278,
-      "sha256": "42cceeb883f400a92fe145b5eef36cac473c7832ada8ddf29af8d2dcc5bcca8f"
+      "bytes": 35810,
+      "sha256": "4df77e3a92116096b39c40aee8e1a709f96aa62286a375e3774c473673ee300e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Prato Spilla loop route",
+      "label": "Prato Spilla to Lago Verdarolo route",
       "url": "route.geojson",
-      "bytes": 4349,
-      "sha256": "be3057c0ab5166c1e127081fdc6580b5ec13f14bbc4e7ebe8024ad314ebe1b28"
+      "bytes": 8154,
+      "sha256": "6014d70292f668978e9e21532d8a207c4827b8b07a9d1618af8044026b2bb6d8"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Prato Spilla loop routable footpath corridor",
+      "label": "Prato Spilla to Lago Verdarolo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 22116,
-      "sha256": "84d14abcd232b215a0ea5868d6884bbddd7030a163ea494d32f6763b5c536c0c"
+      "sha256": "475dceaa3c0d937b308da947dc2765c3bc0e0789fe311826c93ff751222d9ed8"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Prato Spilla loop stored route elevation profile",
+      "label": "Prato Spilla to Lago Verdarolo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 853,
-      "sha256": "43fa2a2a8ec5241d7f16aa957822c47fd4967a982e22fa4a9c9592bdde7b7dbb"
+      "sha256": "66fc0f2a2f28308d2f082a480090e2e1a2ed8477b39cf6639ccd5c0b064cea22"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Prato Spilla loop safety information",
+      "label": "Prato Spilla to Lago Verdarolo safety information",
       "url": "safety.json",
-      "bytes": 1582,
-      "sha256": "9b93e1607cb4d8d164b1627c09286abbb55eb49b648fcd5a4c93c896d9114d84"
+      "bytes": 1606,
+      "sha256": "3690b0f0dedaaffebddd88b40b9e8b7bf4a86bd8e96dc0bd646f3f79a0c818cf"
     }
   ]
 }

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-san-gregorio-colle-del-giogo",
-  "distanceKm": 2.1,
-  "ascentM": 358,
+  "distanceKm": 4.1,
+  "ascentM": 397,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,64 +10,64 @@
       "elev": 442
     },
     {
-      "km": 0.2,
-      "elev": 472
-    },
-    {
       "km": 0.3,
-      "elev": 494
-    },
-    {
-      "km": 0.5,
-      "elev": 528
+      "elev": 496
     },
     {
       "km": 0.6,
-      "elev": 579
-    },
-    {
-      "km": 0.8,
-      "elev": 601
+      "elev": 580
     },
     {
       "km": 0.9,
       "elev": 626
     },
     {
-      "km": 1.1,
-      "elev": 662
-    },
-    {
       "km": 1.2,
-      "elev": 669
+      "elev": 672
     },
     {
-      "km": 1.4,
-      "elev": 723
-    },
-    {
-      "km": 1.6,
-      "elev": 781
-    },
-    {
-      "km": 1.7,
-      "elev": 792
+      "km": 1.5,
+      "elev": 777
     },
     {
       "km": 1.8,
-      "elev": 801
+      "elev": 802
     },
     {
       "km": 1.9,
-      "elev": 788
-    },
-    {
-      "km": 2,
-      "elev": 785
+      "elev": 791
     },
     {
       "km": 2.1,
-      "elev": 785
+      "elev": 789
+    },
+    {
+      "km": 2.4,
+      "elev": 783
+    },
+    {
+      "km": 2.7,
+      "elev": 698
+    },
+    {
+      "km": 3,
+      "elev": 637
+    },
+    {
+      "km": 3.4,
+      "elev": 597
+    },
+    {
+      "km": 3.6,
+      "elev": 510
+    },
+    {
+      "km": 4,
+      "elev": 455
+    },
+    {
+      "km": 4.1,
+      "elev": 442
     }
   ]
 }

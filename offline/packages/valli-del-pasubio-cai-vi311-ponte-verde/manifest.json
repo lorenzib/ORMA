@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "valli-del-pasubio-cai-vi311-ponte-verde",
-  "name": "Ponte Verde from Val Canale",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:14:13.615Z",
+  "name": "Val Canale from Ponte Verde",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.186Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318208,
+  "packageBytes": 318210,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75994,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Ponte Verde from Val Canale OSM offline map",
+      "label": "Val Canale from Ponte Verde OSM offline map",
       "url": "map.svg",
       "bytes": 158379,
-      "sha256": "3895503c200f772335b042fb16ddd9493a3ad0af7c04a54b4574c1f441f027bb"
+      "sha256": "df599538ac84a14378934f8f4da48728bf2566a9fa3c26334d745949e3f2be5a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Ponte Verde from Val Canale route",
+      "label": "Val Canale from Ponte Verde route",
       "url": "route.geojson",
       "bytes": 8430,
-      "sha256": "31177348cbc194bf09c0c092d6d3dfa0ad7eeae474ba26d0505048396acaba2f"
+      "sha256": "e4f002833acb10a7e6d017060be02e97f913bca8917623a8add696a475fa73ae"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Ponte Verde from Val Canale routable footpath corridor",
+      "label": "Val Canale from Ponte Verde routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 27052,
       "sha256": "85799b2673189bf2f05a734bb8a643b2850f9f76637fc0409f7d2cfb8671e665"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Ponte Verde from Val Canale stored route elevation profile",
+      "label": "Val Canale from Ponte Verde stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 897,
       "sha256": "e0d6495615337035d17c78cd3336fef2e244d7a392e0fe8cb749323ec5a0e567"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Ponte Verde from Val Canale safety information",
+      "label": "Val Canale from Ponte Verde safety information",
       "url": "safety.json",
-      "bytes": 2217,
-      "sha256": "f395adc3b134d432fbb2c10f62fa59420bf3bc0b45fe0a0991f3a2430510d2e1"
+      "bytes": 2219,
+      "sha256": "49e692b2634cc315af82e69f13d29da4a03826f9aecb92bf6fd632e1d3419db6"
     }
   ]
 }

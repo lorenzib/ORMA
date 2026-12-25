@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 18% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 18% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Picco, Veglio, where waymarked path L31 starts": "Picco, Veglio, dove parte il sentiero L31",
-  "Route map of Banchette from Picco: its line and its climb, drawn by ORMA": "Mappa del percorso Da Picco a Banchette: il tracciato e la salita, disegnati da ORMA",
+  "A pale church facade behind a stone wall, framed by tree branches against a blue sky": "La facciata chiara di una chiesa dietro un muro di pietra, incorniciata da rami contro un cielo azzurro",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Picco (Veglio), at about 500 m. The red and white signs for waymarked path L31 start here.": "Parti da Picco (Veglio), a circa 500 m. Qui partono i segnavia bianco-rossi del sentiero L31.",
   "Follow the signs for waymarked path L31 to Banchette. Come back the same way.": "Segui i segnavia del sentiero L31 fino a Banchette. Torna per la stessa via.",
   "Waymarked path L31 signs at Picco; Banchette; back the same way.": "Segnavia del sentiero L31 a Picco; Banchette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The sanctuary of Banchette, where the walk arrives": "Il santuario di Banchette, dove arriva la passeggiata"
 });

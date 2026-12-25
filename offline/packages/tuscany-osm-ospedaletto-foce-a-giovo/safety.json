@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-ospedaletto-foce-a-giovo",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 2.68,
-    "ascentM": 440,
+    "routeType": "Loop",
+    "distanceKm": 5.36,
+    "ascentM": 461,
     "highestPointM": 1666,
-    "expectedDuration": "1 h 50 min",
+    "expectedDuration": "3 h 10 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-16"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Ospedaletto loop": "Anello di Ospedaletto",
+    "Ospedaletto to Foce a Giovo": "Da Ospedaletto alla Foce a Giovo",
     "Ospedaletto, where path 16 starts": "Ospedaletto, dove parte il sentiero 16",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Grangetta, Coazze, where waymarked path 422 starts": "Grangetta, Coazze, dove parte il sentiero 422",
-  "Route map of Col Bione from Grangetta: its line and its climb, drawn by ORMA": "Mappa del percorso Da Grangetta al Col Bione: il tracciato e la salita, disegnati da ORMA",
+  "A stone chapel with arched openings on a grassy rise, with birches and distant snowy peaks": "Una cappella di pietra con aperture ad arco su un dosso erboso, con betulle e cime innevate in lontananza",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Grangetta (Coazze), at about 1,162 m. The red and white signs for waymarked path 422 start here.": "Parti da Grangetta (Coazze), a circa 1.162 m. Qui partono i segnavia bianco-rossi del sentiero 422.",
   "Follow the signs for waymarked path 422 past Merlo, Girodera, Prese Merlo and Cappella Madonna della Neve to Col Bione. Come back the same way.": "Segui i segnavia del sentiero 422 passando per Merlo, Girodera, Prese Merlo e Cappella Madonna della Neve fino al Col Bione. Torna per la stessa via.",
   "Waymarked path 422 signs at Grangetta; Merlo; Girodera; Prese Merlo; Cappella Madonna della Neve; Col Bione; back the same way.": "Segnavia del sentiero 422 a Grangetta; Merlo; Girodera; Prese Merlo; Cappella Madonna della Neve; Col Bione; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna della Neve by the Col Bione, which the walk reaches": "La cappella della Madonna della Neve presso il Col Bione, a cui arriva la camminata"
 });

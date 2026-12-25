@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 2,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Barro, Domodossola, where the waymarked path starts": "Barro, Domodossola, dove parte il sentiero segnato",
-  "Route map of Pregliasca from Barro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Barro a Pregliasca: il tracciato e la salita, disegnati da ORMA",
+  "A small chapel with a painted porch on a grassy rise, with mountains behind": "Una piccola cappella con portico affrescato su un dosso erboso, con montagne alle spalle",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Barro (Domodossola), at about 718 m. The red and white signs for the waymarked path start here.": "Parti da Barro (Domodossola), a circa 718 m. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path to Pregliasca. Come back the same way.": "Segui i segnavia del sentiero segnato fino a Pregliasca. Torna per la stessa via.",
   "The waymarked path signs at Barro; Pregliasca; back the same way.": "Segnavia del sentiero segnato a Barro; Pregliasca; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Santi Antonio at Barro, near the walk": "La chiesa dei Santi Antonio a Barro, vicino al percorso"
 });

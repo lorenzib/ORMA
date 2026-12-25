@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-villargaudin-villargaudin-l-auche",
-  "name": "Villargaudin L'Auche from Villargaudin",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:27:36.219Z",
+  "name": "Le Queyron Clos la Chalp from Villargaudin",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.130Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 359281,
+  "packageBytes": 359301,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.72587,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Villargaudin L'Auche from Villargaudin OSM offline map",
+      "label": "Le Queyron Clos la Chalp from Villargaudin OSM offline map",
       "url": "map.svg",
-      "bytes": 129632,
-      "sha256": "efbf1162e7f2ede9b0d4a8f6c246ab0fd8bfa2f3bf4a0ed08bcf7c2b4ced86dd"
+      "bytes": 129640,
+      "sha256": "2f359d8529a346a13c27ec77f11a23629e80566d1eb8adb80dae54705e0362fd"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Villargaudin L'Auche from Villargaudin route",
+      "label": "Le Queyron Clos la Chalp from Villargaudin route",
       "url": "route.geojson",
-      "bytes": 28520,
-      "sha256": "306c2ab53f21f0369bacb1605b9b2835d360c8a192d33f0c1c8d256cbc7d3c71"
+      "bytes": 28524,
+      "sha256": "954581c9752e03b5af3181f7a910fa35f8d3fd46d81302b846dcd6a8550c3e4a"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Villargaudin L'Auche from Villargaudin routable footpath corridor",
+      "label": "Le Queyron Clos la Chalp from Villargaudin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 76849,
       "sha256": "1abcaa76c0efb87e567a95291071f813fd34fd1c2f6e2bdd2ddc2cc85a255294"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Villargaudin L'Auche from Villargaudin stored route elevation profile",
+      "label": "Le Queyron Clos la Chalp from Villargaudin stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 961,
       "sha256": "615c3db629ae6a0268c0bc9eedc240358c23d3d25f719b3f65d590d233cf3692"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Villargaudin L'Auche from Villargaudin safety information",
+      "label": "Le Queyron Clos la Chalp from Villargaudin safety information",
       "url": "safety.json",
-      "bytes": 2086,
-      "sha256": "11cf9cdf4369a37324f74567da67546fda627522b90da9d9ea6555d1873a2336"
+      "bytes": 2094,
+      "sha256": "a4539b62b193b79f048587278d1b648872aa90012c142d385be3964b6263d4b3"
     }
   ]
 }

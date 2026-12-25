@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "setteville-osmcai-842-malga-sassuma",
-  "name": "Malga Sassumà from Schievenin",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:02:37.072Z",
+  "name": "Malga Sassumà from Palestra di roccia di Schievenin",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.864Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 318373,
+  "packageBytes": 318552,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94607,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Malga Sassumà from Schievenin OSM offline map",
+      "label": "Malga Sassumà from Palestra di roccia di Schievenin OSM offline map",
       "url": "map.svg",
-      "bytes": 96262,
-      "sha256": "9b70ba4faf0c1983bf2aea2cda287f4d302dd9253a199f46ad122e112bb09ed4"
+      "bytes": 96306,
+      "sha256": "68bc73eebe0ed9d95e06279af9e85e8be5c3182ae92f7b0118bdac6307184f9e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Malga Sassumà from Schievenin route",
+      "label": "Malga Sassumà from Palestra di roccia di Schievenin route",
       "url": "route.geojson",
-      "bytes": 43574,
-      "sha256": "c3e2965c9d572d8b8ac656f56bcfe2c32d8fe7eb40be3baf3ef15a9dfc1d148b"
+      "bytes": 43596,
+      "sha256": "fb0bc174324d88f69bd9d530b407a80a3bb8e00e872d28058900a8a17acf622d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Malga Sassumà from Schievenin routable footpath corridor",
+      "label": "Malga Sassumà from Palestra di roccia di Schievenin routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 53946,
       "sha256": "3632d78da770894d7c95c8444fcfb5bc74a5dfa16bc29a9da9a52f4e5656da5e"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Malga Sassumà from Schievenin stored route elevation profile",
+      "label": "Malga Sassumà from Palestra di roccia di Schievenin stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 933,
       "sha256": "a5d1ca4f7f0c3a4039b745bb6c2ea5d1289565acbc66c87b74dd1a4f5a07de1d"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Malga Sassumà from Schievenin safety information",
+      "label": "Malga Sassumà from Palestra di roccia di Schievenin safety information",
       "url": "safety.json",
-      "bytes": 2425,
-      "sha256": "773914c2428bfdd6539021d1b19787ee2ec8e3835dd901c43b1f6b91456ca008"
+      "bytes": 2538,
+      "sha256": "0aed8fb66228af27842011e6ec8034c141376cadd6cfa304f50d35691a573e06"
     }
   ]
 }

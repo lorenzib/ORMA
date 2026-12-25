@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-gera-cappella-di-san-rocco",
-  "name": "Cappella di San Rocco from Gera",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:14.160Z",
+  "name": "Alpette from Gera",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 571901,
+  "packageBytes": 571829,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.39575,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella di San Rocco from Gera OSM offline map",
+      "label": "Alpette from Gera OSM offline map",
       "url": "map.svg",
-      "bytes": 224691,
-      "sha256": "94a0d15afe9e9b9bf1e434cc25e6a1559085841ef06ccec39773b80bd58fbf4b"
+      "bytes": 224663,
+      "sha256": "a82943c4632c335c1f485d835739804173be049617b46c47eac041b3616d0c72"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella di San Rocco from Gera route",
+      "label": "Alpette from Gera route",
       "url": "route.geojson",
-      "bytes": 46619,
-      "sha256": "6791f7abdda167061f66e40209d19971081fe19bcef383dcc3e35fa8a14a305e"
+      "bytes": 46605,
+      "sha256": "ba4895788bf37749523ab2ed51b61c0fe8832d0e403c2e9862f800dd31aa215d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella di San Rocco from Gera routable footpath corridor",
+      "label": "Alpette from Gera routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 176405,
       "sha256": "247922a2b9eb8246666bd631a49cb4c64f30f49a84117aa1114f060020d1d5fe"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella di San Rocco from Gera stored route elevation profile",
+      "label": "Alpette from Gera stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 985,
       "sha256": "60cf5648f829f549e56fb887a1ac14aabddeefc3936b9ec495286495d2c714d2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella di San Rocco from Gera safety information",
+      "label": "Alpette from Gera safety information",
       "url": "safety.json",
-      "bytes": 1968,
-      "sha256": "0118ef916a21f99f96fa0913afec8b596c374cc1e3a72c700e83ad56a7c3a953"
+      "bytes": 1938,
+      "sha256": "d723b404ef96eaf2156ab149fa3ec4d724babb7b1ef9eeb59d3915d489bb5898"
     }
   ]
 }

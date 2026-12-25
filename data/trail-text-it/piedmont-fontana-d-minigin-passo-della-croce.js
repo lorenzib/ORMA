@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Fontana 'd Minigin, Vallo Torinese, where CAI path 090 starts": "Fontana 'd Minigin, Vallo Torinese, dove parte il sentiero CAI 090",
-  "Route map of Passo della Croce from Fontana 'd Minigin: its line and its climb, drawn by ORMA": "Mappa del percorso Da Fontana 'd Minigin al Passo della Croce: il tracciato e la salita, disegnati da ORMA",
+  "A wooden shelter on a dry grassy saddle below a brown wooded hill": "Un riparo in legno su una sella di erba secca sotto una collina boscosa e brunita",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Fontana 'd Minigin (Vallo Torinese), at about 599 m. The red and white signs for CAI path 090 start here.": "Parti da Fontana 'd Minigin (Vallo Torinese), a circa 599 m. Qui partono i segnavia bianco-rossi del sentiero CAI 090.",
   "Follow the signs for CAI path 090 to Passo della Croce. Come back the same way.": "Segui i segnavia del sentiero CAI 090 fino al Passo della Croce. Torna per la stessa via.",
   "CAI path 090 signs at Fontana 'd Minigin; Passo della Croce; back the same way.": "Segnavia del sentiero CAI 090 a Fontana 'd Minigin; Passo della Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Passo della Croce with Il Turu behind, where the walk ends": "Il Passo della Croce con il Turu alle spalle, dove finisce la passeggiata"
 });

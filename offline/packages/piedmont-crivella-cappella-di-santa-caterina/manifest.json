@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-crivella-cappella-di-santa-caterina",
-  "name": "Cappella di Santa Caterina from Crivella",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:29.865Z",
+  "name": "Crivella to the path B02 junction near Rocca Gasa",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.227Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 284894,
+  "packageBytes": 284942,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.25823,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella di Santa Caterina from Crivella OSM offline map",
+      "label": "Crivella to the path B02 junction near Rocca Gasa OSM offline map",
       "url": "map.svg",
-      "bytes": 107000,
-      "sha256": "b634ed4f0afb8e972db09c0fff01e3246f289b90c36a3fa0dba99b68d89d87f1"
+      "bytes": 107018,
+      "sha256": "e17de8f719996d30635e497ff7938d9f0e8729b12cdbfa466fb284c88eb4670d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella di Santa Caterina from Crivella route",
+      "label": "Crivella to the path B02 junction near Rocca Gasa route",
       "url": "route.geojson",
-      "bytes": 13124,
-      "sha256": "3d3a248bab49bdf5230507ce16bc6fab1be7c7532c7e370cf63b746931d996f3"
+      "bytes": 13133,
+      "sha256": "143a06061572e9011e7fb648b9829cd0a2757411df33bf5180bae04764406d18"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella di Santa Caterina from Crivella routable footpath corridor",
+      "label": "Crivella to the path B02 junction near Rocca Gasa routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40885,
       "sha256": "c2164800ffd9da0d0e198a3bb6e111f1fbe362cdb5e3f4cc3f1a78a899beb979"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella di Santa Caterina from Crivella stored route elevation profile",
+      "label": "Crivella to the path B02 junction near Rocca Gasa stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 957,
       "sha256": "c524efaab0eb37554876fa1714bf1803aac16acc3158ba71cda5b2633b625d87"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella di Santa Caterina from Crivella safety information",
+      "label": "Crivella to the path B02 junction near Rocca Gasa safety information",
       "url": "safety.json",
-      "bytes": 1695,
-      "sha256": "941fe00ca28c027742c2e5355648b955be8bf2cda0911ac8a67361eb7fe8cb17"
+      "bytes": 1716,
+      "sha256": "355ca586812f06214cde983361f0baf3de08089422457b8dd5c918e16072064b"
     }
   ]
 }

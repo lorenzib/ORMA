@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "liguria-osm-san-giacomo-san-salvatore",
       "properties": {
-        "name": "San Giacomo to San Salvatore",
+        "name": "San Salvatore to San Giacomo",
         "distanceKm": 4.82,
         "ascentM": 518,
         "durationHours": 3.33,

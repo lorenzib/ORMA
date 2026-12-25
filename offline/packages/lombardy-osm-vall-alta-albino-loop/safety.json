@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vall-alta-albino-loop",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 8,
+    "routeType": "Loop",
+    "distanceKm": 8.33,
     "ascentM": 537,
-    "highestPointM": 884,
-    "expectedDuration": "3 h 50 min",
+    "highestPointM": 894,
+    "expectedDuration": "3 h 55 min",
     "difficulty": "Hard",
     "shadePercent": 92
   },
@@ -20,7 +20,7 @@
   "waypoints": [],
   "cautions": [
     "About 0.8 km of path 512 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
-    "About 2.1 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "About 2.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -31,12 +31,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
@@ -44,6 +44,6 @@
     "Vall’Alta (Albino) loop": "Anello di Vall’Alta (Albino)",
     "Vall’Alta (Albino), where path 512 starts": "Vall’Alta (Albino), dove parte il sentiero 512",
     "About 0.8 km of path 512 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 0,8 km del sentiero 512 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 2.1 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,1 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 2.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,4 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

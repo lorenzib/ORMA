@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 21% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Albavilla, where waymarked path 311 starts": "Albavilla, dove parte il sentiero 311",
-  "Route map of Rifugio Bolettone from Albavilla: its line and its climb, drawn by ORMA": "Mappa del percorso Da Albavilla al Rifugio Bolettone: il tracciato e la salita, disegnati da ORMA",
+  "A jagged line of grey mountains with snow-dusted tops behind darker ridges": "Una frastagliata catena di montagne grigie con le cime spolverate di neve dietro creste più scure",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Albavilla, at about 482 m. The red and white signs for waymarked path 311 start here.": "Parti da Albavilla, a circa 482 m. Qui partono i segnavia bianco-rossi del sentiero 311.",
   "Follow the signs for waymarked path 311 past Banchett and Bocchetta del Bolettone to Rifugio Bolettone. Come back the same way.": "Segui i segnavia del sentiero 311 passando per Banchett e Bocchetta del Bolettone fino al Rifugio Bolettone. Torna per la stessa via.",
   "Waymarked path 311 signs at Albavilla; Banchett; Bocchetta del Bolettone; Rifugio Bolettone; back the same way.": "Segnavia del sentiero 311 ad Albavilla; Banchett; Bocchetta del Bolettone; Rifugio Bolettone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Grigne range seen from Punta Caldera, near the walk": "Il gruppo delle Grigne visto dalla Punta Caldera, vicino al percorso"
 });

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "cappadocia-osmcai-579-monte-camiciola",
-  "name": "Monte Camiciola from Croce Trinità",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:17:45.659Z",
+  "name": "Croce Trinità from Campo Rotondo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.635Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 480353,
+  "packageBytes": 480340,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.97739,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Monte Camiciola from Croce Trinità OSM offline map",
+      "label": "Croce Trinità from Campo Rotondo OSM offline map",
       "url": "map.svg",
-      "bytes": 270022,
-      "sha256": "16f1085b84dacce4e7ae405034e0bd05793f601bfa3506ad4e979c4a6fb928c3"
+      "bytes": 270018,
+      "sha256": "99536a064c01caca7e38e894745e3f1dca87bbcccfd0c4295d52c48081b853ad"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Monte Camiciola from Croce Trinità route",
+      "label": "Croce Trinità from Campo Rotondo route",
       "url": "route.geojson",
-      "bytes": 23503,
-      "sha256": "c77f2aabf264aee665ba7dcbfe56c95c95835f436e10cc082b6bc73167ed0105"
+      "bytes": 23501,
+      "sha256": "e8af65271e04fc8f2284e8b2b86bce2ee061c67042c0d3972dcc035ababd0987"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Monte Camiciola from Croce Trinità routable footpath corridor",
+      "label": "Croce Trinità from Campo Rotondo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 62365,
       "sha256": "cd7db61c61038832de0029f1c8a5e52157c54d37051664c833f3f43fbf2f3f9f"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Monte Camiciola from Croce Trinità stored route elevation profile",
+      "label": "Croce Trinità from Campo Rotondo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 952,
       "sha256": "10ba07ffe76a7253226a5161a06db15dae70a307b188eceade6f72fd01afcca0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Monte Camiciola from Croce Trinità safety information",
+      "label": "Croce Trinità from Campo Rotondo safety information",
       "url": "safety.json",
-      "bytes": 2278,
-      "sha256": "fd4a9d392e3257937a02f8f83ccc362aac7ff9a628074ea1369792e38838ff64"
+      "bytes": 2271,
+      "sha256": "60ccf7b1b75143e0ab4be2f7f5b615bd661627cf2824044f757f8a813dd105b3"
     }
   ]
 }

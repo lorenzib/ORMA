@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 45% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 45% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "San Gerolamo, Pisogne, where waymarked path 202 starts": "San Gerolamo, Pisogne, dove parte il sentiero 202",
-  "Route map of Val Palot from San Gerolamo: its line and its climb, drawn by ORMA": "Mappa del percorso Da San Gerolamo alla Val Palot: il tracciato e la salita, disegnati da ORMA",
+  "A hillside of trees in yellow and orange autumn colours": "Un versante coperto di alberi con i colori gialli e arancioni dell’autunno",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at San Gerolamo (Pisogne), at about 409 m. The red and white signs for waymarked path 202 start here.": "Parti da San Gerolamo (Pisogne), a circa 409 m. Qui partono i segnavia bianco-rossi del sentiero 202.",
   "Follow the signs for waymarked path 202 past Sonvico, Chiesa della Madonna delle Longhe and Lea Superiore to Val Palot. Come back the same way.": "Segui i segnavia del sentiero 202 passando per Sonvico, Chiesa della Madonna delle Longhe e Lea Superiore fino alla Val Palot. Torna per la stessa via.",
   "Waymarked path 202 signs at San Gerolamo; Sonvico; Chiesa della Madonna delle Longhe; Lea Superiore; Val Palot; back the same way.": "Segnavia del sentiero 202 a San Gerolamo; Sonvico; Chiesa della Madonna delle Longhe; Lea Superiore; Val Palot; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn woods at Sonvico di Pisogne, near the walk": "I boschi di Sonvico di Pisogne in autunno, vicino al percorso"
 });

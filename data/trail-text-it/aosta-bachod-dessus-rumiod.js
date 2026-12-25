@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bachod Dessus, Saint-Pierre, where waymarked path 12B starts": "Bachod Dessus, Saint-Pierre, dove parte il sentiero 12B",
-  "Route map of Rumiod from Bachod Dessus: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bachod Dessus a Rumiod: il tracciato e la salita, disegnati da ORMA",
+  "A wide view of a mountain range under a bright sun, with woods and a chalet roof in front": "Un’ampia vista su una catena montuosa sotto un sole intenso, con boschi e il tetto di uno chalet davanti",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Bachod Dessus (Saint-Pierre), at about 865 m. The red and white signs for waymarked path 12B start here.": "Parti da Bachod Dessus (Saint-Pierre), a circa 865 m. Qui partono i segnavia bianco-rossi del sentiero 12B.",
   "Follow the signs for waymarked path 12B past Bressan, Chantel Dessous and Chantel Dessus to Rumiod. Come back the same way.": "Segui i segnavia del sentiero 12B passando per Bressan, Chantel Dessous e Chantel Dessus fino a Rumiod. Torna per la stessa via.",
   "Waymarked path 12B signs at Bachod Dessus; Bressan; Chantel Dessous; Chantel Dessus; Rumiod; back the same way.": "Segnavia del sentiero 12B a Bachod Dessus; Bressan; Chantel Dessous; Chantel Dessus; Rumiod; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The mountains seen from Rumiod, where the walk ends": "Le montagne viste da Rumiod, dove finisce la passeggiata"
 });

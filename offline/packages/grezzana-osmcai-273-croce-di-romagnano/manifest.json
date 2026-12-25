@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "grezzana-osmcai-273-croce-di-romagnano",
-  "name": "Croce di Romagnano from Tenda di Azzago",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:33:35.812Z",
+  "name": "Tenda di Azzago from Croce di Romagnano",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.201Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1285099,
+  "packageBytes": 1285111,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.51458,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Croce di Romagnano from Tenda di Azzago OSM offline map",
+      "label": "Tenda di Azzago from Croce di Romagnano OSM offline map",
       "url": "map.svg",
       "bytes": 734981,
-      "sha256": "9e253ba666538c1b9f406b01c1259d39376cd7075bc0f13c9ee319a379f18d0a"
+      "sha256": "541d7b09721d82609639a5738759a76f6d1ce17c0d20eee435d8a716c29dd61c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Croce di Romagnano from Tenda di Azzago route",
+      "label": "Tenda di Azzago from Croce di Romagnano route",
       "url": "route.geojson",
       "bytes": 31097,
-      "sha256": "20075605ff67eaa9218b5d55c0c94f38627d60b304b079f24d11a3db522bdc2e"
+      "sha256": "2c2e70f54f3ed325dbf6855e374122d6712ff9eebad0ba42a84f00eb852a3bcd"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Croce di Romagnano from Tenda di Azzago routable footpath corridor",
+      "label": "Tenda di Azzago from Croce di Romagnano routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 394474,
       "sha256": "333b78dca6f4dadc42008ae0f40212795d4c7556da059a2768aea7855b8d9db6"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Croce di Romagnano from Tenda di Azzago stored route elevation profile",
+      "label": "Tenda di Azzago from Croce di Romagnano stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 990,
       "sha256": "51e8a5fb873d19654faeac0924a52bdb05956966ab862c0e0827ee868ef047d2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Croce di Romagnano from Tenda di Azzago safety information",
+      "label": "Tenda di Azzago from Croce di Romagnano safety information",
       "url": "safety.json",
-      "bytes": 2324,
-      "sha256": "7daf1087e554a6cfbcd5d4a4dd4725aa94860e3b6bceea49a477bda701e28b4c"
+      "bytes": 2336,
+      "sha256": "fdc98f259f7a38ffb4167da56823fee4c68da55429ca276008db4675acde190f"
     }
   ]
 }

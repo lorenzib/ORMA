@@ -642,12 +642,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Alpe Fluh",
+   "name": "Pecetto di Sotto",
    "parking": false
   },
   "dest": {
    "name": "Alpe Bill",
-   "kind": "place=locality",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -677,8 +677,8 @@
   "e1": 1691,
   "src": "local knowledge",
   "id": "piedmont-alpe-fluh-alpe-bill",
-  "slug": "alpe-bill-from-alpe-fluh",
-  "area": "Alpe Fluh – Alpe Bill (Macugnaga)",
+  "slug": "alpe-bill-from-pecetto-di-sotto",
+  "area": "Pecetto di Sotto – Alpe Bill (Macugnaga)",
   "valley": "Macugnaga – Valle Anzasca",
   "parkKeys": [],
   "n2k": null,
@@ -3225,12 +3225,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "San Michele",
+   "name": "Torre de' Busi",
    "parking": false
   },
   "dest": {
-   "name": "Torre de' Busi",
-   "kind": "to-tag",
+   "name": "Carenno",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -3268,8 +3268,8 @@
   "e1": 640,
   "src": "survey:CAI",
   "id": "lombardy-san-michele-torre-de-busi",
-  "slug": "torre-de-busi-from-san-michele",
-  "area": "San Michele – Torre de' Busi (Torre de' Busi)",
+  "slug": "carenno-from-torre-de-busi",
+  "area": "Torre de' Busi – Carenno (Torre de' Busi)",
   "valley": "Brianza hills",
   "parkKeys": [],
   "n2k": [],

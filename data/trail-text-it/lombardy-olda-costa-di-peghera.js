@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 14% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 14% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Olda, Taleggio, where waymarked path 570C starts": "Olda, Taleggio, dove parte il sentiero 570C",
-  "Route map of Costa di Peghera from Olda: its line and its climb, drawn by ORMA": "Mappa del percorso Da Olda alla Costa di Peghera: il tracciato e la salita, disegnati da ORMA",
+  "White water tumbling over mossy green rocks": "Acqua bianca che scende su rocce verdi coperte di muschio",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Olda (Taleggio), at about 772 m. The red and white signs for waymarked path 570C start here.": "Parti da Olda (Taleggio), a circa 772 m. Qui partono i segnavia bianco-rossi del sentiero 570C.",
   "Follow the signs for waymarked path 570C past Chiesa dei Santi Pietro e Paolo, Olda Centro and La Costa to Costa di Peghera. Come back the same way.": "Segui i segnavia del sentiero 570C passando per Chiesa dei Santi Pietro e Paolo, Olda Centro e La Costa fino alla Costa di Peghera. Torna per la stessa via.",
   "Waymarked path 570C signs at Olda; Chiesa dei Santi Pietro e Paolo; Olda Centro; La Costa; Costa di Peghera; back the same way.": "Segnavia del sentiero 570C a Olda; Chiesa dei Santi Pietro e Paolo; Olda Centro; La Costa; Costa di Peghera; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The spring of the Enna stream, near the walk": "La sorgente del torrente Enna, vicino alla passeggiata"
 });

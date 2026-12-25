@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 19% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 19% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Bagnella, Serina, where waymarked path H16 starts": "Bagnella, Serina, dove parte il sentiero H16",
-  "Route map of San Pantaleone from Bagnella: its line and its climb, drawn by ORMA": "Mappa del percorso Da Bagnella a San Pantaleone: il tracciato e la salita, disegnati da ORMA",
+  "A tall pale rock face rises out of thick green woods under a blue sky.": "Un’alta parete di roccia chiara emerge da fitti boschi verdi sotto il cielo azzurro.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Bagnella (Serina), at about 638 m. The red and white signs for waymarked path H16 start here.": "Parti da Bagnella (Serina), a circa 638 m. Qui partono i segnavia bianco-rossi del sentiero H16.",
   "Follow the signs for waymarked path H16 to San Pantaleone. Come back the same way.": "Segui i segnavia del sentiero H16 fino a San Pantaleone. Torna per la stessa via.",
   "Waymarked path H16 signs at Bagnella; San Pantaleone; back the same way.": "Segnavia del sentiero H16 a Bagnella; San Pantaleone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Cornalba cliff, near the walk": "La falesia di Cornalba, vicino al percorso"
 });

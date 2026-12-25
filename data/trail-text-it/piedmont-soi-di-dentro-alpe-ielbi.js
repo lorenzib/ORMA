@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Soi di Dentro, Bannio Anzino, where waymarked path B19B starts": "Soi di Dentro, Bannio Anzino, dove parte il sentiero B19B",
-  "Route map of Alpe Ielbi from Soi di Dentro: its line and its climb, drawn by ORMA": "Mappa del percorso Da Soi di Dentro all’Alpe Ielbi: il tracciato e la salita, disegnati da ORMA",
+  "A white chapel with a painted porch below wooded slopes and snow-streaked peaks": "Una cappella bianca con un portico dipinto sotto versanti boscosi e cime striate di neve",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Soi di Dentro (Bannio Anzino), at about 1,005 m. The red and white signs for waymarked path B19B start here.": "Parti da Soi di Dentro (Bannio Anzino), a circa 1.005 m. Qui partono i segnavia bianco-rossi del sentiero B19B.",
   "Follow the signs for waymarked path B19B past Oratorio di San Bernardo, Pianezzo and Pregimà to Alpe Ielbi. Come back the same way.": "Segui i segnavia del sentiero B19B passando per Oratorio di San Bernardo, Pianezzo e Pregimà fino all’Alpe Ielbi. Torna per la stessa via.",
   "Waymarked path B19B signs at Soi di Dentro; Oratorio di San Bernardo; Pianezzo; Pregimà; Alpe Ielbi; back the same way.": "Segnavia del sentiero B19B a Soi di Dentro; Oratorio di San Bernardo; Pianezzo; Pregimà; Alpe Ielbi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The oratory of San Bernardo at Soi di Dentro, where the walk starts": "L’oratorio di San Bernardo a Soi di Dentro, da dove parte la passeggiata"
 });

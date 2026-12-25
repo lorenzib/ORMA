@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 16% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 16% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "La Casella, Bagno di Romagna, where waymarked path B7 starts": "La Casella, Bagno di Romagna, dove parte il sentiero B7",
-  "Route map of Maestà Valbonesi from La Casella: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Casella a Maestà Valbonesi: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church and a low white house stand in a clearing among bare wooded hills.": "Una piccola chiesa in pietra e una bassa casa bianca in una radura tra colline di boschi spogli.",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at La Casella (Bagno di Romagna), at about 442 m. The red and white signs for waymarked path B7 start here.": "Parti da La Casella (Bagno di Romagna), a circa 442 m. Qui partono i segnavia bianco-rossi del sentiero B7.",
   "Follow the signs for waymarked path B7 to Maestà Valbonesi. Come back the same way.": "Segui i segnavia del sentiero B7 fino a Maestà Valbonesi. Torna per la stessa via.",
   "Waymarked path B7 signs at La Casella; Maestà Valbonesi; back the same way.": "Segnavia del sentiero B7 a La Casella; Maestà Valbonesi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The church of Sant’Eufemia alle Graticce, near the walk": "La chiesa di Sant’Eufemia alle Graticce, vicino al percorso"
 });

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vertova-dasla",
-  "name": "Vertova to Dasla",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:30:05.397Z",
+  "name": "Madonnina di Filanda to Dasla",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.831Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1128140,
+  "packageBytes": 1128247,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.80803,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Vertova to Dasla OSM offline map",
+      "label": "Madonnina di Filanda to Dasla OSM offline map",
       "url": "map.svg",
-      "bytes": 615723,
-      "sha256": "65ef95b4f891e008982e32a1775964f86b370ba2ba6641d3d01d013de141e1ea"
+      "bytes": 615749,
+      "sha256": "cb375ee7b7a77c8b39c4c5edb3dd7ff5a0a1cf7cc21949bc26dc17d01e7d744f"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Vertova to Dasla route",
+      "label": "Madonnina di Filanda to Dasla route",
       "url": "route.geojson",
-      "bytes": 65286,
-      "sha256": "cd0950f27abe07145dfa60032c229de748b1c1c42fb1386ea69876578161dcf9"
+      "bytes": 65299,
+      "sha256": "de3116f265dfc6a7f945964987efb91d46ed81eb4def00768e4826b051ccd8f4"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Vertova to Dasla routable footpath corridor",
+      "label": "Madonnina di Filanda to Dasla routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 322981,
       "sha256": "440fabe2534c189498f6f39886c93d65ca4ad9d6f51184e2e01577655b249ce6"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Vertova to Dasla stored route elevation profile",
+      "label": "Madonnina di Filanda to Dasla stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 925,
       "sha256": "b92ec3dd07139a8e698231cc3261e8e6953fa34340e962c155fbdca361e65e5c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Vertova to Dasla safety information",
+      "label": "Madonnina di Filanda to Dasla safety information",
       "url": "safety.json",
-      "bytes": 1992,
-      "sha256": "8e8915a261af227808c86477b3c8ee71a1ed7ee5bd926312e7e9f488c8144fd1"
+      "bytes": 2060,
+      "sha256": "22e2f88586576d3c7b94751f3afe43d867dafd963ff6430dfd6c94e6a87656e3"
     }
   ]
 }

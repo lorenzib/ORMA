@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-belvedere-marie-sumian-from-artignosc-gr99",
+  "distanceKm": 9.8,
+  "ascentM": 197,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 510
+    },
+    {
+      "km": 0.7,
+      "elev": 525
+    },
+    {
+      "km": 1.5,
+      "elev": 492
+    },
+    {
+      "km": 2.3,
+      "elev": 513
+    },
+    {
+      "km": 3,
+      "elev": 543
+    },
+    {
+      "km": 3.7,
+      "elev": 595
+    },
+    {
+      "km": 4.5,
+      "elev": 603
+    },
+    {
+      "km": 4.8,
+      "elev": 626
+    },
+    {
+      "km": 5.1,
+      "elev": 618
+    },
+    {
+      "km": 5.8,
+      "elev": 599
+    },
+    {
+      "km": 6.6,
+      "elev": 555
+    },
+    {
+      "km": 7.3,
+      "elev": 516
+    },
+    {
+      "km": 7.9,
+      "elev": 487
+    },
+    {
+      "km": 8,
+      "elev": 496
+    },
+    {
+      "km": 8.8,
+      "elev": 526
+    },
+    {
+      "km": 9.5,
+      "elev": 517
+    },
+    {
+      "km": 9.8,
+      "elev": 510
+    }
+  ]
+}

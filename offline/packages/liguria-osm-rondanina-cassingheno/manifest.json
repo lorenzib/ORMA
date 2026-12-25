@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-rondanina-cassingheno",
-  "name": "Rondanina to Cassingheno",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:33:20.156Z",
+  "name": "Cassingheno to Rondanina",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.211Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 570601,
+  "packageBytes": 570607,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.54791,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Rondanina to Cassingheno OSM offline map",
+      "label": "Cassingheno to Rondanina OSM offline map",
       "url": "map.svg",
       "bytes": 222356,
-      "sha256": "46f081fadd4a1e24aa5be315c94360f0b1c5fb927112b8ea18445d73ac60c2cb"
+      "sha256": "d0b5ae2c54d5e20b9c5e87930bdff42902b87191a85bf40d9bc354c306ba1c90"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Rondanina to Cassingheno route",
+      "label": "Cassingheno to Rondanina route",
       "url": "route.geojson",
       "bytes": 50088,
-      "sha256": "0eccd36bac841958f007d68faf81de127480bea57d102a8ed5ae3d409f94bba6"
+      "sha256": "fbdb68c99913752f080a6317a3701686ff9d360b01d65c0d0deac5117b64537d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Rondanina to Cassingheno routable footpath corridor",
+      "label": "Cassingheno to Rondanina routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 174392,
       "sha256": "8c7a239227ea9d272893007cc2f72a7de6fcbb17669326b3898ba2e9bcc25cd6"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Rondanina to Cassingheno stored route elevation profile",
+      "label": "Cassingheno to Rondanina stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 974,
       "sha256": "1f9a2c0283bc83055dc1c6cab8e258e234419bc6d6e85a37280e798272b977d1"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Rondanina to Cassingheno safety information",
+      "label": "Cassingheno to Rondanina safety information",
       "url": "safety.json",
-      "bytes": 1558,
-      "sha256": "013a6fe843db5ce76b62b1488c5d90a4958f22d30bd766931319123ef8a4c61a"
+      "bytes": 1564,
+      "sha256": "d04579edf920f85cee90bf0624aa899245b477c699e37068c306d03bde473358"
     }
   ]
 }

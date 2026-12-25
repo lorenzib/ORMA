@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Tetti, Campertogno, where waymarked path 278 starts": "Tetti, Campertogno, dove parte il sentiero 278",
-  "Route map of San Bernardo from Tetti: its line and its climb, drawn by ORMA": "Mappa del percorso Da Tetti a San Bernardo: il tracciato e la salita, disegnati da ORMA",
+  "A small stone chapel stands on a green meadow with trees and a mountain ridge behind.": "Una piccola cappella in pietra su un prato verde, con alberi e una cresta montuosa alle spalle.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Tetti (Campertogno), at about 824 m; there is a car park. The red and white signs for waymarked path 278 start here.": "Parti da Tetti (Campertogno), a circa 824 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 278.",
   "Follow the signs for waymarked path 278 past Chiesa di San Carlo, Selletto, Santuario della Madonna del Callone and Alpe Cangello to San Bernardo. Come back the same way.": "Segui i segnavia del sentiero 278 passando per Chiesa di San Carlo, Selletto, Santuario della Madonna del Callone e Alpe Cangello fino a San Bernardo. Torna per la stessa via.",
   "Waymarked path 278 signs at Tetti; Chiesa di San Carlo; Selletto; Santuario della Madonna del Callone; Alpe Cangello; San Bernardo; back the same way.": "Segnavia del sentiero 278 a Tetti; Chiesa di San Carlo; Selletto; Santuario della Madonna del Callone; Alpe Cangello; San Bernardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna del Laghetto at Argnaccia, near the walk": "La cappella della Madonna del Laghetto ad Argnaccia, vicino al percorso"
 });

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 15% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 15% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "La Tour du Treuil, Allevard, where the waymarked path starts": "La Tour du Treuil, Allevard, dove parte il sentiero segnato",
-  "Route map of Les Masures from La Tour du Treuil: its line and its climb, drawn by ORMA": "Mappa del percorso Da La Tour du Treuil a Les Masures: il tracciato e la salita, disegnati da ORMA",
+  "A tall old stone tower standing among dense green trees": "Un’alta e antica torre in pietra in mezzo a fitti alberi verdi",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at La Tour du Treuil (Allevard), at about 546 m. The yellow waymarks for the waymarked path start here.": "Parti da La Tour du Treuil (Allevard), a circa 546 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past Le Bessard and Freydon to Les Masures. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Le Bessard e Freydon fino a Les Masures. Torna per la stessa via.",
   "The waymarked path signs at La Tour du Treuil; Le Bessard; Freydon; Les Masures; back the same way.": "Segnavia del sentiero segnato a La Tour du Treuil; Le Bessard; Freydon; Les Masures; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Tour du Treuil, where the walk starts": "La Tour du Treuil, da cui parte la passeggiata"
 });

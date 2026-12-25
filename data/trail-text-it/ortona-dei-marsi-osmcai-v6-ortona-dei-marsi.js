@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Most of the walk is in the open: on warm days start early and carry water for your dog": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane",
   "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
   "Casalotto, where CAI path V6 begins": "Casalotto, dove inizia il sentiero CAI V6",
-  "Route map of Ortona dei Marsi from Casalotto: its line and its climb, drawn by ORMA": "Mappa del percorso Ortona dei Marsi da Casalotto: il tracciato e la salita, disegnati da ORMA",
+  "A green valley full of trees below bare, rounded mountains and a blue sky.": "Una valle verde ricca di alberi sotto montagne brulle e arrotondate e un cielo azzurro.",
   "Little shade: most of the walk is in the open.": "Poca ombra: gran parte del percorso è allo scoperto.",
   "Start at Casalotto (about 976 m), where CAI path V6 begins by the road; park with care where parking is allowed.": "Parti da Casalotto (circa 976 m), dove il sentiero CAI V6 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path V6 towards Ortona dei Marsi. It reaches Ortona dei Marsi (about 989 m) after 2.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI V6 in direzione Ortona dei Marsi. Arriva a Ortona dei Marsi (circa 989 m) dopo 2,4 km. Torna per la stessa via.",
   "CAI V6 signs from Casalotto; on to Ortona dei Marsi; back the same way.": "Segnavia CAI V6 da Casalotto; fino a Ortona dei Marsi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Giovenco valley, near the walk": "La valle del Giovenco, vicino al percorso"
 });

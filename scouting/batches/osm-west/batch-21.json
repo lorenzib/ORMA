@@ -2638,12 +2638,12 @@
   "network": "lwn",
   "loop": false,
   "start": {
-   "name": "Tre Faggi",
+   "name": "Mulini",
    "parking": false
   },
   "dest": {
    "name": "Bocchetta Piazzacava",
-   "kind": "natural=saddle",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [],
@@ -2681,8 +2681,8 @@
   "from": "Mulini",
   "src": "survey:CAI",
   "id": "lombardy-tre-faggi-bocchetta-piazzacava",
-  "slug": "bocchetta-piazzacava-from-tre-faggi",
-  "area": "Tre Faggi – Bocchetta Piazzacava (Val Brembilla)",
+  "slug": "bocchetta-piazzacava-from-mulini",
+  "area": "Mulini – Bocchetta Piazzacava (Val Brembilla)",
   "valley": "Val Taleggio",
   "parkKeys": [],
   "n2k": [],
@@ -2862,7 +2862,7 @@
   "parks": [],
   "overlap": 11,
   "why": [],
-  "km": 9.0,
+  "km": 9,
   "km1": 4.5,
   "up": 532,
   "up1": 520,
@@ -3490,7 +3490,7 @@
   "overlap": 6,
   "why": [],
   "km": 10.01,
-  "km1": 5.0,
+  "km1": 5,
   "up": 718,
   "up1": 718,
   "timeMin": 305,
@@ -4749,7 +4749,7 @@
    "at": "Alpeggio Pian delle Stelle",
    "kind": "place=locality",
    "fullKm1": 8.89,
-   "keptKm1": 5.0
+   "keptKm1": 5
   },
   "from": "Bivio 709-743, Bardonecchia",
   "src": "survey:CAI",

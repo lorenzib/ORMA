@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vallombrosa-secchieta",
-  "name": "Vallombrosa to Secchieta",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:49:41.059Z",
+  "name": "Vallombrosa to Bivio sentiero 912",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.795Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 259105,
+  "packageBytes": 259151,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72223,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Vallombrosa to Secchieta OSM offline map",
+      "label": "Vallombrosa to Bivio sentiero 912 OSM offline map",
       "url": "map.svg",
-      "bytes": 77587,
-      "sha256": "e85a866968e273f1ab4d1c745bc2c1bfcb4c58d8167ce603ba3c886cc16f6143"
+      "bytes": 77605,
+      "sha256": "3676d477e7638f7fedaf3dd411aa28e03447504f8c25a0edd3cdbc6eb759643b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Vallombrosa to Secchieta route",
+      "label": "Vallombrosa to Bivio sentiero 912 route",
       "url": "route.geojson",
-      "bytes": 10455,
-      "sha256": "802b8bf9d908c67b8ed4c96ffe5cdb308d416ed70e0bf4f610be25cbeec0e2e9"
+      "bytes": 10464,
+      "sha256": "6a3caceeed544770cbf41d9280ace1895110dde928951cfd16239144e0f8a414"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Vallombrosa to Secchieta routable footpath corridor",
+      "label": "Vallombrosa to Bivio sentiero 912 routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 47319,
       "sha256": "43a39ddf1b6a8c8b540ea38a635ce8b0ce1d9da4703f849220d7199b653d4387"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Vallombrosa to Secchieta stored route elevation profile",
+      "label": "Vallombrosa to Bivio sentiero 912 stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 941,
       "sha256": "236e871c04db9f4583d89f93f3f83166af3dc085113124fc1100147c69fd4bf9"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Vallombrosa to Secchieta safety information",
+      "label": "Vallombrosa to Bivio sentiero 912 safety information",
       "url": "safety.json",
-      "bytes": 1570,
-      "sha256": "2c4d6a5cb642e7143cf5ec0e13e97507c878727193f07ca751d7743396f071a1"
+      "bytes": 1589,
+      "sha256": "3d7584061df98f6dc633055f21d52e242be8b2c8dec4190f494a3547750251fa"
     }
   ]
 }

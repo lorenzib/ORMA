@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-madonna-degli-arvatti-valmala",
-  "name": "Valmala from Madonna degli Arvatti",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:04:52.202Z",
+  "name": "Madonna degli Arvatti to the path U84 junction near Meira Re",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.957Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 181655,
+  "packageBytes": 181759,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.52479,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Valmala from Madonna degli Arvatti OSM offline map",
+      "label": "Madonna degli Arvatti to the path U84 junction near Meira Re OSM offline map",
       "url": "map.svg",
-      "bytes": 29235,
-      "sha256": "972dfd5120f2a460cae0329666f26050171dc93721828623639ea20e087e5270"
+      "bytes": 29287,
+      "sha256": "70cedbad848a8dc8213b6f1b2afc100f11195a3455a381ad19259e00cbccc410"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Valmala from Madonna degli Arvatti route",
+      "label": "Madonna degli Arvatti to the path U84 junction near Meira Re route",
       "url": "route.geojson",
-      "bytes": 11520,
-      "sha256": "6109ce9612eee7a92466140905227094e90547c342291bf7e5cd4f63ac395ede"
+      "bytes": 11546,
+      "sha256": "232a22b1abedcdb120ed5af9a0a9b8b892b958b576aa7b956b4f67c3305f5e35"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Valmala from Madonna degli Arvatti routable footpath corridor",
+      "label": "Madonna degli Arvatti to the path U84 junction near Meira Re routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 16998,
       "sha256": "85e30b4a1d0ec926a9e04591d387a88b8a55e071dfeb7d50d4176a3e50a92e54"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Valmala from Madonna degli Arvatti stored route elevation profile",
+      "label": "Madonna degli Arvatti to the path U84 junction near Meira Re stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 949,
       "sha256": "bc41c155f31078b9526b62cb873a0c04bd32ee52d683241655497c74950291fd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Valmala from Madonna degli Arvatti safety information",
+      "label": "Madonna degli Arvatti to the path U84 junction near Meira Re safety information",
       "url": "safety.json",
-      "bytes": 1720,
-      "sha256": "e3767e9f3401327bc04e2a93e5ce5c3c65b529aceb51bfadc2bcb3005f34f8b0"
+      "bytes": 1746,
+      "sha256": "e53a11b98d1b71a14e15dc4219e51b3d65f316f77436a0fb1d8e8c29becff7f8"
     }
   ]
 }

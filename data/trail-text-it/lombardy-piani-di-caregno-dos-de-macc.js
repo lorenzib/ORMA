@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Piani di Caregno, Marcheno, where CAI path 320 starts": "Piani di Caregno, Marcheno, dove parte il sentiero CAI 320",
-  "Route map of Dos de Macc from Piani di Caregno: its line and its climb, drawn by ORMA": "Mappa del percorso Dai Piani di Caregno a Dos de Macc: il tracciato e la salita, disegnati da ORMA",
+  "Bare and autumn-coloured trees frame a pointed mountain under a blue sky": "Alberi spogli e dai colori autunnali incorniciano una montagna appuntita sotto il cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Piani di Caregno (Marcheno), at about 1,007 m. The red and white signs for CAI path 320 start here.": "Parti dai Piani di Caregno (Marcheno), a circa 1.007 m. Qui partono i segnavia bianco-rossi del sentiero CAI 320.",
   "Follow the signs for CAI path 320 past Menegotto, Cinesso Poffelle, Roccolo del Sapèl and Casoer to Dos de Macc. Come back the same way.": "Segui i segnavia del sentiero CAI 320 passando per Menegotto, Cinesso Poffelle, Roccolo del Sapèl e Casoer fino a Dos de Macc. Torna per la stessa via.",
   "CAI path 320 signs at Piani di Caregno; Menegotto; Cinesso Poffelle; Roccolo del Sapèl; Casoer; Dos de Macc; back the same way.": "Segnavia del sentiero CAI 320 ai Piani di Caregno; Menegotto; Cinesso Poffelle; Roccolo del Sapèl; Casoer; Dos de Macc; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Autumn woodland in the Monte Guglielmo area, near the walk": "Bosco autunnale nella zona del Monte Guglielmo, vicino al percorso"
 });

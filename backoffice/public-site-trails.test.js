@@ -1108,14 +1108,28 @@ describe('the existing-site verification boundary',()=>{
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 35).
     // Then 4632 and 4630 with 16 walks on waymarked OSM/CAI paths in the
     // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 36).
-    // Then 4692 and 4690 with 60 walks on waymarked FFRandonnée and
+    // Then 4657 and 4655 with 25 walks on waymarked OSM/CAI paths in the
+    // Aosta Valley, Piedmont and Lombardy (OSM west lane, batch 29).
+    // Then 4660 and 4658 with 3 walks on waymarked OSM/CAI paths in
+    // Lombardy (OSM west lane, batch 37).
+    // Then 4690 and 4688 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Roya, the Préalpes d’Azur,
+    // Haute-Provence, the Var and the Calanques.
+    // Then 4696 and 4694 with 6 walks on CAI waymarked paths in Lazio,
+    // measured by ORMA on the OpenStreetMap line
+    // Then 4725 and 4723 with 29 walks on waymarked FFRandonnée and
+    // département paths in Drôme and Hautes-Alpes (OSM French Alps lane,
+    // batch 7).
+    // Then 4747 and 4745 with 22 walks on waymarked FFRandonnée and
+    // département paths in Haute-Savoie, Savoie and Isère (OSM French Alps
+    // lane, batch 8).
+    // Then 4752 and 4750 with more walks in Provence & Côte d’Azur: day
+    // stretches of the GR routes in the Alpilles and Haute-Provence.
+    // Then 4811 and 4809 with 59 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 9).
-    // Then 4691 and 4689 with 59 walks on waymarked FFRandonnée and
-    // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
-    // (OSM French Alps lane, batch 9).
-    expect(catalogue).toHaveLength(4691);
-    expect(currentSiteTrails(catalogue)).toHaveLength(4689);
+    expect(catalogue).toHaveLength(4811);
+    expect(currentSiteTrails(catalogue)).toHaveLength(4809);
   });
 
   test('requires the artwork the public trail page needs',()=>{

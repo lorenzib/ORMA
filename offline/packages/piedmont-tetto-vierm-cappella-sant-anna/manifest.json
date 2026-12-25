@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-tetto-vierm-cappella-sant-anna",
-  "name": "Cappella Sant'Anna from Tetto Vierm",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:05:06.212Z",
+  "name": "Tetto Ghè from Tetto Vierm",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.472Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 523448,
+  "packageBytes": 523406,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.28122,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella Sant'Anna from Tetto Vierm OSM offline map",
+      "label": "Tetto Ghè from Tetto Vierm OSM offline map",
       "url": "map.svg",
-      "bytes": 265846,
-      "sha256": "1c0cb2883837fe6cf42fa4affa0bd988c56f3c8aeb32e78a76bba1b88b969f5c"
+      "bytes": 265830,
+      "sha256": "ec98289c37610ead8418d5ff8c22b60dbf3a9b6f95d94bb0e0d14bf9e9561fca"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella Sant'Anna from Tetto Vierm route",
+      "label": "Tetto Ghè from Tetto Vierm route",
       "url": "route.geojson",
-      "bytes": 14870,
-      "sha256": "2f4aa2543327bcdb2aab98f20242f8f081a69608a460715b27190a186f70b775"
+      "bytes": 14862,
+      "sha256": "8a44259c3d8a745a7f433c161ab14ab6095923763e995302654c59ed4e016c66"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella Sant'Anna from Tetto Vierm routable footpath corridor",
+      "label": "Tetto Ghè from Tetto Vierm routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 118841,
       "sha256": "8a9e8696d984ec5819042838226a5a1fc4f3ead34181f6abd7525f1a2e5546db"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella Sant'Anna from Tetto Vierm stored route elevation profile",
+      "label": "Tetto Ghè from Tetto Vierm stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 984,
       "sha256": "d5b1caebfee9d73c92595f393ea2a3ffdb77fc044d6666778328198ce7f55c21"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella Sant'Anna from Tetto Vierm safety information",
+      "label": "Tetto Ghè from Tetto Vierm safety information",
       "url": "safety.json",
-      "bytes": 1674,
-      "sha256": "40f74465d72d2e88536b48b31046d3f308054770fb5e320893e27cbb7b7a6f17"
+      "bytes": 1656,
+      "sha256": "416808ddc5fc78e14625ec6d40427ac7484e8d980b5c76b27bad638384945b6f"
     }
   ]
 }

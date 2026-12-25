@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 42.073973,
     "lng": 13.315236,
-    "label": "Cennole, where CAI path 540H begins"
+    "label": "Sorbo, where CAI path 540H begins"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Sorbo from Cennole": "Sorbo da Cennole",
-    "Cennole, where CAI path 540H begins": "Cennole, dove inizia il sentiero CAI 540H",
+    "Cennole from Sorbo": "Cennole da Sorbo",
+    "Sorbo, where CAI path 540H begins": "Sorbo, dove inizia il sentiero CAI 540H",
     "Most of the walk is in the open: on warm days start early and carry water for your dog.": "Gran parte del percorso è allo scoperto: nelle giornate calde parti presto e porta acqua per il cane."
   }
 }

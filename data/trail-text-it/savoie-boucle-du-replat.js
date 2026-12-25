@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The loop crosses the village road at La Ville Dessus: keep your dog on a short lead there": "L’anello attraversa la strada del paese a La Ville Dessus: lì tieni il cane al guinzaglio corto",
   "Village steps, a balcony path and a stony track": "Scalinate del paese, un sentiero a balcone e una pista sassosa",
   "The tourist office at Valmeinier 1500 (Valmeinier Villages), by the climbing wall, the published start": "L’ufficio turistico di Valmeinier 1500 (Valmeinier Villages), presso la parete d’arrampicata, la partenza ufficiale",
-  "Route map of Boucle du Replat from Valmeinier 1500: its line and its climb, drawn by ORMA": "Mappa del percorso Anello del Replat da Valmeinier 1500: il tracciato e la salita, disegnati da ORMA",
+  "A steep green meadow with a few trees slopes down below cloud-covered mountains.": "Un ripido prato verde con qualche albero scende davanti a montagne coperte di nuvole.",
   "Little shade: an open slope above the village.": "Poca ombra: un pendio aperto sopra il paese.",
   "Start at the Valmeinier Villages tourist office in the village of Valmeinier 1500, by the climbing wall.": "Parti dall’ufficio turistico di Valmeinier Villages, nel paese di Valmeinier 1500, presso la parete d’arrampicata.",
   "Take the steps to the left of the climbing wall, then cross the road to La Ville Dessus. From there turn left towards “Au Replat, Piste du château”. At Le Replat turn left onto the stony track that brings you back to Valmeinier.": "Prendi la scalinata a sinistra della parete d’arrampicata, poi attraversa la strada fino a La Ville Dessus. Da lì gira a sinistra in direzione «Au Replat, Piste du château». Arrivato a Le Replat gira a sinistra sulla pista sassosa che riporta a Valmeinier.",
   "Steps left of the climbing wall; across the road to La Ville Dessus; left towards Au Replat, Piste du château; left at Le Replat on the stony track back to Valmeinier.": "Scalinata a sinistra della parete d’arrampicata; attraverso la strada fino a La Ville Dessus; a sinistra verso Au Replat, Piste du château; a sinistra a Le Replat sulla pista sassosa fino a Valmeinier.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "A mountain meadow with scattered trees, near the walk": "Un prato di montagna con alberi sparsi, vicino al percorso"
 });

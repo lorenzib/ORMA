@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-castello-di-valenzano-il-casotto",
-  "name": "Castello di Valenzano loop",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:01:43.656Z",
+  "name": "Castello di Valenzano to Il Casotto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:38:08.270Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286119,
+  "packageBytes": 306015,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 43.6142,
+    "south": 43.6143,
     "west": 11.87701,
-    "north": 43.63356,
-    "east": 11.92157
+    "north": 43.63358,
+    "east": 11.92137
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1242,
-    "edgeCount": 1239,
-    "trailNodeCount": 225,
+    "nodeCount": 1238,
+    "edgeCount": 1234,
+    "trailNodeCount": 220,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 4.4,
-    "ascentM": 449,
+    "pointCount": 16,
+    "distanceKm": 8.7,
+    "ascentM": 459,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Castello di Valenzano loop OSM offline map",
+      "label": "Castello di Valenzano to Il Casotto OSM offline map",
       "url": "map.svg",
-      "bytes": 87768,
-      "sha256": "1eaf20ea13b82194852a00b38edc666b3b4c3fa0b2928c553d41d423f6d9f3ce"
+      "bytes": 93254,
+      "sha256": "c9ef8b20188fcd90cd1465202841caf8a194d377ac8292d8f4f59e936463414a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Castello di Valenzano loop route",
+      "label": "Castello di Valenzano to Il Casotto route",
       "url": "route.geojson",
-      "bytes": 15428,
-      "sha256": "0ea61093cd46f9e4b4ecf519609a6baf3ed7c8bcdb720a41bece0ece422f6104"
+      "bytes": 30024,
+      "sha256": "ab77ec6ba397f09c62a54137af8c5a7627bd8a6ad29344d84b1084c795354912"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Castello di Valenzano loop routable footpath corridor",
+      "label": "Castello di Valenzano to Il Casotto routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 59173,
-      "sha256": "fe15dfcea74ce79d742f9eb1a1dce97e56fa458f46e885f5acd567535c3a503c"
+      "bytes": 58923,
+      "sha256": "e7d51e4246929c47f13e2f6b2e2d476ce0da5664b5df43a2b59be3fe6fd7e699"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Castello di Valenzano loop stored route elevation profile",
+      "label": "Castello di Valenzano to Il Casotto stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 887,
-      "sha256": "ad9ab786b8ac12af5f601bae4b9ab9d7ed097dda2c3e0d53d7d2ef691c81e76d"
+      "bytes": 939,
+      "sha256": "533f6930f65785d30892cf5c806510cd12dc0e7bccf09b6a0e6278f61310741d"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Castello di Valenzano loop safety information",
+      "label": "Castello di Valenzano to Il Casotto safety information",
       "url": "safety.json",
-      "bytes": 1630,
-      "sha256": "c19e74a489e7d5d0ab2309b3f508e052ac6a83947ea7d0c90b0ec6433ab60e6f"
+      "bytes": 1642,
+      "sha256": "3762c5133e3147e91f31c203d8a70cdc211fc5cfddfcab995c08d862526e76a5"
     }
   ]
 }

@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 23% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",
   "Filatoio di Caraglio, Caraglio, where waymarked path R45A starts": "Filatoio di Caraglio, Caraglio, dove parte il sentiero R45A",
-  "Route map of Pilon dei bërgé from Filatoio di Caraglio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Filatoio di Caraglio a Pilon dei bërgé: il tracciato e la salita, disegnati da ORMA",
+  "Wooded hills beyond a low dry-stone wall and bare trees in early spring.": "Colline boscose oltre un muretto a secco e alberi spogli all’inizio della primavera.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Filatoio di Caraglio (Caraglio), at about 563 m. The red and white signs for waymarked path R45A start here.": "Parti da Filatoio di Caraglio (Caraglio), a circa 563 m. Qui partono i segnavia bianco-rossi del sentiero R45A.",
   "Follow the signs for waymarked path R45A to Pilon dei bërgé. Come back the same way.": "Segui i segnavia del sentiero R45A fino a Pilon dei bërgé. Torna per la stessa via.",
   "Waymarked path R45A signs at Filatoio di Caraglio; Pilon dei bërgé; back the same way.": "Segnavia del sentiero R45A a Filatoio di Caraglio; Pilon dei bërgé; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The hills around Caraglio from the giant bench, near the walk": "Le colline intorno a Caraglio viste dalla panchina gigante, vicino al percorso"
 });

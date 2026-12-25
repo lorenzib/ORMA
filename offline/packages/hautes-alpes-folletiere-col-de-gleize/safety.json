@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.622694,
     "lng": 6.04773,
-    "label": "Folletière, Gap, where the waymarked path starts"
+    "label": "Col de Gleize, Gap, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Col de Gleize from Folletière": "Da Folletière al Col de Gleize",
-    "Folletière, Gap, where the waymarked path starts": "Folletière, Gap, dove parte il sentiero segnato",
+    "Folletière from Col de Gleize": "Dal Col de Gleize a Folletière",
+    "Col de Gleize, Gap, where the waymarked path starts": "Col de Gleize, Gap, dove parte il sentiero segnato",
     "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs.": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia."
   }
 }

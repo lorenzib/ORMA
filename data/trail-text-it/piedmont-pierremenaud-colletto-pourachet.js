@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Pierremenaud, Oulx, where waymarked path 716 starts": "Pierremenaud, Oulx, dove parte il sentiero 716",
-  "Route map of Colletto Pourachet from Pierremenaud: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pierremenaud al Colletto Pourachet: il tracciato e la salita, disegnati da ORMA",
+  "A small white chapel with a stone roof under a deep blue sky, with mountains beyond a railing": "Una piccola cappella bianca con tetto in pietra sotto un cielo blu intenso, con montagne oltre una ringhiera",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Pierremenaud (Oulx), at about 1,537 m. The red and white signs for waymarked path 716 start here.": "Parti da Pierremenaud (Oulx), a circa 1.537 m. Qui partono i segnavia bianco-rossi del sentiero 716.",
   "Follow the signs for waymarked path 716 past Vazon, Cotolivier and Madonna del Cotolivier to Colletto Pourachet. Come back the same way.": "Segui i segnavia del sentiero 716 passando per Vazon, Cotolivier e Madonna del Cotolivier fino al Colletto Pourachet. Torna per la stessa via.",
   "Waymarked path 716 signs at Pierremenaud; Vazon; Cotolivier; Madonna del Cotolivier; Colletto Pourachet; back the same way.": "Segnavia del sentiero 716 a Pierremenaud; Vazon; Cotolivier; Madonna del Cotolivier; Colletto Pourachet; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The chapel of the Madonna del Cotolivier, beside the walk": "La cappella della Madonna del Cotolivier, lungo la camminata"
 });

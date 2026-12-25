@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-biagioni-casoni",
-  "name": "Biagioni loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:18.695Z",
+  "name": "Biagioni to Il Puntone",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:43:30.607Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 630104,
+  "packageBytes": 513424,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.06583,
-    "west": 10.94017,
-    "north": 44.08953,
-    "east": 10.97931
+    "south": 44.06826,
+    "west": 10.93814,
+    "north": 44.08952,
+    "east": 10.96035
   },
   "image": {
     "width": 1200,
-    "height": 1011
+    "height": 1600
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 1011
+    "height": 1600
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 2539,
-    "edgeCount": 2537,
-    "trailNodeCount": 917,
+    "nodeCount": 1841,
+    "edgeCount": 1844,
+    "trailNodeCount": 529,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 17,
-    "distanceKm": 6.9,
-    "ascentM": 564,
+    "distanceKm": 6.2,
+    "ascentM": 439,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Biagioni loop OSM offline map",
+      "label": "Biagioni to Il Puntone OSM offline map",
       "url": "map.svg",
-      "bytes": 321053,
-      "sha256": "85d410c8e14f8dbeb7c75048ac863085f571192c45dace30a71ff1701a7d748b"
+      "bytes": 233948,
+      "sha256": "0e93e8f86e029efbffb2ec258ee80ea6f51a9aad0af895eb8a79e8cebb62f22d"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Biagioni loop route",
+      "label": "Biagioni to Il Puntone route",
       "url": "route.geojson",
-      "bytes": 59099,
-      "sha256": "844ea6a447e0500e6982a54dac3c600061353695785df53eb5c959961e1aeb4a"
+      "bytes": 66173,
+      "sha256": "c0da584e33f71d7d84fe826d2b46951a5435b400df5390f2ab16ff373245eaf4"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Biagioni loop routable footpath corridor",
+      "label": "Biagioni to Il Puntone routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 125741,
-      "sha256": "f8399366382e77de063a33991421874a162096b750e4f63cb76a5c927248e49d"
+      "bytes": 89553,
+      "sha256": "3c7b4aa61a0ab804bcc1840b6a7f0014013bc6dd78e2787c80ddcf2c7230fffd"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Biagioni loop stored route elevation profile",
+      "label": "Biagioni to Il Puntone stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 978,
-      "sha256": "4a934d0c64b68c934f2ea31be3fcf63bfa574225d18215ab1d0075dcc7aa5fb7"
+      "bytes": 972,
+      "sha256": "bebf4719d94eddae2d1617124bdc3a4513d47a1bc4041f49390a0c4b8386dda1"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Biagioni loop safety information",
+      "label": "Biagioni to Il Puntone safety information",
       "url": "safety.json",
-      "bytes": 2000,
-      "sha256": "52ca470e04f219fcd506c7bf6cc095a7d2cf7cc68e95b5385890bd32b9fce301"
+      "bytes": 1545,
+      "sha256": "f75e375ed7d29fc16cfe065a7ba03c872a65c71d32ee1076da9bf0c1320b0f55"
     }
   ]
 }

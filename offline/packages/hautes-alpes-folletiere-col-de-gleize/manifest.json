@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-folletiere-col-de-gleize",
-  "name": "Col de Gleize from Folletière",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:13:01.573Z",
+  "name": "Folletière from Col de Gleize",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.056Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 269997,
+  "packageBytes": 270003,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.6078,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Col de Gleize from Folletière OSM offline map",
+      "label": "Folletière from Col de Gleize OSM offline map",
       "url": "map.svg",
       "bytes": 89085,
-      "sha256": "497cf9aaaf37dfe8112f3d61aee3498a2520462dd70eccb74959f5a97cfb1155"
+      "sha256": "09dfcbe62397f3cb2dd8478dfba3dee567f15e230148ac46bd8dee44535b9881"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Col de Gleize from Folletière route",
+      "label": "Folletière from Col de Gleize route",
       "url": "route.geojson",
       "bytes": 10704,
-      "sha256": "7e640162db290f881e51026417a3c3154a0375d86ec8aa9910c518ccb612d845"
+      "sha256": "3362d5517572174a1589e22b34320dd7a9eb800ae044164a00c9e647ba9d8a46"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Col de Gleize from Folletière routable footpath corridor",
+      "label": "Folletière from Col de Gleize routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 46273,
       "sha256": "44b7142c4ae70410cf9c50947d4aee45975f7ab0e403464871089cd882accc11"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Col de Gleize from Folletière stored route elevation profile",
+      "label": "Folletière from Col de Gleize stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1000,
       "sha256": "bbb968171cf428ceb591464a925b757567b9955246e45b76ea7a5e3a9c49dcd0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Col de Gleize from Folletière safety information",
+      "label": "Folletière from Col de Gleize safety information",
       "url": "safety.json",
-      "bytes": 1702,
-      "sha256": "3103e5d272a8aeef5868fc93df13e5a81372dc79148df05dfc66107c73444d4a"
+      "bytes": 1708,
+      "sha256": "59f6aa2fa49413d70b06f0969626de76f80266636fcf8a36259fc9a30e989ed5"
     }
   ]
 }

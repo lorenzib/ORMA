@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Boazzo, Morterone, where waymarked path 923 starts": "Boazzo, Morterone, dove parte il sentiero 923",
-  "Route map of Piani d'Erna from Boazzo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Boazzo ai Piani d'Erna: il tracciato e la salita, disegnati da ORMA",
+  "A pale rocky ridge lit by the sun above a dark forest and a shaded meadow": "Una cresta di roccia chiara illuminata dal sole sopra un bosco scuro e un prato in ombra",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Boazzo (Morterone), at about 850 m. The red and white signs for waymarked path 923 start here.": "Parti da Boazzo (Morterone), a circa 850 m. Qui partono i segnavia bianco-rossi del sentiero 923.",
   "Follow the signs for waymarked path 923 past Baite Ospitale, Rifugio Marchett and Bocca d'Erna to Piani d'Erna. Come back the same way.": "Segui i segnavia del sentiero 923 passando per Baite Ospitale, Rifugio Marchett e Bocca d'Erna fino ai Piani d'Erna. Torna per la stessa via.",
   "Waymarked path 923 signs at Boazzo; Baite Ospitale; Rifugio Marchett; Bocca d'Erna; Piani d'Erna; back the same way.": "Segnavia del sentiero 923 a Boazzo; Baite Ospitale; Rifugio Marchett; Bocca d'Erna; Piani d'Erna; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Monte Resegone seen from the Piani d’Erna, near the walk": "Il Resegone visto dai Piani d’Erna, vicino al percorso"
 });

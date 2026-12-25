@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-nicolo-castellaro-loop",
-  "name": "Castellaro loop from San Nicolò",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:49:51.357Z",
+  "name": "Santuario della Pace to Albisola Superiore",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:59:12.896Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 840692,
+  "packageBytes": 872248,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.33584,
-    "west": 8.49705,
+    "south": 44.33592,
+    "west": 8.49709,
     "north": 44.35741,
-    "east": 8.51968
+    "east": 8.51964
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 4215,
-    "edgeCount": 4305,
-    "trailNodeCount": 446,
+    "nodeCount": 4189,
+    "edgeCount": 4279,
+    "trailNodeCount": 439,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 14,
-    "distanceKm": 2.4,
-    "ascentM": 116,
+    "pointCount": 16,
+    "distanceKm": 4.8,
+    "ascentM": 257,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Castellaro loop from San Nicolò OSM offline map",
+      "label": "Santuario della Pace to Albisola Superiore OSM offline map",
       "url": "map.svg",
-      "bytes": 480607,
-      "sha256": "65aea58892180b4d97f97c2aa49698630c7dce348d2f1515c7295a1106678f09"
+      "bytes": 486847,
+      "sha256": "bbb2f1149fb59266e821baf09807eb572fa6aa21658c06366235cb025bd0eca7"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Castellaro loop from San Nicolò route",
+      "label": "Santuario della Pace to Albisola Superiore route",
       "url": "route.geojson",
-      "bytes": 27230,
-      "sha256": "d78752acf05f3495424bde654e1dc0082ad5d3b730cce9c79fda6ea318ca9567"
+      "bytes": 53768,
+      "sha256": "7bb215fc5fb57753526708c14137e74f8969d66be61adfca3a64d5eaf31b2625"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Castellaro loop from San Nicolò routable footpath corridor",
+      "label": "Santuario della Pace to Albisola Superiore routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 208953,
-      "sha256": "92742db4a94a4aebc4d70b3f606e49b809a4eeafd47af7d57aa9b124cd63898a"
+      "bytes": 207625,
+      "sha256": "01f713b5a1bdb6981909705810abb70189673bf1f6a2dabd51842e4efe2388d9"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Castellaro loop from San Nicolò stored route elevation profile",
+      "label": "Santuario della Pace to Albisola Superiore stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 830,
-      "sha256": "988ebb8709184470bc6974f614a3eff5e6707fedfc407b91afd8a4c50ac3a29e"
+      "bytes": 926,
+      "sha256": "b48c1931ff3c2eb4f2ac06033e2f468079c02ca43fed7549690aac367d7638ed"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Castellaro loop from San Nicolò safety information",
+      "label": "Santuario della Pace to Albisola Superiore safety information",
       "url": "safety.json",
-      "bytes": 1839,
-      "sha256": "d21a09448bdc7313e4558b80426e173d5555d5c72528ac520a271bcdedb6b799"
+      "bytes": 1849,
+      "sha256": "adb762e416f6de3244647fea53a3e23789b56d10f2f7822cc2998986f3d6f9d7"
     }
   ]
 }

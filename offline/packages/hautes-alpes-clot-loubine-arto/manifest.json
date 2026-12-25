@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-clot-loubine-arto",
-  "name": "Arto from Clot Loubine",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:20:17.329Z",
+  "name": "Clot Loubine from Arto",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 267264,
+  "packageBytes": 267239,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.5888,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Arto from Clot Loubine OSM offline map",
+      "label": "Clot Loubine from Arto OSM offline map",
       "url": "map.svg",
       "bytes": 61326,
-      "sha256": "41d56302107e242843d0dd7fb81df196ec75bcf56baa864ed8cf4edcced0c846"
+      "sha256": "0f4a3133d811d71e330866b5767e3a8d8a47a47b7bbb04bc828ffb52ae563728"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Arto from Clot Loubine route",
+      "label": "Clot Loubine from Arto route",
       "url": "route.geojson",
       "bytes": 18597,
-      "sha256": "dd01f61856cafc2fc0cdfe690f3fde195269d549ae475c0e7c800ea6f53e7ad9"
+      "sha256": "f874e750b469f4e2b53494c66a11695d3e46e6e6027fa7828c78c8defe188bf9"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Arto from Clot Loubine routable footpath corridor",
+      "label": "Clot Loubine from Arto routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 63468,
       "sha256": "2035522e33182ee351e78c590653fae18866f6110c2e6a4232c16051bd31a783"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Arto from Clot Loubine stored route elevation profile",
+      "label": "Clot Loubine from Arto stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 942,
       "sha256": "1801fcd053fcd47b90cd61dbd2b17d2882e7acdac4a474c074024702fcbde5f0"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Arto from Clot Loubine safety information",
+      "label": "Clot Loubine from Arto safety information",
       "url": "safety.json",
-      "bytes": 1698,
-      "sha256": "4270da67f89213b6d531b9a2a318e2d38e57eb22ebb281609723f5c76f96a968"
+      "bytes": 1673,
+      "sha256": "baa1ee5001f45875a4b8045a31c165b98c679decf14f8ce03b60ae2ef66ce3b9"
     }
   ]
 }

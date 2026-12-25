@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Viceno, Crodo, where waymarked path G09 starts": "Viceno, Crodo, dove parte il sentiero G09",
-  "Route map of Alpe Voma from Viceno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Viceno all’Alpe Voma: il tracciato e la salita, disegnati da ORMA",
+  "Trees with fresh green leaves on a forest floor covered with mossy rocks": "Alberi con foglie verdi appena spuntate in un sottobosco pieno di rocce muschiose",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Viceno (Crodo), at about 885 m; there is a car park. The red and white signs for waymarked path G09 start here.": "Parti da Viceno (Crodo), a circa 885 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero G09.",
   "Follow the signs for waymarked path G09 to Alpe Voma. Come back the same way.": "Segui i segnavia del sentiero G09 fino all’Alpe Voma. Torna per la stessa via.",
   "Waymarked path G09 signs at Viceno; Alpe Voma; back the same way.": "Segnavia del sentiero G09 a Viceno; Alpe Voma; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Woodland at Foppiano di Crodo, near the walk": "Il bosco di Foppiano di Crodo, vicino al percorso"
 });

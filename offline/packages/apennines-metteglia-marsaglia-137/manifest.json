@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-metteglia-marsaglia-137",
-  "name": "Marsaglia from Metteglia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T21:13:37.880Z",
+  "name": "U Curs from Metteglia",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:27:06.200Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 286244,
+  "packageBytes": 286229,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.68139,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Marsaglia from Metteglia OSM offline map",
+      "label": "U Curs from Metteglia OSM offline map",
       "url": "map.svg",
-      "bytes": 87755,
-      "sha256": "f176c63cd598a60700afcd27d84b63207f994b9a9665dc6a4b032448ea75195a"
+      "bytes": 87749,
+      "sha256": "b35cce1ee1963ffbe81ba45979a5dd7e8bc39b3f56ec268e9a15ce834949de14"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Marsaglia from Metteglia route",
+      "label": "U Curs from Metteglia route",
       "url": "route.geojson",
-      "bytes": 24467,
-      "sha256": "133b340bcce363309e6b4ff0d38038ad8e2bf6e2b7c28c0e34a1bcf7428bd41d"
+      "bytes": 24464,
+      "sha256": "b987807d3341cccd2ea830c58306caa2b2506adcd3b05c992ebb3b32042eb42b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Marsaglia from Metteglia routable footpath corridor",
+      "label": "U Curs from Metteglia routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 50241,
-      "sha256": "17ef91691f66aeacfc98c6a3bab3f8099c6af5e2167f70c362e0a4d6c2a32629"
+      "sha256": "175cd20fc06f875eccb140d826063943f929790746ba9ab16810284187b9037f"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Marsaglia from Metteglia stored route elevation profile",
+      "label": "U Curs from Metteglia stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 946,
       "sha256": "e9ca2e403b07b274e0e8fe02bf6c6617d52b807adf50844c7f48f11bc30008cf"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Marsaglia from Metteglia safety information",
+      "label": "U Curs from Metteglia safety information",
       "url": "safety.json",
-      "bytes": 1602,
-      "sha256": "3a5f33cecae9a68e9abd8a66a34af49f66faacc7823e5cf020082538db8a9175"
+      "bytes": 1596,
+      "sha256": "7ec7b3243baee987842e887fabd99aa6cd16fb067dd376f7f0ede390310ec70e"
     }
   ]
 }

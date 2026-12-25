@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-serre-elva",
-  "name": "Elva from Serre",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:17.881Z",
+  "name": "Serre to the path T23 junction near Colle Terziere",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.468Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 415939,
+  "packageBytes": 416123,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.53621,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Elva from Serre OSM offline map",
+      "label": "Serre to the path T23 junction near Colle Terziere OSM offline map",
       "url": "map.svg",
-      "bytes": 175388,
-      "sha256": "c54687eb3f300f0637f0419613b8acea1962ca1430afa854a7b13d3ff1006d82"
+      "bytes": 175458,
+      "sha256": "a7c159ad3d47dddcf759a172375dae50f40d42af452078c0f22be1637fee9abb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Elva from Serre route",
+      "label": "Serre to the path T23 junction near Colle Terziere route",
       "url": "route.geojson",
-      "bytes": 27400,
-      "sha256": "7d45261c09c393d15660db291ff238d4e57ab65ecadcfc9b5ecdc0cfdaaf0811"
+      "bytes": 27435,
+      "sha256": "ffd30e627bbdde731e6f08a3f12aae52aa95b2152836d149911b3995150317b1"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Elva from Serre routable footpath corridor",
+      "label": "Serre to the path T23 junction near Colle Terziere routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 89343,
       "sha256": "67c109dd2b59852d4167c1891d6b50498ffef698d7fb12da41f71787e1f185d7"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Elva from Serre stored route elevation profile",
+      "label": "Serre to the path T23 junction near Colle Terziere stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 932,
       "sha256": "7754bf796f1a016b21031e8f404cdffed3a05307c822879633e79001b8fbc01c"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Elva from Serre safety information",
+      "label": "Serre to the path T23 junction near Colle Terziere safety information",
       "url": "safety.json",
-      "bytes": 1643,
-      "sha256": "c4057f5e8a17a8dbc91131ee6e264c0a368b63bc707b01c46b7a4f3e314edead"
+      "bytes": 1722,
+      "sha256": "e97bc71908e21f354a67f5d1dd4affd320cb89657997ec2003a8ac598232ae46"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-campaldaio-di-treppio-monte-felicione",
-  "name": "Campaldaio di Treppio to Monte Felicione",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:52:23.189Z",
+  "name": "Castiglioni to Monte Felicione",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.979Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 236606,
+  "packageBytes": 236526,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.03731,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Campaldaio di Treppio to Monte Felicione OSM offline map",
+      "label": "Castiglioni to Monte Felicione OSM offline map",
       "url": "map.svg",
-      "bytes": 56061,
-      "sha256": "95aad23707a0ca1e9c13e820d34ebfb1d304728a1142acfea6dc184cc49aa41a"
+      "bytes": 56041,
+      "sha256": "185a33f0ec731eb39734b915513d524a09271143845a177a610988e18bf516c0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Campaldaio di Treppio to Monte Felicione route",
+      "label": "Castiglioni to Monte Felicione route",
       "url": "route.geojson",
-      "bytes": 32590,
-      "sha256": "ff91154b662d07f5047b7469ad715cc84d9da0821f319fcfa453f35b8d4614d9"
+      "bytes": 32580,
+      "sha256": "f85547d58e62ebb9cbaf6ef05b69e160b15ad3084b78e3cab315760f288634b3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Campaldaio di Treppio to Monte Felicione routable footpath corridor",
+      "label": "Castiglioni to Monte Felicione routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 23957,
       "sha256": "9075e726dfb90003fbcc4d507fdb49129d50ba309942ee19db7ee6f1406b3182"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Campaldaio di Treppio to Monte Felicione stored route elevation profile",
+      "label": "Castiglioni to Monte Felicione stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 945,
       "sha256": "a10f4e67e8cd186035a379a1018935a4c779069412b2d5b2d61f6904c9abf3f8"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Campaldaio di Treppio to Monte Felicione safety information",
+      "label": "Castiglioni to Monte Felicione safety information",
       "url": "safety.json",
-      "bytes": 1820,
-      "sha256": "2d250634ddba2085249f569b28b289bf5e51fa25b97def9a2396fed8f5a7e74c"
+      "bytes": 1770,
+      "sha256": "de26b125765ac2109b300b83c8ad3aa73181a84259578c2b1bdb97bcaadc16fb"
     }
   ]
 }

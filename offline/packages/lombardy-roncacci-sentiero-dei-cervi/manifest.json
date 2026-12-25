@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roncacci-sentiero-dei-cervi",
   "name": "Sentiero dei cervi",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:42.417Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:06:58.577Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 654726,
+  "packageBytes": 584384,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.1916,
@@ -36,8 +36,8 @@
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 17,
-    "distanceKm": 11.1,
-    "ascentM": 714,
+    "distanceKm": 12.3,
+    "ascentM": 719,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Sentiero dei cervi OSM offline map",
       "url": "map.svg",
-      "bytes": 388861,
-      "sha256": "b0482db4d6304ed1c2c38250622057fb91c80f6d44ea878fd5c3e0921afbfb93"
+      "bytes": 315268,
+      "sha256": "894d0f371976b9497730adf0b6487ac62efb28451f70e1b3a2b637422fef863a"
     },
     {
       "role": "route",
       "required": true,
       "label": "Sentiero dei cervi route",
       "url": "route.geojson",
-      "bytes": 40884,
-      "sha256": "6787be6980ad0217fc4629ccf596c4a367adb54fb1f39c98386d377111dbe3ef"
+      "bytes": 44136,
+      "sha256": "3ae64dd5b9c35f8913eeadc9679552c5dfc5070a7c89451afa057687ebda700e"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Sentiero dei cervi routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 100471,
-      "sha256": "cafe95ec6849853306400b09a3d188bbf3817711f38e23ff225c7c4769d8d82f"
+      "sha256": "338c7faf522a6de3a0aea23fd09bb435433766e15bba76e5f3804c998bbed14b"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Sentiero dei cervi stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 1000,
-      "sha256": "24ad3ecd5dba2720cce7fedffefc4085e475d4b584199dc0d5d3a810bde1630d"
+      "bytes": 1002,
+      "sha256": "9aa664660b536bac48c7c10efc5031b3bd324cb7cdf7d88fb52fe6cd8ebbabd1"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Sentiero dei cervi safety information",
       "url": "safety.json",
-      "bytes": 2277,
-      "sha256": "7f76d89e7bcf25da9eb45042c646d62b4a22484c8c89f13e1a9bc0f129e98b49"
+      "bytes": 2274,
+      "sha256": "28a4e8a23d3ecb12653e7f80facdfb34b549141758f61dccb51386f8f2e6da8c"
     }
   ]
 }

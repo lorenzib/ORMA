@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "vermiglio-sat-o111a-passo-del-tonale",
       "properties": {
-        "name": "Passo del Tonale from Ospizio San Bartolomeo",
+        "name": "Ospizio San Bartolomeo from Passo del Tonale",
         "distanceKm": 2.5,
         "ascentM": 90,
         "durationHours": 0.86,

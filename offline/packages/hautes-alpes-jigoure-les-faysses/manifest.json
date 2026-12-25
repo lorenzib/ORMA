@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-jigoure-les-faysses",
-  "name": "Les Faysses from Jigoure",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:20:51.659Z",
+  "name": "Jigoure from Les Faysses",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.060Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 243207,
+  "packageBytes": 243219,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.55707,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Les Faysses from Jigoure OSM offline map",
+      "label": "Jigoure from Les Faysses OSM offline map",
       "url": "map.svg",
       "bytes": 55376,
-      "sha256": "89c91a3e0a3623e18941ebe939745a903e22025dee9e6eb4771332b964a34982"
+      "sha256": "80ef6beb766f2e1b5fd8cef790b37a2114a7cb0761babd1ccabdc3a18eae02b9"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Les Faysses from Jigoure route",
+      "label": "Jigoure from Les Faysses route",
       "url": "route.geojson",
       "bytes": 21671,
-      "sha256": "338ec55337838faf3df0c89f00dbff428cc53e1251d9c76516d2e054d31fc8c2"
+      "sha256": "555856e6f9edb4445db6d9552eb431cb78daffb158c20eee8dd64e6ee4b8fc77"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Les Faysses from Jigoure routable footpath corridor",
+      "label": "Jigoure from Les Faysses routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 42311,
       "sha256": "bd50682f8e4af30f766169185bc0189ce08d75372b40a487ba3826d0110d295d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Les Faysses from Jigoure stored route elevation profile",
+      "label": "Jigoure from Les Faysses stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 892,
       "sha256": "7dc1b8a1c5cfb09724aeb7f19e833ec3c2ce3948316fd055e1d5c37c6597bf50"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Les Faysses from Jigoure safety information",
+      "label": "Jigoure from Les Faysses safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "237bdf0b046630080f3d0943cb29a2a0a2031884b014d7cbff76935b1637f1a9"
+      "bytes": 1736,
+      "sha256": "c15717423ca59896228d6e6a131034416e4a10c5f133d79aff4e8d94fc42ebff"
     }
   ]
 }

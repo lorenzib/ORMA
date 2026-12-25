@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "cervaro-osmcai-806-rudere-castello-monte-trocchio",
+  "distanceKm": 4.4,
+  "ascentM": 235,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 133
+    },
+    {
+      "km": 0.3,
+      "elev": 184
+    },
+    {
+      "km": 0.7,
+      "elev": 257
+    },
+    {
+      "km": 1,
+      "elev": 281
+    },
+    {
+      "km": 1.3,
+      "elev": 296
+    },
+    {
+      "km": 1.7,
+      "elev": 311
+    },
+    {
+      "km": 1.9,
+      "elev": 359
+    },
+    {
+      "km": 2.2,
+      "elev": 381
+    },
+    {
+      "km": 2.3,
+      "elev": 375
+    },
+    {
+      "km": 2.6,
+      "elev": 331
+    },
+    {
+      "km": 2.9,
+      "elev": 297
+    },
+    {
+      "km": 3.3,
+      "elev": 295
+    },
+    {
+      "km": 3.6,
+      "elev": 262
+    },
+    {
+      "km": 3.9,
+      "elev": 209
+    },
+    {
+      "km": 4.3,
+      "elev": 146
+    },
+    {
+      "km": 4.4,
+      "elev": 133
+    }
+  ]
+}

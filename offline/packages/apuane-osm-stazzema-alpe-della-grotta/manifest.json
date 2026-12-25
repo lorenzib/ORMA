@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apuane-osm-stazzema-alpe-della-grotta",
-  "name": "Stazzema to Alpe della Grotta",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:44:18.006Z",
+  "name": "Le Scalette to Alpe della Grotta",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.853Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 364910,
+  "packageBytes": 364934,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.98988,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Stazzema to Alpe della Grotta OSM offline map",
+      "label": "Le Scalette to Alpe della Grotta OSM offline map",
       "url": "map.svg",
-      "bytes": 158748,
-      "sha256": "1e1635b6945e0ac63ecf721138883c0a985ef39e911a412c86d3952a9761e38e"
+      "bytes": 158754,
+      "sha256": "d294d52c3b7bc62531f40479c2cb3fb0ce161a40e11eeb598cb10fe4a582cbc8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Stazzema to Alpe della Grotta route",
+      "label": "Le Scalette to Alpe della Grotta route",
       "url": "route.geojson",
-      "bytes": 15737,
-      "sha256": "90519ab8574d967ba57476a6807d9ace97378c2592909e3c30853c878b9de97c"
+      "bytes": 15740,
+      "sha256": "62a35207e21079213ed3b6460115f01fa6fc5e182a0d787f328de04f03090b74"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Stazzema to Alpe della Grotta routable footpath corridor",
+      "label": "Le Scalette to Alpe della Grotta routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 66564,
       "sha256": "6e276d8d9cb7dd62042dd10a91acf96287b93d9a497682b1c86f7c213df6a825"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Stazzema to Alpe della Grotta stored route elevation profile",
+      "label": "Le Scalette to Alpe della Grotta stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 884,
       "sha256": "d61af5b00ff842cea583aa9451c64c006aceb5e7e9b5b5ffc2f3aa6533ff846d"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Stazzema to Alpe della Grotta safety information",
+      "label": "Le Scalette to Alpe della Grotta safety information",
       "url": "safety.json",
-      "bytes": 1744,
-      "sha256": "9069c733dc38e780530869586eeb1d9836392e045641af75ee282d41c9a4e6a6"
+      "bytes": 1759,
+      "sha256": "edba9353ceed857ea0807217baf703cce4f1c04e91604d409dca24da72938df5"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-saint-antoine-le-queyras",
-  "name": "Le Queyras from Saint-Antoine",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T02:59:30.548Z",
+  "name": "Aiguillettes from Saint-Antoine",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.117Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375258,
+  "packageBytes": 375269,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.67034,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Le Queyras from Saint-Antoine OSM offline map",
+      "label": "Aiguillettes from Saint-Antoine OSM offline map",
       "url": "map.svg",
-      "bytes": 145660,
-      "sha256": "f8bd538aa2e105189a7852e811235534de50cc7fc22b727749e1f42e3b71c060"
+      "bytes": 145664,
+      "sha256": "37fd306ba18dc0aac08e334430c7df5057270af977cc4937b80ebe8e03931556"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Le Queyras from Saint-Antoine route",
+      "label": "Aiguillettes from Saint-Antoine route",
       "url": "route.geojson",
-      "bytes": 28356,
-      "sha256": "e11e9b5b6b12816e4a9fab801c89be654cd3dad2cb96aa96b586a7b88ddbd947"
+      "bytes": 28358,
+      "sha256": "003559ff3d3dffd5fe37a186de05360e9b2134f80584f7c520d0da334a516691"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Le Queyras from Saint-Antoine routable footpath corridor",
+      "label": "Aiguillettes from Saint-Antoine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 77047,
       "sha256": "8356159e7c187b69d0f2af3d6604273c8af7c004d83927da273375ed8e106345"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Le Queyras from Saint-Antoine stored route elevation profile",
+      "label": "Aiguillettes from Saint-Antoine stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 901,
       "sha256": "372fec98516f2c1bd726e485d3d1309cc42e45c700df835c37f19148620ca417"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Le Queyras from Saint-Antoine safety information",
+      "label": "Aiguillettes from Saint-Antoine safety information",
       "url": "safety.json",
-      "bytes": 2061,
-      "sha256": "8556763c8d5f8ca67a9f50119a40b2b1bfab683d60a93ce7753b51dc7bed945b"
+      "bytes": 2066,
+      "sha256": "cd4a525069f450541a866ee9e83efd58bdd331cdc5204a7334bd4ac5d62bf95c"
     }
   ]
 }

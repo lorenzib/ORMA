@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "vermiglio-sat-o111a-passo-del-tonale",
-  "name": "Passo del Tonale from Ospizio San Bartolomeo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T19:58:29.873Z",
+  "name": "Ospizio San Bartolomeo from Passo del Tonale",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.351Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 266164,
+  "packageBytes": 266148,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.25558,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Passo del Tonale from Ospizio San Bartolomeo OSM offline map",
+      "label": "Ospizio San Bartolomeo from Passo del Tonale OSM offline map",
       "url": "map.svg",
       "bytes": 89783,
-      "sha256": "34c0797dbb1ba25f190821d37338ddea24792d8ffc52d7251b657f86f082c44e"
+      "sha256": "d504f56e52cdcf1390ae4b5214807f1e3501ae8065634d526056a3328b10c4f8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Passo del Tonale from Ospizio San Bartolomeo route",
+      "label": "Ospizio San Bartolomeo from Passo del Tonale route",
       "url": "route.geojson",
       "bytes": 11020,
-      "sha256": "4f742f298b3cf08aa8d1fd6a167e8ae819dcaac3bfded49a4afef08f8e868a54"
+      "sha256": "68e5287364efb69c025200d05868764a9d2808090cce556057a91cc534033d08"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Passo del Tonale from Ospizio San Bartolomeo routable footpath corridor",
+      "label": "Ospizio San Bartolomeo from Passo del Tonale routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 40800,
       "sha256": "0280292a476afa84df6e23b814a23983b87bf7f21c6edce7881b9f91b444ccb0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Passo del Tonale from Ospizio San Bartolomeo stored route elevation profile",
+      "label": "Ospizio San Bartolomeo from Passo del Tonale stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 850,
       "sha256": "b38e3c5fba86b91fbf16977a6174d9bef8c7120fa868112d3d715ab8259ad087"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Passo del Tonale from Ospizio San Bartolomeo safety information",
+      "label": "Ospizio San Bartolomeo from Passo del Tonale safety information",
       "url": "safety.json",
-      "bytes": 2478,
-      "sha256": "c483c94ab8c381425dce550c3e6dbcd09a057ce6372cd30c07040cecebb38e67"
+      "bytes": 2462,
+      "sha256": "0d7d64e28b4a54792b7573049ce5c8f1bf49ff41c39b5ba12fd000f195e87a0b"
     }
   ]
 }
