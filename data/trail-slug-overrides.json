@@ -5072,12 +5072,12 @@
       "gloss": "SAT path 471 from Civezzano in the Trento – Monte Bondone, up through woods and open meadows, past Chiesa di San Giovanni Battista and Dos del Cuz, to Montepiano, and back the same way"
     },
     "lona-lases-sat-e474a-pian-del-gacc": {
-      "name": "Pian del Gacc from Bosch dei Siori",
-      "slug": "pian-del-gacc-bosch-dei-siori",
+      "name": "Bivio Monte Gorsa from Pian del Gac’",
+      "slug": "bivio-monte-gorsa-pian-del-gac",
       "retired": [
         "pian-del-gacc-bosch-dei-siori"
       ],
-      "gloss": "SAT path 474A from Bosch dei Siori in the Val di Cembra, up through the woods to Pian del Gacc, and back the same way"
+      "gloss": "SAT path 474A from Pian del Gac’ in the Val di Cembra, up through the woods to Bivio Monte Gorsa, and back the same way"
     },
     "ville-d-anaunia-sat-o311-malga-tassulla": {
       "name": "Malga Tassulla from Malga Tuena",
@@ -7056,20 +7056,20 @@
       "gloss": "waymarked path P02C from Alpe Colletta along across open slopes and pastures to Grup dal Todum, and back the same way"
     },
     "piedmont-bouil-damian": {
-      "name": "Damian from Bouil",
-      "slug": "damian-from-bouil",
+      "name": "Ruhà from Bouil",
+      "slug": "ruha-from-bouil",
       "retired": [
         "damian-from-bouil"
       ],
-      "gloss": "waymarked path R23 from Bouil along across open slopes and pastures past Rirola, Martini and Ruhà to Damian, and back the same way"
+      "gloss": "waymarked path R23 from Bouil along across open slopes and pastures past Rirola and Martini to Ruhà, and back the same way"
     },
     "piedmont-porte-di-viu-madona-di-praculot": {
-      "name": "Madona di Praculot from Porte di Viù",
-      "slug": "madona-di-praculot-from-porte-di-viu",
+      "name": "Viù from Porte di Viù",
+      "slug": "viu-from-porte-di-viu",
       "retired": [
         "madona-di-praculot-from-porte-di-viu"
       ],
-      "gloss": "CAI path 136 from Porte di Viù along through woods and clearings past Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo and Oldri to Madona di Praculot, and back the same way"
+      "gloss": "CAI path 136 from Porte di Viù along through woods and clearings past Chiesa di San Giovanni Battista, Fontanelle, Cappella della Conversione di San Paolo and Oldri to Viù, and back the same way"
     },
     "piedmont-funtano-panfilo-case-comba": {
       "name": "Case Comba from Funtano Panfìlo",
@@ -7488,12 +7488,12 @@
       "gloss": "waymarked path L31 from Tetto Pertus up through the woods past Madonnina della Valle, Tetto Bunet, Tetto Giona and Tetto Fustin to Colle Cagera, and back the same way"
     },
     "aosta-pracharbon-praz-charbon": {
-      "name": "Praz Charbon from Pracharbon",
-      "slug": "praz-charbon-from-pracharbon",
+      "name": "Lignod from Pracharbon",
+      "slug": "lignod-from-pracharbon",
       "retired": [
         "praz-charbon-from-pracharbon"
       ],
-      "gloss": "waymarked path 1A from Pracharbon along through the woods to Praz Charbon, and back the same way"
+      "gloss": "waymarked path 1A from Pracharbon along through the woods to Lignod, and back the same way"
     },
     "emilia-907-pelizzone-monte-lama": {
       "name": "From the Passo del Pelizzone along CAI path 907 over the Groppo di Gora to Monte Lama",
@@ -8700,12 +8700,12 @@
       "gloss": "waymarked path P53B from Moiola up through the woods past Parrocchiale di San Giovanni Battista, Ciabot Ciamberlin and Ciabot Tonion to Ciabot Garitto, and back the same way"
     },
     "piedmont-alpe-farfossa-colle-di-cortano": {
-      "name": "Colle di Cortano from Alpe Farfossa",
-      "slug": "colle-di-cortano-from-alpe-farfossa",
+      "name": "Colle di Cortano to the path VP4 junction near Alpe Montepiano",
+      "slug": "colle-di-cortano-to-path-vp4-junction-near-alpe-montepiano",
       "retired": [
         "colle-di-cortano-from-alpe-farfossa"
       ],
-      "gloss": "waymarked path VP5 from Alpe Farfossa down through the woods past Alpe Vermenasca to Colle di Cortano, and back the same way"
+      "gloss": "waymarked path VP5 from Colle di Cortano down through the woods past Alpe Vermenasca to the path VP4 junction near Alpe Montepiano, and back the same way"
     },
     "lombardy-alpe-di-crinco-rifugio-prabello": {
       "name": "Rifugio Prabello from Alpe di Crinco",
@@ -8743,12 +8743,12 @@
       "gloss": "waymarked path 9 from Cailina up across open slopes and pastures past Saltone to Cascina Quarone di Sopra, and back the same way"
     },
     "piedmont-brovera-selle-di-pratetto": {
-      "name": "Selle di Pratetto from Brovera",
-      "slug": "selle-di-pratetto-from-brovera",
+      "name": "Selle di Pratetto to the path L71 junction near Cascina Monduro",
+      "slug": "selle-di-pratetto-to-path-l71-junction-near-cascina-monduro",
       "retired": [
         "selle-di-pratetto-from-brovera"
       ],
-      "gloss": "waymarked path L64 from Brovera along through the woods to Selle di Pratetto, and back the same way"
+      "gloss": "waymarked path L64 from Selle di Pratetto along through the woods to the path L71 junction near Cascina Monduro, and back the same way"
     },
     "lombardy-tiberio-sambusita-alta": {
       "name": "Sambusita alta from Tiberio",
@@ -9029,12 +9029,12 @@
       "gloss": "waymarked path 413 from Prese Gorgiassi along through the woods past Presa Barone, Colletto and Colletto del Forno to Rio Comba Secca, and back the same way"
     },
     "piedmont-meire-di-fiour-meira-grangia-garnieri": {
-      "name": "Meira Grangia Garnieri from Meire di Fiour",
-      "slug": "meira-grangia-garnieri-from-meire-di-fiour",
+      "name": "Rifugio Meira Garneri to the path U42 junction",
+      "slug": "rifugio-meira-garneri-to-path-u42-junction",
       "retired": [
         "meira-grangia-garnieri-from-meire-di-fiour"
       ],
-      "gloss": "waymarked path U42A from Meire di Fiour along through the woods past Rifugio Meira Garneri to Meira Grangia Garnieri, and back the same way"
+      "gloss": "waymarked path U42A from Rifugio Meira Garneri along through the woods to the path U42 junction, and back the same way"
     },
     "piedmont-millaures-villards": {
       "name": "Villards from Millaures",
@@ -16073,12 +16073,12 @@
       "gloss": "path 454 from Rotì up through the woods and open slopes of the Prato hills and the Val di Bisenzio to Poggio Cattarelle, and back the same way"
     },
     "tuscany-osm-vallombrosa-secchieta": {
-      "name": "Vallombrosa to Secchieta",
-      "slug": "vallombrosa-to-secchieta",
+      "name": "Vallombrosa to Bivio sentiero 912",
+      "slug": "vallombrosa-to-bivio-sentiero-912",
       "retired": [
         "vallombrosa-to-secchieta"
       ],
-      "gloss": "path 910 from Vallombrosa up through the woods and open slopes of the Pratomagno to Secchieta, and back the same way"
+      "gloss": "path 910 from Vallombrosa up through the woods and open slopes of the Pratomagno to Bivio sentiero 912, and back the same way"
     },
     "tuscany-osm-talla-spedale": {
       "name": "Talla to Spedale",
@@ -16240,12 +16240,12 @@
       "gloss": "path 326 from Vitigliano up through the woods and open slopes of the Mugello to Alpe di Vitigliano, and back the same way"
     },
     "tuscany-osm-san-cresci-in-valcava-monte-giovi": {
-      "name": "San Cresci in Valcava to Monte Giovi",
-      "slug": "san-cresci-in-valcava-to-monte-giovi",
+      "name": "San Cresci in Valcava to Bivio sentiero 200",
+      "slug": "san-cresci-in-valcava-to-bivio-sentiero-200",
       "retired": [
         "san-cresci-in-valcava-to-monte-giovi"
       ],
-      "gloss": "path 309 from San Cresci in Valcava up through the woods and open slopes of the Mugello to Monte Giovi, and back the same way"
+      "gloss": "path 309 from San Cresci in Valcava up through the woods and open slopes of the Mugello to Bivio sentiero 200, and back the same way"
     },
     "tuscany-osm-badia-di-susinana-bacero": {
       "name": "Badia di Susinana to Bacero",
@@ -17624,12 +17624,12 @@
       "gloss": "path 145 from Rigutino up through the woods and open slopes of the Valtiberina and the Arezzo hills to Monte Lignano, and back the same way"
     },
     "tuscany-osm-toppole-anghiari": {
-      "name": "Toppole to Anghiari",
-      "slug": "toppole-to-anghiari",
+      "name": "Toppole to Casello di San Lorenzo",
+      "slug": "toppole-to-casello-di-san-lorenzo",
       "retired": [
         "toppole-to-anghiari"
       ],
-      "gloss": "path 106 from Toppole down through the woods and open slopes of the Valtiberina and the Arezzo hills to Anghiari, and back the same way"
+      "gloss": "path 106 from Toppole down through the woods and open slopes of the Valtiberina and the Arezzo hills to Casello di San Lorenzo, and back the same way"
     },
     "tuscany-osm-quarantola-monte-castellaccio": {
       "name": "Quarantola to Monte Castellaccio",
@@ -19117,12 +19117,12 @@
       "gloss": "waymarked path 4B from Le Revers up across open slopes and pastures to Borègne, and back the same way"
     },
     "lombardy-liano-parrochiale-san-pietro": {
-      "name": "Parrochiale San Pietro from Liano",
-      "slug": "parrochiale-san-pietro-from-liano",
+      "name": "Le Guine from Liano",
+      "slug": "le-guine-from-liano",
       "retired": [
         "parrochiale-san-pietro-from-liano"
       ],
-      "gloss": "CAI path 515 from Liano up across open slopes and pastures past Santuario della Madonna del Brizzo, Sentiero dei Pastori, Campiano and Bocchetta Canali to Parrochiale San Pietro, and back the same way"
+      "gloss": "CAI path 515 from Liano up across open slopes and pastures past Santuario della Madonna del Brizzo, Sentiero dei Pastori, Campiano and Bocchetta Canali to Le Guine, and back the same way"
     },
     "lombardy-montegrande-stalle-di-villa-mora": {
       "name": "Stalle di Villa Mora from Montegrande",
@@ -22061,12 +22061,12 @@
       "gloss": "waymarked path 2 from Giancan up through woods and clearings past Planet and San Grato to Joux, and back the same way"
     },
     "piedmont-viera-superiore-chiesa-di-san-giovanni": {
-      "name": "Chiesa di San Giovanni from Viera Superiore",
-      "slug": "chiesa-di-san-giovanni-from-viera-superiore",
+      "name": "Bocchetta di Noveis from Viera Superiore",
+      "slug": "bocchetta-di-noveis-from-viera-superiore",
       "retired": [
         "chiesa-di-san-giovanni-from-viera-superiore"
       ],
-      "gloss": "waymarked path G04 from Viera Superiore up through woods and clearings to Chiesa di San Giovanni, and back the same way"
+      "gloss": "waymarked path G04 from Viera Superiore up through woods and clearings to Bocchetta di Noveis, and back the same way"
     },
     "piedmont-valle-del-forno-garbagna": {
       "name": "Valle del Forno to the path 200 junction near Monte Trassa",
