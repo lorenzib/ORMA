@@ -20875,7 +20875,23 @@ function initTrailReports(map, trail){
   function paintFirstPhoto(noPhotos){
     const provenance = window.DoloPawsPhotoProvenance;
     const ask = !!(noPhotos && provenance && provenance.needsPhoto(trail));
-    const box = document.getElementById('tpFirstPhoto');
+    // Built here, not in trail.html: every walk's static page is generated
+    // from that file, and most walks never need the box.
+    const strip = document.getElementById('td2PhotosCard');
+    let box = document.getElementById('tpFirstPhoto');
+    if (ask && !box && strip){
+      box = document.createElement('div');
+      box.className = 'tp-first-photo';
+      box.id = 'tpFirstPhoto';
+      const word = key => `data-i18n="${key}">${trEsc(window.t(key))}`;
+      box.innerHTML = `<span class="tp-first-photo__ico" data-orma-icon="line:camera" aria-hidden="true"></span>
+        <span class="tp-first-photo__text"><strong ${word('page.trail.firstPhotoTitle')}</strong><span ${word('page.trail.firstPhotoLine')}</span></span>
+        <button type="button" class="tp-first-photo__btn" ${word('page.trail.addPhoto')}</button>`;
+      const add = box.querySelector('button');
+      add.addEventListener('click', () => openPhotoModal(add));
+      strip.before(box);
+      if (window.ORMAIcons && window.ORMAIcons.upgrade) window.ORMAIcons.upgrade(box);
+    }
     if (box) box.hidden = !ask;
     const tile = document.querySelector('.tl-phototile');
     const shown = document.querySelector('.tl-add-photo');
@@ -21169,8 +21185,6 @@ function initTrailReports(map, trail){
     });
   }
   if (addPhotoBtn) addPhotoBtn.addEventListener('click', openPhotoModal);
-  const firstPhotoBtn = document.getElementById('tpFirstPhotoBtn');
-  if (firstPhotoBtn) firstPhotoBtn.addEventListener('click', () => openPhotoModal(firstPhotoBtn));
 
   // Only a member can rate, review or add a photo (owner, 10 Dec). A guest
   // sees one line with Log in instead of the paws and the two buttons; after

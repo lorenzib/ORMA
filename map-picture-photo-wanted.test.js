@@ -94,8 +94,11 @@ describe('a walk whose picture is not a real photo', () => {
     const reports = read('trail-reports.js');
     expect(reports).toContain('paintFirstPhoto(visible.length === 0);');
     expect(reports).toContain('noPhotos && provenance && provenance.needsPhoto(trail)');
-    expect(reports).toContain("firstPhotoBtn.addEventListener('click', () => openPhotoModal(firstPhotoBtn))");
-    expect(read('trail.html')).toMatch(/id="tpFirstPhoto" hidden>/);
+    expect(reports).toContain("add.addEventListener('click', () => openPhotoModal(add))");
+    // In the page's script, not in trail.html: 9,000 static pages are
+    // generated from that file.
+    expect(reports).toContain("box.id = 'tpFirstPhoto';");
+    expect(read('trail.html')).not.toContain('tpFirstPhoto');
     expect(read('trail-layout.css')).toContain('.tl-phototile:has(+ .tl-add-photo) .tl-photo-wanted{display:none;}');
     const words = read('i18n.js');
     expect(words).toContain("'page.trail.firstPhotoTitle': 'Walked this? Add the first photo.'");
