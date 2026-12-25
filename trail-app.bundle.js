@@ -23621,7 +23621,8 @@ function openPhotoPopup(src, alt, credit){
   const img = pop.querySelector('img');
   img.src = src;
   img.alt = alt || '';
-  if(credit) pop.querySelector('figcaption').textContent = credit;
+  // The caption keeps its links to the photo's page and the licence's terms.
+  if(credit) pop.querySelector('figcaption').append(...(credit.nodeType ? Array.from(credit.cloneNode(true).childNodes) : [credit]));
   const close = () => {
     document.removeEventListener('keydown', onKey, true);
     pop.remove();
@@ -23650,7 +23651,7 @@ document.addEventListener('click', event => {
   event.stopPropagation();
   event.preventDefault();
   const credit = document.getElementById('tdHeroCreditText');
-  openPhotoPopup(src, photo.alt, credit ? credit.textContent.replace(/\s+/g, ' ').trim() : '');
+  openPhotoPopup(src, photo.alt, credit && credit.textContent.trim() ? credit : null);
 }, true);
 
 // Phone widths get the calmer map: numbered dots, each with its label
@@ -23732,7 +23733,7 @@ function addAlongTheWayMarks(map, t, beforeId){
       const frame = rectOf(box);
       if(!frame.width || !frame.height) return;
       const inside = { left:frame.left + GAP, top:frame.top + GAP, right:frame.right - GAP, bottom:frame.bottom - GAP };
-      const taken = Array.from(box.querySelectorAll('.tl-back, .tl-phototile, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
+      const taken = Array.from(box.querySelectorAll('.tl-back, .tl-phototile, .tl-photo-credit, .app-trail-thumb, .map-tools, .maplibregl-ctrl-top-right .maplibregl-ctrl, .map-corner > *, .mobile-map-hike-slot > *, #mapStartHikeBtn, .trail-map-box > .td2-elev, .maplibregl-marker:not(.along-mark)'))
         .map(rectOf).filter(r => r.width && r.height);
       // Where each dot is drawn, read from the dot itself: the map's own
       // arithmetic can differ from where the marker sits by tens of pixels.
@@ -24748,6 +24749,17 @@ function renderTrail(t){
           tile.appendChild(note);
         }
       }else if(tileNote) tileNote.remove();
+      // A photo's credit is on the page without opening the photo (owner,
+      // 24 Dec 2026): a small caption under the tile, a sibling because a
+      // button cannot hold links.
+      const oldCredit = tile && tile.parentNode.querySelector('.tl-photo-credit');
+      if(oldCredit) oldCredit.remove();
+      if(tile && creditText && credit && !credit.notAPhoto && !window.DoloPawsPhotoProvenance.needsPhoto(t)){
+        const caption=document.createElement('p');
+        caption.className='tl-photo-credit';
+        caption.append(...creditText.cloneNode(true).childNodes);
+        tile.after(caption);
+      }
     }
   }
   document.getElementById('trailMeta').textContent =
