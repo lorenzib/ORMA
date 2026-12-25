@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-chaffardon-sur-montagny",
+  "distanceKm": 3.1,
+  "ascentM": 132,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 722
+    },
+    {
+      "km": 0.2,
+      "elev": 763
+    },
+    {
+      "km": 0.5,
+      "elev": 767
+    },
+    {
+      "km": 0.7,
+      "elev": 763
+    },
+    {
+      "km": 0.9,
+      "elev": 775
+    },
+    {
+      "km": 1,
+      "elev": 773
+    },
+    {
+      "km": 1.2,
+      "elev": 741
+    },
+    {
+      "km": 1.4,
+      "elev": 746
+    },
+    {
+      "km": 1.7,
+      "elev": 746
+    },
+    {
+      "km": 1.9,
+      "elev": 737
+    },
+    {
+      "km": 2.2,
+      "elev": 773
+    },
+    {
+      "km": 2.4,
+      "elev": 762
+    },
+    {
+      "km": 2.6,
+      "elev": 767
+    },
+    {
+      "km": 2.9,
+      "elev": 764
+    },
+    {
+      "km": 3.1,
+      "elev": 730
+    }
+  ]
+}

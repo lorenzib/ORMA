@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-les-nonieres-grange-de-rachier",
+  "distanceKm": 9.5,
+  "ascentM": 794,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 873
+    },
+    {
+      "km": 0.7,
+      "elev": 983
+    },
+    {
+      "km": 1.5,
+      "elev": 1126
+    },
+    {
+      "km": 2.2,
+      "elev": 1261
+    },
+    {
+      "km": 2.9,
+      "elev": 1432
+    },
+    {
+      "km": 3.6,
+      "elev": 1510
+    },
+    {
+      "km": 4.3,
+      "elev": 1379
+    },
+    {
+      "km": 5,
+      "elev": 1376
+    },
+    {
+      "km": 5.7,
+      "elev": 1472
+    },
+    {
+      "km": 6,
+      "elev": 1529
+    },
+    {
+      "km": 6.4,
+      "elev": 1458
+    },
+    {
+      "km": 7.1,
+      "elev": 1312
+    },
+    {
+      "km": 7.8,
+      "elev": 1164
+    },
+    {
+      "km": 8.5,
+      "elev": 1017
+    },
+    {
+      "km": 9.3,
+      "elev": 898
+    },
+    {
+      "km": 9.5,
+      "elev": 873
+    }
+  ]
+}

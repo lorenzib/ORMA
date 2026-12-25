@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-la-rollandiere-col-de-vassieux",
+  "distanceKm": 7.4,
+  "ascentM": 696,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 619
+    },
+    {
+      "km": 0.6,
+      "elev": 689
+    },
+    {
+      "km": 1.1,
+      "elev": 791
+    },
+    {
+      "km": 1.7,
+      "elev": 882
+    },
+    {
+      "km": 2.2,
+      "elev": 1002
+    },
+    {
+      "km": 2.8,
+      "elev": 1129
+    },
+    {
+      "km": 3.4,
+      "elev": 1273
+    },
+    {
+      "km": 3.7,
+      "elev": 1324
+    },
+    {
+      "km": 3.8,
+      "elev": 1305
+    },
+    {
+      "km": 4.4,
+      "elev": 1183
+    },
+    {
+      "km": 5,
+      "elev": 1043
+    },
+    {
+      "km": 5.5,
+      "elev": 934
+    },
+    {
+      "km": 6.1,
+      "elev": 805
+    },
+    {
+      "km": 6.8,
+      "elev": 689
+    },
+    {
+      "km": 7.2,
+      "elev": 633
+    },
+    {
+      "km": 7.4,
+      "elev": 619
+    }
+  ]
+}
