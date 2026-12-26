@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-gabellaccia-case-respettolo",
   "name": "Gabellaccia to Case Respettolo",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:40:58.853Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.103Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 435548,
+  "packageBytes": 435547,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.119,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gabellaccia to Case Respettolo safety information",
       "url": "safety.json",
-      "bytes": 1760,
-      "sha256": "3b4df9ddef31686c12e9fdc7ca6430ab4d690fca3a8aa83b3ad7a64116799c86"
+      "bytes": 1759,
+      "sha256": "085fdf96a8f258cd95466ef998406c6b0ee2bed92b39f639f30b2febd387aa1f"
     }
   ]
 }

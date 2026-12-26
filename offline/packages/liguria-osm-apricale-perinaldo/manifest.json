@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-apricale-perinaldo",
   "name": "Apricale to Perinaldo",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:24:43.487Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.854Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 469354,
@@ -233,7 +233,7 @@
       "label": "Apricale to Perinaldo safety information",
       "url": "safety.json",
       "bytes": 1860,
-      "sha256": "2b5692bff5e7a569c0910220e39164c92aa5ac76b6105ebdfc94ecb0cde747c9"
+      "sha256": "99e369dff2be780e75063ad1d5a4f630d34c4b2ca125195b93af4a0761b8ebc6"
     }
   ]
 }

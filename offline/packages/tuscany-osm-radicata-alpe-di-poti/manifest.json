@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-radicata-alpe-di-poti",
   "name": "Radicata to Alpe di Poti",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:49:08.784Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.400Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 497740,
+  "packageBytes": 497719,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.4438,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Radicata to Alpe di Poti safety information",
       "url": "safety.json",
-      "bytes": 1574,
-      "sha256": "11b937582311467c0ed65a858252356064093b09f09ba4950b7de6421ffc9629"
+      "bytes": 1553,
+      "sha256": "454abd3aa9ddf0a02d0c05abd4e61d10284a48958bc781c986cbe84f64559c09"
     }
   ]
 }

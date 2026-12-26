@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cavaggio-corna-imagna-piazzacava",
   "name": "Cavaggio (Corna Imagna) to Piazzacava",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:25:04.264Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.640Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 702747,
@@ -233,7 +233,7 @@
       "label": "Cavaggio (Corna Imagna) to Piazzacava safety information",
       "url": "safety.json",
       "bytes": 1814,
-      "sha256": "c0b7b78c813d497da230e53dfea1ee43d9501c89e45ba6617563eb2d12a13611"
+      "sha256": "860a9166b9c942a647b7b9490dda0cc3ecde2911ba92703f0bb4971793f8ebc3"
     }
   ]
 }

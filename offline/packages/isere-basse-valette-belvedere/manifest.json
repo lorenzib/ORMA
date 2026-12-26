@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-basse-valette-belvedere",
   "name": "Belvédère from Basse Valette",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T19:07:25.391Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 261161,
@@ -233,7 +233,7 @@
       "label": "Belvédère from Basse Valette safety information",
       "url": "safety.json",
       "bytes": 1684,
-      "sha256": "173de42d38dcfdc73a86d959afb05fbf73a2de4371403efa38e461eac37a6716"
+      "sha256": "db8de478ed31ae6d7e9262a0f5227659b2df6a7e3923da36b45e5bc1f252b7d5"
     }
   ]
 }

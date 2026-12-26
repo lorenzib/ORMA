@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-bratta-colle-cargadura",
   "name": "Bratta to Colle Cargadura",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:27:34.079Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.899Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 254787,
+  "packageBytes": 254786,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73422,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bratta to Colle Cargadura safety information",
       "url": "safety.json",
-      "bytes": 1575,
-      "sha256": "0585eba2f9ba9594a594eec7352a3f5bd5d3a3ca0ec3ae198c28735cf02e2842"
+      "bytes": 1574,
+      "sha256": "9864546901aac4b8bc301f835c0b64f0e70d401c7f076981cafa5376d92d39b7"
     }
   ]
 }

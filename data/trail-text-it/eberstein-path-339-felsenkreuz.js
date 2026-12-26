@@ -1,0 +1,17 @@
+// eberstein-path-339-felsenkreuz in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
+window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
+  "Alpenverein path 339 from Gasthaus Jauntalblick around Diex, on the south side of the Saualpe, up through the woods, past Diexer Alpe (1,437 m), to Felsenkreuz, and back the same way": "il sentiero dell’Alpenverein 339 da Gasthaus Jauntalblick a Diex, sul versante sud della Saualpe, su nel bosco, oltre Diexer Alpe (1.437 m), fino a Felsenkreuz, e ritorno per la stessa via",
+  "Alpenverein path 339 from Gasthaus Jauntalblick through the woods, past Diexer Alpe (1,437 m), to Felsenkreuz at about 1,432 m: 3.0 km there and back with 133 m of climb, about 1 h 05.": "Il sentiero dell’Alpenverein 339 da Gasthaus Jauntalblick nel bosco, oltre Diexer Alpe (1.437 m), fino a Felsenkreuz a circa 1.432 m: 3,0 km andata e ritorno con 133 m di dislivello, circa 1 h 05.",
+  "Start at Gasthaus Jauntalblick: 1.5 km and about 133 m of climbing to Felsenkreuz, then the same way back, about 1 h 05 in all, measured by ORMA.": "Parti da Gasthaus Jauntalblick: 1,5 km e circa 133 m di salita fino a Felsenkreuz, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurate da ORMA.",
+  "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola",
+  "Cows may graze around Diexer Alpe in summer: keep your dog on a short lead near the herd and walk calmly past": "D’estate possono pascolare mucche intorno a Diexer Alpe: tieni il cane al guinzaglio corto vicino alla mandria e passa con calma",
+  "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
+  "Forest track": "Strada forestale",
+  "Gasthaus Jauntalblick, where Alpenverein path 339 begins": "Gasthaus Jauntalblick, dove inizia il sentiero dell’Alpenverein 339",
+  "A mossy old stone with a carved letter stands at the edge of a spruce wood": "Una vecchia pietra coperta di muschio con una lettera incisa al margine di un bosco di abeti rossi",
+  "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
+  "Start at Gasthaus Jauntalblick (about 1,305 m), where Alpenverein path 339 begins by the road; park with care where parking is allowed.": "Parti da Gasthaus Jauntalblick (circa 1.305 m), dove il sentiero dell’Alpenverein 339 inizia vicino alla strada; parcheggia con cura dove è consentito.",
+  "Follow the red-white-red signs for Alpenverein path 339 towards Felsenkreuz. On the way the path passes Diexer Alpe (1,437 m) after about 1.2 km. It reaches Felsenkreuz (about 1,432 m) after 1.5 km. Come back the same way.": "Segui i segnavia rosso-bianco-rossi del sentiero dell’Alpenverein 339 in direzione Felsenkreuz. Lungo il percorso il sentiero passa per Diexer Alpe (1.437 m) dopo circa 1,2 km. Arriva a Felsenkreuz (circa 1.432 m) dopo 1,5 km. Torna per la stessa via.",
+  "Alpenverein 339 signs from Gasthaus Jauntalblick; past Diexer Alpe; on to Felsenkreuz; back the same way.": "Segnavia Alpenverein 339 da Gasthaus Jauntalblick; oltre Diexer Alpe; fino a Felsenkreuz; ritorno per la stessa via.",
+  "A boundary stone from 1810 beside the path, in July": "Un cippo di confine del 1810 accanto al sentiero, a luglio"
+});

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia",
   "name": "Bocchetta di Sette Sorelle to Monte Costaccia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:39:17.278Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.548Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 293982,
+  "packageBytes": 293981,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.71225,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Sette Sorelle to Monte Costaccia safety information",
       "url": "safety.json",
-      "bytes": 1689,
-      "sha256": "d8f604ae982fc2cee605624b313193dfcf096a0314ad00466de35024e82ba1d6"
+      "bytes": 1688,
+      "sha256": "3f3f78abff298ac22c96740f067b094afe4324db0624f63b34819975b58941f6"
     }
   ]
 }

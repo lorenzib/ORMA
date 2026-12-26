@@ -28,7 +28,7 @@
    "path": 2223,
    "T2": 2223
   },
-  "shade": 30,
+  "shade": 17,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -49,7 +49,8 @@
   "parkNames": [],
   "pageName": "240B: Scala della Forcella (incrocio 240) – Rifugio Monte Vaccaro (incrocio 241)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-dossena-costa-villa-val-parina",
@@ -81,7 +82,7 @@
    "T2": 4356,
    "track": 999
   },
-  "shade": 93,
+  "shade": 80,
   "via": [
    "Lavaggio"
   ],
@@ -104,7 +105,8 @@
   "parkNames": [],
   "pageName": "599: Val Parina (incrocio 259) – Dossena (Costa Villa)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-cavaggio-corna-imagna-piazzacava",
@@ -136,7 +138,7 @@
    "path": 1713,
    "T2": 1253
   },
-  "shade": 81,
+  "shade": 69,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -157,7 +159,8 @@
   "parkNames": [],
   "pageName": "581: Cavaggio (Corna Imagna) – Piazzacava (incrocio 571)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-bratta-colderone",
@@ -187,7 +190,7 @@
   "ground": {
    "track": 1889
   },
-  "shade": 100,
+  "shade": 78,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -208,7 +211,8 @@
   "parkNames": [],
   "pageName": "725: Bratta (incrocio 726) – Colderone (incrocio 724)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-bratta-colle-cargadura",
@@ -237,7 +241,7 @@
   "ground": {
    "track": 1374
   },
-  "shade": 100,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -258,7 +262,8 @@
   "parkNames": [],
   "pageName": "726: Bratta (incrocio 725) – Colle Cargadura (incrocio 704)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-gromolo-monte-soresano",
@@ -289,7 +294,7 @@
    "path": 2025,
    "track": 681
   },
-  "shade": 89,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -310,7 +315,8 @@
   "parkNames": [],
   "pageName": "723: Gromolo (incrocio 722) – Monte Soresano (incrocio 724)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-zogno-casel",
@@ -348,7 +354,7 @@
    "T2": 2153,
    "T3": 43
   },
-  "shade": 78,
+  "shade": 77,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -369,7 +375,8 @@
   "parkNames": [],
   "pageName": "507A: Casèl (incrocio 507) – Zogno",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-san-gregorio-colle-del-giogo",
@@ -400,7 +407,7 @@
    "path": 997,
    "T2": 997
   },
-  "shade": 83,
+  "shade": 76,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -421,7 +428,8 @@
   "pageName": "735: San Gregorio (incrocio 708) – Colle del Giogo (incrocio 707)",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "san-gregorio-to-colle-del-giogo"
+  "slug": "san-gregorio-to-colle-del-giogo",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena",
@@ -454,7 +462,7 @@
    "T2": 2163,
    "lane": 128
   },
-  "shade": 99,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -475,7 +483,8 @@
   "parkNames": [],
   "pageName": "599C: Miniere del Paglio – Dossena (S.S. Trinità)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-forcella-di-olino-monte-resegone",
@@ -513,7 +522,7 @@
    "T2": 5339,
    "steps": 68
   },
-  "shade": 88,
+  "shade": 83,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -534,7 +543,8 @@
   "parkNames": [],
   "pageName": "917: Forcella di Olino – Monte Resegone",
   "more": [],
-  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde"
+  "keeperBy": "dalle sezioni CAI delle Prealpi lombarde",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "lombardy-osm-prati-alti-fienile-piazzolo",
@@ -566,7 +576,7 @@
    "track": 521,
    "path": 1758
   },
-  "shade": 90,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -587,6 +597,7 @@
   "parkNames": [],
   "pageName": "622B: Prati Alti – Fienile Piazzolo (Vigano San Martino)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Lombardia, 2021) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

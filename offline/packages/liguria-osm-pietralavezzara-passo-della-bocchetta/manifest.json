@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pietralavezzara-passo-della-bocchetta",
   "name": "Pietralavezzara to Passo della Bocchetta",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:07.701Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.599Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 395042,
@@ -233,7 +233,7 @@
       "label": "Pietralavezzara to Passo della Bocchetta safety information",
       "url": "safety.json",
       "bytes": 2092,
-      "sha256": "5daa0d590eba939df13550621e1d9925a3e50970cfb617b3e023103005ed947f"
+      "sha256": "08ff494c35b76cba0c0c14533c884f86fa19b851c288d188571527664362aa5e"
     }
   ]
 }

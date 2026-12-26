@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Stramba, Tavigliano, where waymarked path E93 starts": "Stramba, Tavigliano, dove parte il sentiero E93",
-  "Route map of Cascina Casto from Stramba: its line and its climb, drawn by ORMA": "Mappa del percorso Da Stramba alla Cascina Casto: il tracciato e la salita, disegnati da ORMA",
+  "A stone clock tower above red-roofed houses and bare trees": "Una torre campanaria in pietra sopra case dai tetti rossi e alberi spogli",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Stramba (Tavigliano), at about 713 m. The red and white signs for waymarked path E93 start here.": "Parti da Stramba (Tavigliano), a circa 713 m. Qui partono i segnavia bianco-rossi del sentiero E93.",
   "Follow the signs for waymarked path E93 to Cascina Casto. Come back the same way.": "Segui i segnavia del sentiero E93 fino alla Cascina Casto. Torna per la stessa via.",
   "Waymarked path E93 signs at Stramba; Cascina Casto; back the same way.": "Segnavia del sentiero E93 a Stramba; Cascina Casto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Tavigliano seen from Causso, near the walk": "Tavigliano vista da Causso, vicino al percorso"
 });

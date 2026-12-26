@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-pierrepin-maison-blanche",
   "name": "Maison Blanche from Pierrepin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:44.519Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.601Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 287122,
+  "packageBytes": 287123,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.24612,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Maison Blanche from Pierrepin safety information",
       "url": "safety.json",
-      "bytes": 1690,
-      "sha256": "0f5b1f8e75c371975d87122a8eb04824ca4214448e925eee9be5c09a323a4a0f"
+      "bytes": 1691,
+      "sha256": "ad23a3cc66b243cfe3f54f091659b9f70e8b72bab9d5d41d30b946b84210c6b3"
     }
   ]
 }

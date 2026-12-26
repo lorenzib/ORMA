@@ -9,10 +9,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
   "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Parcheggio Museo Monte Rite at Forcella Cibiana - Rifugio Remauro": "Parcheggio Museo Monte Rite alla Forcella Cibiana - Rifugio Remauro",
-  "Route map of Forcella Deona o de Rite from Forcella Cibiana - Rifugio Remauro: its line and its climb, drawn by ORMA": "Mappa del percorso Forcella Deona o de Rite da Forcella Cibiana - Rifugio Remauro: il tracciato e la salita, disegnati da ORMA",
+  "A flowery meadow with conifers and rock peaks behind": "Un prato fiorito con conifere e cime rocciose sullo sfondo",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at the car park at Forcella Cibiana - Rifugio Remauro (about 1,556 m), where CAI path 479 begins.": "Parti dal parcheggio della Forcella Cibiana - Rifugio Remauro (circa 1.556 m), dove inizia il sentiero CAI 479.",
   "Follow the red and white signs for CAI path 479 towards Forcella Deona o de Rite. On the way the path passes Col d'Orlando after about 2.4 km. It reaches Forcella Deona o de Rite (about 2,042 m) after 3.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 479 in direzione della Forcella Deona o de Rite. Lungo il percorso il sentiero passa per il Col d'Orlando dopo circa 2,4 km. Arriva alla Forcella Deona o de Rite (circa 2.042 m) dopo 3,4 km. Torna per la stessa via.",
   "CAI 479 signs from Forcella Cibiana - Rifugio Remauro; past Col d'Orlando; on to Forcella Deona o de Rite; back the same way.": "Segnavia CAI 479 dalla Forcella Cibiana - Rifugio Remauro; oltre il Col d'Orlando; fino alla Forcella Deona o de Rite; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadow at the Passo Cibiana, near the walk": "Prato al Passo Cibiana, vicino al percorso"
 });

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-calci-campo-di-croce",
   "name": "Calci to Campo di Croce",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T20:26:26.118Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.381Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 804148,
@@ -233,7 +233,7 @@
       "label": "Calci to Campo di Croce safety information",
       "url": "safety.json",
       "bytes": 1558,
-      "sha256": "f9449750b1c7874f11eea7f346e8584179ecbc7b31f89c50c1baf3b015239d10"
+      "sha256": "e0a7c38eecdf291bcdedbb6d35b0cb73730c212c94bb95b9c1c6b84759661acb"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-rigutino-monte-lignano",
   "name": "Rigutino to Monte Lignano",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:36:00.189Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.669Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 521007,
@@ -233,7 +233,7 @@
       "label": "Rigutino to Monte Lignano safety information",
       "url": "safety.json",
       "bytes": 1560,
-      "sha256": "ec53ae7c97aa4082b69b933029ba1dac3eb123a5e971f4dde17ccfb4b6a460f6"
+      "sha256": "a4f1f3da87597c2b9b4cd71d107bd7fc9453ffcc2c8d8f2eb572bb29e6bf9b61"
     }
   ]
 }

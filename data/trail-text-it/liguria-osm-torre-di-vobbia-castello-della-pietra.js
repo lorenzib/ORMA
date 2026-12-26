@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Torre di Vobbia, where path 503 starts": "Torre di Vobbia, dove parte il sentiero 503",
   "A stone castle built between two tall grey rock pinnacles with green shrubs": "Un castello in pietra costruito tra due alti pinnacoli di roccia grigia con arbusti verdi",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Torre di Vobbia. Path 503 starts here: follow its red and white waymarks.": "Parti dalla Torre di Vobbia. Il sentiero 503 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 503 to Castello della Pietra. Come back the same way.": "Segui i segnavia del sentiero 503 fino al Castello della Pietra. Torna per la stessa via.",
   "Path 503 waymarks from Torre di Vobbia; Castello della Pietra; back the same way.": "Segnavia del sentiero 503 dalla Torre di Vobbia; Castello della Pietra; ritorno per la stessa via.",

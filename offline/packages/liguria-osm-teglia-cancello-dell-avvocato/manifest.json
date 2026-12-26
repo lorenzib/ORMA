@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-teglia-cancello-dell-avvocato",
   "name": "Teglia to Cancello dell’Avvocato",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:12:36.494Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.141Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1333857,
@@ -233,7 +233,7 @@
       "label": "Teglia to Cancello dell’Avvocato safety information",
       "url": "safety.json",
       "bytes": 1578,
-      "sha256": "2b0e68e33a6bcc827819bec5a4307146b99d212f0eea3bd85d2fdd558f88391a"
+      "sha256": "33d62ba13f483e760926e72a364a7c8c0ed8212f02f1cc1b326e9775c39b14bb"
     }
   ]
 }

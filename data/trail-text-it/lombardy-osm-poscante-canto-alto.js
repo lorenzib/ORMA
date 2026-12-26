@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Poscante, where path 504 starts": "Poscante, dove parte il sentiero 504",
   "Route map of Poscante to Canto Alto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Poscante a Canto Alto: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Poscante. Path 504 starts here: follow its red and white waymarks.": "Parti da Poscante. Il sentiero 504 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 504 to Canto Alto. Come back the same way.": "Segui i segnavia del sentiero 504 fino a Canto Alto. Torna per la stessa via.",
   "Path 504 waymarks from Poscante; Canto Alto; back the same way.": "Segnavia del sentiero 504 da Poscante; Canto Alto; ritorno per la stessa via.",

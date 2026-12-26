@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ramsau-bei-berchtesgaden-path-73-pfaffenthal",
+  "distanceKm": 3.6,
+  "ascentM": 106,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 917
+    },
+    {
+      "km": 0.3,
+      "elev": 946
+    },
+    {
+      "km": 0.6,
+      "elev": 975
+    },
+    {
+      "km": 0.9,
+      "elev": 986
+    },
+    {
+      "km": 1.1,
+      "elev": 996
+    },
+    {
+      "km": 1.4,
+      "elev": 1012
+    },
+    {
+      "km": 1.6,
+      "elev": 1019
+    },
+    {
+      "km": 1.7,
+      "elev": 1005
+    },
+    {
+      "km": 1.9,
+      "elev": 991
+    },
+    {
+      "km": 2.2,
+      "elev": 975
+    },
+    {
+      "km": 2.5,
+      "elev": 951
+    },
+    {
+      "km": 2.8,
+      "elev": 925
+    },
+    {
+      "km": 3,
+      "elev": 908
+    },
+    {
+      "km": 3.3,
+      "elev": 920
+    },
+    {
+      "km": 3.6,
+      "elev": 922
+    }
+  ]
+}

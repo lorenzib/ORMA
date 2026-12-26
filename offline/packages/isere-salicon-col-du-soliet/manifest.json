@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-salicon-col-du-soliet",
   "name": "Col du Soliet from Salicon",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:21:01.796Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.159Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 243835,
@@ -233,7 +233,7 @@
       "label": "Col du Soliet from Salicon safety information",
       "url": "safety.json",
       "bytes": 1648,
-      "sha256": "b3b0549245963482906c50aeb8805e04c560c149a1c77203deac7f9c1ddae0fd"
+      "sha256": "bc3affa42df87f00a9604670c8463387982b5756a667252acceb540ac88d13a2"
     }
   ]
 }

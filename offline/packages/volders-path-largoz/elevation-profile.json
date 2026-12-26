@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "volders-path-largoz",
+  "distanceKm": 6.2,
+  "ascentM": 791,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1386
+    },
+    {
+      "km": 0.5,
+      "elev": 1515
+    },
+    {
+      "km": 1,
+      "elev": 1632
+    },
+    {
+      "km": 1.4,
+      "elev": 1737
+    },
+    {
+      "km": 1.9,
+      "elev": 1870
+    },
+    {
+      "km": 2.4,
+      "elev": 1958
+    },
+    {
+      "km": 2.8,
+      "elev": 2099
+    },
+    {
+      "km": 3.1,
+      "elev": 2178
+    },
+    {
+      "km": 3.2,
+      "elev": 2154
+    },
+    {
+      "km": 3.7,
+      "elev": 2010
+    },
+    {
+      "km": 4.2,
+      "elev": 1895
+    },
+    {
+      "km": 4.7,
+      "elev": 1768
+    },
+    {
+      "km": 5.2,
+      "elev": 1660
+    },
+    {
+      "km": 5.6,
+      "elev": 1567
+    },
+    {
+      "km": 6.1,
+      "elev": 1420
+    },
+    {
+      "km": 6.2,
+      "elev": 1386
+    }
+  ]
+}

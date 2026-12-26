@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-col-de-bernardez-seyne",
   "name": "Col de Bernardez from the Maison forestière de Bellevue",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T13:20:43.963Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.702Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 464458,
@@ -233,7 +233,7 @@
       "label": "Col de Bernardez from the Maison forestière de Bellevue safety information",
       "url": "safety.json",
       "bytes": 3097,
-      "sha256": "baf37def4b7bd8b0bb959cc36f351bc1342279ff030825ad405dac877d0af4d8"
+      "sha256": "9a16a03ad6b39112b36f3fd972b1d90e97e90dcdf0bb4ec018450a8857571cf1"
     }
   ]
 }

@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Ambria, where path 594A starts": "Ambria, dove parte il sentiero 594A",
   "Route map of Ambria to Pizzo di Spino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ambria al Pizzo di Spino: il tracciato e la salita, disegnati da ORMA",
-  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
+  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Ambria. Path 594A starts here: follow its red and white waymarks.": "Parti da Ambria. Il sentiero 594A parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 594A to Pizzo di Spino. Come back the same way.": "Segui i segnavia del sentiero 594A fino al Pizzo di Spino. Torna per la stessa via.",
   "Path 594A waymarks from Ambria; Pizzo di Spino; back the same way.": "Segnavia del sentiero 594A da Ambria; Pizzo di Spino; ritorno per la stessa via.",

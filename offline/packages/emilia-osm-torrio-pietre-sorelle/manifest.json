@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-torrio-pietre-sorelle",
   "name": "Torrio to Pietre Sorelle",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:20:50.063Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.643Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 205406,
@@ -233,7 +233,7 @@
       "label": "Torrio to Pietre Sorelle safety information",
       "url": "safety.json",
       "bytes": 1552,
-      "sha256": "1e60cee1171472bafc0cf7a3e30c6c15775e5c8207115c7fc49e5a5cd8c4bb81"
+      "sha256": "c35a0f870127274403972a864ef423a3c9b8a85109643a606574e27b3a280069"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-san-gottardo-forte-diamante",
   "name": "San Gottardo to Forte Diamante",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:45:38.504Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.637Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 844124,
+  "packageBytes": 844477,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.44206,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Gottardo to Forte Diamante safety information",
       "url": "safety.json",
-      "bytes": 1586,
-      "sha256": "70c1c7c689a2723429c61ee8061de3060fb67f7d1b54133c3c1d7333c2e332d4"
+      "bytes": 1939,
+      "sha256": "7b5636d8eb63a1428bf07d1efcaaffc15a06d8d306e207881cf611f8faedd59b"
     }
   ]
 }

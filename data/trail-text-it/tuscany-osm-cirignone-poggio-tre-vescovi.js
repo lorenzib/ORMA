@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Cirignone, where path 093 starts": "Cirignone, dove parte il sentiero 093",
   "Route map of Cirignone to Poggio Tre Vescovi: its line and its climb, drawn by ORMA": "Mappa del percorso Da Cirignone al Poggio Tre Vescovi: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cirignone. Path 093 starts here: follow its red and white waymarks.": "Parti da Cirignone. Il sentiero 093 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 093 to Poggio Tre Vescovi. Come back the same way.": "Segui i segnavia del sentiero 093 fino al Poggio Tre Vescovi. Torna per la stessa via.",
   "Path 093 waymarks from Cirignone; Poggio Tre Vescovi; back the same way.": "Segnavia del sentiero 093 da Cirignone; Poggio Tre Vescovi; ritorno per la stessa via.",

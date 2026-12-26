@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Vollon, Brusson, where waymarked path 2B starts": "Vollon, Brusson, dove parte il sentiero 2B",
-  "Route map of Salomon from Vollon: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vollon a Salomon: il tracciato e la salita, disegnati da ORMA",
+  "A grey mountain stream between green bushes, a chalet behind": "Un torrente grigio tra cespugli verdi, con uno chalet dietro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Vollon (Brusson), at about 1,346 m; there is a car park. The red and white signs for waymarked path 2B start here.": "Parti da Vollon (Brusson), a circa 1.346 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 2B.",
   "Follow the signs for waymarked path 2B to Salomon. Come back the same way.": "Segui i segnavia del sentiero 2B fino a Salomon. Torna per la stessa via.",
   "Waymarked path 2B signs at Vollon; Salomon; back the same way.": "Segnavia del sentiero 2B a Vollon; Salomon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Evançon stream at Vollon, near the walk": "Il torrente Evançon a Vollon, vicino al percorso"
 });

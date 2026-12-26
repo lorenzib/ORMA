@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-mazet-lac-artificiel-de-roaffan",
   "name": "Lac artificiel de Roaffan from Mazet",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T18:44:08.943Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.429Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 256582,
@@ -233,7 +233,7 @@
       "label": "Lac artificiel de Roaffan from Mazet safety information",
       "url": "safety.json",
       "bytes": 1658,
-      "sha256": "bd3c9d1c17b620a824ad2a58bd7db616e41fee2d8c004ba1a44d007493ff805d"
+      "sha256": "da84ee9c16405007dbe452ea112e4f33998b33147338b3cff96ce7cc9a9e6df2"
     }
   ]
 }

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "gerlos-path-4-seestuberl",
+  "distanceKm": 5,
+  "ascentM": 149,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1273
+    },
+    {
+      "km": 0.4,
+      "elev": 1279
+    },
+    {
+      "km": 0.8,
+      "elev": 1299
+    },
+    {
+      "km": 1.2,
+      "elev": 1335
+    },
+    {
+      "km": 1.5,
+      "elev": 1351
+    },
+    {
+      "km": 1.9,
+      "elev": 1359
+    },
+    {
+      "km": 2.3,
+      "elev": 1385
+    },
+    {
+      "km": 2.5,
+      "elev": 1423
+    },
+    {
+      "km": 2.6,
+      "elev": 1402
+    },
+    {
+      "km": 3,
+      "elev": 1359
+    },
+    {
+      "km": 3.4,
+      "elev": 1354
+    },
+    {
+      "km": 3.8,
+      "elev": 1339
+    },
+    {
+      "km": 4.1,
+      "elev": 1301
+    },
+    {
+      "km": 4.5,
+      "elev": 1284
+    },
+    {
+      "km": 4.9,
+      "elev": 1275
+    },
+    {
+      "km": 5,
+      "elev": 1273
+    }
+  ]
+}

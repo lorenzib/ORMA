@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-valli-piazza-ai-lecci",
   "name": "Valli to Piazza ai Lecci",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:47:45.725Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.749Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 359329,
@@ -233,7 +233,7 @@
       "label": "Valli to Piazza ai Lecci safety information",
       "url": "safety.json",
       "bytes": 1565,
-      "sha256": "1e056ff6b89aec5b8e2d6745d034441cf6623f4b555280e01b691fd192b05445"
+      "sha256": "82d5bd76cca6ebc7ff8d1302ed832de1e9905b76e2fe7e264648e26d98d059f5"
     }
   ]
 }

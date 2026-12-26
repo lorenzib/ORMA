@@ -1406,11 +1406,6 @@
       "noSunShare": 0,
       "points": 18
     },
-    "apennines-appecano-sella-di-appecano-679": {
-      "hours": 1.6,
-      "noSunShare": 0.4,
-      "points": 20
-    },
     "apennines-avacelli-case-brega-141": {
       "hours": 6.1,
       "noSunShare": 0,
@@ -1479,16 +1474,6 @@
     "apennines-cacciano-monte-maggio-125": {
       "hours": 6.5,
       "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-calcina-costa-campalto-251f": {
-      "hours": 6.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-calvi-dell-umbria-valle-saglianese-642": {
-      "hours": 7.2,
-      "noSunShare": 0.1,
       "points": 20
     },
     "apennines-caminata-boselli-gavi-163a": {
@@ -1571,11 +1556,6 @@
       "noSunShare": 0,
       "points": 19
     },
-    "apennines-casale-di-scopoli-collelungo-370a": {
-      "hours": 5,
-      "noSunShare": 0.2,
-      "points": 20
-    },
     "apennines-casarocco-piano-del-sasso-270c": {
       "hours": 4.7,
       "noSunShare": 0.2,
@@ -1626,11 +1606,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-cerreto-di-spoleto-round-508": {
-      "hours": 5.2,
-      "noSunShare": 0.05,
-      "points": 20
-    },
     "apennines-cerreto-laghi-round-15917036": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -1638,26 +1613,6 @@
     },
     "apennines-cesana-bassa-san-lazzaro-342": {
       "hours": 7.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-cesi-carsulae-672": {
-      "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-cesi-le-prata-673": {
-      "hours": 7.8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-cesi-monte-torre-maggiore-674": {
-      "hours": 8,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-cesi-sant-erasmo-674a": {
-      "hours": 8.1,
       "noSunShare": 0,
       "points": 20
     },
@@ -1766,16 +1721,6 @@
       "noSunShare": 0.21,
       "points": 19
     },
-    "apennines-collattoni-piani-lacci-331": {
-      "hours": 6.3,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-collicello-round-725": {
-      "hours": 7.3,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-croce-di-petrella-poncema-624a": {
       "hours": 7.6,
       "noSunShare": 0,
@@ -1846,16 +1791,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-fortilizio-dei-mulini-forcella-di-castelmonte-406": {
-      "hours": 6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-gavelli-poggiodomo-537": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-genga-passo-di-monte-frasassi-121": {
       "hours": 6.3,
       "noSunShare": 0,
@@ -1863,11 +1798,6 @@
     },
     "apennines-gola-della-rossa-valico-colle-di-cupi-107a": {
       "hours": 6.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-i-cappuccini-patrico-410": {
-      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2006,11 +1936,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "apennines-montecchio-santa-restituta-745": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-montese-mingolino-di-sopra-440a": {
       "hours": 7.1,
       "noSunShare": 0.1,
@@ -2081,11 +2006,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-passo-cattivo-spina-nuova-417": {
-      "hours": 6.8,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-passo-serre-ca-d-albino-451": {
       "hours": 1.9,
       "noSunShare": 0.5,
@@ -2098,11 +2018,6 @@
     },
     "apennines-pellegrino-parmense-monte-santa-cristina-804": {
       "hours": 7.6,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-pettino-casette-brunette-372": {
-      "hours": 7,
       "noSunShare": 0,
       "points": 20
     },
@@ -2136,16 +2051,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-poggio-croce-di-san-valentino-646": {
-      "hours": 7.7,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-poggio-lavarino-monte-acquasalce-685": {
-      "hours": 7.4,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-poggio-san-vicino-vigne-178b": {
       "hours": 6.5,
       "noSunShare": 0,
@@ -2173,11 +2078,6 @@
     },
     "apennines-prima-cappelluccia-sant-ubaldo-257": {
       "hours": 8.2,
-      "noSunShare": 0,
-      "points": 20
-    },
-    "apennines-rasenna-lago-del-vigi-587": {
-      "hours": 6.6,
       "noSunShare": 0,
       "points": 20
     },
@@ -2316,11 +2216,6 @@
       "noSunShare": 0.1,
       "points": 20
     },
-    "apennines-santa-restituta-macchie-730": {
-      "hours": 6.5,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-santa-sofia-chiesa-di-san-giovanni-battista-in-camposonaldo-277": {
       "hours": 7.9,
       "noSunShare": 0,
@@ -2339,11 +2234,6 @@
     "apennines-savini-round-vbt13": {
       "hours": 5.5,
       "noSunShare": 0.05,
-      "points": 20
-    },
-    "apennines-scheggino-sant-anatolia-di-narco-550": {
-      "hours": 5.3,
-      "noSunShare": 0,
       "points": 20
     },
     "apennines-seggio-round-b20": {
@@ -2386,11 +2276,6 @@
       "noSunShare": 0,
       "points": 20
     },
-    "apennines-trevi-lago-delle-vecchie-375": {
-      "hours": 7,
-      "noSunShare": 0,
-      "points": 20
-    },
     "apennines-tugo-monte-valoria-733": {
       "hours": 6.6,
       "noSunShare": 0,
@@ -2420,16 +2305,6 @@
       "hours": 6.6,
       "noSunShare": 0,
       "points": 20
-    },
-    "apennines-vasciano-croce-di-san-valentino-637": {
-      "hours": 2.8,
-      "noSunShare": 0.3,
-      "points": 20
-    },
-    "apennines-vasciano-monumento-ai-caduti-partigiani-638": {
-      "hours": 3.5,
-      "noSunShare": 0.32,
-      "points": 19
     },
     "apennines-verano-san-lorenzo-155": {
       "hours": 5.3,

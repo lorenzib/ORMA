@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Le Mulina, where path 602 starts": "Le Mulina, dove parte il sentiero 602",
   "Route map of Le Mulina to Sella degli Scollini: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Mulina alla Sella degli Scollini: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Le Mulina. Path 602 starts here: follow its red and white waymarks.": "Parti da Le Mulina. Il sentiero 602 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 602 to Sella degli Scollini. Come back the same way.": "Segui i segnavia del sentiero 602 fino alla Sella degli Scollini. Torna per la stessa via.",
   "Path 602 waymarks from Le Mulina; Sella degli Scollini; back the same way.": "Segnavia del sentiero 602 da Le Mulina; Sella degli Scollini; ritorno per la stessa via.",

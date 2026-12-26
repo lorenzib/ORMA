@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "haute-savoie-le-hameau-de-flaine-tour-de-l-arbaron",
   "name": "Tour de l'Arbaron",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T17:12:38.529Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.437Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 422419,
+  "packageBytes": 422420,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.00125,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Tour de l'Arbaron safety information",
       "url": "safety.json",
-      "bytes": 2366,
-      "sha256": "c4d47247af44c5295b4f4f3a202272b63202cd4bdc81f0fd0362d481a1b074bd"
+      "bytes": 2367,
+      "sha256": "ed8532df5574902743486e5a9e8c6274a471af4e139f002d5486a78485e0548b"
     }
   ]
 }

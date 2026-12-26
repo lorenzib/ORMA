@@ -28,7 +28,7 @@
    "track": 843,
    "T2": 1768
   },
-  "shade": 23,
+  "shade": 17,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -49,7 +49,8 @@
   "parkNames": [],
   "pageName": "705: Prato Spilla – Percorso 711C",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-lagoni-rocca-pumaccioletto",
@@ -79,7 +80,7 @@
   "ground": {
    "path": 1774
   },
-  "shade": 93,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -100,7 +101,8 @@
   "parkNames": [],
   "pageName": "711A: Lagoni – Rocca Pumaccioletto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-prato-spilla-lago-verdarolo",
@@ -129,7 +131,7 @@
   "ground": {
    "track": 1569
   },
-  "shade": 100,
+  "shade": 94,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -150,7 +152,8 @@
   "pageName": "701: Strada di Prato Spilla – Lago Verdarolo",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano - Sezione di Parma - solo il tratto entro i confini del Parco Nazionale dell’Appennino Tosco Emiliano",
-  "slug": "prato-spilla-to-lago-verdarolo"
+  "slug": "prato-spilla-to-lago-verdarolo",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-connio-delle-cascine-monte-oramara",
@@ -182,7 +185,7 @@
    "T2": 2904,
    "path": 2064
   },
-  "shade": 99,
+  "shade": 90,
   "via": [
    "Monte Oramara"
   ],
@@ -205,7 +208,8 @@
   "parkNames": [],
   "pageName": "131: Connio delle Cascine – Percorso Fie Palla Gialla",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-casale-le-piane",
@@ -236,7 +240,7 @@
    "path": 987,
    "lane": 4
   },
-  "shade": 98,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -257,7 +261,8 @@
   "parkNames": [],
   "pageName": "135A: Casale – Le Piane",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-cappelletta-di-pej-pej",
@@ -288,7 +293,7 @@
    "track": 237,
    "path": 861
   },
-  "shade": 79,
+  "shade": 50,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -309,7 +314,8 @@
   "parkNames": [],
   "pageName": "121A: Cappelletta di Pej – Pej",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-torrio-pietre-sorelle",
@@ -340,7 +346,7 @@
    "path": 204,
    "lane": 279
   },
-  "shade": 88,
+  "shade": 71,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -361,7 +367,8 @@
   "parkNames": [],
   "pageName": "107A: Torrio – Percorso 107",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-ravezza-monte-torletto",
@@ -392,7 +399,7 @@
    "track": 2912,
    "lane": 1185
   },
-  "shade": 90,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -413,7 +420,8 @@
   "parkNames": [],
   "pageName": "855: Percorso 855A – Ravezza",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-zalloni-foce-tre-confini",
@@ -450,7 +458,7 @@
    "path": 3671,
    "T2": 3671
   },
-  "shade": 99,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -471,7 +479,8 @@
   "parkNames": [],
   "pageName": "847: Zalloni – Foce Tre Confini",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-case-carlinetti-monte-croce-di-ferro",
@@ -501,7 +510,7 @@
    "lane": 462,
    "track": 2897
   },
-  "shade": 90,
+  "shade": 66,
   "via": [
    "Case Vighen",
    "Monte Croce di Ferro di sotto (Percorso 00)"
@@ -525,7 +534,8 @@
   "parkNames": [],
   "pageName": "833C: Case Carlinetti – Monte Croce di Ferro di sotto (Percorso 00)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-case-vighen-pian-del-lago",
@@ -555,7 +565,7 @@
    "track": 1679,
    "path": 1409
   },
-  "shade": 100,
+  "shade": 98,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -576,7 +586,8 @@
   "parkNames": [],
   "pageName": "833D: Case Vighen – Pian del Lago (Percorso 833)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-san-pietro-il-poggio",
@@ -607,7 +618,7 @@
    "path": 2454,
    "track": 955
   },
-  "shade": 84,
+  "shade": 59,
   "via": [
    "Caffararaccia Sud"
   ],
@@ -630,7 +641,8 @@
   "parkNames": [],
   "pageName": "851A: San Pietro (Chiesa) – Pradetto Est",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-perotti-lago-moo",
@@ -662,7 +674,7 @@
    "track": 3902,
    "unpaved": 88
   },
-  "shade": 84,
+  "shade": 75,
   "via": [
    "Rocca"
   ],
@@ -685,7 +697,8 @@
   "parkNames": [],
   "pageName": "023: Perotti – Lago Moo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-la-rocca-cerri",
@@ -717,7 +730,7 @@
    "track": 352,
    "path": 183
   },
-  "shade": 77,
+  "shade": 73,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -738,7 +751,8 @@
   "parkNames": [],
   "pageName": "023A: La Rocca – Percorso 023",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-lagobisione-loop",
@@ -768,7 +782,7 @@
    "lane": 513,
    "path": 2117
   },
-  "shade": 92,
+  "shade": 81,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -789,7 +803,8 @@
   "pageName": "149: Lagobisione – Lagobisione",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "lagobisione-to-pianelli"
+  "slug": "lagobisione-to-pianelli",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-teruzzi-colle-il-castellaccio",
@@ -821,7 +836,7 @@
    "T2": 1347,
    "path": 811
   },
-  "shade": 91,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -842,7 +857,8 @@
   "parkNames": [],
   "pageName": "905: Teruzzi – Colle il Castellaccio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-vezzolacca-monte-lucchi",
@@ -872,7 +888,7 @@
    "lane": 480,
    "track": 1062
   },
-  "shade": 73,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -893,7 +909,8 @@
   "parkNames": [],
   "pageName": "927: Vezzolacca – Percorso 925",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-carpaneto-la-cala",
@@ -924,7 +941,7 @@
    "lane": 139,
    "track": 6661
   },
-  "shade": 96,
+  "shade": 79,
   "via": [
    "Riola",
    "San Bernardo"
@@ -948,7 +965,8 @@
   "parkNames": [],
   "pageName": "833A: La Cala’ – Carpaneto (percorso 833)",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-castello-di-ravarano-loop",
@@ -979,7 +997,7 @@
    "track": 4563,
    "path": 680
   },
-  "shade": 100,
+  "shade": 83,
   "via": [
    "San Biagio",
    "Monte Scaletta"
@@ -1003,7 +1021,8 @@
   "parkNames": [],
   "pageName": "770: Castello di Ravarano – Castello di Ravarano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-agna-monte-caio",
@@ -1041,7 +1060,7 @@
    "footway": 73,
    "path": 876
   },
-  "shade": 89,
+  "shade": 77,
   "via": [
    "Monte Nocellara"
   ],
@@ -1064,7 +1083,8 @@
   "parkNames": [],
   "pageName": "737A: Agna – Monte Caio",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-sommogroppo-san-matteo",
@@ -1095,7 +1115,7 @@
    "track": 1712,
    "path": 1772
   },
-  "shade": 88,
+  "shade": 71,
   "via": [
    "San Matteo"
   ],
@@ -1118,7 +1138,8 @@
   "parkNames": [],
   "pageName": "753: Sommogroppo – Percorso 737",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-schia-monte-caio",
@@ -1154,7 +1175,7 @@
    "track": 1563,
    "path": 1285
   },
-  "shade": 94,
+  "shade": 59,
   "via": [
    "Strada comunale Monte Caio"
   ],
@@ -1178,7 +1199,8 @@
   "pageName": "732: Monte Caio – Strada Comunale Musiara Sup. Schia",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "itName": "Dalla Strada Monte Caio al Monte Caio"
+  "itName": "Dalla Strada Monte Caio al Monte Caio",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-caneso-monte-orocco",
@@ -1209,7 +1231,7 @@
    "track": 1184,
    "path": 1956
   },
-  "shade": 75,
+  "shade": 63,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1230,7 +1252,8 @@
   "parkNames": [],
   "pageName": "827B: Caneso – Monte Orocco",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-ferriere-lago-bino",
@@ -1262,7 +1285,7 @@
    "path": 1672,
    "T2": 1255
   },
-  "shade": 67,
+  "shade": 50,
   "via": [
    "Canadello",
    "Lago Moo"
@@ -1286,7 +1309,8 @@
   "parkNames": [],
   "pageName": "021: Ferriere – Lago Bino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-bocchetta-di-sette-sorelle-monte-costaccia",
@@ -1317,7 +1341,7 @@
    "path": 842,
    "track": 168
   },
-  "shade": 100,
+  "shade": 90,
   "via": [
    "Monte Costaccia"
   ],
@@ -1340,7 +1364,8 @@
   "parkNames": [],
   "pageName": "923A: Percorso 923 – Strada della Bocchetta",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-case-ughi-monte-milano",
@@ -1370,7 +1395,7 @@
   "ground": {
    "track": 2720
   },
-  "shade": 29,
+  "shade": 42,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1391,7 +1416,8 @@
   "parkNames": [],
   "pageName": "VLA: Case Ughi – Monte Milano",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-case-gelana-carniglia",
@@ -1422,7 +1448,7 @@
    "track": 1313,
    "lane": 113
   },
-  "shade": 97,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1443,7 +1469,8 @@
   "parkNames": [],
   "pageName": "827C: Gelana (Percorso 827) – Carniglia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-vico-scurano",
@@ -1473,7 +1500,7 @@
    "lane": 672,
    "track": 2763
   },
-  "shade": 66,
+  "shade": 50,
   "via": [
    "Percoro 757A",
    "Quinzo"
@@ -1497,7 +1524,8 @@
   "parkNames": [],
   "pageName": "757: Vico di Mediano – Scurano Mercato",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-pineta-di-scurano-monte-castellaro",
@@ -1529,7 +1557,7 @@
    "lane": 578,
    "track": 1017
   },
-  "shade": 97,
+  "shade": 81,
   "via": [
    "Case Mariani",
    "Ruzzano"
@@ -1553,7 +1581,8 @@
   "parkNames": [],
   "pageName": "762B: Pineta di Scurano – Percorso 762A",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-ca-caroti-borlino",
@@ -1583,7 +1612,7 @@
    "path": 775,
    "track": 799
   },
-  "shade": 75,
+  "shade": 73,
   "via": [
    "Percorso 765A"
   ],
@@ -1606,7 +1635,8 @@
   "parkNames": [],
   "pageName": "765: Ca’ Caroti – Borlino",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-bardi-boioni",
@@ -1637,7 +1667,7 @@
    "track": 97,
    "lane": 228
   },
-  "shade": 84,
+  "shade": 64,
   "via": [
    "Pianelli"
   ],
@@ -1660,7 +1690,8 @@
   "parkNames": [],
   "pageName": "803H: Piazza Vittoria, Bardi – Boioni",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-selvola-rocchetta-di-selvola",
@@ -1690,7 +1721,7 @@
    "track": 981,
    "lane": 468
   },
-  "shade": 81,
+  "shade": 56,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1711,7 +1742,8 @@
   "parkNames": [],
   "pageName": "821D: Selvola – Rocchetta di Selvola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-signatico-monte-montagnana",
@@ -1741,7 +1773,7 @@
    "track": 3050,
    "path": 436
   },
-  "shade": 71,
+  "shade": 55,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1762,7 +1794,8 @@
   "parkNames": [],
   "pageName": "746: Signatico – Monte Montagnana",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-costa-dei-cerri-tollarolo",
@@ -1793,7 +1826,7 @@
    "track": 431,
    "lane": 201
   },
-  "shade": 76,
+  "shade": 58,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1814,7 +1847,8 @@
   "parkNames": [],
   "pageName": "825E: Costa dei Cerri – Tollarolo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-compiano-sambuceto",
@@ -1850,7 +1884,7 @@
    "track": 2425,
    "path": 196
   },
-  "shade": 59,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1871,7 +1905,8 @@
   "parkNames": [],
   "pageName": "815B: Compiano – Sambuceto",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-porcigatone-costa-dei-rossi",
@@ -1904,7 +1939,7 @@
    "track": 723,
    "unpaved": 694
   },
-  "shade": 87,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1925,7 +1960,8 @@
   "parkNames": [],
   "pageName": "840B: porcigatone chiesa – costa dei rossi",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-casale-di-tornolo-casoni",
@@ -1957,7 +1993,7 @@
    "path": 377,
    "footway": 223
   },
-  "shade": 77,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -1978,7 +2014,8 @@
   "parkNames": [],
   "pageName": "857: Casale di Tornolo – Strada delle Ferdane",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-vanini-passo-di-pian-pintardo",
@@ -2009,7 +2046,7 @@
    "path": 976,
    "track": 2512
   },
-  "shade": 98,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2030,7 +2067,8 @@
   "parkNames": [],
   "pageName": "857B: Vanini – Passo di Pian Pintardo",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-alpe-mulini-della-sissuola",
@@ -2061,7 +2099,7 @@
    "track": 32,
    "lane": 51
   },
-  "shade": 96,
+  "shade": 92,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2082,7 +2120,8 @@
   "parkNames": [],
   "pageName": "827D: Alpe – mulini della Sissuola",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-prato-piccolo-pietre-scagliose",
@@ -2113,7 +2152,7 @@
    "T2": 207,
    "path": 815
   },
-  "shade": 94,
+  "shade": 92,
   "via": [
    "Prato Piccolo"
   ],
@@ -2136,7 +2175,8 @@
   "parkNames": [],
   "pageName": "821F: Prato Piccolo (sud) – Pietre Scagliose",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Emilia-Romagna, AGEA 2020) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-fontanigorda-bosco-delle-fate",
@@ -2174,7 +2214,7 @@
    "track": 37,
    "unpaved": 115
   },
-  "shade": 92,
+  "shade": 75,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -2196,7 +2236,8 @@
   "pageName": "226: Fontanigorda – Bosco delle Fate",
   "more": [],
   "itName": "Da Fontanigorda al Bosco delle Fate",
-  "keeperBy": "dal Comune di Fontanigorda"
+  "keeperBy": "dal Comune di Fontanigorda",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "emilia-osm-passo-della-forcella-passo-delle-lame",
@@ -2227,7 +2268,7 @@
    "path": 6801,
    "T2": 6801
   },
-  "shade": 96,
+  "shade": 86,
   "via": [],
   "seq": [
    "Passo del Bozale",
@@ -2254,6 +2295,7 @@
   "parkNames": [],
   "pageName": "AV32: Passo della Forcella – Passo delle Lame",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Liguria, 2019) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

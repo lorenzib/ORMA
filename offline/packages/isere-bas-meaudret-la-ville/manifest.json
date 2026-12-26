@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-bas-meaudret-la-ville",
   "name": "La Ville from Bas Méaudret",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:19:26.679Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.137Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 514109,
+  "packageBytes": 514035,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.08304,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Ville from Bas Méaudret safety information",
       "url": "safety.json",
-      "bytes": 1688,
-      "sha256": "b26392e1e0aa048013854e4f94ec1841d8c8224035fa4f06971018233609ae1e"
+      "bytes": 1614,
+      "sha256": "5d8770f597fb108983d2e66ea167efb0287b204c0cc75abd81253be4be9a52f1"
     }
   ]
 }

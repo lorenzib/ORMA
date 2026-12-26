@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-sous-le-col-les-soufflets",
   "name": "Les Soufflets from Sous le Col",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:17:40.660Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.939Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 299260,
+  "packageBytes": 299261,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.65986,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Soufflets from Sous le Col safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "00859e0fc3e8ee4ef89bfa161f2a9ed4cbedc9b03e4e99414ef9ab35b423fe82"
+      "bytes": 1694,
+      "sha256": "eabf1f84bc6b8d0ca42fd1176c6669f16bd77b7875df06dff8ac66c0822a4b04"
     }
   ]
 }

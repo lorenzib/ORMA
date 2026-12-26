@@ -10,7 +10,7 @@
     "highestPointM": 1208,
     "expectedDuration": "5 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 65
+    "shadePercent": 23
   },
   "trailhead": {
     "lat": 44.02244,
@@ -21,6 +21,7 @@
   "cautions": [
     "About 2.0 km of path 119 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +45,7 @@
     "Levigliani to Foce di Mosceta": "Da Levigliani alla Foce di Mosceta",
     "Levigliani, where path 119 starts": "Levigliani, dove parte il sentiero 119",
     "About 2.0 km of path 119 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,0 km del sentiero 119 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

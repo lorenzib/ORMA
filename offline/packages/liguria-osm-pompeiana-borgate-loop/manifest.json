@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-pompeiana-borgate-loop",
   "name": "Hamlets loop from Pompeiana",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:16:00.667Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.876Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 660998,
+  "packageBytes": 661351,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.84653,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Hamlets loop from Pompeiana safety information",
       "url": "safety.json",
-      "bytes": 1886,
-      "sha256": "87e7df647fb23905763788e64b00f2f5c1e1622c3b3e93f70e8a4723cdc31e6c"
+      "bytes": 2239,
+      "sha256": "bef50f0b79628c6590bb820a72f606baa76a79b1ea69d0a54002009c7c9d7c4f"
     }
   ]
 }

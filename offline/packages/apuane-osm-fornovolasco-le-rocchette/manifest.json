@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-fornovolasco-le-rocchette",
   "name": "Fornovolasco to Le Rocchette",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:42:46.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.622Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 432861,
@@ -233,7 +233,7 @@
       "label": "Fornovolasco to Le Rocchette safety information",
       "url": "safety.json",
       "bytes": 1592,
-      "sha256": "a1f59cc24339989eec209ddd1d21e1daa7aaa755cd3c7d77f6ca2734c252c9ef"
+      "sha256": "0b04da3f62d2d4a4d87dc781b6c84181da26ee18c441121ebe92e2a4376d06cf"
     }
   ]
 }

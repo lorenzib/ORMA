@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-bourg-menu-serre-de-la-terre",
   "name": "Serre de la Terre from Bourg Menu",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:06:05.042Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.486Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 232067,
+  "packageBytes": 232068,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.9391,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Serre de la Terre from Bourg Menu safety information",
       "url": "safety.json",
-      "bytes": 1937,
-      "sha256": "0ac4a75801763e8a077bc71be3b80085f5e95cdd581a1132baae1fbd43c37afc"
+      "bytes": 1938,
+      "sha256": "0435739009133749ab097ed84eacd074735c07ad3484caa788ba385538db8555"
     }
   ]
 }

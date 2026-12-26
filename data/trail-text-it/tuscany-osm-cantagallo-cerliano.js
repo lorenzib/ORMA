@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Cantagallo, where path 436 starts": "Cantagallo, dove parte il sentiero 436",
   "Small stream tumbling between mossy boulders and fallen branches": "Piccolo ruscello che scende tra massi coperti di muschio e rami caduti",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Cantagallo. Path 436 starts here: follow its red and white waymarks.": "Parti da Cantagallo. Il sentiero 436 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 436 to Cerliano. Come back the same way.": "Segui i segnavia del sentiero 436 fino a Cerliano. Torna per la stessa via.",
   "Path 436 waymarks from Cantagallo; Cerliano; back the same way.": "Segnavia del sentiero 436 da Cantagallo; Cerliano; ritorno per la stessa via.",

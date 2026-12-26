@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "trailId": "savoie-les-chapelles-les-batteries",
+  "distanceKm": 2.9,
+  "ascentM": 206,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 504
+    },
+    {
+      "km": 0.2,
+      "elev": 537
+    },
+    {
+      "km": 0.4,
+      "elev": 591
+    },
+    {
+      "km": 0.7,
+      "elev": 613
+    },
+    {
+      "km": 0.9,
+      "elev": 640
+    },
+    {
+      "km": 1.1,
+      "elev": 663
+    },
+    {
+      "km": 1.3,
+      "elev": 697
+    },
+    {
+      "km": 1.4,
+      "elev": 715
+    },
+    {
+      "km": 1.5,
+      "elev": 702
+    },
+    {
+      "km": 1.8,
+      "elev": 666
+    },
+    {
+      "km": 2,
+      "elev": 643
+    },
+    {
+      "km": 2.2,
+      "elev": 614
+    },
+    {
+      "km": 2.4,
+      "elev": 592
+    },
+    {
+      "km": 2.6,
+      "elev": 538
+    },
+    {
+      "km": 2.9,
+      "elev": 508
+    }
+  ]
+}

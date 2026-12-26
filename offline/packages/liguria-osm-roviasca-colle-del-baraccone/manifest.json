@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-roviasca-colle-del-baraccone",
   "name": "Roviasca to Colle del Baraccone",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T10:39:33.536Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.406Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 573507,
@@ -233,7 +233,7 @@
       "label": "Roviasca to Colle del Baraccone safety information",
       "url": "safety.json",
       "bytes": 1580,
-      "sha256": "d9308f80d54e4639f2826731bdbe6484984d7030d43fae897bbec7c1f3d76458"
+      "sha256": "908b59e2fcaa536f58f3ae3f81c806612a1940270fa2aeba85e87a432deed03c"
     }
   ]
 }

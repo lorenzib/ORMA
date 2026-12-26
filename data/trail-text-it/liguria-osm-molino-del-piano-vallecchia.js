@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Molino del Piano, where path 302 starts": "Molino del Piano, dove parte il sentiero 302",
   "An old humpbacked stone bridge over a grassy stream bed among trees": "Un vecchio ponte di pietra a schiena d’asino sopra un greto erboso tra gli alberi",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Molino del Piano. Path 302 starts here: follow its red and white waymarks.": "Parti da Molino del Piano. Il sentiero 302 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 302 to Vallecchia. Come back the same way.": "Segui i segnavia del sentiero 302 fino a Vallecchia. Torna per la stessa via.",
   "Path 302 waymarks from Molino del Piano; Vallecchia; back the same way.": "Segnavia del sentiero 302 da Molino del Piano; Vallecchia; ritorno per la stessa via.",

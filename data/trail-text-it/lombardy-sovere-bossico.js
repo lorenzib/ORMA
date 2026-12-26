@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 280 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 280 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Sovere, where waymarked path Q01 starts": "Sovere, dove parte il sentiero Q01",
-  "A wide view over pastures and woods to a lake between mountains": "Un’ampia vista su pascoli e boschi fino a un lago tra le montagne",
+  "Route map of Bossico from Sovere: its line and its climb, drawn by ORMA": "Mappa del percorso Da Sovere a Bossico: il tracciato e la salita, disegnati da ORMA",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Sovere, at about 453 m. The red and white signs for waymarked path Q01 start here.": "Parti da Sovere, a circa 453 m. Qui partono i segnavia bianco-rossi del sentiero Q01.",
   "Follow the signs for waymarked path Q01 to Bossico. Come back the same way.": "Segui i segnavia del sentiero Q01 fino a Bossico. Torna per la stessa via.",
   "Waymarked path Q01 signs at Sovere; Bossico; back the same way.": "Segnavia del sentiero Q01 a Sovere; Bossico; ritorno per la stessa via.",
-  "The Bossico plateau and Lake Iseo from Monte Colombina, near the walk": "L’altopiano di Bossico e il Lago d’Iseo dal Monte Colombina, vicino al percorso"
+  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
 });

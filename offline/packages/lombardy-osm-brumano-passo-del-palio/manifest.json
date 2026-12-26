@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-brumano-passo-del-palio",
   "name": "Brumano to Passo del Palio",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:09:03.277Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.969Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 454424,
@@ -233,7 +233,7 @@
       "label": "Brumano to Passo del Palio safety information",
       "url": "safety.json",
       "bytes": 1735,
-      "sha256": "33fb293da4aa9eb9225d73c2732395a942ef3651ea58c5938ec0d13370b0b4ee"
+      "sha256": "3bb1bd8be552d4f441269c54f0eddaa09ea93ad87c105aa1e71b3d886f3a6ba2"
     }
   ]
 }

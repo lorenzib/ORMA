@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "trailId": "malta-path-555-frido-kordon-hutte",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.4,
+    "ascentM": 448,
+    "highestPointM": 1850,
+    "expectedDuration": "3 h 35 min",
+    "difficulty": "Hard",
+    "shadePercent": 33
+  },
+  "trailhead": {
+    "lat": 46.977194,
+    "lng": 13.510544,
+    "label": "The car park at Maltaberg"
+  },
+  "waypoints": [],
+  "cautions": [
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.",
+    "About 780 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.",
+    "From late autumn to spring the path can hold snow and ice.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-24"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Frido-Kordon-Hütte from Maltaberg": "Frido-Kordon-Hütte da Maltaberg",
+    "The car park at Maltaberg": "Il parcheggio di Maltaberg",
+    "Carinthian law asks for a lead for the whole walk outside villages, all year: keep your dog on it, and carry a muzzle.": "La legge della Carinzia chiede il guinzaglio per tutto il percorso fuori dai paesi, tutto l’anno: tieni il cane al guinzaglio e porta la museruola.",
+    "About 780 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there.": "Circa 780 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto.",
+    "From late autumn to spring the path can hold snow and ice.": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio."
+  }
+}

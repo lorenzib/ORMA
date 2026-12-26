@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Alpe di Cavarzano, where path 425 starts": "Alpe di Cavarzano, dove parte il sentiero 425",
   "Route map of Alpe di Cavarzano to Fonte al Romito: its line and its climb, drawn by ORMA": "Mappa del percorso Da Alpe di Cavarzano alla Fonte al Romito: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Alpe di Cavarzano. Path 425 starts here: follow its red and white waymarks.": "Parti dall’Alpe di Cavarzano. Il sentiero 425 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 425 to Fonte al Romito. Come back the same way.": "Segui i segnavia del sentiero 425 fino alla Fonte al Romito. Torna per la stessa via.",
   "Path 425 waymarks from Alpe di Cavarzano; Fonte al Romito; back the same way.": "Segnavia del sentiero 425 dall’Alpe di Cavarzano; Fonte al Romito; ritorno per la stessa via.",

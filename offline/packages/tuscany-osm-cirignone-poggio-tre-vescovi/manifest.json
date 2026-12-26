@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-cirignone-poggio-tre-vescovi",
   "name": "Cirignone to Poggio Tre Vescovi",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:49:42.561Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.344Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 437568,
@@ -233,7 +233,7 @@
       "label": "Cirignone to Poggio Tre Vescovi safety information",
       "url": "safety.json",
       "bytes": 1575,
-      "sha256": "b8bbf10ee17ef3f6d0816ade935eab2975a1307a06e0b13b54eae8d8828e1384"
+      "sha256": "35437cfd67276c953ead0ef143870349e44845fe05d1e5e9f5fa18f2af5b8673"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-valdipino-ponzo",
   "name": "Valdipino to Ponzò",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T13:16:20.708Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.936Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 351449,
@@ -233,7 +233,7 @@
       "label": "Valdipino to Ponzò safety information",
       "url": "safety.json",
       "bytes": 1568,
-      "sha256": "c2d94ceae579130f97b335110a6a5933ebfbaff1db51206bf03e9c6076e628b9"
+      "sha256": "4c97f27379583ef49abae907243936b0f1a901454a7f4d2eedbf35ad10b9afff"
     }
   ]
 }
