@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "apuane-osm-monzone-alto-il-campaccio",
+  "distanceKm": 5.5,
+  "ascentM": 551,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 305
+    },
+    {
+      "km": 0.4,
+      "elev": 408
+    },
+    {
+      "km": 0.9,
+      "elev": 529
+    },
+    {
+      "km": 1.3,
+      "elev": 603
+    },
+    {
+      "km": 1.7,
+      "elev": 650
+    },
+    {
+      "km": 2.1,
+      "elev": 745
+    },
+    {
+      "km": 2.5,
+      "elev": 805
+    },
+    {
+      "km": 2.8,
+      "elev": 833
+    },
+    {
+      "km": 2.9,
+      "elev": 824
+    },
+    {
+      "km": 3.3,
+      "elev": 792
+    },
+    {
+      "km": 3.7,
+      "elev": 669
+    },
+    {
+      "km": 4.1,
+      "elev": 597
+    },
+    {
+      "km": 4.6,
+      "elev": 535
+    },
+    {
+      "km": 5,
+      "elev": 454
+    },
+    {
+      "km": 5.4,
+      "elev": 320
+    },
+    {
+      "km": 5.5,
+      "elev": 305
+    }
+  ]
+}

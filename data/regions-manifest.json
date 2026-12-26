@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-26T13:26:17.242Z",
+  "generatedAt": "2026-12-26T16:56:57.192Z",
   "regions": {
     "dolomites": {
       "trailCount": 757,
@@ -4060,8 +4060,8 @@
       "optional": []
     },
     "apennines": {
-      "trailCount": 693,
-      "trails": "data/regions/apennines-trails.js?v=3f1eda0de36a",
+      "trailCount": 696,
+      "trails": "data/regions/apennines-trails.js?v=4354c64ddc0b",
       "details": {
         "pnalm-a9-pescasseroli-valle-di-prato-rosso": "data/trail-details/pnalm-a9-pescasseroli-valle-di-prato-rosso.js?v=36baf9fa4eca",
         "pnalm-d3-pescasseroli-macchiarvana": "data/trail-details/pnalm-d3-pescasseroli-macchiarvana.js?v=53d7610914ab",
@@ -4414,7 +4414,7 @@
         "tuscany-osm-san-giusto-spuntone-di-santallago": "data/trail-details/tuscany-osm-san-giusto-spuntone-di-santallago.js?v=39638eeb06dd",
         "tuscany-osm-vorno-monte-zano": "data/trail-details/tuscany-osm-vorno-monte-zano.js?v=7e657ae6161f",
         "tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli": "data/trail-details/tuscany-osm-santa-maria-al-giudice-croce-a-vaccoli.js?v=3264b367b26d",
-        "tuscany-osm-matraia-marlia": "data/trail-details/tuscany-osm-matraia-marlia.js?v=ebfd567c05c9",
+        "tuscany-osm-matraia-marlia": "data/trail-details/tuscany-osm-matraia-marlia.js?v=da34819f1858",
         "tuscany-osm-cerasomma-torre-niccolai": "data/trail-details/tuscany-osm-cerasomma-torre-niccolai.js?v=972abe577665",
         "tuscany-osm-buti-piavola": "data/trail-details/tuscany-osm-buti-piavola.js?v=66f6d6a6129f",
         "tuscany-osm-vorno-campo-di-croce": "data/trail-details/tuscany-osm-vorno-campo-di-croce.js?v=b5c6bdb6e36b",
@@ -4755,7 +4755,10 @@
         "poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419": "data/trail-details/poggio-bustone-osmcai-442-rivodutri-secondo-rifugio-sentiero-cai-419.js?v=a6873de97ea7",
         "amatrice-osmcai-380-ponticello-sp-2-campotosto": "data/trail-details/amatrice-osmcai-380-ponticello-sp-2-campotosto.js?v=1dc06ba9e9e8",
         "amatrice-osmcai-381b-localita-colli": "data/trail-details/amatrice-osmcai-381b-localita-colli.js?v=2f91ed0a03fa",
-        "accumoli-osmcai-390c-forca-san-leonardo": "data/trail-details/accumoli-osmcai-390c-forca-san-leonardo.js?v=4eed165e7115"
+        "accumoli-osmcai-390c-forca-san-leonardo": "data/trail-details/accumoli-osmcai-390c-forca-san-leonardo.js?v=4eed165e7115",
+        "tuscany-osm-petrognano-monte-quercia-del-papa": "data/trail-details/tuscany-osm-petrognano-monte-quercia-del-papa.js?v=c65a929075c7",
+        "apuane-osm-monzone-alto-il-campaccio": "data/trail-details/apuane-osm-monzone-alto-il-campaccio.js?v=e2a4f1741a2e",
+        "apuane-osm-torsana-foce-di-torsana": "data/trail-details/apuane-osm-torsana-foce-di-torsana.js?v=289fbaffda2c"
       },
       "water": "data/regions/apennines-water.geojson",
       "hutsBars": "data/regions/apennines-huts-bars.geojson",
@@ -9845,6 +9848,9 @@
     "amatrice-osmcai-380-ponticello-sp-2-campotosto": "apennines",
     "amatrice-osmcai-381b-localita-colli": "apennines",
     "accumoli-osmcai-390c-forca-san-leonardo": "apennines",
+    "tuscany-osm-petrognano-monte-quercia-del-papa": "apennines",
+    "apuane-osm-monzone-alto-il-campaccio": "apennines",
+    "apuane-osm-torsana-foce-di-torsana": "apennines",
     "provence-barre-de-cuers": "provence",
     "provence-bois-de-cavaillon": "provence",
     "provence-combe-de-curnier": "provence",
@@ -15328,6 +15334,9 @@
     "isere-la-bourgeat-le-naysord": "le-naysord-from-la-bourgeat",
     "isere-les-marceaux-le-vivier": "le-vivier-from-les-marceaux",
     "savoie-la-rochette-sous-le-monthyon": "sous-le-monthyon-from-la-rochette",
+    "tuscany-osm-petrognano-monte-quercia-del-papa": "petrognano-to-monte-quercia-del-papa",
+    "apuane-osm-monzone-alto-il-campaccio": "monzone-alto-to-il-campaccio",
+    "apuane-osm-torsana-foce-di-torsana": "torsana-to-foce-di-torsana",
     "cinque-torri-assisted": "cinque-torri-three-refuges-assisted-circuit"
   },
   "slugToId": {
@@ -20391,6 +20400,9 @@
     "le-naysord-from-la-bourgeat": "isere-la-bourgeat-le-naysord",
     "le-vivier-from-les-marceaux": "isere-les-marceaux-le-vivier",
     "sous-le-monthyon-from-la-rochette": "savoie-la-rochette-sous-le-monthyon",
+    "petrognano-to-monte-quercia-del-papa": "tuscany-osm-petrognano-monte-quercia-del-papa",
+    "monzone-alto-to-il-campaccio": "apuane-osm-monzone-alto-il-campaccio",
+    "torsana-to-foce-di-torsana": "apuane-osm-torsana-foce-di-torsana",
     "cinque-torri-three-refuges-assisted-circuit": "cinque-torri-assisted",
     "en02-le-terroir-de-serpoliere": "osm-12121798",
     "en04-au-fil-de-l-arvan": "osm-12127424",

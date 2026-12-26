@@ -40297,6 +40297,30 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "url": "https://www.openstreetmap.org/relation/5923243",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "06: Petrognano – Monte Quercia del Papa",
+      "quote": "06 · Petrognano – Monte Quercia del Papa · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "url": "https://www.openstreetmap.org/relation/7280834",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "194: Monzone Alto – Il Campaccio",
+      "quote": "194 · Monzone Alto – Il Campaccio · difficoltà E · 2.8 km · salita 632 m · codice LMSA1940",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "url": "https://www.openstreetmap.org/relation/10548120",
+      "publisher": "CAI waymarked paths of the Tuscan mountains (Rete Escursionistica Toscana): the Lunigiana and the Pizzorne above Lucca, as mapped on OpenStreetMap",
+      "name": "108: Torsana – Foce di Torsana",
+      "quote": "108 · Torsana – Foce di Torsana · difficoltà E · codice LMSN1080",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
     }
   }
 }

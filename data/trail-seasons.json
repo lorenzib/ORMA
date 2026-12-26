@@ -6485,6 +6485,18 @@
         "highPoint": 689
       }
     },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "highPoint": 833,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 833
+      }
+    },
     "apuane-osm-palagnana-foce-del-pallone": {
       "highPoint": 1070,
       "snow": {
@@ -6627,6 +6639,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 584
+      }
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "highPoint": 1347,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1347
       }
     },
     "apuane-osm-treschietto-monte-lavacchio": {
@@ -63663,6 +63687,18 @@
         ],
         "likelihood": "likely",
         "highPoint": 1721
+      }
+    },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "highPoint": 735,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 735
       }
     },
     "tuscany-osm-pian-delle-capanne-monte-dei-frati": {

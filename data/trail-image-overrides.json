@@ -7808,6 +7808,23 @@
       }
     },
     {
+      "id": "apuane-osm-monzone-alto-il-campaccio",
+      "approvedReviewId": "commons-apuane-osm-monzone-alto-il-campaccio-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7280834.jpg",
+        "heroImage": "images/trails/osm-7280834.jpg",
+        "imageAlt": "A hill village with a stone bell tower above vineyards and olive trees, under large clouds",
+        "imageCredit": "Mezzana on its hill, near the walk",
+        "imageCreditText": "Mezzana on its hill, near the walk by Hans Hagenaars",
+        "imageCreator": "Hans Hagenaars",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mezzana_-_panoramio_(1).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "apuane-osm-palagnana-foce-del-pallone",
       "approvedReviewId": "commons-apuane-osm-palagnana-foce-del-pallone-on-route",
       "approvedAt": "2026-12-22T12:00:00.000Z",
@@ -7995,6 +8012,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "apuane-osm-torsana-foce-di-torsana",
+      "approvedReviewId": "commons-apuane-osm-torsana-foce-di-torsana-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-10548120.jpg",
+        "heroImage": "images/trails/osm-10548120.jpg",
+        "imageAlt": "Stone houses on a steep hillside beside a wooden fence, with mountain ridges behind under white clouds",
+        "imageCredit": "Torsana, the hamlet where the walk starts",
+        "imageCreditText": "Torsana, the hamlet where the walk starts by Syrio",
+        "imageCreator": "Syrio",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Torsana.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -76878,6 +76912,23 @@
           "name": "Monte Spigolino",
           "metresFromLine": 396
         }
+      }
+    },
+    {
+      "id": "tuscany-osm-petrognano-monte-quercia-del-papa",
+      "approvedReviewId": "commons-tuscany-osm-petrognano-monte-quercia-del-papa-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5923243.jpg",
+        "heroImage": "images/trails/osm-5923243.jpg",
+        "imageAlt": "A cobbled lane between grassy banks and stone walls, leading up to a stone church with a bell tower",
+        "imageCredit": "The church of San Pietro in Petrognano, near the start of the walk",
+        "imageCreditText": "The church of San Pietro in Petrognano, near the start of the walk by Fraefe",
+        "imageCreator": "Fraefe",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Capannori_-_Chiesa_di_San_Pietro_-_2023-09-17_12-54-04_001.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
