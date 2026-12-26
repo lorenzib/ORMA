@@ -25616,6 +25616,81 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "liguria-osm-triora-loop": {
+      "name": "Triora loop",
+      "slug": "triora-loop",
+      "gloss": "a loop on path 130 from Triora, through the woods and open slopes of the Valle Argentina"
+    },
+    "liguria-osm-prato-del-gatto-loop": {
+      "name": "Prato del Gatto loop",
+      "slug": "prato-del-gatto-loop",
+      "gloss": "a loop on path 228 from Prato del Gatto, through the woods and open slopes of the Gorzente lakes"
+    },
+    "liguria-osm-bardineto-monte-subanco": {
+      "name": "Bardineto to Monte Subanco",
+      "slug": "bardineto-to-monte-subanco",
+      "gloss": "path 354C from Bardineto up through the woods and open slopes of the upper Val Bormida to Monte Subanco, and back the same way"
+    },
+    "liguria-osm-faie-prato-rotondo": {
+      "name": "Faie to Prato Rotondo",
+      "slug": "faie-to-prato-rotondo",
+      "gloss": "path 621 from Faie up through the woods and open slopes of the Beigua hills to Prato Rotondo, and back the same way"
+    },
+    "liguria-osm-crociera-di-pino-colle-di-creto": {
+      "name": "Crociera di Pino to Colle di Creto",
+      "slug": "crociera-di-pino-to-colle-di-creto",
+      "gloss": "path 304 from Crociera di Pino up through the woods and open slopes of the hills above Genoa to Colle di Creto, and back the same way"
+    },
+    "liguria-osm-casella-costa-dei-fontanini": {
+      "name": "Casella to Costa dei Fontanini",
+      "slug": "casella-to-costa-dei-fontanini",
+      "gloss": "path 305C from Casella up through the woods and open slopes of the Valle Scrivia to Costa dei Fontanini, and back the same way"
+    },
+    "liguria-osm-magnasco-passo-pre-de-lame": {
+      "name": "Magnasco to Passo Prè de Lame",
+      "slug": "magnasco-to-passo-pre-de-lame",
+      "gloss": "path 351C from Magnasco up through the woods and open slopes of the Val d’Aveto to Passo Prè de Lame, and back the same way"
+    },
+    "liguria-osm-allegrezze-moglia-dell-anguilla": {
+      "name": "Allegrezze to Moglia dell’Anguilla",
+      "slug": "allegrezze-to-moglia-dell-anguilla",
+      "gloss": "path 306 from Allegrezze up through the woods and open slopes of the Val d’Aveto to Moglia dell’Anguilla, and back the same way"
+    },
+    "liguria-osm-sciarborasca-rocche-di-vatterasca": {
+      "name": "Sciarborasca to Rocche di Vatterasca",
+      "slug": "sciarborasca-to-rocche-di-vatterasca",
+      "gloss": "path 150C from Sciarborasca up through the woods and open slopes of the Beigua hills to Rocche di Vatterasca, and back the same way"
+    },
+    "liguria-osm-rocchetta-nervina-case-caussaniglia": {
+      "name": "Rocchetta Nervina to Case Caussaniglia",
+      "slug": "rocchetta-nervina-to-case-caussaniglia",
+      "gloss": "path 156C from Rocchetta Nervina up through the woods and open slopes of the Val Barbaira to Case Caussaniglia, and back the same way"
+    },
+    "liguria-osm-anello-delle-moglie": {
+      "name": "Anello delle Moglie from Lago di Giacopiane",
+      "slug": "anello-delle-moglie-from-lago-di-giacopiane",
+      "gloss": "a loop on path A7 from Lago di Giacopiane, through the woods and open slopes of the Val Sturla"
+    },
+    "liguria-osm-rimessa-passo-del-colletto": {
+      "name": "Rimessa to Passo del Colletto",
+      "slug": "rimessa-to-passo-del-colletto",
+      "gloss": "path 665 from Rimessa up through the woods and open slopes of the coast between Bonassola and Levanto to Passo del Colletto, past Monte Rossola, and back the same way"
+    },
+    "liguria-osm-dolcedo-loop": {
+      "name": "Dolcedo loop",
+      "slug": "dolcedo-loop",
+      "gloss": "a loop on path 220 from Dolcedo, through the woods and open slopes of the Val Prino"
+    },
+    "liguria-osm-minceto-monte-reale": {
+      "name": "Minceto to Monte Reale",
+      "slug": "minceto-to-monte-reale",
+      "gloss": "path 502C from Minceto up through the woods and open slopes of the Valle Scrivia to Monte Reale, and back the same way"
+    },
+    "liguria-osm-castello-di-calizzano-loop": {
+      "name": "Castello di Calizzano loop",
+      "slug": "castello-di-calizzano-loop",
+      "gloss": "a loop on path 362 from Calizzano, through the woods and open slopes of the upper Val Bormida"
     }
   }
 }

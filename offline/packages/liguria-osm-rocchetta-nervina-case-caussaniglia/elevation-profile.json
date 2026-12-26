@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-rocchetta-nervina-case-caussaniglia",
+  "distanceKm": 8,
+  "ascentM": 625,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 244
+    },
+    {
+      "km": 0.6,
+      "elev": 309
+    },
+    {
+      "km": 1.2,
+      "elev": 406
+    },
+    {
+      "km": 1.8,
+      "elev": 468
+    },
+    {
+      "km": 2.4,
+      "elev": 530
+    },
+    {
+      "km": 3,
+      "elev": 626
+    },
+    {
+      "km": 3.7,
+      "elev": 753
+    },
+    {
+      "km": 4,
+      "elev": 844
+    },
+    {
+      "km": 4.2,
+      "elev": 796
+    },
+    {
+      "km": 4.8,
+      "elev": 667
+    },
+    {
+      "km": 5.4,
+      "elev": 550
+    },
+    {
+      "km": 6,
+      "elev": 479
+    },
+    {
+      "km": 6.6,
+      "elev": 432
+    },
+    {
+      "km": 7.2,
+      "elev": 334
+    },
+    {
+      "km": 7.8,
+      "elev": 262
+    },
+    {
+      "km": 8,
+      "elev": 244
+    }
+  ]
+}

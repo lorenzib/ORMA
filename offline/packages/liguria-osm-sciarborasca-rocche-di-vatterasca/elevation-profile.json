@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-sciarborasca-rocche-di-vatterasca",
+  "distanceKm": 9.2,
+  "ascentM": 741,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 209
+    },
+    {
+      "km": 0.7,
+      "elev": 310
+    },
+    {
+      "km": 1.4,
+      "elev": 423
+    },
+    {
+      "km": 2.1,
+      "elev": 549
+    },
+    {
+      "km": 2.8,
+      "elev": 682
+    },
+    {
+      "km": 3.5,
+      "elev": 800
+    },
+    {
+      "km": 4.2,
+      "elev": 903
+    },
+    {
+      "km": 4.6,
+      "elev": 946
+    },
+    {
+      "km": 4.8,
+      "elev": 911
+    },
+    {
+      "km": 5.5,
+      "elev": 805
+    },
+    {
+      "km": 6.2,
+      "elev": 731
+    },
+    {
+      "km": 6.9,
+      "elev": 583
+    },
+    {
+      "km": 7.6,
+      "elev": 461
+    },
+    {
+      "km": 8.3,
+      "elev": 353
+    },
+    {
+      "km": 8.9,
+      "elev": 257
+    },
+    {
+      "km": 9.2,
+      "elev": 209
+    }
+  ]
+}

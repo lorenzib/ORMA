@@ -26104,6 +26104,40 @@
       }
     },
     {
+      "id": "liguria-osm-allegrezze-moglia-dell-anguilla",
+      "approvedReviewId": "commons-liguria-osm-allegrezze-moglia-dell-anguilla-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-936885.jpg",
+        "heroImage": "images/trails/osm-936885.jpg",
+        "imageAlt": "A small white church with a tall bell tower, among trees and houses below a wooded hill",
+        "imageCredit": "The church of Santa Maria Assunta in Allegrezze, where the walk starts",
+        "imageCreditText": "The church of Santa Maria Assunta in Allegrezze, where the walk starts by Davide Papalini",
+        "imageCreator": "Davide Papalini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Allegrezze_(Santo_Stefano_d'Aveto)-panorama_da_provinciale.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-anello-delle-moglie",
+      "approvedReviewId": "commons-liguria-osm-anello-delle-moglie-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-13625564.jpg",
+        "heroImage": "images/trails/osm-13625564.jpg",
+        "imageAlt": "A blue mountain lake below brown and green slopes, with a snow-streaked ridge and white clouds behind",
+        "imageCredit": "Lago di Giacopiane with Monte Aiona behind, from the walk",
+        "imageCreditText": "Lago di Giacopiane with Monte Aiona behind, from the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Nubi_si_addensano_sull'Aiona_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-apricale-perinaldo",
       "approvedReviewId": "commons-liguria-osm-apricale-perinaldo-on-route",
       "approvedAt": "2026-12-20T12:00:00.000Z",
@@ -26238,6 +26272,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bardineto_-_SV.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-bardineto-monte-subanco",
+      "approvedReviewId": "commons-liguria-osm-bardineto-monte-subanco-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7388651.jpg",
+        "heroImage": "images/trails/osm-7388651.jpg",
+        "imageAlt": "A village with red roofs and a white bell tower, below forested hills",
+        "imageCredit": "Bardineto and its wooded hills, from the path",
+        "imageCreditText": "Bardineto and its wooded hills, from the path by N.Longo",
+        "imageCreator": "N.Longo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Panor%C3%A0mma_de_Bardin%C3%AAo_(2).jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -26814,6 +26865,23 @@
       }
     },
     {
+      "id": "liguria-osm-casella-costa-dei-fontanini",
+      "approvedReviewId": "commons-liguria-osm-casella-costa-dei-fontanini-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7361790.jpg",
+        "heroImage": "images/trails/osm-7361790.jpg",
+        "imageAlt": "A small town on a flat valley floor, seen between trees, with low wooded hills behind",
+        "imageCredit": "Casella and the Valle Scrivia, from the path",
+        "imageCreditText": "Casella and the Valle Scrivia, from the path by Al*from*Lig",
+        "imageCreator": "Al*from*Lig",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Casella_GE_panorama.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-castellaro-monte-sette-fontane-loop",
       "approvedReviewId": "orma-route-map-liguria-osm-castellaro-monte-sette-fontane-loop",
       "approvedAt": "2026-12-15T12:00:00.000Z",
@@ -26826,6 +26894,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-castello-di-calizzano-loop",
+      "approvedReviewId": "commons-liguria-osm-castello-di-calizzano-loop-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-16841887.jpg",
+        "heroImage": "images/trails/osm-16841887.jpg",
+        "imageAlt": "Ruined stone walls with a rusty gate on a grassy hill, with trees behind under a pale blue sky",
+        "imageCredit": "The castle ruins above Calizzano, passed by the walk",
+        "imageCreditText": "The castle ruins above Calizzano, passed by the walk by N.Longo",
+        "imageCreator": "N.Longo",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Cast%C3%A9llo_de_Calis%C3%A0n_-_4.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {
@@ -27068,6 +27153,23 @@
       }
     },
     {
+      "id": "liguria-osm-crociera-di-pino-colle-di-creto",
+      "approvedReviewId": "commons-liguria-osm-crociera-di-pino-colle-di-creto-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-3688745.jpg",
+        "heroImage": "images/trails/osm-3688745.jpg",
+        "imageAlt": "Yellow and red houses scattered along a wooded hillside, with leafless woods in front",
+        "imageCredit": "Pino Soprano among the hills above Genoa, near the start of the walk",
+        "imageCreditText": "Pino Soprano among the hills above Genoa, near the start of the walk by Bbruno",
+        "imageCreator": "Bbruno",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Genova_Molassana_Pino_Soprano.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-curlo-passo-della-gava",
       "approvedReviewId": "orma-route-map-liguria-osm-curlo-passo-della-gava",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -27111,6 +27213,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Dolceacqua_1755.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-dolcedo-loop",
+      "approvedReviewId": "commons-liguria-osm-dolcedo-loop-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-15959773.jpg",
+        "heroImage": "images/trails/osm-15959773.jpg",
+        "imageAlt": "A hillside hamlet with red roofs and a church tower, among olive groves and wooded slopes",
+        "imageCredit": "Bellissimi, one of the Dolcedo hamlets the walk passes",
+        "imageCreditText": "Bellissimi, one of the Dolcedo hamlets the walk passes by Paolino291",
+        "imageCreator": "Paolino291",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Bellissimi_di_Dolcedo.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -27173,6 +27292,23 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Pizzo_d%E2%80%99Evigno_Liguria_WikiLovesEarthItaly_2022_six.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-faie-prato-rotondo",
+      "approvedReviewId": "commons-liguria-osm-faie-prato-rotondo-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7420886.jpg",
+        "heroImage": "images/trails/osm-7420886.jpg",
+        "imageAlt": "A long stone building behind fir trees at the edge of a wide meadow, with beech woods behind",
+        "imageCredit": "The meadow and the refuge at Prato Rotondo, where the walk turns back",
+        "imageCreditText": "The meadow and the refuge at Prato Rotondo, where the walk turns back by Superchilum",
+        "imageCreator": "Superchilum",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Prato_Rotondo_01.JPG",
         "imageSourceType": "licensed-source"
       }
     },
@@ -27629,6 +27765,23 @@
       }
     },
     {
+      "id": "liguria-osm-magnasco-passo-pre-de-lame",
+      "approvedReviewId": "commons-liguria-osm-magnasco-passo-pre-de-lame-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-962652.jpg",
+        "heroImage": "images/trails/osm-962652.jpg",
+        "imageAlt": "A village with a church on a green hillside, under steep slopes covered in forest",
+        "imageCredit": "Magnasco, where the walk starts, seen from Villanoce",
+        "imageCreditText": "Magnasco, where the walk starts, seen from Villanoce by Davide Papalini",
+        "imageCreator": "Davide Papalini",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Magnasco_(Rezzoaglio)-panorama_da_Villanoce.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-mallare-colla-di-san-giacomo",
       "approvedReviewId": "orma-route-map-liguria-osm-mallare-colla-di-san-giacomo",
       "approvedAt": "2026-12-11T12:00:00.000Z",
@@ -27687,6 +27840,23 @@
         "imageLicence": "CC BY-SA 3.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Deiva_Marina-Mezzema.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-minceto-monte-reale",
+      "approvedReviewId": "commons-liguria-osm-minceto-monte-reale-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-5528510.jpg",
+        "heroImage": "images/trails/osm-5528510.jpg",
+        "imageAlt": "A stone chapel with a small bell tower and a red bench, on a grassy hilltop under a deep blue sky",
+        "imageCredit": "The chapel of Nostra Signora di Loreto on Monte Reale, where the walk turns back",
+        "imageCreditText": "The chapel of Nostra Signora di Loreto on Monte Reale, where the walk turns back by Dodici Impronte",
+        "imageCreator": "Dodici Impronte",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Ronco_Scrivia_-_Cappella_di_Nostra_Signora_di_Loreto_-_2023-09-30_22-52-31_001.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -28239,6 +28409,23 @@
       }
     },
     {
+      "id": "liguria-osm-prato-del-gatto-loop",
+      "approvedReviewId": "commons-liguria-osm-prato-del-gatto-loop-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7372381.jpg",
+        "heroImage": "images/trails/osm-7372381.jpg",
+        "imageAlt": "A green lake with a small wooded island and a dam, between pines and rocky, scrub-covered hills",
+        "imageCredit": "Lago Bruno, one of the Gorzente lakes, from the walk",
+        "imageCreditText": "Lago Bruno, one of the Gorzente lakes, from the walk by Terensky",
+        "imageCreator": "Terensky",
+        "imageLicence": "CC BY 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:VIsta_sul_Lago_Bruno_-_panoramio.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-priosa-monte-pagliaro",
       "approvedReviewId": "orma-route-map-liguria-osm-priosa-monte-pagliaro",
       "approvedAt": "2026-12-10T20:00:00.000Z",
@@ -28335,6 +28522,40 @@
         "imageLicence": "CC BY-SA 4.0",
         "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
         "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Recco_(Genova).jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-rimessa-passo-del-colletto",
+      "approvedReviewId": "commons-liguria-osm-rimessa-passo-del-colletto-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-4634041.jpg",
+        "heroImage": "images/trails/osm-4634041.jpg",
+        "imageAlt": "A green, rocky-topped hill above a blue bay and a long beach, with pines and olive trees in front",
+        "imageCredit": "Monte Rossola above the bay of Levanto; the walk crosses its top",
+        "imageCreditText": "Monte Rossola above the bay of Levanto; the walk crosses its top by Pampuco",
+        "imageCreator": "Pampuco",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_Rossola_vista_da_est.jpg",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
+      "id": "liguria-osm-rocchetta-nervina-case-caussaniglia",
+      "approvedReviewId": "commons-liguria-osm-rocchetta-nervina-case-caussaniglia-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7587767.jpg",
+        "heroImage": "images/trails/osm-7587767.jpg",
+        "imageAlt": "A clear green river pool between smooth pale rocks, with dense trees behind",
+        "imageCredit": "One of the Rocchetta Nervina pools, near the start of the walk",
+        "imageCreditText": "One of the Rocchetta Nervina pools, near the start of the walk by Einaz80",
+        "imageCreator": "Einaz80",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Laghetti_Rocchetta_Nervina.jpg",
         "imageSourceType": "licensed-source"
       }
     },
@@ -28844,6 +29065,23 @@
       }
     },
     {
+      "id": "liguria-osm-sciarborasca-rocche-di-vatterasca",
+      "approvedReviewId": "commons-liguria-osm-sciarborasca-rocche-di-vatterasca-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7383485.jpg",
+        "heroImage": "images/trails/osm-7383485.jpg",
+        "imageAlt": "A grassy hill with a rocky top and a small cross, with low trees at its foot, under a clear blue sky",
+        "imageCredit": "Monte Sciguello, the rocky top beside the upper part of the walk",
+        "imageCreditText": "Monte Sciguello, the rocky top beside the upper part of the walk by Superchilum",
+        "imageCreator": "Superchilum",
+        "imageLicence": "CC BY-SA 3.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Monte_Sciguello_02.JPG",
+        "imageSourceType": "licensed-source"
+      }
+    },
+    {
       "id": "liguria-osm-sella-rifugio-ciae",
       "approvedReviewId": "orma-route-map-liguria-osm-sella-rifugio-ciae",
       "approvedAt": "2026-12-19T19:00:00.000Z",
@@ -29093,6 +29331,23 @@
         "imageCreator": "ORMA",
         "imageLicence": "ORMA-owned",
         "imageSourceType": "orma-route-map"
+      }
+    },
+    {
+      "id": "liguria-osm-triora-loop",
+      "approvedReviewId": "commons-liguria-osm-triora-loop-on-route",
+      "approvedAt": "2026-12-26T12:00:00.000Z",
+      "fields": {
+        "imageIcon": "images/trails/osm-7103750.jpg",
+        "heroImage": "images/trails/osm-7103750.jpg",
+        "imageAlt": "Houses and olive trees on a green slope, with forested mountains behind under a blue sky",
+        "imageCredit": "The wooded mountains south of Triora, seen from near the walk",
+        "imageCreditText": "The wooded mountains south of Triora, seen from near the walk by Андрей Романенко",
+        "imageCreator": "Андрей Романенко",
+        "imageLicence": "CC BY-SA 4.0",
+        "imageLicenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "imageSourcePage": "https://commons.wikimedia.org/wiki/File:Mountains_to_the_south_of_Triora.jpg",
+        "imageSourceType": "licensed-source"
       }
     },
     {

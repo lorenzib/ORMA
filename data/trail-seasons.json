@@ -22533,6 +22533,32 @@
         "highPoint": 254
       }
     },
+    "liguria-osm-allegrezze-moglia-dell-anguilla": {
+      "highPoint": 1688,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1688
+      }
+    },
+    "liguria-osm-anello-delle-moglie": {
+      "highPoint": 1385,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1385
+      }
+    },
     "liguria-osm-apricale-perinaldo": {
       "highPoint": 368,
       "snow": {
@@ -22627,6 +22653,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 1142
+      }
+    },
+    "liguria-osm-bardineto-monte-subanco": {
+      "highPoint": 971,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 971
       }
     },
     "liguria-osm-bardineto-pianfieno": {
@@ -23061,6 +23099,18 @@
         "highPoint": 779
       }
     },
+    "liguria-osm-casella-costa-dei-fontanini": {
+      "highPoint": 583,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 583
+      }
+    },
     "liguria-osm-castellaro-monte-sette-fontane-loop": {
       "highPoint": 763,
       "snow": {
@@ -23071,6 +23121,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 763
+      }
+    },
+    "liguria-osm-castello-di-calizzano-loop": {
+      "highPoint": 791,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 791
       }
     },
     "liguria-osm-castiglione-chiavarese-santuario-di-velva": {
@@ -23253,6 +23315,18 @@
         "highPoint": 799
       }
     },
+    "liguria-osm-crociera-di-pino-colle-di-creto": {
+      "highPoint": 662,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 662
+      }
+    },
     "liguria-osm-curlo-passo-della-gava": {
       "highPoint": 745,
       "snow": {
@@ -23287,6 +23361,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 734
+      }
+    },
+    "liguria-osm-dolcedo-loop": {
+      "highPoint": 760,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 760
       }
     },
     "liguria-osm-dolcina-alta-costa-secca": {
@@ -23335,6 +23421,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 780
+      }
+    },
+    "liguria-osm-faie-prato-rotondo": {
+      "highPoint": 1113,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1113
       }
     },
     "liguria-osm-fascia-pian-della-cavalla": {
@@ -23673,6 +23771,18 @@
         "highPoint": 421
       }
     },
+    "liguria-osm-magnasco-passo-pre-de-lame": {
+      "highPoint": 1532,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1532
+      }
+    },
     "liguria-osm-mallare-colla-di-san-giacomo": {
       "highPoint": 804,
       "snow": {
@@ -23719,6 +23829,18 @@
         ],
         "likelihood": "occasional",
         "highPoint": 325
+      }
+    },
+    "liguria-osm-minceto-monte-reale": {
+      "highPoint": 853,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 853
       }
     },
     "liguria-osm-molino-del-piano-vallecchia": {
@@ -24129,6 +24251,18 @@
         "highPoint": 708
       }
     },
+    "liguria-osm-prato-del-gatto-loop": {
+      "highPoint": 906,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 906
+      }
+    },
     "liguria-osm-priosa-monte-pagliaro": {
       "highPoint": 1167,
       "snow": {
@@ -24199,6 +24333,30 @@
         ],
         "likelihood": "occasional",
         "highPoint": 479
+      }
+    },
+    "liguria-osm-rimessa-passo-del-colletto": {
+      "highPoint": 532,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 532
+      }
+    },
+    "liguria-osm-rocchetta-nervina-case-caussaniglia": {
+      "highPoint": 844,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 844
       }
     },
     "liguria-osm-romito-magra-san-lorenzo": {
@@ -24577,6 +24735,18 @@
         "highPoint": 539
       }
     },
+    "liguria-osm-sciarborasca-rocche-di-vatterasca": {
+      "highPoint": 946,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 946
+      }
+    },
     "liguria-osm-sella-rifugio-ciae": {
       "highPoint": 721,
       "snow": {
@@ -24767,6 +24937,18 @@
         ],
         "likelihood": "possible",
         "highPoint": 992
+      }
+    },
+    "liguria-osm-triora-loop": {
+      "highPoint": 796,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 796
       }
     },
     "liguria-osm-tuvo-monte-focone": {

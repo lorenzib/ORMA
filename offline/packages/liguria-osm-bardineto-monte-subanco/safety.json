@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-bardineto-monte-subanco",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 6.77,
+    "ascentM": 292,
+    "highestPointM": 971,
+    "expectedDuration": "2 h 30 min",
+    "difficulty": "Hard",
+    "shadePercent": 88
+  },
+  "trailhead": {
+    "lat": 44.188231,
+    "lng": 8.130017,
+    "label": "Bardineto, where path 354C starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "About 2.7 km of path 354C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
+    "The path crosses or briefly follows a road (about 260 m): keep your dog on a short lead there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-26"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Bardineto to Monte Subanco": "Da Bardineto al Monte Subanco",
+    "Bardineto, where path 354C starts": "Bardineto, dove parte il sentiero 354C",
+    "About 2.7 km of path 354C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,7 km del sentiero 354C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
+    "The path crosses or briefly follows a road (about 260 m): keep your dog on a short lead there.": "Il sentiero attraversa o segue per poco una strada (circa 260 m): lì tieni il cane al guinzaglio corto."
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "liguria-osm-rimessa-passo-del-colletto",
+  "distanceKm": 4.3,
+  "ascentM": 409,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 231
+    },
+    {
+      "km": 0.3,
+      "elev": 371
+    },
+    {
+      "km": 0.7,
+      "elev": 446
+    },
+    {
+      "km": 1,
+      "elev": 526
+    },
+    {
+      "km": 1.1,
+      "elev": 532
+    },
+    {
+      "km": 1.3,
+      "elev": 517
+    },
+    {
+      "km": 1.6,
+      "elev": 469
+    },
+    {
+      "km": 2,
+      "elev": 449
+    },
+    {
+      "km": 2.2,
+      "elev": 454
+    },
+    {
+      "km": 2.6,
+      "elev": 459
+    },
+    {
+      "km": 2.9,
+      "elev": 504
+    },
+    {
+      "km": 3.2,
+      "elev": 531
+    },
+    {
+      "km": 3.5,
+      "elev": 480
+    },
+    {
+      "km": 3.8,
+      "elev": 390
+    },
+    {
+      "km": 4.2,
+      "elev": 270
+    },
+    {
+      "km": 4.3,
+      "elev": 231
+    }
+  ]
+}

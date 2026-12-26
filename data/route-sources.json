@@ -40297,6 +40297,126 @@
       "quote": "OpenStreetMap hiking route 14036377 · network lwn",
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "liguria-osm-triora-loop": {
+      "url": "https://www.openstreetmap.org/relation/7103750",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "130: Triora – Triora",
+      "quote": "130 · Triora – Triora · difficoltà T · 5.42 km · tempo 2:00 · codice GIMA13058PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-prato-del-gatto-loop": {
+      "url": "https://www.openstreetmap.org/relation/7372381",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "228: Prato del Gatto – Prato del Gatto",
+      "quote": "228 · Prato del Gatto – Prato del Gatto · difficoltà E · 10.577 km · tempo 5:00 · codice GGEA22828PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-bardineto-monte-subanco": {
+      "url": "https://www.openstreetmap.org/relation/7388651",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "354C: Bardineto – Monte Subanco",
+      "quote": "354C · Bardineto – Monte Subanco · difficoltà E · 4.0 km · salita 271 m · tempo 1:30 · codice GSVA35403CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-faie-prato-rotondo": {
+      "url": "https://www.openstreetmap.org/relation/7420886",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "621: Faie – Prato Rotondo",
+      "quote": "621 · Faie – Prato Rotondo · difficoltà E · 5.584 km · salita 627 m · tempo 2:30 · codice GSVA62106PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-crociera-di-pino-colle-di-creto": {
+      "url": "https://www.openstreetmap.org/relation/3688745",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "304: Crociera di Pino – Colle di Creto",
+      "quote": "304 · Crociera di Pino – Colle di Creto · difficoltà E · 5.449 km · salita 274 m · tempo 1:30 · codice GGEA30422PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-casella-costa-dei-fontanini": {
+      "url": "https://www.openstreetmap.org/relation/7361790",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "305C: Casella – Costa dei Fontanini",
+      "quote": "305C · Casella – Costa dei Fontanini · difficoltà T · 1.571 km · salita 200 m · tempo 0:45 · codice GGEA30515CF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-magnasco-passo-pre-de-lame": {
+      "url": "https://www.openstreetmap.org/relation/962652",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "351C: Magnasco – Passo Prè de Lame",
+      "quote": "351C · Magnasco – Passo Prè de Lame · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-allegrezze-moglia-dell-anguilla": {
+      "url": "https://www.openstreetmap.org/relation/936885",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "306: Allegrezze – Moglia dell’Anguilla",
+      "quote": "306 · Allegrezze – Moglia dell’Anguilla · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-sciarborasca-rocche-di-vatterasca": {
+      "url": "https://www.openstreetmap.org/relation/7383485",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "150C: Sciarborasca – Rocche di Vatterasca",
+      "quote": "150C · Sciarborasca – Rocche di Vatterasca · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-rocchetta-nervina-case-caussaniglia": {
+      "url": "https://www.openstreetmap.org/relation/7587767",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "156C: Rocchetta Nervina – Case Caussaniglia",
+      "quote": "156C · Rocchetta Nervina – Case Caussaniglia · difficoltà E",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-anello-delle-moglie": {
+      "url": "https://www.openstreetmap.org/relation/13625564",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "A7: Lago di Giacopiane – Lago di Giacopiane",
+      "quote": "A7 · Lago di Giacopiane – Lago di Giacopiane · difficoltà E · codice GGEB31912PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-rimessa-passo-del-colletto": {
+      "url": "https://www.openstreetmap.org/relation/4634041",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "665: Rimessa – Passo del Colletto",
+      "quote": "665 · Rimessa – Passo del Colletto · difficoltà E · codice GSPA66561PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-dolcedo-loop": {
+      "url": "https://www.openstreetmap.org/relation/15959773",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "220: Dolcedo – Dolcedo",
+      "quote": "220 · Dolcedo – Dolcedo · difficoltà E · 15.43 km · tempo 5:10 · codice GIMA22038PE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-minceto-monte-reale": {
+      "url": "https://www.openstreetmap.org/relation/5528510",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "502C: Minceto – Monte Reale",
+      "quote": "502C · Minceto – Monte Reale · difficoltà E · codice GGEA50215CE",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
+    },
+    "liguria-osm-castello-di-calizzano-loop": {
+      "url": "https://www.openstreetmap.org/relation/16841887",
+      "publisher": "Regione Liguria, Rete Escursionistica Ligure (REL): waymarked paths kept by the CAI sections, the FIE and the regional parks, as mapped on OpenStreetMap",
+      "name": "362: Calizzano – Calizzano",
+      "quote": "362 · Calizzano – Calizzano · difficoltà T · 1.83 km · salita 140 m · tempo 0:35 · codice GSVA362A8PF",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-26T12:00:00.000Z"
     }
   }
 }
