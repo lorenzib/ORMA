@@ -1,7 +1,7 @@
 // hautes-alpes-pra-de-l-ase-aire-du-grand-pre in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Aire du Grand Pré along through the woods to Pra de l'Ase, and back the same way": "il sentiero segnato da Aire du Grand Pré nel bosco fino al Pra de l'Ase, e ritorno per la stessa via",
-  "The waymarked path from Aire du Grand Pré along through the woods to Pra de l'Ase, and back the same way: 2.7 km there and back with 105 m of climb, about 0 h 55.": "Il sentiero segnato da Aire du Grand Pré nel bosco fino al Pra de l'Ase, e ritorno per la stessa via: 2,7 km andata e ritorno con 105 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Aire du Grand Pré through the woods to Pra de l'Ase, and back the same way": "il sentiero segnato da Aire du Grand Pré nel bosco fino al Pra de l'Ase, e ritorno per la stessa via",
+  "The waymarked path from Aire du Grand Pré through the woods to Pra de l'Ase, and back the same way: 2.7 km there and back with 105 m of climb, about 0 h 55.": "Il sentiero segnato da Aire du Grand Pré nel bosco fino al Pra de l'Ase, e ritorno per la stessa via: 2,7 km andata e ritorno con 105 m di dislivello, circa 0 h 55.",
   "Start at Aire du Grand Pré: 1.3 km and about 53 m up to Pra de l'Ase, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Aire du Grand Pré: 1,3 km e circa 53 m di salita fino al Pra de l'Ase, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

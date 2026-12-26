@@ -1,7 +1,7 @@
 // isere-le-cros-les-fraches in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Cros along through the woods to Les Frâches, and back the same way": "il sentiero segnato da Le Cros nel bosco fino a Les Frâches, e ritorno per la stessa via",
-  "The waymarked path from Le Cros along through the woods to Les Frâches, and back the same way: 4.5 km there and back with 180 m of climb, about 1 h 35.": "Il sentiero segnato da Le Cros nel bosco fino a Les Frâches, e ritorno per la stessa via: 4,5 km andata e ritorno con 180 m di dislivello, circa 1 h 35.",
+  "the waymarked path from Le Cros through the woods to Les Frâches, and back the same way": "il sentiero segnato da Le Cros nel bosco fino a Les Frâches, e ritorno per la stessa via",
+  "The waymarked path from Le Cros through the woods to Les Frâches, and back the same way: 4.5 km there and back with 180 m of climb, about 1 h 35.": "Il sentiero segnato da Le Cros nel bosco fino a Les Frâches, e ritorno per la stessa via: 4,5 km andata e ritorno con 180 m di dislivello, circa 1 h 35.",
   "Start at Le Cros: 2.3 km and about 132 m up to Les Frâches, then the same way back, about 1 h 35 in all, measured by ORMA. Part shaded, part open.": "Parti da Le Cros: 2,3 km e circa 132 m di salita fino a Les Frâches, poi ritorno per la stessa via, circa 1 h 35 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

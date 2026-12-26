@@ -1,7 +1,7 @@
 // savoie-les-cheseaux-les-batteries in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Cheseaux along through woods and clearings to Les Batteries, and back the same way": "il sentiero segnato da Les Cheseaux tra boschi e radure fino a Les Batteries, e ritorno per la stessa via",
-  "The waymarked path from Les Cheseaux along through woods and clearings to Les Batteries, and back the same way: 5.9 km there and back with 205 m of climb, about 2 h.": "Il sentiero segnato da Les Cheseaux tra boschi e radure fino a Les Batteries, e ritorno per la stessa via: 5,9 km andata e ritorno con 205 m di dislivello, circa 2 h.",
+  "the waymarked path from Les Cheseaux through woods and clearings to Les Batteries, and back the same way": "il sentiero segnato da Les Cheseaux tra boschi e radure fino a Les Batteries, e ritorno per la stessa via",
+  "The waymarked path from Les Cheseaux through woods and clearings to Les Batteries, and back the same way: 5.9 km there and back with 205 m of climb, about 2 h.": "Il sentiero segnato da Les Cheseaux tra boschi e radure fino a Les Batteries, e ritorno per la stessa via: 5,9 km andata e ritorno con 205 m di dislivello, circa 2 h.",
   "Start at Les Cheseaux: 3.0 km and about 166 m up to Les Batteries, then the same way back, about 2 h in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Les Cheseaux: 3,0 km e circa 166 m di salita fino a Les Batteries, poi ritorno per la stessa via, circa 2 h in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "The path crosses or follows a road for about 30 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 30 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

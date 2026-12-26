@@ -1,7 +1,7 @@
 // piedmont-palasot-madena in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 919 from Palasot along through woods and clearings past Vernetti to Madena, and back the same way": "il sentiero CAI 919 da Palasot tra boschi e radure passando per Vernetti fino a Madena, e ritorno per la stessa via",
-  "CAI path 919 from Palasot along through woods and clearings past Vernetti to Madena, and back the same way: 6.2 km there and back with 142 m of climb, about 1 h 55.": "Il sentiero CAI 919 da Palasot tra boschi e radure passando per Vernetti fino a Madena, e ritorno per la stessa via: 6,2 km andata e ritorno con 142 m di dislivello, circa 1 h 55.",
+  "CAI path 919 from Palasot through woods and clearings past Vernetti to Madena, and back the same way": "il sentiero CAI 919 da Palasot tra boschi e radure passando per Vernetti fino a Madena, e ritorno per la stessa via",
+  "CAI path 919 from Palasot through woods and clearings past Vernetti to Madena, and back the same way: 6.2 km there and back with 142 m of climb, about 1 h 55.": "Il sentiero CAI 919 da Palasot tra boschi e radure passando per Vernetti fino a Madena, e ritorno per la stessa via: 6,2 km andata e ritorno con 142 m di dislivello, circa 1 h 55.",
   "Start at Palasot: 3.1 km and about 108 m up to Madena, then the same way back, about 1 h 55 in all, measured by ORMA. Part shaded, part open.": "Parti da Palasot: 3,1 km e circa 108 m di salita fino a Madena, poi ritorno per la stessa via, circa 1 h 55 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 33% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

@@ -1,7 +1,7 @@
 // savoie-le-gateau-tanieuvre in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Gâteau along through the woods to Tanieuvre, and back the same way": "il sentiero segnato da Le Gâteau nel bosco fino a Tanieuvre, e ritorno per la stessa via",
-  "The waymarked path from Le Gâteau along through the woods to Tanieuvre, and back the same way: 5.3 km there and back with 193 m of climb, about 1 h 50.": "Il sentiero segnato da Le Gâteau nel bosco fino a Tanieuvre, e ritorno per la stessa via: 5,3 km andata e ritorno con 193 m di dislivello, circa 1 h 50.",
+  "the waymarked path from Le Gâteau through the woods to Tanieuvre, and back the same way": "il sentiero segnato da Le Gâteau nel bosco fino a Tanieuvre, e ritorno per la stessa via",
+  "The waymarked path from Le Gâteau through the woods to Tanieuvre, and back the same way: 5.3 km there and back with 193 m of climb, about 1 h 50.": "Il sentiero segnato da Le Gâteau nel bosco fino a Tanieuvre, e ritorno per la stessa via: 5,3 km andata e ritorno con 193 m di dislivello, circa 1 h 50.",
   "Start at Le Gâteau: 2.7 km and about 98 m up to Tanieuvre, then the same way back, about 1 h 50 in all, measured by ORMA. The top is at about 1,633 m, where snow lies late: a walk for summer and early autumn.": "Parti da Le Gâteau: 2,7 km e circa 98 m di salita fino a Tanieuvre, poi ritorno per la stessa via, circa 1 h 50 in tutto, misurati da ORMA. Il punto più alto è a circa 1.633 m, dove la neve resta a lungo: una camminata per l’estate e l’inizio dell’autunno.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

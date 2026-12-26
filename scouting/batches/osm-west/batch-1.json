@@ -3742,7 +3742,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 56,
+  "shade": 41,
   "lanePct": 4,
   "mainm": 0,
   "trackPct": 0,
@@ -3774,7 +3774,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos (26 December 2026)"
  },
  {
   "rel": 13635345,

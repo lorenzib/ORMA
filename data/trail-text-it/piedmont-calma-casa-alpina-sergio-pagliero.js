@@ -1,7 +1,7 @@
 // piedmont-calma-casa-alpina-sergio-pagliero in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 417A from Calma along through the woods to Casa Alpina Sergio Pagliero, and back the same way": "il sentiero 417A da Calma nel bosco fino alla Casa Alpina Sergio Pagliero, e ritorno per la stessa via",
-  "Waymarked path 417A from Calma along through the woods to Casa Alpina Sergio Pagliero, and back the same way: 6.4 km there and back with 273 m of climb, about 2 h 20.": "Il sentiero 417A da Calma nel bosco fino alla Casa Alpina Sergio Pagliero, e ritorno per la stessa via: 6,4 km andata e ritorno con 273 m di dislivello, circa 2 h 20.",
+  "waymarked path 417A from Calma through the woods to Casa Alpina Sergio Pagliero, and back the same way": "il sentiero 417A da Calma nel bosco fino alla Casa Alpina Sergio Pagliero, e ritorno per la stessa via",
+  "Waymarked path 417A from Calma through the woods to Casa Alpina Sergio Pagliero, and back the same way: 6.4 km there and back with 273 m of climb, about 2 h 20.": "Il sentiero 417A da Calma nel bosco fino alla Casa Alpina Sergio Pagliero, e ritorno per la stessa via: 6,4 km andata e ritorno con 273 m di dislivello, circa 2 h 20.",
   "Start at Calma: 3.2 km and about 144 m up to Casa Alpina Sergio Pagliero, then the same way back, about 2 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Calma: 3,2 km e circa 144 m di salita fino alla Casa Alpina Sergio Pagliero, poi ritorno per la stessa via, circa 2 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

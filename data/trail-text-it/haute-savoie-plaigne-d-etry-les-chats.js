@@ -1,7 +1,7 @@
 // haute-savoie-plaigne-d-etry-les-chats in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Plaigne d'Etry along through the woods to Les Chats, and back the same way": "il sentiero segnato da Plaigne d'Etry nel bosco fino a Les Chats, e ritorno per la stessa via",
-  "The waymarked path from Plaigne d'Etry along through the woods to Les Chats, and back the same way: 5.8 km there and back with 361 m of climb, about 2 h 40.": "Il sentiero segnato da Plaigne d'Etry nel bosco fino a Les Chats, e ritorno per la stessa via: 5,8 km andata e ritorno con 361 m di dislivello, circa 2 h 40.",
+  "the waymarked path from Plaigne d'Etry through the woods to Les Chats, and back the same way": "il sentiero segnato da Plaigne d'Etry nel bosco fino a Les Chats, e ritorno per la stessa via",
+  "The waymarked path from Plaigne d'Etry through the woods to Les Chats, and back the same way: 5.8 km there and back with 361 m of climb, about 2 h 40.": "Il sentiero segnato da Plaigne d'Etry nel bosco fino a Les Chats, e ritorno per la stessa via: 5,8 km andata e ritorno con 361 m di dislivello, circa 2 h 40.",
   "Start at Plaigne d'Etry: 2.9 km and about 219 m up to Les Chats, then the same way back, about 2 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Plaigne d'Etry: 2,9 km e circa 219 m di salita fino a Les Chats, poi ritorno per la stessa via, circa 2 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

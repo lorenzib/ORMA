@@ -1,7 +1,7 @@
 // isere-les-fromages-emile-locatelli in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Fromages along through the woods to Émile Locatelli, and back the same way": "il sentiero segnato da Les Fromages nel bosco fino a Émile Locatelli, e ritorno per la stessa via",
-  "The waymarked path from Les Fromages along through the woods to Émile Locatelli, and back the same way: 3.7 km there and back with 92 m of climb, about 1 h 10.": "Il sentiero segnato da Les Fromages nel bosco fino a Émile Locatelli, e ritorno per la stessa via: 3,7 km andata e ritorno con 92 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Les Fromages through the woods to Émile Locatelli, and back the same way": "il sentiero segnato da Les Fromages nel bosco fino a Émile Locatelli, e ritorno per la stessa via",
+  "The waymarked path from Les Fromages through the woods to Émile Locatelli, and back the same way: 3.7 km there and back with 92 m of climb, about 1 h 10.": "Il sentiero segnato da Les Fromages nel bosco fino a Émile Locatelli, e ritorno per la stessa via: 3,7 km andata e ritorno con 92 m di dislivello, circa 1 h 10.",
   "Start at Les Fromages: 1.8 km and about 77 m up to Émile Locatelli, then the same way back, about 1 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Fromages: 1,8 km e circa 77 m di salita fino a Émile Locatelli, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

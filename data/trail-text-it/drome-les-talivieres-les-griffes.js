@@ -1,7 +1,7 @@
 // drome-les-talivieres-les-griffes in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Talivières along through the woods to Les Griffes, and back the same way": "il sentiero segnato da Les Talivières nel bosco fino a Les Griffes, e ritorno per la stessa via",
-  "The waymarked path from Les Talivières along through the woods to Les Griffes, and back the same way: 2.5 km there and back with 43 m of climb, about 0 h 45.": "Il sentiero segnato da Les Talivières nel bosco fino a Les Griffes, e ritorno per la stessa via: 2,5 km andata e ritorno con 43 m di dislivello, circa 0 h 45.",
+  "the waymarked path from Les Talivières through the woods to Les Griffes, and back the same way": "il sentiero segnato da Les Talivières nel bosco fino a Les Griffes, e ritorno per la stessa via",
+  "The waymarked path from Les Talivières through the woods to Les Griffes, and back the same way: 2.5 km there and back with 43 m of climb, about 0 h 45.": "Il sentiero segnato da Les Talivières nel bosco fino a Les Griffes, e ritorno per la stessa via: 2,5 km andata e ritorno con 43 m di dislivello, circa 0 h 45.",
   "Start at Les Talivières: 1.3 km and about 43 m up to Les Griffes, then the same way back, about 0 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Talivières: 1,3 km e circa 43 m di salita fino a Les Griffes, poi ritorno per la stessa via, circa 0 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

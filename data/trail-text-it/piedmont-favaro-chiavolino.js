@@ -1,7 +1,7 @@
 // piedmont-favaro-chiavolino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path C26 from Favaro along across open slopes and pastures to Chiavolino, and back the same way": "il sentiero C26 da Favaro su pendii aperti e pascoli fino a Chiavolino, e ritorno per la stessa via",
-  "Waymarked path C26 from Favaro along across open slopes and pastures to Chiavolino, and back the same way: 3.0 km there and back with 75 m of climb, about 0 h 55.": "Il sentiero C26 da Favaro su pendii aperti e pascoli fino a Chiavolino, e ritorno per la stessa via: 3,0 km andata e ritorno con 75 m di dislivello, circa 0 h 55.",
+  "waymarked path C26 from Favaro across open slopes and pastures to Chiavolino, and back the same way": "il sentiero C26 da Favaro su pendii aperti e pascoli fino a Chiavolino, e ritorno per la stessa via",
+  "Waymarked path C26 from Favaro across open slopes and pastures to Chiavolino, and back the same way: 3.0 km there and back with 75 m of climb, about 0 h 55.": "Il sentiero C26 da Favaro su pendii aperti e pascoli fino a Chiavolino, e ritorno per la stessa via: 3,0 km andata e ritorno con 75 m di dislivello, circa 0 h 55.",
   "Start at Favaro: 1.5 km and about 40 m up to Chiavolino, then the same way back, about 0 h 55 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Favaro: 1,5 km e circa 40 m di salita fino a Chiavolino, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,6 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

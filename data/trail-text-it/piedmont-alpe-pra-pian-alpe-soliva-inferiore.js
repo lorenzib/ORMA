@@ -1,7 +1,7 @@
 // piedmont-alpe-pra-pian-alpe-soliva-inferiore in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 711 from Alpe Pra Pian along through the woods to Alpe Soliva Inferiore, and back the same way": "il sentiero 711 dall’Alpe Pra Pian nel bosco fino all’Alpe Soliva Inferiore, e ritorno per la stessa via",
-  "Waymarked path 711 from Alpe Pra Pian along through the woods to Alpe Soliva Inferiore, and back the same way: 3.7 km there and back with 236 m of climb, about 1 h 45.": "Il sentiero 711 dall’Alpe Pra Pian nel bosco fino all’Alpe Soliva Inferiore, e ritorno per la stessa via: 3,7 km andata e ritorno con 236 m di dislivello, circa 1 h 45.",
+  "waymarked path 711 from Alpe Pra Pian through the woods to Alpe Soliva Inferiore, and back the same way": "il sentiero 711 dall’Alpe Pra Pian nel bosco fino all’Alpe Soliva Inferiore, e ritorno per la stessa via",
+  "Waymarked path 711 from Alpe Pra Pian through the woods to Alpe Soliva Inferiore, and back the same way: 3.7 km there and back with 236 m of climb, about 1 h 45.": "Il sentiero 711 dall’Alpe Pra Pian nel bosco fino all’Alpe Soliva Inferiore, e ritorno per la stessa via: 3,7 km andata e ritorno con 236 m di dislivello, circa 1 h 45.",
   "Start at Alpe Pra Pian: 1.9 km and about 137 m up to Alpe Soliva Inferiore, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti dall’Alpe Pra Pian: 1,9 km e circa 137 m di salita fino all’Alpe Soliva Inferiore, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

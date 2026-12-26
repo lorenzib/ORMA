@@ -161,7 +161,7 @@ const walks = [
   "page": "https://www.comune.faedis.ud.it/media/files/030036/attachment/sentieri_attimis_faedis.pdf",
   "name": "Chiesa di Sant'Anna from Subit",
   "slug": "chiesa-di-sant-anna-subit",
-  "gloss": "Attimis–Faedis path A13 from Subit in the Valli del Torre, along through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way",
+  "gloss": "Attimis–Faedis path A13 from Subit in the Valli del Torre, through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way",
   "pageName": "Subit – Chiesa di Sant'Anna",
   "loop": false,
   "quote": "Comuni di Attimis e Faedis · sentiero A13 · Sentiero delle piante agane - Le piante alimentari",

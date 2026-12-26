@@ -1,7 +1,7 @@
 // lombardy-piazza-brembana-olmo-al-brembo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 127A from Piazza Brembana along through the woods to Olmo al Brembo, and back the same way": "il sentiero 127A da Piazza Brembana nel bosco fino a Olmo al Brembo, e ritorno per la stessa via",
-  "Waymarked path 127A from Piazza Brembana along through the woods to Olmo al Brembo, and back the same way: 6.0 km there and back with 279 m of climb, about 2 h 15.": "Il sentiero 127A da Piazza Brembana nel bosco fino a Olmo al Brembo, e ritorno per la stessa via: 6,0 km andata e ritorno con 279 m di dislivello, circa 2 h 15.",
+  "waymarked path 127A from Piazza Brembana through the woods to Olmo al Brembo, and back the same way": "il sentiero 127A da Piazza Brembana nel bosco fino a Olmo al Brembo, e ritorno per la stessa via",
+  "Waymarked path 127A from Piazza Brembana through the woods to Olmo al Brembo, and back the same way: 6.0 km there and back with 279 m of climb, about 2 h 15.": "Il sentiero 127A da Piazza Brembana nel bosco fino a Olmo al Brembo, e ritorno per la stessa via: 6,0 km andata e ritorno con 279 m di dislivello, circa 2 h 15.",
   "Start at Piazza Brembana: 3.0 km and about 158 m up to Olmo al Brembo, then the same way back, about 2 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Piazza Brembana: 3,0 km e circa 158 m di salita fino a Olmo al Brembo, poi ritorno per la stessa via, circa 2 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

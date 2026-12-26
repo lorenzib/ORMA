@@ -1,7 +1,7 @@
 // savoie-le-villard-champ-des-mollards in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Villard along through the woods to Champ des Mollards, and back the same way": "il sentiero segnato da Le Villard nel bosco fino a Champ des Mollards, e ritorno per la stessa via",
-  "The waymarked path from Le Villard along through the woods to Champ des Mollards, and back the same way: 3.5 km there and back with 203 m of climb, about 1 h 30.": "Il sentiero segnato da Le Villard nel bosco fino a Champ des Mollards, e ritorno per la stessa via: 3,5 km andata e ritorno con 203 m di dislivello, circa 1 h 30.",
+  "the waymarked path from Le Villard through the woods to Champ des Mollards, and back the same way": "il sentiero segnato da Le Villard nel bosco fino a Champ des Mollards, e ritorno per la stessa via",
+  "The waymarked path from Le Villard through the woods to Champ des Mollards, and back the same way: 3.5 km there and back with 203 m of climb, about 1 h 30.": "Il sentiero segnato da Le Villard nel bosco fino a Champ des Mollards, e ritorno per la stessa via: 3,5 km andata e ritorno con 203 m di dislivello, circa 1 h 30.",
   "Start at Le Villard: 1.7 km and about 137 m up to Champ des Mollards, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Le Villard: 1,7 km e circa 137 m di salita fino a Champ des Mollards, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

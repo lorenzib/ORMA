@@ -1,7 +1,7 @@
 // isere-les-ailes-le-four in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Ailes along through the woods past Les Rieux to Le four, and back the same way": "il sentiero segnato da Les Ailes nel bosco passando per Les Rieux fino a Le four, e ritorno per la stessa via",
-  "The waymarked path from Les Ailes along through the woods past Les Rieux to Le four, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15.": "Il sentiero segnato da Les Ailes nel bosco passando per Les Rieux fino a Le four, e ritorno per la stessa via: 3,8 km andata e ritorno con 116 m di dislivello, circa 1 h 15.",
+  "the waymarked path from Les Ailes through the woods past Les Rieux to Le four, and back the same way": "il sentiero segnato da Les Ailes nel bosco passando per Les Rieux fino a Le four, e ritorno per la stessa via",
+  "The waymarked path from Les Ailes through the woods past Les Rieux to Le four, and back the same way: 3.8 km there and back with 116 m of climb, about 1 h 15.": "Il sentiero segnato da Les Ailes nel bosco passando per Les Rieux fino a Le four, e ritorno per la stessa via: 3,8 km andata e ritorno con 116 m di dislivello, circa 1 h 15.",
   "Start at Les Ailes: 1.9 km and about 101 m up to Le four, then the same way back, about 1 h 15 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Ailes: 1,9 km e circa 101 m di salita fino a Le four, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

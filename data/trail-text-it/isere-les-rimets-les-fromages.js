@@ -1,7 +1,7 @@
 // isere-les-rimets-les-fromages in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Rimets along through woods and clearings to Les Fromages, and back the same way": "il sentiero segnato da Les Rimets tra boschi e radure fino a Les Fromages, e ritorno per la stessa via",
-  "The waymarked path from Les Rimets along through woods and clearings to Les Fromages, and back the same way: 3.0 km there and back with 117 m of climb, about 1 h 05.": "Il sentiero segnato da Les Rimets tra boschi e radure fino a Les Fromages, e ritorno per la stessa via: 3,0 km andata e ritorno con 117 m di dislivello, circa 1 h 05.",
+  "the waymarked path from Les Rimets through woods and clearings to Les Fromages, and back the same way": "il sentiero segnato da Les Rimets tra boschi e radure fino a Les Fromages, e ritorno per la stessa via",
+  "The waymarked path from Les Rimets through woods and clearings to Les Fromages, and back the same way: 3.0 km there and back with 117 m of climb, about 1 h 05.": "Il sentiero segnato da Les Rimets tra boschi e radure fino a Les Fromages, e ritorno per la stessa via: 3,0 km andata e ritorno con 117 m di dislivello, circa 1 h 05.",
   "Start at Les Rimets: 1.5 km and about 76 m up to Les Fromages, then the same way back, about 1 h 05 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Les Rimets: 1,5 km e circa 76 m di salita fino a Les Fromages, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

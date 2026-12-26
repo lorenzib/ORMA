@@ -1,6 +1,6 @@
 // villetta-barrea-osmcai-h3-pian-del-molino in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path H3 from Villetta Barrea in the Alto Sangro, along through the woods to Pian del Molino, and back the same way": "il sentiero CAI H3 da Villetta Barrea nell’Alto Sangro, nel bosco fino al Pian del Molino, e ritorno per la stessa via",
+  "CAI path H3 from Villetta Barrea in the Alto Sangro, through the woods to Pian del Molino, and back the same way": "il sentiero CAI H3 da Villetta Barrea nell’Alto Sangro, nel bosco fino al Pian del Molino, e ritorno per la stessa via",
   "CAI path H3 from Villetta Barrea through the woods to Pian del Molino at about 1,043 m: 4.4 km there and back with 156 m of climb, about 1 h 30.": "Il sentiero CAI H3 da Villetta Barrea nel bosco fino al Pian del Molino a circa 1.043 m: 4,4 km andata e ritorno con 156 m di dislivello, circa 1 h 30.",
   "Start at Villetta Barrea: 2.2 km and about 111 m of climbing to Pian del Molino, then the same way back, about 1 h 30 in all, measured by ORMA.": "Parti da Villetta Barrea: 2,2 km e circa 111 m di salita fino al Pian del Molino, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurate da ORMA.",
   "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri",

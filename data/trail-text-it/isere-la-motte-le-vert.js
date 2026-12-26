@@ -1,7 +1,7 @@
 // isere-la-motte-le-vert in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from La Motte along through woods and clearings to Le Vert, and back the same way": "il sentiero segnato da La Motte tra boschi e radure fino a Le Vert, e ritorno per la stessa via",
-  "The waymarked path from La Motte along through woods and clearings to Le Vert, and back the same way: 3.0 km there and back with 48 m of climb, about 0 h 55.": "Il sentiero segnato da La Motte tra boschi e radure fino a Le Vert, e ritorno per la stessa via: 3,0 km andata e ritorno con 48 m di dislivello, circa 0 h 55.",
+  "the waymarked path from La Motte through woods and clearings to Le Vert, and back the same way": "il sentiero segnato da La Motte tra boschi e radure fino a Le Vert, e ritorno per la stessa via",
+  "The waymarked path from La Motte through woods and clearings to Le Vert, and back the same way: 3.0 km there and back with 48 m of climb, about 0 h 55.": "Il sentiero segnato da La Motte tra boschi e radure fino a Le Vert, e ritorno per la stessa via: 3,0 km andata e ritorno con 48 m di dislivello, circa 0 h 55.",
   "Start at La Motte: 1.5 km and about 37 m up to Le Vert, then the same way back, about 0 h 55 in all, measured by ORMA. Part shaded, part open.": "Parti da La Motte: 1,5 km e circa 37 m di salita fino a Le Vert, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

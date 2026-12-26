@@ -1,7 +1,7 @@
 // savoie-les-avanays-covagnet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Avanays along through the woods to Covagnet, and back the same way": "il sentiero segnato da Les Avanays nel bosco fino a Covagnet, e ritorno per la stessa via",
-  "The waymarked path from Les Avanays along through the woods to Covagnet, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40.": "Il sentiero segnato da Les Avanays nel bosco fino a Covagnet, e ritorno per la stessa via: 2,5 km andata e ritorno con 26 m di dislivello, circa 0 h 40.",
+  "the waymarked path from Les Avanays through the woods to Covagnet, and back the same way": "il sentiero segnato da Les Avanays nel bosco fino a Covagnet, e ritorno per la stessa via",
+  "The waymarked path from Les Avanays through the woods to Covagnet, and back the same way: 2.5 km there and back with 26 m of climb, about 0 h 40.": "Il sentiero segnato da Les Avanays nel bosco fino a Covagnet, e ritorno per la stessa via: 2,5 km andata e ritorno con 26 m di dislivello, circa 0 h 40.",
   "Start at Les Avanays: 1.2 km and about 26 m up to Covagnet, then the same way back, about 0 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Avanays: 1,2 km e circa 26 m di salita fino a Covagnet, poi ritorno per la stessa via, circa 0 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

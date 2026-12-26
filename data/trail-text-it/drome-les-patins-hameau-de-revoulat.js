@@ -1,7 +1,7 @@
 // drome-les-patins-hameau-de-revoulat in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Patins along through woods and clearings to Hameau de Revoulat, and back the same way": "il sentiero segnato da Les Patins tra boschi e radure fino al Hameau de Revoulat, e ritorno per la stessa via",
-  "The waymarked path from Les Patins along through woods and clearings to Hameau de Revoulat, and back the same way: 3.9 km there and back with 86 m of climb, about 1 h 10.": "Il sentiero segnato da Les Patins tra boschi e radure fino al Hameau de Revoulat, e ritorno per la stessa via: 3,9 km andata e ritorno con 86 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Les Patins through woods and clearings to Hameau de Revoulat, and back the same way": "il sentiero segnato da Les Patins tra boschi e radure fino al Hameau de Revoulat, e ritorno per la stessa via",
+  "The waymarked path from Les Patins through woods and clearings to Hameau de Revoulat, and back the same way: 3.9 km there and back with 86 m of climb, about 1 h 10.": "Il sentiero segnato da Les Patins tra boschi e radure fino al Hameau de Revoulat, e ritorno per la stessa via: 3,9 km andata e ritorno con 86 m di dislivello, circa 1 h 10.",
   "Start at Les Patins: 2.0 km and about 86 m up to Hameau de Revoulat, then the same way back, about 1 h 10 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Les Patins: 2,0 km e circa 86 m di salita fino al Hameau de Revoulat, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

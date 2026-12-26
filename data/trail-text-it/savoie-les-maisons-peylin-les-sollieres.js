@@ -1,7 +1,7 @@
 // savoie-les-maisons-peylin-les-sollieres in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Maisons Peylin along through the woods to Les Sollières, and back the same way": "il sentiero segnato da Les Maisons Peylin nel bosco fino a Les Sollières, e ritorno per la stessa via",
-  "The waymarked path from Les Maisons Peylin along through the woods to Les Sollières, and back the same way: 2.9 km there and back with 136 m of climb, about 1 h 05.": "Il sentiero segnato da Les Maisons Peylin nel bosco fino a Les Sollières, e ritorno per la stessa via: 2,9 km andata e ritorno con 136 m di dislivello, circa 1 h 05.",
+  "the waymarked path from Les Maisons Peylin through the woods to Les Sollières, and back the same way": "il sentiero segnato da Les Maisons Peylin nel bosco fino a Les Sollières, e ritorno per la stessa via",
+  "The waymarked path from Les Maisons Peylin through the woods to Les Sollières, and back the same way: 2.9 km there and back with 136 m of climb, about 1 h 05.": "Il sentiero segnato da Les Maisons Peylin nel bosco fino a Les Sollières, e ritorno per la stessa via: 2,9 km andata e ritorno con 136 m di dislivello, circa 1 h 05.",
   "Start at Les Maisons Peylin: 1.5 km and about 125 m up to Les Sollières, then the same way back, about 1 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Maisons Peylin: 1,5 km e circa 125 m di salita fino a Les Sollières, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

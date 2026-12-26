@@ -1,7 +1,7 @@
 // isere-le-ricou-les-chataigniers in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Ricou along through the woods to Les Châtaigniers, and back the same way": "il sentiero segnato da Le Ricou nel bosco fino a Les Châtaigniers, e ritorno per la stessa via",
-  "The waymarked path from Le Ricou along through the woods to Les Châtaigniers, and back the same way: 2.6 km there and back with 92 m of climb, about 0 h 55.": "Il sentiero segnato da Le Ricou nel bosco fino a Les Châtaigniers, e ritorno per la stessa via: 2,6 km andata e ritorno con 92 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Le Ricou through the woods to Les Châtaigniers, and back the same way": "il sentiero segnato da Le Ricou nel bosco fino a Les Châtaigniers, e ritorno per la stessa via",
+  "The waymarked path from Le Ricou through the woods to Les Châtaigniers, and back the same way: 2.6 km there and back with 92 m of climb, about 0 h 55.": "Il sentiero segnato da Le Ricou nel bosco fino a Les Châtaigniers, e ritorno per la stessa via: 2,6 km andata e ritorno con 92 m di dislivello, circa 0 h 55.",
   "Start at Le Ricou: 1.3 km and about 92 m up to Les Châtaigniers, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Le Ricou: 1,3 km e circa 92 m di salita fino a Les Châtaigniers, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

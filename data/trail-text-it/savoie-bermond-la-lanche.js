@@ -1,7 +1,7 @@
 // savoie-bermond-la-lanche in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Bermond along through woods and clearings to La Lanche, and back the same way": "il sentiero segnato da Bermond tra boschi e radure fino a La Lanche, e ritorno per la stessa via",
-  "The waymarked path from Bermond along through woods and clearings to La Lanche, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 10.": "Il sentiero segnato da Bermond tra boschi e radure fino a La Lanche, e ritorno per la stessa via: 3,8 km andata e ritorno con 99 m di dislivello, circa 1 h 10.",
+  "the waymarked path from Bermond through woods and clearings to La Lanche, and back the same way": "il sentiero segnato da Bermond tra boschi e radure fino a La Lanche, e ritorno per la stessa via",
+  "The waymarked path from Bermond through woods and clearings to La Lanche, and back the same way: 3.8 km there and back with 99 m of climb, about 1 h 10.": "Il sentiero segnato da Bermond tra boschi e radure fino a La Lanche, e ritorno per la stessa via: 3,8 km andata e ritorno con 99 m di dislivello, circa 1 h 10.",
   "Start at Bermond: 1.9 km and about 66 m up to La Lanche, then the same way back, about 1 h 10 in all, measured by ORMA. Part shaded, part open.": "Parti da Bermond: 1,9 km e circa 66 m di salita fino a La Lanche, poi ritorno per la stessa via, circa 1 h 10 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "About 22% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 22% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

@@ -1,7 +1,7 @@
 // savoie-bonvillard-le-grand-frene in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Bonvillard along through woods and clearings to Le Grand Frêne, and back the same way": "il sentiero segnato da Bonvillard tra boschi e radure fino a Le Grand Frêne, e ritorno per la stessa via",
-  "The waymarked path from Bonvillard along through woods and clearings to Le Grand Frêne, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h.": "Il sentiero segnato da Bonvillard tra boschi e radure fino a Le Grand Frêne, e ritorno per la stessa via: 3,0 km andata e ritorno con 96 m di dislivello, circa 1 h.",
+  "the waymarked path from Bonvillard through woods and clearings to Le Grand Frêne, and back the same way": "il sentiero segnato da Bonvillard tra boschi e radure fino a Le Grand Frêne, e ritorno per la stessa via",
+  "The waymarked path from Bonvillard through woods and clearings to Le Grand Frêne, and back the same way: 3.0 km there and back with 96 m of climb, about 1 h.": "Il sentiero segnato da Bonvillard tra boschi e radure fino a Le Grand Frêne, e ritorno per la stessa via: 3,0 km andata e ritorno con 96 m di dislivello, circa 1 h.",
   "Start at Bonvillard: 1.5 km and about 83 m up to Le Grand Frêne, then the same way back, about 1 h in all, measured by ORMA. Part shaded, part open.": "Parti da Bonvillard: 1,5 km e circa 83 m di salita fino a Le Grand Frêne, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
