@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sorico-colorina",
   "name": "Colorina from Sorico",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:46:38.839Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.800Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1458459,
+  "packageBytes": 1458460,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.16866,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colorina from Sorico safety information",
       "url": "safety.json",
-      "bytes": 1866,
-      "sha256": "6299c415f7b280708fd30a89e4f21813586caf31c8439f080e9bb3ce54a7af69"
+      "bytes": 1867,
+      "sha256": "75d460216f8fda5bf926094f96a34236265c984e0c5e8dfd0524376ebc1bd82b"
     }
   ]
 }

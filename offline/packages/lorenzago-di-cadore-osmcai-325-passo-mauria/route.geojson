@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "lorenzago-di-cadore-osmcai-325-passo-mauria",
       "properties": {
-        "name": "Passo Mauria from Ricovero Miaron",
+        "name": "Ricovero Miaron from Passo Mauria",
         "distanceKm": 6.2,
         "ascentM": 382,
         "durationHours": 2.81,

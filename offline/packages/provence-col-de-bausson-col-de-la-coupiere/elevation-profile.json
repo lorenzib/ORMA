@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-col-de-bausson-col-de-la-coupiere",
+  "distanceKm": 10.8,
+  "ascentM": 568,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 466
+    },
+    {
+      "km": 0.9,
+      "elev": 448
+    },
+    {
+      "km": 1.7,
+      "elev": 403
+    },
+    {
+      "km": 2.3,
+      "elev": 349
+    },
+    {
+      "km": 2.5,
+      "elev": 351
+    },
+    {
+      "km": 3.3,
+      "elev": 491
+    },
+    {
+      "km": 4.1,
+      "elev": 655
+    },
+    {
+      "km": 4.8,
+      "elev": 737
+    },
+    {
+      "km": 5.4,
+      "elev": 788
+    },
+    {
+      "km": 5.6,
+      "elev": 782
+    },
+    {
+      "km": 6.5,
+      "elev": 672
+    },
+    {
+      "km": 7.3,
+      "elev": 590
+    },
+    {
+      "km": 8.1,
+      "elev": 373
+    },
+    {
+      "km": 8.9,
+      "elev": 370
+    },
+    {
+      "km": 9.8,
+      "elev": 435
+    },
+    {
+      "km": 10.6,
+      "elev": 464
+    },
+    {
+      "km": 10.8,
+      "elev": 466
+    }
+  ]
+}

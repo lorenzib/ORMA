@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Salbertrand, where waymarked path 765 starts": "Salbertrand, dove parte il sentiero 765",
-  "Route map of Cappella di San Pancrazio from Salbertrand: its line and its climb, drawn by ORMA": "Mappa del percorso Da Salbertrand alla Cappella di San Pancrazio: il tracciato e la salita, disegnati da ORMA",
+  "A village on the valley floor below green slopes and rocky peaks.": "Un paese nel fondovalle sotto pendii verdi e cime rocciose.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Salbertrand, at about 1,038 m. The red and white signs for waymarked path 765 start here.": "Parti da Salbertrand, a circa 1.038 m. Qui partono i segnavia bianco-rossi del sentiero 765.",
   "Follow the signs for waymarked path 765 past Cappella di San Luigi, lou Turi, lou Shán 'd l'Arshë and Eclause to Cappella di San Pancrazio. Come back the same way.": "Segui i segnavia del sentiero 765 passando per Cappella di San Luigi, lou Turi, lou Shán 'd l'Arshë e Eclause fino alla Cappella di San Pancrazio. Torna per la stessa via.",
   "Waymarked path 765 signs at Salbertrand; Cappella di San Luigi; lou Turi; lou Shán 'd l'Arshë; Eclause; Cappella di San Pancrazio; back the same way.": "Segnavia del sentiero 765 a Salbertrand; Cappella di San Luigi; lou Turi; lou Shán 'd l'Arshë; Eclause; Cappella di San Pancrazio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Salbertrand and the mountains of the Susa Valley, near the walk": "Salbertrand e le montagne della Val di Susa, vicino al percorso"
 });

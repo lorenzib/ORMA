@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "apennines-prati-di-sopra-round-vbt14",
   "name": "Prati di Sopra round",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:37:48.240Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.060Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 626238,
+  "packageBytes": 626237,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.88681,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Prati di Sopra round safety information",
       "url": "safety.json",
-      "bytes": 2016,
-      "sha256": "a06fb13d6f04e3d461dd886ddc17e5379663299e0b9140e5a5315f8136c78866"
+      "bytes": 2015,
+      "sha256": "860078ceeed8da348f6613e63d3cd0b379b999a3f08a86642a808894360848e6"
     }
   ]
 }

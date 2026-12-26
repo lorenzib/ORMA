@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-ca-giordano-gesu-misericordioso",
   "name": "Gesù Misericordioso from Cà Giordano",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T12:44:30.559Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.662Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 485546,
+  "packageBytes": 485473,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.70375,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Gesù Misericordioso from Cà Giordano safety information",
       "url": "safety.json",
-      "bytes": 1693,
-      "sha256": "49c1796cfa07406822c863ebdff021f0fe6d4fdae2beb558a42e0a2aa57d7001"
+      "bytes": 1620,
+      "sha256": "ad2a52941f765a7e7c895bf37108ee6501c6cef0961238ffdc4ac1c03e28272d"
     }
   ]
 }

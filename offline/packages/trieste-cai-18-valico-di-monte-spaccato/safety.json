@@ -10,12 +10,12 @@
     "highestPointM": 422,
     "expectedDuration": "2 h 15 min",
     "difficulty": "Moderate",
-    "shadePercent": 38
+    "shadePercent": 69
   },
   "trailhead": {
     "lat": 45.653627,
     "lng": 13.825313,
-    "label": "The car park at Sella di Banne"
+    "label": "The car park at Valico di Monte Spaccato"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Valico di Monte Spaccato from Sella di Banne": "Valico di Monte Spaccato da Sella di Banne",
-    "The car park at Sella di Banne": "Il parcheggio della Sella di Banne",
+    "Sella di Banne from Valico di Monte Spaccato": "Sella di Banne dal Valico di Monte Spaccato",
+    "The car park at Valico di Monte Spaccato": "Il parcheggio del Valico di Monte Spaccato",
     "Trieste asks for dogs on a lead in places open to the public.": "Trieste chiede i cani al guinzaglio nei luoghi aperti al pubblico."
   }
 }

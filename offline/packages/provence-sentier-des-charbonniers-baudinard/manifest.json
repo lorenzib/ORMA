@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-des-charbonniers-baudinard",
   "name": "Sentier des Charbonniers loop in the Domaine des Éouvières",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:11:13.986Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.412Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 280859,
+  "packageBytes": 280858,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72494,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentier des Charbonniers loop in the Domaine des Éouvières safety information",
       "url": "safety.json",
-      "bytes": 2675,
-      "sha256": "efecbce511040f01fb511b41a9eb4ca13a49f7669ac6c5abdf5d354ef329c4ce"
+      "bytes": 2674,
+      "sha256": "c88958be36e1ac371dba6d7df582fbdb0aa4ebfea8ae459253a4ddd8787ed4bd"
     }
   ]
 }

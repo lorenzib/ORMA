@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sources-du-riou-aurel",
   "name": "Sources du Riou loop from Aurel",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T18:08:44.789Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:51.306Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 483780,
+  "packageBytes": 483781,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.12441,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sources du Riou loop from Aurel safety information",
       "url": "safety.json",
-      "bytes": 2832,
-      "sha256": "bce523e621e6eb7238ec3f0c93952f11cdd65c49cf3b10d2bb95e4466d0d006e"
+      "bytes": 2833,
+      "sha256": "595d354fb0274d1b894f8772dec292aeb3a9acd47253e28782967f5c730d877e"
     }
   ]
 }

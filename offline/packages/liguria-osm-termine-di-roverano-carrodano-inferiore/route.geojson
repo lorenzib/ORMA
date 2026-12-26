@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "liguria-osm-termine-di-roverano-carrodano-inferiore",
       "properties": {
-        "name": "Termine di Roverano to Carrodano Inferiore",
+        "name": "Carrodano Inferiore to Termine di Roverano",
         "distanceKm": 4.03,
         "ascentM": 186,
         "durationHours": 1.5,

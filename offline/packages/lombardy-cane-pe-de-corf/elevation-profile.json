@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-cane-pe-de-corf",
-  "distanceKm": 3.2,
-  "ascentM": 258,
+  "distanceKm": 6.4,
+  "ascentM": 257,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,60 +10,60 @@
       "elev": 1510
     },
     {
-      "km": 0.3,
-      "elev": 1543
-    },
-    {
       "km": 0.5,
       "elev": 1542
-    },
-    {
-      "km": 0.7,
-      "elev": 1563
     },
     {
       "km": 1,
       "elev": 1596
     },
     {
-      "km": 1.2,
-      "elev": 1622
-    },
-    {
       "km": 1.5,
       "elev": 1655
-    },
-    {
-      "km": 1.7,
-      "elev": 1680
     },
     {
       "km": 2,
       "elev": 1697
     },
     {
-      "km": 2.2,
-      "elev": 1719
-    },
-    {
       "km": 2.4,
       "elev": 1748
-    },
-    {
-      "km": 2.7,
-      "elev": 1765
     },
     {
       "km": 2.9,
       "elev": 1764
     },
     {
-      "km": 3.1,
-      "elev": 1770
+      "km": 3.3,
+      "elev": 1771
     },
     {
-      "km": 3.2,
-      "elev": 1762
+      "km": 3.8,
+      "elev": 1760
+    },
+    {
+      "km": 4.3,
+      "elev": 1705
+    },
+    {
+      "km": 4.8,
+      "elev": 1672
+    },
+    {
+      "km": 5.3,
+      "elev": 1616
+    },
+    {
+      "km": 5.8,
+      "elev": 1544
+    },
+    {
+      "km": 6.3,
+      "elev": 1535
+    },
+    {
+      "km": 6.4,
+      "elev": 1510
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "gagliano-aterno-osmcai-18c-madonna-del-carmine",
-  "name": "Madonna del Carmine from Capo la Piaia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:51:12.918Z",
+  "name": "Capo la Piaia from Madonna del Carmine",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:50.018Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 445300,
+  "packageBytes": 445321,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.10572,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Madonna del Carmine from Capo la Piaia OSM offline map",
+      "label": "Capo la Piaia from Madonna del Carmine OSM offline map",
       "url": "map.svg",
       "bytes": 234828,
-      "sha256": "23edf44c500f6b2f8ee3718484da329adc55812c455d9c0af32c41700a88199f"
+      "sha256": "3faf892b8a01fbe465dfd77651cd9a0a1f28b77e15ccad276848f3fe348e9816"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Madonna del Carmine from Capo la Piaia route",
+      "label": "Capo la Piaia from Madonna del Carmine route",
       "url": "route.geojson",
       "bytes": 20773,
-      "sha256": "6cb497acca5bc666148034f9f6ae51ef0ad654e67bd5419d730a20b7fc614c4b"
+      "sha256": "05132a78dc835d62d32ee86c8cc076fcd9054ad92a5e6713c112e0206eaf7c0f"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Madonna del Carmine from Capo la Piaia routable footpath corridor",
+      "label": "Capo la Piaia from Madonna del Carmine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65625,
       "sha256": "d9b3d5ebb2513ecd328b4091e9cd658f6437e31b524692408a8e13b895f84091"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Madonna del Carmine from Capo la Piaia stored route elevation profile",
+      "label": "Capo la Piaia from Madonna del Carmine stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 962,
       "sha256": "b79647610e34107308f32f2bf40122bfd8faf983be8bffecf09b6fd4146384a6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Madonna del Carmine from Capo la Piaia safety information",
+      "label": "Capo la Piaia from Madonna del Carmine safety information",
       "url": "safety.json",
-      "bytes": 1879,
-      "sha256": "bd07619b82c59151176f8bcdc9280d12dadcf06a24c00b1c390fc9ad8d67bcdb"
+      "bytes": 1900,
+      "sha256": "ce66888417b7959da7705312a9a49d4cc7f0e6d34131e0b4bf9d9272fc9e960e"
     }
   ]
 }

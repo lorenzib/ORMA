@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-vestone-monte-colmo",
   "name": "Monte Colmo from Vestone",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:22:49.584Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.681Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 419357,
+  "packageBytes": 419283,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69457,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Colmo from Vestone safety information",
       "url": "safety.json",
-      "bytes": 2000,
-      "sha256": "148ef6e11ee58dd02952e3ad9e8319e43d7b56677543e6686fb7e54c8108533b"
+      "bytes": 1926,
+      "sha256": "9c2cb63887a6a977d00d689001451f53950852d13193c029d93f531e139841e3"
     }
   ]
 }

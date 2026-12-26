@@ -8,12 +8,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.3 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down": "Circa 3,3 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa",
   "About 880 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 880 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",
-  "Mountain path through woods and meadows, with stretches of quiet lane": "Sentiero di montagna tra boschi e prati, con tratti di stradina tranquilla",
+  "Woodland path, with stretches of quiet lane": "Sentiero nel bosco, con tratti di stradina tranquilla",
   "Ciandolada, where CAI path 478 begins": "Ciandolada, dove inizia il sentiero CAI 478",
-  "Route map of Forti di Monte Rite from Ciandolada: its line and its climb, drawn by ORMA": "Mappa del percorso Forti di Monte Rite da Ciandolada: il tracciato e la salita, disegnati da ORMA",
+  "A row of grey rock peaks above a dark conifer forest": "Una fila di cime di roccia grigia sopra un bosco scuro di conifere",
   "Shaded for more than half the walk, in the woods, with open stretches in between.": "All’ombra per più di metà del percorso, nel bosco, con tratti aperti in mezzo.",
   "Start at Ciandolada (about 1,420 m), where CAI path 478 begins by the road; park with care where parking is allowed.": "Parti da Ciandolada (circa 1.420 m), dove il sentiero CAI 478 inizia vicino alla strada; parcheggia con cura dove è consentito.",
   "Follow the red and white signs for CAI path 478 towards Forti di Monte Rite. On the way the path passes Monte Pera after about 2.6 km, Forte Rite after about 4.8 km and Monte Rite after about 5.2 km. It reaches Forti di Monte Rite (about 2,157 m) after 5.4 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 478 in direzione Forti di Monte Rite. Lungo il percorso il sentiero passa per il Monte Pera dopo circa 2,6 km, per il Forte Rite dopo circa 4,8 km e per il Monte Rite dopo circa 5,2 km. Arriva a Forti di Monte Rite (circa 2.157 m) dopo 5,4 km. Torna per la stessa via.",
   "CAI 478 signs from Ciandolada; past Monte Pera; past Forte Rite; past Monte Rite; on to Forti di Monte Rite; back the same way.": "Segnavia CAI 478 da Ciandolada; oltre il Monte Pera; oltre il Forte Rite; oltre il Monte Rite; fino a Forti di Monte Rite; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Croda Cuz seen from Monte Rite, near the walk": "La Croda Cuz vista dal Monte Rite, vicino al percorso"
 });

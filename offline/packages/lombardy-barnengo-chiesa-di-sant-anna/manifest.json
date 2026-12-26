@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-barnengo-chiesa-di-sant-anna",
   "name": "Chiesa di Sant'Anna from Barnengo",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T15:27:06.561Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.974Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1363108,
+  "packageBytes": 1363035,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9518,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Chiesa di Sant'Anna from Barnengo safety information",
       "url": "safety.json",
-      "bytes": 1718,
-      "sha256": "107e4cf7c504501560b6f59c0f7bd00efd072a3c70933d11500b542a44039957"
+      "bytes": 1645,
+      "sha256": "47a19910342cf5f87dd35acd44a08e139c6bb7d82a0e819e015bb12ea8ae5f55"
     }
   ]
 }

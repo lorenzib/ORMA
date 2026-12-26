@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "L'Arselle, Chamrousse, where the waymarked path starts": "L'Arselle, Chamrousse, dove parte il sentiero segnato",
-  "Route map of Lac Achard from L'Arselle: its line and its climb, drawn by ORMA": "Mappa del percorso Da L'Arselle al Lac Achard: il tracciato e la salita, disegnati da ORMA",
+  "Steep rocky slopes with scattered trees falling to a deep valley, with mountains beyond": "Pendii ripidi e rocciosi con alberi sparsi che scendono in una valle profonda, con montagne sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at L'Arselle (Chamrousse), at about 1,649 m. The yellow waymarks for the waymarked path start here.": "Parti da L'Arselle (Chamrousse), a circa 1.649 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Lac Achard. The path climbs about 270 m to Lac Achard, at about 1,919 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Lac Achard. Si sale di circa 270 m fino al Lac Achard, a circa 1.919 m. Torna per la stessa via.",
   "The waymarked path signs at L'Arselle; Lac Achard; back the same way.": "Segnavia del sentiero segnato a L'Arselle; Lac Achard; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "View down a steep valley, near the walk": "Vista su una valle ripida, vicino al percorso"
 });

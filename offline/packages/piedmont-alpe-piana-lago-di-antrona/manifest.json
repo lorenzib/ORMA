@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-alpe-piana-lago-di-antrona",
-  "name": "Lago di Antrona from Alpe Piana",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:07:24.798Z",
+  "name": "Alpe Ronco from Alpe Piana",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.506Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 285592,
+  "packageBytes": 285570,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.04771,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lago di Antrona from Alpe Piana OSM offline map",
+      "label": "Alpe Ronco from Alpe Piana OSM offline map",
       "url": "map.svg",
-      "bytes": 88462,
-      "sha256": "03ac70cdb41a99745cb4127c507245510d825c34ba9a2c4dbfe102b47c9f0c2c"
+      "bytes": 88452,
+      "sha256": "ef70cb700897b1ffbb7dce86c6e55dfe526e33defb5953a9ec048ecab19df1e6"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lago di Antrona from Alpe Piana route",
+      "label": "Alpe Ronco from Alpe Piana route",
       "url": "route.geojson",
-      "bytes": 21774,
-      "sha256": "7b1b58e6b20cf91170e6048b77e8af17dd67daaa0f0f5791c7b1e6a4e6448319"
+      "bytes": 21769,
+      "sha256": "539a3d60457a04ef2f3b50ca075fa9944b9542bc8f23b9d0dd74eeacf95ad8f7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lago di Antrona from Alpe Piana routable footpath corridor",
+      "label": "Alpe Ronco from Alpe Piana routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 51539,
       "sha256": "ed42eb92e7f22d540f2990d43a55f096f242e164a4fe3d214f59bbada0840083"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lago di Antrona from Alpe Piana stored route elevation profile",
+      "label": "Alpe Ronco from Alpe Piana stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 950,
       "sha256": "3cf3ca9735f69a3c8b541324f8fd199b3b32296df64a6ac1be69ea89560cf218"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Lago di Antrona from Alpe Piana safety information",
+      "label": "Alpe Ronco from Alpe Piana safety information",
       "url": "safety.json",
-      "bytes": 1634,
-      "sha256": "a0e3fa9b8b77a778ddb8785faa82fe3f83ab54da2ba747ebcb4f94f443725657"
+      "bytes": 1627,
+      "sha256": "d5541b9bb7fbd63e185c662882e7b301db52d90e28c8aaea74828467c59bd25d"
     }
   ]
 }

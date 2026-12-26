@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 30 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 30 m): lì tieni il cane al guinzaglio corto",
   "Path": "Sentiero",
   "Pontito, where path 261 starts": "Pontito, dove parte il sentiero 261",
-  "Route map of Pontito to Croce del Sargentino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Pontito alla Croce del Sargentino: il tracciato e la salita, disegnati da ORMA",
+  "A village with red roofs and a bell tower sits among wooded slopes in soft sunlight": "Un borgo con tetti rossi e un campanile tra versanti boscosi, in una luce morbida",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Pontito. Path 261 starts here: follow its red and white waymarks.": "Parti da Pontito. Il sentiero 261 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 261 to Croce del Sargentino. Come back the same way.": "Segui i segnavia del sentiero 261 fino alla Croce del Sargentino. Torna per la stessa via.",
   "Path 261 waymarks from Pontito; Croce del Sargentino; back the same way.": "Segnavia del sentiero 261 da Pontito; Croce del Sargentino; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The village of Stiappa seen from Pontito, near the walk": "Il borgo di Stiappa visto da Pontito, vicino al percorso"
 });

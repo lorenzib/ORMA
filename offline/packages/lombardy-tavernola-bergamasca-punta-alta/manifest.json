@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-tavernola-bergamasca-punta-alta",
   "name": "Punta Alta from Tavernola Bergamasca",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:45:10.430Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.243Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 607291,
+  "packageBytes": 607218,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.69037,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Punta Alta from Tavernola Bergamasca safety information",
       "url": "safety.json",
-      "bytes": 1735,
-      "sha256": "3e07c931f6b81c70cdb86984fefc3ea6a12e15df68b8e8440cdfffaba5fcfcc6"
+      "bytes": 1662,
+      "sha256": "25f03c2210f8e36f22f582672fd34a9ef03add52d93b4357ba045f3f0a5be019"
     }
   ]
 }

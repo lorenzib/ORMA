@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-pra-campo-le-zocche",
   "name": "Le Zocche from Pra Campo",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:11.945Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.168Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 383969,
+  "packageBytes": 383970,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.23582,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Le Zocche from Pra Campo safety information",
       "url": "safety.json",
-      "bytes": 1994,
-      "sha256": "4aa6b8333bb0c7d919b5be327aa7603310f389972fcc723c8e1dfebced65cb41"
+      "bytes": 1995,
+      "sha256": "6a25c255d8d2fe8bce2ebe9faca941932cd99ce424f067b83fcee4cfe371d5c1"
     }
   ]
 }

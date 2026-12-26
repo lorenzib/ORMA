@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ornica-alpeggio-valletto",
   "name": "Alpeggio Valletto from Ornica",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:15.707Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.351Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 562022,
+  "packageBytes": 562023,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.98598,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Alpeggio Valletto from Ornica safety information",
       "url": "safety.json",
-      "bytes": 2325,
-      "sha256": "f70f431bba826d1dcac770088687f7692adbc382872889c0186f33cee7c5f824"
+      "bytes": 2326,
+      "sha256": "5358a4294acf5327c4b6b4602d4474f7901f9f60ba762db6244393c5fa04e329"
     }
   ]
 }

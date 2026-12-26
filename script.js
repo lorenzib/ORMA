@@ -434,7 +434,7 @@ function liWalkDateLabel(){
   if(liWalkDate === liDateOffsetIso(0)) return tx('today');
   if(liWalkDate === liDateOffsetIso(1)) return tx('tomorrow');
   const value = new Date(`${liWalkDate}T12:00:00`);
-  return tx('on {date}', { date:value.toLocaleDateString(undefined, { weekday:'long', month:'short', day:'numeric' }) });
+  return tx('on {date}', { date:value.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), { weekday:'long', month:'short', day:'numeric' }) });
 }
 
 function liStoredJson(storage, key){
@@ -1056,14 +1056,14 @@ function liRenderLocationNudge(){
           : tx('We cover the Dolomites and parts of the Alps, so here are the Dolomites. Search a town or valley to look elsewhere.'),
         button:null }
     : liLocationRequestPending
-    ? { title:tx('Finding you…'), detail:tx('Your position stays in this browser session and is not added to your profile.'), button:tx('Finding you…'), disabled:true }
+    ? { title:tx('Finding you…'), detail:tx('Your position stays on this device for this visit and is not added to your profile.'), button:tx('Finding you…'), disabled:true }
     : liLocationPermission === 'denied'
       ? { title:onPhone ? tx('Location is off. Search a town or valley.') : tx('Location is off for ORMA in this browser'), detail:tx('Turn it on in your browser’s site settings, or search for a town or valley.'), button:null }
       : liLocationPermission === 'unavailable'
         ? { title:onPhone ? tx('No location here. Search a town or valley.') : tx('Location is not available in this browser'), detail:tx('Search for a town or valley to look somewhere specific.'), button:null }
         : liLocationPermission === 'error'
           ? { title:tx('We could not find your location'), detail:tx('Try again, or search for a town or valley.'), button:tx('Try again') }
-          : { title:tx('See trails near you'), detail:tx('Your position stays in this browser session and is not added to your profile.'), button:tx('Turn on location') };
+          : { title:tx('See trails near you'), detail:tx('Your position stays on this device for this visit and is not added to your profile.'), button:tx('Turn on location') };
   if(title) title.textContent = copy.title;
   if(detail) detail.textContent = copy.detail;
   if(button){
@@ -2617,7 +2617,7 @@ function renderLiAppFilterQuestions(){
   question('liDistSeg', [
     { label: tx('Short'), note: tx('under 5 km'), v: 'u5' },
     { label: tx('Half day'), note: '5–10 km', v: '5to10' },
-    { label: tx('Long'), note: '10 km+', v: '10p' },
+    { label: tx('Long'), note: 'Over 10 km', v: '10p' },
   ], liFilters.dist, v => { liFilters.dist = v; }, 'any');
   question('liTerrainSeg', [
     { label: tx('Easy'), note: tx('gentle, no rough ground'), v: 'soft' },
@@ -2648,7 +2648,7 @@ function renderLiControls(){
     renderLiAppFilterQuestions();
   } else {
     seg('liDistSeg', [
-      { label: tx('Any'), v: 'any' }, { label: tx('Under 5 km'), v: 'u5' }, { label: '5–10 km', v: '5to10' }, { label: '10 km+', v: '10p' },
+      { label: tx('Any'), v: 'any' }, { label: tx('Under 5 km'), v: 'u5' }, { label: '5–10 km', v: '5to10' }, { label: 'Over 10 km', v: '10p' },
     ], liFilters.dist, v => { liFilters.dist = v; });
     seg('liTerrainSeg', [
       { label: tx('Any'), v: 'any' }, { label: tx('Easy only'), v: 'soft' }, { label: tx('Up to moderate'), v: 'mixed' }, { label: tx('Demanding is okay'), v: 'rocky' },
@@ -2693,7 +2693,7 @@ function renderLiControls(){
 function renderLiActiveChips(){
   const wrap = document.getElementById('liActiveChips');
   if(!wrap) return;
-  const DIST = { u5:tx('Under 5 km'), '5to10':'5–10 km', '10p':'10 km+' };
+  const DIST = { u5:tx('Under 5 km'), '5to10':'5–10 km', '10p':'Over 10 km' };
   const TERRAIN = { soft:tx('Easy only'), mixed:tx('Up to moderate'), rocky:tx('Demanding is okay') };
   const RISK = { 'low-risk':tx('Low risk'), moderate:tx('Moderate risk'), caution:tx('Higher risk') };
   const SHADE = { '40':tx('Over 40%'), '60':tx('Over 60%') };
@@ -3664,7 +3664,7 @@ function liRecommendationPresentation(trail, profile){
   if(/^\d{4}-\d{2}-\d{2}$/.test(String(checkedAt || ''))){
     const checkedDate = new Date(`${checkedAt}T00:00:00Z`);
     if(!Number.isNaN(checkedDate.getTime())){
-      checkedLabel = `Checked ${checkedDate.toLocaleDateString(undefined, {
+      checkedLabel = `Checked ${checkedDate.toLocaleDateString((typeof ormaDateLocale === 'function' ? ormaDateLocale() : 'en-GB'), {
         day:'numeric', month:'short', year:'numeric', timeZone:'UTC',
       })}`;
     }

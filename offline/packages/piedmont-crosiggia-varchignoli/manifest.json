@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "piedmont-crosiggia-varchignoli",
   "name": "Varchignoli from Crosiggia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:48:38.879Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.259Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1730923,
@@ -233,7 +233,7 @@
       "label": "Varchignoli from Crosiggia safety information",
       "url": "safety.json",
       "bytes": 1976,
-      "sha256": "42c23fcf1daeba2dcbbbbac507ab99737711197d947f77f20658061d7be78bc4"
+      "sha256": "cf4ec0a87e65bd28b39ff28fcd0ad8139d79bbad4bd13d62846d844e23415277"
     }
   ]
 }

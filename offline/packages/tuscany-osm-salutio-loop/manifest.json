@@ -1,22 +1,22 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-salutio-loop",
-  "name": "Salutio loop",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:45:26.889Z",
+  "name": "Salutio to Poggio Civitella",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:31:06.395Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 626589,
+  "packageBytes": 616029,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.61972,
-    "west": 11.74722,
-    "north": 43.65635,
+    "west": 11.75235,
+    "north": 43.65444,
     "east": 11.82552
   },
   "image": {
     "width": 1200,
-    "height": 776
+    "height": 787
   },
   "mapCorridor": {
     "strategy": "fixed-bounds-svg-v1",
@@ -24,20 +24,20 @@
       1
     ],
     "width": 1200,
-    "height": 776
+    "height": 787
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 3096,
-    "edgeCount": 3095,
-    "trailNodeCount": 277,
+    "nodeCount": 2780,
+    "edgeCount": 2772,
+    "trailNodeCount": 256,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 8.3,
-    "ascentM": 618,
+    "distanceKm": 15.4,
+    "ascentM": 653,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Salutio loop OSM offline map",
+      "label": "Salutio to Poggio Civitella OSM offline map",
       "url": "map.svg",
-      "bytes": 326862,
-      "sha256": "c283dc8bb012cc1c324f93a7af7d03824d78c7f26650895d858b0b4c75d3c787"
+      "bytes": 317184,
+      "sha256": "335943e5c036ad47d7e91c79edc20aa1abf1c841f074ae8b2acc52812c3bc4c8"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Salutio loop route",
+      "label": "Salutio to Poggio Civitella route",
       "url": "route.geojson",
-      "bytes": 18509,
-      "sha256": "8c54810ce34b726cd62ab81b4bfa62aa7a8845ba64bc7641b1a686de3f08b706"
+      "bytes": 33639,
+      "sha256": "4fb935d3de93921ade1a92291ac7dafc46d4ced433b8d085550d3a4163217779"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Salutio loop routable footpath corridor",
+      "label": "Salutio to Poggio Civitella routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 157534,
-      "sha256": "e8921d299f22e1872a04da4cf568bb7efde7f297dcbdf8863c7f5db48a75f34c"
+      "bytes": 141497,
+      "sha256": "76e9a84d574cf2c18a5cff5ea1bfa8bf8f8960718c2b864c25be3cad488c7da8"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Salutio loop stored route elevation profile",
+      "label": "Salutio to Poggio Civitella stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 921,
-      "sha256": "fab16ab865fb09a59ccc9579b4ab542808582f908a5fd5122126674516b79992"
+      "bytes": 926,
+      "sha256": "53e8231ffa09d03205bd4b11c5145a541e1c083a2288ec47b9da2858a99114fe"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Salutio loop safety information",
+      "label": "Salutio to Poggio Civitella safety information",
       "url": "safety.json",
-      "bytes": 1530,
-      "sha256": "162812c56e217586fef2071828b1d380a40e2e5c6fee80e7cbf4c2bb41422247"
+      "bytes": 1550,
+      "sha256": "ec9f1386f51b7caf2b145437bdeea6f2243ff4d8c2aa14c723f564074779fb0c"
     }
   ]
 }

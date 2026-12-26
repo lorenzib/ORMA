@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-fissac-seyne",
   "name": "Clairière de Fissac loop from the Col du Fanget",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:09:30.046Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 282699,
@@ -233,7 +233,7 @@
       "label": "Clairière de Fissac loop from the Col du Fanget safety information",
       "url": "safety.json",
       "bytes": 1890,
-      "sha256": "f47d3ca4e1d01c5125498c9ad13e58df4e0d196650505da95b08f33465e3a586"
+      "sha256": "3d023e64c1a9be75e1226673423cfcd17f9099a824872068f3e31e03d894e902"
     }
   ]
 }

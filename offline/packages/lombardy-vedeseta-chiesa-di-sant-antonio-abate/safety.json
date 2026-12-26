@@ -10,7 +10,7 @@
     "highestPointM": 810,
     "expectedDuration": "1 h 5 min",
     "difficulty": "Moderate",
-    "shadePercent": 0
+    "shadePercent": 68
   },
   "trailhead": {
     "lat": 45.890806,
@@ -19,7 +19,6 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
@@ -41,7 +40,7 @@
     }
   ],
   "textIt": {
-    "Chiesa di Sant'Antonio Abate from Vedeseta": "Da Vedeseta alla Chiesa di Sant'Antonio Abate",
+    "Vedeseta to the path 156 junction near Avolasio": "Da Vedeseta al bivio col sentiero 156 presso Avolasio",
     "Vedeseta, where waymarked path 156A starts": "Vedeseta, dove parte il sentiero 156A",
     "About 2.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 2,9 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

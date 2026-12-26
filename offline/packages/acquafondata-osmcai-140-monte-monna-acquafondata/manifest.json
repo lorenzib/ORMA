@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "acquafondata-osmcai-140-monte-monna-acquafondata",
   "name": "Monte Monna Acquafondata from Acquafondata",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:16:24.955Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.420Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 326979,
@@ -233,7 +233,7 @@
       "label": "Monte Monna Acquafondata from Acquafondata safety information",
       "url": "safety.json",
       "bytes": 1550,
-      "sha256": "d9a7c78cff75f17288c4d2baeffaaef9756507309fdc4194bedccbb840d8ad8a"
+      "sha256": "caa548c64d522504cdaaa3cd46d073bd99d19eddf8d3e7483cc2e6f9130c083b"
     }
   ]
 }

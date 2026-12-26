@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "sonnino-osmcai-503-rifugio-gasperone",
   "name": "Rifugio Gasperone from Ponte dei Ladri",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:13:35.958Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.329Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 383474,
+  "packageBytes": 383105,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.3924,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Gasperone from Ponte dei Ladri safety information",
       "url": "safety.json",
-      "bytes": 2098,
-      "sha256": "dd4384327fe0ad89cbf10cfc57f12286027d517434ba1de8d5c2b83651b4195a"
+      "bytes": 1729,
+      "sha256": "c7ddf69eea6ec8bb8ba6a89367b416d0799805b2b3d3545696dafec51388d39e"
     }
   ]
 }

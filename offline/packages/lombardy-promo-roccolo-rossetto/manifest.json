@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-promo-roccolo-rossetto",
   "name": "Roccolo Rossetto from Promo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:31:57.909Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.769Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 439691,
+  "packageBytes": 439618,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71222,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Roccolo Rossetto from Promo safety information",
       "url": "safety.json",
-      "bytes": 1639,
-      "sha256": "5316f0aa71570c127078dc21a16dfeeead16f9d111a650e1a411c9aa598e776b"
+      "bytes": 1566,
+      "sha256": "dd07b936513c197f39e2a9e0ee2932d1e1655e16fa10e1ed44b50c5b5bb71360"
     }
   ]
 }

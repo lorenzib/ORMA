@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-valbona-santa-croce",
   "name": "Santa Croce from Valbona",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:49:17.752Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.263Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 432668,
+  "packageBytes": 432595,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.14241,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Santa Croce from Valbona safety information",
       "url": "safety.json",
-      "bytes": 1629,
-      "sha256": "0b2fa61713760ea5ea2d9cd35dd5c2284d1948b9a69aeae8785fd8708704e1fd"
+      "bytes": 1556,
+      "sha256": "672bd697aba86034db69e4a190cc1e1cc4647f9851e1f98531a313d46af24a47"
     }
   ]
 }

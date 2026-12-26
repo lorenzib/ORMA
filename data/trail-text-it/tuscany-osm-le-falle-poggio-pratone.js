@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 0.9 km each way is on quiet lanes: keep your dog close where cars may pass": "Circa 0,9 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track": "Strada forestale",
   "Le Falle, where path 703 starts": "Le Falle, dove parte il sentiero 703",
-  "Route map of Le Falle to Poggio Pratone: its line and its climb, drawn by ORMA": "Mappa del percorso Dalle Falle al Poggio Pratone: il tracciato e la salita, disegnati da ORMA",
+  "A stony path climbs between green shrubs towards a wooded hilltop under a blue sky.": "Un sentiero sassoso sale tra arbusti verdi verso una cima boscosa sotto un cielo azzurro.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Le Falle. Path 703 starts here: follow its red and white waymarks.": "Parti da Le Falle. Il sentiero 703 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 703 to Poggio Pratone. Come back the same way.": "Segui i segnavia del sentiero 703 fino al Poggio Pratone. Torna per la stessa via.",
   "Path 703 waymarks from Le Falle; Poggio Pratone; back the same way.": "Segnavia del sentiero 703 da Le Falle; Poggio Pratone; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The path at Il Pratone, near the walk": "Il sentiero al Pratone, vicino al percorso"
 });

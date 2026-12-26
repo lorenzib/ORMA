@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bironi-bondi",
   "name": "Bondi from Bironi",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:44:42.457Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.900Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1240921,
+  "packageBytes": 1240847,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.114,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bondi from Bironi safety information",
       "url": "safety.json",
-      "bytes": 2273,
-      "sha256": "dfbba0cf5e2ac19e109bbc131c4c35ed0fdc95fea74713021a575b842bb6087d"
+      "bytes": 2199,
+      "sha256": "39679dd5509eec30bd61edf159a5a4217b892f750f6a7b85afdd701fc9d92f64"
     }
   ]
 }

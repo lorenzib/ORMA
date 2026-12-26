@@ -7,11 +7,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Vens, Saint-Nicolas, where waymarked path 19 starts": "Vens, Saint-Nicolas, dove parte il sentiero 19",
-  "Route map of Lago di Leysser from Vens: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vens al Lago di Leysser: il tracciato e la salita, disegnati da ORMA",
+  "A small green lake with a house and a little spire at the edge of the forest behind it.": "Un piccolo lago verde con una casa e una piccola guglia al margine del bosco.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Vens (Saint-Nicolas), at about 1,774 m. The red and white signs for waymarked path 19 start here.": "Parti da Vens (Saint-Nicolas), a circa 1.774 m. Qui partono i segnavia bianco-rossi del sentiero 19.",
   "Follow the signs for waymarked path 19 past Lago di Joux and Col du Mont Joux to Lago di Leysser. Come back the same way.": "Segui i segnavia del sentiero 19 passando per Lago di Joux e Col du Mont Joux fino al Lago di Leysser. Torna per la stessa via.",
   "Waymarked path 19 signs at Vens; Lago di Joux; Col du Mont Joux; Lago di Leysser; back the same way.": "Segnavia del sentiero 19 a Vens; Lago di Joux; Col du Mont Joux; Lago di Leysser; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lac du Joux above Vens, near the walk": "Il Lac du Joux sopra Vens, vicino al percorso"
 });

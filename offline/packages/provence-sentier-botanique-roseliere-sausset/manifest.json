@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-sentier-botanique-roseliere-sausset",
   "name": "Sentier botanique de la Roselière loop at Sausset-les-Pins",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:37:38.732Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.535Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 604369,
+  "packageBytes": 604447,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.33237,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sentier botanique de la Roselière loop at Sausset-les-Pins safety information",
       "url": "safety.json",
-      "bytes": 2633,
-      "sha256": "4479a65501d7f5f0278d6e93cf61f285a000e86092638c361d6a2150d3b1f6c7"
+      "bytes": 2711,
+      "sha256": "f45d0eebbeab2f10e782dae2183e84661f272b1b71d58ff6e2c8214c799a7a21"
     }
   ]
 }

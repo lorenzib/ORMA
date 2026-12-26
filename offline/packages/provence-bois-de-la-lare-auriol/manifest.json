@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-bois-de-la-lare-auriol",
   "name": "Bois de la Lare loop from the Encanaux car park",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T11:45:43.399Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.285Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 488055,
@@ -233,7 +233,7 @@
       "label": "Bois de la Lare loop from the Encanaux car park safety information",
       "url": "safety.json",
       "bytes": 2925,
-      "sha256": "9860ba42306982f98751c6a1514c3ddf72e3602b051e9f599ad9a413b4dfb8a4"
+      "sha256": "31e3fa8bce09e0bf9e7a4c8dd478eb1a5b021913766e5312072136e8dbc71494"
     }
   ]
 }

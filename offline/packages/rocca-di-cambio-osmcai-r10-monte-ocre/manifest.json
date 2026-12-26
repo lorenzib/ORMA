@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "rocca-di-cambio-osmcai-r10-monte-ocre",
   "name": "Monte Ocre from La Cona",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:22:10.653Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 682643,
+  "packageBytes": 682569,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.22137,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Ocre from La Cona safety information",
       "url": "safety.json",
-      "bytes": 2462,
-      "sha256": "f9a5b76f2377384afcf4cdbfe2c9162061e81049f309fa38a796eb0031a7ddb7"
+      "bytes": 2388,
+      "sha256": "5a71a9bebe1fe486e517d31120179cf500f0a0c14c39d92ae5415f9a47ea107e"
     }
   ]
 }

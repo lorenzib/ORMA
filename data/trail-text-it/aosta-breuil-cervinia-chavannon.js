@@ -8,11 +8,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Breuil-Cervinia, Valtournenche, where waymarked path 16 starts": "Breuil-Cervinia, Valtournenche, dove parte il sentiero 16",
-  "Route map of Chavannon from Breuil-Cervinia: its line and its climb, drawn by ORMA": "Mappa del percorso Da Breuil-Cervinia a Chavannon: il tracciato e la salita, disegnati da ORMA",
+  "A white glacier hangs between steep dark rock walls under a deep blue sky.": "Un ghiacciaio bianco tra ripide pareti di roccia scura, sotto un cielo blu intenso.",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Breuil-Cervinia (Valtournenche), at about 2,009 m; there is a car park. The red and white signs for waymarked path 16 start here.": "Parti da Breuil-Cervinia (Valtournenche), a circa 2.009 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 16.",
   "Follow the signs for waymarked path 16 past Chiesa della Regina della Valle to Chavannon. Come back the same way.": "Segui i segnavia del sentiero 16 passando per Chiesa della Regina della Valle fino a Chavannon. Torna per la stessa via.",
   "Waymarked path 16 signs at Breuil-Cervinia; Chiesa della Regina della Valle; Chavannon; back the same way.": "Segnavia del sentiero 16 a Breuil-Cervinia; Chiesa della Regina della Valle; Chavannon; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Mont Tabel glacier above Breuil-Cervinia, near the walk": "Il Ghiacciaio di Mont Tabel sopra Breuil-Cervinia, vicino al percorso"
 });

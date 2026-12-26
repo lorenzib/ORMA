@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ogne-bosco-blu-pozze-val-sorda",
   "name": "Pozze Val Sorda from Ogne Bosco Blu",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T22:10:24.809Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.650Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 637664,
+  "packageBytes": 637665,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92726,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pozze Val Sorda from Ogne Bosco Blu safety information",
       "url": "safety.json",
-      "bytes": 2069,
-      "sha256": "ee073c032f3d9702ced95264d7d26db1ebced00e172006337b4e5a4dfe55c65a"
+      "bytes": 2070,
+      "sha256": "c360c7bfc03b183b5c89fd11cea8cb55eac862b60aa6eebf33962b7b7f7f8c6b"
     }
   ]
 }

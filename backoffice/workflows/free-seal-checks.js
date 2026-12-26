@@ -3,7 +3,8 @@
 const fs=require('fs');
 const path=require('path');
 const {runQuery,USER_AGENT,DEFAULT_ENDPOINTS}=require('../services/osm-relation-client');
-const {lineSamples,lineLengthKm,metresFromLine,LINE_TOLERANCE_SHARE,PHOTO_MAX_OFF_LINE_M}=require('./research-methods');
+const {lineSamples,lineLengthKm,metresFromLine,LINE_TOLERANCE_SHARE,PHOTO_MAX_OFF_LINE_M,
+  showsPlaceByTheWalk}=require('./research-methods');
 
 /**
  * The checks behind the seal that need nobody to read a page.
@@ -232,7 +233,7 @@ async function freeSealChecksFor(trail,options={}){
     const off=metresFromLine(photo.geotag,trail.path);
     if(Number.isFinite(off)){
       photo.metresFromLine=Math.round(off);
-      photo.onTheWalk=off<=PHOTO_MAX_OFF_LINE_M;
+      photo.onTheWalk=off<=PHOTO_MAX_OFF_LINE_M||showsPlaceByTheWalk(trail);
     }
   }
   return {checkedAt:options.at||new Date().toISOString(),communes,protectedAreas,

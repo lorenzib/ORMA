@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.509099,
     "lng": 6.312928,
-    "label": "Pra de l'Ase, Chorges, where the waymarked path starts"
+    "label": "Aire du Grand Pré, Chorges, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Aire du Grand Pré from Pra de l'Ase": "Dal Pra de l'Ase ad Aire du Grand Pré",
-    "Pra de l'Ase, Chorges, where the waymarked path starts": "Pra de l'Ase, Chorges, dove parte il sentiero segnato",
+    "Pra de l'Ase from Aire du Grand Pré": "Da Aire du Grand Pré al Pra de l'Ase",
+    "Aire du Grand Pré, Chorges, where the waymarked path starts": "Aire du Grand Pré, Chorges, dove parte il sentiero segnato",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }
 }

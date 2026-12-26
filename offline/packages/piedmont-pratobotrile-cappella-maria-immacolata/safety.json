@@ -10,7 +10,7 @@
     "highestPointM": 1040,
     "expectedDuration": "1 h 30 min",
     "difficulty": "Easy",
-    "shadePercent": 0
+    "shadePercent": 84
   },
   "trailhead": {
     "lat": 45.147151,
@@ -40,7 +40,7 @@
     }
   ],
   "textIt": {
-    "Cappella Maria Immacolata from Pratobotrile": "Da Pratobotrile alla Cappella Maria Immacolata",
+    "Pratobotrile to the path 569 junction near Le Muande": "Da Pratobotrile al bivio col sentiero 569 presso Le Muande",
     "Pratobotrile, Condove, where CAI path 552A starts": "Pratobotrile, Condove, dove parte il sentiero CAI 552A",
     "About 4.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 4,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro."
   }

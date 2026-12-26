@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "castellafiume-osmcai-576-petrella-liri",
-  "name": "Petrella Liri from Sella Girifalco",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:44:09.949Z",
+  "name": "Sella Girifalco from Petrella Liri",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.917Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1003874,
+  "packageBytes": 1003496,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 41.99754,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Petrella Liri from Sella Girifalco OSM offline map",
+      "label": "Sella Girifalco from Petrella Liri OSM offline map",
       "url": "map.svg",
       "bytes": 599825,
-      "sha256": "c84394ddfadb3417c69ca333f8b0541c0ed886810c8269aaaedfb7ecb7c73f67"
+      "sha256": "cd30f830c9e7789c65b93efff701b9582537a0be412118ee712245565b3e4822"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Petrella Liri from Sella Girifalco route",
+      "label": "Sella Girifalco from Petrella Liri route",
       "url": "route.geojson",
       "bytes": 64318,
-      "sha256": "ed0f26c6440afccc32e4077e9b498f3cd4625a3ebadce4904d89d82e964f2bd5"
+      "sha256": "8f574df7327357de10bfb6fc52e62fc458baad2754eb3da69648a80fe5be1fcd"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Petrella Liri from Sella Girifalco routable footpath corridor",
+      "label": "Sella Girifalco from Petrella Liri routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 215187,
       "sha256": "0a384891f4714bbb311c2528a3cfda06f1ae15e141f67b51fd84b9ee07e19060"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Petrella Liri from Sella Girifalco stored route elevation profile",
+      "label": "Sella Girifalco from Petrella Liri stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 907,
       "sha256": "614830b4bc20990976f21550be480386e860ab1339258e7503a6d180185d91bd"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Petrella Liri from Sella Girifalco safety information",
+      "label": "Sella Girifalco from Petrella Liri safety information",
       "url": "safety.json",
-      "bytes": 2404,
-      "sha256": "e2d03a58f5a41820555dbf1ccaa5fffdb0578808c796d30a86aa85018c348239"
+      "bytes": 2026,
+      "sha256": "60b466cc2fc8809ac547a140fc4c575078873c166f728ca4111419644f276cc4"
     }
   ]
 }

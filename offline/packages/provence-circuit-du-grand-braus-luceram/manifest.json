@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-du-grand-braus-luceram",
   "name": "Grand Braus and Col de l’Ablé loop from Lucéram",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T19:48:13.896Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.083Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 394758,
+  "packageBytes": 394759,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.86993,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Grand Braus and Col de l’Ablé loop from Lucéram safety information",
       "url": "safety.json",
-      "bytes": 2736,
-      "sha256": "fd347c42d1d0933b8ed1f2d0c1673242afc934071834e701570bdbf15b973530"
+      "bytes": 2737,
+      "sha256": "1f56d763cd59115f29fe88fa57f5b16acb180a08e3456e9e3032138e448b47d0"
     }
   ]
 }

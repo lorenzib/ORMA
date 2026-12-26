@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "trailId": "foza-osmcai-860-meletta",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 9.3,
-    "ascentM": 710,
-    "highestPointM": 1772,
-    "expectedDuration": "4 h 50 min",
+    "routeType": "Loop",
+    "distanceKm": 9.7,
+    "ascentM": 709,
+    "highestPointM": 1767,
+    "expectedDuration": "5 h",
     "difficulty": "Hard",
-    "shadePercent": 26
+    "shadePercent": 38
   },
   "trailhead": {
     "lat": 45.90051,
@@ -32,12 +32,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-11"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

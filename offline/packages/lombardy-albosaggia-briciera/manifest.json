@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-albosaggia-briciera",
   "name": "Briciera from Albosaggia",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:44:27.523Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.189Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 504942,
+  "packageBytes": 504943,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.13161,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Briciera from Albosaggia safety information",
       "url": "safety.json",
-      "bytes": 1539,
-      "sha256": "783221032e7f862f1f847eb13b5f4b34ac5ac643ee93de6ef967e91b22bb6a91"
+      "bytes": 1540,
+      "sha256": "354c89a4fb6c28fa1875cd6e0fe2215b45e739bc0ae4e80303eb1be396808bd5"
     }
   ]
 }

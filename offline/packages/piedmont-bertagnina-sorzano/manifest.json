@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-bertagnina-sorzano",
   "name": "Sorzano from Bertagnina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:38.142Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.500Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 261960,
+  "packageBytes": 261887,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.72191,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Sorzano from Bertagnina safety information",
       "url": "safety.json",
-      "bytes": 1646,
-      "sha256": "da45ac8c462dd4300e4d757bc68b9b337c6a56c4a576a9b0d84dbdae270fb66d"
+      "bytes": 1573,
+      "sha256": "2718395c1aa0681210341928b022dfd53c611a3d7f38754368bc5854951ec3d1"
     }
   ]
 }

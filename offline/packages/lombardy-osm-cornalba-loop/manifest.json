@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-cornalba-loop",
   "name": "Cornalba loop",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:04:03.822Z",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:07:29.854Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 430129,
+  "packageBytes": 434351,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84635,
@@ -35,9 +35,9 @@
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 7.9,
-    "ascentM": 698,
+    "pointCount": 16,
+    "distanceKm": 8.5,
+    "ascentM": 711,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -200,16 +200,16 @@
       "required": true,
       "label": "Cornalba loop OSM offline map",
       "url": "map.svg",
-      "bytes": 160960,
-      "sha256": "b37fe1c19ec86e924ec02bcf6e0e23013c2be52b126872696c810f4a366eb258"
+      "bytes": 162052,
+      "sha256": "40b1b59f7e0ee7b63c7c4a97f7b6d89c3d010b136509982a57510e44e5abd67d"
     },
     {
       "role": "route",
       "required": true,
       "label": "Cornalba loop route",
       "url": "route.geojson",
-      "bytes": 48558,
-      "sha256": "3e2e4f006e52ca7b1e64e4c185b379c1a7619f9d2a6d8f78db4e598ac18209a9"
+      "bytes": 51355,
+      "sha256": "715088387faa78cf97bc5099021424307176911a0b3103edd223f5758c515d21"
     },
     {
       "role": "footpath-network",
@@ -217,23 +217,23 @@
       "label": "Cornalba loop routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 96784,
-      "sha256": "12a7c0cc8453c2e7c7c8181532ba06ba30c963e44f415d8c44aa896fdb993dd9"
+      "sha256": "5383a32de44966ad24e6f3405e7791a5ed51e82c682351039da5b8c048159860"
     },
     {
       "role": "elevation-profile",
       "required": true,
       "label": "Cornalba loop stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 886,
-      "sha256": "89bb7991981772c46464afc5a338ef65ba13e2cd68c42f2b06ff9685df15475b"
+      "bytes": 932,
+      "sha256": "242da08b7382aeefcfc366a8fcf7bdf080a35a6ffc91d7e3426312ff3ec3bc73"
     },
     {
       "role": "safety",
       "required": true,
       "label": "Cornalba loop safety information",
       "url": "safety.json",
-      "bytes": 1708,
-      "sha256": "51200e42afc8c2b73112467240ec6fa8f00944eaa6770f05a6b610a7531abf23"
+      "bytes": 1995,
+      "sha256": "ef0423a04d714263838b6f6ba9fd3a7674f9ecebcc1e7f3ec898fc3c104d3fde"
     }
   ]
 }

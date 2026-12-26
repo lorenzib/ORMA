@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-dosso-foce-di-dosso-loop",
-  "name": "Foce di Dosso loop from Dosso",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:11:51.917Z",
+  "name": "Dosso to Foce di Dosso",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:01:18.087Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 465437,
+  "packageBytes": 471831,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.18891,
-    "west": 9.61043,
-    "north": 44.20824,
-    "east": 9.63066
+    "west": 9.61054,
+    "north": 44.20803,
+    "east": 9.63055
   },
   "image": {
     "width": 1200,
@@ -28,15 +28,15 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1845,
-    "edgeCount": 1854,
-    "trailNodeCount": 109,
+    "nodeCount": 1816,
+    "edgeCount": 1824,
+    "trailNodeCount": 103,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 15,
-    "distanceKm": 1.7,
+    "pointCount": 16,
+    "distanceKm": 3.3,
     "ascentM": 200,
     "source": "ORMA route profile",
     "demPackaged": false
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Foce di Dosso loop from Dosso OSM offline map",
+      "label": "Dosso to Foce di Dosso OSM offline map",
       "url": "map.svg",
-      "bytes": 245312,
-      "sha256": "bda26a2c334a64585b4eff2658cfad8dfbc45ecd470e3b314253e77810787568"
+      "bytes": 247291,
+      "sha256": "7af11100163eabc9b92eec6ef361d095d85cee111ca52a06c71ae57a1b2cc4ca"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Foce di Dosso loop from Dosso route",
+      "label": "Dosso to Foce di Dosso route",
       "url": "route.geojson",
-      "bytes": 6836,
-      "sha256": "c094396d918f3f85b6e6f4bbc639d58b7f7230d88ea53dae5d85ca83a7e04a93"
+      "bytes": 12695,
+      "sha256": "d405dcc34892b929fdca3bdf39f3c7a218424d022416f8e7ef0dbbf15e46f4f3"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Foce di Dosso loop from Dosso routable footpath corridor",
+      "label": "Dosso to Foce di Dosso routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 89543,
-      "sha256": "c802f2150c691b6f30ab07ca68bdad74d0e454df6a96ce7547b38580a123bcd5"
+      "bytes": 88114,
+      "sha256": "ce5deca3898f6db0628e7f1ce2108eff5ceb56b5c9ce5f05cdb616895dcbe134"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Foce di Dosso loop from Dosso stored route elevation profile",
+      "label": "Dosso to Foce di Dosso stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 885,
-      "sha256": "9d0de85b4d88d26d34c1d5dd6a57d737391e1cf3f75629cd9b510e5a80a1ed70"
+      "bytes": 933,
+      "sha256": "96ce1a8ae12cdc7a40882e428d8b339e67bb8e8c5559a9f54affd651ceaa4136"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Foce di Dosso loop from Dosso safety information",
+      "label": "Dosso to Foce di Dosso safety information",
       "url": "safety.json",
-      "bytes": 1628,
-      "sha256": "d505afdacb2dc2f2b04f9018896cc4006ee492a2b4fe0ecb485690522276d5cf"
+      "bytes": 1565,
+      "sha256": "48a8ec5faf49dfab863d6bc63b4884081e7ff348f9001e370735667470007959"
     }
   ]
 }

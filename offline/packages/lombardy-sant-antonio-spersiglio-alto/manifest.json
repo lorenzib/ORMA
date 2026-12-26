@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-sant-antonio-spersiglio-alto",
   "name": "Spersiglio Alto from Sant'Antonio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:58.769Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.445Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1091462,
+  "packageBytes": 1091389,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.71455,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Spersiglio Alto from Sant'Antonio safety information",
       "url": "safety.json",
-      "bytes": 1759,
-      "sha256": "e8d74fdb9a4c15d841d555e5cc8d67d4f524ca099126d5d1e4229c1b2f1288a6"
+      "bytes": 1686,
+      "sha256": "95cf168d22e7bb58cf91be7f10ef2b31bcb29daed761711b50696d2efbfc11b6"
     }
   ]
 }

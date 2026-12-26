@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-prats-hauts-prats-hauts-jourdanne",
-  "name": "Prats Hauts Jourdanne from Prats Hauts",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:19:13.778Z",
+  "name": "Bois Foran from Prats Hauts",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.106Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 276441,
+  "packageBytes": 276386,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.74927,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Prats Hauts Jourdanne from Prats Hauts OSM offline map",
+      "label": "Bois Foran from Prats Hauts OSM offline map",
       "url": "map.svg",
-      "bytes": 67923,
-      "sha256": "e6ff373df5509e73979bd6b578f3239079d8e55868e21b748ad77220cd1ada45"
+      "bytes": 67901,
+      "sha256": "de0202a6ebdc197a135ab2061dcb0cc70f4b2d38e81f930627658f7b621a307e"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Prats Hauts Jourdanne from Prats Hauts route",
+      "label": "Bois Foran from Prats Hauts route",
       "url": "route.geojson",
-      "bytes": 22629,
-      "sha256": "488cec10d9e2674c78a683e6d16e6de0cdf8ce100983d83ab13fc555e9bbb9c3"
+      "bytes": 22618,
+      "sha256": "6cee1d0f3a790b436af7f5dc76e329edc9c681db4d90f1dae66c540a1af87109"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Prats Hauts Jourdanne from Prats Hauts routable footpath corridor",
+      "label": "Bois Foran from Prats Hauts routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61861,
       "sha256": "d40d98288aed1a83266be326a2f63ba0b141733a5e640f940abec04ce34cdee1"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Prats Hauts Jourdanne from Prats Hauts stored route elevation profile",
+      "label": "Bois Foran from Prats Hauts stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1006,
       "sha256": "8aeb710a7ee8933970e4e68e2c2de11556dfa3b05babb883ae471ca4b19f95ef"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Prats Hauts Jourdanne from Prats Hauts safety information",
+      "label": "Bois Foran from Prats Hauts safety information",
       "url": "safety.json",
-      "bytes": 1789,
-      "sha256": "9b70ef6f47c3a479fa5977fee4216c4082ccfe3f6510f58be9d5a39db0f9de7f"
+      "bytes": 1767,
+      "sha256": "0042b78932f767d6975eb36f29b15d0e884882fbd6e82ea95940d478cbfece6a"
     }
   ]
 }

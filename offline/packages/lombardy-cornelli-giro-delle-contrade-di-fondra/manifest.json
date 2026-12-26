@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-cornelli-giro-delle-contrade-di-fondra",
   "name": "Giro delle contrade di Fondra",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:22.996Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.369Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 413708,
+  "packageBytes": 413709,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.96331,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Giro delle contrade di Fondra safety information",
       "url": "safety.json",
-      "bytes": 2185,
-      "sha256": "77a66bdf63ace6a2c18c0116306a81e3835db0a85b77129d59bca524e8526bec"
+      "bytes": 2186,
+      "sha256": "97c3f671a8390f264724f0de53d69b6d2bbfd74e52001f228e6357814af819d4"
     }
   ]
 }

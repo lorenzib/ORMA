@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-pian-del-monte-casa-crescentini-333",
-  "name": "Casa Crescentini from Pian del Monte",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:02:36.292Z",
+  "name": "Fosso delle Genghe from Pian del Monte",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.159Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 333534,
+  "packageBytes": 333467,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.72167,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casa Crescentini from Pian del Monte OSM offline map",
+      "label": "Fosso delle Genghe from Pian del Monte OSM offline map",
       "url": "map.svg",
-      "bytes": 119094,
-      "sha256": "7150f45a07ca0ef9e3e473b36741dc1c400fb70ab0d095fbc28006b570e50aaa"
+      "bytes": 119098,
+      "sha256": "5afb3bcda4a200cdf54011a1af00c4c11b6c5fb58461b28726385d3456a9730b"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casa Crescentini from Pian del Monte route",
+      "label": "Fosso delle Genghe from Pian del Monte route",
       "url": "route.geojson",
-      "bytes": 28784,
-      "sha256": "0b8662e2b716a37dfd14a00a13cf73d2322d5f97e1ddaea9e4de84618173285c"
+      "bytes": 28786,
+      "sha256": "56f9f68f7367945933cb903494a33f3641ca28a7a45042123b727e066b518501"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casa Crescentini from Pian del Monte routable footpath corridor",
+      "label": "Fosso delle Genghe from Pian del Monte routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 61784,
-      "sha256": "2d9fcc3d3ee8b685f1ee161c66cd1dee18b71770d1c6d4257b91b13bc6768a25"
+      "sha256": "4eacb63b1f455ead43c3e91554845f8380cf41c2e4365015db2bbe2eb75e4b8d"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casa Crescentini from Pian del Monte stored route elevation profile",
+      "label": "Fosso delle Genghe from Pian del Monte stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 942,
       "sha256": "abb6b4ee3fd9e6d16c3a2f682fdec0c64c0d0bed05a831b07bf5b4caef427d53"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casa Crescentini from Pian del Monte safety information",
+      "label": "Fosso delle Genghe from Pian del Monte safety information",
       "url": "safety.json",
-      "bytes": 1697,
-      "sha256": "ef54e1fa84d648ead805b889fffe75d105b0e44a3699c69410879536ff551af6"
+      "bytes": 1624,
+      "sha256": "8a46ea2f13ca477bf9aba7449a56bfcc6e9a603716b825049da085055f23bf90"
     }
   ]
 }

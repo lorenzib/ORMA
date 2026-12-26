@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-venasca-maria-vergine-assunta",
-  "name": "Maria Vergine Assunta from Venasca",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:05.709Z",
+  "name": "Meira Pritallo from Venasca",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.267Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 610774,
+  "packageBytes": 610739,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.53616,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Maria Vergine Assunta from Venasca OSM offline map",
+      "label": "Meira Pritallo from Venasca OSM offline map",
       "url": "map.svg",
-      "bytes": 351116,
-      "sha256": "9af3b800b6ff9820c7997378d221901a69cfdcdece314e2f9134edef8b1a5b3f"
+      "bytes": 351102,
+      "sha256": "c75f2f4992b5b9476a245ddd2dba4bdf973134161aa0f75b4db1beb863cd18d0"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Maria Vergine Assunta from Venasca route",
+      "label": "Meira Pritallo from Venasca route",
       "url": "route.geojson",
-      "bytes": 29938,
-      "sha256": "018fe9286278923bdf8b079794baaf49d087bd6b268c36c03e768312a8a5d0f2"
+      "bytes": 29931,
+      "sha256": "72492043f9d36ea0a6e31a6f08a743ad877af13d9c3c4a3a55453e5f76736493"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Maria Vergine Assunta from Venasca routable footpath corridor",
+      "label": "Meira Pritallo from Venasca routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 105932,
       "sha256": "e02ea7ae45ca6461f99e04cdfed9e5c76ab8fbe6407d17ac4223e8c162c31688"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Maria Vergine Assunta from Venasca stored route elevation profile",
+      "label": "Meira Pritallo from Venasca stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 939,
       "sha256": "bcca47ee57c5068746544a55156bc548ec2de1c19528e0253901f2bcd7e60fd3"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Maria Vergine Assunta from Venasca safety information",
+      "label": "Meira Pritallo from Venasca safety information",
       "url": "safety.json",
-      "bytes": 1616,
-      "sha256": "7ab3b33000058e6ce523d75853dbcd8fbe73b8f2c48e963b218ce7d9c90d7750"
+      "bytes": 1602,
+      "sha256": "486546098a7a0c742419044b46b1f430d58a03ccf5365df4b8ae86280dd7347e"
     }
   ]
 }

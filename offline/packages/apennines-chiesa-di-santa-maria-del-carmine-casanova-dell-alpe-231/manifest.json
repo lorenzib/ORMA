@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-chiesa-di-santa-maria-del-carmine-casanova-dell-alpe-231",
-  "name": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:04:44.122Z",
+  "name": "Ridracoli from Chiesa di Santa Maria del Carmine",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.019Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 805217,
+  "packageBytes": 805172,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.85449,
@@ -198,31 +198,31 @@
     {
       "role": "map",
       "required": true,
-      "label": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine OSM offline map",
+      "label": "Ridracoli from Chiesa di Santa Maria del Carmine OSM offline map",
       "url": "map.svg",
-      "bytes": 525948,
-      "sha256": "68d3292876c8b44311f6de66a39bb2094ac5944e915315dc67411218e43ae43d"
+      "bytes": 525930,
+      "sha256": "9797003f82a445e2d867bae67cd928d465cb6bd81e3e829509ed396f5aef8d29"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine route",
+      "label": "Ridracoli from Chiesa di Santa Maria del Carmine route",
       "url": "route.geojson",
-      "bytes": 40483,
-      "sha256": "e2a1e681960103cb2fc4d529c7143653423dae00e92d8f1685f42bbf3f137c55"
+      "bytes": 40474,
+      "sha256": "74f39250d66a5cbd6c74c7ea9ea1723b9441af928b285801926043f77dfbe861"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine routable footpath corridor",
+      "label": "Ridracoli from Chiesa di Santa Maria del Carmine routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 114684,
-      "sha256": "322b8e8ba8c3690d456c9f766d33dba366a4c82f029fd051e2add0b43201a5d2"
+      "sha256": "91ef2e56822bf1c35c311fb7cc3ec774e9c006708bd72ebec8bdefac0ae8ec6c"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine stored route elevation profile",
+      "label": "Ridracoli from Chiesa di Santa Maria del Carmine stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1018,
       "sha256": "8459ae436f00171d473c6a20a6afae11b62e52ac16e5d223f0a803658b56ad79"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Casanova Dell'Alpe from Chiesa di Santa Maria del Carmine safety information",
+      "label": "Ridracoli from Chiesa di Santa Maria del Carmine safety information",
       "url": "safety.json",
-      "bytes": 1851,
-      "sha256": "e317b6bc379bf1d1b0a7e6b0187051e564ac74b889d073886649d521f150be57"
+      "bytes": 1833,
+      "sha256": "267f8bb124ea841bad5892732fddefcf2d37518d724c25985d02bb9ff28dccb9"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-casere-di-maggio-la-foppa",
   "name": "La Foppa from Casere di Maggio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:39.981Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.209Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 411797,
+  "packageBytes": 411798,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90856,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Foppa from Casere di Maggio safety information",
       "url": "safety.json",
-      "bytes": 1603,
-      "sha256": "7ad38c53f46b6ec14404391fb2cbed3007e35a9572803b6cec35889fc4e7c696"
+      "bytes": 1604,
+      "sha256": "7ff449e0597ea22bde6138af88c8eaef8f1b37e26bfce0d76a012640a1dbfe1a"
     }
   ]
 }

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "tuscany-osm-sasso-di-bibbio-faggio-di-san-giuseppe",
       "properties": {
-        "name": "Sasso di Bibbio to Faggio di San Giuseppe",
+        "name": "Faggio di San Giuseppe to Sasso di Bibbio",
         "distanceKm": 3.82,
         "ascentM": 199,
         "durationHours": 1.5,

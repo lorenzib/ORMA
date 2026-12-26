@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-campelli-baita-del-meriggio",
   "name": "Baita del Meriggio from Campelli",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:09:04.391Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.413Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 587569,
+  "packageBytes": 587570,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.10779,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Baita del Meriggio from Campelli safety information",
       "url": "safety.json",
-      "bytes": 2059,
-      "sha256": "d50d7b9ec04bc32b5d88658d609365f64006fdcd74c16d305e1ff4b8076b2463"
+      "bytes": 2060,
+      "sha256": "459d1bc74cf548369b9151daf4c8f44fb12c8cd95240cb56e6591ba9526792ec"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-calde-casone-pianizze",
   "name": "Casone Pianizze from Caldè",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T12:44:47.352Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.200Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 772462,
+  "packageBytes": 772389,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.92738,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Casone Pianizze from Caldè safety information",
       "url": "safety.json",
-      "bytes": 2317,
-      "sha256": "f9877963ae1cf798972eb3b04777f6f1f48840138956a3ece894942257225126"
+      "bytes": 2244,
+      "sha256": "b957a49607a702bb9b7a62db2167e6313a89533fe895ec54ee3592afadea6713"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-calvi-motin",
   "name": "Motin from Ca Calvi",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:45:33.681Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 421198,
+  "packageBytes": 421199,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.35007,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Motin from Ca Calvi safety information",
       "url": "safety.json",
-      "bytes": 1668,
-      "sha256": "62cdc5bfbebc0b65d8716bbff6baf834f8e43fcd42aad06763aa418417018779"
+      "bytes": 1669,
+      "sha256": "973c0f643a76d52d122b935b7d27aa40ea664109b6c0fc59dd554c03746a622d"
     }
   ]
 }

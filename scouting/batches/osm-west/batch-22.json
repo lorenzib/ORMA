@@ -35,7 +35,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 38,
   "lanePct": 4,
   "mainm": 0,
   "trackPct": 41,
@@ -70,7 +70,8 @@
    "Arvier"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12247070,
@@ -105,7 +106,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 4,
+  "shade": 68,
   "lanePct": 27,
   "mainm": 0,
   "trackPct": 14,
@@ -144,7 +145,8 @@
    "Vigano San Martino"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14758296,
@@ -401,7 +403,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 42,
   "lanePct": 32,
   "mainm": 0,
   "trackPct": 45,
@@ -435,7 +437,8 @@
   "nameEn": "Chiesa della Madonna della Neve loop from Moglia",
   "nameIt": "Anello da Moglia per Chiesa della Madonna della Neve",
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 5363967,
@@ -485,7 +488,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 15,
+  "shade": 44,
   "lanePct": 8,
   "mainm": 0,
   "trackPct": 66,
@@ -520,7 +523,8 @@
   "nameEn": "Passo del Cul loop from Carvanno",
   "nameIt": "Anello da Carvanno per Passo del Cul",
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14969520,
@@ -565,7 +569,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 35,
   "lanePct": 47,
   "mainm": 0,
   "trackPct": 0,
@@ -600,7 +604,8 @@
    "Sondalo"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7963926,
@@ -656,7 +661,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 73,
   "lanePct": 15,
   "mainm": 0,
   "trackPct": 37,
@@ -691,7 +696,8 @@
   "nameEn": "Passo Fobbia loop from Eno",
   "nameIt": "Anello da Eno per Passo Fobbia",
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14576672,
@@ -735,7 +741,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 9,
+  "shade": 72,
   "lanePct": 5,
   "mainm": 0,
   "trackPct": 2,
@@ -771,7 +777,8 @@
    "Arvier"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14482245,
@@ -797,7 +804,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 71,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 7,
@@ -832,7 +839,8 @@
    "Sondalo"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12246828,
@@ -880,7 +888,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 49,
   "lanePct": 33,
   "mainm": 0,
   "trackPct": 9,
@@ -914,7 +922,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14600901,
@@ -945,7 +954,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 2,
+  "shade": 60,
   "lanePct": 4,
   "mainm": 0,
   "trackPct": 12,
@@ -981,7 +990,8 @@
    "Arvier"
   ],
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7951917,
@@ -1000,8 +1010,8 @@
    "parking": false
   },
   "dest": {
-   "name": "Parrochiale San Pietro",
-   "kind": "to-tag",
+   "name": "Le Guine",
+   "kind": "named end of the line, checked 24 Dec 2026",
    "it": null
   },
   "via": [
@@ -1032,7 +1042,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 46,
   "lanePct": 34,
   "mainm": 0,
   "trackPct": 66,
@@ -1056,15 +1066,16 @@
   "e1": 632,
   "src": "survey:CAI",
   "id": "lombardy-liano-parrochiale-san-pietro",
-  "slug": "parrochiale-san-pietro-from-liano",
-  "area": "Liano – Parrochiale San Pietro (Roè Volciano)",
+  "slug": "le-guine-from-liano",
+  "area": "Liano – Le Guine (Roè Volciano)",
   "valley": "Alto Garda Bresciano",
   "parkKeys": [],
   "n2k": [],
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14924616,
@@ -1090,7 +1101,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 76,
   "lanePct": 29,
   "mainm": 0,
   "trackPct": 6,
@@ -1122,7 +1133,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14481438,
@@ -1233,7 +1245,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 2,
+  "shade": 47,
   "lanePct": 29,
   "mainm": 0,
   "trackPct": 23,
@@ -1266,7 +1278,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 8294365,
@@ -1326,7 +1339,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 22,
+  "shade": 71,
   "lanePct": 9,
   "mainm": 0,
   "trackPct": 24,
@@ -1359,7 +1372,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 14556283,
@@ -1448,7 +1462,7 @@
   "via": [],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 39,
   "lanePct": 8,
   "mainm": 0,
   "trackPct": 0,
@@ -1493,7 +1507,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 7951080,
@@ -1532,7 +1547,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 45,
   "lanePct": 21,
   "mainm": 0,
   "trackPct": 40,
@@ -1564,7 +1579,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 2615421,
@@ -1602,7 +1618,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 77,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 63,
@@ -1634,7 +1650,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  },
  {
   "rel": 12252749,
@@ -1734,32 +1751,17 @@
   "rei": null,
   "sc": "E",
   "network": "lwn",
-  "loop": true,
+  "loop": false,
   "start": {
    "name": "Plassacù",
    "parking": false
   },
-  "dest": null,
-  "via": [
-   {
-    "name": "Le Roche",
-    "it": null,
-    "kind": "place=isolated_dwelling",
-    "at": 74
-   },
-   {
-    "name": "Vortighera",
-    "it": null,
-    "kind": "place=locality",
-    "at": 124
-   },
-   {
-    "name": "Glant",
-    "it": null,
-    "kind": "place=locality",
-    "at": 136
-   }
-  ],
+  "dest": {
+   "name": "Le Roche",
+   "kind": "place",
+   "it": null
+  },
+  "via": [],
   "water": [
    {
     "name": "",
@@ -1775,7 +1777,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 0,
+  "shade": 69,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 69,
@@ -1788,19 +1790,19 @@
   "parks": [],
   "overlap": 0,
   "why": [],
-  "km": 5.19,
-  "km1": 5.19,
+  "km": 5.18,
+  "km1": 2.59,
   "up": 318,
   "up1": 318,
-  "timeMin": 124,
+  "timeMin": 141,
   "emin": 1161,
   "emax": 1480,
   "e0": 1161,
-  "e1": 1305,
+  "e1": 1480,
   "src": null,
   "id": "lombardy-plassacu-le-roche-loop",
-  "slug": "le-roche-loop-from-plassacu",
-  "area": "Plassacù (Vezza d'Oglio)",
+  "slug": "le-roche-from-plassacu",
+  "area": "Plassacù – Le Roche (Vezza d'Oglio)",
   "valley": "Val Camonica",
   "parkKeys": [],
   "n2k": [
@@ -1810,15 +1812,14 @@
    }
   ],
   "checked": "10 Dec 2026",
-  "loopName": "Le Roche loop from Plassacù",
-  "nameEn": "Le Roche loop from Plassacù",
-  "nameIt": "Anello da Plassacù per Le Roche",
   "stelvio": "cd",
   "stelvioZones": {
    "outside": 4165,
    "C": 1050
   },
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "osmLoopName": "Le Roche loop from Plassacù",
+  "shadeFrom": "(the lower of OSM woods and ESA WorldCover 2021 tree cover, less 15 points; 25 December 2026)"
  }
 ]

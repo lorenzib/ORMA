@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-della-selva-piani-di-barra",
   "name": "Piani di Barra from Ca' della Selva",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T05:40:03.236Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.328Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 744872,
+  "packageBytes": 744799,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8174,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Piani di Barra from Ca' della Selva safety information",
       "url": "safety.json",
-      "bytes": 2083,
-      "sha256": "b7f31e2b657389733b16e757ea28d79627a96c2aead0afe0bdcbd8cf41f08c2e"
+      "bytes": 2010,
+      "sha256": "39fe67e97d6d8388e9841d6ef571c46a50eb3bb54b355b27286f7582caedb218"
     }
   ]
 }

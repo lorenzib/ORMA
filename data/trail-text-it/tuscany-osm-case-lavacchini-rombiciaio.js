@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 1.9 km of path 253 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 1,9 km del sentiero 253 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path": "Sentiero",
   "Case Lavacchini, where path 253 starts": "Case Lavacchini, dove parte il sentiero 253",
-  "Route map of Case Lavacchini to Rombiciaio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Case Lavacchini a Rombiciaio: il tracciato e la salita, disegnati da ORMA",
+  "A small dark lake among green pastures and low woods with a mountain ridge behind": "Un piccolo lago scuro tra pascoli verdi e boschi bassi, con una cresta di montagne sullo sfondo",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Case Lavacchini. Path 253 starts here: follow its red and white waymarks.": "Parti da Case Lavacchini. Il sentiero 253 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 253 to Rombiciaio. Come back the same way.": "Segui i segnavia del sentiero 253 fino a Rombiciaio. Torna per la stessa via.",
   "Path 253 waymarks from Case Lavacchini; Rombiciaio; back the same way.": "Segnavia del sentiero 253 da Case Lavacchini; Rombiciaio; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Lago Nero in the Pistoia mountains, near the walk": "Il Lago Nero sulla montagna pistoiese, vicino al percorso"
 });

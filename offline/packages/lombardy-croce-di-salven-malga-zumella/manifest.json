@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-croce-di-salven-malga-zumella",
   "name": "Malga Zumella from Croce di Salven",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T11:13:33.790Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.594Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 543431,
+  "packageBytes": 543432,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.94361,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Malga Zumella from Croce di Salven safety information",
       "url": "safety.json",
-      "bytes": 2382,
-      "sha256": "1dbe24a40af655cb49bfcfdd370b64fd6f68af2553487f1148144472ecead1db"
+      "bytes": 2383,
+      "sha256": "fadce94bddea7d08264e539a4e7da03b1ae22b8d77b72417df599742165f2426"
     }
   ]
 }

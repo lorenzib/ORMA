@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "tagliacozzo-osmcai-540c-madonnina-delle-nevi",
   "name": "Madonnina delle Nevi from Poggiofilippo Fontanile",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:17:28.379Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.427Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 280015,
+  "packageBytes": 279646,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.08246,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Madonnina delle Nevi from Poggiofilippo Fontanile safety information",
       "url": "safety.json",
-      "bytes": 2374,
-      "sha256": "4730c8ceea0ad7186ee2ecf8cba320b5d511f02c9923ea7ad1e9106d16c0411c"
+      "bytes": 2005,
+      "sha256": "b0cdd2b42f2a6a26e401dade05986d62300f2fd50cbfd4756fe83d0a08280d94"
     }
   ]
 }

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "liguria-osm-olmarello-monticello-loop",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 6.1,
-    "ascentM": 535,
-    "highestPointM": 569,
-    "expectedDuration": "2 h 35 min",
+    "routeType": "Loop",
+    "distanceKm": 12.2,
+    "ascentM": 566,
+    "highestPointM": 597,
+    "expectedDuration": "4 h 35 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -19,7 +19,7 @@
   },
   "waypoints": [],
   "cautions": [
-    "About 1.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.",
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -30,18 +30,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-12"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Monticello loop from Olmarello": "Anello del Monticello da Olmarello",
+    "Olmarello to Case Bertella": "Da Olmarello a Case Bertella",
     "Olmarello, where path 304 starts": "Olmarello, dove parte il sentiero 304",
-    "About 1.4 km of the loop is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km dell’anello sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 1.4 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,4 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
 }

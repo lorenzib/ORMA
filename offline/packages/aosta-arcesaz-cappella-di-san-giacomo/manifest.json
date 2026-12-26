@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-arcesaz-cappella-di-san-giacomo",
-  "name": "Cappella di San Giacomo from Arcésaz",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:48.528Z",
+  "name": "Lago di Brusson from Arcésaz",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.390Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 708445,
+  "packageBytes": 708403,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.73536,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Cappella di San Giacomo from Arcésaz OSM offline map",
+      "label": "Lago di Brusson from Arcésaz OSM offline map",
       "url": "map.svg",
-      "bytes": 368620,
-      "sha256": "cc379b02c272437881c0f8d03b8863bf10c6599371baa066595fd6113b2722a4"
+      "bytes": 368604,
+      "sha256": "c019e3ab5f15a81e7752f6a6f441323040bfea56b08f2a45abfab25b4360622c"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Cappella di San Giacomo from Arcésaz route",
+      "label": "Lago di Brusson from Arcésaz route",
       "url": "route.geojson",
-      "bytes": 39190,
-      "sha256": "ebc4223e08efc7062d4500b5a990461a20a178905462f51639dfd11dcdfe4718"
+      "bytes": 39182,
+      "sha256": "1d63be96cc53013e5ab1ad2774deacbfcbae3fbd9a9559125d685a0cb4cc43e5"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Cappella di San Giacomo from Arcésaz routable footpath corridor",
+      "label": "Lago di Brusson from Arcésaz routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 174471,
       "sha256": "320ad17f1356bb23e698a71dc022ccf3a9d1971939afccd29c755891cc2c99ab"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Cappella di San Giacomo from Arcésaz stored route elevation profile",
+      "label": "Lago di Brusson from Arcésaz stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 950,
       "sha256": "b9a53590c952eba532dd5946aac612217bf193a4a64ebc23a2bcea8f789c22e2"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Cappella di San Giacomo from Arcésaz safety information",
+      "label": "Lago di Brusson from Arcésaz safety information",
       "url": "safety.json",
-      "bytes": 3981,
-      "sha256": "a5f6a514ddf137452ad9824b22accd1da080936ebfb771343266057b5d27bc36"
+      "bytes": 3963,
+      "sha256": "151c2f7d335c68f03e60d759e041e3bc81e7cd938d45c21cc1d1f590d62099de"
     }
   ]
 }

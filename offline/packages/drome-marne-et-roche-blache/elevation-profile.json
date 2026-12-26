@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "drome-marne-et-roche-blache",
+  "distanceKm": 2.4,
+  "ascentM": 30,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 692
+    },
+    {
+      "km": 0.2,
+      "elev": 701
+    },
+    {
+      "km": 0.4,
+      "elev": 699
+    },
+    {
+      "km": 0.5,
+      "elev": 706
+    },
+    {
+      "km": 0.6,
+      "elev": 713
+    },
+    {
+      "km": 0.7,
+      "elev": 709
+    },
+    {
+      "km": 0.9,
+      "elev": 705
+    },
+    {
+      "km": 1.1,
+      "elev": 696
+    },
+    {
+      "km": 1.2,
+      "elev": 697
+    },
+    {
+      "km": 1.4,
+      "elev": 706
+    },
+    {
+      "km": 1.6,
+      "elev": 710
+    },
+    {
+      "km": 1.8,
+      "elev": 711
+    },
+    {
+      "km": 2,
+      "elev": 695
+    },
+    {
+      "km": 2.1,
+      "elev": 697
+    },
+    {
+      "km": 2.3,
+      "elev": 695
+    },
+    {
+      "km": 2.4,
+      "elev": 692
+    }
+  ]
+}

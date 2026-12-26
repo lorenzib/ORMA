@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-borgata-baut-ciarussa",
   "name": "Ciarussa from Borgata Baut",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T20:45:06.754Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.594Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 245081,
+  "packageBytes": 245082,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.28537,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Ciarussa from Borgata Baut safety information",
       "url": "safety.json",
-      "bytes": 1635,
-      "sha256": "85fc9649303da13708ce5573f817df0afdbc80beb402722f7009165caca9d55e"
+      "bytes": 1636,
+      "sha256": "d6a23f5efb3fe9af9a9ba0fcfc9c624ce4899279abcba167c66d6d576a420a26"
     }
   ]
 }

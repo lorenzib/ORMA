@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-toppole-anghiari",
-  "name": "Toppole to Anghiari",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T18:36:35.903Z",
+  "name": "Toppole to Casello di San Lorenzo",
+  "version": "2026.12.25-beta.2",
+  "generatedAt": "2026-12-25T18:21:23.806Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 604512,
+  "packageBytes": 604582,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.49193,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Toppole to Anghiari OSM offline map",
+      "label": "Toppole to Casello di San Lorenzo OSM offline map",
       "url": "map.svg",
-      "bytes": 277152,
-      "sha256": "5ce763f42247bbe707e6083833b1ca5084667d99d11f99128961baa7a2df1c0e"
+      "bytes": 277180,
+      "sha256": "6341af4afb94046e4967c8451b0b067f342043f06d610168267e2b23fd9ca299"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Toppole to Anghiari route",
+      "label": "Toppole to Casello di San Lorenzo route",
       "url": "route.geojson",
-      "bytes": 31858,
-      "sha256": "e9cc99f98fc76bbdbb578eb86ef8a35435ab952887a66060f995ac1229166974"
+      "bytes": 31872,
+      "sha256": "ab3561ba5b341fe9e10ca4e8e06fa5c00639a924372de7d202024962908e9f80"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Toppole to Anghiari routable footpath corridor",
+      "label": "Toppole to Casello di San Lorenzo routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 171436,
       "sha256": "2b61e36ecd1f2847cb57b532fb23b6467e329e59d5598365ac6238abfdbb0c24"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Toppole to Anghiari stored route elevation profile",
+      "label": "Toppole to Casello di San Lorenzo stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 978,
       "sha256": "237dfe3226e76b08ac452038bf1bf013cf6d30f18185cd0ab655a21dfc80d9c4"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Toppole to Anghiari safety information",
+      "label": "Toppole to Casello di San Lorenzo safety information",
       "url": "safety.json",
-      "bytes": 1855,
-      "sha256": "e1b42a03a75f489d08268a7072eca475ede2b4e062c739d5a07c27e9fe263025"
+      "bytes": 1883,
+      "sha256": "9a55d4f6ef95fc8a9723bf2ddb8e24a4055c6186a07a0f2f18fff423219d0d3c"
     }
   ]
 }

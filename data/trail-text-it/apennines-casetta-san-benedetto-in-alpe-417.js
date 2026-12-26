@@ -1,15 +1,15 @@
 // apennines-casetta-san-benedetto-in-alpe-417 in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 417 from Casetta up across open slopes and pastures to San Benedetto in Alpe, and back the same way": "il sentiero 417 da Casetta su pendii aperti e pascoli fino a San Benedetto in Alpe, e ritorno per la stessa via",
-  "Waymarked path 417 from Casetta up across open slopes and pastures to San Benedetto in Alpe, and back the same way: 8.8 km there and back with 610 m of climb, about 4 h 20.": "Il sentiero 417 da Casetta su pendii aperti e pascoli fino a San Benedetto in Alpe, e ritorno per la stessa via: 8,8 km andata e ritorno con 610 m di dislivello, circa 4 h 20.",
-  "Start at Casetta: 4.4 km and about 555 m up to San Benedetto in Alpe, then the same way back, about 4 h 20 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Casetta: 4,4 km e circa 555 m di salita fino a San Benedetto in Alpe, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
+  "waymarked path 417 from Casetta up through the woods to Pian delle Tavole, and back the same way": "il sentiero 417 da Casetta nel bosco fino al Pian delle Tavole, e ritorno per la stessa via",
+  "Waymarked path 417 from Casetta up through the woods to Pian delle Tavole, and back the same way: 8.8 km there and back with 610 m of climb, about 4 h 20.": "Il sentiero 417 da Casetta nel bosco fino al Pian delle Tavole, e ritorno per la stessa via: 8,8 km andata e ritorno con 610 m di dislivello, circa 4 h 20.",
+  "Start at Casetta: 4.4 km and about 555 m up to Pian delle Tavole, then the same way back, about 4 h 20 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Casetta: 4,4 km e circa 555 m di salita fino al Pian delle Tavole, poi ritorno per la stessa via, circa 4 h 20 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 7.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 7,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Casetta, Portico e San Benedetto, where waymarked path 417 starts": "Casetta, Portico e San Benedetto, dove parte il sentiero 417",
   "A stony track running between leafy green bushes and trees in summer": "Una pista sassosa tra cespugli e alberi verdi e frondosi d’estate",
-  "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
+  "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Casetta (Portico e San Benedetto), at about 504 m. The red and white signs for waymarked path 417 start here.": "Parti da Casetta (Portico e San Benedetto), a circa 504 m. Qui partono i segnavia bianco-rossi del sentiero 417.",
-  "Follow the signs for waymarked path 417 to San Benedetto in Alpe. Come back the same way.": "Segui i segnavia del sentiero 417 fino a San Benedetto in Alpe. Torna per la stessa via.",
-  "Waymarked path 417 signs at Casetta; San Benedetto in Alpe; back the same way.": "Segnavia del sentiero 417 a Casetta; San Benedetto in Alpe; ritorno per la stessa via.",
+  "Follow the signs for waymarked path 417 to Pian delle Tavole. Come back the same way.": "Segui i segnavia del sentiero 417 fino al Pian delle Tavole. Torna per la stessa via.",
+  "Waymarked path 417 signs at Casetta; Pian delle Tavole; back the same way.": "Segnavia del sentiero 417 a Casetta; Pian delle Tavole; ritorno per la stessa via.",
   "The track through the woods near San Benedetto in Alpe": "La pista nel bosco vicino a San Benedetto in Alpe"
 });

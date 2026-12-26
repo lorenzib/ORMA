@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-case-forcola-sant-antonio-di-padova",
-  "name": "Sant'Antonio di Padova from Case Forcola",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:04:49.508Z",
+  "name": "Ritornato from Case Forcola",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.404Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 949238,
+  "packageBytes": 949173,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.29963,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Sant'Antonio di Padova from Case Forcola OSM offline map",
+      "label": "Ritornato from Case Forcola OSM offline map",
       "url": "map.svg",
-      "bytes": 483808,
-      "sha256": "d912b97a41f1b751107fa46fe58dbf1ced569d88a621be287a58ae2e8751a460"
+      "bytes": 483782,
+      "sha256": "c1633c17f9358620875da8eaffd12cc8e61d05efd5ce0dd83b45de5ee03d5abb"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Sant'Antonio di Padova from Case Forcola route",
+      "label": "Ritornato from Case Forcola route",
       "url": "route.geojson",
-      "bytes": 75260,
-      "sha256": "bd37c750eecb5563745ca493ac2842d5de54af07a0e77f76fb3ed459e60a3b01"
+      "bytes": 75247,
+      "sha256": "efe2c6ef14e33ca99d0efcab41caa2b23b32201bd5b73c6528db901d3ae2053d"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Sant'Antonio di Padova from Case Forcola routable footpath corridor",
+      "label": "Ritornato from Case Forcola routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 266323,
       "sha256": "148cdc8008bd6f59831cd5c0c864c73dd7b9367107af775a2c388e5c1ca3e2cf"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Sant'Antonio di Padova from Case Forcola stored route elevation profile",
+      "label": "Ritornato from Case Forcola stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 949,
       "sha256": "4359282477d940ffa752e8e162ad8ff9d6ddbea5df2a0a2c172653d064aad0a6"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Sant'Antonio di Padova from Case Forcola safety information",
+      "label": "Ritornato from Case Forcola safety information",
       "url": "safety.json",
-      "bytes": 1665,
-      "sha256": "753116ebc83833d2ed5daa03256e410b067e77fa826e457ef911e9c526f08eeb"
+      "bytes": 1639,
+      "sha256": "56713249613ace8c1ed8a24b503427d218a7910d4df58745f5770c4e1439093d"
     }
   ]
 }

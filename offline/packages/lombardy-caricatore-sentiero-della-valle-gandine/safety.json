@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-caricatore-sentiero-della-valle-gandine",
-  "generatedAt": "2026-12-16T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 4.2,
-    "ascentM": 349,
-    "highestPointM": 622,
+    "routeType": "Loop",
+    "distanceKm": 4.4,
+    "ascentM": 343,
+    "highestPointM": 625,
     "expectedDuration": "2 h 20 min",
     "difficulty": "Hard",
-    "shadePercent": 0
+    "shadePercent": 76
   },
   "trailhead": {
     "lat": 45.618767,
@@ -19,9 +19,8 @@
   },
   "waypoints": [],
   "cautions": [
-    "Heat risk is high on this walk: start early and carry extra water.",
     "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.",
-    "The path crosses or follows a road for about 120 m in all: lead on there.",
+    "The path crosses or follows a road for about 232 m in all: lead on there.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -32,18 +31,18 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-10"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-16",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
     "Caricatore, Gussago, where waymarked path S3 starts": "Caricatore, Gussago, dove parte il sentiero S3",
     "About 0.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed.": "Circa 0,1 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro.",
-    "The path crosses or follows a road for about 120 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 120 m in tutto: lì tieni il cane al guinzaglio."
+    "The path crosses or follows a road for about 232 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 232 m in tutto: lì tieni il cane al guinzaglio."
   }
 }

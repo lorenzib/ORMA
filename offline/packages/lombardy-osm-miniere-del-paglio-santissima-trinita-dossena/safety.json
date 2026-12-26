@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 45.873982,
     "lng": 9.681151,
-    "label": "Miniere del Paglio, where path 599C starts"
+    "label": "Santissima Trinità (Dossena), where path 599C starts"
   },
   "waypoints": [],
   "cautions": [
@@ -40,8 +40,8 @@
     }
   ],
   "textIt": {
-    "Miniere del Paglio to Santissima Trinità (Dossena)": "Da Miniere del Paglio a Santissima Trinità (Dossena)",
-    "Miniere del Paglio, where path 599C starts": "Miniere del Paglio, dove parte il sentiero 599C",
+    "Santissima Trinità (Dossena) to Miniere del Paglio": "Da Santissima Trinità (Dossena) a Miniere del Paglio",
+    "Santissima Trinità (Dossena), where path 599C starts": "Santissima Trinità (Dossena), dove parte il sentiero 599C",
     "About 2.2 km of path 599C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 2,2 km del sentiero 599C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro."
   }
 }

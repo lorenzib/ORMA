@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-carona-passo-della-croce",
   "name": "Passo della Croce from Carona",
-  "version": "2026.12.13-beta.1",
-  "generatedAt": "2026-12-13T06:08:17.396Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.365Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 514937,
+  "packageBytes": 514938,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.01814,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo della Croce from Carona safety information",
       "url": "safety.json",
-      "bytes": 2006,
-      "sha256": "4fcd207208237eab5232f62317afd2b400c885b98a17fa07ff047d6da39e4ca6"
+      "bytes": 2007,
+      "sha256": "6a915e4de5c74c5925098ca88e3942f871e9e8f3aad1fbe66a6c94c3732c130a"
     }
   ]
 }

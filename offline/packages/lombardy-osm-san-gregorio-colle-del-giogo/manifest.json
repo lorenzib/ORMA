@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-san-gregorio-colle-del-giogo",
-  "name": "San Gregorio loop",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:49:14.745Z",
+  "name": "San Gregorio to Colle del Giogo",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T15:00:08.453Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 327123,
+  "packageBytes": 334056,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.68308,
-    "west": 10.00736,
-    "north": 45.70281,
-    "east": 10.02855
+    "west": 10.00754,
+    "north": 45.70262,
+    "east": 10.02853
   },
   "image": {
     "width": 1200,
@@ -28,16 +28,16 @@
   },
   "routingGraph": {
     "strategy": "osm-walking-graph-v1",
-    "nodeCount": 1418,
-    "edgeCount": 1537,
-    "trailNodeCount": 154,
+    "nodeCount": 1373,
+    "edgeCount": 1379,
+    "trailNodeCount": 152,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
     "pointCount": 16,
-    "distanceKm": 2.1,
-    "ascentM": 358,
+    "distanceKm": 4.1,
+    "ascentM": 397,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "San Gregorio loop OSM offline map",
+      "label": "San Gregorio to Colle del Giogo OSM offline map",
       "url": "map.svg",
-      "bytes": 120901,
-      "sha256": "c560eb01633eca49802b4d954ab985bf89f91cb32c48cfd9eb7e7cc2aa97d4a4"
+      "bytes": 122587,
+      "sha256": "0a9480e5ef62759db99c4c15f99b5dd7749d9d3319d1a82d0d4f7754fb162fd2"
     },
     {
       "role": "route",
       "required": true,
-      "label": "San Gregorio loop route",
+      "label": "San Gregorio to Colle del Giogo route",
       "url": "route.geojson",
-      "bytes": 10721,
-      "sha256": "2364d2d640d10da598c71b44beebd7f94bde66eda330dc480534b74f7f7c9757"
+      "bytes": 20761,
+      "sha256": "54d3f82c5114e394988c76c890317040a5e29765009ceac8975e4a7edcf4a85b"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "San Gregorio loop routable footpath corridor",
+      "label": "San Gregorio to Colle del Giogo routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 71587,
-      "sha256": "024a1ca940f63758df062c6cfec6fb985779cc583ce02348715b5ccc118dae7c"
+      "bytes": 66774,
+      "sha256": "caaab2d5a78bea9912f6d55fa19734b5d95ffa75c818a672828bf93d9f553544"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "San Gregorio loop stored route elevation profile",
+      "label": "San Gregorio to Colle del Giogo stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 938,
-      "sha256": "631676666d91d975c517c3b67f9a07d4994fe625dd4abc8c9349faeb3bf6a165"
+      "bytes": 936,
+      "sha256": "b88dcff4e691a37b660b097d7d85134f11f1073e03dfc9d5876d60a26d5ff7b6"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "San Gregorio loop safety information",
+      "label": "San Gregorio to Colle del Giogo safety information",
       "url": "safety.json",
-      "bytes": 1743,
-      "sha256": "984f3df0c5e69f84afab44a435843b80904576b153bfdb30ca266f2123b84a1b"
+      "bytes": 1765,
+      "sha256": "31526725acef5a2f6f35b87673549f78f70a801e7b2b2a95f0296e8a54d5a54d"
     }
   ]
 }

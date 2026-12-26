@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "acciano-osmcai-22b-colle-della-difensa",
   "name": "Colle della Difensa from Roccapreturo",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:24:40.939Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.502Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 414002,
+  "packageBytes": 413840,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.19047,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Colle della Difensa from Roccapreturo safety information",
       "url": "safety.json",
-      "bytes": 2429,
-      "sha256": "2a82d7f9c447ce897a54a2f21342bf3a55403b3701de09bbc1800304e0e28112"
+      "bytes": 2267,
+      "sha256": "3d67fa02569e9d89df6c8a33556d164f6c15ef88879dfeb724934c29b7984137"
     }
   ]
 }

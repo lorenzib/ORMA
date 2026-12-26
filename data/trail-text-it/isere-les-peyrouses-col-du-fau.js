@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Les Peyrouses, Roissard, where the waymarked path starts": "Les Peyrouses, Roissard, dove parte il sentiero segnato",
-  "Route map of Col du Fau from Les Peyrouses: its line and its climb, drawn by ORMA": "Mappa del percorso Da Les Peyrouses al Col du Fau: il tracciato e la salita, disegnati da ORMA",
+  "A green meadow framed by trees, with wooded hills and snow-streaked mountains behind": "Un prato verde incorniciato dagli alberi, con colline boscose e montagne innevate sullo sfondo",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Les Peyrouses (Roissard), at about 771 m. The yellow waymarks for the waymarked path start here.": "Parti da Les Peyrouses (Roissard), a circa 771 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to Col du Fau. The path climbs about 130 m to Col du Fau, at about 901 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino al Col du Fau. Si sale di circa 130 m fino al Col du Fau, a circa 901 m. Torna per la stessa via.",
   "The waymarked path signs at Les Peyrouses; Col du Fau; back the same way.": "Segnavia del sentiero segnato a Les Peyrouses; Col du Fau; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows and distant snowy peaks from the Col du Fau, near the walk": "Prati e cime innevate in lontananza dal Col du Fau, vicino al percorso"
 });

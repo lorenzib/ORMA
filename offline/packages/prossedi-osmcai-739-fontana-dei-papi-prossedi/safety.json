@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
   "trailId": "prossedi-osmcai-739-fontana-dei-papi-prossedi",
-  "generatedAt": "2026-12-19T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 11.2,
-    "ascentM": 499,
-    "highestPointM": 664,
+    "routeType": "Loop",
+    "distanceKm": 11.6,
+    "ascentM": 471,
+    "highestPointM": 669,
     "expectedDuration": "4 h 10 min",
     "difficulty": "Hard",
-    "shadePercent": 36
+    "shadePercent": 54
   },
   "trailhead": {
     "lat": 41.516164,
@@ -29,12 +29,12 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-19"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-19",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],

@@ -5,7 +5,7 @@
       "type": "Feature",
       "id": "roccantica-osmcai-360b-roccantica",
       "properties": {
-        "name": "Roccantica from Colle Orselli",
+        "name": "Colle Orselli from Roccantica",
         "distanceKm": 2.8,
         "ascentM": 189,
         "durationHours": 1.36,

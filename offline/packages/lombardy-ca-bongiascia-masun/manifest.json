@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ca-bongiascia-masun",
   "name": "Masùn from Cà Bongiascia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:47:28.077Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.828Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 466956,
+  "packageBytes": 466957,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.18169,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Masùn from Cà Bongiascia safety information",
       "url": "safety.json",
-      "bytes": 2020,
-      "sha256": "05e67906d4bed70693a65988403dc31530f0083ff673544d27b18d934032e82c"
+      "bytes": 2021,
+      "sha256": "9294e55021afe4b2a0c291f8b0e42a487f67a97cce264270d4a33030d10a9647"
     }
   ]
 }

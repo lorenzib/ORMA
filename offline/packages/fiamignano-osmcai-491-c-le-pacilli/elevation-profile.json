@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "fiamignano-osmcai-491-c-le-pacilli",
-  "distanceKm": 7.7,
-  "ascentM": 336,
+  "distanceKm": 15.5,
+  "ascentM": 627,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,60 +10,60 @@
       "elev": 1133
     },
     {
-      "km": 0.6,
-      "elev": 1200
-    },
-    {
       "km": 1.2,
       "elev": 1266
-    },
-    {
-      "km": 1.8,
-      "elev": 1278
     },
     {
       "km": 2.4,
       "elev": 1322
     },
     {
-      "km": 2.9,
-      "elev": 1394
-    },
-    {
       "km": 3.6,
       "elev": 1472
-    },
-    {
-      "km": 4.1,
-      "elev": 1436
     },
     {
       "km": 4.7,
       "elev": 1430
     },
     {
-      "km": 5.3,
-      "elev": 1354
-    },
-    {
       "km": 5.9,
       "elev": 1293
-    },
-    {
-      "km": 6.6,
-      "elev": 1261
     },
     {
       "km": 7.1,
       "elev": 1213
     },
     {
-      "km": 7.6,
-      "elev": 1173
+      "km": 8.1,
+      "elev": 1190
     },
     {
-      "km": 7.7,
-      "elev": 1167
+      "km": 9.3,
+      "elev": 1272
+    },
+    {
+      "km": 10.4,
+      "elev": 1359
+    },
+    {
+      "km": 11.6,
+      "elev": 1459
+    },
+    {
+      "km": 12.8,
+      "elev": 1363
+    },
+    {
+      "km": 13.9,
+      "elev": 1272
+    },
+    {
+      "km": 15.1,
+      "elev": 1175
+    },
+    {
+      "km": 15.5,
+      "elev": 1133
     }
   ]
 }

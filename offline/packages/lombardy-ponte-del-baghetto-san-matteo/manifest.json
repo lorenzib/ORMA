@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-del-baghetto-san-matteo",
   "name": "San Matteo from Ponte del Baghetto",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:48:24.951Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.066Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 758901,
+  "packageBytes": 758828,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.12846,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Matteo from Ponte del Baghetto safety information",
       "url": "safety.json",
-      "bytes": 2123,
-      "sha256": "b7edddfbea22f8f27714c60cb6c7db2a1235d5f741ab5f6409169937cedba7d3"
+      "bytes": 2050,
+      "sha256": "78e93bc1ed911d1a71d93b144dfe0edc95c31565d1fc4d6b5aba8a2b9366e77d"
     }
   ]
 }

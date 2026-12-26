@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-marconaga-monte-di-san-genesio",
   "name": "Monte di San Genesio from Marconaga",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:54:54.297Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.230Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 831424,
+  "packageBytes": 831351,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.75516,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte di San Genesio from Marconaga safety information",
       "url": "safety.json",
-      "bytes": 1981,
-      "sha256": "3e93c772d1047d84a724151440039557cbd8070afbf7b306068faa790d5afc71"
+      "bytes": 1908,
+      "sha256": "0fe4e77675e4fd25886d26900792a0db44fe303450b8c969759614828247ffab"
     }
   ]
 }

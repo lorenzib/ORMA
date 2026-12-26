@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-la-ronca-oga",
   "name": "Oga from La Ronca",
-  "version": "2026.12.16-beta.2",
-  "generatedAt": "2026-12-16T05:57:09.850Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:45.903Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 729591,
+  "packageBytes": 729592,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 46.43573,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Oga from La Ronca safety information",
       "url": "safety.json",
-      "bytes": 1979,
-      "sha256": "e77364a725aa57fb2f7952a69668d0bd8776a49811d33b5f33b014bf7aebb681"
+      "bytes": 1980,
+      "sha256": "8028716dce0635a595d8feb2a5b6a5e2094fd7d9f71bdc9ce5d3a25e815c0319"
     }
   ]
 }

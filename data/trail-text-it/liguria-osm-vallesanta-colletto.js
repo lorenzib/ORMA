@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or briefly follows a road (about 120 m): keep your dog on a short lead there": "Il sentiero attraversa o segue per poco una strada (circa 120 m): lì tieni il cane al guinzaglio corto",
   "Path and quiet lanes": "Sentiero e stradine tranquille",
   "Vallesanta, where path 671 starts": "Vallesanta, dove parte il sentiero 671",
-  "Route map of Vallesanta to Colletto: its line and its climb, drawn by ORMA": "Mappa del percorso Da Vallesanta a Colletto: il tracciato e la salita, disegnati da ORMA",
+  "A blue bay below green wooded hills": "Una baia azzurra sotto colline verdi e boscose",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Vallesanta. Path 671 starts here: follow its red and white waymarks.": "Parti da Vallesanta. Il sentiero 671 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 671 to Colletto. Come back the same way.": "Segui i segnavia del sentiero 671 fino a Colletto. Torna per la stessa via.",
   "Path 671 waymarks from Vallesanta; Colletto; back the same way.": "Segnavia del sentiero 671 da Vallesanta; Colletto; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The gulf of Levanto seen from the Deiva road, near the walk": "Il golfo di Levanto visto dalla provinciale per Deiva, vicino al percorso"
 });

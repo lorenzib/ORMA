@@ -9,11 +9,11 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 180 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 180 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Courmayeur, where the waymarked path starts": "Courmayeur, dove parte il sentiero segnato",
-  "Route map of Rifugio le Randonneur from Courmayeur: its line and its climb, drawn by ORMA": "Mappa del percorso Da Courmayeur al Rifugio le Randonneur: il tracciato e la salita, disegnati da ORMA",
+  "A snowy mountain ridge between two rocky slopes, with trees, a stone house and wooden fences in front": "Una cresta innevata tra due versanti rocciosi, con alberi, una casa in pietra e staccionate di legno in primo piano",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Courmayeur, at about 1,223 m; there is a car park. The red and white signs for the waymarked path start here.": "Parti da Courmayeur, a circa 1.223 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero segnato.",
   "Follow the signs for the waymarked path past Chiesa di San Pantaleone and Plan Chécrouit to Rifugio le Randonneur. Come back the same way.": "Segui i segnavia del sentiero segnato passando per Chiesa di San Pantaleone e Plan Chécrouit fino al Rifugio le Randonneur. Torna per la stessa via.",
   "The waymarked path signs at Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; back the same way.": "Segnavia del sentiero segnato a Courmayeur; Chiesa di San Pantaleone; Plan Chécrouit; Rifugio le Randonneur; ritorno per la stessa via.",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Arête de Rochefort seen from Dolonne in Courmayeur, near the walk": "L’Arête de Rochefort vista da Dolonne, a Courmayeur, vicino al percorso"
 });

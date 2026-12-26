@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-ponte-destrone-rialta",
   "name": "Rialta from Ponte Destrone",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T13:51:33.606Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.293Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 420056,
+  "packageBytes": 420057,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83229,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rialta from Ponte Destrone safety information",
       "url": "safety.json",
-      "bytes": 2044,
-      "sha256": "00f1fe0191cab92c1912fff098f0ee172a586f0eac039353a5b122af08f5a5e1"
+      "bytes": 2045,
+      "sha256": "83037e23d00d7b7bc291ac4ad5f01a107c0b73834d9ed7484838eff4250323ec"
     }
   ]
 }

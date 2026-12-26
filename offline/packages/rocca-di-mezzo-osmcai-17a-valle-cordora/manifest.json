@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "rocca-di-mezzo-osmcai-17a-valle-cordora",
   "name": "Valle Cordora from Rocca di Mezzo",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T11:50:13.521Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.010Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 568884,
+  "packageBytes": 568810,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.19339,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Valle Cordora from Rocca di Mezzo safety information",
       "url": "safety.json",
-      "bytes": 2507,
-      "sha256": "92ded2664ea0737c5d724bb889f29c67242b01db63c89c88f8a9161209b4bac5"
+      "bytes": 2433,
+      "sha256": "785d9d521a072f9357d2f64783b566e13b3964cdeb49c6a61a31af32e9e8234c"
     }
   ]
 }

@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 17% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Mountain path": "Sentiero di montagna",
   "Saint-Pierre-d'Allevard, Crêts-en-Belledonne, where the waymarked path starts": "Saint-Pierre-d'Allevard, Crêts-en-Belledonne, dove parte il sentiero segnato",
-  "Route map of La Cochette from Saint-Pierre-d'Allevard: its line and its climb, drawn by ORMA": "Mappa del percorso Da Saint-Pierre-d'Allevard a La Cochette: il tracciato e la salita, disegnati da ORMA",
+  "A flowering field and a pasture with a few white cows lie below a wooded hill.": "Un campo fiorito e un pascolo con alcune mucche bianche sotto una collina boscosa.",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Saint-Pierre-d'Allevard (Crêts-en-Belledonne), at about 514 m. The yellow waymarks for the waymarked path start here.": "Parti da Saint-Pierre-d'Allevard (Crêts-en-Belledonne), a circa 514 m. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path past La Tour to La Cochette. Come back the same way.": "Segui i segnavia del sentiero segnato passando per La Tour fino a La Cochette. Torna per la stessa via.",
   "The waymarked path signs at Saint-Pierre-d'Allevard; La Tour; La Cochette; back the same way.": "Segnavia del sentiero segnato a Saint-Pierre-d'Allevard; La Tour; La Cochette; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Meadows by Saint-Pierre-d’Allevard, near the walk": "I prati di Saint-Pierre-d’Allevard, vicino al percorso"
 });

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "lombardy-osm-miniere-del-paglio-santissima-trinita-dossena",
-  "name": "Miniere del Paglio to Santissima Trinità (Dossena)",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:50:12.960Z",
+  "name": "Santissima Trinità (Dossena) to Miniere del Paglio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T21:33:32.596Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 851744,
+  "packageBytes": 851777,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87039,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Miniere del Paglio to Santissima Trinità (Dossena) OSM offline map",
+      "label": "Santissima Trinità (Dossena) to Miniere del Paglio OSM offline map",
       "url": "map.svg",
       "bytes": 483348,
-      "sha256": "437640452df7597d20b7c4e75e8a1f637ef16fc35accf411d5a90e61e0ae1c19"
+      "sha256": "9fc815a4db3bb5d2a8f707ec3c57dd24bc355aebf8c99b5ec1f3d7e39341c513"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Miniere del Paglio to Santissima Trinità (Dossena) route",
+      "label": "Santissima Trinità (Dossena) to Miniere del Paglio route",
       "url": "route.geojson",
       "bytes": 40954,
-      "sha256": "3621a5ec590d719ea3c33907855f4193be505d125bff212dec53d643eba82788"
+      "sha256": "de1a1d5b7a58f83f22d6ca3572d6be99ab0db9668cfdae73849d8ac0d2682db4"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Miniere del Paglio to Santissima Trinità (Dossena) routable footpath corridor",
+      "label": "Santissima Trinità (Dossena) to Miniere del Paglio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 203354,
       "sha256": "cc98fc1d635a38fbadcfa06541d3c0f4a8df3be1990c790bef5c857d910ac64b"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Miniere del Paglio to Santissima Trinità (Dossena) stored route elevation profile",
+      "label": "Santissima Trinità (Dossena) to Miniere del Paglio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 1009,
       "sha256": "a02e83e5b1186af17d3154a67dd6734fbdbc3ee2a989c483f23cd35e6b4f41ee"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Miniere del Paglio to Santissima Trinità (Dossena) safety information",
+      "label": "Santissima Trinità (Dossena) to Miniere del Paglio safety information",
       "url": "safety.json",
-      "bytes": 1846,
-      "sha256": "d568ac35efab8d3d007365536a0ac18159314957a5408d00d337e6169222576f"
+      "bytes": 1879,
+      "sha256": "22d974f2a27094628c7a01554ea340c9478767933a43213f538c27be5f083434"
     }
   ]
 }

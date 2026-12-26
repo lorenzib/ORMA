@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-maesta-di-varone-ca-pittori-822a",
-  "generatedAt": "2026-12-14T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-14"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-14",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Ca' Pittori from Maestà di Varone": "Da Maestà di Varone a Ca' Pittori",
+    "Villa Boschini from Maestà di Varone": "Da Maestà di Varone a Villa Boschini",
     "Maestà di Varone, Pellegrino Parmense, where CAI path 822A starts": "Maestà di Varone, Pellegrino Parmense, dove parte il sentiero CAI 822A",
     "Some stretches are steep or stony: watch your dog’s paws on the way down.": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane."
   }

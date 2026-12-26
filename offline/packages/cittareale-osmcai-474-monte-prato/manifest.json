@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "cittareale-osmcai-474-monte-prato",
   "name": "Monte Prato from Cittareale",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:26:39.964Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.659Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 312696,
+  "packageBytes": 312326,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 42.61626,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Monte Prato from Cittareale safety information",
       "url": "safety.json",
-      "bytes": 2240,
-      "sha256": "48afba54ecb0302d65e9d43b1302a909ac08ad780bb499e3a46b503e69121357"
+      "bytes": 1870,
+      "sha256": "48c18ddd6f88f5b64f927c1e6551c109f7be1c717af11e98ccda04d658c162a9"
     }
   ]
 }

@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-clot-des-nais-les-paras",
-  "name": "Les Paras from Clot des Naïs",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:26:39.244Z",
+  "name": "Clot des Naïs from Les Paras",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.040Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 222193,
+  "packageBytes": 222178,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.61882,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Les Paras from Clot des Naïs OSM offline map",
+      "label": "Clot des Naïs from Les Paras OSM offline map",
       "url": "map.svg",
       "bytes": 45888,
-      "sha256": "1642096e08a9cb7ddbdddb3ecfdac7a0ea72bf67f4764e8a07bd94d685031fda"
+      "sha256": "86011426826ebca8fbdf06a31dbe1336fae8b963c75e327d52d9a19ec4f8b40a"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Les Paras from Clot des Naïs route",
+      "label": "Clot des Naïs from Les Paras route",
       "url": "route.geojson",
       "bytes": 16193,
-      "sha256": "dc973ff6ef478b05cfd73a3e999a82f210393dd7364d37341d730e80229ab7bc"
+      "sha256": "94bc72c4117861a22e7bb1e9d21bb85647bde02c53277019cd078387d7c44da7"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Les Paras from Clot des Naïs routable footpath corridor",
+      "label": "Clot des Naïs from Les Paras routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 36248,
       "sha256": "be750e2c4230d95f2a3f32b904ce42a634e89cc7eefd0e54c442924cb9327e9d"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Les Paras from Clot des Naïs stored route elevation profile",
+      "label": "Clot des Naïs from Les Paras stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 902,
       "sha256": "4c5427cdb204302be3be50ca4444f2a56f0a1a7e5256bffa550b82a722bc93f4"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Les Paras from Clot des Naïs safety information",
+      "label": "Clot des Naïs from Les Paras safety information",
       "url": "safety.json",
-      "bytes": 1729,
-      "sha256": "f002fba44d0f40a6a89d54231ead5f73da4efb44f0f6b0040746ed190d7c4979"
+      "bytes": 1714,
+      "sha256": "20119473590ef7a269f55c25607ef034ba6067de18b38042bce4efb4c2df6f97"
     }
   ]
 }

@@ -31,5 +31,6 @@ module.exports = {
     header: () => 'new-trail Monte Pisano and Lucca hills, waymarked paths (OSM) batch 1',
   },
   countNote: 'with walks on the CAI paths of the Tuscan Apennines and foothills.',
+  corrects: ['tuscany-osm-macchino-vellano', 'tuscany-osm-sorana-ponte-alla-torbola', 'tuscany-osm-san-quirico-mulino-del-monti'], // first built in batch 1, same line and figures
   walks,
 };

@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "trailId": "valdisole-lago-dei-caprioli-malga-alta-di-fazzon",
-  "generatedAt": "2026-10-27T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
     "routeType": "Loop",
@@ -13,11 +13,18 @@
     "shadePercent": 77
   },
   "trailhead": {
-    "lat": 46.293981,
-    "lng": 10.776518,
-    "label": "Malga Alta di Fazzon, where the APT’s line begins (park by Malga Bassa, at the lake)"
+    "lat": 46.291855,
+    "lng": 10.768065,
+    "label": "The Lago dei Caprioli (park by Malga Bassa, at the lake)"
   },
   "waypoints": [
+    {
+      "type": "water",
+      "lat": 46.2912515,
+      "lng": 10.7688361,
+      "label": "Drinking fountain",
+      "reliability": "Not field-verified"
+    },
     {
       "type": "water",
       "lat": 46.2937941,
@@ -29,13 +36,6 @@
       "type": "water",
       "lat": 46.2939588,
       "lng": 10.776474,
-      "label": "Drinking fountain",
-      "reliability": "Not field-verified"
-    },
-    {
-      "type": "water",
-      "lat": 46.2912515,
-      "lng": 10.7688361,
       "label": "Drinking fountain",
       "reliability": "Not field-verified"
     }
@@ -58,12 +58,12 @@
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-10-27",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Malga Alta di Fazzon, where the APT’s line begins (park by Malga Bassa, at the lake)": "Malga Alta di Fazzon, dove inizia la traccia dell'APT (parcheggia presso Malga Bassa, al lago)",
+    "The Lago dei Caprioli (park by Malga Bassa, at the lake)": "Il Lago dei Caprioli (parcheggia alla Malga Bassa, al lago)",
     "Farm animals at Malga Alta di Fazzon: cows, goats, sheep and pigs in summer.": "Animali alla Malga Alta di Fazzon: mucche, capre, pecore e maiali in estate.",
     "The forest road is shared with farm vehicles to the malga.": "La strada forestale è condivisa con i mezzi agricoli fino alla malga."
   }

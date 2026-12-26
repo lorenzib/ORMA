@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-zelbio-il-dosso",
   "name": "Il Dosso from Zelbio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:02.204Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.469Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 581813,
+  "packageBytes": 581740,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.88832,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Il Dosso from Zelbio safety information",
       "url": "safety.json",
-      "bytes": 1673,
-      "sha256": "0c317d5ca21a09627520275aa9a4d41e3979adbec26fbc7d48855b09aac4cdf2"
+      "bytes": 1600,
+      "sha256": "db22c3154af975e22346f2597d179395243f4479dfb0295ab391468a6c1ce995"
     }
   ]
 }

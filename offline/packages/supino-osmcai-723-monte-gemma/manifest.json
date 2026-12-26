@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "supino-osmcai-723-monte-gemma",
   "name": "Monte Gemma from Fonte di Santa Serena",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:11:15.262Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:49.252Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 262068,
@@ -233,7 +233,7 @@
       "label": "Monte Gemma from Fonte di Santa Serena safety information",
       "url": "safety.json",
       "bytes": 2112,
-      "sha256": "3e4f5f17801d290d598f4daa4cecef9a00de64a4034dc985a7730b33b09c6310"
+      "sha256": "074c03795113ccfb7c6ee4af00aa9348d6727b06c1a83d772b3221e8cdcb7fa8"
     }
   ]
 }

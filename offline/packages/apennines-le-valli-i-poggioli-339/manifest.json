@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-le-valli-i-poggioli-339",
-  "name": "I Poggioli from Le Valli",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T16:06:02.970Z",
+  "name": "Le Valli from Ponte del Gorgolaio",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T00:04:49.023Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 240170,
+  "packageBytes": 240177,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 43.93907,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "I Poggioli from Le Valli OSM offline map",
+      "label": "Le Valli from Ponte del Gorgolaio OSM offline map",
       "url": "map.svg",
-      "bytes": 72198,
-      "sha256": "ed3650208f030c183798cb47b041a2ebf1921e03be3b204241cda0c9b0b82efe"
+      "bytes": 72216,
+      "sha256": "1c2a2f85de5b185042108e9e7703f4022fe73f86d718c9a849a9fb0b95a13385"
     },
     {
       "role": "route",
       "required": true,
-      "label": "I Poggioli from Le Valli route",
+      "label": "Le Valli from Ponte del Gorgolaio route",
       "url": "route.geojson",
-      "bytes": 19386,
-      "sha256": "488b3fd844b7710ef0ad6dacc8342260676bfaa607f9d7b546cac5b28632b256"
+      "bytes": 19395,
+      "sha256": "ecfd7cfb14b76ced8e34fde16c50869dabd563ede383970fb6a5e9da33f22c2c"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "I Poggioli from Le Valli routable footpath corridor",
+      "label": "Le Valli from Ponte del Gorgolaio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 24774,
       "sha256": "6ee16ded9d457892e185d3b54d85b80a2a8aad7ce0d86b207bfb016219980dce"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "I Poggioli from Le Valli stored route elevation profile",
+      "label": "Le Valli from Ponte del Gorgolaio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 926,
       "sha256": "43cbf80a7900c8288a0a9e3832577f4bb34ee5f970d37f7e56fcecd2bdfa932d"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "I Poggioli from Le Valli safety information",
+      "label": "Le Valli from Ponte del Gorgolaio safety information",
       "url": "safety.json",
-      "bytes": 1653,
-      "sha256": "4d145ab46a8e0c9448343cee5e3068474555829674c458125408fab9f9ff9216"
+      "bytes": 1633,
+      "sha256": "7c1e316ef8e3546fbdd1da53c7f2b4630754f2de399c4c3823d6d974e5169f93"
     }
   ]
 }

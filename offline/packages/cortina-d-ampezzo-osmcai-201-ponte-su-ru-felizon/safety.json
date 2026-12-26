@@ -10,12 +10,12 @@
     "highestPointM": 1718,
     "expectedDuration": "3 h 30 min",
     "difficulty": "Hard",
-    "shadePercent": 100
+    "shadePercent": 83
   },
   "trailhead": {
     "lat": 46.595134,
     "lng": 12.112944,
-    "label": "The car park at Val Granda"
+    "label": "The car park at Ponte Felizon"
   },
   "waypoints": [
     {
@@ -50,8 +50,8 @@
     }
   ],
   "textIt": {
-    "Ponte Su Ru Felizon from Val Granda": "Ponte Su Ru Felizon da Val Granda",
-    "The car park at Val Granda": "Il parcheggio della Val Granda",
+    "Val Granda from Ponte Felizon": "Val Granda dal Ponte Felizon",
+    "The car park at Ponte Felizon": "Il parcheggio del Ponte Felizon",
     "Cortina d'Ampezzo asks for dogs on a lead in places open to the public.": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico.",
     "The Dolomiti d’Ampezzo park asks for dogs on a lead throughout the park.": "Il Parco delle Dolomiti d’Ampezzo chiede i cani al guinzaglio in tutto il parco.",
     "About 1.1 km of the walk is mountain path (T2): stony or rooty in places, so take it slowly, keep your dog close where the path is narrow and take care on the way down.": "Circa 1,1 km del percorso sono sentiero di montagna (T2), a tratti sassoso o con radici: vai piano, tieni il cane vicino dove il sentiero è stretto e fai attenzione in discesa."

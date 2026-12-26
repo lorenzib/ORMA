@@ -1,7 +1,7 @@
 // lombardy-sassella-tare in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 232 from Sassella up across open slopes and pastures to Tarè, and back the same way": "il sentiero 232 da Sassella su pendii aperti e pascoli fino a Tarè, e ritorno per la stessa via",
-  "Waymarked path 232 from Sassella up across open slopes and pastures to Tarè, and back the same way: 5.8 km there and back with 344 m of climb, about 2 h 35.": "Il sentiero 232 da Sassella su pendii aperti e pascoli fino a Tarè, e ritorno per la stessa via: 5,8 km andata e ritorno con 344 m di dislivello, circa 2 h 35.",
+  "waymarked path 232 from Sassella up through woods and clearings to Tarè, and back the same way": "il sentiero 232 da Sassella tra boschi e radure fino a Tarè, e ritorno per la stessa via",
+  "Waymarked path 232 from Sassella up through woods and clearings to Tarè, and back the same way: 5.8 km there and back with 344 m of climb, about 2 h 35.": "Il sentiero 232 da Sassella tra boschi e radure fino a Tarè, e ritorno per la stessa via: 5,8 km andata e ritorno con 344 m di dislivello, circa 2 h 35.",
   "Start at Sassella: 2.9 km and about 344 m up to Tarè, then the same way back, about 2 h 35 in all, measured by ORMA. The slopes are open: start early on hot days.": "Parti da Sassella: 2,9 km e circa 344 m di salita fino a Tarè, poi ritorno per la stessa via, circa 2 h 35 in tutto, misurati da ORMA. I pendii sono aperti: nelle giornate calde parti presto.",
   "About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 44% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "The path crosses or follows a road for about 80 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 80 m in tutto: lì tieni il cane al guinzaglio",

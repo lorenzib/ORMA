@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-roncone-passo-barbata",
   "name": "Passo Barbata from Roncone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T14:35:32.418Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:45.742Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 352769,
+  "packageBytes": 352770,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83642,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Passo Barbata from Roncone safety information",
       "url": "safety.json",
-      "bytes": 2030,
-      "sha256": "bfec9f6990da25fff3b87a5a95db58da21c73e24d867c2d1050ab9b2888d85df"
+      "bytes": 2031,
+      "sha256": "a7a72482b0e2d61c47e3368dac7e3faff50f271549f3f161cb465b810da1d193"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-colla-muggiasca-pianu",
   "name": "Pianu from Colla - Muggiasca",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T12:50:06.636Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.022Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 536929,
+  "packageBytes": 536930,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.97035,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Pianu from Colla - Muggiasca safety information",
       "url": "safety.json",
-      "bytes": 1708,
-      "sha256": "a746b5eb139c9a9a065a184b44b64ac0590c51d0a1eaed1f9a39ecf43c04d212"
+      "bytes": 1709,
+      "sha256": "384201392542cc3b039a79975088f611b987ce37968184afdf8f3bdf4cc4dc0e"
     }
   ]
 }

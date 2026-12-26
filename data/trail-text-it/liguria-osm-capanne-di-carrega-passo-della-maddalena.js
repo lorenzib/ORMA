@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Wild boar live in these woods: keep your dog close and don’t let it run off after them": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali",
   "Path": "Sentiero",
   "Capanne di Carrega, where path 612 starts": "Capanne di Carrega, dove parte il sentiero 612",
-  "Route map of Capanne di Carrega to Passo della Maddalena: its line and its climb, drawn by ORMA": "Mappa del percorso Da Capanne di Carrega al Passo della Maddalena: il tracciato e la salita, disegnati da ORMA",
+  "Grassy and wooded ridges stretching into the distance under a blue sky": "Crinali erbosi e boscosi che si perdono in lontananza sotto il cielo azzurro",
   "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Capanne di Carrega. Path 612 starts here: follow its red and white waymarks.": "Parti da Capanne di Carrega. Il sentiero 612 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 612 to Passo della Maddalena. Come back the same way.": "Segui i segnavia del sentiero 612 fino al Passo della Maddalena. Torna per la stessa via.",
   "Path 612 waymarks from Capanne di Carrega; Passo della Maddalena; back the same way.": "Segnavia del sentiero 612 da Capanne di Carrega; Passo della Maddalena; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Green ridges seen from Monte Carmo, near the walk": "Crinali verdi visti dal Monte Carmo, vicino al percorso"
 });

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-i-ciar-rifugio-magnolini",
   "name": "Rifugio Magnolini from I Ciar",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:50:43.949Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.451Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 380056,
+  "packageBytes": 380057,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.84451,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Rifugio Magnolini from I Ciar safety information",
       "url": "safety.json",
-      "bytes": 2043,
-      "sha256": "f8df5fc344515dfdb6fdc2eded20e87612894e27f96a2446e0c14cf3f8c8c307"
+      "bytes": 2044,
+      "sha256": "07d175b56ecd7c6b7c65c23593048c6e41a94a175647ccddc2b2c6122e752ec3"
     }
   ]
 }

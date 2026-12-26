@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "trailId": "alpes-de-haute-provence-la-foux-d-allos-lac-des-grenouilles",
-  "name": "Lac des Grenouilles",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T19:18:12.889Z",
+  "name": "Lac des Grenouilles from La Foux d'Allos",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T14:46:26.762Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 350806,
+  "packageBytes": 364078,
   "packageBudgetBytes": 5242880,
   "bounds": {
-    "south": 44.26487,
-    "west": 6.55126,
+    "south": 44.2649,
+    "west": 6.55127,
     "north": 44.29421,
-    "east": 6.582
+    "east": 6.58199
   },
   "image": {
     "width": 1200,
@@ -30,14 +30,14 @@
     "strategy": "osm-walking-graph-v1",
     "nodeCount": 1470,
     "edgeCount": 1478,
-    "trailNodeCount": 157,
+    "trailNodeCount": 156,
     "maxRejoinRouteM": 1500
   },
   "elevationProfile": {
     "strategy": "route-profile-v1",
-    "pointCount": 16,
-    "distanceKm": 3.9,
-    "ascentM": 273,
+    "pointCount": 17,
+    "distanceKm": 7.7,
+    "ascentM": 333,
     "source": "ORMA route profile",
     "demPackaged": false
   },
@@ -198,42 +198,42 @@
     {
       "role": "map",
       "required": true,
-      "label": "Lac des Grenouilles OSM offline map",
+      "label": "Lac des Grenouilles from La Foux d'Allos OSM offline map",
       "url": "map.svg",
-      "bytes": 147320,
-      "sha256": "e7fc4b541b127852875f72c598fc0b0d8614f556cd85a2efa4b197186c7518b0"
+      "bytes": 151152,
+      "sha256": "f03072644c70be5aad132fd9291210542f3056f678088735ec7ad2d6bd130fab"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Lac des Grenouilles route",
+      "label": "Lac des Grenouilles from La Foux d'Allos route",
       "url": "route.geojson",
-      "bytes": 9993,
-      "sha256": "ed2f5f2ad591e4fb57d1fb796d2d0dfd1465664ced04050c61eac96c0fe36bf3"
+      "bytes": 19297,
+      "sha256": "99cf42cdbb39ed186a0084c3e978b6d20064caa3ea38d8c4a6a3d334fa9d9439"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Lac des Grenouilles routable footpath corridor",
+      "label": "Lac des Grenouilles from La Foux d'Allos routable footpath corridor",
       "url": "footpath-network.json",
-      "bytes": 69610,
-      "sha256": "d4f5309b1ee6bc34b315b354c9076ce3cd18959cd7583091ac163ddbc076bf74"
+      "bytes": 69607,
+      "sha256": "90008a5811d4d22c8acb05c48ff0581890946a64ba1cb30da04fcef01c8f6809"
     },
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Lac des Grenouilles stored route elevation profile",
+      "label": "Lac des Grenouilles from La Foux d'Allos stored route elevation profile",
       "url": "elevation-profile.json",
-      "bytes": 972,
-      "sha256": "785974fc42e7628762a8bd512eb454e81b27b542b203ce9415b04acec8a8d45d"
+      "bytes": 1021,
+      "sha256": "bfef2a9209b29eab669f1b08ba4af2828e2772aee90efcd980b0a4d31ba2dfce"
     },
     {
       "role": "safety",
       "required": true,
-      "label": "Lac des Grenouilles safety information",
+      "label": "Lac des Grenouilles from La Foux d'Allos safety information",
       "url": "safety.json",
-      "bytes": 1678,
-      "sha256": "bc31a94431d8ff362aef13393a840a46ce7cfd83d0305e197f6d31b803e1c848"
+      "bytes": 1768,
+      "sha256": "65cc17dc92ad82dc12f83f0a9dc37c5f045374f437f019ed1474ca95e66d8ff5"
     }
   ]
 }

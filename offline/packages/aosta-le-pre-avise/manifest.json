@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "aosta-le-pre-avise",
-  "name": "Avise from Le Pré",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T10:48:20.728Z",
+  "name": "Saint-Nicolas from Le Pré",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.610Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 425656,
+  "packageBytes": 425695,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.7048,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Avise from Le Pré OSM offline map",
+      "label": "Saint-Nicolas from Le Pré OSM offline map",
       "url": "map.svg",
-      "bytes": 181130,
-      "sha256": "f22f62cc64faf86448aa6ce003ca714f161b9bd252ed615128f3a91e43fe3c4e"
+      "bytes": 181146,
+      "sha256": "ae4edc57d091f9be9005ae3fb6c987d5815db2e9def78bbdb69b9f9722d7f0ba"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Avise from Le Pré route",
+      "label": "Saint-Nicolas from Le Pré route",
       "url": "route.geojson",
-      "bytes": 16829,
-      "sha256": "050a3171aa53678453628d36c2f19210de8fb60d7cfa59e14088a3f06fd118ee"
+      "bytes": 16837,
+      "sha256": "2929c105489212a9dcea1a3be15d5a1716f1a39e07a14676402cde392930e772"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Avise from Le Pré routable footpath corridor",
+      "label": "Saint-Nicolas from Le Pré routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 103458,
       "sha256": "ddd7579d60d2e678b0ee1e6ab5583411fed95ec600ca271038ee71c05c6e6f85"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Avise from Le Pré stored route elevation profile",
+      "label": "Saint-Nicolas from Le Pré stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 926,
       "sha256": "5ea6101983dae254b1fb2cc94c9339bbb26fa2ca94642dd3acd46410127a7bb5"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Avise from Le Pré safety information",
+      "label": "Saint-Nicolas from Le Pré safety information",
       "url": "safety.json",
-      "bytes": 2080,
-      "sha256": "6d4eeac3fb592541bfbdb27b2ad2062ff85f2c9dda8e25a95ed8c11843c56e63"
+      "bytes": 2095,
+      "sha256": "aaf884ed64ed6c69f2c171f17ebf2545d1d5f9eb666ad6ab34bc43f5c567bf59"
     }
   ]
 }

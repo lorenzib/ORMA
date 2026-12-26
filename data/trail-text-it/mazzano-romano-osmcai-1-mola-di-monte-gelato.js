@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 146 m of the walk is on quiet paved lanes or service roads that cars may use: keep your dog on a short lead there": "Circa 146 m del percorso sono su stradine asfaltate tranquille o strade di servizio dove possono passare auto: lì tieni il cane al guinzaglio corto",
   "Forest track and mountain path": "Strada forestale e sentiero di montagna",
   "Parcheggio Ortaccio at Mazzano Romano": "Parcheggio Ortaccio a Mazzano Romano",
-  "Route map of Mola di Monte Gelato from Mazzano Romano: its line and its climb, drawn by ORMA": "Mappa del percorso Mola di Monte Gelato da Mazzano Romano: il tracciato e la salita, disegnati da ORMA",
+  "A river drops over low rock steps in several small waterfalls, shaded by trees.": "Un fiume scende su bassi gradini di roccia in diverse cascatelle, all’ombra degli alberi.",
   "Mostly shaded: the path stays in the woods for most of the way.": "In gran parte all’ombra: il percorso resta nel bosco per quasi tutto il tragitto.",
   "Start at the car park at Mazzano Romano (about 167 m), where CAI path 1 begins.": "Parti dal parcheggio di Mazzano Romano (circa 167 m), dove inizia il sentiero CAI 1.",
   "Follow the red and white signs for CAI path 1 towards Mola di Monte Gelato. On the way the path passes san Nicola di Bari after about 0.8 km. It reaches Mola di Monte Gelato (about 171 m) after 3.3 km. Come back the same way.": "Segui i segnavia bianco-rossi del sentiero CAI 1 in direzione Mola di Monte Gelato. Lungo il percorso il sentiero passa per san Nicola di Bari dopo circa 0,8 km. Arriva a Mola di Monte Gelato (circa 171 m) dopo 3,3 km. Torna per la stessa via.",
   "CAI 1 signs from Mazzano Romano; past san Nicola di Bari; on to Mola di Monte Gelato; back the same way.": "Segnavia CAI 1 da Mazzano Romano; oltre san Nicola di Bari; fino a Mola di Monte Gelato; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Monte Gelato waterfalls on the Treja river, which the walk reaches": "Le cascate di Monte Gelato sul fiume Treja, meta del percorso"
 });

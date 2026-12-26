@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "piedmont-montebuglio-chiesa-parrocchiale-di-san-tommaso-apostolo",
-  "name": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T19:03:43.653Z",
+  "name": "Alpe Rusa from Montebuglio",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.485Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 326961,
+  "packageBytes": 326792,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.90047,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio OSM offline map",
+      "label": "Alpe Rusa from Montebuglio OSM offline map",
       "url": "map.svg",
-      "bytes": 122026,
-      "sha256": "3dddac9791b174275d21e0b0e7722892ec4876cf7fe0530f81ede5327a7d33b1"
+      "bytes": 121958,
+      "sha256": "d8aae78d324720b6a990e0b97d96eba800e67e475afb5bf75dd3cc0c4198ef87"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio route",
+      "label": "Alpe Rusa from Montebuglio route",
       "url": "route.geojson",
-      "bytes": 25196,
-      "sha256": "a23031f40e89ab9b60324c8cc0bc963bffe04a55e225c321ec4ce64bfaf4eddc"
+      "bytes": 25162,
+      "sha256": "4849df38ffbabd623bb5511716887f47943ec000aa0b7349e8843baed0cbb967"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio routable footpath corridor",
+      "label": "Alpe Rusa from Montebuglio routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 55486,
       "sha256": "33cd15aa4323379d4af72e9d1434876f735f27fb80104c95356682825d58cec0"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio stored route elevation profile",
+      "label": "Alpe Rusa from Montebuglio stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 913,
       "sha256": "7776ef1a28b325a67dc72f10f36279521ce2f0466dc51ac5433e2d3d26008c50"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Chiesa parrocchiale di San Tommaso Apostolo from Montebuglio safety information",
+      "label": "Alpe Rusa from Montebuglio safety information",
       "url": "safety.json",
-      "bytes": 2107,
-      "sha256": "53d3084fd0af4b970d14af9a50d454d0533302b3d7a554c83b197e1be5da70c9"
+      "bytes": 2040,
+      "sha256": "78d11647f614cf3acdd1f82058e1114040e44b1e32a93d2c8219bc29ee25b9f6"
     }
   ]
 }

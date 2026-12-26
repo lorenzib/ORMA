@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-bree-la-plagna",
   "name": "La Plagna from Brée",
-  "version": "2026.12.19-beta.1",
-  "generatedAt": "2026-12-19T13:29:37.567Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.742Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 291848,
+  "packageBytes": 291849,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.83046,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Plagna from Brée safety information",
       "url": "safety.json",
-      "bytes": 1657,
-      "sha256": "96f29b4040e23efe952097255730d44cc419144d8eeeb512a7fe5715fa8d0047"
+      "bytes": 1658,
+      "sha256": "9ae9ed4f8220e7739dbc5bfd45f39efb238a07313c05b176091d4a2062742700"
     }
   ]
 }

@@ -220,3 +220,29 @@ describe('the Bavarian dog standard (owner, 4 December 2026: lead on all walks)'
     expect(w.dogNotes).toBe('Kramsach has no commune lead order.');
   });
 });
+
+describe('a walk id belongs to one batch (24 December 2026: a reused id put path 340\'s text on path 338\'s line)', () => {
+  const spec = (ids, more = {}) => ({ walks: ids.map(id => ({ id })), ...more });
+  const side = (name, ids, files = []) => ({ name, ids: new Set(ids), hasSpec: f => files.includes(f) });
+
+  test('no two batches in the tree share an id, unless the later one says it corrects the walk', () => {
+    expect(batch.sharedIds(batch.allSpecs(ROOT))).toEqual([]);
+  });
+
+  test('an id of another spec, of main or of an open batch is refused', () => {
+    const where = { specs: { 'new.js': spec(['a']), 'old.js': spec(['a']) }, main: side('main', ['b']), open: [side('#7 (lane)', ['c'])] };
+    expect(batch.reusedIds(spec(['a', 'b', 'c', 'd']), 'new.js', where)).toEqual([
+      'a is in scouting/batches/old.js', 'b is already on main', 'c is in the open batch #7 (lane)']);
+  });
+
+  test('the same batch built again is not a reuse', () => {
+    expect(batch.reusedIds(spec(['a']), 'new.js', { specs: { 'new.js': spec(['a']) }, open: [side('#7 (lane)', ['a'], ['new.js'])] })).toEqual([]);
+    expect(batch.reusedIds(spec(['a']), 'new.js', { main: side('main', ['a'], ['new.js']), open: [side('#8 (other)', ['a'])] })).toEqual([]);
+  });
+
+  test('a batch may rewrite the live walks it names in corrects, and only those', () => {
+    const main = side('main', ['a', 'b']);
+    expect(batch.reusedIds(spec(['a', 'b'], { corrects: ['a'] }), 'fix.js', { main })).toEqual(['b is already on main']);
+    expect(batch.reusedIds(spec(['a', 'b'], { corrects: true }), 'fix.js', { main })).toEqual([]);
+  });
+});

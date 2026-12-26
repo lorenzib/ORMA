@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-laino-bocchetta-di-colonno",
   "name": "Bocchetta di Colonno from Laino",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T10:29:29.219Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.488Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1242637,
+  "packageBytes": 1242638,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.9671,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Bocchetta di Colonno from Laino safety information",
       "url": "safety.json",
-      "bytes": 1936,
-      "sha256": "9741b5a291f1f1f5ce702f6203bbb4f6ffe97e5da9778aa98c7a41ad8829a306"
+      "bytes": 1937,
+      "sha256": "607e9672ef54e50182077f7e09539d74e79b27955769a72f40c260ae2bef9b6c"
     }
   ]
 }

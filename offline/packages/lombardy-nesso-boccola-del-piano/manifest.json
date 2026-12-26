@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-nesso-boccola-del-piano",
   "name": "Boccola del Piano from Nesso",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T09:44:45.073Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.736Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 1058306,
+  "packageBytes": 1058307,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.8795,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Boccola del Piano from Nesso safety information",
       "url": "safety.json",
-      "bytes": 1539,
-      "sha256": "0f7f9bf37a6dbba9ee42f389aa35c70b81ea55423c6d5e1cdcc70744570daf1b"
+      "bytes": 1540,
+      "sha256": "76d1845bbcc0d64a232f484ae1b08b0e2090614c9d262846dc3ca5a684895cd9"
     }
   ]
 }

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "trailId": "castelnuovo-di-farfa-osmcai-352d-castelluzzo",
+  "generatedAt": "2026-12-21T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 1.6,
+    "ascentM": 0,
+    "highestPointM": 104,
+    "expectedDuration": "25 min",
+    "difficulty": "Easy",
+    "shadePercent": 85
+  },
+  "trailhead": {
+    "lat": 42.227514,
+    "lng": 12.705468,
+    "label": "Piscine di Farfa, where CAI path 352D begins"
+  },
+  "waypoints": [],
+  "cautions": [
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-21"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-21",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Castelluzzo from Piscine di Farfa": "Castelluzzo da Piscine di Farfa",
+    "Piscine di Farfa, where CAI path 352D begins": "Piscine di Farfa, dove inizia il sentiero CAI 352D"
+  }
+}

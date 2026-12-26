@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-caraver-san-bartolomeo",
   "name": "San Bartolomeo from Caraver",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T07:51:22.530Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.477Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 670939,
+  "packageBytes": 670866,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.89074,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "San Bartolomeo from Caraver safety information",
       "url": "safety.json",
-      "bytes": 1725,
-      "sha256": "32605957edc6dbd3abffaf61382c4ab228814c9b1fdfb472ca8bcabca34dcf65"
+      "bytes": 1652,
+      "sha256": "82d93032bb3e71cab643fd62a4a561e2f858418d5492daa6af39d5690cdb7b8b"
     }
   ]
 }

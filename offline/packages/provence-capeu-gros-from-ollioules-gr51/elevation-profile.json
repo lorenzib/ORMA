@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "trailId": "provence-capeu-gros-from-ollioules-gr51",
+  "distanceKm": 9.3,
+  "ascentM": 561,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 229
+    },
+    {
+      "km": 0.7,
+      "elev": 199
+    },
+    {
+      "km": 1.4,
+      "elev": 88
+    },
+    {
+      "km": 1.9,
+      "elev": 50
+    },
+    {
+      "km": 2.1,
+      "elev": 73
+    },
+    {
+      "km": 2.8,
+      "elev": 227
+    },
+    {
+      "km": 3.5,
+      "elev": 251
+    },
+    {
+      "km": 4.2,
+      "elev": 384
+    },
+    {
+      "km": 4.6,
+      "elev": 413
+    },
+    {
+      "km": 4.8,
+      "elev": 398
+    },
+    {
+      "km": 5.5,
+      "elev": 307
+    },
+    {
+      "km": 6.3,
+      "elev": 249
+    },
+    {
+      "km": 7,
+      "elev": 111
+    },
+    {
+      "km": 7.6,
+      "elev": 61
+    },
+    {
+      "km": 8.4,
+      "elev": 176
+    },
+    {
+      "km": 9.1,
+      "elev": 229
+    },
+    {
+      "km": 9.3,
+      "elev": 229
+    }
+  ]
+}

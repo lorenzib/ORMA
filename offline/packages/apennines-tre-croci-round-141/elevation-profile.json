@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "trailId": "apennines-tre-croci-round-141",
-  "distanceKm": 4.8,
-  "ascentM": 172,
+  "distanceKm": 9.6,
+  "ascentM": 519,
   "source": "ORMA route profile",
   "points": [
     {
@@ -10,64 +10,68 @@
       "elev": 1234
     },
     {
-      "km": 0.4,
-      "elev": 1237
-    },
-    {
       "km": 0.7,
       "elev": 1236
-    },
-    {
-      "km": 1.1,
-      "elev": 1242
     },
     {
       "km": 1.5,
       "elev": 1260
     },
     {
-      "km": 1.7,
-      "elev": 1283
-    },
-    {
       "km": 1.8,
-      "elev": 1259
+      "elev": 1309
     },
     {
       "km": 2.2,
       "elev": 1228
     },
     {
-      "km": 2.6,
-      "elev": 1234
-    },
-    {
       "km": 2.9,
-      "elev": 1211
+      "elev": 1250
     },
     {
-      "km": 3.3,
-      "elev": 1175
-    },
-    {
-      "km": 3.7,
-      "elev": 1200
-    },
-    {
-      "km": 4,
-      "elev": 1182
+      "km": 3.6,
+      "elev": 1228
     },
     {
       "km": 4.4,
-      "elev": 1115
-    },
-    {
-      "km": 4.7,
-      "elev": 1069
+      "elev": 1144
     },
     {
       "km": 4.8,
-      "elev": 1059
+      "elev": 1073
+    },
+    {
+      "km": 5,
+      "elev": 1118
+    },
+    {
+      "km": 5.7,
+      "elev": 1260
+    },
+    {
+      "km": 6.4,
+      "elev": 1215
+    },
+    {
+      "km": 7.1,
+      "elev": 1241
+    },
+    {
+      "km": 7.9,
+      "elev": 1284
+    },
+    {
+      "km": 8.6,
+      "elev": 1258
+    },
+    {
+      "km": 9.3,
+      "elev": 1238
+    },
+    {
+      "km": 9.6,
+      "elev": 1234
     }
   ]
 }

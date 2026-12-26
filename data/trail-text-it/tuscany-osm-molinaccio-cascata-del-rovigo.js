@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 2.1 km of path 711 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed": "Circa 2,1 km del sentiero 711 sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro",
   "Path and forest track": "Sentiero e strada forestale",
   "Molinaccio, where path 711 starts": "Molinaccio, dove parte il sentiero 711",
-  "Route map of Molinaccio to Cascata del Rovigo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Molinaccio alla Cascata del Rovigo: il tracciato e la salita, disegnati da ORMA",
+  "A layered rock outcrop rises above woods in orange and green autumn colours.": "Uno sperone di roccia stratificata si alza sopra boschi dai colori autunnali, arancio e verde.",
   "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
   "Start at Molinaccio. Path 711 starts here: follow its red and white waymarks.": "Parti da Molinaccio. Il sentiero 711 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 711 to Cascata del Rovigo. Come back the same way.": "Segui i segnavia del sentiero 711 fino alla Cascata del Rovigo. Torna per la stessa via.",
   "Path 711 waymarks from Molinaccio; Cascata del Rovigo; back the same way.": "Segnavia del sentiero 711 da Molinaccio; Cascata del Rovigo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The Rio Rovigo valley in autumn, near the walk": "La valle del Rio Rovigo in autunno, vicino al percorso"
 });

@@ -1,14 +1,14 @@
 {
   "schemaVersion": 1,
   "trailId": "tuscany-osm-germagnano-loop",
-  "generatedAt": "2026-12-17T00:00:00Z",
+  "generatedAt": "2026-12-24T00:00:00Z",
   "verificationStatus": "source-verified",
   "facts": {
-    "routeType": "One way",
-    "distanceKm": 3,
-    "ascentM": 296,
-    "highestPointM": 1020,
-    "expectedDuration": "1 h 35 min",
+    "routeType": "Loop",
+    "distanceKm": 6,
+    "ascentM": 392,
+    "highestPointM": 1023,
+    "expectedDuration": "2 h 50 min",
     "difficulty": "Hard",
     "shadePercent": 50
   },
@@ -30,17 +30,17 @@
   "sources": [
     {
       "name": "ORMA repository route geometry",
-      "reviewedAt": "2026-12-17"
+      "reviewedAt": "2026-12-24"
     },
     {
       "name": "OpenStreetMap corridor extract via Overpass",
       "url": "https://www.openstreetmap.org/copyright",
-      "downloadedAt": "2026-12-17",
+      "downloadedAt": "2026-12-24",
       "licence": "ODbL"
     }
   ],
   "textIt": {
-    "Germagnano loop": "Anello di Germagnano",
+    "Germagnano to La Spinella": "Da Germagnano a La Spinella",
     "Germagnano, where path 806B starts": "Germagnano, dove parte il sentiero 806B",
     "Wild boar live in these woods: keep your dog close and don’t let it run off after them.": "In questi boschi vivono i cinghiali: tieni il cane vicino e non lasciarlo correre dietro agli animali."
   }

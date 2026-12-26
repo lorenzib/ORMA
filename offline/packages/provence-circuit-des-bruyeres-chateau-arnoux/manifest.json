@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "provence-circuit-des-bruyeres-chateau-arnoux",
   "name": "Bruyères loop from Les Deux Ponts",
-  "version": "2026.12.15-beta.1",
-  "generatedAt": "2026-12-15T18:32:55.502Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:50.281Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 303598,
@@ -233,7 +233,7 @@
       "label": "Bruyères loop from Les Deux Ponts safety information",
       "url": "safety.json",
       "bytes": 2438,
-      "sha256": "5db91928cf1ab80d540d2da6de024f492026800d49fa1017cd37c346720ffe06"
+      "sha256": "10b2f2c56eb1bf7996ca389a204112212e8b74eff33cb8ba3891eb11f1ec20c2"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-avano-casera-agrogno-basso",
   "name": "Casera Agrogno basso from Avano",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:16:19.607Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:47.323Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 371678,
@@ -233,7 +233,7 @@
       "label": "Casera Agrogno basso from Avano safety information",
       "url": "safety.json",
       "bytes": 2048,
-      "sha256": "5f6a30013f554170f4da3e1b2a356e00ab27b72880d395b4917e5114f94e1951"
+      "sha256": "9f062d029c87605edee221690df8f0c265a8d5cf9fe96a7b0b7e4e3b5e2e66a8"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "piedmont-oratorio-di-santino-erfo",
   "name": "Erfo from Oratorio di Santino",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:10:54.611Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:48.062Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 596319,
+  "packageBytes": 596246,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.95168,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Erfo from Oratorio di Santino safety information",
       "url": "safety.json",
-      "bytes": 2128,
-      "sha256": "a11802bced380b20947bfc3318888a32b13be2da4cc8c093cc9f5a2e62c0043c"
+      "bytes": 2055,
+      "sha256": "362bcb8f49e862e55d767d1747a67aa79c06ee172bb2f9ba9874a808f0349c9b"
     }
   ]
 }

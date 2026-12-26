@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "lombardy-serina-ca-di-zocc",
   "name": "Cà di Zocc from Serina",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T17:52:48.610Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T00:04:46.070Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 437337,
+  "packageBytes": 437338,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.87074,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Cà di Zocc from Serina safety information",
       "url": "safety.json",
-      "bytes": 1530,
-      "sha256": "614f1b67c35a04226c04e1240ab61b6e5e7b3920723b423a0af247bd44ba62c2"
+      "bytes": 1531,
+      "sha256": "656680319b2da8f4bb53800bcd7a61b07e967f5c145969b58e1140cdba49c08a"
     }
   ]
 }

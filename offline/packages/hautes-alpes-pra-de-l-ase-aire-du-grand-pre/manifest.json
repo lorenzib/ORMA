@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "trailId": "hautes-alpes-pra-de-l-ase-aire-du-grand-pre",
-  "name": "Aire du Grand Pré from Pra de l'Ase",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:22:50.204Z",
+  "name": "Pra de l'Ase from Aire du Grand Pré",
+  "version": "2026.12.24-beta.2",
+  "generatedAt": "2026-12-24T18:45:00.103Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 418275,
+  "packageBytes": 418292,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.50548,
@@ -198,23 +198,23 @@
     {
       "role": "map",
       "required": true,
-      "label": "Aire du Grand Pré from Pra de l'Ase OSM offline map",
+      "label": "Pra de l'Ase from Aire du Grand Pré OSM offline map",
       "url": "map.svg",
       "bytes": 188607,
-      "sha256": "c509b575bdb53e32b632dfdd4619592f49db09654793875002871fb82267714c"
+      "sha256": "219a2f913db48cc6595a3394e69999e80d08221039b907d21c8886e8b103b9c6"
     },
     {
       "role": "route",
       "required": true,
-      "label": "Aire du Grand Pré from Pra de l'Ase route",
+      "label": "Pra de l'Ase from Aire du Grand Pré route",
       "url": "route.geojson",
       "bytes": 40659,
-      "sha256": "98392e83f011225aba1f99560bca6ff73fb4fa08c35d9f389607a1db47bce37a"
+      "sha256": "13a18e17a126dc3afbe3bac63c72ed91715bbb70628cc3718ba32d47df8f0b40"
     },
     {
       "role": "footpath-network",
       "required": true,
-      "label": "Aire du Grand Pré from Pra de l'Ase routable footpath corridor",
+      "label": "Pra de l'Ase from Aire du Grand Pré routable footpath corridor",
       "url": "footpath-network.json",
       "bytes": 65224,
       "sha256": "2925518e51b077099b1bc2064dc6d1cb8cc1b9d1b41f0cb296b93fcff4bedd77"
@@ -222,7 +222,7 @@
     {
       "role": "elevation-profile",
       "required": true,
-      "label": "Aire du Grand Pré from Pra de l'Ase stored route elevation profile",
+      "label": "Pra de l'Ase from Aire du Grand Pré stored route elevation profile",
       "url": "elevation-profile.json",
       "bytes": 938,
       "sha256": "142fac96472418d9c0bdb7706f91ca4afd6cb0b91ba9c8e0e491ec9e5eba1675"
@@ -230,10 +230,10 @@
     {
       "role": "safety",
       "required": true,
-      "label": "Aire du Grand Pré from Pra de l'Ase safety information",
+      "label": "Pra de l'Ase from Aire du Grand Pré safety information",
       "url": "safety.json",
-      "bytes": 1614,
-      "sha256": "6d2fd909f0f8f6689b8c1cb5c7095308575673a0cfaac66f775cda2a20fcead9"
+      "bytes": 1631,
+      "sha256": "e89aa26161105d4d484c05dcebb91cb4cf59b310cf5392ef74cbe597068a60f6"
     }
   ]
 }

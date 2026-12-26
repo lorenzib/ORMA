@@ -15,7 +15,7 @@
   "trailhead": {
     "lat": 44.183079,
     "lng": 8.152908,
-    "label": "Bardineto, where the waymarked path starts"
+    "label": "Case Pincipe, where the waymarked path starts"
   },
   "waypoints": [],
   "cautions": [
@@ -41,8 +41,8 @@
     }
   ],
   "textIt": {
-    "Bardineto to Giogo di Giustenice": "Da Bardineto al Giogo di Giustenice",
-    "Bardineto, where the waymarked path starts": "Bardineto, dove parte il sentiero segnato",
+    "Case Pincipe to Giogo di Giustenice": "Da Case Pincipe al Giogo di Giustenice",
+    "Case Pincipe, where the waymarked path starts": "Case Pincipe, dove parte il sentiero segnato",
     "About 1.1 km of the waymarked path is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 1,1 km del sentiero segnato sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
     "About 1.1 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 1,1 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
   }
