@@ -1145,8 +1145,10 @@ describe('the existing-site verification boundary',()=>{
     // Then 5061 and 5059 with 60 walks on waymarked FFRandonnée and
     // département paths in Haute-Savoie, Savoie, Isère and Hautes-Alpes
     // (OSM French Alps lane, batch 12).
-    expect(catalogue).toHaveLength(5061);
-    expect(currentSiteTrails(catalogue)).toHaveLength(5059);
+    // Then 5064 and 5062 with walks on the CAI paths of the Tuscan
+    // mountains.
+    expect(catalogue).toHaveLength(5064);
+    expect(currentSiteTrails(catalogue)).toHaveLength(5062);
   });
 
   test('requires the artwork the public trail page needs',()=>{

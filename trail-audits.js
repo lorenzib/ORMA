@@ -389976,6 +389976,209 @@
       ],
       startPoint: { lat: 45.326084, lng: 6.27779, label: "La Rochette, Saint-Étienne-de-Cuines, where the waymarked path starts" },
       desc: "The waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way: 2.6 km there and back with 343 m of climb, about 2 h 10."
+    },
+    'tuscany-osm-petrognano-monte-quercia-del-papa': {
+      // Hand audit: 26 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 10).
+      // the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes): “06: Petrognano – Monte Quercia del Papa”, drawn there and back on 33 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Capannori (commune lead rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; about 0.2 km of quiet lanes (4%); the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 06 (relation 5923243, kept by the Comune di Capannori), 4.1 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 330 to 730 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, wood edges and tracks in woods counted as half (26 December 2026). Photo: The church of San Pietro in Petrognano, near the start of the walk, 42 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Petrognano – Monte Quercia del Papa (Capannori)",
+      distance: 8.28,
+      elevation: 628,
+      hours: '4.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 06 runs one way, from Petrognano to Monte Quercia del Papa (4.1 km). ORMA walks it there and back on the same path: 8.3 km with 628 m of climb, about 4 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Petrognano. Path 06 starts here: follow its red and white “06” waymarks.",
+        "sequence": "Follow the waymarks of path 06 to Monte Quercia del Papa. Come back the same way.",
+        "switches": "Path 06 waymarks from Petrognano; Monte Quercia del Papa; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 06 (relation 5923243), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/5923243",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The church of San Pietro in Petrognano, near the start of the walk (Fraefe on Wikimedia Commons, CC BY-SA 4.0), 10 April 2021, 42 m from the line.",
+        route: "Official one-way walk of 4.1 km from Petrognano, where path 06 starts, as the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 33 OSM ways along the published line out and back, 8.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 06 from Petrognano to Monte Quercia del Papa, as the Comune di Capannori numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 06 one way: 4.1 km from Petrognano (about 330 m) to Monte Quercia del Papa (about 720 m), grade E. There and back on the same path: 8.3 km with 628 m of climb in all, about 4 h 25, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 06 (relation 5923243), 06: Petrognano – Monte Quercia del Papa",
+          "Comune di Capannori: Regolamento di Polizia Urbana, Comune di Capannori, DCC n. 2 del 29/1/2002, Art. 40 (Mantenimento dei cani): “i cani devono sempre essere condotti, salvo che nei luoghi loro espressamente destinati, al guinzaglio e, se di taglia grossa o media o di indole mordace, anche muniti di museruola”",
+          "OpenStreetMap ways along the board’s line (33 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path and forest track",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path and forest track on path 06, waymarked by the Comune di Capannori, grade E: from Petrognano (about 330 m) to Monte Quercia del Papa (about 720 m), between 330 m and 730 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Keep your dog on a lead, and muzzle medium and large dogs: Capannori’s Regolamento di Polizia Urbana requires a lead in every public place, paths included.",
+      tips: "Start at Petrognano: 4.1 km and about 510 m up to Monte Quercia del Papa, then the same way back, about 4 h 25 in all, measured by ORMA. Low enough to walk all year; on hot summer days start early.",
+      sourceLinks: [
+        { label: "Path 06: 06: Petrognano – Monte Quercia del Papa (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/5923243" },
+        { label: "Comune di Capannori: Regolamento di Polizia Urbana (Art. 40)", url: "https://capannori.trasparenza-valutazione-merito.it/web/trasparenza/papca-g/-/papca/display/22086" },
+        { label: "OpenStreetMap hiking route 06 (relation 5923243), the waymarked line", url: "https://www.openstreetmap.org/relation/5923243" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 43.903011, lng: 10.631446, label: "Petrognano, where path 06 starts" },
+      desc: "Path 06 from Petrognano to Monte Quercia del Papa, through the woods and open slopes of the Pizzorne hills: 8.3 km there and back with 628 m of climb, about 4 h 25."
+    },
+    'apuane-osm-monzone-alto-il-campaccio': {
+      // Hand audit: 26 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 10).
+      // the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes): “194: Monzone Alto – Il Campaccio”, drawn there and back on 3 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Fivizzano (no commune rule found: national rule). No park, reserve or Natura 2000 site on the line (OSM protected areas along the line). Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. No T3 or harder on OSM. The line is OSM hiking route 194 (relation 7280834, register code LMSA1940, kept by the Club Alpino Italiano (CAI)), 2.8 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 310 to 840 m; DIN 33466). No overlap with any ORMA walk. Shade 75%: read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, wood edges and tracks in woods counted as half (25 December 2026). Photo: Mezzana on its hill, near the walk, 64 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Monzone Alto – Il Campaccio (Fivizzano)",
+      distance: 5.55,
+      elevation: 551,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 194 runs one way, from Monzone Alto to Il Campaccio (2.8 km). ORMA walks it there and back on the same path: 5.6 km with 551 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Monzone Alto. Path 194 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 194 to Il Campaccio. Come back the same way.",
+        "switches": "Path 194 waymarks from Monzone Alto; Il Campaccio; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 194 (relation 7280834), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/7280834",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Mezzana on its hill, near the walk (Hans Hagenaars on Wikimedia Commons, CC BY 3.0), 5 August 2010, 64 m from the line.",
+        route: "Official one-way walk of 2.8 km from Monzone Alto, where path 194 starts, as the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 3 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 194 from Monzone Alto to Il Campaccio, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 194 one way: 2.8 km from Monzone Alto (about 310 m) to Il Campaccio (about 840 m), grade E. There and back on the same path: 5.6 km with 551 m of climb in all, about 3 h 40, measured by ORMA (EU-DEM 25 m, DIN 33466). The path register gives 2.8 km, 632 m of climb."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 194 (relation 7280834), 194: Monzone Alto – Il Campaccio",
+          "No commune dog rule found online for Fivizzano, so the national rule applies: Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026): dogs on a lead of at most 1.5 m in public places and a muzzle carried",
+          "OpenStreetMap ways along the board’s line (3 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 75,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Wild boar live in these woods: keep your dog close and don’t let it run off after them"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 194, waymarked by the Club Alpino Italiano (CAI), grade E: from Monzone Alto (about 310 m) to Il Campaccio (about 840 m), between 310 m and 840 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "Fivizzano publishes no dog rule of its own online, so the national rule applies: a lead of at most 1.5 m in public places and a muzzle carried.",
+      tips: "Start at Monzone Alto: 2.8 km and about 540 m up to Il Campaccio, then the same way back, about 3 h 40 in all, measured by ORMA. Usually walkable in winter, except after snowfall; in summer start early.",
+      sourceLinks: [
+        { label: "Path 194: 194: Monzone Alto – Il Campaccio (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/7280834" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 194 (relation 7280834), the waymarked line", url: "https://www.openstreetmap.org/relation/7280834" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.158919, lng: 10.129119, label: "Monzone Alto, where path 194 starts" },
+      desc: "Path 194 from Monzone Alto to Il Campaccio, through the woods and open slopes of the Lunigiana side of the Apuan Alps: 5.6 km there and back with 551 m of climb, about 3 h 40."
+    },
+    'apuane-osm-torsana-foce-di-torsana': {
+      // Hand audit: 26 December 2026, verified on arrival (new-trail Tuscany, waymarked paths (OSM) batch 10).
+      // the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes): “108: Torsana – Foce di Torsana”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the path register gives no line, so length, climb and time are measured by ORMA (EU-DEM, DIN 33466) on the waymarked line.
+      // Communes: Comano (no commune rule found: national rule). On or beside the line: Parco nazionale dell’Appennino Tosco-Emiliano. Roads: none tertiary or bigger; no lanes to speak of; the rest path and track. OSM sac_scale: 2.7 km of T2 (mountain_hiking), no T3 or harder: caution line. The line is OSM hiking route 108 (relation 10548120, register code LMSN1080, kept by the Club Alpino Italiano (CAI)), 4.2 km one way, chained with no gaps; figures measured by ORMA (EU-DEM 25 m: 840 to 1350 m; DIN 33466). No overlap with any ORMA walk. Shade 77%: read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, wood edges and tracks in woods counted as half (25 December 2026). Photo: Torsana, the hamlet where the walk starts, 25 m from the line.
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Torsana – Foce di Torsana (Comano)",
+      distance: 8.41,
+      elevation: 620,
+      hours: '4.33',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Path 108 runs one way, from Torsana to Foce di Torsana (4.2 km). ORMA walks it there and back on the same path: 8.4 km with 620 m of climb, about 4 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Torsana. Path 108 starts here: follow its red and white waymarks.",
+        "sequence": "Follow the waymarks of path 108 to Foce di Torsana. Come back the same way.",
+        "switches": "Path 108 waymarks from Torsana; Foce di Torsana; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 108 (relation 10548120), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/10548120",
+            "authority": "the CAI sections and communes that number and waymark the Tuscan mountain paths (Rete Escursionistica Toscana)",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-26"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-26',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Torsana, the hamlet where the walk starts (Syrio on Wikimedia Commons, CC BY-SA 4.0), 4 April 2025, 25 m from the line.",
+        route: "Official one-way walk of 4.2 km from Torsana, where path 108 starts, as the waymarked path network kept by the CAI and the communes that keep their own path networks (OpenStreetMap waymarked routes) publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 8.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the waymarks of path 108 from Torsana to Foce di Torsana, as the Club Alpino Italiano (CAI) numbers the path, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Path 108 one way: 4.2 km from Torsana (about 920 m) to Foce di Torsana (about 1350 m), grade E. There and back on the same path: 8.4 km with 620 m of climb in all, about 4 h 20, measured by ORMA (EU-DEM 25 m, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 108 (relation 10548120), 108: Torsana – Foce di Torsana",
+          "Comune di Comano: commune site could not be opened on 25 December 2026 (certificate error), so its own dog rules are unread",
+          "Where a commune’s own rule is unread, the line gives the Italian national rule (Ministero della Salute dog ordinance, extended on 16 July 2026)",
+          "Parco nazionale dell’Appennino Tosco-Emiliano: the founding decree (DPR 21 May 2001, arts. 3–5) has no dog rule, and the park’s own regulation is still being prepared (read 25 December 2026); the national rule applies",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-26'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 2.7 km of path 108 is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed"],
+      terrainType: "Path",
+      shadeDescription: "Mostly shaded in woods; open where the path crosses clearings.",
+      terrainDescription: "Path on path 108, waymarked by the Club Alpino Italiano (CAI), grade E: from Torsana (about 920 m) to Foce di Torsana (about 1350 m), between 840 m and 1350 m.",
+      waterDescription: "No water point is mapped on the way: carry enough water for you and your dog.",
+      dogNotes: "The national rule applies: a lead of at most 1.5 m in public places and a muzzle carried. We could not read Comano’s own dog rules, so check the signs on site.",
+      tips: "Start at Torsana: 4.2 km and about 520 m up to Foce di Torsana, then the same way back, about 4 h 20 in all, measured by ORMA. Best from late spring to autumn: snow is likely on the top in winter.",
+      sourceLinks: [
+        { label: "Path 108: 108: Torsana – Foce di Torsana (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/10548120" },
+        { label: "Ministero della Salute, Ordinanza 16 luglio 2026 (extension of the 2013 dog ordinance)", url: "https://www.trovanorme.salute.gov.it/norme/dettaglioAtto?id=114315" },
+        { label: "OpenStreetMap hiking route 108 (relation 10548120), the waymarked line", url: "https://www.openstreetmap.org/relation/10548120" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 44.312537, lng: 10.162339, label: "Torsana, where path 108 starts" },
+      desc: "Path 108 from Torsana to Foce di Torsana, through the woods and open slopes of the Lunigiana side of the Apennines: 8.4 km there and back with 620 m of climb, about 4 h 20."
     }
   };
 

@@ -25616,6 +25616,21 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "name": "Petrognano to Monte Quercia del Papa",
+      "slug": "petrognano-to-monte-quercia-del-papa",
+      "gloss": "path 06 from Petrognano up through the woods and open slopes of the Pizzorne hills to Monte Quercia del Papa, and back the same way"
+    },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "name": "Monzone Alto to Il Campaccio",
+      "slug": "monzone-alto-to-il-campaccio",
+      "gloss": "path 194 from Monzone Alto up through the woods and open slopes of the Lunigiana side of the Apuan Alps to Il Campaccio, and back the same way"
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "name": "Torsana to Foce di Torsana",
+      "slug": "torsana-to-foce-di-torsana",
+      "gloss": "path 108 from Torsana up through the woods and open slopes of the Lunigiana side of the Apennines to Foce di Torsana, and back the same way"
     }
   }
 }

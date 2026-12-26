@@ -813,6 +813,8 @@
     ['Taviano (Sambuca Pistoiese)', 44.1038, 10.9997, 'Montagna Pistoiese', 'apennines', 'pistoia'],
     ['Pistoia', 43.9336, 10.9174, 'Montagna Pistoiese', 'apennines', 'pistoia'],
     ['Pescia', 43.9017, 10.6898, 'Valdinievole – Svizzera Pesciatina', 'apennines', 'pistoia'],
+    ['Petrognano (Capannori)', 43.9037, 10.6322, 'Pizzorne', 'apennines', 'lucca'],
+    ['Matraia (Capannori)', 43.9126, 10.5716, 'Pizzorne', 'apennines', 'lucca'],
     ['Sovicille', 43.2797, 11.2286, 'Montagnola Senese', 'apennines', 'siena'],
     ['Rosia', 43.2464, 11.2244, 'Montagnola Senese', 'apennines', 'siena'],
     ['Monteriggioni', 43.3897, 11.2235, 'Montagnola Senese', 'apennines', 'siena'],

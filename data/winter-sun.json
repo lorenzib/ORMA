@@ -2421,6 +2421,11 @@
       "noSunShare": 0,
       "points": 20
     },
+    "apuane-osm-monzone-alto-il-campaccio": {
+      "hours": 4.9,
+      "noSunShare": 0,
+      "points": 20
+    },
     "apuane-osm-palagnana-foce-del-pallone": {
       "hours": 5.6,
       "noSunShare": 0,
@@ -2480,6 +2485,11 @@
       "hours": 6.7,
       "noSunShare": 0,
       "points": 14
+    },
+    "apuane-osm-torsana-foce-di-torsana": {
+      "hours": 7.3,
+      "noSunShare": 0,
+      "points": 20
     },
     "apuane-osm-treschietto-monte-lavacchio": {
       "hours": 7.6,
@@ -23780,6 +23790,11 @@
       "hours": 8.2,
       "noSunShare": 0,
       "points": 19
+    },
+    "tuscany-osm-petrognano-monte-quercia-del-papa": {
+      "hours": 8,
+      "noSunShare": 0,
+      "points": 20
     },
     "tuscany-osm-pian-delle-capanne-monte-dei-frati": {
       "hours": 8,
