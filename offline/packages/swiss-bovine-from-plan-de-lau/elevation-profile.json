@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-bovine-from-plan-de-lau",
+  "distanceKm": 9.6,
+  "ascentM": 708,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 1333
+    },
+    {
+      "km": 0.7,
+      "elev": 1350
+    },
+    {
+      "km": 1.5,
+      "elev": 1407
+    },
+    {
+      "km": 2.2,
+      "elev": 1576
+    },
+    {
+      "km": 2.9,
+      "elev": 1669
+    },
+    {
+      "km": 3.6,
+      "elev": 1845
+    },
+    {
+      "km": 4.4,
+      "elev": 1928
+    },
+    {
+      "km": 4.8,
+      "elev": 1965
+    },
+    {
+      "km": 5,
+      "elev": 1941
+    },
+    {
+      "km": 5.7,
+      "elev": 1875
+    },
+    {
+      "km": 6.4,
+      "elev": 1740
+    },
+    {
+      "km": 7.2,
+      "elev": 1612
+    },
+    {
+      "km": 7.9,
+      "elev": 1451
+    },
+    {
+      "km": 8.6,
+      "elev": 1363
+    },
+    {
+      "km": 9.4,
+      "elev": 1369
+    },
+    {
+      "km": 9.6,
+      "elev": 1333
+    }
+  ]
+}

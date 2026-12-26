@@ -1,0 +1,233 @@
+{
+ "Bovernier": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police ch. 5.2",
+  "quote": "Partout ailleurs, les chiens doivent être tenus sous contrôle",
+  "where": "inside localities / built-up areas; under control outside; plus the other cantonal cases",
+  "when": "all year",
+  "date": "July 2017",
+  "url": "https://www.bovernier.ch/files/11Police-Rglementdepolice.pdf",
+  "note": "Copies LALPA art. 30."
+ },
+ "Chamoson": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 33 al. 1",
+  "quote": "tenus en laisse conformément à l'article 30 LALPA",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2019-08-14 (homologated; date read by OCR)",
+  "url": "https://www.chamoson.net/files/49/reglement-de-police-2019.pdf",
+  "note": "Refers straight to the cantonal article. Scan read by OCR."
+ },
+ "Château-d'Oex": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Règlement général de police art. 66",
+  "quote": "",
+  "where": "",
+  "when": "",
+  "date": "2023-03-30 (adopted by the communal council)",
+  "url": "https://www.chateaudoex-admin.ch/_docn/4577620/Ge769ne769ral_de_police.pdf",
+  "note": "Text read: the municipality MAY name places with a lead duty or ban: no such list was found. Vaud RLFaune art. 7b applies: lead in forest, forest edge and adjoining farm-zone meadows 1 Apr-15 Jul; in pastures with livestock all year; in listed reserves. "
+ },
+ "Dorénaz": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police du Salentin art. 35 al. 1",
+  "quote": "tenus en laisse à l'intérieur d'une localité et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2018-03-21 (homologated)",
+  "url": "https://www.vernayaz.ch/UserFiles/File/organisme/UserFiles-vernayaz/File/R%C3%A8glements/document61-police.pdf",
+  "note": "Règlement de police intercommunal du Salentin (Collonges, Dorénaz, Evionnaz, Salvan, Vernayaz, Saint-Maurice), scan read by OCR. Dogs banned from playgrounds, football pitches, school yards, cemeteries, food shops (al. 6). Dorénaz is named in the text; its own website could not be crawled."
+ },
+ "Ergisch": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 5 (animals)",
+  "quote": "",
+  "where": "",
+  "when": "",
+  "date": "1998-02-04 (homologated)",
+  "url": "https://www.ergisch.ch/wp-content/uploads/2025/10/polizeireglement.pdf",
+  "note": "Regulation read in full: it has no lead rule for dogs. So only the cantonal article applies. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Evionnaz": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police du Salentin art. 35 al. 1",
+  "quote": "tenus en laisse à l'intérieur d'une localité et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2018-03-21 (homologated)",
+  "url": "https://www.evionnaz.ch/data/documents/reglements/11.04ReglementPISapprouve.pdf",
+  "note": "Règlement de police intercommunal du Salentin (Collonges, Dorénaz, Evionnaz, Salvan, Vernayaz, Saint-Maurice), scan read by OCR. Dogs banned from playgrounds, football pitches, school yards, cemeteries, food shops (al. 6). "
+ },
+ "Fiesch": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Commune web page 'Leinenpflicht' (no article); Polizeireglement Art. 4 let. e fines breaking a lead order",
+  "quote": "innerhalb der Ortschaften und der bewohnten Gebieten an der Leine",
+  "where": "villages and inhabited areas; under the owner's control outside",
+  "when": "all year",
+  "date": "page undated, read 2026-12-24",
+  "url": "https://www.gemeinde-fiesch.ch/online-schalter/hundehaltung/leinenpflicht",
+  "note": "Merges with Lax and Bellwald into Unnergoms, planned for 2027-01-01."
+ },
+ "Fieschertal": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement Art. 11 let. e",
+  "quote": "Anordnung zum Leinenzwang von Hunden nicht befolgt (Art. 30 AGTSchG",
+  "where": "as the cantonal article: localities etc.; under control outside",
+  "when": "all year",
+  "date": "2021-03-10 (approved by the Staatsrat)",
+  "url": "https://www.fieschertal.ch/dienste/reglemente?action=get_file&id=56&resource_link_id=311",
+  "note": "Only punishes breaking a lead order under cantonal art. 30; sets no own zone. Scan read by OCR; article number is the one before Art. 12."
+ },
+ "Leytron": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement communal de police art. 60 al. 1",
+  "quote": "tenus en laisse dans les localités et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2008-01-16 (homologated)",
+  "url": "https://www.leytron.ch/index.php/divers/autres/telechargements/send/4-reglements/419-reglement-police-20080116",
+  "note": "LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Martigny": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement communal de police art. 53 al. 1",
+  "quote": "tenus en laisse à l’intérieur de la localité et être sous contrôle en dehors de celle-ci",
+  "where": "inside the town; under control outside",
+  "when": "all year",
+  "date": "2005-08-10 (homologated)",
+  "url": "https://martigny.ch/files/Police-Reglement.pdf",
+  "note": "Text read in full 2026-12-25. Al. 4: the authority may close public places to dogs."
+ },
+ "Martigny-Combe": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 32 al. 1",
+  "quote": "tenus en laisse conformément à l'article 30 LALPA",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2022-07-13 (homologated)",
+  "url": "https://www.martigny-combe.ch/uploads/default/id-660-Reglement-de-police-homologue-par-le-Conseil-d-Etat-le-13-07-22.pdf",
+  "note": "Refers straight to the cantonal article. Commune notice of 2026-01-16 repeats: localities, and public events. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Montreux": {
+  "canton": "VD",
+  "verdict": "none-found",
+  "article": "Règlement général de police, Sécurité Riviera, art. 49",
+  "quote": "",
+  "where": "",
+  "when": "",
+  "date": "2010-06-02 (approved; art. 30bis added 2025)",
+  "url": "https://www.securite-riviera.ch/getmedia/2b12fd4b-a7a7-4118-8a7e-b0cc3a3c6b16/rgpi_10_04_25_ratifie.pdf",
+  "note": "Text read by OCR: lead in public buildings, transport, school yards, playgrounds, events; nothing on paths. The municipality MAY name places with a lead duty or ban: no such Montreux list was found. Vaud RLFaune art. 7b applies: lead in forest, forest edge and adjoining farm-zone meadows 1 Apr-15 Jul; in pastures with livestock all year; in listed reserves. "
+ },
+ "Oberems": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Polizeireglement Art. 5",
+  "quote": "innerorts ... (Hunde sind an der Leine zu führen)",
+  "where": "inside the village",
+  "when": "all year",
+  "date": "1999-10-27 (approved by the Staatsrat)",
+  "url": "https://www.oberems.ch/images/pdf/polizeireglement.pdf",
+  "note": "Also says free-running dogs are seized by the commune, without a limit of place. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Orsières": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 12 al. 1",
+  "quote": "En zone d'habitation, les chiens sont tenus en laisse",
+  "where": "residential zones",
+  "when": "all year",
+  "date": "1990-01-31 (homologated)",
+  "url": "https://orsieres.ch/wp-content/uploads/2018/12/R%C3%A8glement-police.pdf",
+  "note": "Read by OCR. The communal text says nothing about dogs outside residential zones. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Saillon": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement communal de police art. 60 al. 1",
+  "quote": "tenus en laisse dans les localités et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2008-01-09 (homologated)",
+  "url": "https://saillon.ch/_rtr/publikation_498829",
+  "note": "LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Salvan": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police du Salentin art. 35 al. 1",
+  "quote": "tenus en laisse à l'intérieur d'une localité et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2018-03-21 (homologated)",
+  "url": "https://www.salvan.ch/UserFiles/File/organisme/UserFiles-salvan/File/R%C3%A8glements/Reglement-de-police-intercommunal-du-Salentin-21.03.18.pdf",
+  "note": "Règlement de police intercommunal du Salentin (Collonges, Dorénaz, Evionnaz, Salvan, Vernayaz, Saint-Maurice), scan read by OCR. Dogs banned from playgrounds, football pitches, school yards, cemeteries, food shops (al. 6). Text read from the Vernayaz copy of the same regulation; Salvan's own dog regulation (web PDF) says the same."
+ },
+ "Sembrancher": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 29 al. 3",
+  "quote": "En zone d'habitation et lorsqu'ils pourraient effrayer des personnes",
+  "where": "residential zones; and ANYWHERE when the dog could frighten people or other animals or cause damage",
+  "when": "all year",
+  "date": "2002-06-13 (homologated)",
+  "url": "https://www.sembrancher.ch/couch/uploads/file/reglement-de-police-maj-20-06-01.pdf",
+  "note": "A conditional lead duty also exists outside the village; not a general path rule. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Turtmann-Unterems": {
+  "canton": "VS",
+  "verdict": "none-found",
+  "article": "Polizeireglement Art. 5 (animals)",
+  "quote": "",
+  "where": "",
+  "when": "",
+  "date": "2015-07-05 (homologated)",
+  "url": "https://www.turtmann-unterems.ch/sites/images/verwaltung/Reglemente/Polizeireglement.pdf",
+  "note": "Regulation read in full: it has no lead rule for dogs. So only the cantonal article applies. LALPA art. 30 (cantonal) also applies: lead near livestock, by busy or blind roads, where signed."
+ },
+ "Val de Bagnes": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police art. 34",
+  "quote": "Partout ailleurs, les chiens doivent être tenus sous contrôle",
+  "where": "inside localities / built-up areas; under control outside; plus the other cantonal cases (schools, playgrounds, busy places, near livestock, signed places)",
+  "when": "all year",
+  "date": "approved 2024-06-19, amended 2024-12-10, homologated by the Conseil d'Etat in January (year stamp hard to read, 2025)",
+  "url": "https://www.valdebagnes.ch/_docn/5506939/R%C3%A8glement_de_police.pdf",
+  "note": "Copies LALPA art. 30 word for word."
+ },
+ "Vernayaz": {
+  "canton": "VS",
+  "verdict": "village-only",
+  "article": "Règlement de police du Salentin art. 35 al. 1",
+  "quote": "tenus en laisse à l'intérieur d'une localité et être sous contrôle en dehors",
+  "where": "inside localities / built-up areas; under control outside",
+  "when": "all year",
+  "date": "2018-03-21 (homologated)",
+  "url": "https://www.vernayaz.ch/UserFiles/File/organisme/UserFiles-vernayaz/File/R%C3%A8glements/document61-police.pdf",
+  "note": "Règlement de police intercommunal du Salentin (Collonges, Dorénaz, Evionnaz, Salvan, Vernayaz, Saint-Maurice), scan read by OCR. Dogs banned from playgrounds, football pitches, school yards, cemeteries, food shops (al. 6). "
+ },
+ "Visperterminen": {
+  "canton": "VS",
+  "verdict": "path-lead",
+  "article": "Polizeireglement Art. 13",
+  "quote": "Hunde auf öffentlichen Strassen, Wegen und Plätzen ... nicht an der Leine führt",
+  "where": "all public roads, PATHS and squares, and other people's land, in the whole commune (no limit to the village)",
+  "when": "all year",
+  "date": "2004-11-24 (homologated)",
+  "url": "https://a.storyblok.com/f/156116/x/1b2e0f9487/1460730246-polizei-reglement-hier-herunterladen.pdf",
+  "note": "Offence list: whoever does not lead dogs there is fined. Linked from the commune site heidadorf.ch."
+ }
+}

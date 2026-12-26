@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-saillon-from-la-cleusette",
+  "distanceKm": 2.7,
+  "ascentM": 87,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 474
+    },
+    {
+      "km": 0.2,
+      "elev": 490
+    },
+    {
+      "km": 0.4,
+      "elev": 491
+    },
+    {
+      "km": 0.6,
+      "elev": 516
+    },
+    {
+      "km": 0.8,
+      "elev": 509
+    },
+    {
+      "km": 1.1,
+      "elev": 528
+    },
+    {
+      "km": 1.2,
+      "elev": 530
+    },
+    {
+      "km": 1.4,
+      "elev": 527
+    },
+    {
+      "km": 1.6,
+      "elev": 528
+    },
+    {
+      "km": 1.9,
+      "elev": 509
+    },
+    {
+      "km": 2,
+      "elev": 533
+    },
+    {
+      "km": 2.3,
+      "elev": 494
+    },
+    {
+      "km": 2.5,
+      "elev": 490
+    },
+    {
+      "km": 2.7,
+      "elev": 478
+    }
+  ]
+}

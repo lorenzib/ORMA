@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-ardeve-from-grugnay",
+  "distanceKm": 10,
+  "ascentM": 736,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 769
+    },
+    {
+      "km": 0.8,
+      "elev": 974
+    },
+    {
+      "km": 1.5,
+      "elev": 1081
+    },
+    {
+      "km": 2.3,
+      "elev": 1149
+    },
+    {
+      "km": 3.1,
+      "elev": 1205
+    },
+    {
+      "km": 3.8,
+      "elev": 1310
+    },
+    {
+      "km": 4.6,
+      "elev": 1420
+    },
+    {
+      "km": 4.7,
+      "elev": 1454
+    },
+    {
+      "km": 5.2,
+      "elev": 1451
+    },
+    {
+      "km": 6,
+      "elev": 1363
+    },
+    {
+      "km": 6.7,
+      "elev": 1254
+    },
+    {
+      "km": 7.5,
+      "elev": 1177
+    },
+    {
+      "km": 8.3,
+      "elev": 1114
+    },
+    {
+      "km": 9,
+      "elev": 1015
+    },
+    {
+      "km": 9.8,
+      "elev": 847
+    },
+    {
+      "km": 10,
+      "elev": 769
+    }
+  ]
+}

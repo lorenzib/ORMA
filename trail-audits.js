@@ -389971,6 +389971,1529 @@
       ],
       startPoint: { lat: 45.326084, lng: 6.27779, label: "La Rochette, Saint-Étienne-de-Cuines, where the waymarked path starts" },
       desc: "The waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way: 2.6 km there and back with 343 m of climb, about 2 h 10."
+    },
+    'swiss-turtmanntal-gruben-holustei-loop': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Turtmanntaler Aussichtsweg”, drawn on 34 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Oberems, Ergisch and Turtmann-Unterems (a lead rule on this walk, cited). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 63 m on tertiary or bigger roads (under 300 m); lanes 1%; 1.9 km OSM mountain_hiking (T2: caution line); 31 m T3 pitch (caution line). The line is OSM hiking route 185 (relation 13237405, operator Wanderland Schweiz), 11.5 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,820–2,364 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 28%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Turtmanntal",
+      distance: 11.5,
+      elevation: 725,
+      hours: '5.33',
+      routeShape: 'loop',
+      routeShapeNote: "Waymarked path 185 is a waymarked loop of 11.5 km from Gruben, with 725 m of climb, about 5 h 20, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Gruben (Oberems), at about 1,829 m. The green waymarks for waymarked path 185 start here.",
+        "sequence": "Follow the signs for waymarked path 185 across open slopes and pastures, past Vorders Sänntum, Holustei and Grüobu, and round back to Gruben.",
+        "switches": "Waymarked path 185 signs at Gruben; Vorders Sänntum; Holustei; Grüobu; back to Gruben.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 185 (relation 13237405), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13237405",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Turtmann glacier and its lake, seen from the high path above Holustei (FkMohr, Fotografin Supakon Mohr on Wikimedia Commons, CC BY-SA 3.0 de), Taken on 29 July 2020, 11:38:00, 17 m from the line.",
+        route: "Official loop of 11.5 km from Gruben, Oberems, where waymarked path 185 starts, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 34 OSM ways along the published line, 11.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the green waymarks for waymarked path 185 from Gruben, past Vorders Sänntum, Holustei and Grüobu, and back to Gruben, as the waymarks number it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 185: 11.5 km round from Gruben, between about 1,820 m and 2,364 m, with 725 m of climb, about 5 h 20, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 185 (relation 13237405): OpenStreetMap hiking route 13237405 · name Turtmanntaler Aussichtsweg · ref 185 · from Gruben/Meiden · to Gruben/Meiden · operator Wanderland Schweiz · network lwn",
+          "Federal hunting reserve no. 40 Turtmanntal, partial protection (geo.admin.ch, ch.bafu.bundesinventare-jagdbanngebiete): dogs on a lead",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Oberems: Polizeireglement Art. 5, 1999-10-27 (approved by the Staatsrat): a lead in the built-up area, control outside",
+          "Commune Ergisch: Polizeireglement Art. 5 (animals), 1998-02-04 (homologated): no lead rule for paths found",
+          "Commune Turtmann-Unterems: Polizeireglement Art. 5 (animals), 2015-07-05 (homologated): no lead rule for paths found",
+          "OpenStreetMap ways along the board’s line (34 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 28,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["A short steep pitch of about 31 m is graded T3 in OSM: take it slowly and keep your dog close","About 1.9 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 63 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked loop (Turtmanntal): from Gruben (about 1,829 m) waymarked path 185 goes across open slopes and pastures past Vorders Sänntum, Holustei and Grüobu and back to the start, between about 1,820 m and 2,364 m.",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "The walk crosses the Turtmanntal federal hunting reserve: keep your dog on a lead all year. Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Gruben: 11.5 km round with about 725 m of climb, about 5 h 20, measured by ORMA. The top is at about 2,364 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 185: Turtmanntaler Aussichtsweg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13237405" },
+        { label: "Federal hunting reserve Turtmanntal (object sheet 40)", url: "https://api3.geo.admin.ch/featureattachments/ch.bafu.bundesinventare-jagdbanngebiete/objectsheets/2023revision/nr40.pdf" },
+        { label: "Commune Oberems: rules read for dogs", url: "https://www.oberems.ch/images/pdf/polizeireglement.pdf" },
+        { label: "Commune Ergisch: rules read for dogs", url: "https://www.ergisch.ch/wp-content/uploads/2025/10/polizeireglement.pdf" },
+        { label: "Commune Turtmann-Unterems: rules read for dogs", url: "https://www.turtmann-unterems.ch/sites/images/verwaltung/Reglemente/Polizeireglement.pdf" },
+        { label: "OpenStreetMap hiking route 185 (relation 13237405), the waymarked line", url: "https://www.openstreetmap.org/relation/13237405" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.211408, lng: 7.706281, label: "Gruben, Oberems, where waymarked path 185 starts" },
+      desc: "Waymarked path 185, a waymarked loop from Gruben across open slopes and pastures past Vorders Sänntum, Holustei and Grüobu, back to the start: 11.5 km round with 725 m of climb, about 5 h 20."
+    },
+    'swiss-giw-gibidum-lake-loop': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Panoramaweg Gebidem”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Visperterminen (a lead rule on this walk, cited). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 1%; 5.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 14589546, operator Heidadorf Vispaterminen), 8.6 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,960–2,316 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 25%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Visperterminen – Gibidum",
+      distance: 8.6,
+      elevation: 450,
+      hours: '3.50',
+      routeShape: 'loop',
+      routeShapeNote: "A waymarked loop of 8.6 km from Giw, with 450 m of climb, about 3 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Giw (Visperterminen), at about 1,962 m; there is a car park. The green waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path across open slopes and pastures, past Gibidumpass and Gibidum, and round back to Giw.",
+        "switches": "The waymarked path signs at Giw; Gibidumpass; Gibidum; back to Giw.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14589546 (relation 14589546), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14589546",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The lake at the Gibidum pass (Gestumblindi on Wikimedia Commons, CC BY-SA 4.0), 2022-08-14 10:24:32, 17 m from the line.",
+        route: "Official loop of 8.6 km from Giw, Visperterminen, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 41 OSM ways along the published line, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the green waymarks of the loop from Giw, past Gibidumpass and Gibidum, and back to Giw on the same waymarked path.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path: 8.6 km round from Giw, between about 1,960 m and 2,316 m, with 450 m of climb, about 3 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14589546 (relation 14589546): OpenStreetMap hiking route 14589546 · name Panoramaweg Gebidem · from Giw Seilbahn · operator Heidadorf Vispaterminen · network lwn",
+          "Gemeinde Visperterminen, Polizeireglement (24 November 2004), art. 13: dogs on a lead on public roads, paths and squares, all year",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Visperterminen: Polizeireglement Art. 13, 2004-11-24 (homologated): a lead on the paths",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 25,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 5.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked loop (Vispertal): from Giw (about 1,962 m) the waymarked path goes across open slopes and pastures past Gibidumpass and Gibidum and back to the start, between about 1,960 m and 2,316 m.",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Visperterminen asks for a lead on all public roads and paths, all year. Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Giw: 8.6 km round with about 450 m of climb, about 3 h 30, measured by ORMA. The top is at about 2,316 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 14589546: Panoramaweg Gebidem (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14589546" },
+        { label: "Commune Visperterminen: rules read for dogs", url: "https://a.storyblok.com/f/156116/x/1b2e0f9487/1460730246-polizei-reglement-hier-herunterladen.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14589546), the waymarked line", url: "https://www.openstreetmap.org/relation/14589546" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.255459, lng: 7.923642, label: "Giw, Visperterminen, where the waymarked path starts" },
+      desc: "A waymarked loop from Giw across open slopes and pastures past Gibidumpass and Gibidum, back to the start: 8.6 km round with 450 m of climb, about 3 h 30."
+    },
+    'swiss-ardeve-from-grugnay': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Mayens de l'Ardève - L'Ardève”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Chamoson and Leytron (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 0%; no T2. The line is OSM hiking route (relation 15446866, operator Valrando), 5.0 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 768–1,491 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 73%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Chamoson – Ardève",
+      distance: 10.1,
+      elevation: 736,
+      hours: '5.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Grugnay to L’Ardève (5.0 km). ORMA walks it there and back on the same path: 10.1 km with 736 m of climb, about 5 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Grugnay (Chamoson), at about 768 m. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Mayens de l’Ardève to L’Ardève. Come back the same way.",
+        "switches": "The waymarked path signs at Grugnay; Mayens de l’Ardève; L’Ardève; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 15446866 (relation 15446866), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15446866",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Muveran range seen from the Mayens de l’Ardève (Picea Abies on Wikimedia Commons, CC BY-SA 3.0), Taken on 6 June 2014, 4 m from the line.",
+        route: "Official one-way walk of 5 km from Grugnay, Chamoson, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 10 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Grugnay to L’Ardève, about 5.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 5.0 km from Grugnay (about 768 m) to L’Ardève (about 1,476 m). There and back on the same path: 10.1 km with 736 m of climb in all, about 5 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 15446866 (relation 15446866): OpenStreetMap hiking route 15446866 · name Mayens de l'Ardève - L'Ardève · from Mayens de l'Ardève · to Ardève · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Chamoson: Règlement de police art. 33 al. 1, 2019-08-14 (homologated; date read by OCR): a lead in the built-up area, control outside",
+          "Commune Leytron: Règlement communal de police art. 60 al. 1, 2008-01-16 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 73,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Rhône valley): from Grugnay (about 768 m) the waymarked path climbs through the woods past Mayens de l’Ardève to L’Ardève (about 1,476 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Grugnay: 5.0 km and about 723 m up to L’Ardève, then the same way back, about 5 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 15446866: Mayens de l'Ardève - L'Ardève (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15446866" },
+        { label: "Commune Chamoson: rules read for dogs", url: "https://www.chamoson.net/files/49/reglement-de-police-2019.pdf" },
+        { label: "Commune Leytron: rules read for dogs", url: "https://www.leytron.ch/index.php/divers/autres/telechargements/send/4-reglements/419-reglement-police-20080116" },
+        { label: "OpenStreetMap hiking route (relation 15446866), the waymarked line", url: "https://www.openstreetmap.org/relation/15446866" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.203365, lng: 7.214993, label: "Grugnay, Chamoson, where the waymarked path starts" },
+      desc: "The waymarked path from Grugnay up through the woods past Mayens de l’Ardève to L’Ardève, and back the same way: 10.1 km there and back with 736 m of climb, about 5 h 10."
+    },
+    'swiss-champex-ladray-champex-den-bas': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Champex d'en Bas > L'Adray”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Orsières (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 38 m on tertiary or bigger roads (under 300 m); lanes 40%; 3.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 19564400, operator Valrando), 3.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,336–1,593 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 54%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Champex-Lac",
+      distance: 7.6,
+      elevation: 353,
+      hours: '2.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from L’Adray to Champex d’en-Bas (3.8 km). ORMA walks it there and back on the same path: 7.6 km with 353 m of climb, about 2 h 55, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at L’Adray (Orsières), at about 1,519 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Champex d’en-Bas. The path drops about 180 m to Champex d’en-Bas, at about 1,336 m. Come back the same way.",
+        "switches": "The waymarked path signs at L’Adray; Champex d’en-Bas; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 19564400 (relation 19564400), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19564400",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The lake at Champex, a short way from the start (Rémih on Wikimedia Commons, CC BY-SA 4.0), 2023-06-29 13:58:51, 334 m from the line.",
+        route: "Official one-way walk of 3.8 km from L’Adray, Orsières, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 7.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from L’Adray to Champex d’en-Bas, about 3.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.8 km from L’Adray (about 1,519 m) to Champex d’en-Bas (about 1,336 m). There and back on the same path: 7.6 km with 353 m of climb in all, about 2 h 55, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 19564400 (relation 19564400): OpenStreetMap hiking route 19564400 · name Champex d'en Bas > L'Adray · from Champex d'en Bas · to L'Adray · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Orsières: Règlement de police art. 12 al. 1, 1990-01-31 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 54,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 3.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 40% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs","The path crosses or follows a road for about 38 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Champex): from L’Adray (about 1,519 m) the waymarked path drops through woods and clearings to Champex d’en-Bas (about 1,336 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at L’Adray: 3.8 km and about 268 m down to Champex d’en-Bas, then the same way back, about 2 h 55 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 19564400: Champex d'en Bas > L'Adray (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19564400" },
+        { label: "Commune Orsières: rules read for dogs", url: "https://orsieres.ch/wp-content/uploads/2018/12/R%C3%A8glement-police.pdf" },
+        { label: "OpenStreetMap hiking route (relation 19564400), the waymarked line", url: "https://www.openstreetmap.org/relation/19564400" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.032042, lng: 7.116147, label: "L’Adray, Orsières, where the waymarked path starts" },
+      desc: "The waymarked path from L’Adray down through woods and clearings to Champex d’en-Bas, and back the same way: 7.6 km there and back with 353 m of climb, about 2 h 55."
+    },
+    'swiss-champex-le-signal-from-chez-les-reuses': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chez les Reuses > Le Signal”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Orsières (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 0%; 1.6 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 13932347, operator Valrando), 1.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,195–1,477 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 77%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Orsières – Champex-Lac",
+      distance: 2.6,
+      elevation: 280,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Chez les Reuses to Le Signal (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 280 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Chez les Reuses (Orsières), at about 1,195 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Le Signal. The path climbs about 280 m to Le Signal, at about 1,477 m. Come back the same way.",
+        "switches": "The waymarked path signs at Chez les Reuses; Le Signal; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13932347 (relation 13932347), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13932347",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The lake at Champex, near the top of the walk (Rémih on Wikimedia Commons, CC BY-SA 4.0), 2023-06-29 13:53:23, 306 m from the line.",
+        route: "Official one-way walk of 1.3 km from Chez les Reuses, Orsières, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Chez les Reuses to Le Signal, about 1.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.3 km from Chez les Reuses (about 1,195 m) to Le Signal (about 1,477 m). There and back on the same path: 2.6 km with 280 m of climb in all, about 1 h 50, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13932347 (relation 13932347): OpenStreetMap hiking route 13932347 · name Chez les Reuses > Le Signal · from Chez les Reuses · to Le Signal · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Orsières: Règlement de police art. 12 al. 1, 1990-01-31 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 77,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.6 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Val d’Entremont): from Chez les Reuses (about 1,195 m) the waymarked path climbs through the woods to Le Signal (about 1,477 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Chez les Reuses: 1.3 km and about 280 m up to Le Signal, then the same way back, about 1 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 13932347: Chez les Reuses > Le Signal (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13932347" },
+        { label: "Commune Orsières: rules read for dogs", url: "https://orsieres.ch/wp-content/uploads/2018/12/R%C3%A8glement-police.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13932347), the waymarked line", url: "https://www.openstreetmap.org/relation/13932347" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.03521, lng: 7.134177, label: "Chez les Reuses, Orsières, where the waymarked path starts" },
+      desc: "The waymarked path from Chez les Reuses up through the woods to Le Signal, and back the same way: 2.6 km there and back with 280 m of climb, about 1 h 50."
+    },
+    'swiss-sarine-chateau-doex-gerignoz': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chemin de la Sarine au Pays-d'Enhaut”, drawn there and back on 47 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Château-d’Oex (a lead rule on this walk, cited). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 21%; no T2. The line is OSM hiking route 131 (relation 13350455, operator Suisse Mobile), 3.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 901–981 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 49%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Pays-d’Enhaut – Sarine",
+      distance: 6.6,
+      elevation: 194,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 131 runs one way, from Château-d’Oex to Gérignoz (3.3 km). ORMA walks it there and back on the same path: 6.6 km with 194 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Château-d’Oex, at about 957 m. The green waymarks for waymarked path 131 start here.",
+        "sequence": "Follow the signs for waymarked path 131 past Pont Turrian to Gérignoz. Come back the same way.",
+        "switches": "Waymarked path 131 signs at Château-d’Oex; Pont Turrian; Gérignoz; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 131 (relation 13350455), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13350455",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view from Gérignoz, at the turning point (Björn S... on Wikimedia Commons, CC BY-SA 2.0), 2013-07-27 15:07, 4 m from the line.",
+        route: "Official one-way walk of 3.3 km from Château-d’Oex, where waymarked path 131 starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 47 OSM ways along the published line out and back, 6.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the green waymarks for waymarked path 131 from Château-d’Oex to Gérignoz, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 131 one way: 3.3 km from Château-d’Oex (about 957 m) to Gérignoz (about 958 m). There and back on the same path: 6.6 km with 194 m of climb in all, about 2 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 131 (relation 13350455): OpenStreetMap hiking route 13350455 · name Chemin de la Sarine au Pays-d'Enhaut · ref 131 · from Rougemont · to Rossinière · operator Suisse Mobile · network lwn",
+          "Wildlife rest zone \"La Sarine près Château-d’Oex\" (no. 3.1, binding, early May to end of July; geo.admin.ch): leisure allowed on the official route networks, dogs on a lead",
+          "Vaud RLFaune (BLV 922.03.1), art. 7b para. 3–5: a lead in forest, at the forest edge and in the adjoining farm-zone meadows from 1 April to 15 July, in pastures with livestock all year, and in wildlife rest zones and federal reserves; https://www.lexfind.ch/tolv/257542/fr",
+          "Commune Château-d’Oex: Règlement général de police art. 66, 2023-03-30 (adopted by the communal council): no lead rule for paths found",
+          "OpenStreetMap ways along the board’s line (47 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 21% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Pays-d’Enhaut): from Château-d’Oex (about 957 m) waymarked path 131 runs through woods and clearings past Pont Turrian to Gérignoz (about 958 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Along the Sarine the path crosses a wildlife rest zone: from early May to the end of July stay on the signed path with your dog on a lead. In the canton of Vaud, dogs must be on a lead in the forest, along its edge and in the meadows beside it from 1 April to 15 July, and in pastures with livestock all year.",
+      tips: "Start at Château-d’Oex: 3.3 km and about 98 m up to Gérignoz, then the same way back, about 2 h 10 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 131: Chemin de la Sarine au Pays-d'Enhaut (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13350455" },
+        { label: "Canton of Vaud: wildlife protection sites", url: "https://www.vd.ch/environnement/biodiversite-et-paysage/sites-de-protection-de-la-faune-sauvage-et-corridors-a-faune#c2090579" },
+        { label: "Commune Château-d’Oex: rules read for dogs", url: "https://www.chateaudoex-admin.ch/_docn/4577620/Ge769ne769ral_de_police.pdf" },
+        { label: "OpenStreetMap hiking route 131 (relation 13350455), the waymarked line", url: "https://www.openstreetmap.org/relation/13350455" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.473191, lng: 7.13041, label: "Château-d’Oex, where waymarked path 131 starts" },
+      desc: "Waymarked path 131 from Château-d’Oex through woods and clearings past Pont Turrian to Gérignoz, and back the same way: 6.6 km there and back with 194 m of climb, about 2 h 10."
+    },
+    'swiss-salvan-from-vernayaz': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Vernayaz -> Salvan, gare”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Vernayaz and Salvan (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 270 m on tertiary or bigger roads (under 300 m); lanes 9%; no T2. The line is OSM hiking route (relation 14328159, operator ValRando), 4.6 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 452–934 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 71%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Vernayaz – Salvan",
+      distance: 9.2,
+      elevation: 488,
+      hours: '3.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Vernayaz to Salvan (4.6 km). ORMA walks it there and back on the same path: 9.2 km with 488 m of climb, about 3 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Vernayaz, at about 456 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Salvan. The path climbs about 470 m to Salvan, at about 930 m. Come back the same way.",
+        "switches": "The waymarked path signs at Vernayaz; Salvan; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14328159 (relation 14328159), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14328159",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "A footbridge in the Trient gorge at Vernayaz, near the start; the walk does not go through the gorge (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2024-10-19 10:52:56, 278 m from the line.",
+        route: "Official one-way walk of 4.6 km from Vernayaz, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 9.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Vernayaz to Salvan, about 4.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.6 km from Vernayaz (about 456 m) to Salvan (about 930 m). There and back on the same path: 9.2 km with 488 m of climb in all, about 3 h 50, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14328159 (relation 14328159): OpenStreetMap hiking route 14328159 · name Vernayaz -> Salvan, gare · from Vernayaz · to Salvan, gare · operator ValRando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Vernayaz: Règlement de police du Salentin art. 35 al. 1, 2018-03-21 (homologated): a lead in the built-up area, control outside",
+          "Commune Salvan: Règlement de police du Salentin art. 35 al. 1, 2018-03-21 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 71,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["The path crosses or follows a road for about 270 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Vallée du Trient): from Vernayaz (about 456 m) the waymarked path climbs through the woods to Salvan (about 930 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Vernayaz: 4.6 km and about 481 m up to Salvan, then the same way back, about 3 h 50 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 14328159: Vernayaz -> Salvan, gare (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14328159" },
+        { label: "Commune Vernayaz: rules read for dogs", url: "https://www.vernayaz.ch/UserFiles/File/organisme/UserFiles-vernayaz/File/R%C3%A8glements/document61-police.pdf" },
+        { label: "Commune Salvan: rules read for dogs", url: "https://www.salvan.ch/UserFiles/File/organisme/UserFiles-salvan/File/R%C3%A8glements/Reglement-de-police-intercommunal-du-Salentin-21.03.18.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14328159), the waymarked line", url: "https://www.openstreetmap.org/relation/14328159" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.13197, lng: 7.042149, label: "Vernayaz, where the waymarked path starts" },
+      desc: "The waymarked path from Vernayaz up through the woods to Salvan, and back the same way: 9.2 km there and back with 488 m of climb, about 3 h 50."
+    },
+    'swiss-coude-du-rhone-from-dorenaz': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Coude du Rhône - Dorénaz”, drawn there and back on 39 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Dorénaz, Martigny and Vernayaz (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 37%; no T2. The line is OSM hiking route (relation 17292039, operator Valrando), 4.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 448–461 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 49%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Dorénaz – Coude du Rhône",
+      distance: 8.6,
+      elevation: 20,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Dorénaz to Coude du Rhône (4.3 km). ORMA walks it there and back on the same path: 8.6 km with 20 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Dorénaz, at about 449 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Coude du Rhône. The path keeps roughly level to Coude du Rhône, at about 461 m. Come back the same way.",
+        "switches": "The waymarked path signs at Dorénaz; Coude du Rhône; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 17292039 (relation 17292039), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/17292039",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Rhône valley near the bend of the river at Martigny (Björn S... on Wikimedia Commons, CC BY-SA 2.0), 2014-05-04 12:46, 214 m from the line.",
+        route: "Official one-way walk of 4.3 km from Dorénaz, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 39 OSM ways along the published line out and back, 8.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Dorénaz to Coude du Rhône, about 4.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.3 km from Dorénaz (about 449 m) to Coude du Rhône (about 461 m). There and back on the same path: 8.6 km with 20 m of climb in all, about 2 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 17292039 (relation 17292039): OpenStreetMap hiking route 17292039 · name Coude du Rhône - Dorénaz · from Coude du Rhône · to Dorénaz · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Dorénaz: Règlement de police du Salentin art. 35 al. 1, 2018-03-21 (homologated): a lead in the built-up area, control outside",
+          "Commune Martigny: Règlement communal de police art. 53 al. 1, 2005-08-10 (homologated): a lead in the built-up area, control outside",
+          "Commune Vernayaz: Règlement de police du Salentin art. 35 al. 1, 2018-03-21 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (39 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 49,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 37% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Rhône valley): from Dorénaz (about 449 m) the waymarked path runs through woods and clearings to Coude du Rhône (about 461 m).",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Dorénaz: 4.3 km and about 16 m up to Coude du Rhône, then the same way back, about 2 h 10 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 17292039: Coude du Rhône - Dorénaz (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/17292039" },
+        { label: "Commune Vernayaz: rules read for dogs", url: "https://www.vernayaz.ch/UserFiles/File/organisme/UserFiles-vernayaz/File/R%C3%A8glements/document61-police.pdf" },
+        { label: "Commune Martigny: rules read for dogs", url: "https://martigny.ch/files/Police-Reglement.pdf" },
+        { label: "OpenStreetMap hiking route (relation 17292039), the waymarked line", url: "https://www.openstreetmap.org/relation/17292039" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.150298, lng: 7.044259, label: "Dorénaz, where the waymarked path starts" },
+      desc: "The waymarked path from Dorénaz through woods and clearings to Coude du Rhône, and back the same way: 8.6 km there and back with 20 m of climb, about 2 h 10."
+    },
+    'swiss-passerelle-a-farinet-from-saillon': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Saillon - Passerelle à Farinet”, drawn there and back on 49 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Saillon and Leytron (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 44%; no T2. The line is OSM hiking route (relation 15428080, operator Valrando), 2.6 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 509–819 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 33%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saillon",
+      distance: 5.2,
+      elevation: 574,
+      hours: '3.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Saillon to Passerelle à Farinet (2.6 km). ORMA walks it there and back on the same path: 5.2 km with 574 m of climb, about 3 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Saillon, at about 509 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Passerelle à Farinet. The path climbs about 310 m to Passerelle à Farinet, at about 819 m. Come back the same way.",
+        "switches": "The waymarked path signs at Saillon; Passerelle à Farinet; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 15428080 (relation 15428080), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15428080",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The towers of Saillon castle above the vineyards, near the start (Christian David on Wikimedia Commons, CC BY-SA 4.0), 20 September 2026, 13:39, 133 m from the line.",
+        route: "Official one-way walk of 2.6 km from Saillon, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 49 OSM ways along the published line out and back, 5.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Saillon to Passerelle à Farinet, about 2.6 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.6 km from Saillon (about 509 m) to Passerelle à Farinet (about 819 m). There and back on the same path: 5.2 km with 574 m of climb in all, about 3 h 40, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 15428080 (relation 15428080): OpenStreetMap hiking route 15428080 · name Saillon - Passerelle à Farinet · from Saillon · to Passerelle à Farinet · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Saillon: Règlement communal de police art. 60 al. 1, 2008-01-09 (homologated): a lead in the built-up area, control outside",
+          "Commune Leytron: Règlement communal de police art. 60 al. 1, 2008-01-16 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (49 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 33,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 44% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Rhône valley): from Saillon (about 509 m) the waymarked path climbs through vineyards, then woods to Passerelle à Farinet (about 819 m).",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Saillon: 2.6 km and about 442 m up to Passerelle à Farinet, then the same way back, about 3 h 40 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 15428080: Saillon - Passerelle à Farinet (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15428080" },
+        { label: "Commune Saillon: rules read for dogs", url: "https://saillon.ch/_rtr/publikation_498829" },
+        { label: "Commune Leytron: rules read for dogs", url: "https://www.leytron.ch/index.php/divers/autres/telechargements/send/4-reglements/419-reglement-police-20080116" },
+        { label: "OpenStreetMap hiking route (relation 15428080), the waymarked line", url: "https://www.openstreetmap.org/relation/15428080" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.171909, lng: 7.18409, label: "Saillon, where the waymarked path starts" },
+      desc: "The waymarked path from Saillon up through vineyards, then woods to Passerelle à Farinet, and back the same way: 5.2 km there and back with 574 m of climb, about 3 h 40."
+    },
+    'swiss-saillon-from-la-cleusette': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “La Cleusette - Saillon”, drawn there and back on 21 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Saillon (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 50%; no T2. The line is OSM hiking route (relation 15453126, operator Valrando), 1.4 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 465–521 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 2%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Saillon",
+      distance: 2.7,
+      elevation: 87,
+      hours: '0.92',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Cleusette to Saillon (1.4 km). ORMA walks it there and back on the same path: 2.7 km with 87 m of climb, about 55 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Cleusette (Saillon), at about 465 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Saillon. The path climbs about 40 m to Saillon, at about 509 m. Come back the same way.",
+        "switches": "The waymarked path signs at La Cleusette; Saillon; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 15453126 (relation 15453126), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/15453126",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Tour Bayart above the vineyards of Saillon (Christian David on Wikimedia Commons, CC BY-SA 4.0), 20 September 2026, 12:28, 47 m from the line.",
+        route: "Official one-way walk of 1.4 km from La Cleusette, Saillon, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 21 OSM ways along the published line out and back, 2.7 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Cleusette to Saillon, about 1.4 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.4 km from La Cleusette (about 465 m) to Saillon (about 509 m). There and back on the same path: 2.7 km with 87 m of climb in all, about 55 min, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 15453126 (relation 15453126): OpenStreetMap hiking route 15453126 · name La Cleusette - Saillon · from La Cleusette · to Saillon · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Saillon: Règlement communal de police art. 60 al. 1, 2008-01-09 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (21 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 2,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 50% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Rhône valley): from La Cleusette (about 465 m) the waymarked path runs through the vineyards to Saillon (about 509 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at La Cleusette: 1.4 km and about 66 m up to Saillon, then the same way back, about 55 min in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 15453126: La Cleusette - Saillon (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/15453126" },
+        { label: "Commune Saillon: rules read for dogs", url: "https://saillon.ch/_rtr/publikation_498829" },
+        { label: "OpenStreetMap hiking route (relation 15453126), the waymarked line", url: "https://www.openstreetmap.org/relation/15453126" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.167653, lng: 7.170931, label: "La Cleusette, Saillon, where the waymarked path starts" },
+      desc: "The waymarked path from La Cleusette through the vineyards to Saillon, and back the same way: 2.7 km there and back with 87 m of climb, about 55 min."
+    },
+    'swiss-durnand-bemont-from-le-borgeaud': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Le Borgeaud > Bémont”, drawn there and back on 37 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Bovernier and Martigny-Combe (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 136 m on tertiary or bigger roads (under 300 m); lanes 36%; 0.8 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 13918493, operator Valrando), 2.1 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 594–855 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 48%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bovernier – Durnand",
+      distance: 4.2,
+      elevation: 307,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Le Borgeaud to Bémont (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 307 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Le Borgeaud (Bovernier), at about 634 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Bémont. The path climbs about 220 m to Bémont, at about 855 m. Come back the same way.",
+        "switches": "The waymarked path signs at Le Borgeaud; Bémont; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13918493 (relation 13918493), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13918493",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Durnand stream where it joins the Dranse, below the walk (Arkelin on Wikimedia Commons, CC BY 4.0), 2019-10-10, 199 m from the line.",
+        route: "Official one-way walk of 2.1 km from Le Borgeaud, Bovernier, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 37 OSM ways along the published line out and back, 4.2 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Le Borgeaud to Bémont, about 2.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.1 km from Le Borgeaud (about 634 m) to Bémont (about 855 m). There and back on the same path: 4.2 km with 307 m of climb in all, about 2 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13918493 (relation 13918493): OpenStreetMap hiking route 13918493 · name Le Borgeaud > Bémont · from Le Borgeaud · to Bémont · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Bovernier: Règlement de police ch. 5.2, July 2017: a lead in the built-up area, control outside",
+          "Commune Martigny-Combe: Règlement de police art. 32 al. 1, 2022-07-13 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (37 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 48,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 36% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 136 m in all: lead on there"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Val d’Entremont): from Le Borgeaud (about 634 m) the waymarked path climbs through woods and clearings to Bémont (about 855 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Le Borgeaud: 2.1 km and about 264 m up to Bémont, then the same way back, about 2 h 10 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 13918493: Le Borgeaud > Bémont (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13918493" },
+        { label: "Commune Bovernier: rules read for dogs", url: "https://www.bovernier.ch/files/11Police-Rglementdepolice.pdf" },
+        { label: "Commune Martigny-Combe: rules read for dogs", url: "https://www.martigny-combe.ch/uploads/default/id-660-Reglement-de-police-homologue-par-le-Conseil-d-Etat-le-13-07-22.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13918493), the waymarked line", url: "https://www.openstreetmap.org/relation/13918493" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.071974, lng: 7.065839, label: "Le Borgeaud, Bovernier, where the waymarked path starts" },
+      desc: "The waymarked path from Le Borgeaud up through woods and clearings to Bémont, and back the same way: 4.2 km there and back with 307 m of climb, about 2 h 10."
+    },
+    'swiss-bemont-from-bovernier': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Bovernier - Village > Bémont”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Bovernier (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 33%; 0.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 13938703, operator Valrando), 2.0 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 617–855 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 47%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Bovernier",
+      distance: 4,
+      elevation: 238,
+      hours: '1.75',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Bovernier to Bémont (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 238 m of climb, about 1 h 45, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Bovernier, at about 617 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Bémont. The path climbs about 240 m to Bémont, at about 855 m. Come back the same way.",
+        "switches": "The waymarked path signs at Bovernier; Bémont; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13938703 (relation 13938703), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13938703",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Durnand gorge, near the walk; the path does not go through the gorge (Gzzz on Wikimedia Commons, CC BY-SA 3.0), 2013-08-10 15:27:06, 337 m from the line.",
+        route: "Official one-way walk of 2 km from Bovernier, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Bovernier to Bémont, about 2.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.0 km from Bovernier (about 617 m) to Bémont (about 855 m). There and back on the same path: 4.0 km with 238 m of climb in all, about 1 h 45, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13938703 (relation 13938703): OpenStreetMap hiking route 13938703 · name Bovernier - Village > Bémont · from Bovernier - Village · to Bémont · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Bovernier: Règlement de police ch. 5.2, July 2017: a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 47,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 0.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 33% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Val d’Entremont): from Bovernier (about 617 m) the waymarked path climbs through woods and clearings to Bémont (about 855 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Bovernier: 2.0 km and about 238 m up to Bémont, then the same way back, about 1 h 45 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 13938703: Bovernier - Village > Bémont (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13938703" },
+        { label: "Commune Bovernier: rules read for dogs", url: "https://www.bovernier.ch/files/11Police-Rglementdepolice.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13938703), the waymarked line", url: "https://www.openstreetmap.org/relation/13938703" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.080445, lng: 7.087306, label: "Bovernier, where the waymarked path starts" },
+      desc: "The waymarked path from Bovernier up through woods and clearings to Bémont, and back the same way: 4.0 km there and back with 238 m of climb, about 1 h 45."
+    },
+    'swiss-les-moulins-from-etiez': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Etiez > Les Moulins”, drawn there and back on 23 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Val de Bagnes and Sembrancher (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 72 m on tertiary or bigger roads (under 300 m); lanes 47%; no T2. The line is OSM hiking route (relation 13747425, operator Valrando), 1.3 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 721–763 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 4%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sembrancher – Etiez",
+      distance: 2.6,
+      elevation: 59,
+      hours: '0.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Etiez to Les Moulins (1.3 km). ORMA walks it there and back on the same path: 2.6 km with 59 m of climb, about 50 min, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Etiez (Val de Bagnes), at about 763 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Les Moulins. The path drops about 40 m to Les Moulins, at about 727 m. Come back the same way.",
+        "switches": "The waymarked path signs at Etiez; Les Moulins; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13747425 (relation 13747425), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13747425",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Dranse river between Sembrancher and Vollèges (Jag9889 on Wikimedia Commons, CC BY-SA 4.0), 2024-10-28 12:41:36, 165 m from the line.",
+        route: "Official one-way walk of 1.3 km from Etiez, Val de Bagnes, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 23 OSM ways along the published line out and back, 2.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Etiez to Les Moulins, about 1.3 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.3 km from Etiez (about 763 m) to Les Moulins (about 727 m). There and back on the same path: 2.6 km with 59 m of climb in all, about 50 min, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13747425 (relation 13747425): OpenStreetMap hiking route 13747425 · name Etiez > Les Moulins · from Etiez · to Les Moulins · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Val de Bagnes: Règlement de police art. 34, approved 2024-06-19, amended 2024-12-10, homologated by the Conseil d'Etat in January (year stamp hard to read, 2025): a lead in the built-up area, control outside",
+          "Commune Sembrancher: Règlement de police art. 29 al. 3, 2002-06-13 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (23 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 4,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 47% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 72 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Val de Bagnes): from Etiez (about 763 m) the waymarked path runs through fields and meadows to Les Moulins (about 727 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Etiez: 1.3 km and about 47 m down to Les Moulins, then the same way back, about 50 min in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 13747425: Etiez > Les Moulins (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13747425" },
+        { label: "Commune Val de Bagnes: rules read for dogs", url: "https://www.valdebagnes.ch/_docn/5506939/R%C3%A8glement_de_police.pdf" },
+        { label: "Commune Sembrancher: rules read for dogs", url: "https://www.sembrancher.ch/couch/uploads/file/reglement-de-police-maj-20-06-01.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13747425), the waymarked line", url: "https://www.openstreetmap.org/relation/13747425" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.08312, lng: 7.162313, label: "Etiez, Val de Bagnes, where the waymarked path starts" },
+      desc: "The waymarked path from Etiez through fields and meadows to Les Moulins, and back the same way: 2.6 km there and back with 59 m of climb, about 50 min."
+    },
+    'swiss-bovine-from-plan-de-lau': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Plan de l'Au > Bovine”, drawn there and back on 15 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Martigny-Combe and Bovernier (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 3%; 1.7 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 19539374, operator Valrando), 4.8 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,320–1,975 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 50%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Martigny-Combe – Bovine",
+      distance: 9.6,
+      elevation: 708,
+      hours: '5.00',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Plan de l’Au to Bovine (4.8 km). ORMA walks it there and back on the same path: 9.6 km with 708 m of climb, about 5 h, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Plan de l’Au (Martigny-Combe), at about 1,320 m. The white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Bovine. The path climbs about 660 m to Bovine, at about 1,975 m. Come back the same way.",
+        "switches": "The waymarked path signs at Plan de l’Au; Bovine; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 19539374 (relation 19539374), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19539374",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The mountain farm at Bovine, at the turning point (PBérod on Wikimedia Commons, CC BY 3.0), 30 March 2007 (original upload date), 14 m from the line.",
+        route: "Official one-way walk of 4.8 km from Plan de l’Au, Martigny-Combe, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 15 OSM ways along the published line out and back, 9.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the white-red-white waymarks from Plan de l’Au to Bovine, about 4.8 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 4.8 km from Plan de l’Au (about 1,320 m) to Bovine (about 1,975 m). There and back on the same path: 9.6 km with 708 m of climb in all, about 5 h, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 19539374 (relation 19539374): OpenStreetMap hiking route 19539374 · name Plan de l'Au > Bovine · from Plan de l'Au · to Bovine · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Martigny-Combe: Règlement de police art. 32 al. 1, 2022-07-13 (homologated): a lead in the built-up area, control outside",
+          "Commune Bovernier: Règlement de police ch. 5.2, July 2017: a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (15 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 50,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 1.7 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Vallée du Trient): from Plan de l’Au (about 1,320 m) the waymarked path climbs through woods and clearings to Bovine (about 1,975 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Plan de l’Au: 4.8 km and about 682 m up to Bovine, then the same way back, about 5 h in all, measured by ORMA. The top is at about 1,975 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 19539374: Plan de l'Au > Bovine (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19539374" },
+        { label: "Commune Martigny-Combe: rules read for dogs", url: "https://www.martigny-combe.ch/uploads/default/id-660-Reglement-de-police-homologue-par-le-Conseil-d-Etat-le-13-07-22.pdf" },
+        { label: "Commune Bovernier: rules read for dogs", url: "https://www.bovernier.ch/files/11Police-Rglementdepolice.pdf" },
+        { label: "OpenStreetMap hiking route (relation 19539374), the waymarked line", url: "https://www.openstreetmap.org/relation/19539374" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.049655, lng: 7.081257, label: "Plan de l’Au, Martigny-Combe, where the waymarked path starts" },
+      desc: "The waymarked path from Plan de l’Au up through woods and clearings to Bovine, and back the same way: 9.6 km there and back with 708 m of climb, about 5 h."
+    },
+    'swiss-les-shlerondes-from-sarreyer': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Sarreyer – Les Shlérondes”, drawn there and back on 31 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Val de Bagnes (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 9%; 4.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 20971662, operator Valrando), 3.2 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,240–1,962 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 17%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val de Bagnes – Sarreyer",
+      distance: 6.5,
+      elevation: 722,
+      hours: '4.67',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Sarreyer to Les Shlérondes (3.2 km). ORMA walks it there and back on the same path: 6.5 km with 722 m of climb, about 4 h 40, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Sarreyer (Val de Bagnes), at about 1,240 m. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Les Creux to Les Shlérondes. Come back the same way.",
+        "switches": "The waymarked path signs at Sarreyer; Les Creux; Les Shlérondes; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 20971662 (relation 20971662), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/20971662",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The village of Sarreyer, at the start (Gleb Zajarski on Wikimedia Commons, CC BY-SA 4.0), 2022-06-05, 5 m from the line.",
+        route: "Official one-way walk of 3.2 km from Sarreyer, Val de Bagnes, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 31 OSM ways along the published line out and back, 6.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Sarreyer to Les Shlérondes, about 3.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 3.2 km from Sarreyer (about 1,240 m) to Les Shlérondes (about 1,962 m). There and back on the same path: 6.5 km with 722 m of climb in all, about 4 h 40, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 20971662 (relation 20971662): OpenStreetMap hiking route 20971662 · from Sarreyer p1238 · to Les Shlerondes p1962 · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Val de Bagnes: Règlement de police art. 34, approved 2024-06-19, amended 2024-12-10, homologated by the Conseil d'Etat in January (year stamp hard to read, 2025): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (31 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 17,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 4.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Val de Bagnes): from Sarreyer (about 1,240 m) the waymarked path climbs across open slopes and pastures past Les Creux to Les Shlérondes (about 1,962 m).",
+      waterDescription: "OSM maps 4 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Sarreyer: 3.2 km and about 722 m up to Les Shlérondes, then the same way back, about 4 h 40 in all, measured by ORMA. The top is at about 1,962 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 20971662: Sarreyer – Les Shlérondes (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/20971662" },
+        { label: "Commune Val de Bagnes: rules read for dogs", url: "https://www.valdebagnes.ch/_docn/5506939/R%C3%A8glement_de_police.pdf" },
+        { label: "OpenStreetMap hiking route (relation 20971662), the waymarked line", url: "https://www.openstreetmap.org/relation/20971662" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.062783, lng: 7.251208, label: "Sarreyer, Val de Bagnes, where the waymarked path starts" },
+      desc: "The waymarked path from Sarreyer up across open slopes and pastures past Les Creux to Les Shlérondes, and back the same way: 6.5 km there and back with 722 m of climb, about 4 h 40."
+    },
+    'swiss-planajeur-from-les-granges': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Les Granges -> Planajeur”, drawn there and back on 19 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Salvan (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 23%; 1.4 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 21736567, operator ValRando), 2.2 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,057–1,275 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 59%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Salvan – Les Granges",
+      distance: 4.5,
+      elevation: 226,
+      hours: '1.83',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Les Granges to Planajeur (2.2 km). ORMA walks it there and back on the same path: 4.5 km with 226 m of climb, about 1 h 50, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Granges (Salvan), at about 1,058 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to Planajeur. The path climbs about 210 m to Planajeur, at about 1,270 m. Come back the same way.",
+        "switches": "The waymarked path signs at Les Granges; Planajeur; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 21736567 (relation 21736567), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/21736567",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The forest above Salvan in autumn (Picea Abies on Wikimedia Commons, CC BY-SA 3.0), Taken on 13 October 2014, 47 m from the line.",
+        route: "Official one-way walk of 2.2 km from Les Granges, Salvan, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 19 OSM ways along the published line out and back, 4.4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Les Granges to Planajeur, about 2.2 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.2 km from Les Granges (about 1,058 m) to Planajeur (about 1,270 m). There and back on the same path: 4.5 km with 226 m of climb in all, about 1 h 50, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 21736567 (relation 21736567): OpenStreetMap hiking route 21736567 · name Les Granges -> Planajeur · from Les Granges · to Planajeur · operator ValRando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Salvan: Règlement de police du Salentin art. 35 al. 1, 2018-03-21 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (19 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 1.4 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 23% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Vallée du Trient): from Les Granges (about 1,058 m) the waymarked path climbs through the woods to Planajeur (about 1,270 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Les Granges: 2.2 km and about 219 m up to Planajeur, then the same way back, about 1 h 50 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 21736567: Les Granges -> Planajeur (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/21736567" },
+        { label: "Commune Salvan: rules read for dogs", url: "https://www.salvan.ch/UserFiles/File/organisme/UserFiles-salvan/File/R%C3%A8glements/Reglement-de-police-intercommunal-du-Salentin-21.03.18.pdf" },
+        { label: "OpenStreetMap hiking route (relation 21736567), the waymarked line", url: "https://www.openstreetmap.org/relation/21736567" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.127967, lng: 7.022172, label: "Les Granges, Salvan, where the waymarked path starts" },
+      desc: "The waymarked path from Les Granges up through the woods to Planajeur, and back the same way: 4.5 km there and back with 226 m of climb, about 1 h 50."
+    },
+    'swiss-sommet-des-vignes-from-la-batiaz': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “La Bâtiaz – Sommet des Vignes”, drawn there and back on 45 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Martigny and Martigny-Combe (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 18 m on tertiary or bigger roads (under 300 m); lanes 47%; no T2. The line is OSM hiking route (relation 13453116, operator Valrando), 2.1 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 467–742 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 8%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Martigny",
+      distance: 4.2,
+      elevation: 308,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Bâtiaz to Sommet des Vignes (2.1 km). ORMA walks it there and back on the same path: 4.2 km with 308 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Bâtiaz (Martigny), at about 467 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Plan Cerisier to Sommet des Vignes. Come back the same way.",
+        "switches": "The waymarked path signs at La Bâtiaz; Plan Cerisier; Sommet des Vignes; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13453116 (relation 13453116), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13453116",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Sex Carro seen from Martigny (Tournasol7 on Wikimedia Commons, CC BY-SA 4.0), 2026-10-04 10:52:24, 181 m from the line.",
+        route: "Official one-way walk of 2.1 km from La Bâtiaz, Martigny, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 45 OSM ways along the published line out and back, 4.1 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Bâtiaz to Sommet des Vignes, about 2.1 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.1 km from La Bâtiaz (about 467 m) to Sommet des Vignes (about 742 m). There and back on the same path: 4.2 km with 308 m of climb in all, about 2 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13453116 (relation 13453116): OpenStreetMap hiking route 13453116 · from La Bâtiaz · to Sommet des Vignes · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Martigny: Règlement communal de police art. 53 al. 1, 2005-08-10 (homologated): a lead in the built-up area, control outside",
+          "Commune Martigny-Combe: Règlement de police art. 32 al. 1, 2022-07-13 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (45 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 8,
+      heatRisk: 'high',
+      exposure: false,
+      surfaceHazards: ["About 47% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 18 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Rhône valley): from La Bâtiaz (about 467 m) the waymarked path climbs through the vineyards past Plan Cerisier to Sommet des Vignes (about 742 m).",
+      waterDescription: "OSM maps a fountain or spring on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at La Bâtiaz: 2.1 km and about 291 m up to Sommet des Vignes, then the same way back, about 2 h 10 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 13453116: La Bâtiaz – Sommet des Vignes (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13453116" },
+        { label: "Commune Martigny: rules read for dogs", url: "https://martigny.ch/files/Police-Reglement.pdf" },
+        { label: "Commune Martigny-Combe: rules read for dogs", url: "https://www.martigny-combe.ch/uploads/default/id-660-Reglement-de-police-homologue-par-le-Conseil-d-Etat-le-13-07-22.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13453116), the waymarked line", url: "https://www.openstreetmap.org/relation/13453116" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.106449, lng: 7.070129, label: "La Bâtiaz, Martigny, where the waymarked path starts" },
+      desc: "The waymarked path from La Bâtiaz up through the vineyards past Plan Cerisier to Sommet des Vignes, and back the same way: 4.2 km there and back with 308 m of climb, about 2 h 10."
+    },
+    'swiss-chemin-dessous-from-martigny': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chemin-Dessous > Amphithéâtre”, drawn there and back on 7 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Martigny (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 6%; no T2. The line is OSM hiking route (relation 13902909, operator Valrando), 1.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 477–791 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 90%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Martigny – Chemin-Dessous",
+      distance: 3.4,
+      elevation: 324,
+      hours: '2.17',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Amphithéâtre de Martigny to Chemin-Dessous (1.7 km). ORMA walks it there and back on the same path: 3.4 km with 324 m of climb, about 2 h 10, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Amphithéâtre de Martigny (Martigny), at about 477 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past Bisse du Guercet to Chemin-Dessous. Come back the same way.",
+        "switches": "The waymarked path signs at Amphithéâtre de Martigny; Bisse du Guercet; Chemin-Dessous; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13902909 (relation 13902909), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13902909",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The Grand Chavalard seen from Chemin-Dessous, at the turning point (Christian David on Wikimedia Commons, CC BY-SA 4.0), 2025-06-22 11:42:17, 17 m from the line.",
+        route: "Official one-way walk of 1.7 km from Amphithéâtre de Martigny, Martigny, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 7 OSM ways along the published line out and back, 3.3 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from Amphithéâtre de Martigny to Chemin-Dessous, about 1.7 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 1.7 km from Amphithéâtre de Martigny (about 477 m) to Chemin-Dessous (about 775 m). There and back on the same path: 3.4 km with 324 m of climb in all, about 2 h 10, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13902909 (relation 13902909): OpenStreetMap hiking route 13902909 · name Chemin-Dessous > Amphithéâtre · from Chemin-Dessous · to Amphithéâtre · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Martigny: Règlement communal de police art. 53 al. 1, 2005-08-10 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (7 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 90,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["Some stretches are steep or stony: watch your dog’s paws on the way down"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Mostly shaded in the woods.",
+      terrainDescription: "A waymarked path (Rhône valley): from Amphithéâtre de Martigny (about 477 m) the waymarked path climbs through the woods past Bisse du Guercet to Chemin-Dessous (about 775 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Amphithéâtre de Martigny: 1.7 km and about 311 m up to Chemin-Dessous, then the same way back, about 2 h 10 in all, measured by ORMA. Mostly shaded, so it suits warm days.",
+      sourceLinks: [
+        { label: "Waymarked path 13902909: Chemin-Dessous > Amphithéâtre (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13902909" },
+        { label: "Commune Martigny: rules read for dogs", url: "https://martigny.ch/files/Police-Reglement.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13902909), the waymarked line", url: "https://www.openstreetmap.org/relation/13902909" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.094511, lng: 7.074446, label: "Amphithéâtre de Martigny, Martigny, where the waymarked path starts" },
+      desc: "The waymarked path from Amphithéâtre de Martigny up through the woods past Bisse du Guercet to Chemin-Dessous, and back the same way: 3.4 km there and back with 324 m of climb, about 2 h 10."
+    },
+    'swiss-wysswasser-path-from-fiesch': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Wysswasser Weg”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Fiesch and Fieschertal (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 46 m on tertiary or bigger roads (under 300 m); lanes 20%; no T2. The line is OSM hiking route 257 (relation 19729973, operator Wanderland Schweiz), 2.7 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,051–1,110 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 27%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Fiesch – Fieschertal",
+      distance: 5.5,
+      elevation: 75,
+      hours: '1.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "Waymarked path 257 runs one way, from Fiesch to Fieschertal (2.7 km). ORMA walks it there and back on the same path: 5.5 km with 75 m of climb, about 1 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Fiesch, at about 1,057 m; there is a car park. The green waymarks for waymarked path 257 start here.",
+        "sequence": "Follow the signs for waymarked path 257 to Fieschertal. The path climbs about 50 m to Fieschertal, at about 1,109 m. Come back the same way.",
+        "switches": "Waymarked path 257 signs at Fiesch; Fieschertal; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 257 (relation 19729973), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/19729973",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track between Fiesch and Fieschertal (beat on Mapillary, CC BY-SA 4.0), 2020-07-25, 26 m from the line.",
+        route: "Official one-way walk of 2.7 km from Fiesch, where waymarked path 257 starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 5.5 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the green waymarks for waymarked path 257 from Fiesch to Fieschertal, as the waymarks number it, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 257 one way: 2.7 km from Fiesch (about 1,057 m) to Fieschertal (about 1,109 m). There and back on the same path: 5.5 km with 75 m of climb in all, about 1 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 257 (relation 19729973): OpenStreetMap hiking route 19729973 · name Wysswasser Weg · ref 257 · from Fiesch Bahnhof · to Fieschertal (Dorfplatz Bushaltestelle) · operator Wanderland Schweiz · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Fiesch: Commune web page 'Leinenpflicht' (no article); Polizeireglement Art. 4 let. e fines breaking a lead order, page undated, read 2026-12-24: a lead in the built-up area, control outside",
+          "Commune Fieschertal: Polizeireglement Art. 11 let. e, 2021-03-10 (approved by the Staatsrat): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 27,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 20% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 46 m in all: lead on there"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Mostly open, with little shade.",
+      terrainDescription: "A waymarked path (Fieschertal): from Fiesch (about 1,057 m) waymarked path 257 runs through meadows and beside the river to Fieschertal (about 1,109 m).",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Fiesch: 2.7 km and about 63 m up to Fieschertal, then the same way back, about 1 h 35 in all, measured by ORMA. There is little shade: start early on hot days.",
+      sourceLinks: [
+        { label: "Waymarked path 257: Wysswasser Weg (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/19729973" },
+        { label: "Commune Fiesch: rules read for dogs", url: "https://www.gemeinde-fiesch.ch/online-schalter/hundehaltung/leinenpflicht" },
+        { label: "Commune Fieschertal: rules read for dogs", url: "https://www.fieschertal.ch/dienste/reglemente?action=get_file&id=56&resource_link_id=311" },
+        { label: "OpenStreetMap hiking route 257 (relation 19729973), the waymarked line", url: "https://www.openstreetmap.org/relation/19729973" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.405959, lng: 8.133575, label: "Fiesch, where waymarked path 257 starts" },
+      desc: "Waymarked path 257 from Fiesch through meadows and beside the river to Fieschertal, and back the same way: 5.5 km there and back with 75 m of climb, about 1 h 35."
+    },
+    'swiss-la-garde-from-la-douay': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “La Garde > La Douay”, drawn there and back on 35 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Orsières and Sembrancher (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 13%; no T2. The line is OSM hiking route (relation 13907273, operator Valrando), 2.0 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 799–900 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 46%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Sembrancher – La Garde",
+      distance: 4,
+      elevation: 149,
+      hours: '1.42',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from La Douay to La Garde (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 149 m of climb, about 1 h 25, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at La Douay (Orsières), at about 800 m; there is a car park. The yellow waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path past La Ravenna to La Garde. Come back the same way.",
+        "switches": "The waymarked path signs at La Douay; La Ravenna; La Garde; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 13907273 (relation 13907273), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/13907273",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The track between La Douay and La Garde (randalf on Mapillary, CC BY-SA 4.0), 2020-04-24, 8 m from the line.",
+        route: "Official one-way walk of 2 km from La Douay, Orsières, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 35 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow waymarks from La Douay to La Garde, about 2.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.0 km from La Douay (about 800 m) to La Garde (about 900 m). There and back on the same path: 4.0 km with 149 m of climb in all, about 1 h 25, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 13907273 (relation 13907273): OpenStreetMap hiking route 13907273 · name La Garde > La Douay · from La Garde · to La Douay · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Orsières: Règlement de police art. 12 al. 1, 1990-01-31 (homologated): a lead in the built-up area, control outside",
+          "Commune Sembrancher: Règlement de police art. 29 al. 3, 2002-06-13 (homologated): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (35 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 46,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass"],
+      terrainType: "Forest track and path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Val d’Entremont): from La Douay (about 800 m) the waymarked path runs through woods and clearings past La Ravenna to La Garde (about 900 m).",
+      waterDescription: "OSM maps 2 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at La Douay: 2.0 km and about 125 m up to La Garde, then the same way back, about 1 h 25 in all, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 13907273: La Garde > La Douay (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/13907273" },
+        { label: "Commune Orsières: rules read for dogs", url: "https://orsieres.ch/wp-content/uploads/2018/12/R%C3%A8glement-police.pdf" },
+        { label: "Commune Sembrancher: rules read for dogs", url: "https://www.sembrancher.ch/couch/uploads/file/reglement-de-police-maj-20-06-01.pdf" },
+        { label: "OpenStreetMap hiking route (relation 13907273), the waymarked line", url: "https://www.openstreetmap.org/relation/13907273" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.052832, lng: 7.149976, label: "La Douay, Orsières, where the waymarked path starts" },
+      desc: "The waymarked path from La Douay through woods and clearings past La Ravenna to La Garde, and back the same way: 4.0 km there and back with 149 m of climb, about 1 h 25."
+    },
+    'swiss-les-avants-narcissus-path': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Chemin des Narcisses”, drawn on 41 OSM ways along its published line (data/board-line-routes.geojson).
+      // Communes: Montreux (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: 268 m on tertiary or bigger roads (under 300 m); lanes 25%; no T2. The line is OSM hiking route 133 (relation 1179776, operator Narcisses Riviera), 5.6 km round, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 966–1,191 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 53%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Les Avants – Montreux",
+      distance: 5.6,
+      elevation: 333,
+      hours: '2.50',
+      routeShape: 'loop',
+      routeShapeNote: "Waymarked path 133 is a waymarked loop of 5.6 km from Les Avants, with 333 m of climb, about 2 h 30, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Les Avants (Montreux), at about 971 m; there is a car park. The green waymarks for waymarked path 133 start here.",
+        "sequence": "Follow the signs for waymarked path 133 through woods and clearings, past Sonloup, Le Cubly and Azot, and round back to Les Avants.",
+        "switches": "Waymarked path 133 signs at Les Avants; Sonloup; Le Cubly; Azot; back to Les Avants.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 133 (relation 1179776), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/1179776",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "Les Avants and the wooded hill of Le Cubly, with Lake Geneva behind (Christian David on Wikimedia Commons, CC BY-SA 4.0), 2025-05-31 07:45:43, 23 m from the line.",
+        route: "Official loop of 5.6 km from Les Avants, Montreux, where waymarked path 133 starts, as the Swiss signposted hiking network on OpenStreetMap publishes it; the stored line is drawn on 41 OSM ways along the published line, 5.6 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the green waymarks for waymarked path 133 from Les Avants, past Sonloup, Le Cubly and Azot, and back to Les Avants, as the waymarks number it.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "Waymarked path 133: 5.6 km round from Les Avants, between about 966 m and 1,191 m, with 333 m of climb, about 2 h 30, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 133 (relation 1179776): OpenStreetMap hiking route 1179776 · name Chemin des Narcisses · ref 133 · from Les Avants · to Les Avants · operator Narcisses Riviera · network lwn",
+          "Vaud RLFaune (BLV 922.03.1), art. 7b para. 3–5: a lead in forest, at the forest edge and in the adjoining farm-zone meadows from 1 April to 15 July, in pastures with livestock all year, and in wildlife rest zones and federal reserves; https://www.lexfind.ch/tolv/257542/fr",
+          "Commune Montreux: Règlement général de police, Sécurité Riviera, art. 49, 2010-06-02 (approved; art. 30bis added 2025): no lead rule for paths found",
+          "OpenStreetMap ways along the board’s line (41 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 53,
+      heatRisk: 'moderate',
+      exposure: false,
+      surfaceHazards: ["About 25% of the walk is on quiet paved lanes: keep your dog close where cars may pass","The path crosses or follows a road for about 268 m in all: lead on there"],
+      terrainType: "Woodland and meadow path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked loop (Riviera – Pays-d’Enhaut): from Les Avants (about 971 m) waymarked path 133 goes through woods and clearings past Sonloup, Le Cubly and Azot and back to the start, between about 966 m and 1,191 m.",
+      waterDescription: "OSM maps 3 fountains or springs on the way; check they are running. Bring a bowl for your dog.",
+      dogNotes: "In the canton of Vaud, dogs must be on a lead in the forest, along its edge and in the meadows beside it from 1 April to 15 July, and in pastures with livestock all year.",
+      tips: "Start at Les Avants: 5.6 km round with about 333 m of climb, about 2 h 30, measured by ORMA. Part shaded, part open.",
+      sourceLinks: [
+        { label: "Waymarked path 133: Chemin des Narcisses (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/1179776" },
+        { label: "Commune Montreux: rules read for dogs", url: "https://www.securite-riviera.ch/getmedia/2b12fd4b-a7a7-4118-8a7e-b0cc3a3c6b16/rgpi_10_04_25_ratifie.pdf" },
+        { label: "OpenStreetMap hiking route 133 (relation 1179776), the waymarked line", url: "https://www.openstreetmap.org/relation/1179776" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.453595, lng: 6.943695, label: "Les Avants, Montreux, where waymarked path 133 starts" },
+      desc: "Waymarked path 133, a waymarked loop from Les Avants through woods and clearings past Sonloup, Le Cubly and Azot, back to the start: 5.6 km round with 333 m of climb, about 2 h 30."
+    },
+    'swiss-la-crevasse-from-col-des-planches': {
+      // Hand audit: 25 December 2026, verified on arrival (new-trail Switzerland (Valais and Vaud), waymarked OSM routes batch 1).
+      // the Swiss signposted hiking network on OpenStreetMap: “Col des Planches > La Crevasse”, drawn there and back on 17 OSM ways along its published line (data/board-line-routes.geojson).
+      // One way on the page with no return given: distance is the published one-way figure doubled; the climb and the time are measured by ORMA (EU-DEM 25 m, DIN 33466), and the figures are measured by ORMA (swisstopo swissALTI3D, DIN 33466) on the line.
+      // Communes: Val de Bagnes (lead in built-up areas only). Federal protected-area layers read on the line (geo.admin.ch, 24 Dec 2026). Roads: none tertiary or bigger; lanes 17%; 3.1 km OSM mountain_hiking (T2: caution line). The line is OSM hiking route (relation 14000020, operator Valrando), 2.0 km one way, chained with no gaps; figures measured by ORMA (swisstopo swissALTI3D heights: 1,408–1,807 m; DIN 33466). Start reached by car (a public road or car park within about 200 m in OSM). No overlap with any ORMA walk (0% shared cells; ends checked against every catalogue walk). Shade 59%, judged on swisstopo SWISSIMAGE aerial photos at 24 points along the line (60 when close to a wording boundary).
+      // The stored line follows the board’s own line, 100% each way.
+      area: "Val de Bagnes – Col des Planches",
+      distance: 4,
+      elevation: 398,
+      hours: '2.58',
+      routeShape: 'out-and-back',
+      routeShapeNote: "The waymarked path runs one way, from Col des Planches to La Crevasse (2.0 km). ORMA walks it there and back on the same path: 4.0 km with 398 m of climb, about 2 h 35, the length, climb and time measured by ORMA.",
+      routeNumberGuidance: {
+        "mode": "landmarks",
+        "start": "Start at Col des Planches (Val de Bagnes), at about 1,408 m; there is a car park. The yellow and white-red-white waymarks for the waymarked path start here.",
+        "sequence": "Follow the signs for the waymarked path to La Crevasse. The path climbs about 400 m to La Crevasse, at about 1,806 m. Come back the same way.",
+        "switches": "The waymarked path signs at Col des Planches; La Crevasse; back the same way.",
+        "sources": [
+          {
+            "label": "OpenStreetMap hiking route 14000020 (relation 14000020), the waymarked line",
+            "url": "https://www.openstreetmap.org/relation/14000020",
+            "authority": "the body that keeps and waymarks the path, as tagged on the OpenStreetMap route",
+            "tag": "waymarked path",
+            "reviewedAt": "2026-12-25"
+          }
+        ]
+      },
+      curated: true,
+      tier: 'route-audited',
+      reviewedAt: '2026-12-25',
+      reviewedBy: 'ORMA route audit',
+      routeAudit: {
+        photo: "The view over the Rhône valley and Martigny from La Crevasse (Paweł Kuźniar (Jojo_1, Jojo) on Wikimedia Commons, CC BY-SA 3.0), 12.08.2006, 3 m from the line.",
+        route: "Official one-way walk of 2 km from Col des Planches, Val de Bagnes, where the waymarked path starts, as the Swiss signposted hiking network on OpenStreetMap publishes it, with no return given; ORMA walks it there and back on the same path (owner rule of 12 November 2026). The stored line is drawn on 17 OSM ways along the published line out and back, 4 km, with 100% of the published line within 25 m of it and 100% of it within 25 m of the published line.",
+        routeNumbers: "Follow the yellow and white-red-white waymarks from Col des Planches to La Crevasse, about 2.0 km each way, and come back the same way.",
+        mapPoints: "Start at the board’s start; no drinking water mapped on the line.",
+        elevation: "The waymarked path one way: 2.0 km from Col des Planches (about 1,408 m) to La Crevasse (about 1,806 m). There and back on the same path: 4.0 km with 398 m of climb in all, about 2 h 35, measured by ORMA (swisstopo swissALTI3D heights, DIN 33466)."
+      },
+      graduation: { status: 'verified', required: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], completed: ['photo', 'route', 'routeNumbers', 'mapPoints', 'elevation', 'water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'], blockers: {} },
+      verified: {
+        categories: ['water', 'heat', 'exposure', 'livestock', 'surfaceHazards', 'access'],
+        sources: [
+          "OpenStreetMap hiking route 14000020 (relation 14000020): OpenStreetMap hiking route 14000020 · name Col des Planches > La Crevasse · from Col des Planches · to La Crevasses · operator Valrando · network lwn",
+          "Valais law on animal protection (LALPA / AGTSchG, SGS 455.1), art. 30: a lead in built-up areas, near schools, play and sports grounds, on public transport and at its stops, in busy public places, beside busy roads, near livestock and where signed; under control elsewhere. The new dog law was sent back by the Grand Conseil on 8 September 2026, so art. 30 still applies",
+          "Commune Val de Bagnes: Règlement de police art. 34, approved 2024-06-19, amended 2024-12-10, homologated by the Conseil d'Etat in January (year stamp hard to read, 2025): a lead in the built-up area, control outside",
+          "OpenStreetMap ways along the board’s line (17 ways), road, surface, woodland and water data"
+        ],
+        date: '2026-12-25'
+      },
+      shadeCoverage: 59,
+      heatRisk: 'low',
+      exposure: false,
+      surfaceHazards: ["About 3.1 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed","About 17% of the walk is on quiet paved lanes: keep your dog close where cars may pass","Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs"],
+      terrainType: "Mountain path",
+      shadeDescription: "Woods and open stretches in about equal measure.",
+      terrainDescription: "A waymarked path (Val de Bagnes): from Col des Planches (about 1,408 m) the waymarked path climbs through the woods to La Crevasse (about 1,806 m).",
+      waterDescription: "OSM maps no fountain or spring on the way: carry water for you and your dog.",
+      dogNotes: "Valais law asks for a lead in villages, beside busy roads and near livestock; elsewhere keep your dog under control.",
+      tips: "Start at Col des Planches: 2.0 km and about 398 m up to La Crevasse, then the same way back, about 2 h 35 in all, measured by ORMA. The top is at about 1,807 m, where snow lies late: a walk for summer and early autumn.",
+      sourceLinks: [
+        { label: "Waymarked path 14000020: Col des Planches > La Crevasse (OpenStreetMap)", url: "https://www.openstreetmap.org/relation/14000020" },
+        { label: "Commune Val de Bagnes: rules read for dogs", url: "https://www.valdebagnes.ch/_docn/5506939/R%C3%A8glement_de_police.pdf" },
+        { label: "OpenStreetMap hiking route (relation 14000020), the waymarked line", url: "https://www.openstreetmap.org/relation/14000020" },
+        { label: "OpenStreetMap contributors", url: "https://www.openstreetmap.org/copyright" }
+      ],
+      startPoint: { lat: 46.096994, lng: 7.12418, label: "Col des Planches, Val de Bagnes, where the waymarked path starts" },
+      desc: "The waymarked path from Col des Planches up through the woods to La Crevasse, and back the same way: 4.0 km there and back with 398 m of climb, about 2 h 35."
     }
   };
 

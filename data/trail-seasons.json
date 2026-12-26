@@ -61077,6 +61077,288 @@
         "highPoint": 1617
       }
     },
+    "swiss-ardeve-from-grugnay": {
+      "highPoint": 1454,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1454
+      }
+    },
+    "swiss-bemont-from-bovernier": {
+      "highPoint": 849,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 849
+      }
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "highPoint": 1965,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1965
+      }
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "highPoint": 1618,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1618
+      }
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "highPoint": 1495,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1495
+      }
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "highPoint": 774,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 774
+      }
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "highPoint": 462,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 462
+      }
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "highPoint": 850,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 850
+      }
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "highPoint": 2300,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2300
+      }
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "highPoint": 1794,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1794
+      }
+    },
+    "swiss-la-garde-from-la-douay": {
+      "highPoint": 912,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 912
+      }
+    },
+    "swiss-les-avants-narcissus-path": {
+      "highPoint": 1198,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1198
+      }
+    },
+    "swiss-les-moulins-from-etiez": {
+      "highPoint": 764,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 764
+      }
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "highPoint": 1955,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 1955
+      }
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "highPoint": 832,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 832
+      }
+    },
+    "swiss-planajeur-from-les-granges": {
+      "highPoint": 1283,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1283
+      }
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "highPoint": 533,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 533
+      }
+    },
+    "swiss-salvan-from-vernayaz": {
+      "highPoint": 966,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 966
+      }
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "highPoint": 986,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 986
+      }
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "highPoint": 746,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "occasional",
+        "highPoint": 746
+      }
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "highPoint": 2352,
+      "snow": {
+        "months": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          11,
+          12
+        ],
+        "likelihood": "likely",
+        "highPoint": 2352
+      }
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "highPoint": 1115,
+      "snow": {
+        "months": [
+          1,
+          2,
+          12
+        ],
+        "likelihood": "possible",
+        "highPoint": 1115
+      }
+    },
     "tagliacozzo-osmcai-540c-madonnina-delle-nevi": {
       "highPoint": 1182,
       "snow": {

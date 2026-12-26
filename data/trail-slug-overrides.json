@@ -25616,6 +25616,116 @@
       "name": "Sous le Monthyon from La Rochette",
       "slug": "sous-le-monthyon-from-la-rochette",
       "gloss": "the waymarked path from La Rochette up through the woods to Sous le Monthyon, and back the same way"
+    },
+    "swiss-turtmanntal-gruben-holustei-loop": {
+      "name": "Turtmanntal high path from Gruben",
+      "slug": "swiss-turtmanntal-gruben-holustei-loop",
+      "gloss": "waymarked path 185, a waymarked loop from Gruben across open slopes and pastures past Vorders Sänntum, Holustei and Grüobu, back to the start"
+    },
+    "swiss-giw-gibidum-lake-loop": {
+      "name": "Gibidum lake loop from Giw",
+      "slug": "swiss-giw-gibidum-lake-loop",
+      "gloss": "a waymarked loop from Giw across open slopes and pastures past Gibidumpass and Gibidum, back to the start"
+    },
+    "swiss-ardeve-from-grugnay": {
+      "name": "L’Ardève from Grugnay",
+      "slug": "swiss-ardeve-from-grugnay",
+      "gloss": "the waymarked path from Grugnay up through the woods past Mayens de l’Ardève to L’Ardève, and back the same way"
+    },
+    "swiss-champex-ladray-champex-den-bas": {
+      "name": "Champex d’en-Bas from L’Adray",
+      "slug": "swiss-champex-ladray-champex-den-bas",
+      "gloss": "the waymarked path from L’Adray down through woods and clearings to Champex d’en-Bas, and back the same way"
+    },
+    "swiss-champex-le-signal-from-chez-les-reuses": {
+      "name": "Le Signal from Chez les Reuses",
+      "slug": "swiss-champex-le-signal-from-chez-les-reuses",
+      "gloss": "the waymarked path from Chez les Reuses up through the woods to Le Signal, and back the same way"
+    },
+    "swiss-sarine-chateau-doex-gerignoz": {
+      "name": "Gérignoz from Château-d’Oex",
+      "slug": "swiss-sarine-chateau-doex-gerignoz",
+      "gloss": "waymarked path 131 from Château-d’Oex through woods and clearings past Pont Turrian to Gérignoz, and back the same way"
+    },
+    "swiss-salvan-from-vernayaz": {
+      "name": "Salvan from Vernayaz",
+      "slug": "swiss-salvan-from-vernayaz",
+      "gloss": "the waymarked path from Vernayaz up through the woods to Salvan, and back the same way"
+    },
+    "swiss-coude-du-rhone-from-dorenaz": {
+      "name": "Coude du Rhône from Dorénaz",
+      "slug": "swiss-coude-du-rhone-from-dorenaz",
+      "gloss": "the waymarked path from Dorénaz through woods and clearings to Coude du Rhône, and back the same way"
+    },
+    "swiss-passerelle-a-farinet-from-saillon": {
+      "name": "Passerelle à Farinet from Saillon",
+      "slug": "swiss-passerelle-a-farinet-from-saillon",
+      "gloss": "the waymarked path from Saillon up through vineyards, then woods to Passerelle à Farinet, and back the same way"
+    },
+    "swiss-saillon-from-la-cleusette": {
+      "name": "Saillon from La Cleusette",
+      "slug": "swiss-saillon-from-la-cleusette",
+      "gloss": "the waymarked path from La Cleusette through the vineyards to Saillon, and back the same way"
+    },
+    "swiss-durnand-bemont-from-le-borgeaud": {
+      "name": "Bémont from Le Borgeaud",
+      "slug": "swiss-durnand-bemont-from-le-borgeaud",
+      "gloss": "the waymarked path from Le Borgeaud up through woods and clearings to Bémont, and back the same way"
+    },
+    "swiss-bemont-from-bovernier": {
+      "name": "Bémont from Bovernier",
+      "slug": "swiss-bemont-from-bovernier",
+      "gloss": "the waymarked path from Bovernier up through woods and clearings to Bémont, and back the same way"
+    },
+    "swiss-les-moulins-from-etiez": {
+      "name": "Les Moulins from Etiez",
+      "slug": "swiss-les-moulins-from-etiez",
+      "gloss": "the waymarked path from Etiez through fields and meadows to Les Moulins, and back the same way"
+    },
+    "swiss-bovine-from-plan-de-lau": {
+      "name": "Bovine from Plan de l’Au",
+      "slug": "swiss-bovine-from-plan-de-lau",
+      "gloss": "the waymarked path from Plan de l’Au up through woods and clearings to Bovine, and back the same way"
+    },
+    "swiss-les-shlerondes-from-sarreyer": {
+      "name": "Les Shlérondes from Sarreyer",
+      "slug": "swiss-les-shlerondes-from-sarreyer",
+      "gloss": "the waymarked path from Sarreyer up across open slopes and pastures past Les Creux to Les Shlérondes, and back the same way"
+    },
+    "swiss-planajeur-from-les-granges": {
+      "name": "Planajeur from Les Granges",
+      "slug": "swiss-planajeur-from-les-granges",
+      "gloss": "the waymarked path from Les Granges up through the woods to Planajeur, and back the same way"
+    },
+    "swiss-sommet-des-vignes-from-la-batiaz": {
+      "name": "Sommet des Vignes from La Bâtiaz",
+      "slug": "swiss-sommet-des-vignes-from-la-batiaz",
+      "gloss": "the waymarked path from La Bâtiaz up through the vineyards past Plan Cerisier to Sommet des Vignes, and back the same way"
+    },
+    "swiss-chemin-dessous-from-martigny": {
+      "name": "Chemin-Dessous from Amphithéâtre de Martigny",
+      "slug": "swiss-chemin-dessous-from-martigny",
+      "gloss": "the waymarked path from Amphithéâtre de Martigny up through the woods past Bisse du Guercet to Chemin-Dessous, and back the same way"
+    },
+    "swiss-wysswasser-path-from-fiesch": {
+      "name": "Fieschertal from Fiesch",
+      "slug": "swiss-wysswasser-path-from-fiesch",
+      "gloss": "waymarked path 257 from Fiesch through meadows and beside the river to Fieschertal, and back the same way"
+    },
+    "swiss-la-garde-from-la-douay": {
+      "name": "La Garde from La Douay",
+      "slug": "swiss-la-garde-from-la-douay",
+      "gloss": "the waymarked path from La Douay through woods and clearings past La Ravenna to La Garde, and back the same way"
+    },
+    "swiss-les-avants-narcissus-path": {
+      "name": "Narcissus path from Les Avants",
+      "slug": "swiss-les-avants-narcissus-path",
+      "gloss": "waymarked path 133, a waymarked loop from Les Avants through woods and clearings past Sonloup, Le Cubly and Azot, back to the start"
+    },
+    "swiss-la-crevasse-from-col-des-planches": {
+      "name": "La Crevasse from Col des Planches",
+      "slug": "swiss-la-crevasse-from-col-des-planches",
+      "gloss": "the waymarked path from Col des Planches up through the woods to La Crevasse, and back the same way"
     }
   }
 }

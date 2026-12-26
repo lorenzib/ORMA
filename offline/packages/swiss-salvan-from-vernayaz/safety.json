@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "trailId": "swiss-salvan-from-vernayaz",
+  "generatedAt": "2026-12-26T00:00:00Z",
+  "verificationStatus": "source-verified",
+  "facts": {
+    "routeType": "Loop",
+    "distanceKm": 9.2,
+    "ascentM": 488,
+    "highestPointM": 966,
+    "expectedDuration": "3 h 50 min",
+    "difficulty": "Hard",
+    "shadePercent": 71
+  },
+  "trailhead": {
+    "lat": 46.13197,
+    "lng": 7.042149,
+    "label": "Vernayaz, where the waymarked path starts"
+  },
+  "waypoints": [],
+  "cautions": [
+    "The path crosses or follows a road for about 270 m in all: lead on there.",
+    "No water point is listed on this walk: carry enough for you and your dog.",
+    "Follow local signs, lead rules and temporary closures."
+  ],
+  "emergency": {
+    "number": "112",
+    "note": "Call the European emergency number when urgent help is required. Connectivity is not guaranteed."
+  },
+  "sources": [
+    {
+      "name": "ORMA repository route geometry",
+      "reviewedAt": "2026-12-25"
+    },
+    {
+      "name": "OpenStreetMap corridor extract via Overpass",
+      "url": "https://www.openstreetmap.org/copyright",
+      "downloadedAt": "2026-12-26",
+      "licence": "ODbL"
+    }
+  ],
+  "textIt": {
+    "Salvan from Vernayaz": "Da Vernayaz a Salvan",
+    "Vernayaz, where the waymarked path starts": "Vernayaz, dove parte il sentiero segnato",
+    "The path crosses or follows a road for about 270 m in all: lead on there.": "Il sentiero attraversa o segue una strada per circa 270 m in tutto: lì tieni il cane al guinzaglio."
+  }
+}
