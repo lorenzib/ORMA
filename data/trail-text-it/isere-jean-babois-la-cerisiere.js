@@ -1,7 +1,7 @@
 // isere-jean-babois-la-cerisiere in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Jean Babois along through the woods to La Cerisière, and back the same way": "il sentiero segnato da Jean Babois nel bosco fino a La Cerisière, e ritorno per la stessa via",
-  "The waymarked path from Jean Babois along through the woods to La Cerisière, and back the same way: 4.8 km there and back with 110 m of climb, about 1 h 30.": "Il sentiero segnato da Jean Babois nel bosco fino a La Cerisière, e ritorno per la stessa via: 4,8 km andata e ritorno con 110 m di dislivello, circa 1 h 30.",
+  "the waymarked path from Jean Babois through the woods to La Cerisière, and back the same way": "il sentiero segnato da Jean Babois nel bosco fino a La Cerisière, e ritorno per la stessa via",
+  "The waymarked path from Jean Babois through the woods to La Cerisière, and back the same way: 4.8 km there and back with 110 m of climb, about 1 h 30.": "Il sentiero segnato da Jean Babois nel bosco fino a La Cerisière, e ritorno per la stessa via: 4,8 km andata e ritorno con 110 m di dislivello, circa 1 h 30.",
   "Start at Jean Babois: 2.4 km and about 58 m up to La Cerisière, then the same way back, about 1 h 30 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Jean Babois: 2,4 km e circa 58 m di salita fino a La Cerisière, poi ritorno per la stessa via, circa 1 h 30 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

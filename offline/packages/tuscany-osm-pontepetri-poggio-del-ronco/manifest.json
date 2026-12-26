@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pontepetri-poggio-del-ronco",
   "name": "Pontepetri to Poggio del Ronco",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:50:57.944Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.408Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 585115,
@@ -233,7 +233,7 @@
       "label": "Pontepetri to Poggio del Ronco safety information",
       "url": "safety.json",
       "bytes": 1597,
-      "sha256": "a83393f45065f25e199222b7c433eea13778dd1fa8aad99d7239ad8116086f8b"
+      "sha256": "c86e675b70ca2873b3266b841f69cf83ed82210f32bbcc227235ad900ab97309"
     }
   ]
 }

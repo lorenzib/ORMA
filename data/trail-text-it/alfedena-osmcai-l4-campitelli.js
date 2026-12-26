@@ -1,6 +1,6 @@
 // alfedena-osmcai-l4-campitelli in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path L4 from Le Forme in the Mainarde, along through woods and open meadows to Campitelli, and back the same way": "il sentiero CAI L4 da Le Forme sulle Mainarde, tra boschi e prati aperti fino a Campitelli, e ritorno per la stessa via",
+  "CAI path L4 from Le Forme in the Mainarde, through woods and open meadows to Campitelli, and back the same way": "il sentiero CAI L4 da Le Forme sulle Mainarde, tra boschi e prati aperti fino a Campitelli, e ritorno per la stessa via",
   "CAI path L4 from Le Forme through woods and open meadows to Campitelli at about 1,442 m: 3.6 km there and back with 141 m of climb, about 1 h 15.": "Il sentiero CAI L4 da Le Forme tra boschi e prati aperti fino a Campitelli a circa 1.442 m: 3,6 km andata e ritorno con 141 m di dislivello, circa 1 h 15.",
   "Start at Le Forme: 1.8 km and about 87 m of climbing to Campitelli, then the same way back, about 1 h 15 in all, measured by ORMA.": "Parti da Le Forme: 1,8 km e circa 87 m di salita fino a Campitelli, poi ritorno per la stessa via, circa 1 h 15 in tutto, misurate da ORMA.",
   "The Abruzzo, Lazio and Molise national park lets dogs on this path only on a lead, and keeps them off many of its other paths": "Il Parco Nazionale d’Abruzzo, Lazio e Molise ammette i cani su questo sentiero solo al guinzaglio, e li esclude da molti altri suoi sentieri",

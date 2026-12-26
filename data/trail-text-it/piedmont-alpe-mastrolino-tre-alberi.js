@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 3.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 3,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",
   "Alpe Mastrolino, Omegna, where waymarked path VP3 starts": "Alpe Mastrolino, Omegna, dove parte il sentiero VP3",
-  "Route map of Tre Alberi from Alpe Mastrolino: its line and its climb, drawn by ORMA": "Mappa del percorso Dall’Alpe Mastrolino a Tre Alberi: il tracciato e la salita, disegnati da ORMA",
+  "A calm lake with low mountains on the far shore under a pale sky": "Un lago calmo con basse montagne sulla riva opposta, sotto un cielo chiaro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Alpe Mastrolino (Omegna), at about 375 m. The red and white signs for waymarked path VP3 start here.": "Parti dall’Alpe Mastrolino (Omegna), a circa 375 m. Qui partono i segnavia bianco-rossi del sentiero VP3.",
   "Follow the signs for waymarked path VP3 past Alpe del Tredes and Alpe del Barba to Tre Alberi. Come back the same way.": "Segui i segnavia del sentiero VP3 passando per Alpe del Tredes e Alpe del Barba fino a Tre Alberi. Torna per la stessa via.",
   "Waymarked path VP3 signs at Alpe Mastrolino; Alpe del Tredes; Alpe del Barba; Tre Alberi; back the same way.": "Segnavia del sentiero VP3 all’Alpe Mastrolino; Alpe del Tredes; Alpe del Barba; Tre Alberi; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "The lake at Omegna, near the walk": "Il lago a Omegna, vicino al percorso"
 });

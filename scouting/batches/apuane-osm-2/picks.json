@@ -34,7 +34,7 @@
    "path": 2208,
    "T2": 2208
   },
-  "shade": 84,
+  "shade": 90,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -55,7 +55,8 @@
   "pageName": "142: Azzano – Cava delle Cervaiole",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "azzano-to-foce-del-giardino"
+  "slug": "azzano-to-foce-del-giardino",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-capriglia-sant-anna-di-stazzema",
@@ -87,7 +88,7 @@
    "path": 2240,
    "lane": 129
   },
-  "shade": 97,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -108,7 +109,8 @@
   "parkNames": [],
   "pageName": "SAV T11: Capriglia – Sant’Anna di Stazzema",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-fivizzano-chiesina-tergagliana",
@@ -139,7 +141,7 @@
    "lane": 430,
    "path": 1093
   },
-  "shade": 96,
+  "shade": 64,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -160,7 +162,8 @@
   "pageName": "184: Fivizzano – Chiesina Tergagliana",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "fivizzano-to-chiesina-tergagliana"
+  "slug": "fivizzano-to-chiesina-tergagliana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-giucano-localita-la-vagina",
@@ -190,7 +193,7 @@
    "path": 2593,
    "lane": 46
   },
-  "shade": 95,
+  "shade": 79,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -211,7 +214,8 @@
   "pageName": "283: Giucano – Località La Vagina",
   "more": [],
   "keeperBy": "dal Club Alpino Italiano (CAI)",
-  "slug": "giucano-to-la-vagina"
+  "slug": "giucano-to-la-vagina",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-gragnola-equi-terme",
@@ -244,7 +248,7 @@
    "tunnel": 20,
    "road": 9
   },
-  "shade": 84,
+  "shade": 50,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -265,7 +269,8 @@
   "parkNames": [],
   "pageName": "Gragnola – Equi Terme",
   "more": [],
-  "keeperBy": "dal Comune di Fivizzano"
+  "keeperBy": "dal Comune di Fivizzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-san-terenzo-cecina",
@@ -297,7 +302,7 @@
    "path": 544,
    "unpaved": 44
   },
-  "shade": 90,
+  "shade": 54,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -318,7 +323,8 @@
   "parkNames": [],
   "pageName": "Cecina – San Terenzo",
   "more": [],
-  "keeperBy": "dal Comune di Fivizzano"
+  "keeperBy": "dal Comune di Fivizzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-san-terenzo-loop",
@@ -348,7 +354,7 @@
    "lane": 1045,
    "track": 1187
   },
-  "shade": 74,
+  "shade": 48,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -369,7 +375,8 @@
   "parkNames": [],
   "pageName": "San Terenzo – San Terenzo",
   "more": [],
-  "keeperBy": "dal Comune di Fivizzano"
+  "keeperBy": "dal Comune di Fivizzano",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-piagna-loop",
@@ -400,7 +407,7 @@
    "track": 1685,
    "path": 2292
   },
-  "shade": 50,
+  "shade": 34,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -421,7 +428,8 @@
   "parkNames": [],
   "pageName": "Piagna – Piagna",
   "more": [],
-  "keeperBy": "dal Comune di Zeri"
+  "keeperBy": "dal Comune di Zeri",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-treschietto-monte-lavacchio",
@@ -451,7 +459,7 @@
    "lane": 43,
    "track": 1748
   },
-  "shade": 50,
+  "shade": 59,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -472,7 +480,8 @@
   "parkNames": [],
   "pageName": "118A: Treschietto – Percorso 118",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI)"
+  "keeperBy": "dal Club Alpino Italiano (CAI)",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 60 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  },
  {
   "id": "apuane-osm-capoli-cortia",
@@ -504,7 +513,7 @@
    "path": 2201,
    "lane": 49
   },
-  "shade": 50,
+  "shade": 88,
   "via": [],
   "seq": [],
   "seqIt": [],
@@ -525,6 +534,7 @@
   "parkNames": [],
   "pageName": "VP: Capoli – Cortia",
   "more": [],
-  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana"
+  "keeperBy": "dal Club Alpino Italiano (CAI) nella Rete Escursionistica Toscana",
+  "shadeNote": "read from official aerial photos (Regione Toscana, 2022) at 24 points along the line, with wood edges and tracks in woods counted as half (26 December 2026)"
  }
 ]

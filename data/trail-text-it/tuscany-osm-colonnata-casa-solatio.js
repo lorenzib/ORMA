@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Colonnata, where path 603B starts": "Colonnata, dove parte il sentiero 603B",
   "Route map of Colonnata to Casa Solatio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Colonnata alla Casa Solatio: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Colonnata. Path 603B starts here: follow its red and white waymarks.": "Parti da Colonnata. Il sentiero 603B parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 603B to Casa Solatio. Come back the same way.": "Segui i segnavia del sentiero 603B fino alla Casa Solatio. Torna per la stessa via.",
   "Path 603B waymarks from Colonnata; Casa Solatio; back the same way.": "Segnavia del sentiero 603B da Colonnata; Casa Solatio; ritorno per la stessa via.",

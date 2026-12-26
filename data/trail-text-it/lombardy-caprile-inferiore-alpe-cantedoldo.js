@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Caprile Inferiore, Averara, where waymarked path 133 starts": "Caprile Inferiore, Averara, dove parte il sentiero 133",
-  "Route map of Alpe Cantedoldo from Caprile Inferiore: its line and its climb, drawn by ORMA": "Mappa del percorso Da Caprile Inferiore all’Alpe Cantedoldo: il tracciato e la salita, disegnati da ORMA",
+  "Hollowed-log water trough in a green sloping meadow with dark conifers behind": "Abbeveratoio ricavato da un tronco in un prato verde in pendio, con conifere scure",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Caprile Inferiore (Averara), at about 814 m. The red and white signs for waymarked path 133 start here.": "Parti da Caprile Inferiore (Averara), a circa 814 m. Qui partono i segnavia bianco-rossi del sentiero 133.",
   "Follow the signs for waymarked path 133 past Chiesa della Madonna della Neve, Valmoresca and Rifugio Alpe Cantedoldo to Alpe Cantedoldo. Come back the same way.": "Segui i segnavia del sentiero 133 passando per Chiesa della Madonna della Neve, Valmoresca e Rifugio Alpe Cantedoldo fino all’Alpe Cantedoldo. Torna per la stessa via.",
   "Waymarked path 133 signs at Caprile Inferiore; Chiesa della Madonna della Neve; Valmoresca; Rifugio Alpe Cantedoldo; Alpe Cantedoldo; back the same way.": "Segnavia del sentiero 133 a Caprile Inferiore; Chiesa della Madonna della Neve; Valmoresca; Rifugio Alpe Cantedoldo; Alpe Cantedoldo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Hollowed-log trough in a mountain meadow, near the walk": "Abbeveratoio in tronco scavato in un prato di montagna, vicino al percorso"
 });

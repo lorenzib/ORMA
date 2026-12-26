@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-ruines-du-clos-du-merle-la-carriere",
   "name": "La Carrière from Les ruines du Clos du Merle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:19:17.985Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.021Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 375452,
+  "packageBytes": 375451,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.11436,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Carrière from Les ruines du Clos du Merle safety information",
       "url": "safety.json",
-      "bytes": 1769,
-      "sha256": "cff5ffee1078d262fc639b9f59b0b0d4ec450c51001b8a786971724ee86b68c2"
+      "bytes": 1768,
+      "sha256": "2244d513caf9d740417c4e2d0e8d5e70ea9e6249ade148f5ef0f77a15cf637bd"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-la-combe-du-furon-la-carriere",
   "name": "La Carrière from La Combe du Furon",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:13:03.257Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.647Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 271770,
+  "packageBytes": 271769,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.10628,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Carrière from La Combe du Furon safety information",
       "url": "safety.json",
-      "bytes": 1683,
-      "sha256": "9a240d782019d900b37ff8ff46a1d97636a1c9a26ee2f02c9712c70964076fac"
+      "bytes": 1682,
+      "sha256": "deee162f01a60146e405cb4cfd1ccc65f537376152579fcd865158e3e7097795"
     }
   ]
 }

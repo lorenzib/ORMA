@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 220 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 220 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",
   "Laino, where waymarked path 849 starts": "Laino, dove parte il sentiero 849",
-  "Route map of Bocchetta di Colonno from Laino: its line and its climb, drawn by ORMA": "Mappa del percorso Da Laino alla Bocchetta di Colonno: il tracciato e la salita, disegnati da ORMA",
+  "Village on a wooded slope above a lake, with a rocky mountain and a snowy peak behind": "Paese su un pendio boscoso sopra un lago, con una montagna rocciosa e una cima innevata",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Laino, at about 702 m. The red and white signs for waymarked path 849 start here.": "Parti da Laino, a circa 702 m. Qui partono i segnavia bianco-rossi del sentiero 849.",
   "Follow the signs for waymarked path 849 to Bocchetta di Colonno. Come back the same way.": "Segui i segnavia del sentiero 849 fino alla Bocchetta di Colonno. Torna per la stessa via.",
   "Waymarked path 849 signs at Laino; Bocchetta di Colonno; back the same way.": "Segnavia del sentiero 849 a Laino; Bocchetta di Colonno; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Ponna and Lake Lugano, near the walk": "Ponna e il lago di Lugano, vicino al percorso"
 });

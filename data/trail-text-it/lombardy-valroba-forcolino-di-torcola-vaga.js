@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Valrobà, Valleve, where waymarked path 117 starts": "Valrobà, Valleve, dove parte il sentiero 117",
-  "Route map of Forcolino di Torcola Vaga from Valrobà: its line and its climb, drawn by ORMA": "Mappa del percorso Da Valrobà a Forcolino di Torcola Vaga: il tracciato e la salita, disegnati da ORMA",
+  "Simple wooden cross on a grassy top with conifers and a line of mountains behind": "Semplice croce di legno su una cima erbosa con conifere e una fila di montagne",
   "Woods and open stretches in about equal measure.": "Bosco e tratti scoperti in misura simile.",
   "Start at Valrobà (Valleve), at about 1,159 m. The red and white signs for waymarked path 117 start here.": "Parti da Valrobà (Valleve), a circa 1.159 m. Qui partono i segnavia bianco-rossi del sentiero 117.",
   "Follow the signs for waymarked path 117 past Fopa Redunda, Baita Le Rai, Casera di Monte Colle and Baitelli to Forcolino di Torcola Vaga. Come back the same way.": "Segui i segnavia del sentiero 117 passando per Fopa Redunda, Baita Le Rai, Casera di Monte Colle e Baitelli fino a Forcolino di Torcola Vaga. Torna per la stessa via.",
   "Waymarked path 117 signs at Valrobà; Fopa Redunda; Baita Le Rai; Casera di Monte Colle; Baitelli; Forcolino di Torcola Vaga; back the same way.": "Segnavia del sentiero 117 a Valrobà; Fopa Redunda; Baita Le Rai; Casera di Monte Colle; Baitelli; Forcolino di Torcola Vaga; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wooden cross with mountains behind, near the walk": "Croce di legno con montagne sullo sfondo, vicino al percorso"
 });

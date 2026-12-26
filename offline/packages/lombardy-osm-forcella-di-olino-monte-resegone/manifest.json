@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-forcella-di-olino-monte-resegone",
   "name": "Forcella di Olino to Monte Resegone",
-  "version": "2026.12.11-beta.1",
-  "generatedAt": "2026-12-11T16:55:29.196Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.093Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1043670,
@@ -233,7 +233,7 @@
       "label": "Forcella di Olino to Monte Resegone safety information",
       "url": "safety.json",
       "bytes": 1794,
-      "sha256": "5438d3067860579577c659d231434d02b1cd694198d2c69ace629a83bcc3172a"
+      "sha256": "6475468506848820c0eb120a51a37ec3d420b203fd51c363f1fa7a6d516cdd3f"
     }
   ]
 }

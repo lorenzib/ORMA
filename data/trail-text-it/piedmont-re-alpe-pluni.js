@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 120 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 120 m in tutto: lì tieni il cane al guinzaglio",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Re, where waymarked path M20 starts": "Re, dove parte il sentiero M20",
-  "Route map of Alpe Pluni from Re: its line and its climb, drawn by ORMA": "Mappa del percorso Da Re all’Alpe Pluni: il tracciato e la salita, disegnati da ORMA",
+  "A small stone hut with a stone table in front, on green grass under a blue sky": "Una piccola baita in pietra con un tavolo di pietra davanti, su un prato verde sotto il cielo azzurro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Re, at about 712 m; there is a car park. The red and white signs for waymarked path M20 start here.": "Parti da Re, a circa 712 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero M20.",
   "Follow the signs for waymarked path M20 past Pra del Marco and Alpe il Motto to Alpe Pluni. Come back the same way.": "Segui i segnavia del sentiero M20 passando per Pra del Marco e Alpe il Motto fino all’Alpe Pluni. Torna per la stessa via.",
   "Waymarked path M20 signs at Re; Pra del Marco; Alpe il Motto; Alpe Pluni; back the same way.": "Segnavia del sentiero M20 a Re; Pra del Marco; Alpe il Motto; Alpe Pluni; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone hut of the Alpe Pluni bivouac, near the walk": "Il bivacco in pietra dell’Alpe Pluni, vicino al percorso"
 });

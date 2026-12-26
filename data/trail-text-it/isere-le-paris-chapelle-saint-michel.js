@@ -1,7 +1,7 @@
 // isere-le-paris-chapelle-saint-michel in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Le Paris along through the woods to Chapelle Saint-Michel, and back the same way": "il sentiero segnato da Le Paris nel bosco fino alla Chapelle Saint-Michel, e ritorno per la stessa via",
-  "The waymarked path from Le Paris along through the woods to Chapelle Saint-Michel, and back the same way: 3.3 km there and back with 233 m of climb, about 1 h 40.": "Il sentiero segnato da Le Paris nel bosco fino alla Chapelle Saint-Michel, e ritorno per la stessa via: 3,3 km andata e ritorno con 233 m di dislivello, circa 1 h 40.",
+  "the waymarked path from Le Paris through the woods to Chapelle Saint-Michel, and back the same way": "il sentiero segnato da Le Paris nel bosco fino alla Chapelle Saint-Michel, e ritorno per la stessa via",
+  "The waymarked path from Le Paris through the woods to Chapelle Saint-Michel, and back the same way: 3.3 km there and back with 233 m of climb, about 1 h 40.": "Il sentiero segnato da Le Paris nel bosco fino alla Chapelle Saint-Michel, e ritorno per la stessa via: 3,3 km andata e ritorno con 233 m di dislivello, circa 1 h 40.",
   "Start at Le Paris: 1.6 km and about 137 m up to Chapelle Saint-Michel, then the same way back, about 1 h 40 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Le Paris: 1,6 km e circa 137 m di salita fino alla Chapelle Saint-Michel, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

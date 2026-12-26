@@ -1,6 +1,6 @@
 // cortina-d-ampezzo-osmcai-409-sotto-passo-posporcora in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 409 from Cadin di Sopra in the Ampezzo, along through the woods to Sotto Passo Posporcora, and back the same way": "il sentiero CAI 409 da Cadin di Sopra ad Ampezzo, nel bosco fino a Sotto Passo Posporcora, e ritorno per la stessa via",
+  "CAI path 409 from Cadin di Sopra in the Ampezzo, through the woods to Sotto Passo Posporcora, and back the same way": "il sentiero CAI 409 da Cadin di Sopra ad Ampezzo, nel bosco fino a Sotto Passo Posporcora, e ritorno per la stessa via",
   "CAI path 409 from Cadin di Sopra through the woods to Sotto Passo Posporcora at about 1,526 m: 14.3 km there and back with 606 m of climb, about 5 h 10.": "Il sentiero CAI 409 da Cadin di Sopra nel bosco fino a Sotto Passo Posporcora a circa 1.526 m: 14,3 km andata e ritorno con 606 m di dislivello, circa 5 h 10.",
   "Start at Cadin di Sopra: 7.2 km and about 331 m of climbing to Sotto Passo Posporcora, then the same way back, about 5 h 10 in all, measured by ORMA.": "Parti da Cadin di Sopra: 7,2 km e circa 331 m di salita fino a Sotto Passo Posporcora, poi ritorno per la stessa via, circa 5 h 10 in tutto, misurate da ORMA.",
   "Cortina d'Ampezzo asks for dogs on a lead in places open to the public": "Cortina d'Ampezzo chiede i cani al guinzaglio nei luoghi aperti al pubblico",

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-vallombrosa-secchieta",
   "name": "Vallombrosa to Bivio sentiero 912",
-  "version": "2026.12.25-beta.2",
-  "generatedAt": "2026-12-25T18:21:23.795Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:10.958Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 259151,
@@ -233,7 +233,7 @@
       "label": "Vallombrosa to Bivio sentiero 912 safety information",
       "url": "safety.json",
       "bytes": 1589,
-      "sha256": "3d7584061df98f6dc633055f21d52e242be8b2c8dec4190f494a3547750251fa"
+      "sha256": "9f64fea747ca86f07fd87abbc328632c15577027fdc48d2da40bfaf798723dfd"
     }
   ]
 }

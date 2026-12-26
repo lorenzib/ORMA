@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Andonno, Valdieri, where waymarked path N38 starts": "Andonno, Valdieri, dove parte il sentiero N38",
-  "Route map of Colla della Croce from Andonno: its line and its climb, drawn by ORMA": "Mappa del percorso Da Andonno alla Colla della Croce: il tracciato e la salita, disegnati da ORMA",
+  "A village behind a bare meadow with leafless trees, hills behind": "Un paese dietro un prato con alberi spogli, colline sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Andonno (Valdieri), at about 751 m. The red and white signs for waymarked path N38 start here.": "Parti da Andonno (Valdieri), a circa 751 m. Qui partono i segnavia bianco-rossi del sentiero N38.",
   "Follow the signs for waymarked path N38 past Madonna del Gerbetto to Colla della Croce. Come back the same way.": "Segui i segnavia del sentiero N38 passando per Madonna del Gerbetto fino alla Colla della Croce. Torna per la stessa via.",
   "Waymarked path N38 signs at Andonno; Madonna del Gerbetto; Colla della Croce; back the same way.": "Segnavia del sentiero N38 ad Andonno; Madonna del Gerbetto; Colla della Croce; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Andonno below its hills in winter, near the walk": "Andonno sotto le sue colline in inverno, vicino al percorso"
 });

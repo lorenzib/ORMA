@@ -1,7 +1,7 @@
 // piedmont-la-volta-tortore in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 352B from La Volta along through the woods to Prevet, and back the same way": "il sentiero 352B da La Volta nel bosco fino a Prevet, e ritorno per la stessa via",
-  "Waymarked path 352B from La Volta along through the woods to Prevet, and back the same way: 2.4 km there and back with 133 m of climb, about 1 h.": "Il sentiero 352B da La Volta nel bosco fino a Prevet, e ritorno per la stessa via: 2,4 km andata e ritorno con 133 m di dislivello, circa 1 h.",
+  "waymarked path 352B from La Volta through the woods to Prevet, and back the same way": "il sentiero 352B da La Volta nel bosco fino a Prevet, e ritorno per la stessa via",
+  "Waymarked path 352B from La Volta through the woods to Prevet, and back the same way: 2.4 km there and back with 133 m of climb, about 1 h.": "Il sentiero 352B da La Volta nel bosco fino a Prevet, e ritorno per la stessa via: 2,4 km andata e ritorno con 133 m di dislivello, circa 1 h.",
   "Start at La Volta: 1.2 km and about 12 m up to Prevet, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Volta: 1,2 km e circa 12 m di salita fino a Prevet, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

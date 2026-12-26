@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-parcheggio-sestaione-lago-nero",
   "name": "Parcheggio Sestaione to Lago Nero",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:16:14.942Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.678Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 368542,
@@ -233,7 +233,7 @@
       "label": "Parcheggio Sestaione to Lago Nero safety information",
       "url": "safety.json",
       "bytes": 1796,
-      "sha256": "43c0f7b461d26b00cc3fc247574dffd55563ee483cf5546eadb8c28663cdeec1"
+      "sha256": "7a375f2b924fb39cea7e1189ebb56ead708ab871ca59ef92f4aeea5a05896cab"
     }
   ]
 }

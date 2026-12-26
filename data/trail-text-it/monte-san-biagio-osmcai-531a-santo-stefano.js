@@ -1,6 +1,6 @@
 // monte-san-biagio-osmcai-531a-santo-stefano in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 531A from Santo Stefano in the Monti Ausoni, along through the woods to Sella Monte Acquasanta, and back the same way": "il sentiero CAI 531A da Santo Stefano sui Monti Ausoni, nel bosco fino alla Sella Monte Acquasanta, e ritorno per la stessa via",
+  "CAI path 531A from Santo Stefano in the Monti Ausoni, through the woods to Sella Monte Acquasanta, and back the same way": "il sentiero CAI 531A da Santo Stefano sui Monti Ausoni, nel bosco fino alla Sella Monte Acquasanta, e ritorno per la stessa via",
   "CAI path 531A from Santo Stefano through the woods to Sella Monte Acquasanta at about 538 m: 5.8 km there and back with 173 m of climb, about 1 h 55.": "Il sentiero CAI 531A da Santo Stefano nel bosco fino alla Sella Monte Acquasanta a circa 538 m: 5,8 km andata e ritorno con 173 m di dislivello, circa 1 h 55.",
   "Start at Santo Stefano: 2.9 km and about 90 m of climbing to Sella Monte Acquasanta, then the same way back, about 1 h 55 in all, measured by ORMA.": "Parti da Santo Stefano: 2,9 km e circa 90 m di salita fino alla Sella Monte Acquasanta, poi ritorno per la stessa via, circa 1 h 55 in tutto, misurate da ORMA.",
   "Terracina asks for dogs on a lead in places open to the public": "Terracina chiede i cani al guinzaglio nei luoghi aperti al pubblico",

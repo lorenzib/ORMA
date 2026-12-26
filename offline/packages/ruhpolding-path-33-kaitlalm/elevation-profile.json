@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "trailId": "ruhpolding-path-33-kaitlalm",
+  "distanceKm": 12.4,
+  "ascentM": 297,
+  "source": "ORMA route profile",
+  "points": [
+    {
+      "km": 0,
+      "elev": 700
+    },
+    {
+      "km": 0.9,
+      "elev": 722
+    },
+    {
+      "km": 1.9,
+      "elev": 758
+    },
+    {
+      "km": 2.8,
+      "elev": 773
+    },
+    {
+      "km": 3.8,
+      "elev": 807
+    },
+    {
+      "km": 4.7,
+      "elev": 861
+    },
+    {
+      "km": 5.6,
+      "elev": 943
+    },
+    {
+      "km": 6.1,
+      "elev": 973
+    },
+    {
+      "km": 6.4,
+      "elev": 969
+    },
+    {
+      "km": 7.4,
+      "elev": 887
+    },
+    {
+      "km": 8.3,
+      "elev": 821
+    },
+    {
+      "km": 9.3,
+      "elev": 770
+    },
+    {
+      "km": 10.2,
+      "elev": 763
+    },
+    {
+      "km": 11.1,
+      "elev": 729
+    },
+    {
+      "km": 12.1,
+      "elev": 703
+    },
+    {
+      "km": 12.4,
+      "elev": 700
+    }
+  ]
+}

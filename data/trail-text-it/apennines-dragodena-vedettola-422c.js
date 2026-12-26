@@ -1,7 +1,7 @@
 // apennines-dragodena-vedettola-422c in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 422C from Dragodena along through woods and clearings to Vedettola, and back the same way": "il sentiero 422C da Dragodena tra boschi e radure fino a Vedettola, e ritorno per la stessa via",
-  "Waymarked path 422C from Dragodena along through woods and clearings to Vedettola, and back the same way: 4.6 km there and back with 203 m of climb, about 1 h 40.": "Il sentiero 422C da Dragodena tra boschi e radure fino a Vedettola, e ritorno per la stessa via: 4,6 km andata e ritorno con 203 m di dislivello, circa 1 h 40.",
+  "waymarked path 422C from Dragodena through woods and clearings to Vedettola, and back the same way": "il sentiero 422C da Dragodena tra boschi e radure fino a Vedettola, e ritorno per la stessa via",
+  "Waymarked path 422C from Dragodena through woods and clearings to Vedettola, and back the same way: 4.6 km there and back with 203 m of climb, about 1 h 40.": "Il sentiero 422C da Dragodena tra boschi e radure fino a Vedettola, e ritorno per la stessa via: 4,6 km andata e ritorno con 203 m di dislivello, circa 1 h 40.",
   "Start at Dragodena: 2.3 km and about 142 m up to Vedettola, then the same way back, about 1 h 40 in all, measured by ORMA. Part shaded, part open.": "Parti da Dragodena: 2,3 km e circa 142 m di salita fino a Vedettola, poi ritorno per la stessa via, circa 1 h 40 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "The path crosses or follows a road for about 50 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 50 m in tutto: lì tieni il cane al guinzaglio",
   "Forest track and path": "Strada forestale e sentiero",

@@ -1,7 +1,7 @@
 // savoie-chaucisse-nanchard in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Chaucisse along through the woods to Nanchard, and back the same way": "il sentiero segnato da Chaucisse nel bosco fino a Nanchard, e ritorno per la stessa via",
-  "The waymarked path from Chaucisse along through the woods to Nanchard, and back the same way: 5.2 km there and back with 243 m of climb, about 1 h 55.": "Il sentiero segnato da Chaucisse nel bosco fino a Nanchard, e ritorno per la stessa via: 5,2 km andata e ritorno con 243 m di dislivello, circa 1 h 55.",
+  "the waymarked path from Chaucisse through the woods to Nanchard, and back the same way": "il sentiero segnato da Chaucisse nel bosco fino a Nanchard, e ritorno per la stessa via",
+  "The waymarked path from Chaucisse through the woods to Nanchard, and back the same way: 5.2 km there and back with 243 m of climb, about 1 h 55.": "Il sentiero segnato da Chaucisse nel bosco fino a Nanchard, e ritorno per la stessa via: 5,2 km andata e ritorno con 243 m di dislivello, circa 1 h 55.",
   "Start at Chaucisse: 2.6 km and about 141 m up to Nanchard, then the same way back, about 1 h 55 in all, measured by ORMA. Part shaded, part open.": "Parti da Chaucisse: 2,6 km e circa 141 m di salita fino a Nanchard, poi ritorno per la stessa via, circa 1 h 55 in tutto, misurati da ORMA. In parte all’ombra, in parte scoperto.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Forest track and path": "Strada forestale e sentiero",

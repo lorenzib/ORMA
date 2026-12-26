@@ -1,7 +1,7 @@
 // savoie-les-pointieres-les-cruets in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Pointières along through the woods to Les Cruets, and back the same way": "il sentiero segnato da Les Pointières nel bosco fino a Les Cruets, e ritorno per la stessa via",
-  "The waymarked path from Les Pointières along through the woods to Les Cruets, and back the same way: 2.4 km there and back with 151 m of climb, about 1 h 05.": "Il sentiero segnato da Les Pointières nel bosco fino a Les Cruets, e ritorno per la stessa via: 2,4 km andata e ritorno con 151 m di dislivello, circa 1 h 05.",
+  "the waymarked path from Les Pointières through the woods to Les Cruets, and back the same way": "il sentiero segnato da Les Pointières nel bosco fino a Les Cruets, e ritorno per la stessa via",
+  "The waymarked path from Les Pointières through the woods to Les Cruets, and back the same way: 2.4 km there and back with 151 m of climb, about 1 h 05.": "Il sentiero segnato da Les Pointières nel bosco fino a Les Cruets, e ritorno per la stessa via: 2,4 km andata e ritorno con 151 m di dislivello, circa 1 h 05.",
   "Start at Les Pointières: 1.2 km and about 120 m up to Les Cruets, then the same way back, about 1 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Pointières: 1,2 km e circa 120 m di salita fino a Les Cruets, poi ritorno per la stessa via, circa 1 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

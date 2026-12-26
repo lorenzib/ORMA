@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-vigolo-colle-cargadura",
   "name": "Vigolo to Colle Cargadura",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T16:41:32.684Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.404Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 491012,
@@ -233,7 +233,7 @@
       "label": "Vigolo to Colle Cargadura safety information",
       "url": "safety.json",
       "bytes": 1569,
-      "sha256": "1925db2d688a3695f354a29c41a6ef2bd9e6d5ef3b826b9e7b653273d3908a3c"
+      "sha256": "b4402906e80459ca7743e1ad9418cc34c59e194b5c4c7d1188345c9f1d3b12f2"
     }
   ]
 }

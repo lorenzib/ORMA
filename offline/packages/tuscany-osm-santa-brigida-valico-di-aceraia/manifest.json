@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-santa-brigida-valico-di-aceraia",
   "name": "Santa Brigida to Valico di Aceraia",
-  "version": "2026.12.17-beta.1",
-  "generatedAt": "2026-12-17T17:58:16.133Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.604Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 432368,
@@ -233,7 +233,7 @@
       "label": "Santa Brigida to Valico di Aceraia safety information",
       "url": "safety.json",
       "bytes": 1615,
-      "sha256": "5bbd0f9b0382c3ea4911790dbba3dc1ce5776b2b79307fc91d8a057bc4ee6f3d"
+      "sha256": "4ee4de19a274b89277f5d86989a575e6dcb8ffab772b8901ced0ecb696f4c1fc"
     }
   ]
 }

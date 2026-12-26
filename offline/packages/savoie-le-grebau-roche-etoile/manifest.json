@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-grebau-roche-etoile",
   "name": "Roche Étoile from Le Grébau",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:21:09.487Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.076Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 416974,
@@ -233,7 +233,7 @@
       "label": "Roche Étoile from Le Grébau safety information",
       "url": "safety.json",
       "bytes": 1719,
-      "sha256": "c6d0f9a3db015fbd93894b3cad1441b4c453a446e493d7ff56229fa79c47545e"
+      "sha256": "0e6a4b8ebf79d0ad77c382c2ccf31cbb1b94fb0e62b21dbd41fe9ad2a7e9d0be"
     }
   ]
 }

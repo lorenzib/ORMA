@@ -1,6 +1,6 @@
 // attimis-path-a13-chiesa-di-sant-anna in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "Attimis–Faedis path A13 from Subit in the Valli del Torre, along through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way": "il sentiero Attimis–Faedis A13 da Subit in Valli del Torre, nel bosco, oltre Duola, fino alla Chiesa di Sant'Anna, e ritorno per la stessa via",
+  "Attimis–Faedis path A13 from Subit in the Valli del Torre, through the woods, past Duola, to Chiesa di Sant'Anna, and back the same way": "il sentiero Attimis–Faedis A13 da Subit in Valli del Torre, nel bosco, oltre Duola, fino alla Chiesa di Sant'Anna, e ritorno per la stessa via",
   "Attimis–Faedis path A13 from Subit through the woods, past Duola, to Chiesa di Sant'Anna at about 730 m: 5.8 km there and back with 329 m of climb, about 2 h 30.": "Il sentiero Attimis–Faedis A13 da Subit nel bosco, oltre Duola, fino alla Chiesa di Sant'Anna a circa 730 m: 5,8 km andata e ritorno con 329 m di dislivello, circa 2 h 30.",
   "Start at Subit: 2.9 km and about 175 m of climbing to Chiesa di Sant'Anna, then the same way back, about 2 h 30 in all, measured by ORMA.": "Parti da Subit: 2,9 km e circa 175 m di salita fino alla Chiesa di Sant'Anna, poi ritorno per la stessa via, circa 2 h 30 in tutto, misurate da ORMA.",
   "Woodland path": "Sentiero nel bosco",

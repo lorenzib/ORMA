@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-case-peroni-colli-di-valletti",
   "name": "Case Peroni to Colli di Valletti",
-  "version": "2026.12.14-beta.2",
-  "generatedAt": "2026-12-14T09:48:28.069Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:12.371Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 748420,
@@ -233,7 +233,7 @@
       "label": "Case Peroni to Colli di Valletti safety information",
       "url": "safety.json",
       "bytes": 2050,
-      "sha256": "e9aa179a89c3875a4ddae25841cbb44a7faba7d8bf92adc65a22298c633a5ba2"
+      "sha256": "9e94659089698a4c05eae5766a83c26bcd0ad6d44b01c21d839fcadb60e4b353"
     }
   ]
 }

@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "isere-les-ayettes-laval-chateau",
   "name": "Laval - Château from Les Ayettes",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:16:11.715Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.560Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 316766,
+  "packageBytes": 316692,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.24967,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Laval - Château from Les Ayettes safety information",
       "url": "safety.json",
-      "bytes": 1724,
-      "sha256": "63de3790106f60b21eda5c2cad0cfcea38bd1d69836f2f0b7176096de8fab8fc"
+      "bytes": 1650,
+      "sha256": "13ac48e1e10df743cff25f78d1dd497c5e15b65e9d22d9735f3edf7e57cdc58e"
     }
   ]
 }

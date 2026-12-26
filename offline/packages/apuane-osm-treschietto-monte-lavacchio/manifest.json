@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-treschietto-monte-lavacchio",
   "name": "Treschietto to Monte Lavacchio",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T20:31:05.927Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.011Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 215590,
@@ -233,7 +233,7 @@
       "label": "Treschietto to Monte Lavacchio safety information",
       "url": "safety.json",
       "bytes": 1604,
-      "sha256": "b6b3a11ae30e911f08c6577ed91212eddd17009c9df23994caf36b64d6ba74ef"
+      "sha256": "face64e55a5cd2bf1883f68c995d63bed27aaf73a4b2bed65c4d1f19cdda3cbc"
     }
   ]
 }

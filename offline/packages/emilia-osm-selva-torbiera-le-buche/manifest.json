@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-selva-torbiera-le-buche",
   "name": "Selva to Torbiera Le Buche",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:28.816Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.435Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 292186,
@@ -233,7 +233,7 @@
       "label": "Selva to Torbiera Le Buche safety information",
       "url": "safety.json",
       "bytes": 1727,
-      "sha256": "f64c24e027ee119b5197cccdc22820ff149a9e295abbcd07d289e59805a431ae"
+      "sha256": "55f21c0873680826535cb3e34c8c85f12767b70d6c2be42f1170ef6fa0f84d5b"
     }
   ]
 }

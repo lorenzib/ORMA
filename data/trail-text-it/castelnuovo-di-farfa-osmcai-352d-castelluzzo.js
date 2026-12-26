@@ -1,6 +1,6 @@
 // castelnuovo-di-farfa-osmcai-352d-castelluzzo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 352D from Piscine di Farfa in the Sabina hills, along through the woods to Castelluzzo, and back the same way": "il sentiero CAI 352D da Piscine di Farfa in Sabina, nel bosco fino a Castelluzzo, e ritorno per la stessa via",
+  "CAI path 352D from Piscine di Farfa in the Sabina hills, through the woods to Castelluzzo, and back the same way": "il sentiero CAI 352D da Piscine di Farfa in Sabina, nel bosco fino a Castelluzzo, e ritorno per la stessa via",
   "CAI path 352D from Piscine di Farfa through the woods to Castelluzzo at about 105 m: 1.6 km there and back with 0 m of climb, about 0 h 25.": "Il sentiero CAI 352D da Piscine di Farfa nel bosco fino a Castelluzzo a circa 105 m: 1,6 km andata e ritorno con 0 m di dislivello, circa 0 h 25.",
   "Start at Piscine di Farfa: 0.8 km and about 0 m of climbing to Castelluzzo, then the same way back, about 0 h 25 in all, measured by ORMA.": "Parti da Piscine di Farfa: 0,8 km e circa 0 m di salita fino a Castelluzzo, poi ritorno per la stessa via, circa 0 h 25 in tutto, misurate da ORMA.",
   "Woodland path": "Sentiero nel bosco",

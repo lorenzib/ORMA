@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-nozarego-molini-di-san-fruttuoso",
   "name": "Nozarego to Molini di San Fruttuoso",
-  "version": "2026.12.14-beta.1",
-  "generatedAt": "2026-12-14T12:17:35.378Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.847Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 607590,
@@ -233,7 +233,7 @@
       "label": "Nozarego to Molini di San Fruttuoso safety information",
       "url": "safety.json",
       "bytes": 1763,
-      "sha256": "f3f7c42bb666ad6042de28f28c39f85a9d4ad8b0c93df5abf1c7c3442e481e89"
+      "sha256": "8759ebb1d61a8a5954caf31a356bcaa6e2e23548f081018528251837ff3c401d"
     }
   ]
 }

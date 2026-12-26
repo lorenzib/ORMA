@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-valico-dei-solini-passo-alpicella",
   "name": "Valico dei Solini to Passo Alpicella",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:01:04.849Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.174Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 611306,
@@ -233,7 +233,7 @@
       "label": "Valico dei Solini to Passo Alpicella safety information",
       "url": "safety.json",
       "bytes": 1648,
-      "sha256": "3383e44247abaab323cfa966164f84b35e013c83a55c7beee5487e588fd912b2"
+      "sha256": "96bbb35b5e439b5893997a6d27cef104f3a0ce2b6fee8335701b67ad36c188a4"
     }
   ]
 }

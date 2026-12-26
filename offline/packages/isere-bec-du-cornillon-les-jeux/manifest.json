@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-bec-du-cornillon-les-jeux",
   "name": "Les Jeux from Bec du Cornillon",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:18:35.379Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.628Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 328020,
@@ -233,7 +233,7 @@
       "label": "Les Jeux from Bec du Cornillon safety information",
       "url": "safety.json",
       "bytes": 2347,
-      "sha256": "baa9df8107e47f64f30a4d9aa69e26d48d20e8f7cc4dffa3b0ea773cf38291c7"
+      "sha256": "a2f704c7ade7df1a2ed253a5b22c9b983f8dc3f0192bf0af2ed4c85a392a4b06"
     }
   ]
 }

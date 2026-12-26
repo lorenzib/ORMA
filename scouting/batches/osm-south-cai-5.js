@@ -1068,7 +1068,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/12677588",
   "name": "Grotta di San Nicola from Staffoli",
   "slug": "grotta-di-san-nicola-staffoli",
-  "gloss": "CAI path 499A from Staffoli in the Cicolano, along through the woods to Grotta di San Nicola, and back the same way",
+  "gloss": "CAI path 499A from Staffoli in the Cicolano, through the woods to Grotta di San Nicola, and back the same way",
   "pageName": "Staffoli – Grotta di San Nicola",
   "loop": false,
   "quote": "Club Alpino Italiano · sentiero 499A · Staffoli-Grotta di San Nicola",

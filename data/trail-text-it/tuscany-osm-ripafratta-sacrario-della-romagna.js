@@ -8,7 +8,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path and forest track": "Sentiero e strada forestale",
   "Ripafratta, where path 105 starts": "Ripafratta, dove parte il sentiero 105",
   "A stream runs between grassy banks towards a wooded hill topped by a ruined fortress.": "Un corso d’acqua scorre tra argini erbosi verso una collina boscosa con una fortezza in rovina.",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Ripafratta. Path 105 starts here: follow its red and white waymarks.": "Parti da Ripafratta. Il sentiero 105 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 105 to Sacrario della Romagna. Come back the same way.": "Segui i segnavia del sentiero 105 fino a Sacrario della Romagna. Torna per la stessa via.",
   "Path 105 waymarks from Ripafratta; Sacrario della Romagna; back the same way.": "Segnavia del sentiero 105 da Ripafratta; Sacrario della Romagna; ritorno per la stessa via.",

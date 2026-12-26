@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "hautes-alpes-le-chateau-d-ancelle-coullon-du-chateau",
   "name": "Coullon du Château from Le Château d'Ancelle",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:20:04.264Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.044Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 319993,
+  "packageBytes": 319994,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.59916,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Coullon du Château from Le Château d'Ancelle safety information",
       "url": "safety.json",
-      "bytes": 1794,
-      "sha256": "2a35634213a375ce1afd846e6cccdbee03a34be428272d2df4b544cd93e440d2"
+      "bytes": 1795,
+      "sha256": "834a72fb3bf6404a4fd15a188f3fdba271b6b476cac58f81db9ab0ef2efff2b4"
     }
   ]
 }

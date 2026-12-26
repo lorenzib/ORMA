@@ -10,7 +10,7 @@
     "highestPointM": 1279,
     "expectedDuration": "4 h 45 min",
     "difficulty": "Hard",
-    "shadePercent": 59
+    "shadePercent": 46
   },
   "trailhead": {
     "lat": 44.476365,
@@ -21,6 +21,7 @@
   "cautions": [
     "About 3.5 km of path 257C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.",
     "About 2.2 km each way is on quiet lanes: keep your dog close where cars may pass.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.",
     "No water point is listed on this walk: carry enough for you and your dog.",
     "Follow local signs, lead rules and temporary closures."
   ],
@@ -44,6 +45,7 @@
     "Parazzuolo to Monte Ramaceto": "Da Parazzuolo al Monte Ramaceto",
     "Parazzuolo, where path 257C starts": "Parazzuolo, dove parte il sentiero 257C",
     "About 3.5 km of path 257C is mountain path (T2 on OpenStreetMap): rough, steep in places and slippery when wet, so sure feet are needed.": "Circa 3,5 km del sentiero 257C sono sentiero di montagna (T2 su OpenStreetMap): sconnesso, ripido in alcuni tratti e scivoloso quando è bagnato, quindi serve passo sicuro.",
-    "About 2.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto."
+    "About 2.2 km each way is on quiet lanes: keep your dog close where cars may pass.": "Circa 2,2 km per ogni senso sono su stradine tranquille: tieni il cane vicino dove possono passare auto.",
+    "The top is open and exposed to the weather: turn back in thunderstorms, strong wind or mist.": "La parte alta è aperta ed esposta al tempo: torna indietro in caso di temporale, vento forte o nebbia."
   }
 }

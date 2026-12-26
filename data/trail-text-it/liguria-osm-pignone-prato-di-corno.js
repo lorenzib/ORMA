@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path": "Sentiero",
   "Pignone, where path 556 starts": "Pignone, dove parte il sentiero 556",
   "A village with a bell tower behind green fields and wooded hills": "Un paese con il campanile tra campi verdi e colline boscose",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Pignone. Path 556 starts here: follow its red and white waymarks.": "Parti da Pignone. Il sentiero 556 parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 556 to Prato di Corno. Come back the same way.": "Segui i segnavia del sentiero 556 fino al Prato di Corno. Torna per la stessa via.",
   "Path 556 waymarks from Pignone; Prato di Corno; back the same way.": "Segnavia del sentiero 556 da Pignone; Prato di Corno; ritorno per la stessa via.",

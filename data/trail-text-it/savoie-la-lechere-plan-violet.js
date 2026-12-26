@@ -1,7 +1,7 @@
 // savoie-la-lechere-plan-violet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from La Léchère along through the woods to Plan Violet, and back the same way": "il sentiero segnato da La Léchère nel bosco fino al Plan Violet, e ritorno per la stessa via",
-  "The waymarked path from La Léchère along through the woods to Plan Violet, and back the same way: 3.6 km there and back with 22 m of climb, about 0 h 55.": "Il sentiero segnato da La Léchère nel bosco fino al Plan Violet, e ritorno per la stessa via: 3,6 km andata e ritorno con 22 m di dislivello, circa 0 h 55.",
+  "the waymarked path from La Léchère through the woods to Plan Violet, and back the same way": "il sentiero segnato da La Léchère nel bosco fino al Plan Violet, e ritorno per la stessa via",
+  "The waymarked path from La Léchère through the woods to Plan Violet, and back the same way: 3.6 km there and back with 22 m of climb, about 0 h 55.": "Il sentiero segnato da La Léchère nel bosco fino al Plan Violet, e ritorno per la stessa via: 3,6 km andata e ritorno con 22 m di dislivello, circa 0 h 55.",
   "Start at La Léchère: 1.8 km and about 22 m up to Plan Violet, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Léchère: 1,8 km e circa 22 m di salita fino al Plan Violet, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Forest track and path": "Strada forestale e sentiero",

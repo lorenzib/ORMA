@@ -1,7 +1,7 @@
 // lombardy-anfurro-ortighera in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 139A from Anfurro along through the woods past Crapa to Ortighera, and back the same way": "il sentiero 139A da Anfurro nel bosco passando per Crapa fino a Ortighera, e ritorno per la stessa via",
-  "Waymarked path 139A from Anfurro along through the woods past Crapa to Ortighera, and back the same way: 9.9 km there and back with 721 m of climb, about 5 h 05.": "Il sentiero 139A da Anfurro nel bosco passando per Crapa fino a Ortighera, e ritorno per la stessa via: 9,9 km andata e ritorno con 721 m di dislivello, circa 5 h 05.",
+  "waymarked path 139A from Anfurro through the woods past Crapa to Ortighera, and back the same way": "il sentiero 139A da Anfurro nel bosco passando per Crapa fino a Ortighera, e ritorno per la stessa via",
+  "Waymarked path 139A from Anfurro through the woods past Crapa to Ortighera, and back the same way: 9.9 km there and back with 721 m of climb, about 5 h 05.": "Il sentiero 139A da Anfurro nel bosco passando per Crapa fino a Ortighera, e ritorno per la stessa via: 9,9 km andata e ritorno con 721 m di dislivello, circa 5 h 05.",
   "Start at Anfurro: 4.9 km and about 386 m up to Ortighera, then the same way back, about 5 h 05 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Anfurro: 4,9 km e circa 386 m di salita fino a Ortighera, poi ritorno per la stessa via, circa 5 h 05 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

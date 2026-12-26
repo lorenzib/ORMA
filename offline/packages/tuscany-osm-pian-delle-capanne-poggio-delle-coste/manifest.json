@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-pian-delle-capanne-poggio-delle-coste",
   "name": "Pian delle Capanne to Poggio delle Coste",
-  "version": "2026.12.20-beta.1",
-  "generatedAt": "2026-12-20T15:49:31.239Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:11.267Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 318363,
@@ -233,7 +233,7 @@
       "label": "Pian delle Capanne to Poggio delle Coste safety information",
       "url": "safety.json",
       "bytes": 1652,
-      "sha256": "b88612c5e8b567dd9eedfdb033a16f6d0f7649e7e72c6e3e2f44fa66ffc9e2ff"
+      "sha256": "446b323152c7da2454c978e4d544a587f9ef0c1ad1a59940b879c6df7c7cc7ab"
     }
   ]
 }

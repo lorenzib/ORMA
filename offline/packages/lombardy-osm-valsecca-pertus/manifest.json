@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-valsecca-pertus",
   "name": "Valsecca to Pertüs",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T15:28:28.770Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.452Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 723754,
@@ -233,7 +233,7 @@
       "label": "Valsecca to Pertüs safety information",
       "url": "safety.json",
       "bytes": 2314,
-      "sha256": "d12a6554b3b19194d9d7f543fe38bef0d6aff80cf57274497ff9cfd2d66585aa"
+      "sha256": "3b396564f8fb509642a4bd84e313f8da759ae0bb2494c0a9ecb84135582a5774"
     }
   ]
 }

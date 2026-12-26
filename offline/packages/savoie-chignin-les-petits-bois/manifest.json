@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-chignin-les-petits-bois",
   "name": "Les Petits Bois from Chignin",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T20:16:59.984Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.914Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 483742,
+  "packageBytes": 483669,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.51937,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Les Petits Bois from Chignin safety information",
       "url": "safety.json",
-      "bytes": 1704,
-      "sha256": "0703fcd179d1288e0e31ea5100d6bca28e47431b8ce7d9b0f8dde6ff23fd2661"
+      "bytes": 1631,
+      "sha256": "1ce6151b0be7d45ac85a53bbb8e89192fd3e98ccf6122ab830516d11ba948421"
     }
   ]
 }

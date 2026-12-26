@@ -1105,7 +1105,7 @@ const walks = [
   "page": "https://www.openstreetmap.org/relation/3328052",
   "name": "Cappuccini di Albano from Nemi",
   "slug": "cappuccini-di-albano-nemi",
-  "gloss": "CAI path 511 from Nemi in the Castelli Romani, along through the woods, past Il sassone and Fontana Tempesta, to Cappuccini di Albano, and back the same way",
+  "gloss": "CAI path 511 from Nemi in the Castelli Romani, through the woods, past Il sassone and Fontana Tempesta, to Cappuccini di Albano, and back the same way",
   "pageName": "Nemi – Cappuccini di Albano",
   "loop": false,
   "quote": "Parco Regionale dei Castelli Romani · sentiero 511 · Cappuccini di Albano – Lago di Nemi",

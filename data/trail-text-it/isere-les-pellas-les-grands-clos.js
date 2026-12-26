@@ -1,7 +1,7 @@
 // isere-les-pellas-les-grands-clos in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Pellas along through the woods to Les Grands Clos, and back the same way": "il sentiero segnato da Les Pellas nel bosco fino a Les Grands Clos, e ritorno per la stessa via",
-  "The waymarked path from Les Pellas along through the woods to Les Grands Clos, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55.": "Il sentiero segnato da Les Pellas nel bosco fino a Les Grands Clos, e ritorno per la stessa via: 2,5 km andata e ritorno con 107 m di dislivello, circa 0 h 55.",
+  "the waymarked path from Les Pellas through the woods to Les Grands Clos, and back the same way": "il sentiero segnato da Les Pellas nel bosco fino a Les Grands Clos, e ritorno per la stessa via",
+  "The waymarked path from Les Pellas through the woods to Les Grands Clos, and back the same way: 2.5 km there and back with 107 m of climb, about 0 h 55.": "Il sentiero segnato da Les Pellas nel bosco fino a Les Grands Clos, e ritorno per la stessa via: 2,5 km andata e ritorno con 107 m di dislivello, circa 0 h 55.",
   "Start at Les Pellas: 1.3 km and about 107 m up to Les Grands Clos, then the same way back, about 0 h 55 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Pellas: 1,3 km e circa 107 m di salita fino a Les Grands Clos, poi ritorno per la stessa via, circa 0 h 55 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",

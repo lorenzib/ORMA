@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-molino-di-corezzo-biforco",
   "name": "Molino di Corezzo to Biforco",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T17:53:20.515Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.168Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 402150,
@@ -233,7 +233,7 @@
       "label": "Molino di Corezzo to Biforco safety information",
       "url": "safety.json",
       "bytes": 1608,
-      "sha256": "61bc5cbf0e46c6f329c9ee0325d39a9f38cca7a0bd1c515460fbfc07bc2caace"
+      "sha256": "4d338dbd617a1c35da46a47408f28bde7c1c468a44a06764bb8ca6fbb34dae96"
     }
   ]
 }

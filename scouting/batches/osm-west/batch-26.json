@@ -434,7 +434,7 @@
   ],
   "water": [],
   "lakeEnd": false,
-  "shade": 94,
+  "shade": 62,
   "lanePct": 4,
   "mainm": 0,
   "trackPct": 38,
@@ -473,7 +473,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos (26 December 2026)"
  },
  {
   "rel": 8550530,
@@ -1231,7 +1232,7 @@
    }
   ],
   "lakeEnd": false,
-  "shade": 35,
+  "shade": 21,
   "lanePct": 0,
   "mainm": 0,
   "trackPct": 6,
@@ -1270,7 +1271,8 @@
   "checked": "10 Dec 2026",
   "loopName": null,
   "photo": null,
-  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)"
+  "photoWanted": "no openly licensed photo on the line yet (Wikimedia Commons searched within 30 m, 10 Dec 2026)",
+  "shadeFrom": "judged on official aerial photos (26 December 2026)"
  },
  {
   "rel": 15917683,

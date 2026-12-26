@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-arzeno-passo-del-biscia",
   "name": "Arzeno to Passo del Biscia",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:04:22.120Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.991Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 502456,
+  "packageBytes": 502809,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 44.35769,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "Arzeno to Passo del Biscia safety information",
       "url": "safety.json",
-      "bytes": 2016,
-      "sha256": "65108bbb3df28c438c14037744d606b74a1627f510efaef6a870b71d12901263"
+      "bytes": 2369,
+      "sha256": "64b8278401620662c191e3db415e7bdda05b8f18720990920e7530d4768ebdaa"
     }
   ]
 }

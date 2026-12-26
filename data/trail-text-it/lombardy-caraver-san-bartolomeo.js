@@ -1,7 +1,7 @@
 // lombardy-caraver-san-bartolomeo in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path 155B from Caraver along through the woods to San Bartolomeo, and back the same way": "il sentiero 155B da Caraver nel bosco fino a San Bartolomeo, e ritorno per la stessa via",
-  "Waymarked path 155B from Caraver along through the woods to San Bartolomeo, and back the same way: 2.8 km there and back with 119 m of climb, about 1 h.": "Il sentiero 155B da Caraver nel bosco fino a San Bartolomeo, e ritorno per la stessa via: 2,8 km andata e ritorno con 119 m di dislivello, circa 1 h.",
+  "waymarked path 155B from Caraver through the woods to San Bartolomeo, and back the same way": "il sentiero 155B da Caraver nel bosco fino a San Bartolomeo, e ritorno per la stessa via",
+  "Waymarked path 155B from Caraver through the woods to San Bartolomeo, and back the same way: 2.8 km there and back with 119 m of climb, about 1 h.": "Il sentiero 155B da Caraver nel bosco fino a San Bartolomeo, e ritorno per la stessa via: 2,8 km andata e ritorno con 119 m di dislivello, circa 1 h.",
   "Start at Caraver: 1.4 km and about 61 m up to San Bartolomeo, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Caraver: 1,4 km e circa 61 m di salita fino a San Bartolomeo, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 1.5 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,5 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

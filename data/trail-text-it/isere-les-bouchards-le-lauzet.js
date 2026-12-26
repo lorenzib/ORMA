@@ -1,7 +1,7 @@
 // isere-les-bouchards-le-lauzet in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "the waymarked path from Les Bouchards along through the woods to Le Lauzet, and back the same way": "il sentiero segnato da Les Bouchards nel bosco fino a Le Lauzet, e ritorno per la stessa via",
-  "The waymarked path from Les Bouchards along through the woods to Le Lauzet, and back the same way: 2.9 km there and back with 112 m of climb, about 1 h.": "Il sentiero segnato da Les Bouchards nel bosco fino a Le Lauzet, e ritorno per la stessa via: 2,9 km andata e ritorno con 112 m di dislivello, circa 1 h.",
+  "the waymarked path from Les Bouchards through the woods to Le Lauzet, and back the same way": "il sentiero segnato da Les Bouchards nel bosco fino a Le Lauzet, e ritorno per la stessa via",
+  "The waymarked path from Les Bouchards through the woods to Le Lauzet, and back the same way: 2.9 km there and back with 112 m of climb, about 1 h.": "Il sentiero segnato da Les Bouchards nel bosco fino a Le Lauzet, e ritorno per la stessa via: 2,9 km andata e ritorno con 112 m di dislivello, circa 1 h.",
   "Start at Les Bouchards: 1.5 km and about 112 m up to Le Lauzet, then the same way back, about 1 h in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da Les Bouchards: 1,5 km e circa 112 m di salita fino a Le Lauzet, poi ritorno per la stessa via, circa 1 h in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "About 1.8 km of the walk is mountain path (T2 in OSM), steep or rough in places: sure feet needed": "Circa 1,8 km della camminata sono sentiero di montagna (T2 in OSM), ripido o sconnesso in alcuni punti: serve passo sicuro",
   "Mountain path": "Sentiero di montagna",

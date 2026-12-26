@@ -7,12 +7,12 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Plan David, Gressan, where waymarked path 21 starts": "Plan David, Gressan, dove parte il sentiero 21",
-  "Route map of Dobet from Plan David: its line and its climb, drawn by ORMA": "Mappa del percorso Dal Plan David a Dobet: il tracciato e la salita, disegnati da ORMA",
+  "A snowy village at the foot of a wooded slope": "Un paese innevato ai piedi di un versante boscoso",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Plan David (Gressan), at about 729 m; there is a car park. The red and white signs for waymarked path 21 start here.": "Parti dal Plan David (Gressan), a circa 729 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero 21.",
   "Follow the signs for waymarked path 21 past Cappella dell'Addolorata and Cret Dessus to Dobet. Come back the same way.": "Segui i segnavia del sentiero 21 passando per Cappella dell'Addolorata e Cret Dessus fino a Dobet. Torna per la stessa via.",
   "Waymarked path 21 signs at Plan David; Cappella dell'Addolorata; Cret Dessus; Dobet; back the same way.": "Segnavia del sentiero 21 al Plan David; Cappella dell'Addolorata; Cret Dessus; Dobet; ritorno per la stessa via.",
   "Clapey": "Clapey",
   "Moline": "Moline",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Clapey under snow, near the walk": "Clapey sotto la neve, vicino al percorso"
 });

@@ -7,7 +7,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Path, forest track and quiet lanes": "Sentiero, strada forestale e stradine tranquille",
   "Polverara, where path 241C starts": "Polverara, dove parte il sentiero 241C",
   "Route map of Polverara to Passo di Ri: its line and its climb, drawn by ORMA": "Mappa del percorso Da Polverara al Passo di Ri: il tracciato e la salita, disegnati da ORMA",
-  "Partly shaded: stretches in woods alternate with open slopes.": "In parte all’ombra: tratti nei boschi si alternano a pendii aperti.",
+  "Mostly shaded in woods; open where the path crosses clearings.": "Per lo più all’ombra nei boschi; scoperto dove il sentiero attraversa radure.",
   "Start at Polverara. Path 241C starts here: follow its red and white waymarks.": "Parti da Polverara. Il sentiero 241C parte da qui: segui i suoi segnavia bianco-rossi.",
   "Follow the waymarks of path 241C to Passo di Ri. Come back the same way.": "Segui i segnavia del sentiero 241C fino al Passo di Ri. Torna per la stessa via.",
   "Path 241C waymarks from Polverara; Passo di Ri; back the same way.": "Segnavia del sentiero 241C da Polverara; Passo di Ri; ritorno per la stessa via.",

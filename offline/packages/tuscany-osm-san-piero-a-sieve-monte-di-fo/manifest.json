@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "tuscany-osm-san-piero-a-sieve-monte-di-fo",
   "name": "Passo della Futa to Bivio sentiero 352A",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.797Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.043Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 554265,
@@ -233,7 +233,7 @@
       "label": "Passo della Futa to Bivio sentiero 352A safety information",
       "url": "safety.json",
       "bytes": 1644,
-      "sha256": "52e026c70b8a39d80cf396dffd5b9fd05cd94073ba0fbd3cc8d9aa7efcae7d14"
+      "sha256": "81a3aa63ad56d61b0cbca674f818765d2518a7673162e82d81f6d5cd07699423"
     }
   ]
 }

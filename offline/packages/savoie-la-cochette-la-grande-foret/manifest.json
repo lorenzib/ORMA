@@ -2,11 +2,11 @@
   "schemaVersion": 1,
   "trailId": "savoie-la-cochette-la-grande-foret",
   "name": "La Grande Forêt from La Cochette",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:10:00.683Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.575Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
-  "packageBytes": 433134,
+  "packageBytes": 433133,
   "packageBudgetBytes": 5242880,
   "bounds": {
     "south": 45.49516,
@@ -232,8 +232,8 @@
       "required": true,
       "label": "La Grande Forêt from La Cochette safety information",
       "url": "safety.json",
-      "bytes": 1619,
-      "sha256": "efaf71a82d82f9b382a31bac5ce28e5452125bb6088af790dbcd58bea74a039d"
+      "bytes": 1618,
+      "sha256": "f11591a691efb9f2504679bf2fd037ed2824aca4ef2e8ed5619c7ab20b9ea078"
     }
   ]
 }

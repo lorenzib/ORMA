@@ -6,7 +6,7 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Some stretches are steep or stony: watch your dog’s paws on the way down": "Alcuni tratti sono ripidi o sassosi: in discesa fai attenzione alle zampe del cane",
   "Forest track and path": "Strada forestale e sentiero",
   "Ugine, where the waymarked path starts": "Ugine, dove parte il sentiero segnato",
-  "Route map of La Combaz from Ugine: its line and its climb, drawn by ORMA": "Mappa del percorso Da Ugine a La Combaz: il tracciato e la salita, disegnati da ORMA",
+  "Calm lake reflecting a mountain with snow on its summits": "Lago calmo che riflette una montagna con le cime innevate",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Ugine, at about 408 m; there is a car park. The yellow waymarks for the waymarked path start here.": "Parti da Ugine, a circa 408 m; c’è un parcheggio. Qui partono i segnavia gialli del sentiero segnato.",
   "Follow the signs for the waymarked path to La Combaz. The path climbs about 360 m to La Combaz, at about 767 m. Come back the same way.": "Segui i segnavia del sentiero segnato fino a La Combaz. Si sale di circa 360 m fino a La Combaz, a circa 767 m. Torna per la stessa via.",
@@ -14,5 +14,5 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Bassin de la Combaz (privé)": "Bassin de la Combaz (privé)",
   "Bassin de l'Epenette (privé)": "Bassin de l'Epenette (privé)",
   "Drinking water": "Acqua potabile",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Lake at the Berges de La Chaise, Ugine, near the walk": "Il lago delle Berges de La Chaise a Ugine, vicino al percorso"
 });

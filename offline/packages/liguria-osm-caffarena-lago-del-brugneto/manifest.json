@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-caffarena-lago-del-brugneto",
   "name": "Caffarena to Lago del Brugneto",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:09:31.426Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:10.767Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 317733,
@@ -233,7 +233,7 @@
       "label": "Caffarena to Lago del Brugneto safety information",
       "url": "safety.json",
       "bytes": 1598,
-      "sha256": "85d207f9f9a0fce95916be090457d7b3ae5795f764a9c36638c24596de239fdf"
+      "sha256": "0f9615e73ef09a88ae908932a82e5f1879aeb3e2bc7e993c0ab929d4c6bcb0e2"
     }
   ]
 }

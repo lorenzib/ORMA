@@ -40298,6 +40298,206 @@
       "foundBy": "orma-hand-audit",
       "verifiedAt": "2026-12-15T22:00:00.000Z"
     },
+    "savoie-la-pissoire-les-rousses": {
+      "url": "https://www.openstreetmap.org/relation/14510860",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Pissoire – Les Rousses",
+      "quote": "OpenStreetMap hiking route 14510860 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-riperts-au-fontaniou": {
+      "url": "https://www.openstreetmap.org/relation/17503936",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Riperts – Au Fontaniou",
+      "quote": "OpenStreetMap hiking route 17503936 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-3-fontaines-les-quatres-pierres": {
+      "url": "https://www.openstreetmap.org/relation/17464952",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les 3 Fontaines – Les Quatres Pierres",
+      "quote": "OpenStreetMap hiking route 17464952 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-les-monts-le-cuchet": {
+      "url": "https://www.openstreetmap.org/relation/17456065",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Monts – Le Cuchet",
+      "quote": "OpenStreetMap hiking route 17456065 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-les-chapelles-les-batteries": {
+      "url": "https://www.openstreetmap.org/relation/13831526",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Les Chapelles – Les Batteries",
+      "quote": "OpenStreetMap hiking route 13831526 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-le-chargeoir-les-gelinottes": {
+      "url": "https://www.openstreetmap.org/relation/17468121",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Le Chargeoir – Les Gelinottes",
+      "quote": "OpenStreetMap hiking route 17468121 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-trou-du-veau-pas-de-la-chevre": {
+      "url": "https://www.openstreetmap.org/relation/17464293",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Trou du Veau – Pas de la Chèvre",
+      "quote": "OpenStreetMap hiking route 17464293 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "isere-la-bonnetiere-collaron": {
+      "url": "https://www.openstreetmap.org/relation/17459083",
+      "publisher": "Département de l’Isère (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Bonnetière – Collaron",
+      "quote": "OpenStreetMap hiking route 17459083 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-la-cochette-le-villard-sambuis": {
+      "url": "https://www.openstreetmap.org/relation/13611018",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "La Cochette – Le Villard Sambuis",
+      "quote": "OpenStreetMap hiking route 13611018 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-celliers-dessus-sous-les-charmettes": {
+      "url": "https://www.openstreetmap.org/relation/14981403",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Celliers Dessus – Sous les Charmettes",
+      "quote": "OpenStreetMap hiking route 14981403 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "savoie-calypso-la-conduite-forcee": {
+      "url": "https://www.openstreetmap.org/relation/12153052",
+      "publisher": "Département de la Savoie (signposted walking network, PDIPR), as mapped on OpenStreetMap",
+      "name": "Calypso – La Conduite Forcée",
+      "quote": "OpenStreetMap hiking route 12153052 · network lwn",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-15T22:00:00.000Z"
+    },
+    "brannenburg-path-7-kirchbach": {
+      "url": "https://www.openstreetmap.org/relation/1107368",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Sankt Margarethen – Kirchbach",
+      "quote": "Gemeinde Brannenburg · Weg 7 · - Brannenburg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "fischbachau-path-665-breitenstein": {
+      "url": "https://www.openstreetmap.org/relation/1258402",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Birkenstein – Breitenstein",
+      "quote": "Gemeinde Fischbachau · Weg 665 · - Fischbachau",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "samerberg-path-216d-hochries": {
+      "url": "https://www.openstreetmap.org/relation/1622494",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Spatenau – Hochries",
+      "quote": "DAV Sektion Rosenheim · Weg 216d · - Hochries",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "bad-hindelang-path-georgs-geowelt-forscherpfad": {
+      "url": "https://www.openstreetmap.org/relation/19779438",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hirschbach",
+      "quote": "Gemeinde Bad Hindelang · Weg Georg´s Geowelt Forscherpfad · Georg’s Geowelt Forscherpfad",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-61-seeklause": {
+      "url": "https://www.openstreetmap.org/relation/2415491",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimbachbrücke – Seeklause",
+      "quote": "Nationalpark Berchtesgaden · Weg 61 · (Schattseitweg)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "obermaiselstein-path-pwb-beslerrunde": {
+      "url": "https://www.openstreetmap.org/relation/3240522",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Abzweig Wannenkopfhütte",
+      "quote": "Gemeinde Obermaiselstein · Weg PWB · Beslerrunde",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "bayrischzell-path-660c-bergcafe-siglhof": {
+      "url": "https://www.openstreetmap.org/relation/3405700",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Osterhofen – Bergcafé Siglhof",
+      "quote": "Gemeinde Bayrischzell · Weg 660c · - Osterhofen - Hochkreuth",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-63-halsalm": {
+      "url": "https://www.openstreetmap.org/relation/3920549",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Gasthof Auzinger",
+      "quote": "Nationalpark Berchtesgaden;Gemeinde Ramsau · Weg 63 · Halsalm",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-67-toter-mann": {
+      "url": "https://www.openstreetmap.org/relation/3971454",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Wimbachbrücke – Toter Mann",
+      "quote": "Gemeinde Ramsau · Weg 67 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-62-prinzregent-luitpold-weg": {
+      "url": "https://www.openstreetmap.org/relation/4649404",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Hintersee",
+      "quote": "Gemeinde Ramsau · Weg 62 · Prinzregent-Luitpold-Weg",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ramsau-bei-berchtesgaden-path-73-pfaffenthal": {
+      "url": "https://www.openstreetmap.org/relation/4652016",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Taubensee",
+      "quote": "Gemeinde Ramsau · Weg 73 · Pfaffenthal",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "gmund-path-683-neureuth": {
+      "url": "https://www.openstreetmap.org/relation/6250459",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Oberbuchberg – Neureuth",
+      "quote": "Gemeinde Gmund · Weg 683 ·  – ",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "oberaudorf-path-5c-wildbarren": {
+      "url": "https://www.openstreetmap.org/relation/915349",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Bichlersee – Wildbarren",
+      "quote": "Gemeinde Oberaudorf · Weg 5c · - Oberaudorf",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
+    "ruhpolding-path-33-kaitlalm": {
+      "url": "https://www.openstreetmap.org/relation/9514718",
+      "publisher": "Communes of the Bavarian Alps, the Berchtesgaden National Park and the German Alpine Club (DAV), waymarked path network, as mapped in OpenStreetMap",
+      "name": "Laubau – Kaitlalm",
+      "quote": "Gemeinde Ruhpolding · Weg 33 · (Laubau - Kaitlalm)",
+      "foundBy": "orma-hand-audit",
+      "verifiedAt": "2026-12-25T20:00:00.000Z"
+    },
     "swiss-turtmanntal-gruben-holustei-loop": {
       "url": "https://www.openstreetmap.org/relation/13237405",
       "publisher": "Wanderland Schweiz, as mapped on OpenStreetMap",

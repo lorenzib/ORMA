@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-sottocolle-bragalla",
   "name": "Passo della Scoffera to Bragalla",
-  "version": "2026.12.24-beta.3",
-  "generatedAt": "2026-12-24T18:45:00.819Z",
+  "version": "2026.12.26-beta.4",
+  "generatedAt": "2026-12-26T13:25:11.690Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1157840,
@@ -233,7 +233,7 @@
       "label": "Passo della Scoffera to Bragalla safety information",
       "url": "safety.json",
       "bytes": 2073,
-      "sha256": "5e74f6426de4d9ec5fa29c827f7050166481b5322676ef84ec7a139876d836c5"
+      "sha256": "cc698ba1f5f18bf71796f5960f142f0341dec3b5e1428999305ed9cbff46274d"
     }
   ]
 }

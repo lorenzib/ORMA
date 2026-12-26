@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-fivizzano-chiesina-tergagliana",
   "name": "Fivizzano to Chiesina Tergagliana",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T15:03:55.725Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:13.213Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 389039,
@@ -233,7 +233,7 @@
       "label": "Fivizzano to Chiesina Tergagliana safety information",
       "url": "safety.json",
       "bytes": 1585,
-      "sha256": "37bb3fe75314960ff6cfe27ab7c261d16264f83bb48e173a669ced09bc7cb2b5"
+      "sha256": "256a27656571935688606aeb9df6aa2d6632e5d49d0cd7c017231c78af5e89c3"
     }
   ]
 }

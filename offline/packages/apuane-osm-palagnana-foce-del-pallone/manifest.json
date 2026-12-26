@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-palagnana-foce-del-pallone",
   "name": "Palagnana to Foce del Pallone",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:41:45.593Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.398Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 493784,
@@ -233,7 +233,7 @@
       "label": "Palagnana to Foce del Pallone safety information",
       "url": "safety.json",
       "bytes": 2038,
-      "sha256": "a0467855a879ddc7cde712195762dd117a320e9660d2c868cc5497251351b17a"
+      "sha256": "54f1e153668f4cab1515ae7a7595489f77b6e3596b6165fd498249eca3b36d71"
     }
   ]
 }

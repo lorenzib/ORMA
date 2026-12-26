@@ -8,10 +8,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "The path crosses or follows a road for about 140 m in all: lead on there": "Il sentiero attraversa o segue una strada per circa 140 m in tutto: lì tieni il cane al guinzaglio",
   "Mountain path": "Sentiero di montagna",
   "Garessio, where CAI path A26 starts": "Garessio, dove parte il sentiero CAI A26",
-  "Route map of Colle San Bernardo from Garessio: its line and its climb, drawn by ORMA": "Mappa del percorso Da Garessio al Colle San Bernardo: il tracciato e la salita, disegnati da ORMA",
+  "Rows of steep wooded ridges and a deep green valley in low sunlight under a pale sky": "File di ripide creste boscose e una profonda valle verde nella luce radente, sotto un cielo chiaro",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Garessio, at about 622 m. The red and white signs for CAI path A26 start here.": "Parti da Garessio, a circa 622 m. Qui partono i segnavia bianco-rossi del sentiero CAI A26.",
   "Follow the signs for CAI path A26 past Chiesa di San Giovanni to Colle San Bernardo. Come back the same way.": "Segui i segnavia del sentiero CAI A26 passando per Chiesa di San Giovanni fino al Colle San Bernardo. Torna per la stessa via.",
   "CAI path A26 signs at Garessio; Chiesa di San Giovanni; Colle San Bernardo; back the same way.": "Segnavia del sentiero CAI A26 a Garessio; Chiesa di San Giovanni; Colle San Bernardo; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wooded ridges seen from Colle San Bernardo above Garessio, near the walk": "Creste boscose viste dal Colle San Bernardo sopra Garessio, vicino al percorso"
 });

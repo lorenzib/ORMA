@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "apuane-osm-isola-santa-foce-di-mosceta",
   "name": "Isola Santa to Foce di Mosceta",
-  "version": "2026.12.10-beta.1",
-  "generatedAt": "2026-12-10T21:39:48.575Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.267Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 843074,
@@ -233,7 +233,7 @@
       "label": "Isola Santa to Foce di Mosceta safety information",
       "url": "safety.json",
       "bytes": 1742,
-      "sha256": "21f3955a9d4fbfb78ae5747cd70f7141868d3d1d01453b4ee1e1dc20f3d9b054"
+      "sha256": "27958850e44a434b8555450b7bc9935ae29a6764f1b76768f30eb04b98f476c8"
     }
   ]
 }

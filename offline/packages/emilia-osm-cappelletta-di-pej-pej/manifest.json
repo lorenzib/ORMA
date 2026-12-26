@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "emilia-osm-cappelletta-di-pej-pej",
   "name": "Cappelletta di Pej to Pej",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T11:19:38.318Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:13.569Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1122242,
@@ -233,7 +233,7 @@
       "label": "Cappelletta di Pej to Pej safety information",
       "url": "safety.json",
       "bytes": 1591,
-      "sha256": "3c783431bf33a83ec2acbbd512d76d9ba49547a4fff4427a2f3f245979619f00"
+      "sha256": "0d990d2a23da59a897740750542109c246e2d02383fa2cebbf2ce43cabae0c01"
     }
   ]
 }

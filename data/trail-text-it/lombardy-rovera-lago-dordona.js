@@ -7,10 +7,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Mountain path": "Sentiero di montagna",
   "Rovera, Foppolo, where CAI path 202 starts": "Rovera, Foppolo, dove parte il sentiero CAI 202",
-  "Route map of Lago Dordona from Rovera: its line and its climb, drawn by ORMA": "Mappa del percorso Da Rovera al Lago Dordona: il tracciato e la salita, disegnati da ORMA",
+  "Small wooden shrine on rock in an open mountain valley under a blue sky": "Piccola edicola in legno su roccia in un’aperta valle di montagna sotto un cielo azzurro",
   "Mostly open, with little shade.": "Per lo più scoperto, con poca ombra.",
   "Start at Rovera (Foppolo), at about 1,675 m; there is a car park. The red and white signs for CAI path 202 start here.": "Parti da Rovera (Foppolo), a circa 1.675 m; c’è un parcheggio. Qui partono i segnavia bianco-rossi del sentiero CAI 202.",
   "Follow the signs for CAI path 202 past Ronchello and Passo Dordona to Lago Dordona. Come back the same way.": "Segui i segnavia del sentiero CAI 202 passando per Ronchello e Passo Dordona fino al Lago Dordona. Torna per la stessa via.",
   "CAI path 202 signs at Rovera; Ronchello; Passo Dordona; Lago Dordona; back the same way.": "Segnavia del sentiero CAI 202 a Rovera; Ronchello; Passo Dordona; Lago Dordona; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Wooden shrine in a mountain valley near Dordona, near the walk": "Edicola in legno in una valle di montagna vicino a Dordona, vicino al percorso"
 });

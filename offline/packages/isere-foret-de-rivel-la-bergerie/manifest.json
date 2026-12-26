@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-foret-de-rivel-la-bergerie",
   "name": "La Bergerie from Forêt de Rivel",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:17:36.176Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.597Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 286955,
@@ -233,7 +233,7 @@
       "label": "La Bergerie from Forêt de Rivel safety information",
       "url": "safety.json",
       "bytes": 2438,
-      "sha256": "991671627a229a1a72f9fe8f20ce4b8f72504e007ff4ed3ca70ce198f4a61012"
+      "sha256": "0ebc9bbd8468d606fb4fceef4d34a16156e0f0151b2b0d91feed83cd27255538"
     }
   ]
 }

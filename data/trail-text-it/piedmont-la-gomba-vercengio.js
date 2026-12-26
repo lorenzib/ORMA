@@ -1,7 +1,7 @@
 // piedmont-la-gomba-vercengio in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "waymarked path D08A from La Gomba along through the woods to Vercengio, and back the same way": "il sentiero D08A da La Gomba nel bosco fino a Vercengio, e ritorno per la stessa via",
-  "Waymarked path D08A from La Gomba along through the woods to Vercengio, and back the same way: 4.7 km there and back with 208 m of climb, about 1 h 45.": "Il sentiero D08A da La Gomba nel bosco fino a Vercengio, e ritorno per la stessa via: 4,7 km andata e ritorno con 208 m di dislivello, circa 1 h 45.",
+  "waymarked path D08A from La Gomba through the woods to Vercengio, and back the same way": "il sentiero D08A da La Gomba nel bosco fino a Vercengio, e ritorno per la stessa via",
+  "Waymarked path D08A from La Gomba through the woods to Vercengio, and back the same way: 4.7 km there and back with 208 m of climb, about 1 h 45.": "Il sentiero D08A da La Gomba nel bosco fino a Vercengio, e ritorno per la stessa via: 4,7 km andata e ritorno con 208 m di dislivello, circa 1 h 45.",
   "Start at La Gomba: 2.4 km and about 156 m up to Vercengio, then the same way back, about 1 h 45 in all, measured by ORMA. Mostly shaded, so it suits warm days.": "Parti da La Gomba: 2,4 km e circa 156 m di salita fino a Vercengio, poi ritorno per la stessa via, circa 1 h 45 in tutto, misurati da ORMA. Per lo più all’ombra, quindi va bene nelle giornate calde.",
   "Cows or sheep may graze the high pastures in summer: keep your dog on a lead near the herds and their guard dogs": "D’estate sui pascoli alti possono esserci mucche o pecore: tieni il cane al guinzaglio vicino alle mandrie e ai cani da guardia",
   "Woodland and meadow path": "Sentiero tra boschi e prati",

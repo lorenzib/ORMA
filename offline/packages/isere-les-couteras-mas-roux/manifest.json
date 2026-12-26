@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-couteras-mas-roux",
   "name": "Mas Roux from Les Couteras",
-  "version": "2026.12.16-beta.1",
-  "generatedAt": "2026-12-16T04:24:41.271Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.241Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 264414,
@@ -233,7 +233,7 @@
       "label": "Mas Roux from Les Couteras safety information",
       "url": "safety.json",
       "bytes": 1932,
-      "sha256": "b79ad6bbf5cc1508a0c213d72a98b9ac9137baa56e21203d829039699e0ef81a"
+      "sha256": "469c657c255113e6be574901f37f6eca14f64d3cc546ec653482ce84cbbd8e65"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "lombardy-osm-frerola-algua-bracca",
   "name": "Bracca to Frerola",
-  "version": "2026.12.24-beta.2",
-  "generatedAt": "2026-12-24T18:45:00.581Z",
+  "version": "2026.12.26-beta.3",
+  "generatedAt": "2026-12-26T13:25:11.178Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 1152474,
@@ -233,7 +233,7 @@
       "label": "Bracca to Frerola safety information",
       "url": "safety.json",
       "bytes": 1711,
-      "sha256": "bbcc67b14b0f33e36f10e41696b2fad04720163f21bfe6f3d9e62c0ff791b05e"
+      "sha256": "fc04f721e2512bb497101c681890a4c9d0ef543020e35f6c0efb65586a3c8553"
     }
   ]
 }

@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "savoie-le-villaret-lachat",
   "name": "Lachat from Le Villaret",
-  "version": "2026.12.24-beta.1",
-  "generatedAt": "2026-12-24T18:13:08.779Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:33.486Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 213870,
@@ -233,7 +233,7 @@
       "label": "Lachat from Le Villaret safety information",
       "url": "safety.json",
       "bytes": 1703,
-      "sha256": "89871140096879023a45d4e124f80d6ebd691b297b495fbc5d13540766ab0565"
+      "sha256": "13036ba80c3564b2a1d22bd5d57b16bcf926c2cdeb0b80d7bd22e43c36129ff3"
     }
   ]
 }

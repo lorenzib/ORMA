@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "isere-les-fromages-emile-locatelli",
   "name": "Émile Locatelli from Les Fromages",
-  "version": "2026.12.22-beta.1",
-  "generatedAt": "2026-12-22T13:09:53.391Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T11:11:34.571Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 274986,
@@ -233,7 +233,7 @@
       "label": "Émile Locatelli from Les Fromages safety information",
       "url": "safety.json",
       "bytes": 1605,
-      "sha256": "f38ebaab452732b367fbdaa4d8a715036cdd3c4a4a3c6ed9b3150f7abb6d31c2"
+      "sha256": "d008d0c36fb296240c815e29328ccde328681139a710014badd001299b13e248"
     }
   ]
 }

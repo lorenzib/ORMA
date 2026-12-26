@@ -1,6 +1,6 @@
 // micigliano-osmcai-443-colle-delle-scangive in Italian, keyed by the English sentence. See scripts/trail-text-it.js.
 window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
-  "CAI path 443 from Maneggio in the Monti Reatini, along through the woods to Colle delle Scangive, and back the same way": "il sentiero CAI 443 da Maneggio sui Monti Reatini, nel bosco fino al Colle delle Scangive, e ritorno per la stessa via",
+  "CAI path 443 from Maneggio in the Monti Reatini, through the woods to Colle delle Scangive, and back the same way": "il sentiero CAI 443 da Maneggio sui Monti Reatini, nel bosco fino al Colle delle Scangive, e ritorno per la stessa via",
   "CAI path 443 from Maneggio through the woods to Colle delle Scangive at about 1,677 m: 2.0 km there and back with 29 m of climb, about 0 h 35.": "Il sentiero CAI 443 da Maneggio nel bosco fino al Colle delle Scangive a circa 1.677 m: 2,0 km andata e ritorno con 29 m di dislivello, circa 0 h 35.",
   "Start at Maneggio: 1.0 km and about 29 m of climbing to Colle delle Scangive, then the same way back, about 0 h 35 in all, measured by ORMA.": "Parti da Maneggio: 1,0 km e circa 29 m di salita fino al Colle delle Scangive, poi ritorno per la stessa via, circa 0 h 35 in tutto, misurate da ORMA.",
   "From late autumn to spring the path can hold snow and ice": "Dal tardo autunno alla primavera il sentiero può avere neve e ghiaccio",

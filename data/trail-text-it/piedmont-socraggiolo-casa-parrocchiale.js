@@ -6,10 +6,10 @@ window.ORMA_TRAIL_TEXT_IT = Object.assign(window.ORMA_TRAIL_TEXT_IT || {}, {
   "About 13% of the walk is on quiet paved lanes: keep your dog close where cars may pass": "Circa il 13% della camminata è su stradine asfaltate tranquille: tieni il cane vicino dove possono passare auto",
   "Woodland and meadow path": "Sentiero tra boschi e prati",
   "Socraggiolo, Cannobio, where waymarked path S01 starts": "Socraggiolo, Cannobio, dove parte il sentiero S01",
-  "Route map of Casa Parrocchiale from Socraggiolo: its line and its climb, drawn by ORMA": "Mappa del percorso Da Socraggiolo alla Casa Parrocchiale: il tracciato e la salita, disegnati da ORMA",
+  "A small stone church with a bell tower on a slope, with wooded mountains behind": "Una piccola chiesa in pietra con campanile su un pendio, con montagne boscose sullo sfondo",
   "Mostly shaded in the woods.": "Per lo più all’ombra nel bosco.",
   "Start at Socraggiolo (Cannobio), at about 368 m. The red and white signs for waymarked path S01 start here.": "Parti da Socraggiolo (Cannobio), a circa 368 m. Qui partono i segnavia bianco-rossi del sentiero S01.",
   "Follow the signs for waymarked path S01 past Socraggio, Corte, Cappella di Daura and Chiesa dei Santi Pietro e Paolo to Casa Parrocchiale. Come back the same way.": "Segui i segnavia del sentiero S01 passando per Socraggio, Corte, Cappella di Daura e Chiesa dei Santi Pietro e Paolo fino alla Casa Parrocchiale. Torna per la stessa via.",
   "Waymarked path S01 signs at Socraggiolo; Socraggio; Corte; Cappella di Daura; Chiesa dei Santi Pietro e Paolo; Casa Parrocchiale; back the same way.": "Segnavia del sentiero S01 a Socraggiolo; Socraggio; Corte; Cappella di Daura; Chiesa dei Santi Pietro e Paolo; Casa Parrocchiale; ritorno per la stessa via.",
-  "ORMA route map of this walk, drawn from its line and its climb; photo wanted": "Mappa del percorso ORMA, disegnata dal tracciato e dalla salita; cerchiamo una foto"
+  "Stone church of the Madonna Addolorata at Calachina, near the walk": "La chiesa in pietra della Madonna Addolorata a Calachina, vicino al percorso"
 });

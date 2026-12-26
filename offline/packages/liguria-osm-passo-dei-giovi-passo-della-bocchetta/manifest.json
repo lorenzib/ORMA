@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "trailId": "liguria-osm-passo-dei-giovi-passo-della-bocchetta",
   "name": "Passo dei Giovi to Passo della Bocchetta",
-  "version": "2026.12.21-beta.1",
-  "generatedAt": "2026-12-21T14:00:26.891Z",
+  "version": "2026.12.26-beta.2",
+  "generatedAt": "2026-12-26T13:25:12.789Z",
   "scoringVersion": "1.10.0",
   "verificationStatus": "source-verified",
   "packageBytes": 786903,
@@ -233,7 +233,7 @@
       "label": "Passo dei Giovi to Passo della Bocchetta safety information",
       "url": "safety.json",
       "bytes": 1629,
-      "sha256": "7b55c0c2ab4f123b88a7b77e69d69dc245785a8349e669b8dfafb283ce45b010"
+      "sha256": "616eb13a1a2fa1bb6309dcf01d5d031fc6b9bc6f610dbfaa2ff477edec7d7d80"
     }
   ]
 }
